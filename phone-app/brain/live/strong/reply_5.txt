@@ -1,0 +1,3 @@
+That sounds like a real tender spot, just under your right shoulder blade. A jump when someone presses tells us it's sensitive, but not on its own why. Had it been bothering you before she pressed on it?
+@@@
+{"problem": {"new": true, "region": "upback", "side": "right", "title": "spot under right shoulder blade", "feel": ["sore spot or knot"], "quote": "She pressed just under my right shoulder blade and I jumped.", "who": "me"}}

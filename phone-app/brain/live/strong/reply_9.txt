@@ -1,0 +1,3 @@
+That's a good drop, from 8 to 3. I've saved today's 3 for your left shoulder. One lower day doesn't show a trend yet, so a few more numbers will tell us more. Shoulder pain can rise and fall with how much you've asked of it, though I can't tell yet what moved yours.
+@@@
+{"update": {"id": "p1", "pain": 3}}

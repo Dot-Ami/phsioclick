@@ -1,0 +1,2 @@
+cd "$(dirname "$0")"; cat fit_a.js fit_b.js > fit.js; F=fit.js; { echo '// What the choices rest on: how well each kind of treatment suits each problem, the study behind it, what counts as a fair try, and what each exercise is for.'; echo '(root => {'; cat $F moves_part.js; echo 'root.PROOF = { FIT, STUDY, FAIR, MV, PLAIN, LIFTS };'; echo "})(typeof window !== 'undefined' ? window : globalThis);"; } > ../site/proof.js; node --check ../site/proof.js && echo proof ok
+rm -f fit.js

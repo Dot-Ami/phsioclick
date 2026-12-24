@@ -1,0 +1,3 @@
+Noted: 10k three times a week before your left knee started. That's a lot of running to lose. Strength work is the main job in your plan, partly because this has gone on more than three months and getting stronger changes long-lasting problems more than waiting does. Is getting back to 10k what you're after?
+@@@
+{"update": {"id": "p1", "limit": "running 10k three times a week"}, "notes": [{"kind": "training", "text": "Used to run 10k three times a week before the knee problem", "quote": "I used to run 10k three times a week before the knee thing", "who": "me", "when": "past", "sure": "said", "area": "knee", "side": "left"}], "quick": ["Yes, back to 10k", "Just walk and live comfortably", "Not sure yet"]}

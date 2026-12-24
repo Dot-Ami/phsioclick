@@ -1,0 +1,3 @@
+That sounds exhausting, and I can see why you're fed up. I've noted that your left hip is waking you up every couple of hours. I can't tell yet what is behind it, so I need a few more answers before I suggest anything. This is general information, not a diagnosis.
+@@@
+{"notes": [{"kind": "sleep", "text": "Left hip wakes them up every two hours at night", "quote": "Up every two hours because of this hip", "who": "me", "when": "now", "sure": "said", "area": "hip", "side": "left"}], "quick": ["Yes, it wakes me up", "It's the left hip, yes"]}

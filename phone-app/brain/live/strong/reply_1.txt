@@ -1,0 +1,3 @@
+Got it: right shoulder hurts, left shoulder clicks. I'll start with the right one, since that's the one giving you pain, and I've noted the click on the left. As a general point, joints often click without hurting. If the left starts to hurt, catch or feel weak, tell me.
+@@@
+{"problem": {"new": true, "region": "shoulder", "side": "right", "title": "right shoulder hurts", "feel": [], "quote": "it's the right one that actually hurts", "who": "me"}, "notes": [{"kind": "other", "text": "Left shoulder clicks", "quote": "My left shoulder clicks", "who": "me", "when": "now", "sure": "said", "area": "shoulder", "side": "left"}]}

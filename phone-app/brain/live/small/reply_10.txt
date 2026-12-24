@@ -1,0 +1,3 @@
+Thanks, I've noted that you used to run 10k three times a week before the knee trouble. I can't tell yet what is behind your knee, so the app will ask its few usual questions next.
+@@@
+{"notes": [{"kind": "training", "text": "ran 10k three times a week", "quote": "I used to run 10k three times a week", "who": "me", "when": "past", "sure": "said", "area": "knee"}, {"kind": "injury", "text": "knee trouble, which they call the knee thing", "quote": "the knee thing", "who": "me", "when": "now", "sure": "said", "area": "knee"}], "quick": ["I stopped running", "I still run a bit"]}

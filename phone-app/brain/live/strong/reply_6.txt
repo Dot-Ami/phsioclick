@@ -1,0 +1,3 @@
+That sounds like a rotten night. Being woken every two hours by your hip is worth having checked, especially as your record said it wasn't bothering you at rest. Please book a visit with a doctor or physio in the next few days. If you become feverish or unwell, or can't put weight on that leg, get seen the same day.
+@@@
+{"stop": {"level": "book", "why": "Hip pain is now waking them every two hours through the night."}, "answers": {"rest": "some"}, "notes": [{"kind": "sleep", "text": "Woken every two hours by the left hip", "quote": "Up every two hours because of this hip", "who": "me", "when": "now", "sure": "said", "area": "hip", "side": "left"}]}

@@ -1,0 +1,3 @@
+Good to hear the shoulder is way better. I've noted that your elbow is now bothering you, as a new problem. I can't tell yet what is behind it, so the app will ask its few usual questions next.
+@@@
+{"problem": {"new": true, "region": "arm", "side": "", "title": "elbow", "feel": ["aches"], "quote": "now my elbow's at it", "who": "me"}, "update": {"id": "p1", "status": "better"}, "quick": ["It's the right elbow", "It's the left elbow"]}

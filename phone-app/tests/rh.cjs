@@ -1,0 +1,17 @@
+const run=process.env.FIXED?require('./fixed/run.cjs'):require('./run.cjs');
+const T='2026-12-22',Y='2026-12-21';
+const base=o=>({v:1,complaints:[],notes:[],tests:[],sessions:[],safety:{},routine:null,hello:T,...o});
+const full={onset:'load',since:'weeks',worse:['overhead','lying'],where:['area'],settle:'hours',rest:'some',morning:'fine',limit:'Reaching a high shelf',age:'u45'};
+const sh=(o={})=>({id:'c1',title:'Right shoulder',region:'shoulder',side:'right',zones:['deltoid-anterior|right'],status:'active',feel:['aches','weak'],a:{...full},scores:[{at:T,pain:6}],at:T,basics:[],judged:T,offered:null,...o});
+const knee=(o={})=>({id:'c2',title:'Left knee',region:'knee',side:'left',zones:['knees|left'],status:'active',feel:['aches'],a:{onset:'load',since:'weeks',worse:['stairs','squat'],where:['area'],settle:'fast',rest:'no',morning:'fine',limit:'Running',age:'u45'},scores:[{at:T,pain:3}],at:T,basics:[],judged:T,offered:T,...o});
+const sf=(r,...ids)=>({[r]:{at:T,for:ids,yes:[]}});
+const load=async(p,d)=>{await p.evaluate(d=>localStorage.setItem('dot-body-trial-1',JSON.stringify(d)),{chat:[],at:Date.now(),...d});await p.reload();await p.waitForTimeout(250);};
+const st=p=>p.evaluate(()=>JSON.parse(localStorage.getItem('dot-body-trial-1')));
+const say=async(p,t)=>{await p.click('nav [data-go=coach]');await p.fill('#box',t);await p.click('#sendb');await p.waitForTimeout(300);};
+const script=(p,a)=>p.evaluate(a=>{window.__script=a},a);
+const tail=(d,n=6)=>d.chat.slice(-n).map(m=>m.who+(m.level?':'+m.level:'')+(m.k?':'+m.k:'')+(m.plan?':'+m.plan.items.map(x=>x.id+'x'+x.sets).join('+'):'')+(m.region?':'+m.region:'')+(m.step?'/step2':'')+(m.done!=null?'(done:'+String(m.done).slice(0,30)+')':'')+(['app','sys','bot'].includes(m.who)?'"'+m.text.slice(0,60)+'"':''));
+const seen=async(p,n)=>{const l=p.locator('text=I have been seen').last();await l.click();await p.locator('.stop textarea').last().fill(n);await p.click('text=Save and carry on');await p.waitForTimeout(200)};
+const none=async p=>{await p.click('button:has-text("None of these")');await p.waitForTimeout(120)};
+const log=(...a)=>console.log(...a);
+const tests=async list=>{for(const [n,f] of Object.entries(list)){if(process.argv[2]&&!n.match(process.argv[2]))continue;log('\n## '+n);const e=await run(f);if(e.length)log('  ERR',JSON.stringify(e));}};
+module.exports={run,T,Y,base,full,sh,knee,sf,load,st,say,script,tail,seen,none,log,tests};

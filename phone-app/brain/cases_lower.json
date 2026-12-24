@@ -1,0 +1,2200 @@
+[
+ {
+  "id": "hip01",
+  "region": "hip",
+  "side": "left",
+  "zones": [
+   "gluteal-medius"
+  ],
+  "feel": [
+   "Aches",
+   "Sore spot or knot"
+  ],
+  "pain": 6,
+  "a": {
+   "side": "left",
+   "feel": [
+    "aches",
+    "sore spot or knot"
+   ],
+   "pain": 6,
+   "onset": "gradual",
+   "since": "long",
+   "worse": [
+    "lying",
+    "stairs"
+   ],
+   "where": [
+    "finger"
+   ],
+   "settle": "next",
+   "onbone": "bone",
+   "step": "no",
+   "rest": "most",
+   "morning": "fine",
+   "short": "same",
+   "pressed": "sorer",
+   "eased": "none",
+   "age": "mid"
+  },
+  "age": "mid",
+  "truth": "glutetendon",
+  "from": "hip",
+  "hard": "easy",
+  "why": "Woman, 56: pain on the bony point of the hip for 7 months, wakes when she rolls onto it; pain on one-leg stand and on pressing the bone, puts shoes and socks on freely."
+ },
+ {
+  "id": "hip02",
+  "region": "hip",
+  "side": "right",
+  "zones": [
+   "gluteal-medius",
+   "gluteal-maximus"
+  ],
+  "feel": [
+   "Aches",
+   "Tight",
+   "Tingling or numb"
+  ],
+  "pain": 5,
+  "a": {
+   "side": "right",
+   "feel": [
+    "aches",
+    "tight",
+    "tingling or numb"
+   ],
+   "pain": 5,
+   "onset": "load",
+   "since": "weeks",
+   "worse": [
+    "sit",
+    "stairs"
+   ],
+   "where": [
+    "area",
+    "far"
+   ],
+   "settle": "next",
+   "onbone": "unsure",
+   "step": "unsure",
+   "rest": "some",
+   "morning": "short",
+   "pressed": "same",
+   "eased": "move",
+   "age": "older"
+  },
+  "age": "older",
+  "truth": "glutetendon",
+  "from": "hip",
+  "hard": "hard",
+  "why": "Man, 64, after a hill-walking holiday: pain spreads down the outside of the leg past the knee and feels like a trapped nerve, but nerve tests are clear and one-leg stand and pressing the side of the hip bring it on."
+ },
+ {
+  "id": "hip03",
+  "region": "hip",
+  "side": "right",
+  "zones": [
+   "gluteal-maximus",
+   "hamstring-semitendinosus"
+  ],
+  "feel": [
+   "Aches",
+   "Sharp",
+   "Tingling or numb"
+  ],
+  "pain": 7,
+  "a": {
+   "side": "right",
+   "feel": [
+    "aches",
+    "sharp",
+    "tingling or numb"
+   ],
+   "pain": 7,
+   "onset": "sudden",
+   "since": "weeks",
+   "worse": [
+    "sit"
+   ],
+   "where": [
+    "far",
+    "tingle"
+   ],
+   "settle": "hours",
+   "step": "no",
+   "rest": "some",
+   "morning": "short",
+   "short": "same",
+   "pressed": "same",
+   "eased": "up",
+   "age": "u45"
+  },
+  "age": "u45",
+  "truth": "hipnerve",
+  "from": "back",
+  "hard": "easy",
+  "why": "Man, 41: buttock pain shooting to the outer calf with a numb top of the foot after bending to lift; straight-leg raise brings it on at 40 degrees, the back itself hardly hurts."
+ },
+ {
+  "id": "hip04",
+  "region": "hip",
+  "side": "left",
+  "zones": [
+   "gluteal-medius"
+  ],
+  "feel": [
+   "Aches",
+   "Tight"
+  ],
+  "pain": 5,
+  "a": {
+   "side": "left",
+   "feel": [
+    "aches",
+    "tight"
+   ],
+   "pain": 5,
+   "onset": "unsure",
+   "since": "long",
+   "worse": [
+    "lying",
+    "sit"
+   ],
+   "where": [
+    "area"
+   ],
+   "settle": "next",
+   "onbone": "soft",
+   "step": "no",
+   "rest": "some",
+   "morning": "short",
+   "short": "unsure",
+   "pressed": "easier",
+   "eased": "move",
+   "age": "mid"
+  },
+  "age": "mid",
+  "truth": "hipnerve",
+  "from": "back",
+  "hard": "hard",
+  "why": "Woman, 52: treated as a sore hip tendon for months; no tingling and no back pain, but slump test and bending the back reproduce it and the big toe is weak. The hip tests are clear."
+ },
+ {
+  "id": "hip05",
+  "region": "hip",
+  "side": "right",
+  "zones": [
+   "adductors"
+  ],
+  "feel": [
+   "Aches",
+   "Stiff"
+  ],
+  "pain": 6,
+  "a": {
+   "side": "right",
+   "feel": [
+    "aches",
+    "stiff"
+   ],
+   "pain": 6,
+   "onset": "gradual",
+   "since": "long",
+   "worse": [
+    "squat",
+    "socks",
+    "stairs"
+   ],
+   "where": [
+    "area"
+   ],
+   "settle": "next",
+   "onbone": "unsure",
+   "step": "yes",
+   "rest": "some",
+   "morning": "short",
+   "short": "less",
+   "pressed": "same",
+   "eased": "sit",
+   "age": "older"
+  },
+  "age": "older",
+  "truth": "hipjoint",
+  "from": "hip",
+  "hard": "easy",
+  "why": "Man, 66: two years of groin ache and trouble reaching his foot; hip turns in only 5 degrees and that hurts, typical worn hip joint."
+ },
+ {
+  "id": "hip06",
+  "region": "hip",
+  "side": "left",
+  "zones": [
+   "gluteal-maximus",
+   "gluteal-medius"
+  ],
+  "feel": [
+   "Aches",
+   "Stiff",
+   "Clicks or catches"
+  ],
+  "pain": 6,
+  "a": {
+   "side": "left",
+   "feel": [
+    "aches",
+    "stiff",
+    "clicks or catches"
+   ],
+   "pain": 6,
+   "onset": "gradual",
+   "since": "long",
+   "worse": [
+    "lying",
+    "stairs",
+    "sit",
+    "socks"
+   ],
+   "where": [
+    "area"
+   ],
+   "settle": "next",
+   "onbone": "soft",
+   "step": "no",
+   "rest": "some",
+   "morning": "short",
+   "short": "less",
+   "eased": "none",
+   "age": "mid"
+  },
+  "age": "mid",
+  "truth": "hipjoint",
+  "from": "hip",
+  "hard": "medium",
+  "why": "Woman, 49: felt in the buttock and side of the hip, not the groin (common for a sore hip joint); turning the bent hip inwards is blocked and brings on the exact pain."
+ },
+ {
+  "id": "hip07",
+  "region": "hip",
+  "side": "left",
+  "zones": [
+   "adductors"
+  ],
+  "feel": [
+   "Sharp",
+   "Tight"
+  ],
+  "pain": 6,
+  "a": {
+   "side": "left",
+   "feel": [
+    "sharp",
+    "tight"
+   ],
+   "pain": 6,
+   "onset": "sudden",
+   "since": "new",
+   "worse": [
+    "sprint"
+   ],
+   "where": [
+    "finger"
+   ],
+   "settle": "next",
+   "onbone": "soft",
+   "step": "no",
+   "rest": "no",
+   "morning": "short",
+   "short": "same",
+   "pressed": "sorer",
+   "age": "u45"
+  },
+  "age": "u45",
+  "truth": "groin",
+  "from": "hip",
+  "hard": "easy",
+  "why": "Footballer, 24: felt a pull high on the inner thigh reaching for a ball 6 days ago; squeezing the knees together is painful and weak, the tendon is sore to press."
+ },
+ {
+  "id": "hip08",
+  "region": "hip",
+  "side": "right",
+  "zones": [
+   "adductors",
+   "quad-rectus-femoris"
+  ],
+  "feel": [
+   "Aches",
+   "Tight",
+   "Weak"
+  ],
+  "pain": 5,
+  "a": {
+   "side": "right",
+   "feel": [
+    "aches",
+    "tight",
+    "weak"
+   ],
+   "pain": 5,
+   "onset": "gradual",
+   "since": "long",
+   "worse": [
+    "stairs",
+    "squat",
+    "sit",
+    "sprint"
+   ],
+   "where": [
+    "area"
+   ],
+   "settle": "next",
+   "onbone": "unsure",
+   "step": "yes",
+   "rest": "some",
+   "morning": "short",
+   "short": "unsure",
+   "eased": "up",
+   "age": "u45"
+  },
+  "age": "u45",
+  "truth": "groin",
+  "from": "hip",
+  "hard": "hard",
+  "why": "Hockey player, 38: slow-building pain at the front of the hip for 5 months that sounds like the joint; hip movement is full and painless, but lifting the knee and squeezing against resistance both hurt."
+ },
+ {
+  "id": "hip09r",
+  "region": "hip",
+  "side": "both",
+  "zones": [
+   "gluteal-maximus"
+  ],
+  "feel": [
+   "Aches",
+   "Tired"
+  ],
+  "pain": 6,
+  "a": {
+   "side": "both",
+   "feel": [
+    "aches",
+    "tired"
+   ],
+   "pain": 6,
+   "onset": "gradual",
+   "since": "long",
+   "worse": [
+    "stairs"
+   ],
+   "where": [
+    "area"
+   ],
+   "settle": "fast",
+   "onbone": "unsure",
+   "step": "no",
+   "rest": "no",
+   "morning": "short",
+   "short": "same",
+   "pressed": "same",
+   "eased": "sit",
+   "age": "older"
+  },
+  "age": "older",
+  "truth": "canal",
+  "from": "back",
+  "hard": "medium",
+  "why": "Woman, 73: both buttocks ache and go heavy after 5 minutes of standing or walking, gone within minutes of sitting or leaning on a trolley; hips move well, foot pulses are normal."
+ },
+ {
+  "id": "hip10r",
+  "region": "hip",
+  "side": "right",
+  "zones": [
+   "gluteal-maximus"
+  ],
+  "feel": [
+   "Aches",
+   "Tight",
+   "Sore spot or knot"
+  ],
+  "pain": 5,
+  "a": {
+   "side": "right",
+   "feel": [
+    "aches",
+    "tight",
+    "sore spot or knot"
+   ],
+   "pain": 5,
+   "onset": "load",
+   "since": "weeks",
+   "worse": [
+    "sit",
+    "squat"
+   ],
+   "where": [
+    "area"
+   ],
+   "onbone": "soft",
+   "step": "no",
+   "rest": "some",
+   "morning": "short",
+   "short": "same",
+   "pressed": "easier",
+   "eased": "move",
+   "age": "mid"
+  },
+  "age": "mid",
+  "truth": "plainback",
+  "from": "back",
+  "hard": "hard",
+  "why": "Delivery driver, 47, after digging a garden: says it is only the buttock, but repeated bending and pressing beside the low back bring it on; nerve tests and hip tests are clear."
+ },
+ {
+  "id": "hip11o",
+  "region": "hip",
+  "side": "right",
+  "zones": [
+   "adductors"
+  ],
+  "feel": [
+   "Sharp",
+   "Clicks or catches"
+  ],
+  "pain": 6,
+  "a": {
+   "side": "right",
+   "feel": [
+    "sharp",
+    "clicks or catches"
+   ],
+   "pain": 6,
+   "onset": "gradual",
+   "since": "long",
+   "worse": [
+    "squat",
+    "sit",
+    "sprint"
+   ],
+   "where": [
+    "finger"
+   ],
+   "settle": "hours",
+   "step": "yes",
+   "rest": "no",
+   "morning": "fine",
+   "short": "unsure",
+   "pressed": "same",
+   "eased": "move",
+   "age": "u45"
+  },
+  "age": "u45",
+  "truth": "other",
+  "from": "hip",
+  "hard": "hard",
+  "why": "Dancer, 29: sharp catch in the groin when pivoting; hip bend with turn-in is painful, range is nearly full and a scan with dye shows a labral tear."
+ },
+ {
+  "id": "hip12o",
+  "region": "hip",
+  "side": "both",
+  "zones": [
+   "gluteal-maximus"
+  ],
+  "feel": [
+   "Stiff",
+   "Aches"
+  ],
+  "pain": 6,
+  "a": {
+   "side": "both",
+   "feel": [
+    "stiff",
+    "aches"
+   ],
+   "pain": 6,
+   "onset": "gradual",
+   "since": "long",
+   "worse": [
+    "sit",
+    "lying"
+   ],
+   "where": [
+    "area"
+   ],
+   "settle": "next",
+   "onbone": "unsure",
+   "step": "no",
+   "rest": "most",
+   "morning": "longam",
+   "short": "same",
+   "eased": "up",
+   "age": "u45"
+  },
+  "age": "u45",
+  "truth": "other",
+  "from": "hip",
+  "hard": "medium",
+  "why": "Man, 31: buttock pain that swaps sides, wakes him at 4am and takes over an hour to loosen, better for moving; inflamed joints at the back of the pelvis (inflammatory arthritis of the spine)."
+ },
+ {
+  "id": "thigh01",
+  "region": "thigh",
+  "side": "right",
+  "zones": [
+   "hamstring-biceps-femoris"
+  ],
+  "feel": [
+   "Sharp",
+   "Tight"
+  ],
+  "pain": 7,
+  "a": {
+   "side": "right",
+   "feel": [
+    "sharp",
+    "tight"
+   ],
+   "pain": 7,
+   "onset": "sudden",
+   "since": "new",
+   "worse": [
+    "sprint",
+    "hinge"
+   ],
+   "where": [
+    "finger"
+   ],
+   "settle": "next",
+   "onbone": "soft",
+   "step": "no",
+   "rest": "some",
+   "morning": "short",
+   "short": "less",
+   "pressed": "sorer",
+   "age": "u45"
+  },
+  "age": "u45",
+  "truth": "hamstring",
+  "from": "thigh",
+  "hard": "easy",
+  "why": "Five-a-side player, 27: grabbed the back of his thigh mid-sprint 4 days ago; tender mid-muscle with some bruising, and bending the knee against resistance hurts."
+ },
+ {
+  "id": "thigh02",
+  "region": "thigh",
+  "side": "left",
+  "zones": [
+   "quad-rectus-femoris"
+  ],
+  "feel": [
+   "Aches",
+   "Tight",
+   "Tired"
+  ],
+  "pain": 4,
+  "a": {
+   "side": "left",
+   "feel": [
+    "aches",
+    "tight",
+    "tired"
+   ],
+   "pain": 4,
+   "onset": "load",
+   "since": "weeks",
+   "worse": [
+    "squat",
+    "sprint"
+   ],
+   "where": [
+    "area"
+   ],
+   "onbone": "soft",
+   "step": "unsure",
+   "rest": "no",
+   "morning": "fine",
+   "short": "same",
+   "pressed": "easier",
+   "age": "u45"
+  },
+  "age": "u45",
+  "truth": "hamstring",
+  "from": "thigh",
+  "hard": "medium",
+  "why": "Man, 38: front of the thigh sore since doubling his squats and hill runs; muscle is tender halfway down, straightening the knee against resistance hurts, the hip joint is clear."
+ },
+ {
+  "id": "thigh03",
+  "region": "thigh",
+  "side": "left",
+  "zones": [
+   "hamstring-semitendinosus",
+   "gluteal-maximus"
+  ],
+  "feel": [
+   "Tight",
+   "Aches"
+  ],
+  "pain": 5,
+  "a": {
+   "side": "left",
+   "feel": [
+    "tight",
+    "aches"
+   ],
+   "pain": 5,
+   "onset": "load",
+   "since": "long",
+   "worse": [
+    "sprint",
+    "hinge",
+    "sit"
+   ],
+   "where": [
+    "sitbone"
+   ],
+   "settle": "next",
+   "onbone": "bone",
+   "step": "no",
+   "rest": "no",
+   "morning": "short",
+   "short": "same",
+   "pressed": "sorer",
+   "age": "mid"
+  },
+  "age": "mid",
+  "truth": "sitbone",
+  "from": "thigh",
+  "hard": "easy",
+  "why": "Runner, 46: deep ache on the sitting bone since adding hills, worst on long drives; pressing the bone and a loaded bent-knee bridge bring it on."
+ },
+ {
+  "id": "thigh04",
+  "region": "thigh",
+  "side": "right",
+  "zones": [
+   "hamstring-semimembranosus"
+  ],
+  "feel": [
+   "Tight",
+   "Tingling or numb"
+  ],
+  "pain": 4,
+  "a": {
+   "side": "right",
+   "feel": [
+    "tight",
+    "tingling or numb"
+   ],
+   "pain": 4,
+   "onset": "gradual",
+   "since": "long",
+   "worse": [
+    "sit",
+    "squat"
+   ],
+   "where": [
+    "area",
+    "tingle"
+   ],
+   "settle": "hours",
+   "onbone": "unsure",
+   "step": "no",
+   "rest": "some",
+   "morning": "fine",
+   "short": "unsure",
+   "pressed": "same",
+   "age": "mid"
+  },
+  "age": "mid",
+  "truth": "sitbone",
+  "from": "thigh",
+  "hard": "hard",
+  "why": "Woman, 54, daily yoga: always-tight hamstring with an odd tingle when she sits; the tendon at the sitting bone is thick and sore and irritates the nerve beside it, the back is clear."
+ },
+ {
+  "id": "thigh05",
+  "region": "thigh",
+  "side": "right",
+  "zones": [
+   "quad-vastus-lateralis"
+  ],
+  "feel": [
+   "Tingling or numb",
+   "Sharp"
+  ],
+  "pain": 4,
+  "a": {
+   "side": "right",
+   "feel": [
+    "tingling or numb",
+    "sharp"
+   ],
+   "pain": 4,
+   "onset": "gradual",
+   "since": "weeks",
+   "worse": [
+    "none"
+   ],
+   "where": [
+    "area",
+    "tingle"
+   ],
+   "settle": "hours",
+   "step": "no",
+   "rest": "some",
+   "morning": "fine",
+   "short": "same",
+   "pressed": "same",
+   "age": "mid"
+  },
+  "age": "mid",
+  "truth": "thighnerve",
+  "from": "thigh",
+  "hard": "easy",
+  "why": "Electrician, 49, heavier this year and wears a tool belt: burning, numb palm-sized patch on the outer thigh, worse with standing; strength and reflexes normal, tapping near the front hip bone sets it off."
+ },
+ {
+  "id": "thigh06",
+  "region": "thigh",
+  "side": "left",
+  "zones": [
+   "hamstring-semitendinosus"
+  ],
+  "feel": [
+   "Tight",
+   "Aches"
+  ],
+  "pain": 3,
+  "a": {
+   "side": "left",
+   "feel": [
+    "tight",
+    "aches"
+   ],
+   "pain": 3,
+   "onset": "unsure",
+   "since": "long",
+   "worse": [
+    "sit",
+    "hinge",
+    "sprint"
+   ],
+   "where": [
+    "area"
+   ],
+   "settle": "hours",
+   "step": "no",
+   "rest": "no",
+   "morning": "fine",
+   "short": "less",
+   "pressed": "easier",
+   "age": "u45"
+  },
+  "age": "u45",
+  "truth": "thighnerve",
+  "from": "back",
+  "hard": "hard",
+  "why": "Desk worker, 36: hamstring that never stretches out, no tingling; no pain on strength tests or pressing, and slump test changes it straight away when the neck is lifted."
+ },
+ {
+  "id": "thigh07r",
+  "region": "thigh",
+  "side": "right",
+  "zones": [
+   "quad-rectus-femoris",
+   "knees"
+  ],
+  "feel": [
+   "Aches",
+   "Stiff",
+   "Weak"
+  ],
+  "pain": 7,
+  "a": {
+   "side": "right",
+   "feel": [
+    "aches",
+    "stiff",
+    "weak"
+   ],
+   "pain": 7,
+   "onset": "gradual",
+   "since": "long",
+   "worse": [
+    "squat"
+   ],
+   "where": [
+    "area"
+   ],
+   "settle": "next",
+   "onbone": "soft",
+   "step": "yes",
+   "rest": "some",
+   "morning": "short",
+   "short": "same",
+   "pressed": "same",
+   "age": "older"
+  },
+  "age": "older",
+  "truth": "hipjoint",
+  "from": "hip",
+  "hard": "medium",
+  "why": "Woman, 70: front of the thigh aches down to the knee and she limps; thigh muscle is not tender, the hip has lost most of its turn-in, worn hip joint on X-ray."
+ },
+ {
+  "id": "thigh08r",
+  "region": "thigh",
+  "side": "left",
+  "zones": [
+   "quad-vastus-lateralis"
+  ],
+  "feel": [
+   "Aches",
+   "Sore spot or knot"
+  ],
+  "pain": 6,
+  "a": {
+   "side": "left",
+   "feel": [
+    "aches",
+    "sore spot or knot"
+   ],
+   "pain": 6,
+   "onset": "gradual",
+   "since": "weeks",
+   "worse": [
+    "squat"
+   ],
+   "where": [
+    "area"
+   ],
+   "settle": "next",
+   "onbone": "unsure",
+   "step": "no",
+   "rest": "most",
+   "morning": "fine",
+   "short": "same",
+   "pressed": "sorer",
+   "age": "mid"
+  },
+  "age": "mid",
+  "truth": "glutetendon",
+  "from": "hip",
+  "hard": "medium",
+  "why": "Woman, 58: ache down the outer thigh that wakes her on that side; no numb patch, pressing the bony point of the hip and one-leg stand bring on the whole pain."
+ },
+ {
+  "id": "thigh09o",
+  "region": "thigh",
+  "side": "left",
+  "zones": [
+   "quad-rectus-femoris",
+   "quad-vastus-lateralis"
+  ],
+  "feel": [
+   "Sharp",
+   "Tingling or numb"
+  ],
+  "pain": 8,
+  "a": {
+   "side": "left",
+   "feel": [
+    "sharp",
+    "tingling or numb"
+   ],
+   "pain": 8,
+   "onset": "sudden",
+   "since": "new",
+   "worse": [
+    "none"
+   ],
+   "where": [
+    "area",
+    "tingle"
+   ],
+   "settle": "next",
+   "onbone": "unsure",
+   "step": "no",
+   "rest": "most",
+   "morning": "fine",
+   "pressed": "sorer",
+   "age": "older"
+  },
+  "age": "older",
+  "truth": "other",
+  "from": "thigh",
+  "hard": "hard",
+  "why": "Man, 67: burning band across the front of the thigh for 3 days, even clothes hurt; blisters appeared at the visit, shingles."
+ },
+ {
+  "id": "knee01",
+  "region": "knee",
+  "side": "both",
+  "zones": [
+   "knees"
+  ],
+  "feel": [
+   "Aches",
+   "Clicks or catches"
+  ],
+  "pain": 4,
+  "a": {
+   "side": "both",
+   "feel": [
+    "aches",
+    "clicks or catches"
+   ],
+   "pain": 4,
+   "onset": "gradual",
+   "since": "long",
+   "worse": [
+    "stairs",
+    "squat",
+    "sit",
+    "run"
+   ],
+   "where": [
+    "area"
+   ],
+   "settle": "hours",
+   "step": "no",
+   "rest": "no",
+   "morning": "fine",
+   "short": "same",
+   "puffy": "no",
+   "age": "u45"
+  },
+  "age": "u45",
+  "truth": "kneecap",
+  "from": "knee",
+  "hard": "easy",
+  "why": "Student, 22: ache around and behind both kneecaps on stairs and in the cinema; squat and step-down bring it on, no swelling, ligaments and cushions test fine."
+ },
+ {
+  "id": "knee02",
+  "region": "knee",
+  "side": "right",
+  "zones": [
+   "knees",
+   "quad-vastus-medialis"
+  ],
+  "feel": [
+   "Aches",
+   "Sharp"
+  ],
+  "pain": 5,
+  "a": {
+   "side": "right",
+   "feel": [
+    "aches",
+    "sharp"
+   ],
+   "pain": 5,
+   "onset": "load",
+   "since": "weeks",
+   "worse": [
+    "stairs",
+    "run",
+    "jump"
+   ],
+   "where": [
+    "below",
+    "area"
+   ],
+   "settle": "next",
+   "onbone": "soft",
+   "step": "no",
+   "rest": "no",
+   "morning": "fine",
+   "short": "less",
+   "puffy": "no",
+   "age": "u45"
+  },
+  "age": "u45",
+  "truth": "kneecap",
+  "from": "knee",
+  "hard": "medium",
+  "why": "Woman, 34, week 6 of a running plan: points below the kneecap, but the tendon is not sore to press and hopping is fine; slow step-downs bring on pain behind the kneecap."
+ },
+ {
+  "id": "knee03",
+  "region": "knee",
+  "side": "left",
+  "zones": [
+   "knees"
+  ],
+  "feel": [
+   "Stiff",
+   "Clicks or catches",
+   "Weak"
+  ],
+  "pain": 5,
+  "a": {
+   "side": "left",
+   "feel": [
+    "stiff",
+    "clicks or catches",
+    "weak"
+   ],
+   "pain": 5,
+   "onset": "gradual",
+   "since": "long",
+   "worse": [
+    "stairs",
+    "sit",
+    "squat",
+    "straight"
+   ],
+   "where": [
+    "area"
+   ],
+   "settle": "hours",
+   "onbone": "bone",
+   "step": "unsure",
+   "rest": "some",
+   "morning": "short",
+   "short": "unsure",
+   "puffy": "lock",
+   "age": "mid"
+  },
+  "age": "mid",
+  "truth": "kneecap",
+  "from": "knee",
+  "hard": "hard",
+  "why": "Woman, 51: thinks it is arthritis because it grinds and catches; no fluid, joint line not tender, it never truly locks, and loading the kneecap joint gives the exact pain."
+ },
+ {
+  "id": "knee04",
+  "region": "knee",
+  "side": "right",
+  "zones": [
+   "knees"
+  ],
+  "feel": [
+   "Sharp",
+   "Sore spot or knot"
+  ],
+  "pain": 6,
+  "a": {
+   "side": "right",
+   "feel": [
+    "sharp",
+    "sore spot or knot"
+   ],
+   "pain": 6,
+   "onset": "load",
+   "since": "long",
+   "worse": [
+    "jump",
+    "squat",
+    "stairs"
+   ],
+   "where": [
+    "finger",
+    "below"
+   ],
+   "settle": "next",
+   "onbone": "soft",
+   "step": "no",
+   "rest": "no",
+   "morning": "short",
+   "short": "same",
+   "puffy": "no",
+   "age": "u45"
+  },
+  "age": "u45",
+  "truth": "kneetendon",
+  "from": "knee",
+  "hard": "easy",
+  "why": "Volleyball player, 21: one fingertip-sized spot at the bottom of the kneecap, warms up then aches next day; pain climbs from double-leg to single-leg to jump squats."
+ },
+ {
+  "id": "knee05",
+  "region": "knee",
+  "side": "left",
+  "zones": [
+   "knees"
+  ],
+  "feel": [
+   "Aches",
+   "Stiff"
+  ],
+  "pain": 4,
+  "a": {
+   "side": "left",
+   "feel": [
+    "aches",
+    "stiff"
+   ],
+   "pain": 4,
+   "onset": "gradual",
+   "since": "long",
+   "worse": [
+    "stairs",
+    "sit",
+    "squat",
+    "run"
+   ],
+   "where": [
+    "area",
+    "below"
+   ],
+   "settle": "hours",
+   "step": "no",
+   "rest": "no",
+   "morning": "short",
+   "short": "less",
+   "puffy": "no",
+   "age": "u45"
+  },
+  "age": "u45",
+  "truth": "kneetendon",
+  "from": "knee",
+  "hard": "medium",
+  "why": "Man, 39, basketball once a week: complains about long drives and stairs, forgets to mention jumping; pain stays at the tendon just under the kneecap and rises with each harder jump test."
+ },
+ {
+  "id": "knee06",
+  "region": "knee",
+  "side": "left",
+  "zones": [
+   "knees",
+   "quad-vastus-lateralis"
+  ],
+  "feel": [
+   "Sharp"
+  ],
+  "pain": 6,
+  "a": {
+   "side": "left",
+   "feel": [
+    "sharp"
+   ],
+   "pain": 6,
+   "onset": "load",
+   "since": "weeks",
+   "worse": [
+    "run"
+   ],
+   "where": [
+    "finger",
+    "outer"
+   ],
+   "settle": "hours",
+   "onbone": "bone",
+   "step": "no",
+   "rest": "no",
+   "morning": "fine",
+   "short": "same",
+   "puffy": "no",
+   "age": "u45"
+  },
+  "age": "u45",
+  "truth": "outerknee",
+  "from": "knee",
+  "hard": "easy",
+  "why": "Marathon trainee, 33: outer knee pain that starts at 5 km every time and stops the run; sore on the outer thigh-bone bump at about 30 degrees of bend."
+ },
+ {
+  "id": "knee07",
+  "region": "knee",
+  "side": "right",
+  "zones": [
+   "quad-vastus-medialis",
+   "quad-vastus-lateralis"
+  ],
+  "feel": [
+   "Aches",
+   "Tight",
+   "Clicks or catches"
+  ],
+  "pain": 5,
+  "a": {
+   "side": "right",
+   "feel": [
+    "aches",
+    "tight",
+    "clicks or catches"
+   ],
+   "pain": 5,
+   "onset": "gradual",
+   "since": "weeks",
+   "worse": [
+    "stairs",
+    "straight",
+    "sit"
+   ],
+   "where": [
+    "area"
+   ],
+   "onbone": "unsure",
+   "step": "no",
+   "rest": "no",
+   "morning": "fine",
+   "puffy": "no",
+   "age": "mid"
+  },
+  "age": "mid",
+  "truth": "outerknee",
+  "from": "knee",
+  "hard": "hard",
+  "why": "Runner and cyclist, 46: describes a vague tight knee going down stairs and taps loosely; joint line is clear, only the band over the outer bump is sore at slight bend."
+ },
+ {
+  "id": "knee08",
+  "region": "knee",
+  "side": "both",
+  "zones": [
+   "knees"
+  ],
+  "feel": [
+   "Aches",
+   "Stiff"
+  ],
+  "pain": 5,
+  "a": {
+   "side": "both",
+   "feel": [
+    "aches",
+    "stiff"
+   ],
+   "pain": 5,
+   "onset": "gradual",
+   "since": "long",
+   "worse": [
+    "stairs",
+    "squat",
+    "straight"
+   ],
+   "where": [
+    "area"
+   ],
+   "settle": "next",
+   "onbone": "bone",
+   "step": "no",
+   "rest": "some",
+   "morning": "short",
+   "short": "less",
+   "puffy": "puffy",
+   "age": "older"
+  },
+  "age": "older",
+  "truth": "kneejoint",
+  "from": "knee",
+  "hard": "easy",
+  "why": "Woman, 68: years of aching knees that stiffen after rest; crunching, bony edges and lost bend, typical knee arthritis."
+ },
+ {
+  "id": "knee09",
+  "region": "knee",
+  "side": "right",
+  "zones": [
+   "knees"
+  ],
+  "feel": [
+   "Sharp",
+   "Clicks or catches"
+  ],
+  "pain": 6,
+  "a": {
+   "side": "right",
+   "feel": [
+    "sharp",
+    "clicks or catches"
+   ],
+   "pain": 6,
+   "onset": "sudden",
+   "since": "weeks",
+   "worse": [
+    "twist",
+    "squat",
+    "stairs"
+   ],
+   "where": [
+    "finger"
+   ],
+   "settle": "next",
+   "onbone": "bone",
+   "step": "no",
+   "rest": "some",
+   "morning": "fine",
+   "short": "less",
+   "puffy": "lock",
+   "age": "mid"
+  },
+  "age": "mid",
+  "truth": "kneejoint",
+  "from": "knee",
+  "hard": "easy",
+  "why": "Man, 54: felt it go when getting up from kneeling; inner joint line tender, small swelling, twisting under load hurts, a worn cushion (meniscus) tear."
+ },
+ {
+  "id": "knee10",
+  "region": "knee",
+  "side": "left",
+  "zones": [
+   "knees"
+  ],
+  "feel": [
+   "Aches",
+   "Tight"
+  ],
+  "pain": 4,
+  "a": {
+   "side": "left",
+   "feel": [
+    "aches",
+    "tight"
+   ],
+   "pain": 4,
+   "onset": "load",
+   "since": "weeks",
+   "worse": [
+    "run",
+    "stairs",
+    "sit",
+    "jump"
+   ],
+   "where": [
+    "area"
+   ],
+   "settle": "hours",
+   "onbone": "unsure",
+   "step": "no",
+   "rest": "no",
+   "morning": "fine",
+   "short": "same",
+   "puffy": "no",
+   "age": "u45"
+  },
+  "age": "u45",
+  "truth": "kneejoint",
+  "from": "knee",
+  "hard": "hard",
+  "why": "Runner, 43: sounds like a sore kneecap, but step-down is fine; inner joint line is tender, full squat with twist hurts and there is a little fluid she had not noticed."
+ },
+ {
+  "id": "knee11",
+  "region": "knee",
+  "side": "left",
+  "zones": [
+   "knees"
+  ],
+  "feel": [
+   "Aches",
+   "Weak",
+   "Stiff"
+  ],
+  "pain": 6,
+  "a": {
+   "side": "left",
+   "feel": [
+    "aches",
+    "weak",
+    "stiff"
+   ],
+   "pain": 6,
+   "onset": "unsure",
+   "since": "long",
+   "worse": [
+    "stairs",
+    "squat",
+    "sit",
+    "jump",
+    "run",
+    "twist",
+    "straight"
+   ],
+   "where": [
+    "area",
+    "outer",
+    "below"
+   ],
+   "settle": "next",
+   "onbone": "bone",
+   "step": "no",
+   "rest": "some",
+   "morning": "short",
+   "puffy": "no",
+   "age": "older"
+  },
+  "age": "older",
+  "truth": "kneejoint",
+  "from": "knee",
+  "hard": "medium",
+  "why": "Man, 61, ticks every trigger: outer half of the joint is worn, knee drifts inwards, crunches and has lost some straightening; the outer band is not sore."
+ },
+ {
+  "id": "knee12r",
+  "region": "knee",
+  "side": "left",
+  "zones": [
+   "knees"
+  ],
+  "feel": [
+   "Aches",
+   "Stiff"
+  ],
+  "pain": 7,
+  "a": {
+   "side": "left",
+   "feel": [
+    "aches",
+    "stiff"
+   ],
+   "pain": 7,
+   "onset": "gradual",
+   "since": "long",
+   "worse": [
+    "stairs",
+    "straight"
+   ],
+   "where": [
+    "area"
+   ],
+   "settle": "next",
+   "onbone": "unsure",
+   "step": "unsure",
+   "rest": "most",
+   "morning": "short",
+   "short": "same",
+   "puffy": "no",
+   "age": "older"
+  },
+  "age": "older",
+  "truth": "hipjoint",
+  "from": "hip",
+  "hard": "hard",
+  "why": "Woman, 69: only the knee hurts and it was injected twice without help; the knee tests fine, turning the hip inwards is blocked and gives the knee pain, bad hip arthritis."
+ },
+ {
+  "id": "knee13r",
+  "region": "knee",
+  "side": "right",
+  "zones": [
+   "quad-vastus-medialis",
+   "quad-rectus-femoris"
+  ],
+  "feel": [
+   "Aches"
+  ],
+  "pain": 5,
+  "a": {
+   "side": "right",
+   "feel": [
+    "aches"
+   ],
+   "pain": 5,
+   "onset": "gradual",
+   "since": "long",
+   "worse": [
+    "none"
+   ],
+   "where": [
+    "area"
+   ],
+   "settle": "hours",
+   "onbone": "soft",
+   "step": "yes",
+   "rest": "some",
+   "morning": "short",
+   "puffy": "no",
+   "age": "mid"
+  },
+  "age": "mid",
+  "truth": "hipjoint",
+  "from": "hip",
+  "hard": "medium",
+  "why": "Man, 55: vague ache above the knee he cannot bring on by bending it, with a groin twinge when walking; stiff painful hip on testing, normal knee."
+ },
+ {
+  "id": "knee14o",
+  "region": "knee",
+  "side": "left",
+  "zones": [
+   "knees"
+  ],
+  "feel": [
+   "Sore spot or knot",
+   "Tight"
+  ],
+  "pain": 5,
+  "a": {
+   "side": "left",
+   "feel": [
+    "sore spot or knot",
+    "tight"
+   ],
+   "pain": 5,
+   "onset": "load",
+   "since": "new",
+   "worse": [
+    "squat",
+    "sit"
+   ],
+   "where": [
+    "area"
+   ],
+   "settle": "next",
+   "onbone": "soft",
+   "step": "no",
+   "rest": "some",
+   "morning": "fine",
+   "short": "less",
+   "puffy": "puffy",
+   "age": "u45"
+  },
+  "age": "u45",
+  "truth": "other",
+  "from": "knee",
+  "hard": "medium",
+  "why": "Floor layer, 42: soft egg-shaped swelling on top of the kneecap after a week of kneeling; the joint itself moves without pain, swollen bursa."
+ },
+ {
+  "id": "knee15o",
+  "region": "knee",
+  "side": "right",
+  "zones": [
+   "knees"
+  ],
+  "feel": [
+   "Weak",
+   "Sharp"
+  ],
+  "pain": 7,
+  "a": {
+   "side": "right",
+   "feel": [
+    "weak",
+    "sharp"
+   ],
+   "pain": 7,
+   "onset": "sudden",
+   "since": "new",
+   "worse": [
+    "twist",
+    "run",
+    "jump",
+    "straight"
+   ],
+   "where": [
+    "area"
+   ],
+   "settle": "next",
+   "onbone": "unsure",
+   "step": "no",
+   "rest": "some",
+   "morning": "short",
+   "short": "less",
+   "puffy": "puffy",
+   "age": "u45"
+  },
+  "age": "u45",
+  "truth": "other",
+  "from": "knee",
+  "hard": "medium",
+  "why": "Netball player, 26: landed, heard a pop and swelled within 2 hours, now gives way; shin slides forward on testing, torn front cruciate ligament."
+ },
+ {
+  "id": "shin01",
+  "region": "shin",
+  "side": "right",
+  "zones": [
+   "calves",
+   "ankles"
+  ],
+  "feel": [
+   "Stiff",
+   "Aches",
+   "Sore spot or knot"
+  ],
+  "pain": 5,
+  "a": {
+   "side": "right",
+   "feel": [
+    "stiff",
+    "aches",
+    "sore spot or knot"
+   ],
+   "pain": 5,
+   "onset": "load",
+   "since": "long",
+   "worse": [
+    "first",
+    "run"
+   ],
+   "where": [
+    "finger",
+    "heelback"
+   ],
+   "settle": "next",
+   "onbone": "soft",
+   "step": "no",
+   "rest": "no",
+   "morning": "short",
+   "short": "less",
+   "age": "mid"
+  },
+  "age": "mid",
+  "truth": "achilles",
+  "from": "shin",
+  "hard": "easy",
+  "why": "Runner, 47: tendon stiff on getting up since adding speed work; thickened sore lump a few centimetres above the heel, single-leg heel raises hurt."
+ },
+ {
+  "id": "shin02",
+  "region": "shin",
+  "side": "left",
+  "zones": [
+   "ankles",
+   "feet"
+  ],
+  "feel": [
+   "Aches",
+   "Stiff"
+  ],
+  "pain": 6,
+  "a": {
+   "side": "left",
+   "feel": [
+    "aches",
+    "stiff"
+   ],
+   "pain": 6,
+   "onset": "gradual",
+   "since": "long",
+   "worse": [
+    "first",
+    "stand",
+    "uneven"
+   ],
+   "where": [
+    "area"
+   ],
+   "settle": "next",
+   "onbone": "bone",
+   "step": "no",
+   "rest": "some",
+   "morning": "short",
+   "short": "unsure",
+   "age": "older"
+  },
+  "age": "older",
+  "truth": "achilles",
+  "from": "shin",
+  "hard": "medium",
+  "why": "Woman, 62, does not run: sore where the tendon joins the heel bone, shoe backs rub it; tender at the back of the heel, not under it, heel raise off a step hurts."
+ },
+ {
+  "id": "shin03",
+  "region": "shin",
+  "side": "both",
+  "zones": [
+   "tibialis"
+  ],
+  "feel": [
+   "Aches",
+   "Sore spot or knot"
+  ],
+  "pain": 5,
+  "a": {
+   "side": "both",
+   "feel": [
+    "aches",
+    "sore spot or knot"
+   ],
+   "pain": 5,
+   "onset": "load",
+   "since": "weeks",
+   "worse": [
+    "run",
+    "jump"
+   ],
+   "where": [
+    "area",
+    "shin"
+   ],
+   "settle": "hours",
+   "onbone": "bone",
+   "step": "no",
+   "rest": "no",
+   "morning": "fine",
+   "short": "same",
+   "age": "u45"
+  },
+  "age": "u45",
+  "truth": "shinbone",
+  "from": "shin",
+  "hard": "easy",
+  "why": "Army recruit, 20: both inner shins sore since week 3 of training; tender along a hand's width of the inner bone edge, no single sharp point."
+ },
+ {
+  "id": "shin04",
+  "region": "shin",
+  "side": "left",
+  "zones": [
+   "tibialis",
+   "calves"
+  ],
+  "feel": [
+   "Tight",
+   "Aches",
+   "Sharp"
+  ],
+  "pain": 5,
+  "a": {
+   "side": "left",
+   "feel": [
+    "tight",
+    "aches",
+    "sharp"
+   ],
+   "pain": 5,
+   "onset": "gradual",
+   "since": "long",
+   "worse": [
+    "run",
+    "stand",
+    "uneven"
+   ],
+   "where": [
+    "area"
+   ],
+   "onbone": "soft",
+   "step": "no",
+   "rest": "some",
+   "morning": "short",
+   "short": "less",
+   "age": "u45"
+  },
+  "age": "u45",
+  "truth": "shinbone",
+  "from": "shin",
+  "hard": "medium",
+  "why": "Dance teacher, 31: calls it a tight calf; the calf is strong and painless, the sore strip runs along the lower inner edge of the shin bone and hopping brings it on."
+ },
+ {
+  "id": "shin05",
+  "region": "shin",
+  "side": "right",
+  "zones": [
+   "feet"
+  ],
+  "feel": [
+   "Sharp",
+   "Aches"
+  ],
+  "pain": 7,
+  "a": {
+   "side": "right",
+   "feel": [
+    "sharp",
+    "aches"
+   ],
+   "pain": 7,
+   "onset": "gradual",
+   "since": "long",
+   "worse": [
+    "first",
+    "stand"
+   ],
+   "where": [
+    "finger",
+    "sole"
+   ],
+   "settle": "hours",
+   "onbone": "bone",
+   "step": "no",
+   "rest": "no",
+   "morning": "short",
+   "short": "less",
+   "age": "mid"
+  },
+  "age": "mid",
+  "truth": "heel",
+  "from": "shin",
+  "hard": "easy",
+  "why": "Shop worker, 52: stabbing under the heel with the first steps, eases, then builds by closing time; tender at the inner front of the heel pad."
+ },
+ {
+  "id": "shin06",
+  "region": "shin",
+  "side": "left",
+  "zones": [
+   "feet"
+  ],
+  "feel": [
+   "Aches",
+   "Stiff"
+  ],
+  "pain": 5,
+  "a": {
+   "side": "left",
+   "feel": [
+    "aches",
+    "stiff"
+   ],
+   "pain": 5,
+   "onset": "load",
+   "since": "weeks",
+   "worse": [
+    "first",
+    "run",
+    "jump"
+   ],
+   "where": [
+    "sole",
+    "heelback"
+   ],
+   "settle": "next",
+   "onbone": "soft",
+   "step": "no",
+   "rest": "no",
+   "morning": "fine",
+   "short": "less",
+   "age": "u45"
+  },
+  "age": "u45",
+  "truth": "heel",
+  "from": "shin",
+  "hard": "medium",
+  "why": "Runner, 37, new thin shoes: ticks both under and behind the heel; the tendon is fine to press and heel raises are painless, pulling the big toe up hurts under the heel."
+ },
+ {
+  "id": "shin07",
+  "region": "shin",
+  "side": "both",
+  "zones": [
+   "feet",
+   "ankles"
+  ],
+  "feel": [
+   "Aches",
+   "Tingling or numb"
+  ],
+  "pain": 6,
+  "a": {
+   "side": "both",
+   "feel": [
+    "aches",
+    "tingling or numb"
+   ],
+   "pain": 6,
+   "onset": "unsure",
+   "since": "long",
+   "worse": [
+    "stand",
+    "uneven"
+   ],
+   "where": [
+    "area",
+    "tingle"
+   ],
+   "settle": "next",
+   "onbone": "unsure",
+   "step": "no",
+   "rest": "some",
+   "short": "unsure",
+   "age": "older"
+  },
+  "age": "older",
+  "truth": "heel",
+  "from": "shin",
+  "hard": "hard",
+  "why": "Cleaner, 64: says both feet burn and ache by evening and does not mention mornings until asked; feeling and nerve tests normal, both heels tender where the band attaches."
+ },
+ {
+  "id": "shin08",
+  "region": "shin",
+  "side": "right",
+  "zones": [
+   "ankles"
+  ],
+  "feel": [
+   "Weak",
+   "Clicks or catches"
+  ],
+  "pain": 4,
+  "a": {
+   "side": "right",
+   "feel": [
+    "weak",
+    "clicks or catches"
+   ],
+   "pain": 4,
+   "onset": "sudden",
+   "since": "long",
+   "worse": [
+    "uneven",
+    "run",
+    "jump"
+   ],
+   "where": [
+    "area"
+   ],
+   "onbone": "unsure",
+   "step": "no",
+   "rest": "no",
+   "morning": "fine",
+   "short": "less",
+   "age": "u45"
+  },
+  "age": "u45",
+  "truth": "ankle",
+  "from": "shin",
+  "hard": "easy",
+  "why": "Basketball player, 25: bad roll 8 months ago and three since; wobbly one-leg balance and weak outward push, ligaments hold on testing."
+ },
+ {
+  "id": "shin09",
+  "region": "shin",
+  "side": "left",
+  "zones": [
+   "ankles"
+  ],
+  "feel": [
+   "Aches",
+   "Stiff"
+  ],
+  "pain": 4,
+  "a": {
+   "side": "left",
+   "feel": [
+    "aches",
+    "stiff"
+   ],
+   "pain": 4,
+   "onset": "gradual",
+   "since": "long",
+   "worse": [
+    "stand",
+    "first"
+   ],
+   "where": [
+    "finger"
+   ],
+   "settle": "next",
+   "onbone": "bone",
+   "step": "no",
+   "rest": "no",
+   "morning": "short",
+   "age": "mid"
+  },
+  "age": "mid",
+  "truth": "ankle",
+  "from": "shin",
+  "hard": "hard",
+  "why": "Woman, 50: blames standing at work; only when asked recalls rolling it last year and again on kerbs. Sore at the outer front of the ankle, poor balance, stiff bend, tendon and heel clear."
+ },
+ {
+  "id": "shin10r",
+  "region": "shin",
+  "side": "both",
+  "zones": [
+   "calves"
+  ],
+  "feel": [
+   "Aches",
+   "Tired",
+   "Tight"
+  ],
+  "pain": 6,
+  "a": {
+   "side": "both",
+   "feel": [
+    "aches",
+    "tired",
+    "tight"
+   ],
+   "pain": 6,
+   "onset": "gradual",
+   "since": "long",
+   "worse": [
+    "stand"
+   ],
+   "where": [
+    "area"
+   ],
+   "settle": "fast",
+   "onbone": "soft",
+   "step": "no",
+   "rest": "no",
+   "morning": "fine",
+   "short": "same",
+   "age": "older"
+  },
+  "age": "older",
+  "truth": "canal",
+  "from": "back",
+  "hard": "medium",
+  "why": "Man, 74: calves ache and go heavy after standing or a short walk, gone within minutes of sitting, cycling is fine; good foot pulses, narrowed low-back canal."
+ },
+ {
+  "id": "shin11r",
+  "region": "shin",
+  "side": "left",
+  "zones": [
+   "calves",
+   "feet"
+  ],
+  "feel": [
+   "Tight",
+   "Tingling or numb"
+  ],
+  "pain": 6,
+  "a": {
+   "side": "left",
+   "feel": [
+    "tight",
+    "tingling or numb"
+   ],
+   "pain": 6,
+   "onset": "unsure",
+   "since": "weeks",
+   "worse": [
+    "run"
+   ],
+   "where": [
+    "area",
+    "tingle"
+   ],
+   "settle": "next",
+   "onbone": "soft",
+   "step": "no",
+   "rest": "some",
+   "morning": "short",
+   "short": "less",
+   "age": "u45"
+  },
+  "age": "u45",
+  "truth": "sciatica",
+  "from": "back",
+  "hard": "hard",
+  "why": "Woman, 39: thinks she pulled her calf; the calf is not tender, the outer foot is numb, ankle reflex is reduced and straight-leg raise brings it on, nerve from the low back."
+ },
+ {
+  "id": "shin12o",
+  "region": "shin",
+  "side": "right",
+  "zones": [
+   "feet"
+  ],
+  "feel": [
+   "Sharp"
+  ],
+  "pain": 9,
+  "a": {
+   "side": "right",
+   "feel": [
+    "sharp"
+   ],
+   "pain": 9,
+   "onset": "sudden",
+   "since": "new",
+   "worse": [
+    "first",
+    "stand",
+    "uneven"
+   ],
+   "where": [
+    "finger"
+   ],
+   "settle": "next",
+   "onbone": "bone",
+   "step": "no",
+   "rest": "most",
+   "age": "mid"
+  },
+  "age": "mid",
+  "truth": "other",
+  "from": "shin",
+  "hard": "medium",
+  "why": "Man, 57: woke at 3am with a red, hot, swollen big-toe joint that cannot bear the bed sheet; gout."
+ },
+ {
+  "id": "shin13o",
+  "region": "shin",
+  "side": "left",
+  "zones": [
+   "tibialis"
+  ],
+  "feel": [
+   "Sharp",
+   "Aches"
+  ],
+  "pain": 7,
+  "a": {
+   "side": "left",
+   "feel": [
+    "sharp",
+    "aches"
+   ],
+   "pain": 7,
+   "onset": "load",
+   "since": "weeks",
+   "worse": [
+    "run",
+    "jump"
+   ],
+   "where": [
+    "finger",
+    "shin"
+   ],
+   "settle": "next",
+   "onbone": "bone",
+   "step": "no",
+   "rest": "some",
+   "morning": "fine",
+   "short": "same",
+   "age": "u45"
+  },
+  "age": "u45",
+  "truth": "other",
+  "from": "shin",
+  "hard": "hard",
+  "why": "Distance runner, 23, missed periods: pain now starts with the first stride and aches at night; one coin-sized very sore point on the bone, scan shows a stress fracture, not ordinary shin soreness."
+ },
+ {
+  "id": "shin14o",
+  "region": "shin",
+  "side": "right",
+  "zones": [
+   "calves"
+  ],
+  "feel": [
+   "Tight",
+   "Aches"
+  ],
+  "pain": 5,
+  "a": {
+   "side": "right",
+   "feel": [
+    "tight",
+    "aches"
+   ],
+   "pain": 5,
+   "onset": "unsure",
+   "since": "new",
+   "worse": [
+    "stand"
+   ],
+   "where": [
+    "area"
+   ],
+   "settle": "next",
+   "onbone": "soft",
+   "step": "no",
+   "rest": "some",
+   "morning": "fine",
+   "age": "mid"
+  },
+  "age": "mid",
+  "truth": "other",
+  "from": "shin",
+  "hard": "hard",
+  "why": "Woman, 59, two weeks after knee surgery: calf feels cramped, is 3 cm bigger, warm and swells above the sock; blood clot confirmed on ultrasound."
+ }
+]

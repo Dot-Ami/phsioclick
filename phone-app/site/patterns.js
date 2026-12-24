@@ -1,0 +1,111 @@
+// Dot Body: the pattern finder.
+// Two very different things live here, and the app never mixes them up:
+//  A. What is true for many people (LINKS): from published studies. It can earn a question or a word of advice.
+//  B. What is true for this person (own): worked out from their own check-ins, with a check against luck.
+// With a dozen habits and a few sore spots, something always looks linked. So a link has to pass a luck test over the whole
+// family of links at once, at fixed moments only, and then hold up again in new days before the app says it is so.
+{
+const M = () => window.MEM, K = () => window.KNOW;
+const mean = a => a.reduce((x, y) => x + y, 0) / a.length;
+const median = a => { const s = [...a].sort((x, y) => x - y), n = s.length; return n % 2 ? s[(n - 1) / 2] : (s[n / 2 - 1] + s[n / 2]) / 2; };
+const r1 = n => Math.round(n * 10) / 10;
+
+// Each check-in holds pain today, last night's sleep, and what yesterday was like. So every habit comes before the pain it is compared with.
+const HABITS = {
+  sleep: { n: 'a bad night', no: 'other nights', hit: v => v.sl == null ? null : v.sl === 1, lever: 'Sleep has a whole set of fixes that work, so it is worth trying.' },
+  stress: { n: 'a very stressful day', no: 'other days', hit: v => v.st == null ? null : v.st === 3 },
+  hard: { n: 'a hard day of exercise', no: 'other days', hit: v => v.ld == null ? null : v.ld === 3, lever: 'That is about how much at once, not about whether you may do it.' },
+  rest: { n: 'a rest day', no: 'other days', hit: v => v.ld == null ? null : v.ld === 0 },
+  ...Object.fromEntries([['sit', 'sitting most of the day'], ['stand', 'standing most of the day'], ['lifted', 'lifting or carrying a lot'], ['travel', 'a long trip or drive'], ['drink', 'drinking alcohol'], ['newmove', 'doing something new'], ['ill', 'feeling ill']].map(([k, n]) => [k, { n, no: 'other days', hit: v => v.tg ? v.tg.includes(k) : null }])),
+};
+const LOOKS = [21, 28, 42, 60, 90, 120, 180, 270, 365], MINEACH = 4, GAP = 1, ALPHA = .02;
+// The more often it looks, and the more sore spots there are, the more often luck wins. So early looks and extra problems both make the bar higher.
+const bar = (at, spots) => ALPHA * (at < 28 ? .5 : at < 60 ? .75 : 1) / Math.sqrt(Math.max(1, spots));
+
+function series(rec, cid) { return Object.entries(rec.days || {}).filter(([, v]) => v.p?.[cid] != null).sort((a, b) => a[0] < b[0] ? -1 : 1).map(([d, v]) => ({ d, y: v.p[cid], v })); }
+// How far each day sits from the days around it, so a slow recovery is not mistaken for the work of a habit.
+function level(s) { return s.map((x, i) => { const near = s.filter((_, j) => j !== i && Math.abs(i - j) <= 5).map(z => z.y); return x.y - (near.length ? mean(near) : x.y); }); }
+function gap(y, x) { const a = [], b = []; for (let i = 0; i < y.length; i++) if (x[i] === true) a.push(y[i]); else if (x[i] === false) b.push(y[i]); if (a.length < MINEACH || b.length < MINEACH) return null; const ma = mean(a), mb = mean(b), sp = Math.sqrt((a.reduce((t, v) => t + (v - ma) ** 2, 0) + b.reduce((t, v) => t + (v - mb) ** 2, 0)) / (a.length + b.length - 2)) || .3; return { d: ma - mb, t: (ma - mb) / (Math.max(sp, .5) * Math.sqrt(1 / a.length + 1 / b.length)), na: a.length, nb: b.length }; }
+const shift = (x, k, back) => { const n = x.length, z = back ? [...x].reverse() : x; return z.map((_, i) => z[(i + k) % n]); };
+// The luck test. Slides all habits along the calendar together and looks how strong the strongest link gets by accident. No random numbers, so the same record always gives the same answer.
+function family(s, keys) {
+  const y = level(s), X = Object.fromEntries(keys.map(k => [k, s.map(z => HABITS[k].hit(z.v))])), real = {}; for (const k of keys) { const g = gap(y, X[k]); if (g) real[k] = g; } const ks = Object.keys(real); if (!ks.length) return {};
+  const top = []; for (const back of [false, true]) for (let j = back ? 0 : 1; j < y.length; j++) top.push(Math.max(...ks.map(k => { const g = gap(y, shift(X[k], j, back)); return g ? Math.abs(g.t) : 0; })));
+  for (const k of ks) { const g = real[k]; g.p = (1 + top.filter(t => t >= Math.abs(g.t) - 1e-9).length) / (1 + top.length); const hit = s.filter((_, i) => X[k][i] === true).map(z => z.y), not = s.filter((_, i) => X[k][i] === false).map(z => z.y); g.on = r1(mean(hit)); g.off = r1(mean(not)); }
+  return real;
+}
+// Does a link found earlier hold up in the days after it was found? One link, new days only.
+function again(s, k) { const y = level(s), x = s.map(z => HABITS[k].hit(z.v)), g = gap(y, x); if (!g) return null; let n = 0, m = 0; for (const back of [false, true]) for (let j = back ? 0 : 1; j < y.length; j++) { const q = gap(y, shift(x, j, back)); m++; if (q && q.t >= g.t) n++; } g.p = (1 + n) / (1 + m); return g; }
+
+// Looks at the check-ins and keeps the state of each link in rec.links. Safe to call any time: it only decides at the fixed moments.
+function look(rec) {
+  const L = rec.links ||= {}, news = [];
+  for (const c of (rec.complaints || [])) {
+    const s = series(rec, c.id), spots = (rec.complaints || []).filter(x => series(rec, x.id).length >= 21).length, at = LOOKS.filter(n => n <= s.length).at(-1); if (!at) continue; const seen = L['look:' + c.id] || 0;
+    if (at > seen) { const part = s.slice(0, at).slice(-90), f = family(part, Object.keys(HABITS)); L['look:' + c.id] = at;
+      for (const [k, g] of Object.entries(f)) { const id = `${k}>${c.id}`; if (!L[id] && g.p <= bar(at, spots) && Math.abs(g.d) >= GAP) { L[id] = { st: 'clue', at: part.at(-1).d, d: r1(g.d), on: g.on, off: g.off, na: g.na, nb: g.nb }; news.push(id); } } }
+    for (const [id, x] of Object.entries(L)) { if (x.st !== 'clue' || !id.endsWith('>' + c.id)) continue; const k = id.split('>')[0], later = s.filter(z => z.d > x.at); if (later.length < 21 || (x.tried || 0) >= Math.floor(later.length / 14)) continue; x.tried = Math.floor(later.length / 14); const g = again(later.slice(-60), k); if (!g) continue;
+      const ok = Math.sign(g.d) === Math.sign(x.d) && Math.abs(g.d) >= .7 && (x.d > 0 ? g.p <= .1 : again(later.slice(-60).map(z => ({ ...z, y: 10 - z.y })), k)?.p <= .1); if (ok) { Object.assign(x, { st: 'holds', d2: r1(g.d), n2: later.length }); news.push(id); } else if (later.length >= 45) { x.st = 'gone'; news.push(id); } }
+  }
+  return news;
+}
+
+// Things that rise and fall together.
+function pairs(rec) {
+  const out = [], l = (rec.complaints || []).filter(c => c.status !== 'gone'); for (let i = 0; i < l.length; i++) for (let j = i + 1; j < l.length; j++) {
+    const a = series(rec, l[i].id), B = new Map(series(rec, l[j].id).map(x => [x.d, x])), s = a.filter(x => B.has(x.d)); if (s.length < 21) continue; const y = level(s), z = level(s.map(x => B.get(x.d))), cor = (p, q) => { const mp = mean(p), mq = mean(q), sp = Math.sqrt(mean(p.map(v => (v - mp) ** 2))), sq = Math.sqrt(mean(q.map(v => (v - mq) ** 2))); return sp && sq ? mean(p.map((v, n) => (v - mp) * (q[n] - mq))) / (sp * sq) : 0; }, r = cor(y, z); let n = 0, m = 0; for (const back of [false, true]) for (let k = back ? 0 : 1; k < y.length; k++) { m++; if (cor(y, shift(z, k, back)) >= r) n++; } if (r >= .45 && (1 + n) / (1 + m) <= ALPHA) out.push({ a: l[i], b: l[j], r: r1(r), n: s.length });
+  } return out;
+}
+
+// Is it really changing, or only wobbling? Compares the last five check-ins with the five before the last two weeks, against this person's own daily wobble.
+function trend(rec, c) {
+  const s = series(rec, c.id), sc = (c.scores || []).map(x => ({ d: x.at, y: x.pain })), all = s.length >= 5 ? s : [...new Map([...sc, ...s].map(x => [x.d, x])).values()].sort((a, b) => a.d < b.d ? -1 : 1), wob = s.length >= 8 ? Math.max(.7, 1.48 * median(s.slice(1).map((x, i) => Math.abs(x.y - s[i].y)))) : null;
+  if (all.length < 2) return { k: 'none', say: 'One number so far. I need a few more before I can see a direction.' };
+  if (s.length < 10) { const d = all.at(-1).y - all[0].y; return { k: 'early', d, say: `From ${all[0].y} to ${all.at(-1).y}. ${s.length < 5 ? 'Five check-ins would tell me how much it normally wobbles.' : `${10 - s.length} more check-ins and I can tell a real change from a wobble.`}` }; }
+  const now = median(s.slice(-5).map(x => x.y)), was = median(s.slice(0, Math.min(7, s.length - 5)).map(x => x.y)), d = r1(now - was), need = Math.max(1.5, wob * 1.2);
+  if (Math.abs(d) >= need) return { k: d < 0 ? 'down' : 'up', d, wob: r1(wob), now, was, say: `It was around ${was}, now around ${now}. That is more than your normal ups and downs (about ${r1(wob)} from day to day), so it is a real ${d < 0 ? 'drop' : 'rise'}.` };
+  return { k: 'flat', d, wob: r1(wob), now, was, say: `It moves about ${r1(wob)} from day to day. Around ${was} before, around ${now} now, so no real change yet.` };
+}
+function flares(rec, c) { const s = series(rec, c.id); if (s.length < 10) return []; const m = median(s.map(x => x.y)), w = 1.48 * median(s.slice(1).map((x, i) => Math.abs(x.y - s[i].y))) || 1; return s.filter(x => x.y >= m + Math.max(2, w * 1.5)); }
+
+// What the person sees about their own links.
+function own(rec) {
+  const L = rec.links || {}, name = id => (rec.complaints || []).find(c => c.id === id), out = [];
+  for (const [id, x] of Object.entries(L)) { const [k, cid] = id.split('>'), c = name(cid), H = HABITS[k]; if (!cid || !c || !H || x.st === 'gone' || x.hide && M().ago(x.hide) < 30) continue; const up = x.d > 0;
+    out.push({ id, st: x.st, cid, title: `${M().norm(c.title).length ? c.title : 'It'} and ${H.n}`, say: `After ${H.n}, ${c.title} averaged ${x.on} out of 10. On ${H.no}, ${x.off}.`, sub: x.st === 'holds' ? `It showed up in ${x.na + x.nb} days, and again in the ${x.n2} days after that. So I count this as true for you.` : `Seen over ${x.na + x.nb} days (${x.na} with, ${x.nb} without). It passed my check against luck once. I wait to see it again in new days before I call it true for you.`, why: up ? H.lever || '' : '', up }); }
+  for (const p of pairs(rec)) out.push({ id: `pair:${p.a.id}:${p.b.id}`, st: 'clue', cid: p.a.id, title: `${p.a.title} and ${p.b.title}`, say: 'These two rise and fall together.', sub: `Seen over ${p.n} days with both. Something shared may feed both, such as load or sleep, or one may be felt in the place of the other.` });
+  return out;
+}
+// How far along each problem is towards an answer about its habits.
+function waiting(rec) { return (rec.complaints || []).filter(c => c.status !== 'gone').map(c => { const n = series(rec, c.id).length; return { c, n, need: LOOKS.find(x => x > n) }; }); }
+
+// ---------- A. what is true for many people ----------
+// earn: ask = it may only lead to a question or a check. tell = it may be said, with "may". doctor = for a doctor, never a cause the app names.
+const PM = n => 'https://pubmed.ncbi.nlm.nih.gov/' + n + '/';
+const live = rec => (rec.complaints || []).filter(c => c.status !== 'gone'), at = (rec, ...r) => live(rec).filter(c => r.includes(c.region));
+const fact = (rec, re, kinds = ['injury', 'condition', 'medicine', 'history', 'other', 'training', 'work']) => M().facts(rec).find(n => kinds.includes(n.kind) && re.test(M().norm(n.text)) && !/\b(no|not|never|dont|don't|without)\b.{0,12}$/.test(M().norm(n.text).split(re)[0] || '')) || null;
+const best = (c, rec) => { try { return K().judge(c, rec)[0]?.p.id || ''; } catch { return ''; } };
+const sameSide = (a, b) => !a.side || !b.side || a.side === 'both' || b.side === 'both' || a.side === b.side;
+const LINKS = [
+  { id: 'neck-arm', earn: 'ask', job: 'felt elsewhere', f: r => { const a = at(r, 'neck')[0], b = at(r, 'shoulder', 'arm')[0]; return a && b && [a, b]; }, say: 'Neck trouble can be felt in the shoulder and arm. So one problem may be showing up in two places.', next: 'near', src: [['Radiating neck pain patterns, 2018', PM(30121324)]] },
+  { id: 'back-leg', earn: 'ask', job: 'felt elsewhere', f: r => { const a = at(r, 'back')[0], b = at(r, 'hip', 'thigh', 'shin')[0]; return a && b && [a, b]; }, say: 'Low back trouble can be felt in the buttock and down the leg. So one problem may be showing up in two places.', next: 'near', src: [['Limb pain that came from the spine, 2019', PM(31476129)]] },
+  { id: 'hip-knee', earn: 'ask', job: 'felt elsewhere', f: r => { const a = at(r, 'hip')[0], b = at(r, 'knee')[0]; return a && b && sameSide(a, b) && [a, b]; }, say: 'A sore hip joint can be felt in the thigh and even the knee, on the same side.', next: 'near', src: [['Where hip joint pain is felt, 2008', PM(18254763)]] },
+  { id: 'acl-ham', earn: 'tell', job: 'goes with', f: r => { const n = fact(r, /\b(acl|cruciate)\b/), c = at(r, 'thigh')[0]; return n && c && [n, c]; }, say: 'People who tore a cruciate ligament get about twice as many hamstring injuries later. That makes hamstring strength worth keeping up. It does not prove the old injury caused this.', src: [['Hamstring injury risk factors, 2020', PM(32299793)]] },
+  { id: 'ham-again', earn: 'tell', job: 'goes with', f: r => { const n = fact(r, /\b(hamstring)\b.*\b(tear|tore|strain\w*|pull\w*)\b|\b(tore|strained|pulled)\b.*\bhamstring\b/, ['injury', 'history']), c = at(r, 'thigh')[0]; return n && c && [n, c]; }, say: 'A recent hamstring strain is the strongest known warning for another one, close to five times the usual risk. So this one gets built up slowly, with sprinting last.', src: [['Hamstring injury risk factors, 2020', PM(32299793)]] },
+  { id: 'dia-shoulder', earn: 'doctor', job: 'same root', f: r => { const n = fact(r, /\bdiabet\w*/), c = at(r, 'shoulder')[0]; return n && c && [n, c]; }, say: 'Stiffening shoulders are more than three times as common in people with diabetes. Mention both together to your doctor.', src: [['Diabetes and frozen shoulder, 2026', PM(41896299)]] },
+  { id: 'dia-tendon', earn: 'doctor', job: 'same root', f: r => { const n = fact(r, /\bdiabet\w*/), c = live(r).find(c => ['achilles', 'kneetendon', 'cuff', 'glutetendon', 'elbow'].includes(best(c, r))); return n && c && [n, c]; }, say: 'Tendon trouble is more than three times as common in people with diabetes, and it can be slower to settle. Mention both together to your doctor.', src: [['Diabetes and tendon trouble, 2016', PM(26598716)]] },
+  { id: 'thy-shoulder', earn: 'doctor', job: 'same root', f: r => { const n = fact(r, /\b(hypothyroid\w*|underactive thyroid|thyroid)\b/), c = live(r).find(c => best(c, r) === 'frozen'); return n && c && [n, c]; }, say: 'Stiffening shoulders are about twice as common with an underactive thyroid. Mention both together to your doctor.', src: [['Thyroid and frozen shoulder, 2023', PM(36871608)]] },
+  { id: 'quin-tendon', earn: 'doctor', job: 'warns', f: r => { const n = fact(r, /\b(\w*floxacin|cipro|levaquin|avelox)\b/, ['medicine', 'history', 'other', 'condition']), c = live(r).find(c => ['shin', 'knee', 'shoulder', 'arm', 'hip'].includes(c.region)); return n && c && [n, c]; }, say: 'This kind of antibiotic can, rarely, hurt tendons, the Achilles most of all. Call the doctor or pharmacist about the new pain before you load it. Do not stop a medicine on your own.', src: [['Antibiotics and Achilles tendons, 2024', PM(38949172)]] },
+  { id: 'psor-joint', earn: 'doctor', job: 'same root', f: r => { const n = fact(r, /\bpsoria\w*/), c = live(r).find(c => c.a?.morning === 'longam' || ['heel', 'achilles', 'hipjoint', 'kneejoint', 'handnerve'].includes(best(c, r)) || c.region === 'back'); return n && c && [n, c]; }, say: 'Psoriasis can come with a joint disease, and 1 in 10 or more people with psoriasis have it without knowing. Tell a doctor about both together.', src: [['Undiagnosed joint disease in psoriasis, 2015', PM(26054432)]] },
+  { id: 'both-knees', earn: 'tell', job: 'goes with', f: r => { const l = at(r, 'knee'); return (l.find(c => c.side === 'both') && [l.find(c => c.side === 'both')]) || new Set(l.map(c => c.side)).size > 1 && l.slice(0, 2); }, say: 'Pain in both knees is worth getting on top of early. People who have it often are about twice as likely to end up with pain in more places.', src: [['Knee pain and widespread pain, 2017', PM(27636245)]] },
+  { id: 'three', earn: 'tell', job: 'whole person', f: r => { const l = live(r); return new Set(l.map(c => c.region)).size >= 3 && l.slice(0, 4); }, say: 'With three or more sore areas, looking at each joint on its own often misses the point. Sleep, stress, how much you do in a week and your general health usually matter more. If this came on without a reason, or you feel unwell or stiff for an hour each morning, see a doctor.', src: [['How pain spreads in 493,211 people, 2023', PM(37414898)]] },
+  { id: 'smoke-back', earn: 'tell', job: 'goes with', f: r => { const n = fact(r, /\bsmok(e|es|er|ing)\b/), c = at(r, 'back')[0]; return n && !/\b(quit|stopped|ex|used to|non)\b/.test(M().norm(n.text)) && c && [n, c]; }, say: 'Back pain is a bit more common in people who smoke, about 1.3 times. A small link, and one of many reasons to stop.', src: [['Smoking and back pain, 2010', PM(20102998)]] },
+  { id: 'press-shoulder', earn: 'tell', job: 'same budget', f: r => { const n = fact(r, /\b(bench\w*|dips?|push ?ups?|press\w*|overhead)\b/, ['training']), c = at(r, 'shoulder')[0]; return n && c && [n, c]; }, say: 'Your pressing work and your shoulder routine draw on the same tendons. Count the hard sets of both together for the week, and if the shoulder complains, trim the pressing first.', src: [] },
+  { id: 'run-load', earn: 'tell', job: 'warns', f: r => { const n = fact(r, /\b(run|runs|running|runner|jog\w*|marathon|10k|5k)\b/, ['training', 'goal']), c = at(r, 'knee', 'shin', 'hip', 'thigh')[0]; return n && c && [n, c]; }, say: 'In 5,205 runners, the thing to watch was one run much longer than any in the past 30 days. More than a tenth longer went with about 1.6 times the injuries. Weekly totals mattered less.', src: [['One long run and injury, 2025', PM(40623829)]] },
+];
+const links = rec => LINKS.map(l => { let f = null; try { f = l.f(rec); } catch { f = null; } return f ? { ...l, facts: f.filter(Boolean) } : null; }).filter(Boolean).filter(l => !(rec.links?.['lib:' + l.id]?.hide && M().ago(rec.links['lib:' + l.id].hide) < 30));
+// Popular claims the app and the AI must not make: studies do not back them.
+const BLOCKED = ['slouching or posture causes back or neck pain', 'a forward head or "text neck" causes neck pain', 'rounded shoulders or a shoulder blade that moves wrong causes shoulder pain', 'weak or "switched off" glutes caused the knee or back pain', 'the pelvis is tilted, twisted or out of place', 'a slightly shorter leg or flat feet causes this', 'tight hamstrings cause back pain', 'one side being stronger means you will get hurt', 'fascia lines carry a problem from one body part to another', 'the weather is making joints ache', 'stored emotion or an organ tightens a muscle', 'an old ankle sprain caused this', 'it is all stress'];
+
+window.PAT = { HABITS, LOOKS, series, look, own, pairs, trend, flares, waiting, links, LINKS, BLOCKED, family, again, level, median };
+}

@@ -1,0 +1,3 @@
+That's a worry many people have after seeing a parent go through surgery, and it's sensible to keep an eye on things. Your dad's hip doesn't tell us what is going on in yours. I've noted what you said about him. Is there anything your own hip is doing right now, or is it mostly the worry?
+@@@
+{"notes": [{"kind": "history", "text": "Dad had a hip replacement last year", "quote": "My dad had a hip replacement last year", "who": "other", "when": "past", "sure": "said", "area": "hip", "side": ""}], "quick": ["My hip feels fine, I'm just worried", "My hip aches sometimes"]}

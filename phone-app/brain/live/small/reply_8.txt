@@ -1,0 +1,3 @@
+Thanks, I've noted your right calf tear from 2019 as past, and a new ache higher up, behind the knee. I can't tell yet what this is or whether it is the same area. If the calf swells, turns red or hot, or a cramp will not go, get seen today. The next questions will help sort it out.
+@@@
+{"problem": {"new": true, "region": "shin", "side": "", "title": "higher up, behind the knee", "quote": "This time it's higher up, behind the knee.", "who": "me"}, "notes": [{"kind": "injury", "text": "tore right calf in 2019, fine now", "quote": "I tore my right calf in 2019, it's fine now.", "who": "me", "when": "past", "sure": "said", "area": "shin", "side": "right"}], "quick": ["It's my right leg", "It's my left leg", "No swelling or redness"]}

@@ -1,0 +1,610 @@
+[
+ {
+  "check": "move_partner_turnout",
+  "cause": "cuff",
+  "p": {
+   "stuck": 0.27,
+   "further": 0.18,
+   "same": 0.4,
+   "unsure": 0.15
+  },
+  "basis": "study",
+  "note": "Bradley 2021: turn-out 10+ deg short in 38% (clinic) and 51% (telehealth) of full tears, no better than chance. Going further with help is rare: lag sign 3 to 8% even in tears. Ueda 2015: half of mildly stiff shoulders had a full tear."
+ },
+ {
+  "check": "move_partner_turnout",
+  "cause": "frozen",
+  "p": {
+   "stuck": 0.56,
+   "further": 0.15,
+   "same": 0.13,
+   "unsure": 0.16
+  },
+  "basis": "study",
+  "note": "Jungwirth-Weinberger 2018: median 20 deg vs 70 deg on the good side, but severe cases at a shoulder clinic. Coached patients on video caught only 67% of movement limits found in person (Wang 2022). Early-stage signs failed validation (Walmsley 2014)."
+ },
+ {
+  "check": "move_partner_turnout",
+  "cause": "neckarm",
+  "p": {
+   "stuck": 0.15,
+   "further": 0.14,
+   "same": 0.55,
+   "unsure": 0.16
+  },
+  "basis": "guess",
+  "note": "No figures found. The joint should move freely, but coached patients on video over-reported limits in about 19% (Wang 2022), and pain makes people guard."
+ },
+ {
+  "check": "move_partner_turnout",
+  "cause": "other",
+  "p": {
+   "stuck": 0.26,
+   "further": 0.16,
+   "same": 0.43,
+   "unsure": 0.15
+  },
+  "basis": "guess",
+  "note": "Mixture. Turn-out was short in 38 to 54% without a full tear (Bradley 2021, 13 people); joint wear limits it, calcium deposits do not (Jungwirth-Weinberger 2018)."
+ },
+ {
+  "check": "look_shrug_lift",
+  "cause": "cuff",
+  "p": {
+   "climbs": 0.35,
+   "even": 0.45,
+   "unsure": 0.2
+  },
+  "basis": "study",
+  "note": "Bradley 2021: 35% clinic, 38% telehealth, in full tears. Jia 2008: not sensitive for tendon trouble or tears, so no higher than that here."
+ },
+ {
+  "check": "look_shrug_lift",
+  "cause": "frozen",
+  "p": {
+   "climbs": 0.62,
+   "even": 0.2,
+   "unsure": 0.18
+  },
+  "basis": "study",
+  "note": "Jia 2008: 94.7% in frozen shoulder, but patients about to have surgery and expert eyes. Lowered for milder cases and lay eyes (clinic vs telehealth agreement 0.59; video catches 67% of movement limits, Wang 2022)."
+ },
+ {
+  "check": "look_shrug_lift",
+  "cause": "neckarm",
+  "p": {
+   "climbs": 0.25,
+   "even": 0.55,
+   "unsure": 0.2
+  },
+  "basis": "guess",
+  "note": "No figures found. Guarding and ordinary side difference will be read as climbing; 23 to 31% false alarms in Bradley 2021."
+ },
+ {
+  "check": "look_shrug_lift",
+  "cause": "other",
+  "p": {
+   "climbs": 0.31,
+   "even": 0.49,
+   "unsure": 0.2
+  },
+  "basis": "guess",
+  "note": "Mixture. 23 to 31% in patients without a full tear (Bradley 2021); 51% across all of Jia 2008, which includes frozen shoulders."
+ },
+ {
+  "check": "strong_turnout_push",
+  "cause": "cuff",
+  "p": {
+   "weak": 0.22,
+   "pain": 0.36,
+   "same": 0.27,
+   "unsure": 0.15
+  },
+  "basis": "study",
+  "note": "Bradley 2021, full tears: weakness 38% clinic but 22% telehealth, where people WITHOUT a tear reported it more (46%, LR+ 0.47, agreement 0.04). Pain 46 to 49%. No test was useful for tendon pain without a tear (Lasbleiz 2014)."
+ },
+ {
+  "check": "strong_turnout_push",
+  "cause": "frozen",
+  "p": {
+   "weak": 0.21,
+   "pain": 0.34,
+   "same": 0.29,
+   "unsure": 0.16
+  },
+  "basis": "guess",
+  "note": "No figures found. A sore stiff joint makes people give way from pain, which looks like weakness."
+ },
+ {
+  "check": "strong_turnout_push",
+  "cause": "neckarm",
+  "p": {
+   "weak": 0.19,
+   "pain": 0.21,
+   "same": 0.44,
+   "unsure": 0.16
+  },
+  "basis": "guess",
+  "note": "No figures found. C5 to C6 nerve trouble can weaken this push, and bracing against a partner also loads a sore neck."
+ },
+ {
+  "check": "strong_turnout_push",
+  "cause": "other",
+  "p": {
+   "weak": 0.21,
+   "pain": 0.32,
+   "same": 0.32,
+   "unsure": 0.15
+  },
+  "basis": "guess",
+  "note": "Mixture. Without a full tear, pain in 38 to 46% and self-reported weakness in 46% by telehealth, 8% in clinic (Bradley 2021, 13 people). Nearly the same as cuff on purpose."
+ },
+ {
+  "check": "strong_thumbs_up_press",
+  "cause": "cuff",
+  "p": {
+   "weak": 0.26,
+   "pain": 0.38,
+   "same": 0.19,
+   "unsure": 0.17
+  },
+  "basis": "study",
+  "note": "Full can for tears 70% / 81% (Jain 2017), but Bradley 2021 weakness fell from 60% in clinic to 27% by telehealth (LR+ 1.17). Not useful for tendon pain without a tear (Lasbleiz 2014)."
+ },
+ {
+  "check": "strong_thumbs_up_press",
+  "cause": "frozen",
+  "p": {
+   "weak": 0.23,
+   "pain": 0.31,
+   "same": 0.13,
+   "unsure": 0.33
+  },
+  "basis": "guess",
+  "note": "No figures found. Many cannot lift that high, which is the not sure answer; the rest hurt or give way."
+ },
+ {
+  "check": "strong_thumbs_up_press",
+  "cause": "neckarm",
+  "p": {
+   "weak": 0.2,
+   "pain": 0.26,
+   "same": 0.38,
+   "unsure": 0.16
+  },
+  "basis": "guess",
+  "note": "No figures found. C5 weakness in some; holding both arms up also loads the neck and brings on neck and arm pain."
+ },
+ {
+  "check": "strong_thumbs_up_press",
+  "cause": "other",
+  "p": {
+   "weak": 0.22,
+   "pain": 0.38,
+   "same": 0.24,
+   "unsure": 0.16
+  },
+  "basis": "guess",
+  "note": "Mixture. Without a full tear, weakness in 23% and pain in 62% by telehealth, 85% in clinic, on a similar press (Bradley 2021). Pain says nothing here."
+ },
+ {
+  "check": "strong_slow_lower",
+  "cause": "cuff",
+  "p": {
+   "drop": 0.1,
+   "shaky": 0.48,
+   "smooth": 0.3,
+   "unsure": 0.12
+  },
+  "basis": "study",
+  "note": "Drop arm in full tears only 8% telehealth, 16% clinic (Bradley 2021); rarer in tendon pain without a tear. Kept at 0.10 only because the answer also covers cannot hold it up."
+ },
+ {
+  "check": "strong_slow_lower",
+  "cause": "frozen",
+  "p": {
+   "drop": 0.12,
+   "shaky": 0.48,
+   "smooth": 0.19,
+   "unsure": 0.21
+  },
+  "basis": "guess",
+  "note": "No figures found. Lift to shoulder height is often blocked, so cannot hold it up, sore or not sure. The drop answer is not special to tendons."
+ },
+ {
+  "check": "strong_slow_lower",
+  "cause": "neckarm",
+  "p": {
+   "drop": 0.07,
+   "shaky": 0.31,
+   "smooth": 0.49,
+   "unsure": 0.13
+  },
+  "basis": "guess",
+  "note": "No figures found. A true drop only with marked C5 weakness; lifting the arm can stir neck pain."
+ },
+ {
+  "check": "strong_slow_lower",
+  "cause": "other",
+  "p": {
+   "drop": 0.08,
+   "shaky": 0.42,
+   "smooth": 0.37,
+   "unsure": 0.13
+  },
+  "basis": "guess",
+  "note": "Mixture. Pooled specificity 0.92 with professionals, so about 8% false drops (Alqunaee 2012); none in the 13 without a full tear in Bradley 2021."
+ },
+ {
+  "check": "press_arm_squeeze",
+  "cause": "cuff",
+  "p": {
+   "arm": 0.13,
+   "shoulder": 0.5,
+   "little": 0.2,
+   "unsure": 0.17
+  },
+  "basis": "study",
+  "note": "Gumina 2013: one team, case-control, high risk of bias (Thoomes 2026), no independent repeat found. 3.9% positive in cuff tears. Raised: the outer mid-arm is itself tender in cuff tears (Uysal 2022), and lay squeezing and three scores vary."
+ },
+ {
+  "check": "press_arm_squeeze",
+  "cause": "frozen",
+  "p": {
+   "arm": 0.14,
+   "shoulder": 0.43,
+   "little": 0.25,
+   "unsure": 0.18
+  },
+  "basis": "study",
+  "note": "Gumina 2013: one team, case-control, high risk of bias (Thoomes 2026), no independent repeat found. 1.9% positive in frozen shoulder. Raised, as its pain often sits in the upper arm and home scoring is loose."
+ },
+ {
+  "check": "press_arm_squeeze",
+  "cause": "neckarm",
+  "p": {
+   "arm": 0.31,
+   "shoulder": 0.23,
+   "little": 0.29,
+   "unsure": 0.17
+  },
+  "basis": "study",
+  "note": "Gumina 2013: one team, case-control, high risk of bias (Thoomes 2026), no independent repeat found. 97% there, imaging-proven root compression only. Guess that half of neck-sourced pain has a pinched root and half of those pass the 3-point rule at home. The soft outer shoulder spot is also tender in this group (Letchuman 2005)."
+ },
+ {
+  "check": "press_arm_squeeze",
+  "cause": "other",
+  "p": {
+   "arm": 0.11,
+   "shoulder": 0.46,
+   "little": 0.26,
+   "unsure": 0.17
+  },
+  "basis": "study",
+  "note": "Gumina 2013: one team, case-control, high risk of bias (Thoomes 2026), no independent repeat found. 0 to 8% positive in top-joint, calcium and joint-wear patients, 4% of healthy people; raised for home scoring."
+ },
+ {
+  "check": "press_arm_squeeze_shoulder",
+  "cause": "cuff",
+  "p": {
+   "arm": 0.12,
+   "shoulder": 0.5,
+   "same": 0.25,
+   "unsure": 0.13
+  },
+  "basis": "study",
+  "note": "Gumina 2013: one team, case-control, high risk of bias (Thoomes 2026), no independent repeat found. 3.9% positive in cuff tears; raised, as the mid-arm is tender in tears too (Uysal 2022). Same test as press_arm_squeeze: do not count both."
+ },
+ {
+  "check": "press_arm_squeeze_shoulder",
+  "cause": "frozen",
+  "p": {
+   "arm": 0.13,
+   "shoulder": 0.42,
+   "same": 0.31,
+   "unsure": 0.14
+  },
+  "basis": "study",
+  "note": "Gumina 2013: one team, case-control, high risk of bias (Thoomes 2026), no independent repeat found. 1.9% positive in frozen shoulder; raised for home use. Same test as press_arm_squeeze: do not count both."
+ },
+ {
+  "check": "press_arm_squeeze_shoulder",
+  "cause": "neckarm",
+  "p": {
+   "arm": 0.31,
+   "shoulder": 0.22,
+   "same": 0.33,
+   "unsure": 0.14
+  },
+  "basis": "study",
+  "note": "Gumina 2013: one team, case-control, high risk of bias (Thoomes 2026), no independent repeat found. 97% there, root compression only; cut to a third for neck pain without a pinched nerve and for home use. Same test as press_arm_squeeze: do not count both."
+ },
+ {
+  "check": "press_arm_squeeze_shoulder",
+  "cause": "other",
+  "p": {
+   "arm": 0.11,
+   "shoulder": 0.45,
+   "same": 0.31,
+   "unsure": 0.13
+  },
+  "basis": "study",
+  "note": "Gumina 2013: one team, case-control, high risk of bias (Thoomes 2026), no independent repeat found. 0 to 8% positive in other shoulder trouble; raised for home use. Same test as press_arm_squeeze: do not count both."
+ },
+ {
+  "check": "move_hand_up_back",
+  "cause": "cuff",
+  "p": {
+   "lower": 0.36,
+   "pain": 0.28,
+   "same": 0.24,
+   "unsure": 0.12
+  },
+  "basis": "study",
+  "note": "Bradley 2021: reach limited in 54% of full tears in clinic but 19% by telehealth, where it was no more common than without a tear (23%, LR+ 0.82). The reach is commonly sore with tendon trouble."
+ },
+ {
+  "check": "move_hand_up_back",
+  "cause": "frozen",
+  "p": {
+   "lower": 0.68,
+   "pain": 0.12,
+   "same": 0.09,
+   "unsure": 0.11
+  },
+  "basis": "study",
+  "note": "Niwa 2026: joint turn 31 vs 66 deg on the good side, only 17 patients, no accuracy figures. Nearly all lose this reach, but coached patients on video caught 67% of movement limits (Wang 2022); early cases lose less."
+ },
+ {
+  "check": "move_hand_up_back",
+  "cause": "neckarm",
+  "p": {
+   "lower": 0.22,
+   "pain": 0.2,
+   "same": 0.45,
+   "unsure": 0.13
+  },
+  "basis": "guess",
+  "note": "No figures found. The writing arm is often lower anyway, and some guard; about 19% false limits on video (Wang 2022)."
+ },
+ {
+  "check": "move_hand_up_back",
+  "cause": "other",
+  "p": {
+   "lower": 0.33,
+   "pain": 0.25,
+   "same": 0.29,
+   "unsure": 0.13
+  },
+  "basis": "guess",
+  "note": "Mixture. Limited in 23 to 31% without a full tear (Bradley 2021); joint wear limits it more often."
+ },
+ {
+  "check": "press_shoulder_spots",
+  "cause": "cuff",
+  "p": {
+   "mine": 0.46,
+   "sore": 0.28,
+   "none": 0.13,
+   "unsure": 0.13
+  },
+  "basis": "guess",
+  "note": "Uysal 2022 pressed other spots (biceps, chest, mid-arm, elbow) and gives no accuracy figures. Expert pressing on the front tendon was near chance (53% / 54%, LR 1.13, Gill 2007)."
+ },
+ {
+  "check": "press_shoulder_spots",
+  "cause": "frozen",
+  "p": {
+   "mine": 0.43,
+   "sore": 0.28,
+   "none": 0.16,
+   "unsure": 0.13
+  },
+  "basis": "guess",
+  "note": "Tender spots occur here too (Uysal 2022). Pressing the front was sore in 96% of frozen shoulders (Carbone 2010, same team as the arm squeeze, not repeated)."
+ },
+ {
+  "check": "press_shoulder_spots",
+  "cause": "neckarm",
+  "p": {
+   "mine": 0.28,
+   "sore": 0.34,
+   "none": 0.24,
+   "unsure": 0.14
+  },
+  "basis": "guess",
+  "note": "The outer shoulder muscle, the very spot pressed here, is one of two muscles more often tender with a pinched neck nerve (Letchuman 2005, 16 people), so false yes answers are expected."
+ },
+ {
+  "check": "press_shoulder_spots",
+  "cause": "other",
+  "p": {
+   "mine": 0.42,
+   "sore": 0.27,
+   "none": 0.18,
+   "unsure": 0.13
+  },
+  "basis": "guess",
+  "note": "Mixture. Top joint, biceps tendon and calcium deposits all hurt when pressed near here."
+ },
+ {
+  "check": "move_neck_look_up_lean",
+  "cause": "stiffneck",
+  "p": {
+   "arm": 0.13,
+   "neck": 0.62,
+   "none": 0.13,
+   "unsure": 0.12
+  },
+  "basis": "study",
+  "note": "Spurling specificity 0.84 to 1.00 with professionals (Thoomes 2026). In Sandmark 1995 a similar test hurt almost all people with neck trouble, without arm pain. Shoulder-top pain will be called arm by some."
+ },
+ {
+  "check": "move_neck_look_up_lean",
+  "cause": "necknerve",
+  "p": {
+   "arm": 0.36,
+   "neck": 0.38,
+   "none": 0.13,
+   "unsure": 0.13
+  },
+  "basis": "study",
+  "note": "Spurling sensitivity 0.38 to 0.98 (Thoomes 2026), 26 to 50% across three neck tests in Viikari-Juntura 1989, with professionals. No press here and a short hold, so just under the low end. No test reached LR+ 5 in Sleijser-Koehorst 2021."
+ },
+ {
+  "check": "move_neck_look_up_lean",
+  "cause": "other",
+  "p": {
+   "arm": 0.14,
+   "neck": 0.44,
+   "none": 0.29,
+   "unsure": 0.13
+  },
+  "basis": "guess",
+  "note": "Mixture. Looking up squeezes any sore neck; shoulder or wrist trouble may give nothing."
+ },
+ {
+  "check": "move_hand_on_head",
+  "cause": "stiffneck",
+  "p": {
+   "eases": 0.13,
+   "worse": 0.12,
+   "same": 0.37,
+   "unsure": 0.38
+  },
+  "basis": "guess",
+  "note": "Most have no arm pain to score, so the check does not apply to them. Some will report ease from resting the arm."
+ },
+ {
+  "check": "move_hand_on_head",
+  "cause": "necknerve",
+  "p": {
+   "eases": 0.28,
+   "worse": 0.12,
+   "same": 0.33,
+   "unsure": 0.27
+  },
+  "basis": "study",
+  "note": "Shoulder abduction relief pooled 0.49 / 0.76, two studies that disagree, very low certainty (Thoomes 2026). Lowered: only 30 seconds, self-scored, and arm pain is often absent at the time."
+ },
+ {
+  "check": "move_hand_on_head",
+  "cause": "other",
+  "p": {
+   "eases": 0.16,
+   "worse": 0.2,
+   "same": 0.33,
+   "unsure": 0.31
+  },
+  "basis": "guess",
+  "note": "Mixture. About a quarter of non-nerve arm pain eased in the pooled studies; sore shoulders get worse in this position."
+ },
+ {
+  "check": "move_arm_nerve_reach",
+  "cause": "stiffneck",
+  "p": {
+   "mine": 0.23,
+   "same": 0.36,
+   "pull": 0.24,
+   "unsure": 0.17
+  },
+  "basis": "study",
+  "note": "Specificity 0.71 (Thoomes 2026) or 0.54 (another review quoted there). In Sandmark 1995 it hurt almost all people with neck trouble, without arm pain, and tilting the head moves plain neck pain too."
+ },
+ {
+  "check": "move_arm_nerve_reach",
+  "cause": "necknerve",
+  "p": {
+   "mine": 0.39,
+   "same": 0.19,
+   "pull": 0.25,
+   "unsure": 0.17
+  },
+  "basis": "study",
+  "note": "Sensitivity 0.70 (Thoomes 2026), very low certainty; LR+ 2.0 to 2.45 with a professional placing the arm (Albert-Lucena 2025, Thoomes 2026). Kept below that at 1.7, as self-positioning is loose."
+ },
+ {
+  "check": "move_arm_nerve_reach",
+  "cause": "other",
+  "p": {
+   "mine": 0.22,
+   "same": 0.36,
+   "pull": 0.24,
+   "unsure": 0.18
+  },
+  "basis": "guess",
+  "note": "Mixture. Wrist nerve trouble also reacts (LR+ only 1.45 there, Albert-Lucena 2025), and healthy arms pull too."
+ },
+ {
+  "check": "look_fist_ten",
+  "cause": "stiffneck",
+  "p": {
+   "quick": 0.37,
+   "slower": 0.29,
+   "clumsy": 0.23,
+   "unsure": 0.11
+  },
+  "basis": "guess",
+  "note": "Made for spinal cord squeeze, not this. 74% of Chinese controls reached 20 (Ye 2024), but US controls averaged only 10 (Raju 2026), so false alarms are likely. Self-counting fast fists is error-prone."
+ },
+ {
+  "check": "look_fist_ten",
+  "cause": "necknerve",
+  "p": {
+   "quick": 0.31,
+   "slower": 0.28,
+   "clumsy": 0.29,
+   "unsure": 0.12
+  },
+  "basis": "guess",
+  "note": "No figures found for a pinched nerve root. Hand weakness, pain or numbness may slow some; the cord is not involved."
+ },
+ {
+  "check": "look_fist_ten",
+  "cause": "other",
+  "p": {
+   "quick": 0.34,
+   "slower": 0.28,
+   "clumsy": 0.26,
+   "unsure": 0.12
+  },
+  "basis": "guess",
+  "note": "Mixture. Holds the rare cord squeeze this check was made for, plus sore or arthritic hands. Count alone gave 75% / 46% (Raju 2026)."
+ },
+ {
+  "check": "press_neck_side",
+  "cause": "stiffneck",
+  "p": {
+   "mine": 0.52,
+   "travels": 0.07,
+   "no": 0.28,
+   "unsure": 0.13
+  },
+  "basis": "study",
+  "note": "Tenderness 94% in facet pain with trained hands (Schneider 2014), but pressure scores 67% / 16%, worse than chance (Siegenthaler 2010). Agreement on pain recognition only 0.58 (Rathbone 2017). Sore spots can spread to the arm without a nerve."
+ },
+ {
+  "check": "press_neck_side",
+  "cause": "necknerve",
+  "p": {
+   "mine": 0.43,
+   "travels": 0.13,
+   "no": 0.3,
+   "unsure": 0.14
+  },
+  "basis": "guess",
+  "note": "No rates found. Tender spots are more common on the side of a pinched nerve (Letchuman 2005, 16 people); setting off the arm by pressing is uncommon."
+ },
+ {
+  "check": "press_neck_side",
+  "cause": "other",
+  "p": {
+   "mine": 0.4,
+   "travels": 0.08,
+   "no": 0.38,
+   "unsure": 0.14
+  },
+  "basis": "guess",
+  "note": "Mixture. Most necks are sore somewhere when pressed, whatever the cause, and my pain is said easily."
+ }
+]

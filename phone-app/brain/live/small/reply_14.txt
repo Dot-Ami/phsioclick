@@ -1,0 +1,3 @@
+Thanks, that helps: you're 47 and it's been about six weeks. I can't tell yet what is behind the low back ache, and the app will ask the rest of its questions next.
+@@@
+{"answers": {"age": "mid", "since": "weeks"}, "notes": [{"kind": "other", "text": "is 47", "quote": "I'm 47", "who": "me", "when": "now", "sure": "said"}], "quick": ["It started after lifting", "It came on with no clear cause", "Not sure how it started"]}

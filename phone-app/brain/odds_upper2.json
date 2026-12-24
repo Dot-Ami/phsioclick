@@ -1,0 +1,866 @@
+[
+ {
+  "check": "press_upback",
+  "cause": "upperback",
+  "p": {
+   "mine": 0.37,
+   "sore": 0.42,
+   "none": 0.08,
+   "unsure": 0.13
+  },
+  "basis": "guess",
+  "note": "Beynon 2018 (PMC6278006) only tested agreement between examiners (kappa 0.22-0.77 for tenderness), not accuracy. Muscles beside the spine are sore in most people."
+ },
+ {
+  "check": "press_upback",
+  "cause": "other",
+  "p": {
+   "mine": 0.32,
+   "sore": 0.42,
+   "none": 0.12,
+   "unsure": 0.14
+  },
+  "basis": "guess",
+  "note": "No accuracy study. Referred neck, rib and shoulder blade pain is also sore here, so little separation is expected."
+ },
+ {
+  "check": "move_sit_turn",
+  "cause": "upperback",
+  "p": {
+   "pain": 0.32,
+   "less": 0.2,
+   "same": 0.36,
+   "unsure": 0.12
+  },
+  "basis": "guess",
+  "note": "Johnson 2012 (PMC3418115) measured healthy adults with a tool, for repeatability only. A few degrees of difference cannot be seen by eye."
+ },
+ {
+  "check": "move_sit_turn",
+  "cause": "other",
+  "p": {
+   "pain": 0.3,
+   "less": 0.16,
+   "same": 0.42,
+   "unsure": 0.12
+  },
+  "basis": "guess",
+  "note": "No accuracy study. Rib, neck and muscle pain also hurt on turning; side differences are common in healthy people."
+ },
+ {
+  "check": "move_arms_held",
+  "cause": "upperback",
+  "p": {
+   "easier": 0.36,
+   "same": 0.44,
+   "arm": 0.02,
+   "unsure": 0.18
+  },
+  "basis": "guess",
+  "note": "Van Dillen 2007 (PMID 17885341): 63% of 46 neck patients had symptoms on turning and about 80% of those eased. Neck patients, unblinded, no comparison with other causes."
+ },
+ {
+  "check": "move_arms_held",
+  "cause": "other",
+  "p": {
+   "easier": 0.34,
+   "same": 0.41,
+   "arm": 0.07,
+   "unsure": 0.18
+  },
+  "basis": "guess",
+  "note": "Same source. Easing is expected in neck pain too, so it says little about the upper back. A few have a neck nerve cause."
+ },
+ {
+  "check": "move_lie_flat",
+  "cause": "upperback",
+  "p": {
+   "ok": 0.47,
+   "settles": 0.36,
+   "cannot": 0.06,
+   "unsure": 0.11
+  },
+  "basis": "guess",
+  "note": "Langdon 2010 (PMC3025244): 7% without a fresh fracture could not lie flat. Fine against settles is reasoned, so the gap to \"other\" is kept small."
+ },
+ {
+  "check": "move_lie_flat",
+  "cause": "other",
+  "p": {
+   "ok": 0.51,
+   "settles": 0.3,
+   "cannot": 0.09,
+   "unsure": 0.1
+  },
+  "basis": "guess",
+  "note": "Langdon 2010: 81% with a fresh spine fracture could not lie flat, but fracture is a small share of \"other\", so most can."
+ },
+ {
+  "check": "press_elbow_bumps",
+  "cause": "elbow",
+  "p": {
+   "outer": 0.48,
+   "inner": 0.14,
+   "no": 0.22,
+   "unsure": 0.16
+  },
+  "basis": "guess",
+  "note": "Mostly reasoned: tenderness is part of how doctors define it, so clinic figures flatter it. In 1216 workers (PMID 30507788) single tender points each found only 7-35%. Outer to inner about 3:1 (PMID 16968862). Finding the spot alone is cut further."
+ },
+ {
+  "check": "press_elbow_bumps",
+  "cause": "handnerve",
+  "p": {
+   "outer": 0.19,
+   "inner": 0.11,
+   "no": 0.53,
+   "unsure": 0.17
+  },
+  "basis": "guess",
+  "note": "Specificity 95-98% (PMID 30507788) came from workers, most without elbow trouble. Sore arms are often tender at the elbow; nerve pain passes close by."
+ },
+ {
+  "check": "press_elbow_bumps",
+  "cause": "other",
+  "p": {
+   "outer": 0.22,
+   "inner": 0.11,
+   "no": 0.51,
+   "unsure": 0.16
+  },
+  "basis": "guess",
+  "note": "As above. Elbow joint, biceps and referred pain are often tender near the bumps."
+ },
+ {
+  "check": "strong_grip_two_ways",
+  "cause": "elbow",
+  "p": {
+   "straight": 0.42,
+   "both": 0.21,
+   "fine": 0.19,
+   "unsure": 0.18
+  },
+  "basis": "study",
+  "note": "Dorf 2007 (PMID 17606071): 83% accurate, but from clinic records, with a grip meter, against the same person's healthy arm. Review PMID 33814224: sensitivity 78-83%. Cut hard: no meter, squeeze stops at first pain, inner elbow cases included."
+ },
+ {
+  "check": "strong_grip_two_ways",
+  "cause": "handnerve",
+  "p": {
+   "straight": 0.18,
+   "both": 0.1,
+   "fine": 0.51,
+   "unsure": 0.21
+  },
+  "basis": "guess",
+  "note": "No study compared this with nerve pain. Weak or tingly grip is common and a straight arm can pull on the nerve."
+ },
+ {
+  "check": "strong_grip_two_ways",
+  "cause": "other",
+  "p": {
+   "straight": 0.21,
+   "both": 0.18,
+   "fine": 0.43,
+   "unsure": 0.18
+  },
+  "basis": "guess",
+  "note": "No study in other arm pain. Squeezing also hurts with wrist, thumb and elbow joint trouble."
+ },
+ {
+  "check": "strong_wrist_push",
+  "cause": "elbow",
+  "p": {
+   "hurts": 0.57,
+   "weak": 0.08,
+   "same": 0.2,
+   "unsure": 0.15
+  },
+  "basis": "study",
+  "note": "Cozen test sensitivity 91% (one study in review PMID 33814224) and 97% (PMC10302028: 30 clinic patients, months of pain, all with the condition, so its specificity means nothing). Cut for home use and mild cases."
+ },
+ {
+  "check": "strong_wrist_push",
+  "cause": "handnerve",
+  "p": {
+   "hurts": 0.2,
+   "weak": 0.15,
+   "same": 0.48,
+   "unsure": 0.17
+  },
+  "basis": "guess",
+  "note": "Neck nerve: wrist lifting muscle weak in only 12%, specificity 90% (Wainner in PMC11971784). Wrist nerve cases mostly hold. Pain share is reasoned."
+ },
+ {
+  "check": "strong_wrist_push",
+  "cause": "other",
+  "p": {
+   "hurts": 0.26,
+   "weak": 0.1,
+   "same": 0.48,
+   "unsure": 0.16
+  },
+  "basis": "guess",
+  "note": "No study in other arm pain. Wrist and elbow joint pain also hurts here and gets reported as elbow pain."
+ },
+ {
+  "check": "touch_arm_compare",
+  "cause": "elbow",
+  "p": {
+   "same": 0.71,
+   "patch": 0.14,
+   "sudden": 0.01,
+   "unsure": 0.14
+  },
+  "basis": "guess",
+  "note": "Reasoned. Even clinic tests call 28% without a nerve problem abnormal (PMC11971784); lower here as no tingling is expected."
+ },
+ {
+  "check": "touch_arm_compare",
+  "cause": "handnerve",
+  "p": {
+   "same": 0.51,
+   "patch": 0.31,
+   "sudden": 0.01,
+   "unsure": 0.17
+  },
+  "basis": "study",
+  "note": "Neck nerve: soft touch sensitivity 42-52%, specificity 72%, so LR only 1.4-1.6, by a physiotherapist on the most painful area (PMC11971784). Light touch adds little in carpal tunnel (PMID 10865306)."
+ },
+ {
+  "check": "touch_arm_compare",
+  "cause": "other",
+  "p": {
+   "same": 0.65,
+   "patch": 0.19,
+   "sudden": 0.02,
+   "unsure": 0.14
+  },
+  "basis": "guess",
+  "note": "Built on the 28% false alarms in clinic patients with arm pain (PMC11971784), lowered as many have no nerve symptoms."
+ },
+ {
+  "check": "strong_thumb_lift",
+  "cause": "elbow",
+  "p": {
+   "weak": 0.12,
+   "same": 0.63,
+   "hurts": 0.11,
+   "unsure": 0.14
+  },
+  "basis": "guess",
+  "note": "Reasoned. Forearm pain and a weaker non-writing hand give false alarms."
+ },
+ {
+  "check": "strong_thumb_lift",
+  "cause": "handnerve",
+  "p": {
+   "weak": 0.19,
+   "same": 0.54,
+   "hurts": 0.11,
+   "unsure": 0.16
+  },
+  "basis": "study",
+  "note": "D'Arcy 2000 (PMID 10865306): LR only 1.8. Measured with a device, 30% of carpal tunnel hands were weak (PMID 17606067). Neck nerve: 6% (PMC11971784). One fingertip at home finds fewer."
+ },
+ {
+  "check": "strong_thumb_lift",
+  "cause": "other",
+  "p": {
+   "weak": 0.14,
+   "same": 0.55,
+   "hurts": 0.18,
+   "unsure": 0.13
+  },
+  "basis": "guess",
+  "note": "Reasoned. Thumb joint wear and thumb tendon pain land in \"hurts\"; pain is often mistaken for weakness."
+ },
+ {
+  "check": "strong_elbow_bend_straighten",
+  "cause": "elbow",
+  "p": {
+   "weak": 0.07,
+   "hurts": 0.22,
+   "same": 0.55,
+   "unsure": 0.16
+  },
+  "basis": "guess",
+  "note": "Reasoned. Gripping against the push can hurt the elbow, and some will pick \"upper arm\" for that."
+ },
+ {
+  "check": "strong_elbow_bend_straighten",
+  "cause": "handnerve",
+  "p": {
+   "weak": 0.1,
+   "hurts": 0.17,
+   "same": 0.57,
+   "unsure": 0.16
+  },
+  "basis": "study",
+  "note": "Neck nerve: biceps weak in 24%, triceps in 12% (Wainner); another study found arm weakness no use, LR 1.05 (both in PMC11971784). A wrist nerve does not affect these muscles, and is more common."
+ },
+ {
+  "check": "strong_elbow_bend_straighten",
+  "cause": "other",
+  "p": {
+   "weak": 0.08,
+   "hurts": 0.3,
+   "same": 0.47,
+   "unsure": 0.15
+  },
+  "basis": "guess",
+  "note": "Reasoned. Biceps, shoulder and elbow joint trouble hurts here; pain can look like weakness."
+ },
+ {
+  "check": "look_biceps_shape",
+  "cause": "elbow",
+  "p": {
+   "changed": 0.05,
+   "same": 0.68,
+   "old": 0.11,
+   "unsure": 0.16
+  },
+  "basis": "guess",
+  "note": "Nothing to show in this cause. The few \"changed\" answers are people who cannot find the cord on one side."
+ },
+ {
+  "check": "look_biceps_shape",
+  "cause": "handnerve",
+  "p": {
+   "changed": 0.06,
+   "same": 0.66,
+   "old": 0.12,
+   "unsure": 0.16
+  },
+  "basis": "guess",
+  "note": "As above, plus rare muscle loss with a neck nerve problem."
+ },
+ {
+  "check": "look_biceps_shape",
+  "cause": "other",
+  "p": {
+   "changed": 0.07,
+   "same": 0.65,
+   "old": 0.11,
+   "unsure": 0.17
+  },
+  "basis": "guess",
+  "note": "Hook test finds 78% of lower biceps tears in surgeon hands, 30% of partial ones (PMC7400716), but tears are a small share of other arm pain. Most \"changed\" answers are people who cannot find the cord."
+ },
+ {
+  "check": "move_hand_on_head_arm",
+  "cause": "elbow",
+  "p": {
+   "eased": 0.17,
+   "worse": 0.14,
+   "same": 0.54,
+   "unsure": 0.15
+  },
+  "basis": "guess",
+  "note": "Reasoned. 24% of people without a neck nerve problem eased too (PMC13088722); resting the arm eases some pains whatever the cause."
+ },
+ {
+  "check": "move_hand_on_head_arm",
+  "cause": "handnerve",
+  "p": {
+   "eased": 0.21,
+   "worse": 0.26,
+   "same": 0.36,
+   "unsure": 0.17
+  },
+  "basis": "study",
+  "note": "Two opposite effects. Neck nerve: eases in 49%, specificity 76%, very low certainty (PMC13088722). Carpal tunnel: raising the hand brings it on in 75-88% (PMID 11216604, 15951075), but there the hand is held up high, not on the head for 45 seconds."
+ },
+ {
+  "check": "move_hand_on_head_arm",
+  "cause": "other",
+  "p": {
+   "eased": 0.2,
+   "worse": 0.23,
+   "same": 0.42,
+   "unsure": 0.15
+  },
+  "basis": "guess",
+  "note": "24% without a neck nerve problem also eased (PMC13088722). Shoulder pain gets worse with the hand on the head."
+ },
+ {
+  "check": "press_chest_wall",
+  "cause": "other",
+  "p": {
+   "mine": 0.38,
+   "no": 0.37,
+   "alarm": 0.1,
+   "unsure": 0.15
+  },
+  "basis": "study",
+  "note": "Primary care: pressing brought on the pain in 299 of 644 chest pain patients (46%): 201 of 284 with chest wall pain, 98 of 360 without (PMC3444903). So a yes does not rule out the heart. \"Alarm\" share is reasoned."
+ },
+ {
+  "check": "strong_palms_together",
+  "cause": "other",
+  "p": {
+   "chest": 0.24,
+   "shoulder": 0.14,
+   "none": 0.47,
+   "unsure": 0.15
+  },
+  "basis": "guess",
+  "note": "No study. About 45% of chest pain in primary care comes from the chest wall (PMID 17850647), and only part of that hurts on squeezing."
+ },
+ {
+  "check": "move_back_pressups",
+  "cause": "plainback",
+  "p": {
+   "in": 0.14,
+   "stays": 0.56,
+   "out": 0.07,
+   "unsure": 0.23
+  },
+  "basis": "guess",
+  "note": "Mostly reasoned: 44% of neck and back patients showed it, range 11-89% (PMID 22695365), with trained examiners testing several directions. Most plain back pain has no leg pain to move."
+ },
+ {
+  "check": "move_back_pressups",
+  "cause": "sciatica",
+  "p": {
+   "in": 0.26,
+   "stays": 0.25,
+   "out": 0.19,
+   "unsure": 0.3
+  },
+  "basis": "study",
+  "note": "Albert 2012 (PMID 21947819): 85% moved in, 7% out, after a full trained assessment at a spine centre. One set in one direction at home: far fewer in, more out. Han 2023: LR 3.1, for disc pain, not for nerve pain."
+ },
+ {
+  "check": "move_back_pressups",
+  "cause": "canal",
+  "p": {
+   "in": 0.1,
+   "stays": 0.42,
+   "out": 0.18,
+   "unsure": 0.3
+  },
+  "basis": "guess",
+  "note": "No study of press-ups. Bending back narrows the space, so leg pain can spread, but it usually fades again on standing still or lying, so \"stayed there\" is less common."
+ },
+ {
+  "check": "move_back_pressups",
+  "cause": "other",
+  "p": {
+   "in": 0.1,
+   "stays": 0.5,
+   "out": 0.09,
+   "unsure": 0.31
+  },
+  "basis": "guess",
+  "note": "Reasoned. Hip, pelvis joint and organ pain mostly does not move with press-ups."
+ },
+ {
+  "check": "move_back_knee_hugs",
+  "cause": "plainback",
+  "p": {
+   "leg": 0.08,
+   "back": 0.41,
+   "out": 0.05,
+   "unsure": 0.46
+  },
+  "basis": "guess",
+  "note": "Reasoned. Many sore backs feel better for a moment after gentle bending."
+ },
+ {
+  "check": "move_back_knee_hugs",
+  "cause": "sciatica",
+  "p": {
+   "leg": 0.17,
+   "back": 0.12,
+   "out": 0.15,
+   "unsure": 0.56
+  },
+  "basis": "study",
+  "note": "Only 8% of leg pain patients without a narrow canal eased on bending forward (PMC3260477); raised for easy yes answers. The share where it spreads is reasoned."
+ },
+ {
+  "check": "move_back_knee_hugs",
+  "cause": "canal",
+  "p": {
+   "leg": 0.26,
+   "back": 0.18,
+   "out": 0.06,
+   "unsure": 0.5
+  },
+  "basis": "study",
+  "note": "Easing on bending forward: sensitivity 52%, specificity 92% (PMC3260477), but that was a question about daily life, not ten knee hugs. Lying down there is often no leg pain left to ease."
+ },
+ {
+  "check": "move_back_knee_hugs",
+  "cause": "other",
+  "p": {
+   "leg": 0.09,
+   "back": 0.29,
+   "out": 0.05,
+   "unsure": 0.57
+  },
+  "basis": "guess",
+  "note": "Reasoned. Mostly no clear change."
+ },
+ {
+  "check": "move_back_which_way",
+  "cause": "plainback",
+  "p": {
+   "forward": 0.35,
+   "back": 0.18,
+   "many": 0.27,
+   "unsure": 0.2
+  },
+  "basis": "guess",
+  "note": "No accuracy study. Truter 2014 (PMID 24283249): only moderate agreement on the worst direction, even between clinicians."
+ },
+ {
+  "check": "move_back_which_way",
+  "cause": "sciatica",
+  "p": {
+   "forward": 0.4,
+   "back": 0.13,
+   "many": 0.28,
+   "unsure": 0.19
+  },
+  "basis": "study",
+  "note": "Bending forward brought on symptoms in 37% of leg pain patients without a narrow canal (PMC3260477). Cochrane (PMID 20166095): forward bend slightly better than most tests, few studies."
+ },
+ {
+  "check": "move_back_which_way",
+  "cause": "canal",
+  "p": {
+   "forward": 0.17,
+   "back": 0.35,
+   "many": 0.22,
+   "unsure": 0.26
+  },
+  "basis": "study",
+  "note": "Bending forward brought on symptoms in only 18% (PMC3260477). Leaning back: thigh pain after 30 seconds of it was a useful sign in specialist clinics (PMID 7575718), but this is a short, small lean. Share is reasoned."
+ },
+ {
+  "check": "move_back_which_way",
+  "cause": "other",
+  "p": {
+   "forward": 0.21,
+   "back": 0.17,
+   "many": 0.24,
+   "unsure": 0.38
+  },
+  "basis": "guess",
+  "note": "Reasoned. Hip and pelvis pain can hurt in any direction; organ pain in none."
+ },
+ {
+  "check": "move_back_walk_then_sit",
+  "cause": "plainback",
+  "p": {
+   "sat": 0.27,
+   "stood": 0.18,
+   "stayed": 0.31,
+   "unsure": 0.24
+  },
+  "basis": "study",
+  "note": "16% without a narrow canal said sitting eased it (Katz in PMC3260477). Raised, as many people feel better sitting after a walk."
+ },
+ {
+  "check": "move_back_walk_then_sit",
+  "cause": "sciatica",
+  "p": {
+   "sat": 0.22,
+   "stood": 0.17,
+   "stayed": 0.37,
+   "unsure": 0.24
+  },
+  "basis": "guess",
+  "note": "Reasoned. Sitting often makes disc nerve pain worse. No study of this exact check in sciatica."
+ },
+ {
+  "check": "move_back_walk_then_sit",
+  "cause": "canal",
+  "p": {
+   "sat": 0.5,
+   "stood": 0.15,
+   "stayed": 0.13,
+   "unsure": 0.22
+  },
+  "basis": "study",
+  "note": "Better when seated: sensitivity 51%, specificity 84%, asked by experts at specialist clinics (Katz in PMC3260477). A second study (PMC3859778, 53 patients) calls such single signs weak at best; only its abstract could be checked."
+ },
+ {
+  "check": "move_back_walk_then_sit",
+  "cause": "other",
+  "p": {
+   "sat": 0.31,
+   "stood": 0.21,
+   "stayed": 0.25,
+   "unsure": 0.23
+  },
+  "basis": "guess",
+  "note": "Mixed group. Poor leg blood flow typically eases on standing still (PMC3859778) but is a small share; hip pain often eases on sitting."
+ },
+ {
+  "check": "strong_heel_toe_walk",
+  "cause": "plainback",
+  "p": {
+   "same": 0.73,
+   "drops": 0.08,
+   "sore": 0.09,
+   "unsure": 0.1
+  },
+  "basis": "guess",
+  "note": "Reasoned. In primary care leg pain, physiotherapists found weak muscles in 11-21% (PMC5886387); fewer expected in plain back pain, but untrained eyes add false alarms."
+ },
+ {
+  "check": "strong_heel_toe_walk",
+  "cause": "sciatica",
+  "p": {
+   "same": 0.6,
+   "drops": 0.14,
+   "sore": 0.13,
+   "unsure": 0.13
+  },
+  "basis": "study",
+  "note": "All with a pressed nerve on the scan: 14-20% failed the heel walk, 4-14% the heel raise (PMC2978791). Primary care: any leg muscle weak in 21% of 395 (PMC5886387). Most nerve pain leaves this normal."
+ },
+ {
+  "check": "strong_heel_toe_walk",
+  "cause": "canal",
+  "p": {
+   "same": 0.51,
+   "drops": 0.16,
+   "sore": 0.14,
+   "unsure": 0.19
+  },
+  "basis": "study",
+  "note": "Any weakness in 47%, specificity 78%, by experts testing many muscles (PMC3260477). Often both legs, and poor balance in older people blurs the result."
+ },
+ {
+  "check": "strong_heel_toe_walk",
+  "cause": "other",
+  "p": {
+   "same": 0.65,
+   "drops": 0.1,
+   "sore": 0.13,
+   "unsure": 0.12
+  },
+  "basis": "guess",
+  "note": "Reasoned. Foot, ankle and hip trouble gives false alarms."
+ },
+ {
+  "check": "touch_legs_light",
+  "cause": "plainback",
+  "p": {
+   "same": 0.71,
+   "patch": 0.14,
+   "saddle": 0.02,
+   "unsure": 0.13
+  },
+  "basis": "guess",
+  "note": "Reasoned. Clinic false alarms are 28-41% in suspected nerve pain (PMID 23499340); fewer expected in plain back pain."
+ },
+ {
+  "check": "touch_legs_light",
+  "cause": "sciatica",
+  "p": {
+   "same": 0.51,
+   "patch": 0.3,
+   "saddle": 0.03,
+   "unsure": 0.16
+  },
+  "basis": "study",
+  "note": "Al Nezari 2013 (PMID 23499340): sensitivity 32-40%, specificity 59-72%, LR at most 1.26. Single spots only 0-21% (PMC2978791). A fingertip is cruder than the pins and brushes used there."
+ },
+ {
+  "check": "touch_legs_light",
+  "cause": "canal",
+  "p": {
+   "same": 0.52,
+   "patch": 0.21,
+   "saddle": 0.07,
+   "unsure": 0.2
+  },
+  "basis": "study",
+  "note": "Pinprick loss 47%, specificity 81%; numb soles both sides 27%; numb between the legs 5% (PMC3260477). When both sides are dull, comparing them misses it."
+ },
+ {
+  "check": "touch_legs_light",
+  "cause": "other",
+  "p": {
+   "same": 0.66,
+   "patch": 0.16,
+   "saddle": 0.03,
+   "unsure": 0.15
+  },
+  "basis": "guess",
+  "note": "Reasoned. Includes diabetes nerve damage and a pinched thigh nerve."
+ },
+ {
+  "check": "strong_big_toe",
+  "cause": "plainback",
+  "p": {
+   "same": 0.7,
+   "weak": 0.12,
+   "sore": 0.06,
+   "unsure": 0.12
+  },
+  "basis": "guess",
+  "note": "Reasoned. Motor testing false alarms 21-38% in suspected disc trouble (PMID 23499340); fewer in plain back pain, but one fingertip cannot judge strength well."
+ },
+ {
+  "check": "strong_big_toe",
+  "cause": "sciatica",
+  "p": {
+   "same": 0.62,
+   "weak": 0.18,
+   "sore": 0.06,
+   "unsure": 0.14
+  },
+  "basis": "study",
+  "note": "Big toe weak in 38% with a low pressed nerve, 20% with a higher one (PMC2978791, specialist). Primary care: any leg muscle weak in only 21% of 395 (PMC5886387), so one toe under one fingertip finds less."
+ },
+ {
+  "check": "strong_big_toe",
+  "cause": "canal",
+  "p": {
+   "same": 0.59,
+   "weak": 0.17,
+   "sore": 0.07,
+   "unsure": 0.17
+  },
+  "basis": "study",
+  "note": "Any weakness 47%, specificity 78%, by experts testing many muscles (PMC3260477). Often both sides, so left against right misses it."
+ },
+ {
+  "check": "strong_big_toe",
+  "cause": "other",
+  "p": {
+   "same": 0.67,
+   "weak": 0.13,
+   "sore": 0.07,
+   "unsure": 0.13
+  },
+  "basis": "guess",
+  "note": "Reasoned. Toe joint wear and guarding give false alarms."
+ },
+ {
+  "check": "move_leg_raise_alone",
+  "cause": "plainback",
+  "p": {
+   "below": 0.17,
+   "cross": 0.03,
+   "pull": 0.67,
+   "unsure": 0.13
+  },
+  "basis": "study",
+  "note": "At home, 23 of 123 women (19%) recorded a positive leg raise; an examiner found none in any of them (Olsen 2014, PMC4005904)."
+ },
+ {
+  "check": "move_leg_raise_alone",
+  "cause": "sciatica",
+  "p": {
+   "below": 0.38,
+   "cross": 0.06,
+   "pull": 0.41,
+   "unsure": 0.15
+  },
+  "basis": "study",
+  "note": "Cochrane (PMID 20166095): 92% in surgical patients, with 28% specificity. Clinics: 52% (PMID 18391677); 69% with a low pressed nerve, 16% with a higher one (PMC2978791). Primary care: up to 75%, but it was used to make the diagnosis; crossed 5% (PMC5886387). Cut for lifting alone and the below-knee rule."
+ },
+ {
+  "check": "move_leg_raise_alone",
+  "cause": "canal",
+  "p": {
+   "below": 0.18,
+   "cross": 0.03,
+   "pull": 0.6,
+   "unsure": 0.19
+  },
+  "basis": "study",
+  "note": "Leg raise positive is rare in a narrow canal, common with a disc (PMID 23462576). Rest is the home false alarm rate of 19% (PMC4005904)."
+ },
+ {
+  "check": "move_leg_raise_alone",
+  "cause": "other",
+  "p": {
+   "below": 0.18,
+   "cross": 0.04,
+   "pull": 0.61,
+   "unsure": 0.17
+  },
+  "basis": "study",
+  "note": "Same home study in women with pelvis pain: 19% false alarms, muscle pull mistaken for shooting pain (PMC4005904). Hip pain can also hurt on lifting."
+ },
+ {
+  "check": "press_back_beside_spine",
+  "cause": "plainback",
+  "p": {
+   "mine": 0.42,
+   "bone": 0.07,
+   "no": 0.37,
+   "unsure": 0.14
+  },
+  "basis": "guess",
+  "note": "Seffinger 2004 (PMID 15454722) covers agreement only: pain on pressing is passable, feel of the muscle is not. No accuracy figures."
+ },
+ {
+  "check": "press_back_beside_spine",
+  "cause": "sciatica",
+  "p": {
+   "mine": 0.32,
+   "bone": 0.06,
+   "no": 0.46,
+   "unsure": 0.16
+  },
+  "basis": "guess",
+  "note": "No accuracy study. In primary care about half with leg pain had back pain at least as bad (PMC5886387), so the back is often their pain too."
+ },
+ {
+  "check": "press_back_beside_spine",
+  "cause": "canal",
+  "p": {
+   "mine": 0.28,
+   "bone": 0.08,
+   "no": 0.46,
+   "unsure": 0.18
+  },
+  "basis": "guess",
+  "note": "No accuracy study. Older backs are often sore; the leg pain is not brought on by pressing."
+ },
+ {
+  "check": "press_back_beside_spine",
+  "cause": "other",
+  "p": {
+   "mine": 0.32,
+   "bone": 0.1,
+   "no": 0.42,
+   "unsure": 0.16
+  },
+  "basis": "guess",
+  "note": "No accuracy study. Includes fracture and pelvis joint pain; kidney pain can also feel sore here."
+ },
+ {
+  "check": "press_belly_tense",
+  "cause": "other",
+  "p": {
+   "more": 0.27,
+   "less": 0.24,
+   "none": 0.29,
+   "unsure": 0.2
+  },
+  "basis": "study",
+  "note": "Gray 1988 (PMC2498809): positive in 24 of 158 hospital patients, 28% of unexplained pain, 9% of appendicitis. Raised, as sit-ups hurt many sore bellies. Does not rule out appendicitis."
+ },
+ {
+  "check": "look_belly_lump",
+  "cause": "other",
+  "p": {
+   "none": 0.77,
+   "goes": 0.06,
+   "stays": 0.03,
+   "unsure": 0.14
+  },
+  "basis": "guess",
+  "note": "LeBlanc 2013 (PMID 23939566) gives no accuracy figures. Hernia is a small share of belly pain and small ones are missed by eye."
+ }
+]

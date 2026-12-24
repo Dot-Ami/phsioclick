@@ -1,0 +1,839 @@
+[
+ {
+  "id": "neck",
+  "name": "Neck muscles, front and back",
+  "latin": "Sternocleidomastoid, deep neck flexors (longus colli and capitis), splenius, semispinalis, suboccipitals",
+  "zones": [
+   "neck:front",
+   "neck:back"
+  ],
+  "region": "neck",
+  "job": "They hold your head up all day and turn, nod and tip it. You use them every time you check a blind spot, look down at a phone or lift your head off a pillow.",
+  "find": "Turn your head to the left and feel for the cord on the right side of your neck, from behind the ear to the breastbone. For the back ones, rest your fingertips just under the edge of your skull, on either side of the middle.",
+  "feel": "Rest two fingers lightly on that front cord and keep turning the same way against gentle pressure from your other hand. It firms up. Then lie down and do a tiny nod, as if saying yes: the cord should stay fairly soft, because the deeper muscles are doing the job. Do one side at a time, press lightly, and never press over a pulse.",
+  "glide": "Your head should turn smoothly until your chin is most of the way to your shoulder, and look up and down without catching. Most people lose some of this range with age.",
+  "team": "The front and back muscles balance your head between them, and the muscles on top of your shoulders help.",
+  "trouble": "Overworked ones feel tight and achy, hurt when you turn, and can send an ache up into your head. Neck joints and nerves can feel the same, and a sudden severe headache, a drooping face, slurred speech, trouble walking, or new numbness or weakness needs emergency help now.",
+  "weak": "Real weakness shows as a head you cannot hold up or lift off the pillow, and if that is new it needs a doctor the same day. A sore neck tires early and may shake too, so feeling weak is not proof.",
+  "strong": [
+   "chin_tuck"
+  ],
+  "ease": [
+   "head_turns",
+   "neck_tilt"
+  ],
+  "myth": {
+   "say": "My head sits too far forward, and that is why my neck hurts.",
+   "truth": "Adults with neck pain do hold their head a little further forward on average, but teenagers with neck pain do not. Those studies looked only once, so nobody can say which came first."
+  },
+  "sources": [
+   {
+    "t": "StatPearls, sternocleidomastoid muscle, 2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30422476/"
+   },
+   {
+    "t": "Mahmoud, head posture and neck pain review, 2019",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31773477/"
+   },
+   {
+    "t": "Youdas, normal neck movement, 1992",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/1409874/"
+   }
+  ]
+ },
+ {
+  "id": "upper_trap",
+  "name": "Top of the shoulder muscle",
+  "latin": "Upper trapezius",
+  "zones": [
+   "trapezius",
+   "trap-upper",
+   "neck:back"
+  ],
+  "region": "neck",
+  "job": "It draws your collarbone and shoulder blade back and tilts them up when you raise your arm. It works when you carry a bag, reach a high shelf or hold a phone to your ear.",
+  "find": "Reach across and pinch the thick ridge between your neck and the tip of your shoulder. That ridge is the front edge of it.",
+  "feel": "Leave your hand on the ridge and slowly raise the arm on that side, or lift the shoulder a little toward your ear. The ridge firms and thickens under your fingers, then softens as you lower.",
+  "glide": "It lengthens when you tip your ear away from it and let that shoulder stay heavy. Most people tip only about halfway to the other shoulder, with a mild pull.",
+  "team": "It turns the shoulder blade up together with the lower shoulder blade muscle and the side-of-the-ribs muscle. The deeper muscles between the blades turn it back down.",
+  "trouble": "An overworked one feels tight and tender, often worse after desk work or stress. Pain from the neck joints, a neck nerve or the small joint on top of the shoulder can feel the same there.",
+  "weak": "Real weakness is uncommon and shows as a shoulder that sits lower, cannot shrug well and struggles to hold the arm up, and if that is new it needs a doctor soon. A heavy, tired feeling at the end of the day is not proof, because sore muscles give up early.",
+  "strong": [
+   "light_raise",
+   "overhead_press",
+   "wall_slide"
+  ],
+  "ease": [
+   "thumb_traps",
+   "neck_tilt",
+   "head_turns"
+  ],
+  "myth": {
+   "say": "A sore, tight shoulder top needs rest, not strength work.",
+   "truth": "In a 10-week study of 48 working women with this muscle sore, strength work for it cut their worst pain by about 79 percent, and cycling barely changed it. It was one small study, so start light and see how you respond."
+  },
+  "sources": [
+   {
+    "t": "Johnson, anatomy and actions of the trapezius, 1994",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23916077/"
+   },
+   {
+    "t": "Andersen, two kinds of exercise for neck muscle pain, 2008",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18163419/"
+   },
+   {
+    "t": "Gerber, where shoulder pain is felt, 1998",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/9752643/"
+   }
+  ]
+ },
+ {
+  "id": "middle_trap",
+  "name": "Muscles between the shoulder blades",
+  "latin": "Middle trapezius on top, rhomboid major and minor underneath",
+  "zones": [
+   "trap-middle"
+  ],
+  "region": "upback",
+  "job": "They pull your shoulder blade toward your spine and hold it steady against your ribs. They work when you row, open a heavy door, start a mower or carry a box close to your chest.",
+  "find": "Ask your partner to lay a flat hand between your spine and the inner edge of your shoulder blade. The flat trapezius lies just under the skin there, and the rhomboids lie underneath it, slanting down from the spine to the blade.",
+  "feel": "For the top layer, hold your arm straight out to the side, thumb up, and move it back a few centimeters. For the deeper layer, rest the back of that hand on your low back and lift it a little away, but skip this one if reaching behind you hurts. Each time your partner should feel the strip beside the blade firm up, then soften when you rest.",
+  "glide": "They lengthen when you hug yourself or reach forward and the blade slides out around your ribs. A small difference between your two sides is ordinary.",
+  "team": "They work against the chest muscle and the muscle on the side of your ribs, which draw the blade forward.",
+  "trouble": "Overworked ones ache or burn between the blades after long sitting, reaching or a hard pulling day. A stiff upper back, a rib joint or a neck nerve can feel the same there. Sudden, severe pain between the blades, or pain with breathlessness, sweating or chest pain, needs emergency help now.",
+  "weak": "Real weakness shows as trouble pulling a heavy door, or a blade that lifts off the ribs or drifts further from the spine than the other one. An ache there can feel weak too, so compare both sides on more than one day before you trust it.",
+  "strong": [
+   "band_row"
+  ],
+  "ease": [
+   "ball_upper_back",
+   "roll_upper_back",
+   "cross_body"
+  ],
+  "myth": {
+   "say": "Pain between the shoulder blades is always a knot in the muscle there.",
+   "truth": "In 50 people who had surgery for a squeezed neck nerve, pain in the neck or shoulder blade area came before the arm symptoms in 35 of them. So if the ache keeps coming back, check your neck and arm too."
+  },
+  "sources": [
+   {
+    "t": "StatPearls, trapezius, 2023",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30085536/"
+   },
+   {
+    "t": "StatPearls, rhomboid muscles, 2023",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30521277/"
+   },
+   {
+    "t": "Tanaka, neck nerves and shoulder blade pain, 2006",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16924193/"
+   }
+  ]
+ },
+ {
+  "id": "lower_trap",
+  "name": "Lower shoulder blade muscle",
+  "latin": "Lower trapezius",
+  "zones": [
+   "trap-lower",
+   "trap-middle"
+  ],
+  "region": "upback",
+  "job": "It pulls the inner part of your shoulder blade down and helps turn the blade upward as your arm rises. It works when you put a plate on a high shelf or pull a window blind down.",
+  "find": "Ask your partner to trace a line from the inner edge of your shoulder blade down and in toward the middle of your back. The muscle fans along that line, just under the skin.",
+  "feel": "Lie on your front with your arm out in front of you in a Y shape, thumb up. Lift the arm a little while your partner rests a flat hand on that line. It should firm up into a slanting band.",
+  "glide": "As your arm goes up, the bottom corner of the blade should swing out to the side. Adults with no shoulder pain lift the arm forward to about 160 degrees on average, a little short of straight up, and less with age.",
+  "team": "It turns the shoulder blade up with the top-of-the-shoulder and side-of-the-ribs muscles, against the deeper muscles between the blades.",
+  "trouble": "An overworked one gives a tired ache beside the spine, below the level of the blades. A stiff upper back, a rib joint, or a chest or belly problem can feel the same, so an ache with breathlessness, fever or chest pain needs medical help straight away.",
+  "weak": "Real weakness shows as an arm that tires fast or shakes when you work overhead. It is hard to judge at home, because a sore shoulder or a stiff upper back limits the same reach.",
+  "strong": [
+   "wall_slide",
+   "band_turnout",
+   "overhead_press"
+  ],
+  "ease": [
+   "roll_upper_back",
+   "chair_extension"
+  ],
+  "myth": {
+   "say": "If one shoulder blade moves unevenly, something is wrong with it.",
+   "truth": "In one study, uneven-looking blades showed up in 67 of 100 people with shoulder pain, and in 53 to 62 of 100 people without it. Across 923 athletes followed over time, it did not clearly predict injury."
+  },
+  "sources": [
+   {
+    "t": "Gill, shoulder movement in 2,404 adults, 2020",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7549223/"
+   },
+   {
+    "t": "Plummer, uneven shoulder blades with and without pain, 2017",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28683230/"
+   },
+   {
+    "t": "Hogan, shoulder blade movement and injury review, 2021",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33211975/"
+   },
+   {
+    "t": "McCabe, exercises for the lower shoulder blade muscle, 2007",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21522201/"
+   }
+  ]
+ },
+ {
+  "id": "levator_scapulae",
+  "name": "Neck-to-shoulder-blade muscle",
+  "latin": "Levator scapulae",
+  "zones": [
+   "trapezius",
+   "neck:back",
+   "trap-upper"
+  ],
+  "region": "neck",
+  "job": "It runs from the side of your upper neck to the top inner corner of your shoulder blade. It lifts that corner, and it works when you pull your arm back or hold your head steady while your arm works.",
+  "find": "Find the top inner corner of your shoulder blade, then slide your fingers up and in toward the side of your neck. It is a thin strap under the thicker top-of-shoulder muscle.",
+  "feel": "Sit in a chair and rest two fingers on the back corner of your neck, just above the shoulder. Press that elbow straight back into the chair back. You may feel a narrow strap firm up under your fingers.",
+  "glide": "It lengthens when you turn your head away and look down toward your armpit. Expect a gentle pull down the back corner of your neck, and stop if you feel tingling or sharp pain.",
+  "team": "It works with the deeper muscles between the blades to turn the blade down, against the muscles that turn it up when you raise your arm.",
+  "trouble": "An overworked one gives a stiff, sore corner where the neck meets the shoulder, and turning your head to that side may catch. A neck joint or a neck nerve can feel the same there.",
+  "weak": "True weakness here is hard to notice, because bigger muscles share the job. A neck that feels weak or tired is more often sore or stiff, and no home check can sort that out.",
+  "strong": [
+   "band_row"
+  ],
+  "ease": [
+   "neck_tilt",
+   "thumb_traps",
+   "head_turns"
+  ],
+  "myth": {
+   "say": "The lump by my shoulder blade is a knot that has to be rubbed out.",
+   "truth": "Trained people often disagree about where a knot is, and in one study how stiff this muscle was did not match how much people hurt. Pressing it can feel good, so judge it by whether you move and feel better the next day, not by the lump."
+  },
+  "sources": [
+   {
+    "t": "Eliot, what makes levator scapulae work, 1996",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/8903697/"
+   },
+   {
+    "t": "Rathbone, do examiners agree on knots, 2017",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28098584/"
+   },
+   {
+    "t": "Tas, neck muscle stiffness and pain, 2018",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30442356/"
+   }
+  ]
+ },
+ {
+  "id": "chest",
+  "name": "Chest muscle",
+  "latin": "Pectoralis major, with pectoralis minor underneath",
+  "zones": [
+   "chest-upper",
+   "chest-lower"
+  ],
+  "region": "chest",
+  "job": "It pushes your arm forward and pulls it across your body. You use it to push a door, get up off the floor or hug someone.",
+  "find": "Gently take hold of the thick fold at the front of your armpit, not the hollow behind it. Follow it toward your breastbone and up to your collarbone.",
+  "feel": "Lay your left hand flat on the right side of your chest, near the armpit. Press your right palm against the edge of a door frame, gently, as if pulling that arm across your body. The muscle firms up under your hand and lets go when you stop.",
+  "glide": "It lengthens when your arm opens out to the side and back, as when you reach for a seat belt. Most people can open their arms about level with their body before they feel a mild pull.",
+  "team": "It pushes with the front of the shoulder and the back of the upper arm, and works against the big back muscle and the muscles between the shoulder blades.",
+  "trouble": "An overworked one is sore to press, and hurts when you push or open your arm wide. Heart, lung and rib trouble can feel the same, so new chest pain, or any with breathlessness, sweating, sickness, faintness, or pain into the arm, jaw or back, needs emergency help now. A new lump in the chest or armpit needs a doctor too.",
+  "weak": "Real weakness shows as trouble pushing yourself up or pushing a heavy door with one arm, and a sudden pop with bruising in the armpit needs checking within days. Pushing also feels weak when the shoulder is sore, so it is not proof.",
+  "strong": [
+   "push_up_incline"
+  ],
+  "ease": [
+   "doorway_stretch",
+   "ball_chest"
+  ],
+  "myth": {
+   "say": "If it hurts when I press my chest, it must be muscle and not my heart.",
+   "truth": "Sore-to-press makes a heart cause less likely, but it does not rule it out. In a study of 121 people with sudden chest pain, 1 of the 14 with a heart cause also had pain that pressing brought on."
+  },
+  "sources": [
+   {
+    "t": "StatPearls, pectoralis major, 2023",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30252247/"
+   },
+   {
+    "t": "Chest wall tenderness and heart pain, Zurich, 2015",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4316553/"
+   }
+  ]
+ },
+ {
+  "id": "front_deltoid",
+  "name": "Front of the shoulder",
+  "latin": "Anterior deltoid",
+  "zones": [
+   "deltoid-anterior"
+  ],
+  "region": "shoulder",
+  "job": "It lifts your arm forward and helps you push. It works when you lift a kettle, put on glasses or press something overhead.",
+  "find": "Put your hand on the front of the rounded cap of your shoulder, just below the outer end of your collarbone. It runs down to about halfway along the outside of your upper arm.",
+  "feel": "Keep your hand there. With the thumb up and the elbow straight, lift that arm forward a little. The front of the cap firms up right away.",
+  "glide": "It lengthens when your arm goes behind you, as when you find a coat sleeve. A straight arm usually swings back about halfway to level.",
+  "team": "It lifts with the upper chest and the rotator cuff, the small muscles that steady the ball of the shoulder. It works against the back of the shoulder and the big back muscle.",
+  "trouble": "An overworked one aches at the front of the shoulder after pressing or lots of lifting in front. The biceps tendon, the rotator cuff and the small joint on top of the shoulder can feel the same, and home tests do not tell them apart well.",
+  "weak": "Real weakness shows as trouble putting a full shopping bag on a shelf at shoulder height with that arm. Pain alone can cut your strength in a moment, so a weak feeling with pain is not proof.",
+  "strong": [
+   "wall_press",
+   "overhead_press",
+   "push_up_incline"
+  ],
+  "ease": [
+   "doorway_stretch"
+  ],
+  "myth": {
+   "say": "My shoulder hurts because my upper back is rounded.",
+   "truth": "A review of 10 studies found no clear difference in how rounded the upper back was between people with and without shoulder pain. Sitting taller does let your arm lift higher in the moment, so use it if it helps."
+  },
+  "sources": [
+   {
+    "t": "Gerber, where shoulder pain is felt, 1998",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/9752643/"
+   },
+   {
+    "t": "Belanger, tests for the biceps tendon, 2019",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31243466/"
+   },
+   {
+    "t": "Barrett, upper back posture and shoulder pain review, 2016",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27475532/"
+   }
+  ]
+ },
+ {
+  "id": "side_deltoid",
+  "name": "Outside of the shoulder",
+  "latin": "Middle (lateral) deltoid",
+  "zones": [
+   "deltoid-lateral"
+  ],
+  "region": "shoulder",
+  "job": "It lifts your arm out to the side and holds it there. It works when you carry a full bucket away from your leg, hang up washing or put on a coat.",
+  "find": "Put your palm on the widest, roundest part of your shoulder, just below the bony tip. It narrows to a point about halfway down the outside of your upper arm.",
+  "feel": "Keep your palm there and lift your arm a hand's width out to the side. The cap firms up under your palm and softens as you lower.",
+  "glide": "In adults with no shoulder pain, the arm lifts out to the side to about 150 degrees on average, and less with age. It lengthens when you draw your arm across the front of your body.",
+  "team": "It lifts the arm while the rotator cuff, four small muscles underneath, keeps the ball centered in the socket. The big back and chest muscles pull the arm back down.",
+  "trouble": "An overworked one feels tired and achy on the outer shoulder after lots of raises or carrying. Sore rotator cuff tendons or a neck nerve can feel the same there.",
+  "weak": "Real weakness shows as an arm that will not lift out to the side, or drops when you hold it there. Pain can do the same, but new weakness after a fall, or with neck pain or tingling, needs checking soon.",
+  "strong": [
+   "light_raise",
+   "overhead_press"
+  ],
+  "ease": [
+   "cross_body"
+  ],
+  "myth": {
+   "say": "Pain on the outside of my shoulder means this muscle is hurt.",
+   "truth": "When researchers irritated the space under the shoulder roof, where the rotator cuff tendons run, healthy people felt it here, in the outer shoulder. So this is a common place to feel something that starts deeper."
+  },
+  "sources": [
+   {
+    "t": "Which exercises work each part of the deltoid, 2020",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33312291/"
+   },
+   {
+    "t": "Gerber, where shoulder pain is felt, 1998",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/9752643/"
+   },
+   {
+    "t": "Gill, shoulder movement in 2,404 adults, 2020",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7549223/"
+   }
+  ]
+ },
+ {
+  "id": "rear_deltoid",
+  "name": "Back of the shoulder",
+  "latin": "Posterior deltoid",
+  "zones": [
+   "deltoid-posterior"
+  ],
+  "region": "shoulder",
+  "job": "It pulls your arm back and out. It works when you row, open a car door from inside or reach into the back seat.",
+  "find": "Reach across to the back of your other shoulder and feel the rounded part behind the bony tip. It runs from the ridge of the shoulder blade to the outside of the upper arm.",
+  "feel": "Keep your hand there and push that elbow back into a wall or chair, gently. The back of the cap firms up under your fingers.",
+  "glide": "It lengthens when you draw your arm across your chest. Most people can bring the elbow to about the middle of the chest, with a mild pull at the back.",
+  "team": "It pulls back with the big back muscle and the muscles between the blades, and helps the rotator cuff turn the arm out. It works against the chest and the front of the shoulder.",
+  "trouble": "An overworked one feels sore at the back of the shoulder after rowing or pulling. The shoulder blade muscle next to it, a stiff shoulder joint or pain from the neck can feel the same there.",
+  "weak": "Real weakness shows as trouble pulling your arm back or holding it out behind you. A burn during exercise is ordinary and is not proof.",
+  "strong": [
+   "band_row",
+   "band_turnout"
+  ],
+  "ease": [
+   "cross_body",
+   "ball_back_shoulder"
+  ],
+  "myth": {
+   "say": "The bench press trains the whole shoulder.",
+   "truth": "In 13 trained men, the bench press used only about 4 percent of what the rear part can do, and side raises used about 24 percent. Pulling and side work reach it much better than pressing."
+  },
+  "sources": [
+   {
+    "t": "Which exercises work each part of the deltoid, 2020",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33312291/"
+   }
+  ]
+ },
+ {
+  "id": "rotator_cuff",
+  "name": "Rotator cuff",
+  "latin": "Supraspinatus, infraspinatus, teres minor, subscapularis",
+  "zones": [
+   "deltoid-lateral",
+   "back-infraspinatus",
+   "deltoid-anterior"
+  ],
+  "region": "shoulder",
+  "job": "These four small muscles hold the ball of your shoulder in its shallow socket while the bigger muscles move the arm. They work in almost every arm movement, from brushing your hair to throwing a ball.",
+  "find": "You cannot feel most of it, because it sits under the rounded cap of the shoulder and against the shoulder blade. The parts you can reach are above and below the bony ridge across the back of your shoulder blade.",
+  "feel": "Reach over and rest your fingers just above that ridge. Start to lift the arm on that side away from your body, only a few centimeters. The area firms up, but the flat muscle on top and the shoulder cap switch on at about the same moment, so you are feeling a group at work.",
+  "glide": "The ball should roll and turn smoothly while your arm lifts, with no catch. Compare left with right, because your own other side is a better guide than any one number.",
+  "team": "It centers the ball while the shoulder cap, chest and big back muscles do the heavy moving.",
+  "trouble": "An overworked cuff often aches on the outside of the shoulder, hurts when you reach up or behind you, and hurts when you lie on it. A stiffening joint, the biceps tendon or a neck nerve can feel the same there.",
+  "weak": "Real weakness shows as an arm you cannot lift or hold up, and if that starts suddenly or after a fall, get it checked within days. Pain alone can also do it: in 14 people with sore shoulders, numbing the pain made them stronger within minutes, whether or not the cuff was torn.",
+  "strong": [
+   "wall_press",
+   "band_turnout",
+   "light_raise",
+   "wall_slide"
+  ],
+  "ease": [
+   "cross_body",
+   "stick_turnout",
+   "ball_back_shoulder"
+  ],
+  "myth": {
+   "say": "If a scan shows wear or a tear, that is the cause of my pain.",
+   "truth": "In 602 adults aged 41 to 76, scans showed cuff changes in 96 of 100 shoulders with no current pain, and 98 of 100 painful ones. A scan is only one clue, though a sudden loss of strength after an injury still needs checking."
+  },
+  "sources": [
+   {
+    "t": "StatPearls, rotator cuff, 2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28722874/"
+   },
+   {
+    "t": "Shoulder scans in 602 Finnish adults, 2026",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12910452/"
+   },
+   {
+    "t": "Ben-Yishay, pain and shoulder strength, 1994",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/7971520/"
+   },
+   {
+    "t": "Reed, which shoulder muscle starts the lift, 2013",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23265661/"
+   }
+  ]
+ },
+ {
+  "id": "infraspinatus",
+  "name": "Shoulder blade turn-out muscle",
+  "latin": "Infraspinatus, part of the rotator cuff",
+  "zones": [
+   "back-infraspinatus"
+  ],
+  "region": "shoulder",
+  "job": "It turns your arm outward and helps hold the ball in the socket. It works when you reach back for a seat belt, comb the back of your hair or slow your arm after a throw.",
+  "find": "Reach over your other shoulder and find the bony ridge across the shoulder blade. The flat, meaty area just below that ridge is this muscle.",
+  "feel": "Your partner rests a flat hand below the ridge. Tuck your elbow to your side, bend it, and press the back of your hand out into a door frame, gently. The flat area firms up.",
+  "glide": "With your elbow at your side, your forearm should swing out like a door. About 60 degrees is average for adults with no shoulder pain, and anywhere from 45 to 75 is common.",
+  "team": "It turns the arm out with the back of the shoulder, against the chest and big back muscles, which turn it in.",
+  "trouble": "An overworked one gives a deep ache in the shoulder blade or down the outer upper arm, and is tender when pressed. A stiffening joint, sore rotator cuff tendons or a neck nerve can feel the same there.",
+  "weak": "Real weakness shows as a forearm that drifts back in when you try to hold it turned out. Pain alone does this too: when researchers caused brief shoulder pain in 17 healthy people, their turn-out force dropped by about a third.",
+  "strong": [
+   "band_turnout",
+   "band_row"
+  ],
+  "ease": [
+   "cross_body",
+   "ball_back_shoulder",
+   "stick_turnout"
+  ],
+  "myth": {
+   "say": "If my upper arm hurts, the problem is in my upper arm.",
+   "truth": "When this shoulder blade muscle was irritated on purpose, 10 of 12 people felt the pain only in the outer, back part of the upper arm. So press here too when the arm aches."
+  },
+  "sources": [
+   {
+    "t": "Pain put into the infraspinatus is felt in the arm, 2000",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/10833557/"
+   },
+   {
+    "t": "Shoulder pain lowers infraspinatus force, 2013",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22939406/"
+   },
+   {
+    "t": "Gill, shoulder movement in 2,404 adults, 2020",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7549223/"
+   }
+  ]
+ },
+ {
+  "id": "lats",
+  "name": "Big back muscle and its helper",
+  "latin": "Latissimus dorsi and teres major",
+  "zones": [
+   "back-lats",
+   "back-teres-major"
+  ],
+  "region": "upback",
+  "job": "They pull your arm down, back and in. They work when you pull yourself up, start a mower, or carry shopping close to your side.",
+  "find": "Raise your arm a little and gently take hold of the thick fold at the back of your armpit, not the hollow in front of it. Follow it down the side of your back toward your waist. The helper is the smaller firm lump at the lower outer edge of your shoulder blade.",
+  "feel": "Hold that fold with your other hand. Press the hand on that side down onto a table, or pull that elbow down toward your hip. The fold firms up under your fingers.",
+  "glide": "They lengthen when your arms go overhead. Try to reach up without your low back arching, and expect a little less height as you get older.",
+  "team": "They pull down and back with the back of the shoulder and the muscles between the blades, and work against the shoulder cap, which lifts the arm.",
+  "trouble": "Overworked ones ache along the side of the back or behind the armpit after pulling or digging. A rib, lung or kidney problem can feel the same, so pain with fever, breathlessness, blood in your urine or a catch on every breath needs medical help straight away.",
+  "weak": "Real weakness shows as trouble pulling a heavy door shut or pushing down on chair arms to stand. Losing this muscle to surgery costs surprisingly little in daily life, so other muscles hide a lot and a weak feeling proves little.",
+  "strong": [
+   "band_row"
+  ],
+  "ease": [
+   "rock_back",
+   "wall_slide",
+   "chair_extension"
+  ],
+  "myth": {
+   "say": "You need a wide grip to work your lats.",
+   "truth": "A 2026 review of 23 studies found no steady effect of grip width on pull-downs, and pull-ups were much the same with any grip. In seated rows, elbows closer to your sides seemed to work them a bit more."
+  },
+  "sources": [
+   {
+    "t": "StatPearls, latissimus dorsi, 2023",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28846224/"
+   },
+   {
+    "t": "Which exercises work the lats, review, 2026",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13510307/"
+   }
+  ]
+ },
+ {
+  "id": "biceps",
+  "name": "Front of the upper arm",
+  "latin": "Biceps brachii, with brachialis underneath",
+  "zones": [
+   "biceps"
+  ],
+  "region": "arm",
+  "job": "The biceps turns your palm up and helps bend your elbow. It works when you turn a screwdriver, lift a mug or carry a child.",
+  "find": "Bend your elbow with your palm up and feel the bulge on the front of your upper arm. The firm cord in the bend of your elbow is its lower tendon, so touch it lightly, because a pulse runs beside it.",
+  "feel": "Hold the bulge, bend your elbow halfway, and slowly turn your palm from facing down to facing up. The bulge rises and hardens as the palm turns up.",
+  "glide": "It lengthens when your elbow is straight and your arm drifts behind you. Your elbow should go straight, or very nearly, and bend until your hand is close to your shoulder.",
+  "team": "It bends the elbow with a deeper muscle underneath it and one in the forearm, against the back of the upper arm, which straightens it.",
+  "trouble": "An overworked one aches in the front of the upper arm, or at the front of the shoulder where its long tendon runs. Sore rotator cuff tendons or a neck nerve can feel the same, and a sudden pop with bruising or a new bulge needs checking within days.",
+  "weak": "Real weakness shows as trouble turning a stiff key or screwdriver, or holding shopping with a bent elbow. After hard new exercise a sore biceps is weaker for some days, so check again once the soreness has gone.",
+  "strong": [
+   "band_row"
+  ],
+  "ease": [],
+  "myth": {
+   "say": "The biceps does all the work of bending the elbow.",
+   "truth": "In 15 young men, the biceps, the muscle under it and a forearm muscle all worked hard, whichever way the palm faced. Turning the palm up is where the biceps stands out."
+  },
+  "sources": [
+   {
+    "t": "StatPearls, biceps, 2024",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30137823/"
+   },
+   {
+    "t": "Three muscles that bend the elbow, 2018",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29409427/"
+   },
+   {
+    "t": "Biceps tendon ruptures, review, 2010",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20631471/"
+   }
+  ]
+ },
+ {
+  "id": "triceps",
+  "name": "Back of the upper arm",
+  "latin": "Triceps brachii",
+  "zones": [
+   "triceps"
+  ],
+  "region": "arm",
+  "job": "It straightens your elbow. It works when you push up out of a chair, push a door or put something on a high shelf.",
+  "find": "Let your arm hang and feel the back of it, from the armpit down to the point of your elbow. Straighten the elbow hard and a horseshoe shape stands out.",
+  "feel": "Put your other hand on the back of the arm. Press your palm down on a table with the elbow a little bent. The back of the arm hardens.",
+  "glide": "It lengthens most when your arm is overhead with the elbow bent, as if to scratch your upper back. Your elbow should bend until the forearm nearly meets the upper arm.",
+  "team": "It pushes with the chest and the front of the shoulder, and works against the front of the upper arm, which bends the elbow.",
+  "trouble": "An overworked one aches in the back of the arm, or just above the point of the elbow after lots of pushing. A neck nerve or a swollen, sore elbow tip can feel the same there, and a hot, red elbow or fever needs a check the same day.",
+  "weak": "Real weakness shows as trouble pushing up from a chair or holding a push with a straight arm. If it comes with neck pain or tingling fingers, get it checked soon, because a neck nerve feeds this muscle, but tiredness alone is not proof.",
+  "strong": [
+   "push_up_incline",
+   "overhead_press"
+  ],
+  "ease": [
+   "wall_slide"
+  ],
+  "myth": {
+   "say": "Pushing down with heavy weight is the best way to build it, because you can use more weight.",
+   "truth": "In 21 adults over 12 weeks, training with the arm overhead grew it about 1.4 times as much, even with lighter weights. That is one small study, and your shoulder has to be happy overhead first."
+  },
+  "sources": [
+   {
+    "t": "StatPearls, triceps, 2023",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30725681/"
+   },
+   {
+    "t": "Maeo, overhead or arm-down triceps training, 2023",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35819335/"
+   },
+   {
+    "t": "Which neck nerve feeds which arm muscle, 2021",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33748550/"
+   }
+  ]
+ },
+ {
+  "id": "forearm",
+  "name": "Gripping and hand-lifting muscles",
+  "latin": "Wrist and finger flexors (palm side) and extensors (back-of-hand side)",
+  "zones": [
+   "forearm"
+  ],
+  "region": "arm",
+  "job": "The palm side closes your fingers and bends your wrist, and the other side lifts your hand and holds the wrist steady while you grip. They work when you open a jar, carry bags, type or use a mouse.",
+  "find": "Rest your forearm on a table, palm down: the lifting muscles are on top, starting at the bony bump on the outside of your elbow. Turn your palm up and the gripping muscles are the soft bulk on the inner side.",
+  "feel": "Hold the top of your forearm just below the elbow and lift your hand off the table. It firms up. Now make a fist and notice that both sides harden, because the top side steadies the wrist while the palm side grips.",
+  "glide": "With your elbow straight, the palm side lengthens as your hand bends back and the top side lengthens as your hand drops. Most people stop a little short of a right angle each way.",
+  "team": "The two sides work against each other to move the wrist, and work together every time you grip.",
+  "trouble": "Overworked ones ache near the outer or inner bump of the elbow, and hurt when you grip, lift a pan or shake hands. A nerve in the wrist, arm or neck can feel the same, more so if there is tingling or numbness in your fingers.",
+  "weak": "Real weakness shows as dropping things, or a hand you cannot lift at the wrist, and if that comes on suddenly it needs urgent help. A sore elbow makes you let go early, so a weak grip with pain is not proof.",
+  "strong": [
+   "wrist_hold",
+   "wrist_lower",
+   "band_row"
+  ],
+  "ease": [
+   "forearm_press"
+  ],
+  "myth": {
+   "say": "Pain on the outside of the elbow never goes away unless you get a shot.",
+   "truth": "In studies, about 90 of 100 people with it who had no active treatment felt much better or fully recovered by one year. In one study, a steroid shot did worse than a dummy shot after a year, and the pain came back more often."
+  },
+  "sources": [
+   {
+    "t": "StatPearls, forearm muscles, 2023",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30725660/"
+   },
+   {
+    "t": "What happens to untreated tennis elbow, review, 2022",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34874323/"
+   },
+   {
+    "t": "Coombes, steroid shot or physiotherapy for tennis elbow, 2013",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23385272/"
+   }
+  ]
+ },
+ {
+  "id": "hand",
+  "name": "Hand and thumb muscles",
+  "latin": "Thenar, hypothenar, interosseous and lumbrical muscles",
+  "zones": [
+   "hands"
+  ],
+  "region": "arm",
+  "job": "They spread and close your fingers and bring your thumb across to meet them. You use them to button a shirt, turn a key, hold a pen or type.",
+  "find": "Feel the soft pad at the base of your thumb on the palm side, and the smaller pad below your little finger. Your fingers themselves are almost all bone and cord, because the muscles that curl and lift them sit in your forearm and palm.",
+  "feel": "Rest a fingertip of your other hand on the thumb pad and press your thumb and little finger together, gently. The pad firms up. Then pinch your thumb against the side of your first finger, and feel the bulge that rises between them on the back of your hand.",
+  "glide": "Your thumb should reach across to the base of your little finger, and your fingers should curl into a full fist and open flat. Compare both hands.",
+  "team": "They do the fine work while the forearm muscles give most of the power, and a steady wrist lets both grip well.",
+  "trouble": "Overworked ones ache in the thumb pad or palm after lots of gripping, texting or tool use. A worn thumb joint, a tendon or a squeezed nerve can feel the same, and numb or tingling fingers point more toward a nerve. Swollen joints that stay stiff for most of the morning need a doctor soon.",
+  "weak": "Real weakness shows as a pinch that gives way, or a thumb pad that looks flatter than the other one. Either needs a doctor soon, because a nerve may be the reason. A sore hand grips less too, so a weak grip alone is not proof. New clumsy hands need a doctor the same day, and sudden weakness on one side needs emergency help now.",
+  "strong": [],
+  "ease": [
+   "forearm_press"
+  ],
+  "myth": {
+   "say": "Cracking your knuckles gives you arthritis.",
+   "truth": "In 215 people aged 50 to 89 who had a hand X-ray, hand arthritis was about as common in knuckle crackers as in everyone else, 18 of 100 against 22 of 100. It was one study that relied on memory, so it is a good clue and not the last word."
+  },
+  "sources": [
+   {
+    "t": "Muscles inside the hand, StatPearls, 2025",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30969632/"
+   },
+   {
+    "t": "Knuckle cracking and hand arthritis, 2011",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21383216/"
+   },
+   {
+    "t": "Squeezed nerve at the wrist, StatPearls, 2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32965906/"
+   }
+  ]
+ },
+ {
+  "id": "abs",
+  "name": "Front belly muscle",
+  "latin": "Rectus abdominis",
+  "zones": [
+   "abs"
+  ],
+  "region": "belly",
+  "job": "It pulls your ribs and pelvis toward each other and stops your back from arching too far. It works when you sit up in bed, push something heavy or brace for a bump.",
+  "find": "Lie on your back with your knees bent and lay your fingers beside your belly button. The muscle runs in two long strips from your ribs to the front of your pelvis.",
+  "feel": "Keep your fingers there and lift your head and shoulders just off the floor. Both strips firm up under your fingers, then soften as you lie back.",
+  "glide": "It lengthens when you lean back or lie on your front propped on your elbows. The front of your body should open smoothly, with a mild stretch and no pinch in the low back.",
+  "team": "It bends you forward with the side belly muscles, and works against the long muscles beside your spine.",
+  "trouble": "A sore one hurts in one small spot, and hurts more when you lift your head and tense it. Problems inside the belly can feel the same, so pain that keeps building, or comes with fever, vomiting, blood, a hard belly or a lump, needs medical help straight away.",
+  "weak": "Real weakness shows as needing your hands to sit up in bed. Sit-ups are hard for many people and also need strong hips, so struggling with them is not proof. A ridge that pokes up along the middle when you try is a gap between the two strips, common after pregnancy, and worth showing to someone.",
+  "strong": [
+   "push_up_incline"
+  ],
+  "ease": [
+   "cat_camel",
+   "chair_extension"
+  ],
+  "myth": {
+   "say": "Belly exercises burn belly fat.",
+   "truth": "In 24 people, six weeks of belly exercises built staying power but did not shrink belly fat. One later study of 16 men doing long, hard sessions did find a small extra loss, so do them for strength and do not count on them for fat."
+  },
+  "sources": [
+   {
+    "t": "Vispute, belly exercise and belly fat, 2011",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21804427/"
+   },
+   {
+    "t": "Belly endurance training and trunk fat, 2023",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38010201/"
+   },
+   {
+    "t": "Chronic abdominal wall pain, review, 2016",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26883414/"
+   }
+  ]
+ },
+ {
+  "id": "obliques",
+  "name": "Side belly muscles",
+  "latin": "External and internal obliques",
+  "zones": [
+   "obliques",
+   "abs"
+  ],
+  "region": "belly",
+  "job": "They turn your body, bend you sideways and stop you being pulled over. They work when you carry a bag in one hand, rake leaves or roll over in bed.",
+  "find": "Put your hands on your sides, between the bottom ribs and the top of your hips. Cough gently and you feel them jump.",
+  "feel": "Lie on your back with your knees bent, one hand on each side of your waist. Lift one shoulder a little toward the opposite knee. Both sides firm up, because one side's outer layer works with the other side's inner layer.",
+  "glide": "One side lengthens when you lean or turn the other way. Sitting tall, most people can turn the chest about halfway to facing sideways.",
+  "team": "They turn you with help from the big back muscle, while the muscles beside your spine keep you steady.",
+  "trouble": "A strained one gives a sharp catch in your side when you twist, cough or laugh. A rib, kidney or belly problem can feel the same, so pain in waves, or with fever, vomiting or blood in your urine, needs medical help straight away.",
+  "weak": "Real weakness shows as trouble rolling over in bed, or turning your body against a pull such as a stiff sliding door. A sore side holds back your twist as well, so a weak feeling is not proof.",
+  "strong": [
+   "bird_dog",
+   "push_up_incline"
+  ],
+  "ease": [
+   "cat_camel"
+  ],
+  "myth": null,
+  "sources": [
+   {
+    "t": "Kumar, which muscles turn the trunk, 2002",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/12121688/"
+   },
+   {
+    "t": "Ekstrom, trunk and hip muscles in nine exercises, 2007",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18560185/"
+   },
+   {
+    "t": "Side strain in a tennis player, 2006",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16632581/"
+   }
+  ]
+ },
+ {
+  "id": "deep_belly_diaphragm",
+  "name": "Deep belly and breathing muscle",
+  "latin": "Transversus abdominis and diaphragm",
+  "zones": [
+   "abs",
+   "obliques"
+  ],
+  "region": "belly",
+  "job": "The diaphragm is a dome under your ribs that pulls air in, and the deep belly muscle wraps your waist like a wide belt. Together they press on your belly from inside to steady your trunk when you lift, cough or move your arm fast.",
+  "find": "For the deep belly, press gently just inside the bony points at the front of your hips. You cannot touch the diaphragm, but you can feel its work with your hands around your lowest ribs.",
+  "feel": "Lie down with your hands around your lowest ribs and breathe in slowly. Your ribs and belly widen. Then move your fingers just inside the hip points and say a long, slow sss: you should feel a gentle, flat firming, not a bulge.",
+  "glide": "In healthy adults the dome drops about 1 centimeter or more on an easy breath, and about 4 or more on a deep one. On an easy breath your belly and lower ribs usually widen together, and your shoulders stay fairly still.",
+  "team": "They work with the pelvic floor and the back muscles to steady your trunk, and the belly muscles push the dome back up when you blow out hard.",
+  "trouble": "After hard coughing or breathing they can ache under the ribs or around the waist. Lung, heart, stomach and gallbladder trouble can feel the same, so sudden breathlessness or chest pain needs emergency help now.",
+  "weak": "Real weakness of the diaphragm shows as breathlessness, often worse lying flat, and that needs a doctor soon. A deep belly muscle that is hard to feel is common and proves nothing.",
+  "strong": [
+   "bird_dog",
+   "glute_bridge"
+  ],
+  "ease": [
+   "cat_camel",
+   "walk"
+  ],
+  "myth": {
+   "say": "You must learn to switch on your deep belly muscle to fix a sore back.",
+   "truth": "A large review found that training the deep trunk muscles worked about as well as other exercise for long-lasting back pain, not better. So pick the kind you will keep doing."
+  },
+  "sources": [
+   {
+    "t": "Hodges, the diaphragm steadies you when you move, 1997",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/9423192/"
+   },
+   {
+    "t": "Boussuges, how far the diaphragm moves, 2009",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19017880/"
+   },
+   {
+    "t": "Saragiotto, deep trunk exercise for back pain, Cochrane, 2016",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26742533/"
+   }
+  ]
+ },
+ {
+  "id": "serratus_anterior",
+  "name": "Side-of-the-ribs muscle",
+  "latin": "Serratus anterior",
+  "zones": [
+   "back-lats",
+   "chest-lower",
+   "obliques"
+  ],
+  "region": "upback",
+  "job": "It holds your shoulder blade flat on your ribs, slides it forward and turns it up as your arm rises. It works when you push a trolley, throw a punch or reach for something far away.",
+  "find": "Raise your arm in front of you and feel the side of your ribs, just below your armpit, between the chest muscle and the big back muscle. The finger-like strips over the ribs are this muscle.",
+  "feel": "Put your other hand flat on those ribs. Push your fist into a wall with your elbow straight, then reach a little further, as if pushing the wall away. The strips firm up under your hand.",
+  "glide": "The blade should slide forward around your ribs as you reach, and swing out and up as your arm lifts. At a full reach overhead, its bottom corner sits near the side of your ribs.",
+  "team": "It turns the blade up with the top and lower parts of the trapezius, the big flat muscle of the upper back. It works against the muscles between the blades, which pull it back.",
+  "trouble": "An overworked one gives a sore patch on the side of the ribs, often after a lot of pushing, punching or coughing. A rib, lung or heart problem can feel the same, so side pain with breathlessness, fever or a catch on every breath needs medical help straight away.",
+  "weak": "Real weakness, often from a hurt nerve, shows as a blade that lifts off the ribs like a wing when you push a wall. A slightly uneven blade is common in people with no pain, so it is not proof.",
+  "strong": [
+   "wall_slide",
+   "push_up_incline",
+   "light_raise",
+   "overhead_press"
+  ],
+  "ease": [
+   "cat_camel"
+  ],
+  "myth": {
+   "say": "Only special push-ups can train this muscle.",
+   "truth": "In 20 healthy people, sliding the arms up a wall worked it about as hard as the extra push at the top of a wall push-up. It worked harder still as the arms went higher."
+  },
+  "sources": [
+   {
+    "t": "StatPearls, serratus anterior, 2024",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30285352/"
+   },
+   {
+    "t": "Hardwick, wall slide and serratus anterior, 2006",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17193867/"
+   },
+   {
+    "t": "StatPearls, long thoracic nerve, 2023",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30571017/"
+   }
+  ]
+ }
+]

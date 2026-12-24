@@ -1,0 +1,1698 @@
+[
+ {
+  "id": "press_side_hip",
+  "region": "hip",
+  "zones": [
+   "gluteal-medius"
+  ],
+  "who": "self",
+  "name": "Press the side of the hip",
+  "secs": 45,
+  "asks": "Does pressing the bony side of the hip bring on your pain?",
+  "setup": "Lie on your good side with a pillow between your knees.",
+  "do": [
+   "Put your hand on the outside of your sore hip. Find the hard bump at the widest part.",
+   "Press on and just behind the bump with two fingers, as hard as a stiff doorbell.",
+   "Hold for 5 seconds. Ask yourself: is that the pain I know?",
+   "Roll over if you can, and press the same spot on the other hip."
+  ],
+  "look": "You are after your own familiar pain, not just any soreness. Compare with the other hip.",
+  "normal": "Firm pressure feels a bit tender on both sides, about the same.",
+  "answers": [
+   {
+    "v": "mine",
+    "t": "Yes, that is my pain",
+    "means": "A small nudge toward sore tendons at the side of the hip. Many sore hips are tender here, so it is not proof.",
+    "fit": {
+     "glutetendon": 1
+    }
+   },
+   {
+    "v": "both",
+    "t": "A bit sore, same on both sides",
+    "means": "Most people are a little tender here, so this says nothing.",
+    "fit": {}
+   },
+   {
+    "v": "none",
+    "t": "No, pressing does not bring it on",
+    "means": "A fair clue away from the side-of-hip tendons.",
+    "fit": {
+     "glutetendon": -2
+    }
+   },
+   {
+    "v": "unsure",
+    "t": "Not sure",
+    "means": "No problem. This one stays out of the ranking.",
+    "fit": {}
+   }
+  ],
+  "trust": "fair",
+  "why_trust": "In 65 people checked against scans, pressing was sore in 80% of those with changed side-of-hip tendons. It is better at making this unlikely than at proving it.",
+  "source": {
+   "t": "Grimaldi and others, side of hip tests, 2017",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27633027/"
+  },
+  "not_if": "Skip it after a fall onto that hip, or if the skin there is bruised, hot or swollen.",
+  "stop": "Stop if the pain climbs past 5 out of 10.",
+  "red": null
+ },
+ {
+  "id": "move_hip_turn_partner",
+  "region": "hip",
+  "zones": [
+   "adductors",
+   "gluteal-maximus",
+   "gluteal-medius"
+  ],
+  "who": "partner",
+  "name": "Gentle hip turn, both sides",
+  "secs": 90,
+  "asks": "Does the sore hip turn less far than the other one?",
+  "setup": "The sore person lies on their back and goes floppy, and you kneel beside the leg.",
+  "do": [
+   "Start with the comfortable leg. Lift it so the hip and knee are both bent, like sitting in a chair.",
+   "Hold under the knee and under the heel, as gently as holding a sleeping baby.",
+   "Keep the thigh still. Slowly swing the foot outwards, away from the other leg. That turns the hip inwards.",
+   "Stop at the first firm feel or the first pain. Never push past it.",
+   "Do the sore leg the same way. Compare how far each foot swung."
+  ],
+  "look": "Watch how far the foot travels on each side. Ask where they feel it: groin, buttock or side of the hip.",
+  "normal": "Both feet swing out about the same, with a soft stop and no pain. Every body has its own range.",
+  "answers": [
+   {
+    "v": "less",
+    "t": "The sore side turns clearly less",
+    "means": "A fair clue toward a stiff or irritated hip joint.",
+    "fit": {
+     "hipjoint": 2
+    }
+   },
+   {
+    "v": "hurts",
+    "t": "Turns the same, but hurts in the groin",
+    "means": "A small nudge toward the hip joint. Sore hips of many kinds hurt with this.",
+    "fit": {
+     "hipjoint": 1
+    }
+   },
+   {
+    "v": "same",
+    "t": "Both the same, no pain",
+    "means": "A fair clue away from the hip joint, though it does not rule it out.",
+    "fit": {
+     "hipjoint": -2
+    }
+   },
+   {
+    "v": "unsure",
+    "t": "Not sure, or both hips are sore",
+    "means": "No problem. This one stays out of the ranking.",
+    "fit": {}
+   }
+  ],
+  "trust": "fair",
+  "why_trust": "In a review of 1,110 people, a hip that turned in less raised the odds of hip wear about 3 times. Trained people did that test, so count your version for a bit less.",
+  "source": {
+   "t": "Metcalfe and others, review of hip wear signs, 2019",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7583647/"
+  },
+  "not_if": "Skip it with a hip replacement, hip surgery in the last 3 months, a recent fall, a suspected break, or a hip that is hot, swollen or too sore to move.",
+  "stop": "Stop at any sharp catch, or if they tense up and cannot let go.",
+  "red": null
+ },
+ {
+  "id": "move_figure_four",
+  "region": "hip",
+  "zones": [
+   "gluteal-medius",
+   "adductors",
+   "gluteal-maximus"
+  ],
+  "who": "self",
+  "name": "Figure four, lying down",
+  "secs": 60,
+  "asks": "When the leg falls out to the side, where do you feel it?",
+  "setup": "Lie on your back on a bed with both legs straight.",
+  "do": [
+   "Rest the ankle of your sore leg on the other thigh, just above the knee.",
+   "Let the sore knee drop out to the side under its own weight. Do not push it down.",
+   "Wait 5 seconds. Put one finger where you feel it most.",
+   "Do the other leg and compare."
+  ],
+  "look": "The place matters more than how low the knee goes. Point to it: side of the hip, or front and groin.",
+  "normal": "A mild pull in the inner thigh or groin, much the same on both sides.",
+  "answers": [
+   {
+    "v": "side",
+    "t": "My pain, at the side of the hip",
+    "means": "A fair clue toward sore tendons at the side of the hip.",
+    "fit": {
+     "glutetendon": 2,
+     "hipjoint": -1
+    }
+   },
+   {
+    "v": "front",
+    "t": "My pain, in the groin or front of the hip",
+    "means": "A small nudge toward the hip joint. This spot can hurt for many reasons.",
+    "fit": {
+     "hipjoint": 1
+    }
+   },
+   {
+    "v": "none",
+    "t": "No pain, only a mild pull",
+    "means": "A small nudge away from both the joint and the side tendons.",
+    "fit": {
+     "glutetendon": -1,
+     "hipjoint": -1
+    }
+   },
+   {
+    "v": "unsure",
+    "t": "Somewhere else, or not sure",
+    "means": "No problem. This one stays out of the ranking.",
+    "fit": {}
+   }
+  ],
+  "trust": "fair",
+  "why_trust": "In 84 people, side-of-hip pain with this move was right about 8 times in 10, both ways. But 23 of them had no hip pain at all, which makes a test look better than it is.",
+  "source": {
+   "t": "Fearon and others, side of hip pain, 2013",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22983121/"
+  },
+  "not_if": "Skip it with a hip replacement, after a fall, or if you cannot get the ankle up without a struggle.",
+  "stop": "Stop if you feel a sharp catch or a clunk with pain.",
+  "red": null,
+  "group": "side_hip_load"
+ },
+ {
+  "id": "move_sit_back_squat",
+  "region": "hip",
+  "zones": [
+   "gluteal-maximus",
+   "adductors",
+   "gluteal-medius"
+  ],
+  "who": "self",
+  "name": "Sit-back squat, where is it?",
+  "secs": 45,
+  "asks": "Does bending the hip with your weight on it bring on your hip pain?",
+  "setup": "Stand holding a kitchen counter, with a chair behind you and your feet as wide as your hips.",
+  "do": [
+   "Push your bottom back, as if to sit on the chair. Go only as low as is comfortable.",
+   "Pause for 2 seconds. Notice where you feel it.",
+   "Stand up. Do 3 slow ones."
+  ],
+  "look": "Put your hand on the sore place at the bottom of the squat: back of the hip, or front and groin.",
+  "normal": "You feel your thighs and buttocks working, with no pain in the hip.",
+  "answers": [
+   {
+    "v": "back",
+    "t": "Pain at the back of the hip or buttock",
+    "means": "A fair clue toward the hip joint.",
+    "fit": {
+     "hipjoint": 2
+    }
+   },
+   {
+    "v": "front",
+    "t": "Pain in the groin or front of the hip",
+    "means": "A small nudge toward the hip joint.",
+    "fit": {
+     "hipjoint": 1
+    }
+   },
+   {
+    "v": "none",
+    "t": "No hip pain",
+    "means": "This tells us very little. Most people with a worn hip can do it without this pain.",
+    "fit": {}
+   },
+   {
+    "v": "unsure",
+    "t": "Somewhere else, or not sure",
+    "means": "No problem. This one stays out of the ranking.",
+    "fit": {}
+   }
+  ],
+  "trust": "fair",
+  "why_trust": "Pain at the back of the hip raised the odds of hip wear about 6 times, though the true figure could be anywhere from 1 to 29. Only 1 in 4 worn hips showed it.",
+  "source": {
+   "t": "Metcalfe and others, review of hip wear signs, 2019",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7583647/"
+  },
+  "not_if": "Skip it if you cannot stand evenly on both legs, or after a recent fall.",
+  "stop": "Stop if the pain climbs past 5 out of 10 or the leg feels like it may give way.",
+  "red": null
+ },
+ {
+  "id": "strong_knee_squeeze",
+  "region": "hip",
+  "zones": [
+   "adductors"
+  ],
+  "who": "self",
+  "name": "Knee squeeze",
+  "secs": 45,
+  "asks": "Does working the inner thigh muscles bring on your groin pain?",
+  "setup": "Lie on your back with your knees bent, feet flat, and a rolled towel or two fists between your knees.",
+  "do": [
+   "Squeeze gently first, like holding an orange without crushing it.",
+   "Build up over 3 seconds to a firm squeeze. Hold for 5 seconds.",
+   "Let go slowly. Notice where you felt it. Once or twice is enough."
+  ],
+  "look": "Is it your known pain, high up on the inner thigh or in the groin? Note which side.",
+  "normal": "Both inner thighs work hard and nothing hurts.",
+  "answers": [
+   {
+    "v": "groin",
+    "t": "Yes, it brings on my groin pain",
+    "means": "A small nudge toward a strained groin muscle. A sore hip joint can hurt with this too.",
+    "fit": {
+     "groin": 1
+    }
+   },
+   {
+    "v": "else",
+    "t": "It hurts somewhere else",
+    "means": "This does not point to the groin muscle or away from it.",
+    "fit": {}
+   },
+   {
+    "v": "none",
+    "t": "No pain, even with a firm squeeze",
+    "means": "A fair clue away from the groin muscle.",
+    "fit": {
+     "groin": -2
+    }
+   },
+   {
+    "v": "unsure",
+    "t": "Not sure",
+    "means": "No problem. This one stays out of the ranking.",
+    "fit": {}
+   }
+  ],
+  "trust": "fair",
+  "why_trust": "A 2026 review of 33 studies found this squeeze picks up most groin muscle problems (85 to 93%), but other hip and groin problems set it off too.",
+  "source": {
+   "t": "Badhe and others, review of groin tests, 2026",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43158025/"
+  },
+  "not_if": "Skip it in the first few days after a sudden groin pull, or if there is a bruise or a new lump in the groin.",
+  "stop": "Stop as soon as it turns sharp. You do not need full force.",
+  "red": null,
+  "group": "groin_load"
+ },
+ {
+  "id": "strong_side_leg",
+  "region": "hip",
+  "zones": [
+   "gluteal-medius"
+  ],
+  "who": "partner",
+  "name": "Side leg hold against your hand",
+  "secs": 75,
+  "asks": "Do the muscles at the side of the hip hurt or give way when they work?",
+  "setup": "The sore person lies on their good side, bottom knee bent, top leg straight, and you kneel behind them.",
+  "do": [
+   "Ask them to lift the top leg about a hand and a half off the other one, toes pointing forward.",
+   "Lay your flat hand just above the outside of the knee.",
+   "Press down slowly over 3 seconds, as hard as pushing open a shop door. Hold for 3 seconds. You are not trying to win.",
+   "Ask where they feel it. If lying on the sore side is bearable, test the other leg too."
+  ],
+  "look": "Ask if it is their known pain, right at the side of the hip. Then compare: does one leg sink much sooner?",
+  "normal": "The leg holds steady, the muscle works, and it does not hurt.",
+  "answers": [
+   {
+    "v": "pain",
+    "t": "Known pain at the side of the hip",
+    "means": "A fair clue toward sore tendons at the side of the hip. It counts most if pressing there is sore too.",
+    "fit": {
+     "glutetendon": 3
+    }
+   },
+   {
+    "v": "weak",
+    "t": "No pain, but the sore side sinks sooner",
+    "means": "A small nudge toward the hip joint or a nerve. Hands judge strength poorly, so take it lightly. If it is clear and new, have it seen soon.",
+    "fit": {
+     "hipjoint": 1,
+     "hipnerve": 1
+    }
+   },
+   {
+    "v": "fine",
+    "t": "Holds well, no pain",
+    "means": "A fair clue away from the side-of-hip tendons.",
+    "fit": {
+     "glutetendon": -2
+    }
+   },
+   {
+    "v": "unsure",
+    "t": "Not sure",
+    "means": "No problem. This one stays out of the ranking.",
+    "fit": {}
+   }
+  ],
+  "trust": "fair",
+  "why_trust": "Pooling 6 studies, sore to press plus sore on this hold moved the chance of side-of-hip tendon pain from 59% to 96%. Neither being sore moved it to 14%.",
+  "source": {
+   "t": "Kinsella and others, review of side of hip tests, 2024",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37561820/"
+  },
+  "not_if": "Skip it after a fall, after hip surgery in the last 3 months, or if lying on the side is too sore.",
+  "stop": "Stop if the pain climbs past 5 out of 10.",
+  "red": null,
+  "group": "side_hip_load"
+ },
+ {
+  "id": "move_leg_off_bed",
+  "region": "hip",
+  "zones": [
+   "adductors",
+   "quad-rectus-femoris"
+  ],
+  "who": "self",
+  "name": "Lift the straight leg",
+  "secs": 30,
+  "asks": "Can you lift the straight leg off the bed on your own?",
+  "setup": "Lie on your back, with the good knee bent and the sore leg straight.",
+  "do": [
+   "Do the good leg first, so you know what ordinary feels like.",
+   "Keep the sore knee straight. Lift the heel about a hand's length off the bed.",
+   "Hold for 2 seconds and lower it slowly. Once is enough."
+  ],
+  "look": "First, can the leg leave the bed at all? Then notice if it hurts deep in the groin.",
+  "normal": "Both legs lift, and the front of the thigh and hip work a bit.",
+  "answers": [
+   {
+    "v": "fine",
+    "t": "It lifts, no pain",
+    "means": "Good to know, but it does not point to a cause.",
+    "fit": {}
+   },
+   {
+    "v": "groin",
+    "t": "It lifts, but hurts in the groin",
+    "means": "A small nudge toward the hip joint or a groin muscle.",
+    "fit": {
+     "hipjoint": 1,
+     "groin": 1
+    }
+   },
+   {
+    "v": "cant",
+    "t": "It will not lift at all",
+    "means": "This is not one for the ranking. Please have a person look at it today.",
+    "fit": {}
+   },
+   {
+    "v": "unsure",
+    "t": "Not sure",
+    "means": "No problem. This one stays out of the ranking.",
+    "fit": {}
+   }
+  ],
+  "trust": "weak",
+  "why_trust": "Pain with this lift tells little about the cause. But in 133 scans for a hidden hip break, 91% of people with a break had trouble with this lift, and so did many without one.",
+  "source": {
+   "t": "Maksoud and others, hidden hip breaks, 2026",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42715915/"
+  },
+  "not_if": "Skip it after a fall if you cannot stand on the leg. Get emergency help instead.",
+  "stop": "Stop at once if it is sharp.",
+  "red": {
+   "v": "cant",
+   "level": "today",
+   "why": "A leg that will not lift can mean a break, a torn tendon or a nerve that is not working."
+  },
+  "group": "groin_load"
+ },
+ {
+  "id": "press_sit_bone",
+  "region": "thigh",
+  "zones": [
+   "hamstring-biceps-femoris",
+   "hamstring-semitendinosus",
+   "gluteal-maximus"
+  ],
+  "who": "self",
+  "name": "Press the sitting bone",
+  "secs": 45,
+  "asks": "Is the sore spot on the bone you sit on, or lower in the muscle?",
+  "setup": "Lie on your good side with your sore knee pulled up toward your chest.",
+  "do": [
+   "Reach round and find the hard bone low in your buttock. It is the one you feel on a hard bench.",
+   "Press its lower edge with two fingers, as hard as a stiff doorbell. Hold for 5 seconds.",
+   "Now press down the back of the thigh, a hand's width at a time.",
+   "Do the same on the other side."
+  ],
+  "look": "Which place brings on the pain you know: the bone, or the muscle below it?",
+  "normal": "The bone is a bit tender on both sides, and the muscle feels ordinary.",
+  "answers": [
+   {
+    "v": "bone",
+    "t": "My pain is on the sitting bone",
+    "means": "A small nudge toward the tendon where the thigh muscle joins the sitting bone.",
+    "fit": {
+     "sitbone": 1
+    }
+   },
+   {
+    "v": "muscle",
+    "t": "My pain is lower, in the muscle",
+    "means": "A small nudge toward the muscle itself.",
+    "fit": {
+     "hamstring": 1,
+     "sitbone": -1
+    }
+   },
+   {
+    "v": "none",
+    "t": "Neither spot brings it on",
+    "means": "A small nudge away from both. The pain may be coming from somewhere else.",
+    "fit": {
+     "sitbone": -1,
+     "hamstring": -1
+    }
+   },
+   {
+    "v": "unsure",
+    "t": "Not sure",
+    "means": "No problem. This one stays out of the ranking.",
+    "fit": {}
+   }
+  ],
+  "trust": "weak",
+  "why_trust": "A hamstring guide says most people with this tendon problem are sore when the sitting bone is pressed. We found no study of how often pressing gets it right.",
+  "source": {
+   "t": "Sherry, hamstring examination guide, 2012",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3435908/"
+  },
+  "not_if": "Skip it after a sudden pop or a big bruise. Have that seen instead.",
+  "stop": "Stop if pressing sends tingling down the leg.",
+  "red": null,
+  "group": "back_thigh_spot"
+ },
+ {
+  "id": "move_hug_and_straighten",
+  "region": "thigh",
+  "zones": [
+   "hamstring-semitendinosus",
+   "hamstring-biceps-femoris",
+   "hamstring-semimembranosus"
+  ],
+  "who": "self",
+  "name": "Hug the thigh, straighten the knee",
+  "secs": 60,
+  "asks": "Where does it hurt when the back of the thigh is put on a gentle stretch?",
+  "setup": "Lie on your back with the other leg flat on the bed.",
+  "do": [
+   "Hold behind your sore thigh with both hands and bring it toward your chest, as far as is easy.",
+   "Keep the thigh there. Slowly straighten the knee until you feel the first pull. Do not bounce.",
+   "Point to where you feel it most. Then bend the knee and rest.",
+   "Do the other leg and compare."
+  ],
+  "look": "Is it right up at the sitting bone, or in the middle of the muscle? Is it your known pain or just a stretch?",
+  "normal": "A stretch in the middle of the thigh or behind the knee, about the same on both legs.",
+  "answers": [
+   {
+    "v": "sit",
+    "t": "My pain, right at the sitting bone",
+    "means": "A fair clue toward a sore tendon at the sitting bone.",
+    "fit": {
+     "sitbone": 2,
+     "hamstring": -1
+    }
+   },
+   {
+    "v": "mid",
+    "t": "My pain, in the middle of the thigh",
+    "means": "A small nudge toward the thigh muscle itself.",
+    "fit": {
+     "hamstring": 1,
+     "sitbone": -1
+    }
+   },
+   {
+    "v": "stretch",
+    "t": "Just a stretch, same as the other leg",
+    "means": "A small nudge away from both the muscle and its tendon.",
+    "fit": {
+     "sitbone": -1,
+     "hamstring": -1
+    }
+   },
+   {
+    "v": "unsure",
+    "t": "Not sure",
+    "means": "No problem. This one stays out of the ranking.",
+    "fit": {}
+   }
+  ],
+  "trust": "fair",
+  "why_trust": "Trained examiners who did stretches like this on 92 athletes, half with this tendon problem, got steady and fairly accurate results. Doing it slowly on your own has not been tested.",
+  "source": {
+   "t": "Cacchio and others, sitting bone tendon tests, 2012",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22219215/"
+  },
+  "not_if": "Skip it if your pain is at the front of the thigh, after a sudden pull in the last 2 weeks, or with a hip replacement.",
+  "stop": "Stop if tingling or a sharp line of pain runs below the knee.",
+  "red": null,
+  "group": "back_thigh_spot"
+ },
+ {
+  "id": "strong_shoe_off",
+  "region": "thigh",
+  "zones": [
+   "hamstring-biceps-femoris",
+   "hamstring-semitendinosus"
+  ],
+  "who": "self",
+  "name": "Take your shoe off with the other foot",
+  "secs": 45,
+  "asks": "Does working the back-of-thigh muscle bring on your pain?",
+  "setup": "Stand by a wall in loose, flat shoes, one hand on the wall.",
+  "do": [
+   "Turn your sore leg out a little. Set the heel of that shoe against the inner side of your other shoe.",
+   "Pull your sore foot back as if to slide the shoe off. Use the effort you would use at the front door.",
+   "Notice any sharp pain at the back of the thigh.",
+   "Try the other foot and compare."
+  ],
+  "look": "Is there a sharp, known pain in the back of the thigh? Notice if it is in the muscle or high at the sitting bone.",
+  "normal": "The shoe slides off or you feel a light pull, with no pain.",
+  "answers": [
+   {
+    "v": "muscle",
+    "t": "My pain, in the back of the thigh",
+    "means": "A fair clue toward a strained thigh muscle.",
+    "fit": {
+     "hamstring": 2
+    }
+   },
+   {
+    "v": "high",
+    "t": "My pain, high up at the sitting bone",
+    "means": "A small nudge toward the tendon at the sitting bone.",
+    "fit": {
+     "sitbone": 1
+    }
+   },
+   {
+    "v": "none",
+    "t": "No pain",
+    "means": "A small nudge away from a strain at the back of the thigh. An old or mild one can stay quiet.",
+    "fit": {
+     "hamstring": -1
+    }
+   },
+   {
+    "v": "unsure",
+    "t": "Not sure",
+    "means": "No problem. This one stays out of the ranking.",
+    "fit": {}
+   }
+  ],
+  "trust": "fair",
+  "why_trust": "140 footballers with a scan-proven strain did this themselves, and it was right every time. That is too good to trust, as nobody was kept in the dark about who was hurt.",
+  "source": {
+   "t": "Zeren and Oztekin, shoe test, 2006",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16603888/"
+  },
+  "not_if": "Skip it if your pain is at the front of the thigh, if the pull was in the last few days, or if there was a pop or a big bruise.",
+  "stop": "Stop at the first sharp pain. Do not force the shoe.",
+  "red": null,
+  "group": "back_thigh_spot"
+ },
+ {
+  "id": "strong_front_thigh",
+  "region": "thigh",
+  "zones": [
+   "quad-rectus-femoris",
+   "quad-vastus-lateralis",
+   "quad-vastus-medialis"
+  ],
+  "who": "partner",
+  "name": "Hold the knee nearly straight",
+  "secs": 60,
+  "asks": "Does the front of the thigh hurt or fail when it works?",
+  "setup": "The sore person sits on a firm table or high chair with their feet off the floor, and you kneel in front.",
+  "do": [
+   "Ask them to straighten the good knee, stopping just short of straight.",
+   "Lay your flat hand on the shin, just above the ankle.",
+   "Press down slowly over 3 seconds, as hard as closing a stiff drawer. Hold for 3 seconds. You are not trying to win.",
+   "Do the sore leg. Ask where they feel it."
+  ],
+  "look": "First, can they straighten the sore knee at all? Then ask if pressing brings on their known pain in the front of the thigh.",
+  "normal": "Both legs hold steady, the thigh works hard, and it does not hurt.",
+  "answers": [
+   {
+    "v": "muscle",
+    "t": "Known pain in the front of the thigh",
+    "means": "A small nudge toward a strained or overworked thigh muscle.",
+    "fit": {
+     "hamstring": 1
+    }
+   },
+   {
+    "v": "fine",
+    "t": "Holds well, no pain in the thigh",
+    "means": "Good to know, but a mild strain can stay quiet here, so it says little.",
+    "fit": {}
+   },
+   {
+    "v": "cant",
+    "t": "They cannot straighten the knee at all",
+    "means": "This is not one for the ranking. Please have a person look at it today.",
+    "fit": {}
+   },
+   {
+    "v": "unsure",
+    "t": "Pain somewhere else, or not sure",
+    "means": "No problem. This one stays out of the ranking.",
+    "fit": {}
+   }
+  ],
+  "trust": "weak",
+  "why_trust": "A thigh strain guide uses a push like this in the standard exam. We found no study of how accurate it is, at home or in a clinic.",
+  "source": {
+   "t": "Kary, front of thigh strains guide, 2010",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2941577/"
+  },
+  "not_if": "Skip it if your pain is at the back of the thigh, or with a fresh injury, a hot or swollen knee, or recent knee surgery.",
+  "stop": "Stop if the pain climbs past 5 out of 10.",
+  "red": {
+   "v": "cant",
+   "level": "today",
+   "why": "A knee that will not straighten by itself can mean a torn tendon near the kneecap or a nerve that is not working."
+  }
+ },
+ {
+  "id": "touch_thigh",
+  "region": "thigh",
+  "zones": [
+   "quad-vastus-lateralis",
+   "quad-rectus-femoris",
+   "adductors",
+   "hamstring-semitendinosus"
+  ],
+  "who": "partner",
+  "name": "Light touch around the thighs",
+  "secs": 90,
+  "asks": "Is there a patch on the thigh where touch feels different?",
+  "setup": "The sore person sits or lies with bare thighs and closed eyes, and you sit beside them.",
+  "do": [
+   "Use a bit of tissue. Touch as lightly as brushing off a crumb.",
+   "Touch the outer thigh on one side, then the same place on the other. Ask: do they feel the same?",
+   "Do the same for the front, the inner side and the back of the thigh.",
+   "Then just ask, with no touching: any new numbness around your bottom or between your legs? Any new trouble peeing, or holding pee or poo?"
+  ],
+  "look": "Listen for a patch that feels dull, woolly, buzzing or burning on one side only. Note where it is.",
+  "normal": "Each pair of places feels the same.",
+  "answers": [
+   {
+    "v": "patch",
+    "t": "One patch feels dull or buzzy",
+    "means": "A small nudge toward a sensitive nerve. A patch only on the outer thigh often comes from a skin nerve near the front of the hip. If it is new or growing, have it checked soon.",
+    "fit": {
+     "thighnerve": 1,
+     "hamstring": -1
+    }
+   },
+   {
+    "v": "same",
+    "t": "Every place feels the same",
+    "means": "Good to know, but it does not rule a nerve out.",
+    "fit": {}
+   },
+   {
+    "v": "saddle",
+    "t": "New numbness there, or trouble peeing",
+    "means": "This is not one for the ranking. Get emergency help now.",
+    "fit": {}
+   },
+   {
+    "v": "unsure",
+    "t": "Not sure",
+    "means": "No problem. This one stays out of the ranking.",
+    "fit": {}
+   }
+  ],
+  "trust": "weak",
+  "why_trust": "In 54 people, dull feeling at the front of the thigh raised the odds of one pressed nerve 13 times, but it could be anywhere from 2 to 87. They used a pin, and a tissue at home is untested.",
+  "source": {
+   "t": "Suri and others, nerve tests against scans, 2011",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2978791/"
+  },
+  "not_if": "Skip patches of skin with a rash, a scar or a wound. New numbness still needs help.",
+  "stop": null,
+  "red": {
+   "v": "saddle",
+   "level": "emergency",
+   "why": "New numbness there, or new trouble peeing, can mean the nerves to the bladder and bowel are being squeezed, and hours matter."
+  }
+ },
+ {
+  "id": "look_thigh_bruise",
+  "region": "thigh",
+  "zones": [
+   "hamstring-biceps-femoris",
+   "hamstring-semitendinosus",
+   "hamstring-semimembranosus",
+   "quad-rectus-femoris"
+  ],
+  "who": "either",
+  "name": "Look for a bruise or a dent",
+  "secs": 30,
+  "asks": "Is there a sign of a bigger tear?",
+  "setup": "Stand in good light with both thighs bare, using a mirror, a phone photo or your partner's eyes.",
+  "do": [
+   "Only look. Do not press, stretch or test a fresh injury.",
+   "Look at the back and front of both thighs, from the buttock to the knee.",
+   "Compare the two sides for a bruise, a dent or a bunched-up lump.",
+   "Take a photo, so you can compare in two days."
+  ],
+  "look": "Look for a bruise bigger than your palm, or a dent or bulge that the other thigh does not have.",
+  "normal": "Both thighs look alike. A bruise can take a few days to show, so look again.",
+  "answers": [
+   {
+    "v": "big",
+    "t": "Big bruise or dent after a pull or pop",
+    "means": "This may be a bigger tear. Please have a person look at it today, as the best repairs are early ones.",
+    "fit": {
+     "hamstring": 1
+    }
+   },
+   {
+    "v": "small",
+    "t": "A small bruise only",
+    "means": "A small nudge toward a muscle strain.",
+    "fit": {
+     "hamstring": 1
+    }
+   },
+   {
+    "v": "none",
+    "t": "Nothing to see",
+    "means": "This says little. Many strains never bruise, and some bruises come late.",
+    "fit": {}
+   },
+   {
+    "v": "unsure",
+    "t": "Not sure",
+    "means": "No problem. This one stays out of the ranking.",
+    "fit": {}
+   }
+  ],
+  "trust": "weak",
+  "why_trust": "In reports on torn thigh tendons, a large bruise is the telling sign, but it is often not there in the first days. Nobody has measured how well people spot it at home.",
+  "source": {
+   "t": "Bengtzen and others, torn thigh tendon, 2018",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29269079/"
+  },
+  "not_if": "Skip it if the pain came on slowly, with no pull, pop or knock.",
+  "stop": null,
+  "red": {
+   "v": "big",
+   "level": "today",
+   "why": "A tendon torn off the sitting bone is harder to repair the longer it waits."
+  }
+ },
+ {
+  "id": "move_hip_or_knee",
+  "region": "knee",
+  "zones": [
+   "knees",
+   "quad-vastus-medialis",
+   "quad-rectus-femoris"
+  ],
+  "who": "partner",
+  "name": "Is it the knee or the hip?",
+  "secs": 120,
+  "asks": "Does the knee pain come on when only the hip moves?",
+  "setup": "The sore person lies on their back and goes floppy, and you kneel beside the sore leg.",
+  "do": [
+   "First move only the knee. Put a rolled towel under it, then slowly lift and lower the heel a little.",
+   "Now move only the hip. Lift the leg so hip and knee are bent, like sitting in a chair. Hold under the knee and heel.",
+   "Keep the knee bend the same. Swing the foot slowly out, then in.",
+   "Stop at the first firm feel or pain. Ask: is that the knee pain you know?",
+   "Do the other leg and compare how far it swings."
+  ],
+  "look": "Notice which part brought on the known knee pain: moving the knee, or turning the hip. Also notice if this hip turns less than the other.",
+  "normal": "Neither part hurts, and both hips turn about the same.",
+  "answers": [
+   {
+    "v": "hip",
+    "t": "Turning the hip brings on the knee pain",
+    "means": "A fair clue that the knee pain starts in the hip. It turns the knee a little too, so it is not proof.",
+    "fit": {
+     "hipjoint": 2,
+     "kneecap": -1,
+     "kneejoint": -1
+    }
+   },
+   {
+    "v": "knee",
+    "t": "Only moving the knee brings it on",
+    "means": "A small nudge toward the knee itself.",
+    "fit": {
+     "kneejoint": 1,
+     "hipjoint": -1
+    }
+   },
+   {
+    "v": "neither",
+    "t": "Neither one brings it on",
+    "means": "This does not settle it. A hip that turns much less than the other is still worth noting.",
+    "fit": {}
+   },
+   {
+    "v": "unsure",
+    "t": "Not sure",
+    "means": "No problem. This one stays out of the ranking.",
+    "fit": {}
+   }
+  ],
+  "trust": "fair",
+  "why_trust": "Of 443 worn hips, 29% gave pain at the knee that went away once the hip was replaced. How often this home version gets it right has not been tested.",
+  "source": {
+   "t": "Nakamura and others, where hip pain is felt, 2013",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22492057/"
+  },
+  "not_if": "Skip it with a hip or knee replacement, a fresh injury, a suspected break, or a knee that is hot, swollen or locked.",
+  "stop": "Stop at any sharp catch in the groin or the inner side of the knee.",
+  "red": null,
+  "group": "hip_turn"
+ },
+ {
+  "id": "move_slow_squat_point",
+  "region": "knee",
+  "zones": [
+   "knees",
+   "quad-vastus-medialis"
+  ],
+  "who": "self",
+  "name": "Slow squat, point with one finger",
+  "secs": 45,
+  "asks": "Does bending the knees with your weight on them bring it on, and exactly where?",
+  "setup": "Stand with your back near a wall and one hand on something steady.",
+  "do": [
+   "Bend both knees slowly, as if to sit on a high stool.",
+   "Go down until it starts to hurt, or until halfway.",
+   "Stay there for 2 seconds. Point to the pain with one finger, or your palm if it is spread out.",
+   "Come up. Do 3 slow ones."
+  ],
+  "look": "Is the pain around or behind the kneecap, or just below it on the thick cord that runs to the shin?",
+  "normal": "Your thighs work and nothing hurts. Clicks without pain are common.",
+  "answers": [
+   {
+    "v": "around",
+    "t": "Around or behind the kneecap",
+    "means": "A fair clue toward a sore kneecap.",
+    "fit": {
+     "kneecap": 2
+    }
+   },
+   {
+    "v": "below",
+    "t": "Just below the kneecap",
+    "means": "A small nudge toward the tendon below the kneecap.",
+    "fit": {
+     "kneetendon": 1,
+     "kneecap": -1
+    }
+   },
+   {
+    "v": "none",
+    "t": "No knee pain",
+    "means": "A fair clue away from the kneecap. This is where the check is strongest.",
+    "fit": {
+     "kneecap": -3,
+     "kneetendon": -1
+    }
+   },
+   {
+    "v": "unsure",
+    "t": "Somewhere else, or not sure",
+    "means": "No problem. This one stays out of the ranking.",
+    "fit": {}
+   }
+  ],
+  "trust": "fair",
+  "why_trust": "Experts call this the best single test: of people whose squat hurts at the front of the knee, 80% have kneecap pain. A 2013 review found that a pain-free squat cut the odds to about a fifth.",
+  "source": {
+   "t": "Crossley and others, kneecap pain statement, 2016",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4975817/"
+  },
+  "not_if": "Skip it if the knee is hot, very swollen, locked, or gives way.",
+  "stop": "Stop if the pain climbs past 5 out of 10.",
+  "red": null,
+  "group": "knee_bend_load"
+ },
+ {
+  "id": "press_below_kneecap",
+  "region": "knee",
+  "zones": [
+   "knees"
+  ],
+  "who": "self",
+  "name": "Press just below the kneecap",
+  "secs": 40,
+  "asks": "Is the tendon below the kneecap the sore part?",
+  "setup": "Sit with your sore leg out straight on a sofa or bed, with the thigh relaxed.",
+  "do": [
+   "Find the bottom tip of your kneecap.",
+   "Press your thumb on the soft cord just under that tip, as hard as a stiff doorbell. Hold for 3 seconds.",
+   "Move your thumb down the cord, one thumb width at a time.",
+   "Do the other knee and compare."
+  ],
+  "look": "Does one spot bring on the pain you know? Mild soreness on both sides does not count.",
+  "normal": "Slightly tender on both sides. That is ordinary, most of all in people who jump or run.",
+  "answers": [
+   {
+    "v": "mine",
+    "t": "Yes, that is my pain",
+    "means": "A small nudge toward an overworked tendon below the kneecap.",
+    "fit": {
+     "kneetendon": 1
+    }
+   },
+   {
+    "v": "both",
+    "t": "A bit sore, same on both sides",
+    "means": "This is common in healthy knees, so it says nothing.",
+    "fit": {}
+   },
+   {
+    "v": "none",
+    "t": "No, that is not my pain",
+    "means": "A small nudge away from that tendon.",
+    "fit": {
+     "kneetendon": -1
+    }
+   },
+   {
+    "v": "unsure",
+    "t": "Not sure",
+    "means": "No problem. This one stays out of the ranking.",
+    "fit": {}
+   }
+  ],
+  "trust": "fair",
+  "why_trust": "In young players with symptoms, 68% of the tendons that were sore here looked changed on the scan. Without symptoms it was only 36 to 38%. The authors say it finds many but is not specific.",
+  "source": {
+   "t": "Cook and others, pressing the knee tendon, 2001",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1724272/"
+  },
+  "not_if": "Skip it after a fall onto the kneecap, or with a hot, red or open patch of skin there.",
+  "stop": "Stop if the pain climbs past 5 out of 10.",
+  "red": null
+ },
+ {
+  "id": "press_outer_knee",
+  "region": "knee",
+  "zones": [
+   "knees",
+   "quad-vastus-lateralis"
+  ],
+  "who": "self",
+  "name": "Press the outer knee and bend it",
+  "secs": 60,
+  "asks": "Is the sore spot the band on the outer side of the knee?",
+  "setup": "Sit on the edge of a bed with the sore knee bent and the foot on the floor.",
+  "do": [
+   "Find the bony bump on the outer side of your knee, about two finger widths above the joint.",
+   "Rest your thumb on it and press, as firm as a handshake.",
+   "Keep pressing. Slowly slide your foot forward until the knee is almost straight.",
+   "Notice if your pain shows up when the knee is only slightly bent. Try the other knee."
+  ],
+  "look": "Is it the pain you get when you run, on that exact spot, and most of all just before the knee is straight?",
+  "normal": "Pressure, but not your running pain. Both knees feel alike.",
+  "answers": [
+   {
+    "v": "mine",
+    "t": "Yes, that is my running pain",
+    "means": "A small nudge toward the sore outer band that runners get.",
+    "fit": {
+     "outerknee": 1
+    }
+   },
+   {
+    "v": "both",
+    "t": "A bit sore, same on both sides",
+    "means": "Pressing on bone is often tender, so this says nothing.",
+    "fit": {}
+   },
+   {
+    "v": "none",
+    "t": "No, pressing does not bring it on",
+    "means": "A small nudge away from the outer band. It can hide until you have run for a while.",
+    "fit": {
+     "outerknee": -1
+    }
+   },
+   {
+    "v": "unsure",
+    "t": "Somewhere else, or not sure",
+    "means": "No problem. This one stays out of the ranking.",
+    "fit": {}
+   }
+  ],
+  "trust": "weak",
+  "why_trust": "It was described from 221 runners in 1979 and is still in use. We found no study that measured how often it is right.",
+  "source": {
+   "t": "Noble, outer knee pain in runners, 1979",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1859686/"
+  },
+  "not_if": "Skip it after a twist or a knock to the side of the knee, or if the knee is swollen.",
+  "stop": "Stop if the pain climbs past 5 out of 10.",
+  "red": null
+ },
+ {
+  "id": "look_knee_flat",
+  "region": "knee",
+  "zones": [
+   "knees"
+  ],
+  "who": "partner",
+  "name": "Do both knees lie flat?",
+  "secs": 90,
+  "asks": "Does the sore knee go as straight as the other one?",
+  "setup": "The sore person lies on their back with both heels on one rolled towel and nothing under the knees.",
+  "do": [
+   "Ask them to let both legs go heavy for one minute. Do not push the knees down.",
+   "Look from the side, with your eyes level with the knees.",
+   "Compare the gap under each knee. See how many fingers slide under.",
+   "Ask: does it feel stiff, sore, or blocked as if something is in the way?"
+  ],
+  "look": "Look for a sore knee that stays more bent than the other. A gap that is one finger bigger or more counts.",
+  "normal": "Both knees settle to the same height. Some people's knees never lie quite flat, on either side.",
+  "answers": [
+   {
+    "v": "gap",
+    "t": "The sore knee stays more bent",
+    "means": "A small nudge toward a cranky knee joint.",
+    "fit": {
+     "kneejoint": 1,
+     "kneecap": -1
+    }
+   },
+   {
+    "v": "blocked",
+    "t": "It is blocked and will not go straight",
+    "means": "This is not one for the ranking. Please have a person look at it today.",
+    "fit": {}
+   },
+   {
+    "v": "flat",
+    "t": "Both lie the same",
+    "means": "A small nudge away from the joint.",
+    "fit": {
+     "kneejoint": -1
+    }
+   },
+   {
+    "v": "unsure",
+    "t": "Not sure",
+    "means": "No problem. This one stays out of the ranking.",
+    "fit": {}
+   }
+  ],
+  "trust": "fair",
+  "why_trust": "In 279 people with knee trouble, a knee that would not go fully straight was one of the signs that helped pick out joint wear. It was never used on its own.",
+  "source": {
+   "t": "Decary and others, signs of knee wear, 2018",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29781110/"
+  },
+  "not_if": "Skip it after a fresh injury, or if the knee is hot and swollen.",
+  "stop": "Stop if resting like this becomes sore. Put a pillow under the knee.",
+  "red": {
+   "v": "blocked",
+   "level": "today",
+   "why": "A knee that is truly stuck can have a torn piece caught in the joint, and doctors treat that as urgent."
+  }
+ },
+ {
+  "id": "look_knee_heat",
+  "region": "knee",
+  "zones": [
+   "knees"
+  ],
+  "who": "either",
+  "name": "Feel for heat and puffiness",
+  "secs": 45,
+  "asks": "Is the sore knee warmer or puffier than the other one?",
+  "setup": "Sit with both legs out straight and bare, after 10 minutes of rest with no ice, heat or brace.",
+  "do": [
+   "Lay the back of your hand on one knee, then the other. Swap back and forth twice.",
+   "Look at the small hollows on each side of the kneecaps.",
+   "Check if the hollows on the sore side have filled in."
+  ],
+  "look": "Compare the two knees: warmer, redder, or hollows that have gone.",
+  "normal": "Both knees are cooler than the thigh, with the same hollows.",
+  "answers": [
+   {
+    "v": "hot",
+    "t": "Hot and swollen, or hot and red",
+    "means": "Do no more checks on this knee today. Be seen today, or get emergency help if you also have a fever or feel ill.",
+    "fit": {}
+   },
+   {
+    "v": "puffy",
+    "t": "Puffy, but not hot",
+    "means": "A small nudge toward the knee joint and away from the kneecap.",
+    "fit": {
+     "kneejoint": 1,
+     "kneecap": -1
+    }
+   },
+   {
+    "v": "same",
+    "t": "Both look and feel the same",
+    "means": "A small nudge away from the joint. Small amounts of fluid are easy to miss.",
+    "fit": {
+     "kneejoint": -1
+    }
+   },
+   {
+    "v": "unsure",
+    "t": "Not sure",
+    "means": "No problem. This one stays out of the ranking.",
+    "fit": {}
+   }
+  ],
+  "trust": "weak",
+  "why_trust": "In 344 knees with early wear, noticing swelling plus pain on straightening raised the odds of fluid on the scan about 5 times. In worn-out knees it told almost nothing.",
+  "source": {
+   "t": "Berlinberg and others, signs of knee fluid, 2019",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30244165/"
+  },
+  "not_if": "Skip it straight after exercise or a hot bath, as both knees will be warm.",
+  "stop": null,
+  "red": {
+   "v": "hot",
+   "level": "today",
+   "why": "A hot, swollen joint can be an infection, and that can damage the joint fast."
+  }
+ },
+ {
+  "id": "move_one_leg_step",
+  "region": "knee",
+  "zones": [
+   "knees",
+   "gluteal-medius",
+   "quad-vastus-medialis"
+  ],
+  "who": "partner",
+  "name": "Watch a slow step down",
+  "secs": 90,
+  "asks": "What does the knee do, and what does it feel, when one leg takes the weight?",
+  "setup": "The sore person stands on the bottom stair facing you, one hand on the rail, and you kneel two steps away.",
+  "do": [
+   "Ask them to stand on the good leg and slowly lower the other heel to the floor in front, then come back up.",
+   "Do 3 slow ones. Watch the knee that is taking the weight.",
+   "Swap and watch the sore leg.",
+   "Ask where it hurt. Film it from the front if you can, so you can compare next month."
+  ],
+  "look": "Watch if the knee drifts in past the big toe, and if one side drifts more than the other. Ask if there is pain around the kneecap.",
+  "normal": "A bit of wobble is ordinary. Many people with no pain have a knee that drifts in.",
+  "answers": [
+   {
+    "v": "hurts",
+    "t": "It hurts around the kneecap",
+    "means": "A small nudge toward a sore kneecap. The pain counts here, not the drift.",
+    "fit": {
+     "kneecap": 1
+    }
+   },
+   {
+    "v": "drifts",
+    "t": "No pain, but the sore side drifts in more",
+    "means": "This does not name a cause. It shows a control skill you can practise and film again.",
+    "fit": {}
+   },
+   {
+    "v": "steady",
+    "t": "No pain, and both sides look alike",
+    "means": "A small nudge away from the kneecap.",
+    "fit": {
+     "kneecap": -1
+    }
+   },
+   {
+    "v": "unsure",
+    "t": "Too wobbly, or not sure",
+    "means": "No problem. This one stays out of the ranking.",
+    "fit": {}
+   }
+  ],
+  "trust": "weak",
+  "why_trust": "Over 31 studies, two trained people watching the same leg agreed only moderately (0.58, where 1 is perfect). So trust the pain more than the picture.",
+  "source": {
+   "t": "Ressman and others, watching one-leg squats, 2019",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6579566/"
+  },
+  "not_if": "Skip it if they feel unsteady, if the knee gives way, or if it is hot or swollen.",
+  "stop": "Stop if the pain climbs past 5 out of 10 or they lose balance.",
+  "red": null,
+  "group": "knee_bend_load"
+ },
+ {
+  "id": "press_achilles_pinch",
+  "region": "shin",
+  "zones": [
+   "calves",
+   "ankles"
+  ],
+  "who": "self",
+  "name": "Pinch along the heel cord",
+  "secs": 45,
+  "asks": "Is the big cord above your heel the sore part?",
+  "setup": "Sit with your sore ankle resting on the other knee and the foot relaxed.",
+  "do": [
+   "Hold the cord at the back of your ankle between finger and thumb.",
+   "Start at the heel bone. Pinch as firmly as testing a ripe peach.",
+   "Move up one finger width at a time, until you are about a hand's width above the heel.",
+   "Do the other side and compare."
+  ],
+  "look": "Find the spot that brings on the pain you know. Is it a few finger widths above the heel, or right where the cord meets the bone?",
+  "normal": "The cord feels firm and a bit tender on both sides.",
+  "answers": [
+   {
+    "v": "mid",
+    "t": "My pain, a few fingers above the heel",
+    "means": "A fair clue toward an overworked Achilles tendon.",
+    "fit": {
+     "achilles": 2,
+     "heel": -1
+    }
+   },
+   {
+    "v": "low",
+    "t": "My pain, right where it meets the heel",
+    "means": "A small nudge toward the lower end of the same tendon. The study did not test this spot.",
+    "fit": {
+     "achilles": 1
+    }
+   },
+   {
+    "v": "none",
+    "t": "The cord is not sore",
+    "means": "A fair clue away from the Achilles tendon.",
+    "fit": {
+     "achilles": -2
+    }
+   },
+   {
+    "v": "unsure",
+    "t": "Not sure",
+    "means": "No problem. This one stays out of the ranking.",
+    "fit": {}
+   }
+  ],
+  "trust": "fair",
+  "why_trust": "Pressing here was sore in 84% of those with a changed tendon and stayed quiet in 73% of those without. That was only 21 people.",
+  "source": {
+   "t": "Hutchison and others, Achilles tests, 2013",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23548453/"
+  },
+  "not_if": "Skip it if you felt a sudden snap or a kick at the back of the leg and now cannot push off. Be seen today instead.",
+  "stop": "Stop if the pain climbs past 5 out of 10.",
+  "red": null
+ },
+ {
+  "id": "press_shin_edge",
+  "region": "shin",
+  "zones": [
+   "tibialis",
+   "calves"
+  ],
+  "who": "self",
+  "name": "Press along the shin bone",
+  "secs": 60,
+  "asks": "Is the sore part a long strip of the shin, or one small spot?",
+  "setup": "Sit with your sore ankle on the other knee, so the inner side of the shin faces up.",
+  "do": [
+   "Find the inner edge of the shin bone, a hand's width above the ankle.",
+   "Press along that edge with two fingers, as firm as a handshake. Move up a finger width at a time.",
+   "Mark where the soreness starts and where it ends.",
+   "Measure it against the short side of a bank card, about 5 cm."
+  ],
+  "look": "How long is the sore part? Is it a strip in the lower half, or one sharp spot right on the bone?",
+  "normal": "The edge is a little tender on both legs, with no spot that makes you wince.",
+  "answers": [
+   {
+    "v": "strip",
+    "t": "A sore strip longer than 5 cm",
+    "means": "A fair clue toward a sore shin bone from running. A strip up to 10 cm can still hide a small crack. If it gets worse or aches at night, stop running and be seen.",
+    "fit": {
+     "shinbone": 2
+    }
+   },
+   {
+    "v": "spot",
+    "t": "One small, sharp spot on the bone",
+    "means": "This could be a small crack starting. Stop running and jumping, and have a person look at it.",
+    "fit": {
+     "shinbone": -1
+    }
+   },
+   {
+    "v": "none",
+    "t": "The bone is not sore",
+    "means": "A fair clue away from the shin bone.",
+    "fit": {
+     "shinbone": -2
+    }
+   },
+   {
+    "v": "unsure",
+    "t": "In the muscle beside it, or not sure",
+    "means": "No problem. This one stays out of the ranking.",
+    "fit": {}
+   }
+  ],
+  "trust": "fair",
+  "why_trust": "Two clinicians using the story plus pressing agreed 96% of the time in 46 athletes. That shows agreement, not accuracy. A study of 429 army recruits (Milgrom, 2021) found small cracks where the sore strip was 10 cm or shorter.",
+  "source": {
+   "t": "Winters and others, shin pain by hand, 2018",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28179260/"
+  },
+  "not_if": "Skip it after a kick or fall onto the shin. If the leg is hot, red, tight or swollen, skip it and be seen today.",
+  "stop": "Stop if one spot makes you pull away. That is your answer.",
+  "red": {
+   "v": "spot",
+   "level": "today",
+   "why": "One sharp sore spot on the bone can be a small crack that gets worse if you keep running on it."
+  }
+ },
+ {
+  "id": "press_heel_spot",
+  "region": "shin",
+  "zones": [
+   "feet"
+  ],
+  "who": "self",
+  "name": "Press and squeeze the heel",
+  "secs": 60,
+  "asks": "Is it sore under the heel, or when the heel bone is squeezed?",
+  "setup": "Sit with your sore foot resting on the other knee, sole facing you.",
+  "do": [
+   "Press your thumb under the heel, toward the front and inner edge. Press as hard as pushing a thumbtack into a board.",
+   "Now cup the heel in your palm and squeeze it from both sides, as firm as a handshake.",
+   "Ask yourself which one is the pain you know.",
+   "Do the other heel and compare."
+  ],
+  "look": "Compare two things: thumb underneath, and squeeze from the sides. Which one brings on your pain?",
+  "normal": "The heel is a bit tender to a firm thumb, and squeezing the sides does not hurt.",
+  "answers": [
+   {
+    "v": "under",
+    "t": "Under the heel, that is my pain",
+    "means": "A small nudge toward the sore band under the heel.",
+    "fit": {
+     "heel": 1
+    }
+   },
+   {
+    "v": "squeeze",
+    "t": "Squeezing the sides hurts most",
+    "means": "This can be a small crack in the heel bone. Stop running and long standing, and have a person look at it.",
+    "fit": {
+     "heel": -1
+    }
+   },
+   {
+    "v": "none",
+    "t": "Neither one hurts",
+    "means": "A small nudge away from the band under the heel.",
+    "fit": {
+     "heel": -1
+    }
+   },
+   {
+    "v": "unsure",
+    "t": "Not sure",
+    "means": "No problem. This one stays out of the ranking.",
+    "fit": {}
+   }
+  ],
+  "trust": "weak",
+  "why_trust": "Heel guides use both presses, but we found no good accuracy figure for either one.",
+  "source": {
+   "t": "Nweke, heel pain review, 2025",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12294660/"
+  },
+  "not_if": "Skip it after a jump or fall onto the heel. Have that seen today instead.",
+  "stop": "Stop if the pain climbs past 5 out of 10.",
+  "red": {
+   "v": "squeeze",
+   "level": "today",
+   "why": "Pain when the heel bone is squeezed can mean a small crack in it, which needs a scan and rest."
+  }
+ },
+ {
+  "id": "touch_toes",
+  "region": "shin",
+  "zones": [
+   "feet",
+   "ankles"
+  ],
+  "who": "partner",
+  "name": "Light touch on toes and feet",
+  "secs": 90,
+  "asks": "Can both feet feel a very light touch?",
+  "setup": "The sore person lies down with bare feet and closed eyes, and you sit at their feet.",
+  "do": [
+   "Tell them: say left or right each time you feel a touch.",
+   "Rest a fingertip on the tip of the big toe for 1 to 2 seconds, as light as a feather. Do not press, tap or stroke.",
+   "Do the big toe, middle toe and little toe on both feet, in a mixed-up order. Touch each one only once.",
+   "Then touch the top, the sole and the outer edge of each foot. Ask if left and right feel the same."
+  ],
+  "look": "Count the toes they miss, out of 6. Then listen for a part of one foot that feels duller than the other.",
+  "normal": "They feel all 6 toes, and both feet feel the same.",
+  "answers": [
+   {
+    "v": "missed",
+    "t": "They missed 2 or more toes",
+    "means": "This shows lost feeling, not why. Please have a person check it, most of all if it is new.",
+    "fit": {}
+   },
+   {
+    "v": "dull",
+    "t": "All toes felt, but one foot is duller",
+    "means": "A small nudge toward a nerve. It can be anywhere from the back to the foot. If it is new, have it checked soon.",
+    "fit": {
+     "sciatica": 1,
+     "achilles": -1,
+     "heel": -1
+    }
+   },
+   {
+    "v": "all",
+    "t": "Every touch felt, both the same",
+    "means": "Good to know, but it does not rule out an irritated nerve.",
+    "fit": {}
+   },
+   {
+    "v": "unsure",
+    "t": "Missed just one, or not sure",
+    "means": "One miss does not count here. Try it again another day.",
+    "fit": {}
+   }
+  ],
+  "trust": "good",
+  "why_trust": "Relatives did this at home from a written sheet with 331 people who had diabetes. It caught 78% of those with lost feeling, and was right for 94% of those without.",
+  "source": {
+   "t": "Sharma and others, touch the toes at home, 2014",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24673517/"
+  },
+  "not_if": "Skip it if the feet are very cold, or if a clinician already knows about old numbness there.",
+  "stop": null,
+  "red": {
+   "v": "missed",
+   "level": "today",
+   "why": "Feet that cannot feel light touch can be hurt without you noticing, and the reason needs finding."
+  }
+ },
+ {
+  "id": "look_calf_size",
+  "region": "shin",
+  "zones": [
+   "calves"
+  ],
+  "who": "either",
+  "name": "Measure both calves",
+  "secs": 90,
+  "asks": "Is one calf clearly bigger than the other?",
+  "setup": "Sit with both feet flat on the floor and your calves relaxed, with a soft tape measure or a piece of string.",
+  "do": [
+   "Find the bony bump just below each kneecap. Mark the skin 10 cm below it on both legs.",
+   "Wrap the tape flat around the calf at the mark, snug but not tight.",
+   "Write down both numbers. Do each leg twice.",
+   "Look for redness and feel for heat with the back of your hand."
+  ],
+  "look": "Take the smaller number from the bigger one. Also compare colour and heat.",
+  "normal": "A small gap between the two calves is common.",
+  "answers": [
+   {
+    "v": "big",
+    "t": "3 cm bigger, or newly swollen, hot or red",
+    "means": "This could be a blood clot, so be seen today. With chest pain or trouble breathing, get emergency help now.",
+    "fit": {}
+   },
+   {
+    "v": "small",
+    "t": "Less than 3 cm, no new swelling or heat",
+    "means": "This lowers the chance of a clot only a little. If the calf swells or turns hot or red, do not wait. Be seen the same day.",
+    "fit": {}
+   },
+   {
+    "v": "unsure",
+    "t": "Not sure",
+    "means": "Measure once more. If the calf looks newly swollen to you, choose the first answer.",
+    "fit": {}
+   }
+  ],
+  "trust": "fair",
+  "why_trust": "Doctors count a 3 cm gap as one point in their clot score. In pooled studies a bigger calf raised the odds of a clot 1.8 times, and no gap cut them to about 0.6.",
+  "source": {
+   "t": "Goodacre and others, review of clot signs, 2005",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16027455/"
+  },
+  "not_if": "With chest pain, coughing blood or trouble breathing, do not measure. Get emergency help now.",
+  "stop": null,
+  "red": {
+   "v": "big",
+   "level": "today",
+   "why": "A clot in the leg can travel to the lungs, and it needs a scan or a blood test to find."
+  }
+ },
+ {
+  "id": "move_foot_reach",
+  "region": "shin",
+  "zones": [
+   "ankles",
+   "feet"
+  ],
+  "who": "either",
+  "name": "One-leg reach, side to side",
+  "secs": 120,
+  "asks": "Does the sore ankle control your weight as well as the other one?",
+  "setup": "Stand barefoot by a counter with your heel against a strip of tape on the floor.",
+  "do": [
+   "Stand on the good leg. Reach the other foot back and out to its own side, like pointing to a far corner behind you.",
+   "Touch the floor lightly with your toes, as far as you can. Keep the standing heel down.",
+   "Do 4 practice reaches. Then measure the best of 3 from the tape.",
+   "Swap legs and measure again."
+  ],
+  "look": "Compare how far you reached while standing on each leg. Note any wobble, or a heel that lifts, when you stand on the sore side.",
+  "normal": "Your reach is within about 7 cm, whichever leg you stand on.",
+  "answers": [
+   {
+    "v": "short",
+    "t": "Standing on the sore leg: 7 cm or more less",
+    "means": "A small nudge that the ankle needs its strength and balance back. A sore knee or hip can shorten it too.",
+    "fit": {
+     "ankle": 1
+    }
+   },
+   {
+    "v": "wobbly",
+    "t": "Too shaky on the sore side to measure",
+    "means": "A small nudge toward the ankle needing its balance back.",
+    "fit": {
+     "ankle": 1
+    }
+   },
+   {
+    "v": "close",
+    "t": "Both sides are close",
+    "means": "A small nudge away from an ankle control problem.",
+    "fit": {
+     "ankle": -1
+    }
+   },
+   {
+    "v": "unsure",
+    "t": "Shaky on both sides, or not sure",
+    "means": "No problem. This one stays out of the ranking.",
+    "fit": {}
+   }
+  ],
+  "trust": "fair",
+  "why_trust": "48 people with one unstable ankle reached less far when they stood on it. In a second study (Munro, 2010), scores had to shift by 6 to 8% of leg length to be real, which is about 7 cm. So small gaps mean nothing.",
+  "source": {
+   "t": "Hertel and others, reach test for ankles, 2006",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16596889/"
+  },
+  "not_if": "Skip it within 2 weeks of a sprain, or if you cannot stand on that leg for 10 seconds.",
+  "stop": "Stop if the ankle gives way or the pain climbs past 5 out of 10.",
+  "red": null
+ },
+ {
+  "id": "strong_ankle_out",
+  "region": "shin",
+  "zones": [
+   "ankles",
+   "feet"
+  ],
+  "who": "partner",
+  "name": "Push the foot outwards",
+  "secs": 60,
+  "asks": "Are the muscles that stop an ankle from rolling sore or weaker on one side?",
+  "setup": "The sore person sits with legs out and heels just off the end of the bed, and you sit at their feet.",
+  "do": [
+   "Hold the good ankle steady with one hand, just above the ankle bones.",
+   "Lay your other hand along the outer edge of the foot, near the little toe.",
+   "Ask them to push the foot outwards into your hand. Meet the push for 3 seconds, as hard as holding a door against a breeze.",
+   "Do the sore side with the same push. Ask where they feel it."
+  ],
+  "look": "Does one side give way sooner? Do they feel their known pain behind or below the outer ankle bone?",
+  "normal": "Both feet push about the same and nothing hurts.",
+  "answers": [
+   {
+    "v": "weak",
+    "t": "The sore side gives way sooner",
+    "means": "A small nudge toward an ankle that needs its strength back. New weakness with no pain and no sprain needs a person to look at it soon.",
+    "fit": {
+     "ankle": 1
+    }
+   },
+   {
+    "v": "pain",
+    "t": "It brings on their outer ankle pain",
+    "means": "A small nudge toward the muscles and tendons that steady the ankle.",
+    "fit": {
+     "ankle": 1
+    }
+   },
+   {
+    "v": "same",
+    "t": "Both the same, no pain",
+    "means": "This says little. Hands miss small gaps in strength.",
+    "fit": {}
+   },
+   {
+    "v": "unsure",
+    "t": "Not sure",
+    "means": "No problem. This one stays out of the ranking.",
+    "fit": {}
+   }
+  ],
+  "trust": "weak",
+  "why_trust": "Pooled studies with machines find this push weaker in people whose ankle keeps rolling. A partner's hand is far less exact, and nobody has tested it.",
+  "source": {
+   "t": "Khalaj and others, ankle strength review, 2020",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31937576/"
+  },
+  "not_if": "Skip it within 2 weeks of a sprain. If you could not take 4 steps after it happened, be seen today.",
+  "stop": "Stop at any sharp pain.",
+  "red": null
+ }
+]

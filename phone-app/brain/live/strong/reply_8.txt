@@ -1,0 +1,3 @@
+Got it. The 2019 right calf tear is noted as old and fine now, and this new one is behind the knee. Is that leg swollen, warm, red or bigger than the other at all?
+@@@
+{"problem": {"new": true, "region": "knee", "side": "", "title": "behind the knee", "quote": "This time it's higher up, behind the knee.", "who": "me"}, "notes": [{"kind": "injury", "text": "Tore right calf in 2019, fine now", "quote": "I tore my right calf in 2019, it's fine now.", "who": "me", "when": "past", "sure": "said", "area": "shin", "side": "right"}], "quick": ["No, none of those", "Yes, swollen or warm", "Not sure"]}

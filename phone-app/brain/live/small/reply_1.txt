@@ -1,0 +1,3 @@
+I've noted that your right shoulder is the one that hurts, and that your left one clicks. I can't tell yet what is behind either, so the app will ask its few usual questions next.
+@@@
+{"problem": {"new": true, "region": "shoulder", "side": "right", "title": "right shoulder hurts", "feel": ["aches"], "quote": "it's the right one that actually hurts", "who": "me"}, "notes": [{"kind": "other", "text": "left shoulder clicks", "quote": "My left shoulder clicks", "who": "me", "when": "now", "sure": "said", "area": "shoulder", "side": "left"}], "quick": ["It's the right one that hurts", "Both shoulders are sore"]}

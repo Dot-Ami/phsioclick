@@ -1,0 +1,3 @@
+Thanks, 47 and about six weeks of low back ache. I've got both down. I can't tell yet what pattern fits, so I need a few more answers first.
+@@@
+{"answers": {"age": "mid", "since": "weeks"}}

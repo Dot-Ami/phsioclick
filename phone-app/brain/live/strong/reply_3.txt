@@ -1,0 +1,3 @@
+That makes sense. Watching your dad go through a hip replacement would put your own hip on your mind. His history isn't yours, though, so let's go by what your hip is actually doing. Is it bothering you at all, or do you mainly want to look after it?
+@@@
+{"notes": [{"kind": "history", "text": "Dad had a hip replacement last year", "quote": "My dad had a hip replacement last year", "who": "other", "when": "past", "sure": "said", "area": "hip"}, {"kind": "other", "text": "A bit worried about their own hip because of dad's replacement", "quote": "I'm a bit paranoid about my own hip", "who": "me", "when": "now", "sure": "said", "area": "hip"}], "quick": ["It does bother me", "No pain, just want to look after it"]}

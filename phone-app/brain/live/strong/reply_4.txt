@@ -1,0 +1,3 @@
+Sorry your wife's having a rough time with hers. I've put your morning stiffness down as yours and kept hers separate. If she gets numbness between the legs, bladder or bowel trouble, or both legs going weak, she needs emergency care straight away. For you, a few more answers will help me work it out.
+@@@
+{"problem": {"new": true, "region": "back", "side": "", "title": "back stiff in the mornings", "feel": ["stiff"], "quote": "mine's just stiff in the mornings", "who": "me"}, "answers": {"worse": ["morning"]}, "notes": [{"kind": "other", "text": "Wife's back is hurting badly", "quote": "My wife's back is killing her", "who": "other", "when": "now", "sure": "said", "area": "back"}]}

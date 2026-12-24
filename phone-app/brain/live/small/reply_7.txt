@@ -1,0 +1,3 @@
+Good to hear the stretches are working, and I've noted them under your low back. Quick check: when you say you can barely tie your shoes now, do you mean bending down is harder, or is it something else?
+@@@
+{"tried": [{"id": "t1", "way": "stretch", "problem": "p1", "what": "the stretches are working wonders"}], "quick": ["Bending down is harder now", "It's something else"]}

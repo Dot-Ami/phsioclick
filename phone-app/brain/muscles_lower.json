@@ -1,0 +1,776 @@
+[
+ {
+  "id": "low_back",
+  "name": "Low back muscles",
+  "latin": "Erector spinae, multifidus",
+  "zones": [
+   "lower-back"
+  ],
+  "region": "back",
+  "job": "They hold your trunk up, and they let you lower and lift it with control. You use them when you lean over a sink, pick up a bag or sit without a backrest.",
+  "find": "Put your thumbs on either side of your low spine, about two fingers out from the bony bumps. The two long ridges under your thumbs are these muscles.",
+  "feel": "Stand tall with your thumbs on the ridges. Lean your trunk forward a little from the hips and stay there. Both ridges should firm up. Stand tall again and they should soften.",
+  "glide": "They lengthen as you round forward, and many people can reach somewhere between their knees and their toes. Near the bottom of a full bend they often go quiet, because other tissues take over the load.",
+  "team": "They share lifting with your buttocks and the back of your thighs, and your belly muscles balance them from the front.",
+  "trouble": "An overworked one tends to feel like a dull ache or stiffness beside the spine that changes as you change position. A joint, a disc, an irritated nerve or a kidney can feel the same there, and most ordinary back pain cannot be traced to one exact spot by anyone.",
+  "weak": "Real weakness shows up as tiring early when you lean over a sink or carry shopping, but pain makes these muscles hold back too, so feeling weak is not proof. New weakness in a leg, numbness between your legs or trouble peeing is different and needs emergency care.",
+  "strong": [
+   "bird_dog",
+   "hip_hinge"
+  ],
+  "ease": [
+   "cat_camel",
+   "knee_hug",
+   "walk"
+  ],
+  "myth": {
+   "say": "A weak core caused your back pain.",
+   "truth": "In studies that followed people over time, weak back or belly muscles did not clearly predict who got back pain. Core training can help, but a review of 29 trials found it was no better than other kinds of exercise."
+  },
+  "sources": [
+   {
+    "t": "Saragiotto, core exercise for back pain, Cochrane, 2016",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26742533/"
+   },
+   {
+    "t": "Sadler, what comes before back pain, review, 2017",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28476110/"
+   },
+   {
+    "t": "Colloca, why back muscles go quiet when you bend, 2005",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16226632/"
+   }
+  ]
+ },
+ {
+  "id": "side_low_back",
+  "name": "Side of the low back",
+  "latin": "Quadratus lumborum",
+  "zones": [
+   "lower-back"
+  ],
+  "region": "back",
+  "job": "It ties your lowest rib to the top of your pelvis. It steadies you when you carry a bag in one hand or bend to the side.",
+  "find": "Put your hands on your waist with your thumbs at the back, below the last rib and above the pelvis. Press gently just outside the long ridge beside your spine, and expect to feel it only faintly because it sits deep.",
+  "feel": "Stand near a wall with your thumb on that spot. Keep your toes down, lift that heel and hike that hip up toward your ribs. The area should firm up. Other muscles lie on top of it, so you are feeling a group at work.",
+  "glide": "It lengthens when you bend to the other side. Many people can slide a hand down the outside of the thigh to about the knee, and left and right should be roughly alike.",
+  "team": "It works with the side belly muscles and the long back muscles, and with the side of the opposite hip when you stand on one leg.",
+  "trouble": "A sore one tends to ache deep between the ribs and the pelvis on one side, often after carrying or bending to one side. A low back joint, the hip or a kidney can ache in the same place. Pain there with a fever, or with pain or blood when you pee, needs a doctor the same day. Trouble peeing or numbness between your legs needs emergency care.",
+  "weak": "Real weakness might show up as tipping sideways when you carry a bag in one hand. It is very hard to judge at home, because the muscles around it share the job and pain makes them all hold back.",
+  "strong": [
+   "bird_dog",
+   "hip_hinge"
+  ],
+  "ease": [
+   "cat_camel",
+   "knee_hug"
+  ],
+  "myth": {
+   "say": "One hip sits higher because this muscle is tight.",
+   "truth": "Trained people who check by hand often disagree about whether a pelvis is level. So a \"high hip\" is weak evidence that this muscle, or any muscle, is to blame."
+  },
+  "sources": [
+   {
+    "t": "Quadratus lumborum anatomy, StatPearls, 2024",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30571028/"
+   },
+   {
+    "t": "Park, what the deep back muscles do, 2013",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22960605/"
+   },
+   {
+    "t": "Cooperstein, checking a level pelvis by hand, review, 2016",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27069265/"
+   }
+  ]
+ },
+ {
+  "id": "glute_max",
+  "name": "Buttock",
+  "latin": "Gluteus maximus",
+  "zones": [
+   "gluteal-maximus"
+  ],
+  "region": "hip",
+  "job": "It is your big engine for standing up, climbing stairs, running and lifting things off the floor. It pushes your thigh back and helps turn it out.",
+  "find": "Lay your whole hand on the fullest part of your buttock. The muscle is right under your palm, below a soft layer of skin and fat.",
+  "feel": "Stand with a hand on each buttock and squeeze them together. The soft part should turn firm under both hands. You can also lie face down and lift one straight leg a little while your partner feels for the same thing.",
+  "glide": "It lengthens when your hip bends, as when you hug a knee to your chest. An ordinary hip lets your thigh come most of the way to your belly with help from your hands.",
+  "team": "It works with the back of your thigh and your low back to straighten you up, and the front hip muscles do the opposite job.",
+  "trouble": "An overworked one tends to feel like a plain ache across the cheek for a day or two after stairs, hills or squats. The low back and the hip joint can send pain there too: in one study of 51 people with a sore hip joint, 71 percent felt it in the buttock.",
+  "weak": "Real weakness shows up as needing your hands to get out of a chair or to pull yourself up stairs. Not feeling it work during an exercise is not proof that it is weak.",
+  "strong": [
+   "glute_bridge",
+   "step_up",
+   "split_squat",
+   "hip_hinge",
+   "sit_to_stand"
+  ],
+  "ease": [
+   "knee_hug",
+   "ball_glute"
+  ],
+  "myth": {
+   "say": "Sitting has switched your buttocks off.",
+   "truth": "If you can stand up from a chair, they are switched on. In a study of 50 people the buttock was the last muscle to join in when they lifted a leg behind them, and that was just as true for people with no back pain."
+  },
+  "sources": [
+   {
+    "t": "Guimarães, which muscle joins in first, 2010",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20949236/"
+   },
+   {
+    "t": "Lesher, hip pain patterns, 2008",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18254763/"
+   },
+   {
+    "t": "Neto, exercises that work the buttock, review, 2020",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32132843/"
+   }
+  ]
+ },
+ {
+  "id": "side_glutes",
+  "name": "Side of the hip",
+  "latin": "Gluteus medius, gluteus minimus",
+  "zones": [
+   "gluteal-medius"
+  ],
+  "region": "hip",
+  "job": "They keep your pelvis level whenever you are on one leg, and that is every step you take. You also use them to step sideways or stand on one foot to pull on trousers.",
+  "find": "Put your hand on the side of your pelvis, just below the top bony rim. The muscle fills the space between that rim and the bony point on the outside of your hip.",
+  "feel": "Stand near a wall with your fingers on that space. Lift the other foot just off the floor. The side you are standing on should firm up almost at once. Put the foot down and it should soften.",
+  "glide": "They lengthen when your thigh crosses toward the other leg, and it only goes a little past the middle. Crossing your legs or hanging on one hip pulls their tendon tight over the bone, and a sore one may not like that.",
+  "team": "They work with a small muscle at the front of your hip pocket, and against your inner thigh, to keep your pelvis steady.",
+  "trouble": "A sore tendon here tends to hurt on the outside of the hip when you lie on it, climb stairs or stand on one leg. The low back and the hip joint can send pain to the same area.",
+  "weak": "Real weakness shows up as the pelvis dropping on the other side, or your body leaning over the standing leg, with each step. Soreness can cause the same lean, and a wobble may just be balance, so neither one is proof.",
+  "strong": [
+   "hip_push",
+   "balance",
+   "step_up"
+  ],
+  "ease": [
+   "ball_glute"
+  ],
+  "myth": {
+   "say": "Pain on the side of the hip means bursitis, a swollen fluid cushion.",
+   "truth": "Ultrasound scans of 877 people with this pain found a swollen cushion in only about 1 in 5, and changes in these tendons in about half. In a trial of 204 people, exercise plus advice left more people feeling better a year later than a steroid injection or waiting."
+  },
+  "sources": [
+   {
+    "t": "Long, 877 scans of sore hips, 2013",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24147479/"
+   },
+   {
+    "t": "Mellor, exercise or injection for side hip pain, 2018",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30385462/"
+   },
+   {
+    "t": "Hip drop when walking, StatPearls, 2024",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31082138/"
+   }
+  ]
+ },
+ {
+  "id": "deep_rotators",
+  "name": "Deep buttock muscles",
+  "latin": "Piriformis, obturator internus and externus, gemelli, quadratus femoris",
+  "zones": [
+   "gluteal-maximus"
+  ],
+  "region": "hip",
+  "job": "These six small muscles sit under your big buttock muscle. They turn your thigh outward, as when you swing a leg out of a car, and help steady the hip in its socket.",
+  "find": "Find the middle of your buttock, about halfway between the base of your spine and the bony point on the side of your hip. They lie too deep to feel clearly, so press gently toward them and ease off if you feel tingling down your leg.",
+  "feel": "Stand with your fingers resting on that spot. Keep your feet still and gently try to turn your knees outward. You should notice a firming deep under your fingers. The big muscle on top firms up too, so you are feeling both.",
+  "glide": "They lengthen when your thigh turns inward or your knee comes across your body. In 200 healthy adults who lift weights, the hip turned about 36 degrees in and 32 degrees out on average, and your two sides should be roughly alike.",
+  "team": "They work with the big buttock muscle to turn the leg out, against the muscles at the front and side of the hip that turn it in.",
+  "trouble": "A sore one tends to ache deep in the buttock, often more when you sit. An irritated nerve from the low back or a sore hip joint can feel the same, and pain or tingling down the leg is a reason to look at the back first.",
+  "weak": "Real weakness is hard to spot at home, because bigger muscles cover for these small ones. Feeling sore or unsteady when you turn on one leg is not proof that they are weak.",
+  "strong": [
+   "hip_push",
+   "glute_bridge",
+   "balance"
+  ],
+  "ease": [
+   "knee_hug",
+   "ball_glute"
+  ],
+  "myth": {
+   "say": "Pain down the back of the leg means the piriformis is squeezing the nerve.",
+   "truth": "It can happen, but nobody knows how often, and no agreed test can confirm it. An irritated nerve in the low back can feel just the same, so it has to be considered too."
+  },
+  "sources": [
+   {
+    "t": "Hopayian, the piriformis and leg pain, review, 2018",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28836092/"
+   },
+   {
+    "t": "Piriformis anatomy, StatPearls, 2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30137781/"
+   },
+   {
+    "t": "Cheatham, hip movement in 200 adults, 2017",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29181254/"
+   },
+   {
+    "t": "Hodges, what one deep buttock muscle does, 2014",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24788026/"
+   }
+  ]
+ },
+ {
+  "id": "inner_thigh",
+  "name": "Inner thigh",
+  "latin": "Adductors (adductor magnus, longus and brevis, gracilis, pectineus)",
+  "zones": [
+   "adductors"
+  ],
+  "region": "hip",
+  "job": "They pull your legs together and steady your pelvis when you walk, turn or change direction. The biggest one also helps push you up out of a squat.",
+  "find": "Sit with your knees apart and lay a hand on the inside of your thigh, about halfway up. The firm cord that runs up from there toward the groin is the tendon of one of them, so follow it only part of the way and keep your touch light.",
+  "feel": "Sit with a rolled towel between your knees and a hand on the inside of one thigh. Squeeze the towel gently. The inner thigh should firm up under your hand. Then check the other side.",
+  "glide": "They lengthen when your leg goes out to the side, and a pull high on the inside at the end is ordinary. In 200 healthy adults who lift weights, the leg went out about 43 degrees on average.",
+  "team": "They work against the muscles at the side of the hip, and together the two groups keep your pelvis steady over your legs.",
+  "trouble": "A sore one tends to hurt high on the inside of the thigh when you squeeze your knees together, kick or change direction. The hip joint, a hernia or a stress injury in the bone can hurt in the same place, so groin pain with every step needs a person to check it.",
+  "weak": "Real weakness shows up as a squeeze that stays clearly softer on one side, even when nothing hurts. A sore groin makes any squeeze weaker, so a soft, painful squeeze is not proof.",
+  "strong": [
+   "pillow_squeeze",
+   "split_squat",
+   "hip_hinge"
+  ],
+  "ease": [
+   "rock_back"
+  ],
+  "myth": {
+   "say": "A sore groin only needs rest and hands-on treatment.",
+   "truth": "In a trial of 68 athletes with groin pain that had lasted for months, 23 got back to sport without pain after strength and control training, against 4 after treatment without it. That was long-lasting pain, so a fresh strain still needs a gentler start."
+  },
+  "sources": [
+   {
+    "t": "Hölmich, training for long-lasting groin pain, 1999",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/9989713/"
+   },
+   {
+    "t": "Takahashi, what the biggest inner thigh muscle does, 2025",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40139264/"
+   },
+   {
+    "t": "Cheatham, hip movement in 200 adults, 2017",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29181254/"
+   }
+  ]
+ },
+ {
+  "id": "front_thigh",
+  "name": "Front of the thigh",
+  "latin": "Quadriceps (rectus femoris, vastus lateralis, vastus medialis, vastus intermedius)",
+  "zones": [
+   "quad-rectus-femoris",
+   "quad-vastus-lateralis",
+   "quad-vastus-medialis",
+   "knees"
+  ],
+  "region": "thigh",
+  "job": "It straightens your knee, and it controls the knee as it bends. You need it to get up from a chair and to come down stairs without dropping.",
+  "find": "Sit with your leg out straight and lay your hand halfway between your hip and your knee. Almost everything you feel at the front there is this muscle.",
+  "feel": "Keep your hand there and press the back of your knee down into the bed or floor. Your thigh should turn hard and your kneecap should slide up a little. Compare it with the other leg.",
+  "glide": "It lengthens as your knee bends, and most of all when your thigh is behind you. With a gentle pull, many people can bring the heel close to the buttock.",
+  "team": "It works with your buttocks when you stand up, and the back of your thigh does the opposite job.",
+  "trouble": "An overworked one tends to ache across the front of the thigh for a day or three after stairs, hills or squats. The hip joint or a nerve from the low back can send pain there too. An ache you did not earn with hard work is a reason to look at the hip and back.",
+  "weak": "Real weakness shows up as needing your hands to stand up or a knee that gives way, and a knee you suddenly cannot straighten needs a doctor the same day. In one small experiment, pain alone made healthy thighs weaker straight away, so a sore knee that feels weak is not proof.",
+  "strong": [
+   "sit_to_stand",
+   "wall_sit",
+   "step_up",
+   "split_squat",
+   "thigh_squeeze"
+  ],
+  "ease": [
+   "quad_stretch",
+   "roll_thigh",
+   "heel_slide"
+  ],
+  "myth": {
+   "say": "Squats wear your knees out.",
+   "truth": "A review of nine trials found that exercise that loads the knee did not seem to harm its smooth lining, though the evidence is thin. In long studies, people with weaker thighs were somewhat more likely to get knee arthritis later."
+  },
+  "sources": [
+   {
+    "t": "Bricca, exercise and knee cartilage, review, 2019",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29934429/"
+   },
+   {
+    "t": "Øiestad, thigh strength and knee arthritis, review, 2022",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34916210/"
+   },
+   {
+    "t": "Palmieri-Smith, pain, swelling and thigh strength, 2013",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23672382/"
+   }
+  ]
+ },
+ {
+  "id": "hip_flexors",
+  "name": "Front hip muscles",
+  "latin": "Iliopsoas (psoas major and iliacus), also called the hip flexors",
+  "zones": [
+   "adductors",
+   "quad-rectus-femoris"
+  ],
+  "region": "hip",
+  "job": "They lift your thigh. You use them to climb a step, get into a car and swing your leg forward each time you walk.",
+  "find": "Sit down and rest your fingertips in the crease where your thigh meets your body, just inside the bony point at the front of your pelvis. Keep the touch light, move outward if you feel a pulse, and expect only a hint of it because most of it lies deep.",
+  "feel": "Stay seated with your fingertips in the crease. Lift that knee an inch off the chair. You should feel something firm push up under your fingers. A thigh muscle beside it firms up too, so you are feeling both.",
+  "glide": "They lengthen when your thigh goes behind you, as at the end of a long step. That movement is small: about 13 degrees on average in 200 healthy adults who lift weights.",
+  "team": "They work with the front of your thigh to lift the leg, and your buttock does the opposite job.",
+  "trouble": "A sore one tends to ache or pull at the front of the hip when you lift your knee, climb stairs or stand up after sitting. The hip joint, a groin strain, a hernia or a nerve from the back can feel the same, and deep groin pain with every step needs a person to check it.",
+  "weak": "Real weakness shows up as using your hands to lift your leg into a car or onto a step, and if that is new it needs a person to check it. If lifting the knee hurts, the pain alone can make it feel weak, so that feeling is not proof.",
+  "strong": [
+   "heel_slide"
+  ],
+  "ease": [
+   "hip_flexor_stretch"
+  ],
+  "myth": {
+   "say": "Sitting shortens this muscle, and that is what causes back pain.",
+   "truth": "In one study, people who sat a lot and moved little had about 6 degrees less backward hip movement than active people who sat less. But a review found only very weak evidence linking stiff hips to back pain, and neither can show what caused what."
+  },
+  "sources": [
+   {
+    "t": "Boukabache, sitting and hip movement, 2021",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33188982/"
+   },
+   {
+    "t": "Avman, hip movement and back pain, review, 2019",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31030110/"
+   },
+   {
+    "t": "Cheatham, hip movement in 200 adults, 2017",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29181254/"
+   }
+  ]
+ },
+ {
+  "id": "inner_quad",
+  "name": "Teardrop above the knee",
+  "latin": "Vastus medialis, the inner part of the quadriceps",
+  "zones": [
+   "quad-vastus-medialis",
+   "knees"
+  ],
+  "region": "knee",
+  "job": "It is the inner part of your front thigh muscle. It helps straighten your knee and steady your kneecap when you use stairs or squat.",
+  "find": "Straighten your leg and tighten your thigh. Feel for the teardrop-shaped bulge just above your kneecap, on the inner side.",
+  "feel": "Sit with your leg out straight, a rolled towel under your knee and your fingertips on the teardrop. Press your knee down into the towel. The teardrop should firm up together with the rest of your thigh.",
+  "glide": "It lengthens as your knee bends, along with the rest of the front thigh. Your kneecap should slide down as you bend and back up as you straighten, and clicks that do not hurt are common.",
+  "team": "It works as one unit with the outer thigh muscle, and each pulls the kneecap a little toward its own side.",
+  "trouble": "This spot tends to feel tender or tired when the kneecap is sore, often after stairs or squats. The knee joint and the tendons on the inner side can hurt close by, so a knee that swells, catches or locks needs a person to check it.",
+  "weak": "The whole front thigh can shrink after a knee has been sore or swollen, and you may notice it here because the teardrop is easy to see. A softer teardrop is not proof of the cause, because pain and swelling both hold the thigh back.",
+  "strong": [
+   "thigh_squeeze",
+   "wall_sit",
+   "step_up"
+  ],
+  "ease": [
+   "quad_stretch",
+   "roll_thigh",
+   "heel_slide"
+  ],
+  "myth": {
+   "say": "You need a special exercise to wake up the inner part.",
+   "truth": "A review of 20 small studies found that changing leg position or adding a squeeze did not make this part work more than the outer part. The studies had flaws, but ordinary thigh exercises look like a fair way to train both."
+  },
+  "sources": [
+   {
+    "t": "Smith, can you train the inner part alone, review, 2009",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19212898/"
+   },
+   {
+    "t": "Palmieri-Smith, pain, swelling and thigh strength, 2013",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23672382/"
+   }
+  ]
+ },
+ {
+  "id": "outer_thigh",
+  "name": "Outer thigh and its band",
+  "latin": "Vastus lateralis, tensor fasciae latae, iliotibial band",
+  "zones": [
+   "quad-vastus-lateralis",
+   "gluteal-medius",
+   "knees"
+  ],
+  "region": "thigh",
+  "job": "The big outer thigh muscle helps straighten your knee. A long, tough band runs over it from hip to knee, pulled tight by your buttock and a small muscle by your hip pocket. It helps steady you as you stand and walk.",
+  "find": "Run your hand down the outside of your thigh: the flat, firm strip is the band, and the fleshy part just in front of it is the muscle. The small hip pocket muscle sits just below and behind the bony point at the front of your pelvis.",
+  "feel": "Stand near a wall with one hand on the hip pocket spot and the other on the outer thigh. Shift your weight onto that leg and bend the knee a little. Both spots should firm up.",
+  "glide": "The muscle lengthens as your knee bends. The band hardly stretches at all, so it is meant to feel firm, and firm does not mean tight.",
+  "team": "The buttock and the hip pocket muscle both pull on the band, and the outer thigh works with the inner part to straighten the knee.",
+  "trouble": "An overworked outer thigh tends to feel tender when you press or roll it, and a bit of that is common in anyone. A sore hip tendon, the outer side of the knee or a nerve can hurt along the same line, and burning or numb skin points more toward a nerve.",
+  "weak": "Weakness here shows up with the rest of the front thigh, as trouble getting out of a low chair or coming down stairs slowly. A sore or firm band is not proof of a weak muscle, because the band is not muscle at all.",
+  "strong": [
+   "sit_to_stand",
+   "split_squat",
+   "step_up",
+   "hip_push"
+  ],
+  "ease": [
+   "quad_stretch",
+   "roll_thigh"
+  ],
+  "myth": {
+   "say": "Rolling stretches out a tight band.",
+   "truth": "One study worked out that even a 1 percent change in its shape would take forces far beyond normal, and in a trial of 30 people one session of rolling or stretching did not make it less stiff. Rolling may still feel good for a while, but it is not making the band longer."
+  },
+  "sources": [
+   {
+    "t": "Chaudhry, force needed to change the band, 2008",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18723456/"
+   },
+   {
+    "t": "Pepper, rolling and stretching the band, 2021",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34123517/"
+   },
+   {
+    "t": "Fairclough, anatomy of the outer thigh band, 2006",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16533314/"
+   }
+  ]
+ },
+ {
+  "id": "hamstrings",
+  "name": "Back of the thigh",
+  "latin": "Hamstrings (biceps femoris, semitendinosus, semimembranosus)",
+  "zones": [
+   "hamstring-semitendinosus",
+   "hamstring-biceps-femoris",
+   "hamstring-semimembranosus"
+  ],
+  "region": "thigh",
+  "job": "They bend your knee and help push your hip straight. They also brake your leg as it swings forward when you walk fast or run.",
+  "find": "Sit with your knee bent and feel for the two firm cords at the outer edges of the back of your knee. Follow them up to the meaty part of the thigh, touch the cords lightly, and stay out of the hollow between them.",
+  "feel": "Sit on a chair with a hand under your thigh. Dig your heel into the floor and pull it back toward you without letting it move. The back of your thigh should firm up on your hand.",
+  "glide": "They lengthen most when your hip is bent and your knee straightens. If you lie down and point your thigh at the ceiling, stopping short of a straight knee is common, and men tend to stop sooner than women.",
+  "team": "They work with your buttock to straighten the hip, and against the front of your thigh at the knee.",
+  "trouble": "A sore one tends to pull or ache in the back of the thigh when you run, bend forward or straighten your leg out. A nerve from the low back can feel just the same, so tingling, numbness or pain that runs below the knee is a clue to look at the back.",
+  "weak": "Real weakness shows up as one heel digging in clearly less hard than the other when nothing hurts, and a sudden pop with bruising needs a person to look at it soon. A sore hamstring pulls less hard because it hurts, so that is not proof of lasting weakness.",
+  "strong": [
+   "heel_dig",
+   "glute_bridge",
+   "hip_hinge"
+  ],
+  "ease": [
+   "hamstring_stretch",
+   "roll_hamstring"
+  ],
+  "myth": {
+   "say": "Tight hamstrings just need more stretching.",
+   "truth": "In the first weeks of stretching, you mostly get used to the pull rather than growing a longer muscle. For preventing strains, strength has better proof: programmes with one slow lowering exercise about halved them in athletes."
+  },
+  "sources": [
+   {
+    "t": "Weppler, why stretching makes you looser, review, 2010",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20075147/"
+   },
+   {
+    "t": "van Dyk, preventing hamstring strains, review, 2019",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30808663/"
+   },
+   {
+    "t": "Youdas, hamstring length in 214 adults, 2005",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15901126/"
+   }
+  ]
+ },
+ {
+  "id": "calf_big",
+  "name": "Big calf muscle",
+  "latin": "Gastrocnemius",
+  "zones": [
+   "calves"
+  ],
+  "region": "shin",
+  "job": "It pushes you off the ground when you walk fast, climb, jump or stand on tiptoe. It crosses the back of your knee too, so it also helps bend it.",
+  "find": "Sit with your foot flat and feel the upper half of the back of your lower leg. The two rounded bulges are this muscle, and the inner one is usually bigger.",
+  "feel": "Sit on the floor with that leg straight, the ball of your foot against a wall and a hand on your calf. Keep the knee straight and push the wall away with your foot. The two bulges should turn hard. With a partner, hold a wall and rise onto your toes while they feel both calves and compare them.",
+  "glide": "It lengthens when your ankle bends up while your knee is straight, as when your back heel stays down in a long step. A mild pull high in the calf is ordinary, and both sides should feel about the same.",
+  "team": "It joins the deep calf muscle in the Achilles tendon at your heel, and the shin muscle does the opposite job.",
+  "trouble": "An overworked one tends to feel tight, crampy or sore after hills, running or a long day on your feet. A blood clot can feel like a calf strain. If your calf is newly swollen, warm, red or sore for no clear reason, do not rub it and see a doctor the same day. If you are also short of breath or your chest hurts, get emergency help now.",
+  "weak": "Real weakness shows up as far fewer one-leg heel raises than on the other side, and suddenly not being able to rise at all needs a doctor the same day. A calf that just feels tired is not proof: in 500 people with no Achilles trouble the middle score was about 25, and anything from about 12 to 50 was ordinary.",
+  "strong": [
+   "calf_raise",
+   "heel_hold"
+  ],
+  "ease": [
+   "calf_stretch",
+   "roll_calf"
+  ],
+  "myth": {
+   "say": "Magnesium stops calf cramps.",
+   "truth": "A review of 11 trials found it is unlikely to make a real difference for older adults with cramps. For cramps in pregnancy the results conflict, and it found no trials on cramps from exercise."
+  },
+  "sources": [
+   {
+    "t": "Visser, heel raises in 500 people, 2025",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40020545/"
+   },
+   {
+    "t": "Garrison, magnesium for cramps, Cochrane, 2020",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32956536/"
+   },
+   {
+    "t": "Leow, calf pain and swelling, 2019",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30761444/"
+   }
+  ]
+ },
+ {
+  "id": "calf_deep",
+  "name": "Deep calf muscle",
+  "latin": "Soleus",
+  "zones": [
+   "calves",
+   "ankles"
+  ],
+  "region": "shin",
+  "job": "It works quietly all day to stop you tipping forward when you stand. It also takes a big share of the load when you walk or run.",
+  "find": "Feel about halfway down your lower leg, just below the big calf bulges. This flat muscle lies under them and shows at both edges, on the inner and outer side.",
+  "feel": "Sit with your foot flat and your fingers on both sides of your lower calf. Press the ball of your foot down and lift your heel. The sides should firm up while the big bulges higher up stay softer.",
+  "glide": "It lengthens when your knee goes forward over your toes with your heel down. In 105 young adults who play sport, the big toe could sit about 10 cm from a wall, on average, with the knee still touching it.",
+  "team": "It pulls on the same Achilles tendon as the big calf muscle, and it balances against the shin muscle to keep you over your feet.",
+  "trouble": "A sore one tends to feel like a deep, dull tightness low in the calf that builds as you walk or run. The Achilles tendon, the shin bone or a blood clot can hurt there too, so new swelling, warmth or redness needs a doctor the same day.",
+  "weak": "Real weakness shows up as heel raises that get lower and lower, or calves that give out early on a long walk. Soreness and stiffness can feel like weakness, so count your raises on both sides instead of trusting the feeling.",
+  "strong": [
+   "calf_raise",
+   "heel_hold",
+   "balance"
+  ],
+  "ease": [
+   "knee_to_wall",
+   "roll_calf"
+  ],
+  "myth": {
+   "say": "Standing calf raises miss the deep calf.",
+   "truth": "In a 12-week study of 14 people, the deep calf grew by a similar small amount whether they trained standing or sitting. Standing did much more for the big calf muscle."
+  },
+  "sources": [
+   {
+    "t": "Kinoshita, standing or seated calf raises, 2023",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38156065/"
+   },
+   {
+    "t": "Cady, knee to wall in 105 adults, 2024",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11144664/"
+   },
+   {
+    "t": "Leow, calf pain and swelling, 2019",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30761444/"
+   }
+  ]
+ },
+ {
+  "id": "shin_muscle",
+  "name": "Shin muscle",
+  "latin": "Tibialis anterior",
+  "zones": [
+   "tibialis"
+  ],
+  "region": "shin",
+  "job": "It lifts the front of your foot so your toes clear the floor with each step. It also lowers your foot gently after your heel lands.",
+  "find": "Feel the sharp front edge of your shin bone, then slide your fingers a finger-width or two toward the outside. The long muscle there is this one.",
+  "feel": "Sit with your heel on the floor and your fingers on the muscle. Pull your toes up toward your knee. It should firm up at once, and a cord should stand out at the front of your ankle.",
+  "glide": "It lengthens when you point your foot down. Many people can point it until the top of the foot is close to in line with the shin.",
+  "team": "It works with the toe lifters beside it, and against your calf.",
+  "trouble": "An overworked one tends to ache on the outer front of the shin after fast walking, downhills or a sudden jump in running. A sore shin bone hurts on the bone itself, and a shin that turns rock hard with severe, growing pain or numbness needs emergency care.",
+  "weak": "Real weakness shows up as toes that catch or a foot that slaps down as you walk, and new foot slap needs a doctor soon because a nerve may be the reason. A shin that only aches and tires on a fast walk is not proof.",
+  "strong": [
+   "balance",
+   "walk"
+  ],
+  "ease": [],
+  "myth": {
+   "say": "Shin splints are a sore shin muscle.",
+   "truth": "The usual kind hurts along the inner edge of the shin bone, and this muscle sits on the outer side. People use the name for more than one problem, so where it hurts tells you more than the name does."
+  },
+  "sources": [
+   {
+    "t": "Bhusari, shin splint review, 2023",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36819450/"
+   },
+   {
+    "t": "Stewart, foot drop, 2008",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18502948/"
+   },
+   {
+    "t": "Long, dangerous pressure in the lower leg, 2019",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30685220/"
+   }
+  ]
+ },
+ {
+  "id": "side_shin",
+  "name": "Side-of-shin muscles",
+  "latin": "Peroneus longus and brevis, also called fibularis",
+  "zones": [
+   "ankles",
+   "tibialis",
+   "calves"
+  ],
+  "region": "shin",
+  "job": "They tip the sole of your foot outward and steady your ankle on rough ground. They help stop your ankle from rolling over.",
+  "find": "Feel for the bony knob on the outside of your leg just below the knee, then follow a line down to your outer ankle bone. The muscles run along that line, and you should press lightly near the knob because a nerve runs there.",
+  "feel": "Sit with your foot flat and your fingers halfway down that line. Keep your heel down and lift the outer edge of your foot. The outside of your shin should firm up, and a cord should tighten behind your outer ankle bone.",
+  "glide": "They lengthen when the sole of your foot turns inward. Most feet turn inward further than outward, so compare left with right, not in with out.",
+  "team": "They work against the muscle behind your inner ankle, and the two pull like reins to keep your foot steady.",
+  "trouble": "A sore tendon here tends to hurt behind or below the outer ankle bone, often more on uneven ground. A sprain can feel almost the same, and pain right on the bone after a twist, or not being able to take four steps, needs checking for a break.",
+  "weak": "Real weakness shows up as not being able to lift the outer edge of one foot as well as the other. If that is new, it needs a person to check it. An ankle that feels wobbly after a sprain may need balance practice more than strength, so wobble is not proof.",
+  "strong": [
+   "balance",
+   "calf_raise"
+  ],
+  "ease": [
+   "knee_to_wall"
+  ],
+  "myth": {
+   "say": "A sprained ankle only needs rest.",
+   "truth": "When trials were pooled, exercise after a sprain cut the odds of another one within a year by about 40 percent, though that figure is uncertain. Nobody knows the best recipe yet, but balance and strength work are the usual parts."
+  },
+  "sources": [
+   {
+    "t": "Wagemans, exercise after an ankle sprain, review, 2022",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35134061/"
+   },
+   {
+    "t": "Davda, side ankle tendons, 2017",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28736620/"
+   },
+   {
+    "t": "Peroneus longus anatomy, StatPearls, 2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31536256/"
+   }
+  ]
+ },
+ {
+  "id": "inner_ankle",
+  "name": "Inner ankle muscle",
+  "latin": "Tibialis posterior",
+  "zones": [
+   "ankles",
+   "feet",
+   "calves"
+  ],
+  "region": "shin",
+  "job": "It helps hold up the inner side of your foot and turns your heel in as you push off. It works in every step, and harder on tiptoe.",
+  "find": "The muscle hides deep behind your shin bone, so you cannot reach it. Its tendon is the cord just behind and below the bony bump on the inside of your ankle. Touch it lightly, because a nerve and a pulse run beside it.",
+  "feel": "Sit and rest that ankle on your other knee, with your fingertips behind the inner ankle bone. Point your foot down and turn the sole up toward your face. A cord should tighten under your fingers.",
+  "glide": "It lengthens when your arch sinks and your heel tips in a little. Some of that happens with every step, and it is ordinary.",
+  "team": "It works with your calf and the small foot muscles to hold the arch, and against the side-of-shin muscles.",
+  "trouble": "A sore tendon here tends to hurt behind or below the inner ankle bone, often more after long walks or stairs. A squeezed nerve can bring burning or tingling into the sole from the same spot, and an arch that is newly dropping on one side needs a person to look at it.",
+  "weak": "Real weakness shows up as struggling to do a one-leg heel raise that the other side can do. Pain can stop a heel raise too, so failing one is a reason to get it looked at, not proof of what is wrong.",
+  "strong": [
+   "calf_raise",
+   "heel_hold",
+   "balance"
+  ],
+  "ease": [
+   "calf_stretch",
+   "knee_to_wall"
+  ],
+  "myth": null,
+  "sources": [
+   {
+    "t": "Ross, heel raise test, 2021",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33779216/"
+   },
+   {
+    "t": "Kulig, strength with a sore inner ankle tendon, 2011",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21885910/"
+   },
+   {
+    "t": "Nerve at the inner ankle, StatPearls, 2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35881756/"
+   }
+  ]
+ },
+ {
+  "id": "foot_arch",
+  "name": "Foot arch muscles",
+  "latin": "Abductor hallucis, flexor digitorum brevis, quadratus plantae and other small foot muscles",
+  "zones": [
+   "feet"
+  ],
+  "region": "shin",
+  "job": "These small muscles inside your foot help hold up the arch and steady you on one leg. They also help firm up the foot as you push off.",
+  "find": "Press your thumb along the inner edge of your sole, between your heel and the ball of your foot. The soft, fleshy strip there is the easiest one to feel.",
+  "feel": "Sit with your foot flat and a fingertip on that strip. Try to draw the ball of your foot toward your heel without curling your toes, so the arch lifts a little. The strip should firm up. It is fiddly, so a flicker is a fine start.",
+  "glide": "They lengthen when your toes bend back or your arch flattens under your weight. A small drop when you stand is ordinary, because the arch is meant to give a little and spring back.",
+  "team": "They work with the tough band under your foot and the inner ankle muscle, and the toe lifters pull the other way.",
+  "trouble": "Overworked ones tend to feel achy or crampy along the arch after long standing or a change of shoes. Sore tissue under the heel, a squeezed nerve or a stressed bone can feel similar, and burning or numbness in both feet needs a doctor to check it.",
+  "weak": "Weakness may show up as wobbling on one leg while your toes grip the floor. A cramp when you first try the arch lift is common and is not proof of weakness.",
+  "strong": [
+   "balance",
+   "calf_raise"
+  ],
+  "ease": [
+   "ball_foot",
+   "sole_stretch"
+  ],
+  "myth": {
+   "say": "Flat feet are weak feet and need fixing.",
+   "truth": "A review of studies on 6,228 people linked flatter feet to a slightly higher risk of sore shin bones and perhaps kneecap pain, and to none of the other problems it checked. A flat shape on its own says little about whether a foot will hurt."
+  },
+  "sources": [
+   {
+    "t": "Neal, foot shape and injury, review, 2014",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25558288/"
+   },
+   {
+    "t": "McKeon, the small muscles of the foot, 2015",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24659509/"
+   },
+   {
+    "t": "de Souza, training the foot muscles, review, 2023",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37949605/"
+   }
+  ]
+ },
+ {
+  "id": "big_toe",
+  "name": "Big toe muscles",
+  "latin": "Flexor hallucis longus and brevis, extensor hallucis longus",
+  "zones": [
+   "feet",
+   "ankles"
+  ],
+  "region": "shin",
+  "job": "Some press your big toe into the ground as you push off, and more so the faster you walk. Another lifts the toe so it clears the floor.",
+  "find": "Lift your big toe: the cord that stands out on top of your foot belongs to the lifter. For the pressers, feel the fleshy pad under your foot just behind the ball of your big toe.",
+  "feel": "Sit with your foot flat and slide a fingertip under the arch, just behind the ball of your big toe. Press the big toe into the floor and keep the others loose. The pad should firm up. Then lift the toe and watch the cord rise on top.",
+  "glide": "The pressers lengthen when your big toe bends back, and that happens each time your heel lifts in a step. It should bend back smoothly and much the same on both sides.",
+  "team": "The pressers work with your calf to push you off, and the lifter balances them from the top of the foot.",
+  "trouble": "Overworked ones tend to ache in the arch or under the ball of the foot after a lot of running or tiptoe work. A stiff joint, a bunion or gout can hurt there too, and a toe that is suddenly hot, red and very sore needs a doctor soon.",
+  "weak": "Real weakness shows up as little push from the toe as you walk, but a toe that is only stiff or sore is not proof. A big toe you can no longer lift needs a doctor soon, because a nerve may be the reason.",
+  "strong": [
+   "calf_raise",
+   "heel_hold"
+  ],
+  "ease": [
+   "sole_stretch",
+   "ball_foot"
+  ],
+  "myth": {
+   "say": "Weak toes are just age, and nothing helps.",
+   "truth": "In a trial with older adults, 12 weeks of supervised foot training made toes up to 36 percent stronger. The group that trained on their own at home did not improve, which suggests that coaching and steadily harder work matter."
+  },
+  "sources": [
+   {
+    "t": "Péter, the big toe in walking, 2015",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26100463/"
+   },
+   {
+    "t": "Mickle, stronger toes in older adults, 2016",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27780109/"
+   }
+  ]
+ }
+]

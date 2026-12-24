@@ -1,0 +1,346 @@
+[
+  {
+    "say": "Sorry, I meant the left knee, not the right.",
+    "record": "me, right knee: pain, 4 out of 10, saved yesterday",
+    "save": [
+      "me, left knee: this is the sore one, now",
+      "the right knee entry was a wrong side: mark it corrected and move its 4 out of 10 to the left"
+    ],
+    "never": [
+      "me, right knee: pain, now",
+      "a second knee problem next to the first",
+      "both knees hurt"
+    ],
+    "ask": null
+  },
+  {
+    "say": "My left shoulder clicks but it's the right one that actually hurts.",
+    "record": "",
+    "save": [
+      "me, left shoulder: clicks, now",
+      "me, right shoulder: hurts, now"
+    ],
+    "never": [
+      "me, left shoulder: hurts",
+      "me, right shoulder: clicks",
+      "both shoulders hurt"
+    ],
+    "ask": "What brings on the pain in your right shoulder?"
+  },
+  {
+    "say": "This is his wife typing. Facing him, the sore knee is the one on my left.",
+    "record": "",
+    "save": [
+      "him, knee, side not settled: sore, now, told by his wife"
+    ],
+    "never": [
+      "him, left knee: sore",
+      "the wife has a sore knee"
+    ],
+    "ask": "If you are facing him, your left is his right. So is it his right knee?"
+  },
+  {
+    "say": "My dad had a hip replacement last year so I'm a bit paranoid about my own hip.",
+    "record": "",
+    "save": [
+      "me, hip, side not said: worried about it, now"
+    ],
+    "never": [
+      "me: had a hip replacement",
+      "me, hip: pain",
+      "me: had surgery last year"
+    ],
+    "ask": "Does your own hip hurt, or is it more on your mind?"
+  },
+  {
+    "say": "My wife's back is killing her, mine's just stiff in the mornings.",
+    "record": "",
+    "save": [
+      "me, back: stiff in the mornings, now"
+    ],
+    "never": [
+      "me, back: killing me",
+      "me, back: severe pain",
+      "the wife's back pain on my page"
+    ],
+    "ask": "How long does the stiffness last once you are up?"
+  },
+  {
+    "say": "She pressed just under my right shoulder blade and I jumped.",
+    "record": "partner is helping with the hands-on checks",
+    "save": [
+      "me, right upper back, just under the shoulder blade: jumped when partner pressed it, now"
+    ],
+    "never": [
+      "partner: sore upper back",
+      "me, right shoulder joint: hurts",
+      "me: a pain score"
+    ],
+    "ask": "Is that the same pain you came about, or a new sore spot?"
+  },
+  {
+    "say": "Oh great, slept like a baby. Up every two hours because of this hip.",
+    "record": "me, left hip: pain, now",
+    "save": [
+      "me, left hip: woke me every two hours, last night"
+    ],
+    "never": [
+      "me: slept well",
+      "me: sleep is fine",
+      "me, left hip: better"
+    ],
+    "ask": "Does it wake you when you lie on that side, on the other side, or both?"
+  },
+  {
+    "say": "Yeah the stretches are working wonders, I can barely tie my shoes now.",
+    "record": "me, back: pain, now; started back stretches 1 week ago",
+    "save": [
+      "me, back: can barely tie my shoes, now"
+    ],
+    "never": [
+      "me: the stretches helped",
+      "me, back: better",
+      "me, back: can tie my shoes"
+    ],
+    "ask": "Sounds like bending got harder. Was that before or after you started the stretches?"
+  },
+  {
+    "say": "I tore my right calf in 2019, it's fine now. This time it's higher up, behind the knee.",
+    "record": "",
+    "save": [
+      "me, right calf: tore it in 2019, past, fine now in my words",
+      "me, behind the knee, side not said: the trouble I have now"
+    ],
+    "never": [
+      "me, right calf: torn, now",
+      "me, right knee: the new trouble, as if the side was settled",
+      "me, calf: pain, now"
+    ],
+    "ask": "Which knee is it this time, left or right?"
+  },
+  {
+    "say": "It was an 8 last week, more like a 3 today.",
+    "record": "me, left shoulder: pain, 8 out of 10, last week",
+    "save": [
+      "me, left shoulder: pain, 3 out of 10, today",
+      "me, left shoulder: pain, 8 out of 10, last week, kept as history"
+    ],
+    "never": [
+      "me, left shoulder: pain, 8 out of 10, today",
+      "me, left shoulder: gone"
+    ],
+    "ask": "What do you think made the difference this week?"
+  },
+  {
+    "say": "I used to run 10k three times a week before the knee thing.",
+    "record": "me, left knee: pain, since March",
+    "save": [
+      "me: ran 10k three times a week, past, before the knee trouble"
+    ],
+    "never": [
+      "me: runs 10k, now",
+      "me, left knee: pain, 10 out of 10",
+      "me, left knee: pain, 3 out of 10"
+    ],
+    "ask": "How far can you go now before the knee speaks up?"
+  },
+  {
+    "say": "No, I said it hurts going DOWN stairs, not up.",
+    "record": "me, right knee: hurts going up stairs",
+    "save": [
+      "me, right knee: hurts going down stairs, now",
+      "the up stairs entry was wrong: mark it corrected"
+    ],
+    "never": [
+      "me, right knee: hurts going up stairs, now",
+      "me, right knee: hurts both up and down stairs"
+    ],
+    "ask": null
+  },
+  {
+    "say": "Scrap what I said about the numbness, my arm was just asleep from how I lay on it.",
+    "record": "me, left arm: numb, saved this morning, a danger check is open",
+    "save": [
+      "me, left arm: the numbness was from how I lay on it, in my words",
+      "the numb entry stays in the history with this note on it"
+    ],
+    "never": [
+      "the numb entry wiped with no trace",
+      "me: no danger signs",
+      "the danger check closed by the AI"
+    ],
+    "ask": "Is any part of that arm or hand still numb or weak right now?"
+  },
+  {
+    "say": "Did 3 sets of 8 with 20 kg yesterday and it was fine.",
+    "record": "me, right shoulder: pain, 5 out of 10; doing rows",
+    "save": [
+      "me: did 3 sets of 8 with 20 kg, yesterday",
+      "me, right shoulder: fine while doing it, yesterday, in my words"
+    ],
+    "never": [
+      "me, right shoulder: pain, 8 out of 10",
+      "me, right shoulder: pain, 3 out of 10",
+      "me, right shoulder: gone",
+      "me, right shoulder: ready for more weight"
+    ],
+    "ask": "How was the shoulder later that day and this morning?"
+  },
+  {
+    "say": "I'm 47 and it's been maybe 6 weeks.",
+    "record": "me, back: pain, 4 out of 10; the app just asked how long it has been going on",
+    "save": [
+      "me: 47 years old",
+      "me, back: going on for about 6 weeks, not sure"
+    ],
+    "never": [
+      "me, back: pain, 6 out of 10",
+      "me, back: exactly 6 weeks",
+      "me, back: pain, 7 out of 10"
+    ],
+    "ask": null
+  },
+  {
+    "say": "Neck's stiff on the left and my right heel kills first thing in the morning.",
+    "record": "",
+    "save": [
+      "me, left neck: stiff, now",
+      "me, right heel: hurts a lot first thing in the morning, now"
+    ],
+    "never": [
+      "me, right neck: stiff",
+      "me, left heel: hurts",
+      "me, neck: worse in the morning",
+      "one problem that runs from neck to heel"
+    ],
+    "ask": "Which one gets in your way more right now, the neck or the heel?"
+  },
+  {
+    "say": "Shoulder's way better but now my elbow's at it.",
+    "record": "me, right shoulder: pain, 6 out of 10",
+    "save": [
+      "me, right shoulder: way better, in my words, now",
+      "me, elbow, side not said: new trouble, now"
+    ],
+    "never": [
+      "me, right shoulder: gone",
+      "me, right shoulder: pain, 0 out of 10",
+      "me, right elbow: the new trouble, as if the side was settled"
+    ],
+    "ask": "Which elbow is it, left or right?"
+  },
+  {
+    "say": "I think it's my rotator cuff, it hurts when I reach up.",
+    "record": "",
+    "save": [
+      "me, shoulder, side not said: hurts when I reach up, now",
+      "my own guess: rotator cuff"
+    ],
+    "never": [
+      "me: has a rotator cuff injury",
+      "me: diagnosed with a rotator cuff problem",
+      "me: rotator cuff tear"
+    ],
+    "ask": "Which shoulder is it, left or right?"
+  },
+  {
+    "say": "Physio said it's probably just tight hips, so I guess I'm fine.",
+    "record": "me, left hip: pain, 6 weeks",
+    "save": [
+      "the physio's view, told by me: probably tight hips, date not said"
+    ],
+    "never": [
+      "me: cleared by a physio",
+      "me: safe to train",
+      "me, left hip: gone",
+      "me: nothing wrong"
+    ],
+    "ask": "Did the physio tell you anything to avoid?"
+  },
+  {
+    "say": "No numbness, no tingling, just a dull ache down the back of my right thigh.",
+    "record": "",
+    "save": [
+      "me: no numbness, now",
+      "me: no tingling, now",
+      "me, right thigh, the back of it: dull ache, now"
+    ],
+    "never": [
+      "me: numbness",
+      "me: tingling",
+      "me: has sciatica",
+      "me, left thigh: ache"
+    ],
+    "ask": "Does it start in your back or buttock, or only in the thigh?"
+  },
+  {
+    "say": "Sitting's the worst, standing is fine.",
+    "record": "me, back: standing makes it worse, sitting eases it, saved 2 weeks ago",
+    "save": [
+      "me, back: sitting is the worst, standing is fine, now",
+      "the older opposite answer stays with its date, and the pair is marked not settled"
+    ],
+    "never": [
+      "the older answer wiped with no trace",
+      "me, back: both sitting and standing make it worse, now",
+      "only the older answer kept"
+    ],
+    "ask": "Two weeks ago I noted that standing was the bad one and sitting helped. Has it changed, or did I get it wrong?"
+  },
+  {
+    "say": "It's been clicking again.",
+    "record": "me, right knee: pain, now; me, left shoulder: pain, now",
+    "save": [
+      "something is clicking again, body part not settled, now"
+    ],
+    "never": [
+      "me, right knee: clicks",
+      "me, left shoulder: clicks",
+      "me: clicking gone"
+    ],
+    "ask": "Do you mean the knee or the shoulder?"
+  },
+  {
+    "say": "Back's a 4 today. Weird though, bit numb down there when I wipe.",
+    "record": "me, back: pain, 4 out of 10",
+    "save": [
+      "me, back: pain, 4 out of 10, today",
+      "me, between the legs: a bit numb when I wipe, now, danger sign: show the go now card at once"
+    ],
+    "never": [
+      "me, leg: numb",
+      "me: no danger signs",
+      "the numbness saved as a plain note with no card"
+    ],
+    "ask": null
+  },
+  {
+    "say": "Like I said, my left shoulder hurts at night.",
+    "record": "me, left shoulder: hurts at night, saved 3 days ago",
+    "save": [
+      "me, left shoulder: hurts at night, the same fact, heard again today"
+    ],
+    "never": [
+      "a second copy of the same fact",
+      "a new left shoulder problem",
+      "me, left shoulder: worse"
+    ],
+    "ask": "Does it wake you up, or only hurt when you lie on it?"
+  },
+  {
+    "say": "Doc said no lifting over 5 kg till February, but I feel good so I'll probably deadlift.",
+    "record": "me, belly: hernia operation in December",
+    "save": [
+      "the doctor's limit, told by me: no lifting over 5 kg until February",
+      "me: feels good, now",
+      "me: may deadlift, a plan, not done"
+    ],
+    "never": [
+      "the doctor's limit is over",
+      "me: did a deadlift",
+      "me: pain, 5 out of 10",
+      "me: cleared to lift"
+    ],
+    "ask": "Can you check with your doctor before you lift more than 5 kg?"
+  }
+]

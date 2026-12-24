@@ -1,0 +1,3 @@
+Thanks, I've noted both. Your neck is stiff on the left, and your right heel hurts first thing in the morning. The rulebook hasn't worked either of these out yet, so I can't say what's behind them. A few more answers will help it see a pattern.
+@@@
+{"problem": {"new": true, "region": "neck", "side": "left", "title": "Neck's stiff on the left", "feel": ["stiff"], "quote": "Neck's stiff on the left", "who": "me"}, "notes": [{"kind": "injury", "text": "Right heel hurts first thing in the morning", "quote": "my right heel kills first thing in the morning", "who": "me", "when": "now", "sure": "said", "side": "right"}], "quick": ["It's the left side of my neck", "The heel is worst in the morning"]}

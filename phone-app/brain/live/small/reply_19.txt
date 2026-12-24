@@ -1,0 +1,3 @@
+Thanks, I've noted a dull ache down the back of your right thigh, with no numbness and no tingling. I can't tell yet what is behind it, so the app will ask its few usual questions next.
+@@@
+{"problem": {"new": true, "region": "thigh", "side": "right", "title": "dull ache, back of right thigh", "feel": ["aches"], "quote": "just a dull ache down the back of my right thigh", "who": "me"}, "notes": [{"kind": "other", "text": "no numbness or tingling in the thigh", "quote": "No numbness, no tingling", "who": "me", "when": "now", "sure": "said", "area": "thigh", "side": "right"}], "quick": ["It stops above my knee", "It goes below my knee"]}

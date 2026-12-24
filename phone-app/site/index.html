@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Dot Body</title>
+<meta name="claude:search" content="A working trial of a phone app for looking after your body. Tap where something feels off or describe it in your own words, answer a few quick questions, see what it most likely is and why, check yourself by hand with clear steps, then do a short routine with moving pictures. It keeps a full record you can read, search and correct, looks for patterns, and has a book of muscles.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <main>
+    <section class="screen" id="body" aria-label="Body">
+      <header>
+        <div><h1>Where is it?</h1><p id="bodysub">Tap the spot. Close is good enough.</p></div>
+        <button class="flip" id="flip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 0 1 13.5-5.8L20 8M20 4v4h-4M20 12a8 8 0 0 1-13.5 5.8L4 16M4 20v-4h4"/></svg><span id="flipt">See back</span></button>
+      </header>
+      <svg id="map" role="img" aria-label="Picture of a body. Tap the part that bothers you."></svg>
+      <div class="hint"><button id="dayb" hidden>Quick update</button><button id="hintb">or just tell me</button></div>
+      <div id="sheet"></div>
+    </section>
+    <section class="screen" id="coach" aria-label="Coach" hidden>
+      <p class="ai">AI coach. Not a health professional.</p>
+      <div id="log" aria-live="polite"></div>
+      <div class="say">
+        <div id="quick"></div>
+        <form id="say"><textarea id="box" rows="1" aria-label="Message your coach" placeholder="Say how it feels"></textarea><button class="send" id="sendb" aria-label="Send"></button></form>
+      </div>
+    </section>
+    <section class="screen" id="routine" aria-label="Routine" hidden></section>
+    <section class="screen" id="record" aria-label="Record" hidden></section>
+    <section class="screen" id="learn" aria-label="Learn" hidden></section>
+  </main>
+  <nav aria-label="Main">
+    <button data-go="body"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="4.6" r="2.4"/><path d="M5 9.5l7-.8 7 .8M12 9v6M12 15l-3.4 6M12 15l3.4 6"/></svg>Body</button>
+    <button data-go="coach"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4z"/></svg>Coach</button>
+    <button data-go="routine"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18M6 8v8M9 6v12M15 6v12M18 8v8"/></svg>Routine<i class="dot" hidden></i></button>
+    <button data-go="record"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18H6zM9 8h6M9 12h6M9 16h3"/></svg>Record</button>
+    <button data-go="learn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10 5 7 4.5 3.5 4.8v13.4C7 17.9 10 18.4 12 20c2-1.6 5-2.1 8.5-1.8V4.8C17 4.5 14 5 12 6.5zM12 6.5V20"/></svg>Learn</button>
+  </nav>
+</div>
+<script src="body.js"></script>
+<script src="figures.js"></script>
+<script src="knowledge.js"></script>
+<script src="proof.js"></script>
+<script src="why.js"></script>
+<script src="honest.js"></script>
+<script src="memory.js"></script>
+<script src="patterns.js"></script>
+<script src="exam.js"></script>
+<script src="think.js"></script>
+<script src="muscles.js"></script>
+<script src="more.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,1671 @@
+[
+ {
+  "id": "move_partner_turnout",
+  "region": "shoulder",
+  "zones": [
+   "deltoid-anterior",
+   "deltoid-lateral",
+   "back-infraspinatus"
+  ],
+  "who": "partner",
+  "name": "Turn-out with help",
+  "secs": 90,
+  "asks": "Does the arm turn out further when someone else moves it?",
+  "setup": "The sore person lies on their back, elbow bent and tucked at their side on a folded towel.",
+  "do": [
+   "Ask them to turn the forearm out on their own, like opening a door. Note how far it goes.",
+   "Now hold their elbow still with one hand and their wrist with the other. Ask them to let the arm go floppy.",
+   "Turn the forearm out slowly, with no more force than opening a light cupboard door.",
+   "Stop at the first firm feeling or the first pain. Never push past it.",
+   "Do the good arm the same way."
+  ],
+  "look": "Compare three things: how far it goes alone, how far it goes with your help, and how far the good arm goes.",
+  "normal": "Both forearms turn out to about the same place, and your help adds only a little.",
+  "answers": [
+   {
+    "v": "stuck",
+    "t": "Stops well short, even with help",
+    "means": "Leans toward a stiffening joint, because the joint itself will not turn. A fair clue that someone should check in person.",
+    "fit": {
+     "frozen": 3,
+     "cuff": -2
+    }
+   },
+   {
+    "v": "further",
+    "t": "Goes clearly further with help",
+    "means": "Leans toward sore or weak tendons and away from a stiffening joint. Pain alone can also cause this.",
+    "fit": {
+     "cuff": 2,
+     "frozen": -3
+    }
+   },
+   {
+    "v": "same",
+    "t": "Turns out like the good arm",
+    "means": "Makes a stiffening joint less likely. It says little about the tendons.",
+    "fit": {
+     "frozen": -3
+    }
+   },
+   {
+    "v": "unsure",
+    "t": "Not sure, or could not relax",
+    "means": "This counts for nothing either way. You can try again another day.",
+    "fit": {}
+   }
+  ],
+  "trust": "fair",
+  "why_trust": "In 77 people with a frozen shoulder, the helped turn-out was typically 40 degrees short of the good side. In 57 people with chalky tendon deposits it was typically not short at all. Nobody has tested a partner doing it at home.",
+  "source": {
+   "t": "Jungwirth-Weinberger, shoulder movement study, 2018",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5808976/"
+  },
+  "not_if": "Skip after a recent fall, after surgery on this shoulder, if it has ever popped out, if you have weak bones, or if it is hot or swollen.",
+  "stop": "Stop if pain goes past 4 out of 10, or the arm tingles.",
+  "red": null,
+  "group": "shoulder_stiffness"
+ },
+ {
+  "id": "move_shrug_lift",
+  "region": "shoulder",
+  "zones": [
+   "deltoid-lateral",
+   "trapezius"
+  ],
+  "who": "partner",
+  "name": "Watch the shoulder climb",
+  "secs": 45,
+  "asks": "Does the shoulder climb toward the ear before the arm is level?",
+  "setup": "The sore person stands with their back to you, shoulders easy to see, and you stand two steps behind.",
+  "do": [
+   "Ask them to lift both arms slowly out to the sides, only up to shoulder height.",
+   "Watch the gap between each ear and shoulder.",
+   "Ask for two or three slow lifts, then rest."
+  ],
+  "look": "Look for one shoulder top climbing toward the ear early, before that arm is level. Compare it with the other side.",
+  "normal": "Both arms reach shoulder height and the shoulder tops stay about even. A small rise on both sides is ordinary.",
+  "answers": [
+   {
+    "v": "climbs",
+    "t": "The sore side climbs early",
+    "means": "Shows a shoulder that is stiff, weak or guarded, but not which one. A small nudge toward a stiffening joint.",
+    "fit": {
+     "frozen": 1
+    }
+   },
+   {
+    "v": "even",
+    "t": "Both sides look the same",
+    "means": "Makes a stiffening joint less likely, because most of those shoulders do climb early.",
+    "fit": {
+     "frozen": -2
+    }
+   },
+   {
+    "v": "unsure",
+    "t": "Not sure",
+    "means": "This counts for nothing either way. You can try again another day.",
+    "fit": {}
+   }
+  ],
+  "trust": "fair",
+  "why_trust": "In 982 people checked before surgery, about 95 in 100 with a frozen shoulder showed this, but so did about half of everyone.",
+  "source": {
+   "t": "Jia, shoulder shrug sign, 2008",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2565053/"
+  },
+  "not_if": "Skip if you just hurt the shoulder, or if lifting the arm at all gives sharp pain.",
+  "stop": "Stop if pain goes past 5 out of 10.",
+  "red": null,
+  "group": "shoulder_stiffness"
+ },
+ {
+  "id": "strong_turnout_push",
+  "region": "shoulder",
+  "zones": [
+   "back-infraspinatus",
+   "deltoid-posterior"
+  ],
+  "who": "partner",
+  "name": "Turn-out push and hold",
+  "secs": 45,
+  "asks": "Is turning the arm outward weaker or sore on one side?",
+  "setup": "The sore person sits or stands tall, elbows bent and tucked in, thumbs up, palms facing each other.",
+  "do": [
+   "Stand in front and rest your palms on the outside of both their wrists.",
+   "Press inward slowly, about as hard as closing a kitchen drawer.",
+   "They push back just enough to stay still. Hold for 3 seconds, then ease off slowly.",
+   "Do it twice at most. Ask if it brings on their usual pain."
+  ],
+  "look": "Notice whether one forearm gives way before the other. Then ask where it hurts, if it does.",
+  "normal": "Both sides hold steady with no pain. A slightly stronger writing arm is ordinary.",
+  "answers": [
+   {
+    "v": "weak",
+    "t": "The sore side gives way first",
+    "means": "A small nudge toward the shoulder tendons. Pain or a neck nerve can also do this. If it began with a fall or a sudden pull, have it seen this week.",
+    "fit": {
+     "cuff": 1
+    }
+   },
+   {
+    "v": "pain",
+    "t": "It holds, but brings on the usual pain",
+    "means": "A small nudge toward the shoulder tendons.",
+    "fit": {
+     "cuff": 1
+    }
+   },
+   {
+    "v": "same",
+    "t": "Both hold the same, no pain",
+    "means": "Makes tendon trouble a little less likely. It does not rule it out.",
+    "fit": {
+     "cuff": -1
+    }
+   },
+   {
+    "v": "unsure",
+    "t": "Not sure",
+    "means": "This counts for nothing either way. You can try again another day.",
+    "fit": {}
+   }
+  ],
+  "trust": "weak",
+  "why_trust": "In 448 people, weakness here was one of the three best clues to a tendon tear when a clinician pushed. But when 62 people did it on themselves over video (Bradley, 2021), the result hardly matched the clinician's.",
+  "source": {
+   "t": "Litaker, rotator cuff bedside exam, 2000",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11129754/"
+  },
+  "not_if": "Skip in the first days after an injury, after shoulder surgery, or if the joint is hot or swollen.",
+  "stop": "Stop at sharp pain, or pain past 5 out of 10.",
+  "red": null,
+  "group": "cuff_strength"
+ },
+ {
+  "id": "strong_thumbs_up_press",
+  "region": "shoulder",
+  "zones": [
+   "deltoid-lateral",
+   "deltoid-anterior"
+  ],
+  "who": "partner",
+  "name": "Thumbs-up press",
+  "secs": 45,
+  "asks": "Can each arm hold steady near shoulder height?",
+  "setup": "The sore person lifts both straight arms to just below shoulder height, a little in front of them, thumbs up.",
+  "do": [
+   "Stand in front and rest two fingers on each forearm, just above the wrist.",
+   "Press down slowly, about the weight of a big bottle of water on each arm.",
+   "They hold still for 3 seconds. Ease off slowly so the arms do not jump.",
+   "Do it twice at most, then let the arms rest."
+  ],
+  "look": "Notice whether one arm sinks before the other. Ask if it hurts, and whether that is their usual pain.",
+  "normal": "Both arms stay level against a light press, with no pain.",
+  "answers": [
+   {
+    "v": "weak",
+    "t": "The sore arm sinks first",
+    "means": "A fair clue toward the shoulder tendons. It cannot tell a sore tendon from a torn one. If it began with a fall or a sudden pull, have it seen this week.",
+    "fit": {
+     "cuff": 2,
+     "neckarm": 1
+    }
+   },
+   {
+    "v": "pain",
+    "t": "It holds, but brings on the usual pain",
+    "means": "A small nudge toward the shoulder tendons. Pain says less than weakness here.",
+    "fit": {
+     "cuff": 1
+    }
+   },
+   {
+    "v": "same",
+    "t": "Both hold the same, no pain",
+    "means": "Makes tendon trouble a little less likely. It does not rule it out.",
+    "fit": {
+     "cuff": -1
+    }
+   },
+   {
+    "v": "unsure",
+    "t": "Not sure",
+    "means": "This counts for nothing either way. You can try again another day.",
+    "fit": {}
+   }
+  ],
+  "trust": "fair",
+  "why_trust": "In 143 shoulders, weakness here sorted torn from not torn correctly about 75 times in 100. Clinicians did the pressing, so count yours for less.",
+  "source": {
+   "t": "Itoi, full can test, 1999",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/9934421/"
+  },
+  "not_if": "Skip in the first days after an injury or after shoulder surgery. If you suddenly cannot lift the arm that high, skip it and have that seen today.",
+  "stop": "Stop at sharp pain, or pain past 5 out of 10.",
+  "red": null,
+  "group": "cuff_strength"
+ },
+ {
+  "id": "strong_slow_lower",
+  "region": "shoulder",
+  "zones": [
+   "deltoid-lateral"
+  ],
+  "who": "either",
+  "name": "Slow lower",
+  "secs": 40,
+  "asks": "Can you lower the arm slowly and in control?",
+  "setup": "Stand with space beside you, and a helping hand ready to catch the arm.",
+  "do": [
+   "Lift the sore arm out to the side to shoulder height. Use your good hand or your partner to help.",
+   "Take the help away gently, but keep that hand just under the arm.",
+   "Lower the arm slowly, over a count of five.",
+   "Do the other arm and compare."
+  ],
+  "look": "Watch whether the arm comes down smoothly or suddenly drops. Compare it with the other side.",
+  "normal": "The arm comes down smoothly over the whole count, like the other one.",
+  "answers": [
+   {
+    "v": "drop",
+    "t": "It drops, or I cannot hold it up",
+    "means": "A fair clue toward a tendon that is not holding. This one needs a person to look at it today.",
+    "fit": {
+     "cuff": 2
+    }
+   },
+   {
+    "v": "shaky",
+    "t": "Sore or shaky, but it holds",
+    "means": "A small nudge toward the shoulder tendons.",
+    "fit": {
+     "cuff": 1
+    }
+   },
+   {
+    "v": "smooth",
+    "t": "Smooth, like the other arm",
+    "means": "Says little. Most people with a tendon tear can still do this.",
+    "fit": {}
+   },
+   {
+    "v": "unsure",
+    "t": "Not sure",
+    "means": "This counts for nothing either way. You can try again another day.",
+    "fit": {}
+   }
+  ],
+  "trust": "fair",
+  "why_trust": "In 50 people checked with MRI, nobody without a tendon tear dropped the arm. But self-testing caught only 8 in 100 tears.",
+  "source": {
+   "t": "Bradley, telehealth shoulder exam, 2021",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7455801/"
+  },
+  "not_if": "Skip after a fresh fall or a sudden pop, and get that seen instead. Skip after shoulder surgery.",
+  "stop": "Stop and catch the arm at any sharp pain.",
+  "red": {
+   "v": "drop",
+   "level": "today",
+   "why": "An arm that will not stay up can mean a torn tendon or a nerve problem, and early help matters."
+  },
+  "group": "cuff_strength"
+ },
+ {
+  "id": "press_arm_squeeze",
+  "region": "shoulder",
+  "zones": [
+   "deltoid-lateral",
+   "biceps",
+   "triceps"
+  ],
+  "who": "either",
+  "name": "Arm squeeze: neck or shoulder?",
+  "secs": 60,
+  "asks": "Is this shoulder pain really coming from the neck?",
+  "setup": "Sit with the sore arm hanging loose.",
+  "do": [
+   "Hold the middle of the upper arm, thumb at the back and fingers at the front.",
+   "Squeeze for 2 seconds, about as firm as a good handshake. Score the pain out of 10.",
+   "Press the bony top of the shoulder, then the soft front edge just below it, just as firmly. Score each one.",
+   "Do the same on the other arm."
+  ],
+  "look": "Compare the three scores. What counts is the arm squeeze scoring at least 3 points more than both shoulder spots.",
+  "normal": "The squeeze feels like pressure, not pain, and feels the same on both arms.",
+  "answers": [
+   {
+    "v": "arm",
+    "t": "Arm squeeze is 3 or more points worse",
+    "means": "A fair clue that the pain is passed on from the neck, not made in the shoulder.",
+    "fit": {
+     "neckarm": 3,
+     "necknerve": 3,
+     "cuff": -2,
+     "frozen": -2
+    }
+   },
+   {
+    "v": "shoulder",
+    "t": "The shoulder spots are sorer",
+    "means": "Leans toward the shoulder itself and away from the neck.",
+    "fit": {
+     "cuff": 1,
+     "neckarm": -2,
+     "necknerve": -2
+    }
+   },
+   {
+    "v": "same",
+    "t": "All about the same, or none hurt",
+    "means": "A fair clue away from the neck. It does not say which part of the shoulder is sore.",
+    "fit": {
+     "neckarm": -2,
+     "necknerve": -2
+    }
+   },
+   {
+    "v": "unsure",
+    "t": "Not sure",
+    "means": "This counts for nothing either way. You can try again another day.",
+    "fit": {}
+   }
+  ],
+  "trust": "fair",
+  "why_trust": "Of 305 people with a pinched neck nerve, 97 in 100 had this. With a shoulder problem it was about 8 in 100 or fewer. It is one study by the team that invented the test, so we hold back.",
+  "source": {
+   "t": "Gumina, Arm Squeeze Test, 2013",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3698345/"
+  },
+  "not_if": "Skip if the arm is bruised, freshly hurt, hot, swollen or sore from a shot, if it has ever had a blood clot, or if you take blood thinners.",
+  "stop": "Stop if the squeeze gives sharp pain, or the hand tingles or goes numb.",
+  "red": null,
+  "group": "shoulder_press",
+  "neighbour": "neck"
+ },
+ {
+  "id": "move_hand_up_back",
+  "region": "shoulder",
+  "zones": [
+   "deltoid-anterior",
+   "back-infraspinatus"
+  ],
+  "who": "either",
+  "name": "Thumb up the back",
+  "secs": 45,
+  "asks": "How far up your back does each thumb reach?",
+  "setup": "Stand with your back to your partner, or to a phone set to film you.",
+  "do": [
+   "Slide the back of your good hand up your spine, thumb pointing up.",
+   "Note the highest spot the thumb reaches. A partner can mark it with a finger.",
+   "Do the same with the sore arm. Stop where it pulls. Do not force it."
+  ],
+  "look": "Compare the two heights. A gap as wide as your hand, or more, counts as clearly lower.",
+  "normal": "Both thumbs reach about the same height. The writing arm is often a little lower.",
+  "answers": [
+   {
+    "v": "lower",
+    "t": "The sore side is clearly lower",
+    "means": "Shows the shoulder has lost movement. A small nudge to a stiffening joint or sore tendons, not which one.",
+    "fit": {
+     "frozen": 1,
+     "cuff": 1
+    }
+   },
+   {
+    "v": "pain",
+    "t": "Same height, but it brings on my pain",
+    "means": "A small nudge toward the tendons and away from a stiffening joint.",
+    "fit": {
+     "cuff": 1,
+     "frozen": -1
+    }
+   },
+   {
+    "v": "same",
+    "t": "About the same, no pain",
+    "means": "Makes a stiffening joint less likely.",
+    "fit": {
+     "frozen": -2
+    }
+   },
+   {
+    "v": "unsure",
+    "t": "Not sure",
+    "means": "This counts for nothing either way. You can try again another day.",
+    "fit": {}
+   }
+  ],
+  "trust": "fair",
+  "why_trust": "In 17 people with a frozen shoulder, scans showed the stiff joint itself was the main reason for the lower reach. Other shoulder problems can lower it too.",
+  "source": {
+   "t": "Niwa, hand behind back scans, 2026",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41638396/"
+  },
+  "not_if": "Skip if this shoulder has ever popped out, or after shoulder surgery or a joint replacement.",
+  "stop": "Stop at sharp pain. Bring the hand down slowly.",
+  "red": null,
+  "group": "shoulder_stiffness"
+ },
+ {
+  "id": "press_shoulder_spots",
+  "region": "shoulder",
+  "zones": [
+   "deltoid-lateral",
+   "deltoid-anterior",
+   "deltoid-posterior"
+  ],
+  "who": "either",
+  "name": "Press around the shoulder",
+  "secs": 60,
+  "asks": "Does pressing the shoulder bring on your own pain?",
+  "setup": "Sit with the arm resting in your lap.",
+  "do": [
+   "Find the bony corner at the top outer edge of the shoulder.",
+   "Drop two fingertips onto the soft part just below it.",
+   "Press for 3 seconds, about as firm as pressing a doorbell. Then try the front, then the back.",
+   "Press the same spots on the other shoulder."
+  ],
+  "look": "At each spot ask only: is this my pain, or just sore? Compare with the other side and ignore any lumps.",
+  "normal": "Firm pressing is often a bit sore on both sides, and does not feel like your usual pain.",
+  "answers": [
+   {
+    "v": "mine",
+    "t": "Yes, that is my pain",
+    "means": "A small nudge that the shoulder itself is involved. It cannot say which part.",
+    "fit": {
+     "cuff": 1
+    }
+   },
+   {
+    "v": "sore",
+    "t": "Sore, but not my pain",
+    "means": "Says nothing useful. Many untroubled shoulders are sore to press.",
+    "fit": {}
+   },
+   {
+    "v": "none",
+    "t": "Nothing there brings it on",
+    "means": "A small nudge to look at the neck as well.",
+    "fit": {
+     "neckarm": 1,
+     "cuff": -1
+    }
+   },
+   {
+    "v": "unsure",
+    "t": "Not sure",
+    "means": "This counts for nothing either way. You can try again another day.",
+    "fit": {}
+   }
+  ],
+  "trust": "weak",
+  "why_trust": "In 600 people with three different shoulder problems, the biceps was the most common sore spot overall. So a sore spot alone does not name the problem.",
+  "source": {
+   "t": "Uysal, shoulder tender points, 2022",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33431256/"
+  },
+  "not_if": "Skip over a fresh injury, a bruise, or a hot or swollen joint.",
+  "stop": "Stop if the pain is sharp or stays after you let go.",
+  "red": null,
+  "group": "shoulder_press"
+ },
+ {
+  "id": "move_neck_look_up_lean",
+  "region": "neck",
+  "zones": [
+   "neck:back",
+   "trapezius"
+  ],
+  "who": "self",
+  "name": "Look up and lean",
+  "secs": 40,
+  "asks": "Does leaning back toward the sore side send pain down the arm?",
+  "setup": "Sit tall in a chair with a back, hands in your lap.",
+  "do": [
+   "Look up slowly, as if at the top of a door frame.",
+   "Tip your ear gently toward the sore side. Keep your hands off your head.",
+   "Hold for up to 5 seconds, then come back to the middle.",
+   "Try the other side and compare."
+  ],
+  "look": "Notice where you feel it: in the neck only, or down past the shoulder into the arm or hand.",
+  "normal": "A mild squeeze or stretch in the neck, about the same on both sides.",
+  "answers": [
+   {
+    "v": "arm",
+    "t": "Pain or tingling goes down the arm",
+    "means": "A fair clue toward an irritated nerve in the neck.",
+    "fit": {
+     "necknerve": 2,
+     "neckarm": 2,
+     "stiffneck": -1
+    }
+   },
+   {
+    "v": "neck",
+    "t": "I feel it only in the neck",
+    "means": "A small nudge toward a stiff neck, not a nerve.",
+    "fit": {
+     "stiffneck": 1
+    }
+   },
+   {
+    "v": "none",
+    "t": "Nothing much either side",
+    "means": "Makes a neck nerve a little less likely. It does not rule it out.",
+    "fit": {
+     "necknerve": -1,
+     "neckarm": -1
+    }
+   },
+   {
+    "v": "unsure",
+    "t": "Not sure",
+    "means": "This counts for nothing either way. You can try again another day.",
+    "fit": {}
+   }
+  ],
+  "trust": "fair",
+  "why_trust": "In five studies, 84 to 100 in 100 people without a pinched nerve got no arm pain. But clinicians also press on the head. We leave that out, so yours is less tested and will miss more.",
+  "source": {
+   "t": "Thoomes, neck nerve tests review, 2026",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13088722/"
+  },
+  "not_if": "Skip after a recent fall or crash, with weak bones, rheumatoid arthritis or past neck surgery. If you feel unsteady or your hands are clumsy, skip it and be seen today.",
+  "stop": "Stop at once if you feel dizzy or faint, see double, or the arm pain does not fade. If a shock runs down your back or legs, stop and be seen today.",
+  "red": null
+ },
+ {
+  "id": "move_hand_on_head",
+  "region": "neck",
+  "zones": [
+   "neck:back",
+   "trapezius"
+  ],
+  "who": "self",
+  "name": "Hand on head",
+  "secs": 45,
+  "asks": "Does resting your hand on your head ease the arm?",
+  "setup": "Sit down at a time when the arm pain or tingling is there.",
+  "do": [
+   "Score the arm pain or tingling out of 10.",
+   "Lift the sore arm and rest the palm on top of your head. Let it relax there.",
+   "Wait 30 seconds, then score it again."
+  ],
+  "look": "Compare the two scores. Notice if the arm feels better, or if the shoulder itself complains.",
+  "normal": "With an untroubled neck and shoulder, this just feels like a resting arm.",
+  "answers": [
+   {
+    "v": "eases",
+    "t": "My arm pain or tingling eases",
+    "means": "A small nudge toward an irritated nerve in the neck, because this takes some pull off it.",
+    "fit": {
+     "necknerve": 1,
+     "neckarm": 1,
+     "cuff": -1
+    }
+   },
+   {
+    "v": "worse",
+    "t": "My shoulder hurts more like this",
+    "means": "A small nudge toward the shoulder itself.",
+    "fit": {
+     "cuff": 1,
+     "neckarm": -1
+    }
+   },
+   {
+    "v": "same",
+    "t": "No change",
+    "means": "Says little. About half of people with a pinched neck nerve get no relief this way.",
+    "fit": {}
+   },
+   {
+    "v": "unsure",
+    "t": "Not sure, or no pain right now",
+    "means": "This counts for nothing either way. You can try again another day.",
+    "fit": {}
+   }
+  ],
+  "trust": "fair",
+  "why_trust": "Pooled studies found relief in 49 in 100 people with a pinched neck nerve, and in 24 in 100 without one. The authors rate this evidence as very shaky.",
+  "source": {
+   "t": "Thoomes, neck nerve tests review, 2026",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13088722/"
+  },
+  "not_if": "Skip if you cannot lift the arm that high, if the shoulder has ever popped out, or after a fresh shoulder injury.",
+  "stop": "Stop if the arm goes numb or the pain climbs.",
+  "red": null
+ },
+ {
+  "id": "move_arm_nerve_reach",
+  "region": "neck",
+  "zones": [
+   "neck:back",
+   "biceps",
+   "forearm",
+   "hands"
+  ],
+  "who": "self",
+  "name": "Open arm, tilt head",
+  "secs": 75,
+  "asks": "Does moving your head change what you feel in the arm?",
+  "setup": "Stand with space beside you, and do the good arm first so you know how it should feel.",
+  "do": [
+   "Take the arm out to the side, just below shoulder height, elbow bent, palm up.",
+   "Slowly straighten the elbow and let the fingers tip back. Stop at the first pull or tingle.",
+   "Stay there. Tilt your head gently away from that arm, then back to the middle.",
+   "Come out of it slowly. Then do the sore arm."
+  ],
+  "look": "Two things matter: is it your usual arm feeling, and does it change when only your head moves? Compare both arms.",
+  "normal": "Most people feel a pull in the elbow crease, forearm or fingers. It is about the same on both arms.",
+  "answers": [
+   {
+    "v": "mine",
+    "t": "My usual feeling, and my head changes it",
+    "means": "A fair clue that a nerve between the neck and hand is touchy. It does not say where along the way.",
+    "fit": {
+     "necknerve": 2,
+     "neckarm": 2,
+     "handnerve": 1
+    }
+   },
+   {
+    "v": "same",
+    "t": "Just a stretch, same on both arms",
+    "means": "Makes an irritated nerve a little less likely. It does not rule it out.",
+    "fit": {
+     "necknerve": -1,
+     "neckarm": -1,
+     "handnerve": -1
+    }
+   },
+   {
+    "v": "pull",
+    "t": "Tighter on one side, but not my pain",
+    "means": "Says little. Side differences are common.",
+    "fit": {}
+   },
+   {
+    "v": "unsure",
+    "t": "Not sure",
+    "means": "This counts for nothing either way. You can try again another day.",
+    "fit": {}
+   }
+  ],
+  "trust": "fair",
+  "why_trust": "Done by clinicians, this picked up about 70 in 100 pinched neck nerves, and 71 in 100 people without one had a clear result. A self-done version has not been tested.",
+  "source": {
+   "t": "Thoomes, neck nerve tests review, 2026",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13088722/"
+  },
+  "not_if": "Skip if the arm pain is severe today or the shoulder has ever popped out. If the arm is getting weaker, skip it and be seen today.",
+  "stop": "Stop if tingling or pain lasts more than a few seconds after you come out of it.",
+  "red": null
+ },
+ {
+  "id": "look_fist_ten",
+  "region": "neck",
+  "zones": [
+   "hands",
+   "neck:back"
+  ],
+  "who": "either",
+  "name": "Fast fists, 10 seconds",
+  "secs": 45,
+  "asks": "Are your hands quick and smooth?",
+  "setup": "Sit with one forearm resting on a table, palm down, and a 10 second timer ready.",
+  "do": [
+   "Open the hand fully, then make a full fist.",
+   "Repeat as fast as you can for 10 seconds. A partner counts the full fists, or you film it.",
+   "Rest, then do the other hand."
+  ],
+  "look": "Count full fists for each hand. Also watch whether the fingers open all the way each time, and whether it looks stiff or clumsy.",
+  "normal": "Most people manage about 20 smooth ones. The number drops with age.",
+  "answers": [
+   {
+    "v": "quick",
+    "t": "20 or more, and smooth",
+    "means": "This warning sign is not showing today. It does not clear your neck.",
+    "fit": {}
+   },
+   {
+    "v": "slower",
+    "t": "16 to 19, and smooth",
+    "means": "A little slow, which is common past 60. If you are under 60, repeat it tomorrow. See someone soon if it stays slow or your hands feel clumsy.",
+    "fit": {}
+   },
+   {
+    "v": "clumsy",
+    "t": "Under 16, or stiff and clumsy",
+    "means": "This can be a sign of pressure on the main nerve cord in the neck. It is not proof, but get it checked today.",
+    "fit": {}
+   },
+   {
+    "v": "unsure",
+    "t": "Not sure",
+    "means": "This counts for nothing either way. You can try again another day.",
+    "fit": {}
+   }
+  ],
+  "trust": "fair",
+  "why_trust": "This compared 454 people with pressure on the neck cord and 818 without. The best cut-off was 20 for people in their 40s, falling to 16 in their 70s. Many people without it are slow too.",
+  "source": {
+   "t": "Machino, 10 second grip and release, 2019",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31306894/"
+  },
+  "not_if": "Skip a hand that is freshly hurt, swollen, or stiff from arthritis. The count would mislead you.",
+  "stop": "Stop if the hand cramps or hurts.",
+  "red": {
+   "v": "clumsy",
+   "level": "today",
+   "why": "Slow, clumsy hands can mean pressure on the nerve cord in the neck, and that should not wait."
+  }
+ },
+ {
+  "id": "press_neck_side",
+  "region": "neck",
+  "zones": [
+   "neck:back",
+   "trapezius"
+  ],
+  "who": "either",
+  "name": "Press beside the neck",
+  "secs": 60,
+  "asks": "Does pressing the neck muscles bring on your own pain?",
+  "setup": "Sit and rest your forehead on your folded arms at a table.",
+  "do": [
+   "Start at the back of the neck, a thumb's width to one side of the middle. Never press the front or the throat.",
+   "Press with two fingertips for 3 seconds, about as firm as testing a ripe avocado.",
+   "Work down to the top of the shoulder, a few spots at a time.",
+   "Do the other side and compare."
+  ],
+  "look": "At each spot ask: is this my pain, just sore, or does it travel? Do not hunt for knots, as fingers are poor at that.",
+  "normal": "Most people are a bit sore somewhere here, on both sides, and it does not feel like their usual pain.",
+  "answers": [
+   {
+    "v": "mine",
+    "t": "Yes, that is my pain",
+    "means": "A small nudge toward a stiff, guarded neck.",
+    "fit": {
+     "stiffneck": 1
+    }
+   },
+   {
+    "v": "travels",
+    "t": "It sets off the arm or hand",
+    "means": "A small nudge toward an irritated nerve in the neck.",
+    "fit": {
+     "necknerve": 1,
+     "neckarm": 1
+    }
+   },
+   {
+    "v": "no",
+    "t": "Sore or nothing, but not my pain",
+    "means": "Says little. Soreness here is common.",
+    "fit": {}
+   },
+   {
+    "v": "unsure",
+    "t": "Not sure",
+    "means": "This counts for nothing either way. You can try again another day.",
+    "fit": {}
+   }
+  ],
+  "trust": "weak",
+  "why_trust": "Across 6 studies and 363 people, examiners agreed fairly well on \"that is my pain\" and \"sore here\", but poorly overall. It repeats, but it does not name a cause.",
+  "source": {
+   "t": "Rathbone, pressing for sore spots, 2017",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28098584/"
+  },
+  "not_if": "Skip after a recent fall or crash, or with a fever and a stiff neck. That pair needs emergency care.",
+  "stop": "Stop if you feel dizzy or faint, or the pain is sharp.",
+  "red": null
+ },
+ {
+  "id": "press_upback",
+  "region": "upback",
+  "zones": [
+   "trap-middle",
+   "trap-lower",
+   "trap-upper"
+  ],
+  "who": "partner",
+  "name": "Press beside the spine",
+  "secs": 75,
+  "asks": "Does pressing between the shoulder blades bring on the pain?",
+  "setup": "The sore person sits facing a table, leans forward and rests their forehead on their folded arms.",
+  "do": [
+   "Use the flat pads of two fingers. Stay on the muscle, a thumb's width from the spine. Do not press on the bones.",
+   "Press for 3 seconds, about as firm as pressing a doorbell.",
+   "Work down one side from the shoulder tops to the bottom of the shoulder blades, then do the other side.",
+   "At each spot ask: is that your pain, or just sore?"
+  ],
+  "look": "Go by what they tell you, not by what you feel under your fingers. Compare the left and right sides.",
+  "normal": "Some spots are a bit sore on both sides, and none of them feels like the usual pain.",
+  "answers": [
+   {
+    "v": "mine",
+    "t": "Yes, that is my pain",
+    "means": "A small nudge toward the muscles and joints of the upper back.",
+    "fit": {
+     "upperback": 1
+    }
+   },
+   {
+    "v": "sore",
+    "t": "Sore, but not my pain",
+    "means": "Says little. Soreness here is common.",
+    "fit": {}
+   },
+   {
+    "v": "none",
+    "t": "Nothing there brings it on",
+    "means": "A small nudge to check the neck too. Neck nerves can be felt between the shoulder blades.",
+    "fit": {
+     "upperback": -1,
+     "necknerve": 1
+    }
+   },
+   {
+    "v": "unsure",
+    "t": "Not sure",
+    "means": "This counts for nothing either way. You can try again another day.",
+    "fit": {}
+   }
+  ],
+  "trust": "weak",
+  "why_trust": "In 36 people, two examiners agreed better on where the upper back was sore than on where it felt stiff. Neither shows the cause.",
+  "source": {
+   "t": "Beynon, upper back pressing, 2018",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6278006/"
+  },
+  "not_if": "Skip after a fall or knock to the back, with known weak bones, or with a fever or cancer history. Ask a clinician first.",
+  "stop": "Stop if the pain is sharp, or if it takes their breath away.",
+  "red": null
+ },
+ {
+  "id": "move_sit_turn",
+  "region": "upback",
+  "zones": [
+   "trap-middle",
+   "trap-lower",
+   "back-lats"
+  ],
+  "who": "either",
+  "name": "Seated turn",
+  "secs": 45,
+  "asks": "Does your upper back turn as far, and as easily, both ways?",
+  "setup": "Sit on a firm chair, feet flat, a cushion squeezed between your knees, arms crossed on your chest.",
+  "do": [
+   "Turn slowly to the left as far as is easy. Let your head go with your chest.",
+   "Note the furthest thing you can see behind you. Come back to the middle.",
+   "Turn to the right and do the same."
+  ],
+  "look": "Compare how far you see on each side, and whether one way brings on your pain. Keep both knees still.",
+  "normal": "You turn about the same both ways, with a mild stretch.",
+  "answers": [
+   {
+    "v": "pain",
+    "t": "Turning brings on my pain",
+    "means": "A small nudge that the upper back itself is involved. It does not say which part.",
+    "fit": {
+     "upperback": 1
+    }
+   },
+   {
+    "v": "less",
+    "t": "One side stops sooner, no pain",
+    "means": "A small nudge toward a stiff upper back.",
+    "fit": {
+     "upperback": 1
+    }
+   },
+   {
+    "v": "same",
+    "t": "Same both ways, no pain",
+    "means": "Makes a stiff upper back a little less likely.",
+    "fit": {
+     "upperback": -1
+    }
+   },
+   {
+    "v": "unsure",
+    "t": "Not sure",
+    "means": "This counts for nothing either way. You can try again another day.",
+    "fit": {}
+   }
+  ],
+  "trust": "weak",
+  "why_trust": "In 46 healthy adults, two testers measured seated turning almost the same (0.85 or better, where 1 is perfect). But no study shows that it names a cause, so it counts for little.",
+  "source": {
+   "t": "Johnson, upper back turning, 2012",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3418115/"
+  },
+  "not_if": "Skip after a fresh fall or knock, or after spine surgery, unless your surgeon said twisting is allowed.",
+  "stop": "Stop at sharp pain, or pain that wraps round the chest.",
+  "red": null
+ },
+ {
+  "id": "move_arms_held",
+  "region": "upback",
+  "zones": [
+   "trap-upper",
+   "trap-middle"
+  ],
+  "who": "partner",
+  "name": "Turn with arms held up",
+  "secs": 75,
+  "asks": "Is turning the head easier when someone takes the weight of the arms?",
+  "setup": "The sore person sits on a chair with a low back, elbows bent, and you stand behind them.",
+  "do": [
+   "Ask them to turn their head slowly left, then right. Ask for a pain score out of 10.",
+   "Now slide your forearms under their bent elbows and take the weight of both arms.",
+   "Lift just enough for the shoulders to rise by a thumb's width. Hold steady.",
+   "Ask them to turn their head again, both ways, and score it again."
+  ],
+  "look": "Compare the two scores, and whether the head goes further with the arms held.",
+  "normal": "With an untroubled neck, it feels the same both ways.",
+  "answers": [
+   {
+    "v": "easier",
+    "t": "Easier with the arms held",
+    "means": "A small nudge toward the neck and upper back muscles. Resting your arms on something may ease it.",
+    "fit": {
+     "stiffneck": 1,
+     "upperback": 1
+    }
+   },
+   {
+    "v": "same",
+    "t": "No difference",
+    "means": "Says little either way.",
+    "fit": {}
+   },
+   {
+    "v": "arm",
+    "t": "Turning still sends it down the arm",
+    "means": "A small nudge toward an irritated nerve in the neck.",
+    "fit": {
+     "necknerve": 1,
+     "neckarm": 1
+    }
+   },
+   {
+    "v": "unsure",
+    "t": "Not sure",
+    "means": "This counts for nothing either way. You can try again another day.",
+    "fit": {}
+   }
+  ],
+  "trust": "weak",
+  "why_trust": "In the records of 46 people with neck pain, turning hurt less for about 8 in 10 when a therapist held the shoulders up. It has not been shown to name a cause.",
+  "source": {
+   "t": "Van Dillen, shoulder blades held up, 2007",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17885341/"
+  },
+  "not_if": "Skip after a recent fall or crash, or if a shoulder is too sore to be lifted.",
+  "stop": "Stop if they feel dizzy or faint.",
+  "red": null
+ },
+ {
+  "id": "move_lie_flat",
+  "region": "upback",
+  "zones": [
+   "trap-middle",
+   "trap-lower"
+  ],
+  "who": "self",
+  "name": "Lie flat",
+  "secs": 60,
+  "asks": "Can you lie flat on your back?",
+  "setup": "Use a bed with one thin pillow.",
+  "do": [
+   "Sit on the edge, go down onto your side, then roll slowly onto your back.",
+   "Stay for 30 seconds and breathe normally.",
+   "Roll to your side and push up with your arms to get up."
+  ],
+  "look": "Notice whether you can stay there, and whether the pain settles or stays strong.",
+  "normal": "You can stay there. A stiff back may ache at first, then ease.",
+  "answers": [
+   {
+    "v": "ok",
+    "t": "Yes, no real trouble",
+    "means": "This warning sign is not showing today. It does not rule everything out.",
+    "fit": {}
+   },
+   {
+    "v": "settles",
+    "t": "Stiff at first, then it settles",
+    "means": "A small nudge toward a stiff upper back.",
+    "fit": {
+     "upperback": 1
+    }
+   },
+   {
+    "v": "cannot",
+    "t": "Too painful to stay flat",
+    "means": "Back pain that will not let you lie flat needs a person to check the bones today.",
+    "fit": {
+     "upperback": -2
+    }
+   },
+   {
+    "v": "unsure",
+    "t": "Not sure",
+    "means": "This counts for nothing either way. You can try again another day.",
+    "fit": {}
+   }
+  ],
+  "trust": "fair",
+  "why_trust": "This was tested in 83 people suspected of a weak-bone break in the spine. With a fresh break, 81 in 100 could not lie flat. Without one, 93 in 100 could.",
+  "source": {
+   "t": "Langdon, signs of spine fracture, 2010",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3025244/"
+  },
+  "not_if": "Skip if you just fell or were hit, and get seen. Skip if lying flat makes you breathless, and tell a doctor today.",
+  "stop": "Stop and roll to your side if the pain is strong.",
+  "red": {
+   "v": "cannot",
+   "level": "today",
+   "why": "Pain this strong when lying flat can come from a small break in the spine, more so past 60 or with weak bones."
+  }
+ },
+ {
+  "id": "press_elbow_bumps",
+  "region": "arm",
+  "zones": [
+   "forearm"
+  ],
+  "who": "self",
+  "name": "Press the elbow bumps",
+  "secs": 45,
+  "asks": "Is the sore spot where the forearm tendons start?",
+  "setup": "Sit with the elbow bent and the forearm resting on a table.",
+  "do": [
+   "Find the bony bump on the outer side of the elbow.",
+   "Press with one fingertip just past it, toward the hand, for 3 seconds. Press as firmly as a doorbell.",
+   "Do the same at the bump on the inner side. Stay in front of it, as the nerve behind it is the funny bone.",
+   "Press the same spots on the other arm."
+  ],
+  "look": "Ask if either spot is your own pain, and whether it is clearly sorer than on the other arm.",
+  "normal": "A little sore on both arms when pressed, but not your usual pain.",
+  "answers": [
+   {
+    "v": "outer",
+    "t": "Outer side: that is my pain",
+    "means": "A small nudge toward the tendons that lift the wrist.",
+    "fit": {
+     "elbow": 1
+    }
+   },
+   {
+    "v": "inner",
+    "t": "Inner side: that is my pain",
+    "means": "A small nudge toward the tendons that bend the wrist.",
+    "fit": {
+     "elbow": 1
+    }
+   },
+   {
+    "v": "no",
+    "t": "Neither one is my pain",
+    "means": "Makes forearm tendon trouble a little less likely.",
+    "fit": {
+     "elbow": -1
+    }
+   },
+   {
+    "v": "unsure",
+    "t": "Not sure",
+    "means": "This counts for nothing either way. You can try again another day.",
+    "fit": {}
+   }
+  ],
+  "trust": "weak",
+  "why_trust": "In a review of trials, pressing was the most used check for outer elbow pain, in about 47 in 100. Nobody has measured well how often it is right.",
+  "source": {
+   "t": "Di Filippo and others, how elbow pain is checked, 2022",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9222841/"
+  },
+  "not_if": "Skip if you just fell on or knocked the elbow, or if it is hot or swollen.",
+  "stop": "Stop if pressing sends tingling into the hand.",
+  "red": null
+ },
+ {
+  "id": "strong_grip_two_ways",
+  "region": "arm",
+  "zones": [
+   "forearm",
+   "hands"
+  ],
+  "who": "self",
+  "name": "Squeeze, bent then straight",
+  "secs": 60,
+  "asks": "Is gripping worse with the arm straight?",
+  "setup": "Stand with a small rolled towel in your hand and the elbow bent at your side.",
+  "do": [
+   "Squeeze the towel slowly. Stop as soon as it starts to hurt, or at a firm handshake.",
+   "Now hold the arm straight out in front, palm down, and squeeze the same way.",
+   "Rest, then do the other arm. Once each way is enough."
+  ],
+  "look": "Notice whether the straight arm hurts sooner or feels weaker than the bent arm. Then compare with the other side.",
+  "normal": "Both ways feel equally strong, with no pain.",
+  "answers": [
+   {
+    "v": "straight",
+    "t": "Worse with the arm straight",
+    "means": "A fair clue toward the forearm tendons at the outer elbow.",
+    "fit": {
+     "elbow": 2
+    }
+   },
+   {
+    "v": "both",
+    "t": "Hurts at the elbow the same both ways",
+    "means": "A small nudge toward the forearm tendons.",
+    "fit": {
+     "elbow": 1
+    }
+   },
+   {
+    "v": "fine",
+    "t": "No pain, same both ways",
+    "means": "Makes forearm tendon trouble less likely.",
+    "fit": {
+     "elbow": -2
+    }
+   },
+   {
+    "v": "unsure",
+    "t": "Not sure",
+    "means": "This counts for nothing either way. You can try again another day.",
+    "fit": {}
+   }
+  ],
+  "trust": "fair",
+  "why_trust": "In 81 people with outer elbow pain, grip dropped with the arm straight. An 8 percent drop picked the sore arm about 83 times in 100. They used a grip meter. A towel is rougher.",
+  "source": {
+   "t": "Dorf, grip and elbow position, 2007",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17606071/"
+  },
+  "not_if": "Skip after a fresh injury, or if the hand or elbow is hot or swollen.",
+  "stop": "Stop at the first real pain. Do not squeeze through it.",
+  "red": null,
+  "group": "elbow_load"
+ },
+ {
+  "id": "strong_wrist_push",
+  "region": "arm",
+  "zones": [
+   "forearm"
+  ],
+  "who": "partner",
+  "name": "Wrist push and hold",
+  "secs": 60,
+  "asks": "Does working the wrist bring on the elbow pain?",
+  "setup": "The sore person rests their forearm on a table with the hand over the edge, palm down, in a loose fist.",
+  "do": [
+   "Rest your hand on the back of their fist. Press down slowly, about as hard as closing a kitchen drawer.",
+   "They hold the wrist still for 3 seconds. Ease off slowly.",
+   "Ask them to turn the palm up. Do the same, pressing down on the closed fingers.",
+   "Do the other arm. Twice at most each way."
+  ],
+  "look": "Ask where it hurts. Palm down tests the outer elbow, palm up the inner elbow. Notice if one wrist gives way first.",
+  "normal": "Both wrists hold steady with no pain at the elbow. The writing arm may be a little stronger.",
+  "answers": [
+   {
+    "v": "hurts",
+    "t": "It hurts at the elbow",
+    "means": "A fair clue toward the forearm tendons on that side of the elbow.",
+    "fit": {
+     "elbow": 2
+    }
+   },
+   {
+    "v": "weak",
+    "t": "One wrist clearly gives way, no pain",
+    "means": "A small nudge toward a nerve, not a tendon. Get clear weakness checked today.",
+    "fit": {
+     "necknerve": 1,
+     "handnerve": 1,
+     "elbow": -1
+    }
+   },
+   {
+    "v": "same",
+    "t": "Both hold the same, no pain",
+    "means": "Makes forearm tendon trouble less likely.",
+    "fit": {
+     "elbow": -2
+    }
+   },
+   {
+    "v": "unsure",
+    "t": "Not sure",
+    "means": "This counts for nothing either way. You can try again another day.",
+    "fit": {}
+   }
+  ],
+  "trust": "fair",
+  "why_trust": "The palm-down version was sore in 91 in 100 people with outer elbow tendon trouble. Only two studies have checked elbow tests like this, and the palm-up side rests on clinic teaching.",
+  "source": {
+   "t": "Karanasios, elbow test review, 2022",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33814224/"
+  },
+  "not_if": "Skip after a fresh injury, or if the wrist or elbow is hot or swollen.",
+  "stop": "Stop at sharp pain, or pain past 5 out of 10.",
+  "red": {
+   "v": "weak",
+   "level": "today",
+   "why": "A wrist that gives way without pain can mean a nerve is struggling, and that needs hands-on testing without delay."
+  },
+  "group": "elbow_load"
+ },
+ {
+  "id": "touch_arm_compare",
+  "region": "arm",
+  "zones": [
+   "forearm",
+   "hands",
+   "deltoid-lateral"
+  ],
+  "who": "partner",
+  "name": "Light touch, both arms",
+  "secs": 90,
+  "asks": "Does light touch feel the same on both arms?",
+  "setup": "The sore person sits with sleeves up, palms up and eyes closed.",
+  "do": [
+   "Use a wisp of cotton wool or a fingertip, as light as brushing off a crumb.",
+   "Touch the same spot on the left arm, then the right. Ask: same or different?",
+   "Go down in order: outer shoulder, outer forearm, inner forearm.",
+   "Then the tips of the thumb, middle finger and little finger.",
+   "Go back to any spot that felt different and check it once more."
+  ],
+  "look": "Listen for \"duller\", \"numb\" or \"odd\" on one side, twice in the same place. Write down which spots or fingers.",
+  "normal": "Every spot feels the same left and right.",
+  "answers": [
+   {
+    "v": "same",
+    "t": "Same on both sides",
+    "means": "Says little. About half of people with a pinched neck nerve still feel light touch as normal.",
+    "fit": {}
+   },
+   {
+    "v": "patch",
+    "t": "Duller in a patch or some fingers",
+    "means": "A small nudge toward an irritated nerve. It does not reliably show where it is caught. If the patch is new or growing, have it checked soon.",
+    "fit": {
+     "necknerve": 1,
+     "neckarm": 1,
+     "handnerve": 1,
+     "elbow": -1
+    }
+   },
+   {
+    "v": "sudden",
+    "t": "Whole arm suddenly numb or weak",
+    "means": "Sudden numbness or weakness can be a stroke. Call emergency services now.",
+    "fit": {}
+   },
+   {
+    "v": "unsure",
+    "t": "Not sure",
+    "means": "This counts for nothing either way. You can try again another day.",
+    "fit": {}
+   }
+  ],
+  "trust": "fair",
+  "why_trust": "Light touch was off in 42 to 52 in 100 people with a pinched neck nerve on a scan. It was normal in 72 in 100 without one. Clinicians did the testing.",
+  "source": {
+   "t": "Yousif, neck nerve exam review, 2025",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11971784/"
+  },
+  "not_if": "Skip broken or sore skin. If numbness came on suddenly, do not test. Get emergency help.",
+  "stop": null,
+  "red": {
+   "v": "sudden",
+   "level": "emergency",
+   "why": "Sudden numbness or weakness in one arm can be a stroke, and minutes count."
+  }
+ },
+ {
+  "id": "strong_thumb_lift",
+  "region": "arm",
+  "zones": [
+   "hands"
+  ],
+  "who": "partner",
+  "name": "Thumb to the ceiling",
+  "secs": 45,
+  "asks": "Is one thumb weaker at lifting away from the palm?",
+  "setup": "The sore person rests the back of the hand flat on a table and points the thumb straight up at the ceiling.",
+  "do": [
+   "Put one fingertip on the side of the thumb, near its tip.",
+   "Press it slowly down toward the palm, about as hard as pressing a light switch.",
+   "They hold the thumb up for 3 seconds. Ease off.",
+   "Do the other hand. Twice at most each."
+  ],
+  "look": "Notice whether one thumb gives way sooner than the other. Ask if it hurts at the base of the thumb, as pain can fake weakness.",
+  "normal": "Both thumbs hold up about equally against one finger.",
+  "answers": [
+   {
+    "v": "weak",
+    "t": "The sore side gives way, no pain",
+    "means": "A small nudge toward the nerve that runs through the wrist to the thumb. If the thumb is clearly weak or getting weaker, see a doctor soon.",
+    "fit": {
+     "handnerve": 1
+    }
+   },
+   {
+    "v": "same",
+    "t": "Both hold about the same",
+    "means": "Makes that wrist nerve a little less likely. It does not rule it out.",
+    "fit": {
+     "handnerve": -1
+    }
+   },
+   {
+    "v": "hurts",
+    "t": "It hurts at the thumb base",
+    "means": "Not a clear result. A sore thumb joint can feel weak.",
+    "fit": {}
+   },
+   {
+    "v": "unsure",
+    "t": "Not sure",
+    "means": "This counts for nothing either way. You can try again another day.",
+    "fit": {}
+   }
+  ],
+  "trust": "fair",
+  "why_trust": "This was studied in people with odd feelings in the hand. A weak thumb raised the odds of a trapped wrist nerve about 1.8 times. A strong one halved them.",
+  "source": {
+   "t": "D'Arcy, carpal tunnel exam review, 2000",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/10865306/"
+  },
+  "not_if": "Skip after a fresh hand injury, or if the thumb joint is hot or swollen.",
+  "stop": "Stop if it hurts.",
+  "red": null
+ },
+ {
+  "id": "strong_elbow_bend_straighten",
+  "region": "arm",
+  "zones": [
+   "biceps",
+   "triceps"
+  ],
+  "who": "partner",
+  "name": "Elbow push and hold",
+  "secs": 75,
+  "asks": "Is one arm weaker at bending or straightening?",
+  "setup": "The sore person sits with both elbows bent to a right angle at their sides, palms up.",
+  "do": [
+   "Rest one hand on top of the forearm, just above the wrist.",
+   "Press down slowly, about as hard as closing a stiff drawer. They hold still for 3 seconds.",
+   "Now put your hand under the wrist and press up, while they hold still again.",
+   "Do the other arm the same way. Twice at most each."
+  ],
+  "look": "Notice whether one arm gives way when the other holds. Ask whether it hurt, as pain can look like weakness.",
+  "normal": "Both arms hold steady. The writing arm may be a little stronger.",
+  "answers": [
+   {
+    "v": "weak",
+    "t": "One arm clearly gives way, no pain",
+    "means": "A fair clue toward a nerve that is not working well. Get clear weakness checked today.",
+    "fit": {
+     "necknerve": 2,
+     "neckarm": 1
+    }
+   },
+   {
+    "v": "hurts",
+    "t": "It hurts in the upper arm",
+    "means": "Points to the muscle or tendon that was working at that moment. Note where, and whether pressing down or up did it.",
+    "fit": {}
+   },
+   {
+    "v": "same",
+    "t": "Both arms match, no pain",
+    "means": "Says little. Most people with a pinched neck nerve still hold well here.",
+    "fit": {}
+   },
+   {
+    "v": "unsure",
+    "t": "Not sure",
+    "means": "This counts for nothing either way. You can try again another day.",
+    "fit": {}
+   }
+  ],
+  "trust": "fair",
+  "why_trust": "In 82 people sent for nerve tests, a weak elbow bend raised the odds of a pinched neck nerve about 3.7 times, and a weak straighten about 1.9 times. But fewer than 1 in 4 of those with one were weak.",
+  "source": {
+   "t": "Yousif, neck nerve exam review, 2025",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11971784/"
+  },
+  "not_if": "Skip if you recently felt a pop or tear in the arm, and get that seen. Skip a hot or swollen elbow.",
+  "stop": "Stop at sharp pain.",
+  "red": {
+   "v": "weak",
+   "level": "today",
+   "why": "Clear weakness without pain can mean a nerve is struggling, and it can get worse if left."
+  }
+ },
+ {
+  "id": "look_biceps_shape",
+  "region": "arm",
+  "zones": [
+   "biceps"
+  ],
+  "who": "either",
+  "name": "Compare the biceps",
+  "secs": 60,
+  "asks": "Do both upper arm muscles look the same shape?",
+  "setup": "Sit with both elbows bent to a right angle, palms up, and tighten both arms gently.",
+  "do": [
+   "Look at both upper arms from the front. A mirror, a phone photo or your partner works.",
+   "Compare the height and shape of the bulge. Look for a new dent, or a bulge that has slid up or down.",
+   "Feel in the elbow crease for a firm cord. Rest a fingertip against it. Do not pull.",
+   "Check the other arm the same way."
+  ],
+  "look": "Compare left with right. A new change in shape matters more than a small lasting difference.",
+  "normal": "Both bulges sit at the same height, and a firm cord can be felt in both elbow creases.",
+  "answers": [
+   {
+    "v": "changed",
+    "t": "New bulge or dent, or no cord on one side",
+    "means": "Can be a sign of a torn biceps tendon. A person should look at it today.",
+    "fit": {}
+   },
+   {
+    "v": "same",
+    "t": "Both arms match",
+    "means": "This warning sign is not showing. It does not rule out a tear.",
+    "fit": {}
+   },
+   {
+    "v": "old",
+    "t": "Different, but it always has been",
+    "means": "Says little. Few people have two arms that match exactly.",
+    "fit": {}
+   },
+   {
+    "v": "unsure",
+    "t": "Not sure",
+    "means": "This counts for nothing either way. You can try again another day.",
+    "fit": {}
+   }
+  ],
+  "trust": "fair",
+  "why_trust": "In 202 people with a tear later seen at surgery, a clinician could not feel the cord in 78 in 100. So about 1 in 5 tears still feel normal.",
+  "source": {
+   "t": "Luokkala, biceps hook test, 2020",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7400716/"
+  },
+  "not_if": "Skip if you felt a pop or sudden tear in the last few days. Get it seen today instead.",
+  "stop": "Stop if touching the elbow crease is sharply painful.",
+  "red": {
+   "v": "changed",
+   "level": "today",
+   "why": "A torn biceps tendon is easier to repair in the first weeks, so it should be seen quickly."
+  }
+ },
+ {
+  "id": "look_chest_warning",
+  "region": "chest",
+  "zones": [
+   "chest-upper",
+   "chest-lower"
+  ],
+  "who": "self",
+  "name": "Danger signs first",
+  "secs": 20,
+  "asks": "Is there any sign that this could be your heart or lungs?",
+  "setup": "Sit down and take a moment.",
+  "do": [
+   "Notice your chest. Does it feel tight, heavy or squeezed?",
+   "Notice your breath. Are you more breathless than usual?",
+   "Notice the rest of you. Are you sweaty, sick, faint, or is the pain in your arm, jaw or back too?"
+  ],
+  "look": "One yes is enough. Do not wait to see if it passes.",
+  "normal": "None of these. The pain is in one spot and you feel well otherwise.",
+  "answers": [
+   {
+    "v": "alarm",
+    "t": "Yes to one or more, or I am not sure",
+    "means": "These can be signs of a heart or lung problem. Call emergency services now.",
+    "fit": {}
+   },
+   {
+    "v": "none",
+    "t": "No, none of these",
+    "means": "These warning signs are not showing now. It does not clear your heart, so new chest pain still needs a doctor.",
+    "fit": {}
+   }
+  ],
+  "trust": "fair",
+  "why_trust": "Pooled studies found that no single sign settles it. Sweating raised the odds of a heart attack about 3 times, and only 6 in 10 people having one felt pressure.",
+  "source": {
+   "t": "Bruyninckx, chest pain signs review, 2008",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2233977/"
+  },
+  "not_if": "If you already feel very unwell, do not do this check. Call emergency services.",
+  "stop": null,
+  "red": {
+   "v": "alarm",
+   "level": "emergency",
+   "why": "Chest pain with these signs can be a heart attack or a clot in the lung, and minutes count."
+  }
+ },
+ {
+  "id": "press_chest_wall",
+  "region": "chest",
+  "zones": [
+   "chest-upper",
+   "chest-lower"
+  ],
+  "who": "self",
+  "name": "Press the sore spot",
+  "secs": 45,
+  "asks": "Does pressing the chest bring on your own pain?",
+  "setup": "Sit down on a chair.",
+  "do": [
+   "First check yourself. If the chest feels tight or heavy, or you are breathless, sweaty, sick or faint, stop and call emergency services.",
+   "Press the sore spot with two fingertips for 3 seconds, about as firm as pressing a doorbell.",
+   "Press along the edge of the breastbone, then the same spots on the other side."
+  ],
+  "look": "Ask only: is this exactly my pain? Being a bit sore does not count.",
+  "normal": "Pressing is a little sore on both sides, and does not bring on your usual pain.",
+  "answers": [
+   {
+    "v": "mine",
+    "t": "Yes, that is exactly my pain",
+    "means": "Leans toward muscles and ribs. It does not clear the heart, so new chest pain still needs a doctor.",
+    "fit": {}
+   },
+   {
+    "v": "no",
+    "t": "No or not sure, and no doctor has checked",
+    "means": "Pressing does not explain it, so it has no clear reason yet. See a doctor today.",
+    "fit": {}
+   },
+   {
+    "v": "seen",
+    "t": "No or not sure, but a doctor has checked",
+    "means": "Makes the muscles and ribs less likely. Go back if it has changed, comes with effort, or is getting worse.",
+    "fit": {}
+   }
+  ],
+  "trust": "fair",
+  "why_trust": "Across studies, about 6 to 8 in 100 people with a heart attack or a near one were also sore to press. So a sore spot lowers the chance but never clears it.",
+  "source": {
+   "t": "Bruyninckx, chest pain signs review, 2008",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2233977/"
+  },
+  "not_if": "Skip if the pain is new and strong, comes with effort, or spreads to the arm, jaw or back. Call emergency services.",
+  "stop": "Stop and call for help if you feel tight, breathless, sweaty, sick or faint.",
+  "red": {
+   "v": "no",
+   "level": "today",
+   "why": "Chest pain that pressing does not bring on, and that nobody has checked, has no clear reason yet."
+  }
+ },
+ {
+  "id": "strong_palms_together",
+  "region": "chest",
+  "zones": [
+   "chest-upper",
+   "chest-lower",
+   "deltoid-anterior"
+  ],
+  "who": "self",
+  "name": "Palms together",
+  "secs": 40,
+  "asks": "Does working the chest muscle bring on the pain?",
+  "setup": "Sit tall, palms together in front of your chest, elbows out.",
+  "do": [
+   "Press the palms together slowly, up to about half your strength.",
+   "Hold for 5 seconds and keep breathing. Then let go slowly.",
+   "Lower the hands to belly height and do it once more."
+  ],
+  "look": "Notice exactly where it hurts: in the chest muscle, near the armpit, or in the shoulder. Compare left with right.",
+  "normal": "Both sides of the chest work evenly, with no pain.",
+  "answers": [
+   {
+    "v": "chest",
+    "t": "It hurts in the chest muscle",
+    "means": "A small nudge toward a sore chest muscle. It does not rule out other causes of chest pain.",
+    "fit": {}
+   },
+   {
+    "v": "shoulder",
+    "t": "It hurts in the shoulder instead",
+    "means": "A small nudge toward the shoulder.",
+    "fit": {
+     "cuff": 1
+    }
+   },
+   {
+    "v": "none",
+    "t": "No pain",
+    "means": "Makes a sore chest muscle a little less likely. If the chest pain is still unexplained, see a doctor.",
+    "fit": {}
+   },
+   {
+    "v": "unsure",
+    "t": "Not sure",
+    "means": "This counts for nothing either way. You can try again another day.",
+    "fit": {}
+   }
+  ],
+  "trust": "weak",
+  "why_trust": "A guide for doctors lists weakness when pushing the arm inward as one sign of a torn chest muscle. We found no study of how accurate this push is.",
+  "source": {
+   "t": "Petilon and others, chest muscle tears, 2005",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15712983/"
+  },
+  "not_if": "Skip with new or unexplained chest pain. Skip if you felt a pop, or see a new dent or bruise near the armpit, and get that seen today.",
+  "stop": "Stop at sharp pain, or if you feel tight, breathless or faint.",
+  "red": null
+ }
+]

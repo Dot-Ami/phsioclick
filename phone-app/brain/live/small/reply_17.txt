@@ -1,0 +1,3 @@
+You wondered about a rotator cuff, and that is your idea for now, not a finding. It hurts when you reach up, which I've noted. I need a few more answers before I can say what it fits or what would help, and the app's questions come next.
+@@@
+{"problem": {"new": true, "region": "shoulder", "side": "", "title": "hurts when I reach up", "feel": ["aches"], "quote": "it hurts when I reach up", "who": "me"}, "answers": {"worse": ["overhead"]}, "notes": [{"kind": "belief", "text": "wondered if it is a rotator cuff", "quote": "I think it's my rotator cuff", "who": "me", "when": "now", "sure": "guess", "area": "shoulder"}], "quick": ["It's my right shoulder", "It's my left shoulder", "It hurts at night too"]}

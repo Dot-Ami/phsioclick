@@ -1,0 +1,3 @@
+Thanks, I've noted a sore knee. Facing him, your left is his right, so I've left the side open and the app will ask which knee it is. I can't tell yet what is behind it. The next questions from the app will help us sort out what fits best.
+@@@
+{"problem": {"new": true, "region": "knee", "side": "", "title": "sore knee", "feel": ["aches"], "quote": "the sore knee", "who": "other"}, "quick": ["His right knee", "His left knee", "Not sure"]}

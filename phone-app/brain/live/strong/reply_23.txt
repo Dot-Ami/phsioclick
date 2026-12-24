@@ -1,0 +1,3 @@
+Got it, your left shoulder hurts at night. I've noted that. So far the possible fit is still overworked shoulder tendons, the small muscles that steady the shoulder being asked for more than they're ready for. Strength work is the main job there, though the studies behind it are thin.
+@@@
+{"notes": [{"kind": "other", "text": "Left shoulder hurts at night", "quote": "my left shoulder hurts at night", "who": "me", "when": "now", "sure": "said", "area": "shoulder", "side": "left"}]}

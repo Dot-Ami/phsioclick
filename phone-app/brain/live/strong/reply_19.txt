@@ -1,0 +1,3 @@
+Got it: a dull ache down the back of your right thigh, with no numbness or tingling. That's useful to know. I can't tell what's behind it yet, so a few more answers come next before I suggest anything.
+@@@
+{"problem": {"new": true, "region": "thigh", "side": "right", "title": "dull ache, back of right thigh", "feel": ["aches"], "quote": "just a dull ache down the back of my right thigh", "who": "me"}}

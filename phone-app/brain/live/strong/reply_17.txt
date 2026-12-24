@@ -1,0 +1,3 @@
+Got it, it hurts when you reach up, and you wondered about your rotator cuff. That's possible, but I can't tell yet, as several things can hurt on reaching up. A few more answers will narrow it down.
+@@@
+{"problem": {"new": true, "region": "shoulder", "side": "", "title": "hurts when I reach up", "quote": "it hurts when I reach up", "who": "me"}, "answers": {"worse": ["overhead"]}, "notes": [{"kind": "belief", "text": "Thinks it is the rotator cuff", "quote": "I think it's my rotator cuff", "who": "me", "when": "now", "sure": "guess", "area": "shoulder"}]}

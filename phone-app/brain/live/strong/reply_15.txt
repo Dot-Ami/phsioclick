@@ -1,0 +1,3 @@
+Two things, then: a stiff left neck and a right heel that's really sore first thing. We'll take them one at a time so they don't get muddled. I'll start with the heel and keep the neck noted to come back to. I need a few answers before I can say what fits.
+@@@
+{"problem": {"new": true, "region": "shin", "side": "right", "title": "Right heel, kills first thing", "feel": ["aches"], "quote": "my right heel kills first thing in the morning", "who": "me"}, "notes": [{"kind": "other", "text": "Neck is stiff on the left", "quote": "Neck's stiff on the left", "who": "me", "when": "now", "sure": "said", "area": "neck", "side": "left"}], "quick": ["Start with the heel", "Neck first"]}

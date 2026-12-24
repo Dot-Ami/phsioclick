@@ -1,0 +1,1044 @@
+[
+ {
+  "id": "move_back_pressups",
+  "region": "back",
+  "zones": [
+   "lower-back",
+   "gluteal-maximus",
+   "hamstring-semitendinosus",
+   "calves"
+  ],
+  "who": "self",
+  "name": "Ten slow press-ups for the back",
+  "secs": 90,
+  "asks": "When you arch your back again and again, does the pain pull in or spread out?",
+  "setup": "Lie on your front on the floor or a firm bed, hands flat beside your shoulders.",
+  "do": [
+   "Score your pain from 0 to 10. Note the lowest place you feel it.",
+   "Push your chest up with your arms. Let your hips and legs stay heavy on the floor.",
+   "Go only as high as feels easy, then lower. Do 10 slow ones.",
+   "Stand up. Notice where the pain sits now, and a minute later."
+  ],
+  "look": "Watch the lowest point of the pain. Did it climb up toward your back, or travel further down the leg? Where it goes matters more than how much it hurts.",
+  "normal": "A stretch or mild ache in the low back that fades within a minute, with no change in the leg.",
+  "answers": [
+   {
+    "v": "in",
+    "t": "Leg or buttock pain moved up to my back",
+    "means": "A small nudge toward the back as the source, and away from crowded nerves. People whose pain pulls in tend to do better.",
+    "fit": {
+     "sciatica": 1,
+     "plainback": 1,
+     "canal": -1
+    }
+   },
+   {
+    "v": "stays",
+    "t": "It stayed in my back, same or easier",
+    "means": "A small nudge toward ordinary back pain. Many backs do this, so it does not say much alone.",
+    "fit": {
+     "plainback": 1
+    }
+   },
+   {
+    "v": "out",
+    "t": "It spread further down, and stayed there",
+    "means": "A small nudge toward an irritated nerve in the back, and away from ordinary back pain. Leave this exercise out for now.",
+    "fit": {
+     "sciatica": 1,
+     "plainback": -1
+    }
+   },
+   {
+    "v": "unsure",
+    "t": "Not sure",
+    "means": "No problem. This one stays out of the ranking.",
+    "fit": {}
+   }
+  ],
+  "trust": "fair",
+  "why_trust": "Pooled studies: pain that pulls in raises the odds that a disc, the cushion between spine bones, is the source about 3 times. They did not test what spreading pain means, and we found no study of people doing it alone.",
+  "source": {
+   "t": "Han and others, review of back pain tests, 2023",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10121397/"
+  },
+  "not_if": "Skip it if you are pregnant, cannot lie on your front, had back surgery in the last 3 months, had a recent fall, or have weak bones.",
+  "stop": "Stop if the pain runs further down the leg and does not come back up within a minute. If you notice new numbness or weakness, stop and be seen today.",
+  "red": null,
+  "group": "back_direction"
+ },
+ {
+  "id": "move_back_knee_hugs",
+  "region": "back",
+  "zones": [
+   "lower-back",
+   "gluteal-maximus",
+   "hamstring-semitendinosus",
+   "calves"
+  ],
+  "who": "self",
+  "name": "Ten slow knee hugs",
+  "secs": 90,
+  "asks": "When you round your back again and again, does the leg pain ease or spread?",
+  "setup": "Lie on your back on the floor or bed, knees bent, feet flat.",
+  "do": [
+   "Score your pain from 0 to 10. Note the lowest place you feel it.",
+   "Hold behind both thighs. Bring your knees gently toward your chest.",
+   "Lower until your feet touch down. Do 10 slow ones, no pulling hard.",
+   "Rest your feet. Notice where the pain sits now."
+  ],
+  "look": "Notice whether the leg pain fades, stays, or runs further down. If you did the press-ups too, compare which one felt better.",
+  "normal": "A mild stretch in the low back or buttocks that fades straight away.",
+  "answers": [
+   {
+    "v": "leg",
+    "t": "My leg pain eased",
+    "means": "A fair clue toward less room for the nerves in the low back, mostly if you are over 60.",
+    "fit": {
+     "canal": 2,
+     "sciatica": -1
+    }
+   },
+   {
+    "v": "back",
+    "t": "My back eased, I have no leg pain",
+    "means": "A small nudge toward ordinary back pain. It also shows a movement that suits you today.",
+    "fit": {
+     "plainback": 1
+    }
+   },
+   {
+    "v": "out",
+    "t": "It spread further down the leg",
+    "means": "A small nudge that a nerve in the back is irritated, and a fair clue away from crowded nerves. Leave rounding exercises out for now.",
+    "fit": {
+     "sciatica": 1,
+     "canal": -2
+    }
+   },
+   {
+    "v": "unsure",
+    "t": "No change, or not sure",
+    "means": "This says nothing either way, so it stays out of the ranking.",
+    "fit": {}
+   }
+  ],
+  "trust": "fair",
+  "why_trust": "In older adults with leg pain, easing when bending forward raised the odds of narrowing around the nerves about 6 times. That was what people reported, not this exact exercise.",
+  "source": {
+   "t": "Suri and others, review of spinal narrowing signs, 2010",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3260477/"
+  },
+  "not_if": "Skip it if you have weak bones, a past spine break, a hip replacement, or back surgery in the last 3 months.",
+  "stop": "Stop if the pain runs further down the leg and stays there. If you notice new numbness or weakness, stop and be seen today.",
+  "red": null,
+  "group": "back_direction"
+ },
+ {
+  "id": "move_back_which_way",
+  "region": "back",
+  "zones": [
+   "lower-back"
+  ],
+  "who": "self",
+  "name": "Which way brings it on?",
+  "secs": 45,
+  "asks": "Which direction of bending brings on your pain?",
+  "setup": "Stand with your feet hip width apart, with a table or wall within reach.",
+  "do": [
+   "Slide your hands down your thighs and bend forward as far as is easy. Come back up.",
+   "Put your hands on your hips and lean back a little. Come back up.",
+   "Slide one hand down the side of your leg, then the other hand down the other leg.",
+   "Note which way brought on your pain, and how low your fingers got."
+  ],
+  "look": "Look for the direction that brings on the pain you know, not just stiffness. Compare the left bend with the right bend.",
+  "normal": "Some stiffness at the end of each bend, about the same on both sides.",
+  "answers": [
+   {
+    "v": "forward",
+    "t": "Bending forward brings it on",
+    "means": "A small nudge toward ordinary back pain or an irritated nerve, and away from crowded nerves.",
+    "fit": {
+     "plainback": 1,
+     "sciatica": 1,
+     "canal": -1
+    }
+   },
+   {
+    "v": "back",
+    "t": "Leaning back brings it on",
+    "means": "A small nudge. Leaning back closes the space for the nerves a little, but plain sore backs dislike it too.",
+    "fit": {
+     "canal": 1,
+     "plainback": 1
+    }
+   },
+   {
+    "v": "many",
+    "t": "Leaning to a side, or more than one way",
+    "means": "Common in ordinary back pain. It mostly gives you a starting point to measure against next week.",
+    "fit": {
+     "plainback": 1
+    }
+   },
+   {
+    "v": "unsure",
+    "t": "None of them, or not sure",
+    "means": "This says nothing about the cause. Try again on a sorer day.",
+    "fit": {}
+   }
+  ],
+  "trust": "fair",
+  "why_trust": "In 26 people with back pain, one therapist in the room and one on video agreed well on which movements hurt. That does not tell anyone which part is sore.",
+  "source": {
+   "t": "Truter and others, back pain checked by video, 2014",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24283249/"
+  },
+  "not_if": "Skip it if standing makes you dizzy, or after a fresh fall or injury.",
+  "stop": "Stop if pain shoots down your leg or you feel faint.",
+  "red": null,
+  "group": "back_direction"
+ },
+ {
+  "id": "move_back_walk_then_sit",
+  "region": "back",
+  "zones": [
+   "lower-back",
+   "gluteal-maximus",
+   "hamstring-semitendinosus",
+   "calves"
+  ],
+  "who": "self",
+  "name": "After a walk: stand, then sit",
+  "secs": 120,
+  "asks": "What makes walking pain fade: just stopping, or sitting down?",
+  "setup": "Do this straight after a walk that brought on your usual leg or back pain, with a chair close by.",
+  "do": [
+   "Stop and stand still, upright, for 30 seconds. Do not lean on anything.",
+   "If the pain is still there, sit down and lean forward, elbows on your knees.",
+   "Watch how long the pain takes to fade, up to 90 seconds."
+  ],
+  "look": "Notice the exact moment the leg pain fades. Was it while you stood still, or only after you sat?",
+  "normal": "Tired legs that recover quickly, with no real pain to fade.",
+  "answers": [
+   {
+    "v": "sat",
+    "t": "It eased only once I sat down",
+    "means": "One of the better clues here. It points toward less room for the nerves in the low back, more so over 60.",
+    "fit": {
+     "canal": 3,
+     "sciatica": -1,
+     "plainback": -1
+    }
+   },
+   {
+    "v": "stood",
+    "t": "It eased just standing still",
+    "means": "This points away from crowded nerves. Leg pain that fades when you simply stop can come from poor blood flow, so book a doctor's visit about it.",
+    "fit": {
+     "canal": -2
+    }
+   },
+   {
+    "v": "stayed",
+    "t": "Sitting did not help, or made it worse",
+    "means": "A fair clue away from crowded nerves, with a small nudge toward an irritated nerve.",
+    "fit": {
+     "canal": -2,
+     "sciatica": 1
+    }
+   },
+   {
+    "v": "unsure",
+    "t": "Not sure",
+    "means": "No problem. This one stays out of the ranking.",
+    "fit": {}
+   }
+  ],
+  "trust": "fair",
+  "why_trust": "In older adults with leg pain, having no pain when seated raised the odds of narrowing around the nerves about 7 times, but the true figure could be anywhere from 2 to 30.",
+  "source": {
+   "t": "Suri and others, review of spinal narrowing signs, 2010",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3260477/"
+  },
+  "not_if": "Skip it if walking does not bring your pain on, or if a doctor has told you to limit walking.",
+  "stop": "Stop and call for emergency help if you get chest pain, or if a leg turns cold, pale and numb.",
+  "red": null,
+  "group": "back_direction"
+ },
+ {
+  "id": "strong_heel_toe_walk",
+  "region": "back",
+  "zones": [
+   "lower-back",
+   "tibialis",
+   "calves",
+   "feet"
+  ],
+  "who": "either",
+  "name": "Heel walk and tiptoe walk",
+  "secs": 60,
+  "asks": "Do both feet still hold themselves up equally well?",
+  "setup": "Bare feet, on a clear floor beside a wall you can touch.",
+  "do": [
+   "Walk 10 steps on your heels, toes lifted off the floor.",
+   "Turn round. Walk 10 steps on tiptoe, heels high.",
+   "Have your partner watch your feet, or film them with your phone on the floor."
+  ],
+  "look": "On the heel walk, does the front of one foot drop or slap down? On tiptoe, does one heel sink lower? Compare left with right.",
+  "normal": "Both feet stay up for all 10 steps, even if it feels wobbly or tiring.",
+  "answers": [
+   {
+    "v": "same",
+    "t": "Both feet stayed up the same",
+    "means": "Good to know, but it does not rule a nerve problem in or out.",
+    "fit": {}
+   },
+   {
+    "v": "drops",
+    "t": "One foot drops, sinks or cannot do it",
+    "means": "Only a small nudge toward a back nerve, but a foot that has become weak needs a person to test it.",
+    "fit": {
+     "sciatica": 1
+    }
+   },
+   {
+    "v": "sore",
+    "t": "It hurts too much to tell",
+    "means": "Pain hides strength, so this says nothing today. Try again when it has settled.",
+    "fit": {}
+   },
+   {
+    "v": "unsure",
+    "t": "Not sure",
+    "means": "No problem. This one stays out of the ranking.",
+    "fit": {}
+   }
+  ],
+  "trust": "weak",
+  "why_trust": "In 54 people checked against scans, heel walking told almost nothing about which nerve was pressed. It is here to catch a weak foot, not to name a cause.",
+  "source": {
+   "t": "Suri and others, nerve tests against scans, 2011",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2978791/"
+  },
+  "not_if": "Skip it if your balance is poor, or if you have a fresh foot, ankle or calf injury.",
+  "stop": "Stop if you feel you might fall, or if the pain climbs past 5 out of 10.",
+  "red": {
+   "v": "drops",
+   "level": "today",
+   "why": "A foot that has become weak can mean a nerve is struggling, and that needs hands-on testing without delay."
+  },
+  "group": "foot_strength"
+ },
+ {
+  "id": "touch_legs_light",
+  "region": "back",
+  "zones": [
+   "lower-back",
+   "quad-rectus-femoris",
+   "knees",
+   "ankles",
+   "feet"
+  ],
+  "who": "partner",
+  "name": "Light touch down both legs",
+  "secs": 120,
+  "asks": "Does light touch feel the same on both legs?",
+  "setup": "The sore person lies on their back with bare legs and closed eyes, and you sit beside them.",
+  "do": [
+   "Use one fingertip, as lightly as brushing dust off a phone screen.",
+   "Touch the left leg, then the same place on the right: front of thigh, inner knee, inner ankle, top of the foot, outer edge of the foot.",
+   "Each time ask: do both sides feel the same?",
+   "Then just ask, with no touching: any new numbness around your bottom, between your legs or in both legs? Any new trouble peeing, or holding pee or poo?"
+  ],
+  "look": "Listen for one patch that feels dull, woolly or tingly on the sore side but ordinary on the other. Write down where it is.",
+  "normal": "Every pair of spots feels the same on both sides.",
+  "answers": [
+   {
+    "v": "same",
+    "t": "Both sides feel the same",
+    "means": "Nice to see, but it does not rule out an irritated nerve.",
+    "fit": {}
+   },
+   {
+    "v": "patch",
+    "t": "One patch feels duller on the sore side",
+    "means": "A small nudge toward an irritated nerve. If the patch is new or growing, have a person check it soon.",
+    "fit": {
+     "sciatica": 1,
+     "plainback": -1
+    }
+   },
+   {
+    "v": "saddle",
+    "t": "New numbness there, or trouble peeing",
+    "means": "This is not one for the ranking. Get emergency help now.",
+    "fit": {}
+   },
+   {
+    "v": "unsure",
+    "t": "Not sure",
+    "means": "No problem. This one stays out of the ranking.",
+    "fit": {}
+   }
+  ],
+  "trust": "weak",
+  "why_trust": "Pooled over 14 studies, touch, strength and reflex tests raised the odds of a pressed disc nerve only 1.0 to 1.3 times. The touching itself is easy for relatives to do well.",
+  "source": {
+   "t": "Al Nezari and others, review of nerve tests, 2013",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23499340/"
+  },
+  "not_if": "Skip it if your feet have been numb for years, for example from diabetes, because that muddles the answer. New numbness still needs help.",
+  "stop": null,
+  "red": {
+   "v": "saddle",
+   "level": "emergency",
+   "why": "New numbness around the bottom or in both legs, or new trouble peeing, can mean the nerves to the bladder and bowel are being squeezed, and hours matter."
+  }
+ },
+ {
+  "id": "strong_big_toe",
+  "region": "back",
+  "zones": [
+   "lower-back",
+   "tibialis",
+   "feet"
+  ],
+  "who": "partner",
+  "name": "Big toe push and hold",
+  "secs": 45,
+  "asks": "Is the big toe on the sore side weaker at pulling up?",
+  "setup": "The sore person lies or sits with both legs out straight and bare feet, and you sit at their feet.",
+  "do": [
+   "Ask them to pull both big toes up toward their nose and keep them there.",
+   "Put one fingertip on top of each big toe, near the nail.",
+   "Press down slowly, about as hard as a stiff doorbell. Hold for 3 seconds while they resist.",
+   "Rest, then do it once more. No sudden pushes."
+  ],
+  "look": "Feel whether one toe gives way under a push that the other toe holds easily. Compare the two toes, not how strong they are overall.",
+  "normal": "Both toes hold steady against the same push.",
+  "answers": [
+   {
+    "v": "same",
+    "t": "Both toes hold the same",
+    "means": "This says little. Most people with an irritated back nerve can still hold their toe up.",
+    "fit": {}
+   },
+   {
+    "v": "weak",
+    "t": "The sore side clearly gives way",
+    "means": "A small nudge toward an irritated nerve from the low back. New weakness needs a person to test it today.",
+    "fit": {
+     "sciatica": 1
+    }
+   },
+   {
+    "v": "sore",
+    "t": "The toe itself hurts, so I cannot tell",
+    "means": "A sore toe hides its strength, so this stays out of the ranking.",
+    "fit": {}
+   },
+   {
+    "v": "unsure",
+    "t": "Not sure",
+    "means": "No problem. This one stays out of the ranking.",
+    "fit": {}
+   }
+  ],
+  "trust": "weak",
+  "why_trust": "In 54 people checked against scans, a weak big toe raised the odds that one low back nerve was pressed about 4 times. For the lower back nerves as a group it was under 2, which could be luck.",
+  "source": {
+   "t": "Suri and others, nerve tests against scans, 2011",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2978791/"
+  },
+  "not_if": "Skip it with gout, a broken or arthritic big toe, or recent foot surgery.",
+  "stop": "Stop if the push hurts the toe or sends pain up the leg.",
+  "red": {
+   "v": "weak",
+   "level": "today",
+   "why": "New weakness on one side can mean a nerve is struggling, and that needs hands-on testing without delay."
+  },
+  "group": "foot_strength"
+ },
+ {
+  "id": "move_leg_raise_alone",
+  "region": "back",
+  "zones": [
+   "lower-back",
+   "hamstring-semitendinosus",
+   "calves"
+  ],
+  "who": "self",
+  "name": "Slow straight leg lift",
+  "secs": 60,
+  "asks": "Does lifting a straight leg set off pain that runs below the knee?",
+  "setup": "Lie flat on your back with one knee bent and the other leg straight.",
+  "do": [
+   "Lift the straight leg slowly, knee kept straight. Stop at the first pain.",
+   "Notice where you feel it and roughly how high you got.",
+   "Lower it slowly. Do the other leg the same way.",
+   "Once on each side is enough."
+  ],
+  "look": "Notice where the pain goes. A tight pull behind the thigh is ordinary. Pain that shoots below the knee is what matters.",
+  "normal": "A stretch behind the thigh or knee, about the same height on both sides.",
+  "answers": [
+   {
+    "v": "below",
+    "t": "Pain shoots below the knee",
+    "means": "A small nudge toward an irritated nerve from the low back. Many people without one feel it too.",
+    "fit": {
+     "sciatica": 1
+    }
+   },
+   {
+    "v": "cross",
+    "t": "Lifting my good leg hurts the sore leg",
+    "means": "Less common, and a bit more telling for an irritated nerve. Still only a small nudge when done alone.",
+    "fit": {
+     "sciatica": 1,
+     "plainback": -1
+    }
+   },
+   {
+    "v": "pull",
+    "t": "Just a pull in the thigh, or back ache",
+    "means": "A small nudge away from an irritated nerve.",
+    "fit": {
+     "sciatica": -1
+    }
+   },
+   {
+    "v": "unsure",
+    "t": "Not sure",
+    "means": "No problem. This one stays out of the ranking.",
+    "fit": {}
+   }
+  ],
+  "trust": "weak",
+  "why_trust": "In clinics where many went on to surgery, 92 in 100 people with a slipped disc felt it, but so did about 72 in 100 without. A tester lifted the leg. We found no study of lifting it alone.",
+  "source": {
+   "t": "van der Windt and others, Cochrane review, 2010",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20166095/"
+  },
+  "not_if": "Skip it soon after back or hip surgery, or if lifting the leg already brings on strong pain.",
+  "stop": "Stop at the first sharp or shooting pain. Do not push past it.",
+  "red": null
+ },
+ {
+  "id": "press_back_beside_spine",
+  "region": "back",
+  "zones": [
+   "lower-back"
+  ],
+  "who": "partner",
+  "name": "Press beside the spine",
+  "secs": 90,
+  "asks": "Can pressing bring on the pain they know?",
+  "setup": "The sore person lies on their front with a pillow under the belly, and you stand beside them.",
+  "do": [
+   "Tap lightly down the middle bones of the low back, like tapping a phone screen.",
+   "Then move two finger widths out, onto the soft muscle beside the spine.",
+   "Press with your thumb for 3 seconds, as firmly as testing a ripe peach. Work down one side, then the other.",
+   "At each spot ask: is that your pain, or is it just sore?"
+  ],
+  "look": "You want one thing only: does it bring on the pain they know? Compare left with right. Ignore lumps and tight bands, because fingers judge those badly.",
+  "normal": "A few tender spots on both sides that are not the pain they came with.",
+  "answers": [
+   {
+    "v": "mine",
+    "t": "Beside the spine: yes, that is my pain",
+    "means": "A small nudge toward ordinary back pain. It shows where it is sore, not why.",
+    "fit": {
+     "plainback": 1
+    }
+   },
+   {
+    "v": "bone",
+    "t": "A light tap on the middle bone is sharp",
+    "means": "This is not one for the ranking. The bone itself needs a person to look at it.",
+    "fit": {}
+   },
+   {
+    "v": "no",
+    "t": "Sore maybe, but not my pain",
+    "means": "Tender spots are common in people with no back trouble, so this says very little.",
+    "fit": {}
+   },
+   {
+    "v": "unsure",
+    "t": "Not sure",
+    "means": "No problem. This one stays out of the ranking.",
+    "fit": {}
+   }
+  ],
+  "trust": "fair",
+  "why_trust": "In a review of 49 studies, 64% of those that asked about pain got repeatable answers. None of those that judged how the muscle felt did.",
+  "source": {
+   "t": "Seffinger and others, review of feeling the spine, 2004",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15454722/"
+  },
+  "not_if": "Skip it and ask to be seen if this began with a fall, or if you have weak bones, long-term steroid use, past cancer or a fever.",
+  "stop": "Stop if a light touch is sharply painful, or if pressing sends pain down the leg.",
+  "red": {
+   "v": "bone",
+   "level": "today",
+   "why": "Sharp pain when a spine bone is lightly tapped can go with a cracked bone, and only a person and a scan can tell."
+  }
+ },
+ {
+  "id": "press_belly_tense",
+  "region": "belly",
+  "zones": [
+   "abs",
+   "obliques"
+  ],
+  "who": "self",
+  "name": "Press, then tense the belly",
+  "secs": 45,
+  "asks": "Is the sore spot in the belly muscles, or deeper inside?",
+  "setup": "Lie on your back with your knees bent and feet flat.",
+  "do": [
+   "Find the sorest spot with two fingers. Press as firmly as testing a ripe peach.",
+   "Keep your fingers there. Lift your head and shoulders just off the floor.",
+   "Hold for 3 seconds. Does the spot hurt more, the same, or less?",
+   "Lower down and let go. Once is enough."
+  ],
+  "look": "Compare the soreness before and during the lift. Tight muscles shield what is underneath, so deep pain tends to ease and muscle pain tends to stay or grow.",
+  "normal": "No clear sore spot, or a little pressure that feels the same either way.",
+  "answers": [
+   {
+    "v": "more",
+    "t": "It hurts the same or more when I tense",
+    "means": "A nudge toward the belly muscles or the small nerves in them. It does not clear you: new belly pain still needs a person.",
+    "fit": {}
+   },
+   {
+    "v": "less",
+    "t": "It hurts less when I tense",
+    "means": "This nudges toward something deeper inside. This app cannot check that, so have a person look at it.",
+    "fit": {}
+   },
+   {
+    "v": "none",
+    "t": "I cannot find one sore spot",
+    "means": "Then this check does not fit your pain. Belly pain that stays or keeps coming back needs a doctor.",
+    "fit": {}
+   },
+   {
+    "v": "unsure",
+    "t": "Not sure",
+    "means": "No problem. This one stays out of the ranking.",
+    "fit": {}
+   }
+  ],
+  "trust": "weak",
+  "why_trust": "Of 158 people in hospital with belly pain, 24 hurt when they tensed, and 5 of those 24 had appendicitis. So it is a hint, never an all-clear.",
+  "source": {
+   "t": "Gray and others, belly wall soreness, 1988",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2498809/"
+  },
+  "not_if": "Skip it and get help now if the pain is new and strong, or comes with fever, vomiting, a hard belly, blood, fainting, a lump that beats like a pulse, or a possible pregnancy. Also skip it after belly surgery.",
+  "stop": "Stop if pressing is sharply painful, or if letting go hurts more than pressing.",
+  "red": {
+   "v": "less",
+   "level": "today",
+   "why": "Pain that eases when the belly muscles tighten may come from an organ inside, which no home check can sort out."
+  }
+ },
+ {
+  "id": "look_belly_lump",
+  "region": "belly",
+  "zones": [
+   "abs",
+   "obliques"
+  ],
+  "who": "either",
+  "name": "Cough and look for a lump",
+  "secs": 60,
+  "asks": "Does a lump push out when you cough?",
+  "setup": "Stand with your belly and groin bare, facing a mirror or your partner.",
+  "do": [
+   "Look at your belly, any old scars, and the crease at the top of each leg.",
+   "Cough twice. Watch for any spot that pops out.",
+   "Rest a flat hand lightly on that spot and cough again.",
+   "Lie down and see if it sinks back by itself. Do not push it in."
+  ],
+  "look": "Look for a soft bulge that shows with the cough. Compare the left crease with the right.",
+  "normal": "The whole belly jumps a little with the cough, evenly, with no single bulge.",
+  "answers": [
+   {
+    "v": "none",
+    "t": "No lump",
+    "means": "Nothing showed today. A small one can still hide, so look again if a dragging ache comes back.",
+    "fit": {}
+   },
+   {
+    "v": "goes",
+    "t": "A lump that goes when I lie down",
+    "means": "This can be a hernia, a weak spot the belly pushes through. It makes a plain groin strain a little less likely. Book a doctor's visit.",
+    "fit": {
+     "groin": -1
+    }
+   },
+   {
+    "v": "stays",
+    "t": "A sore or hard lump that does not go",
+    "means": "This is not one for the ranking. Get emergency help now.",
+    "fit": {}
+   },
+   {
+    "v": "unsure",
+    "t": "Not sure",
+    "means": "No problem. This one stays out of the ranking.",
+    "fit": {}
+   }
+  ],
+  "trust": "fair",
+  "why_trust": "A review for family doctors says the story plus looking and feeling during a cough is usually enough to spot a groin hernia. That was with a trained examiner.",
+  "source": {
+   "t": "LeBlanc and others, groin hernias, 2013",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23939566/"
+  },
+  "not_if": "Skip it if you had belly surgery in the last 6 weeks, or if coughing is very painful.",
+  "stop": "Stop if coughing brings sharp pain.",
+  "red": {
+   "v": "stays",
+   "level": "emergency",
+   "why": "A sore or hard lump that will not go back can mean a trapped loop of bowel, which is urgent."
+  }
+ },
+ {
+  "id": "move_hand_on_head_arm",
+  "region": "arm",
+  "neighbour": "neck",
+  "zones": [
+   "forearm",
+   "hands",
+   "biceps",
+   "triceps"
+  ],
+  "who": "self",
+  "name": "Hand on head",
+  "secs": 60,
+  "asks": "Is this arm pain or tingling really coming from the neck?",
+  "setup": "Sit tall in a chair with your arm hanging by your side.",
+  "do": [
+   "Score the arm pain or tingling from 0 to 10.",
+   "Rest the palm of that hand on top of your head. Use the other hand to help it up.",
+   "Let the arm go heavy. Look straight ahead for 45 seconds.",
+   "Score it again, then lower the arm slowly."
+  ],
+  "look": "Notice whether the arm pain or tingling drops while your hand is up, and comes back when you lower it.",
+  "normal": "No change, or a slightly tired shoulder.",
+  "answers": [
+   {
+    "v": "eased",
+    "t": "My arm pain or tingling eased",
+    "means": "A small nudge that a nerve in the neck is involved. Resting the arm up there takes some pull off the nerve.",
+    "fit": {
+     "necknerve": 1,
+     "handnerve": 1,
+     "elbow": -1
+    }
+   },
+   {
+    "v": "worse",
+    "t": "It got worse",
+    "means": "A small nudge away from the neck. The bent elbow or the raised shoulder may be what it dislikes.",
+    "fit": {
+     "necknerve": -1
+    }
+   },
+   {
+    "v": "same",
+    "t": "No change",
+    "means": "This says very little. About half of people with a pressed neck nerve feel no relief.",
+    "fit": {}
+   },
+   {
+    "v": "unsure",
+    "t": "Not sure",
+    "means": "No problem. This one stays out of the ranking.",
+    "fit": {}
+   }
+  ],
+  "trust": "fair",
+  "why_trust": "Pooled studies: relief shows up in 49 in 100 people with a pressed neck nerve, and in about 24 in 100 without. The authors rate this evidence as very shaky.",
+  "source": {
+   "t": "Thoomes and others, review of neck nerve tests, 2026",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13088722/"
+  },
+  "not_if": "Skip it if the shoulder cannot get there without strong pain, has ever popped out, or was recently injured or operated on.",
+  "stop": "Stop if the shoulder hurts sharply or the hand goes white or numb.",
+  "red": null
+ },
+ {
+  "id": "move_back_then_hip",
+  "region": "hip",
+  "neighbour": "back",
+  "zones": [
+   "gluteal-maximus",
+   "gluteal-medius",
+   "adductors"
+  ],
+  "who": "self",
+  "name": "Move the back, re-test the hip",
+  "secs": 90,
+  "asks": "Is this hip or buttock pain really coming from the low back?",
+  "setup": "Stand by a table, and pick one movement that always brings on your hip pain, such as standing up from a chair.",
+  "do": [
+   "Do your hip movement once. Score the pain from 0 to 10.",
+   "Put your hands on the back of your hips. Lean back gently, then come up. Do 10 slow ones.",
+   "Notice whether leaning back alone brings on the hip pain.",
+   "Do your hip movement again. Score it again."
+  ],
+  "look": "Look for two things: hip pain that turns up when only your back moves, or a score that changes by 2 points or more afterwards.",
+  "normal": "The low back feels stretched and the hip score stays the same.",
+  "answers": [
+   {
+    "v": "brings",
+    "t": "Leaning back brought on my hip pain",
+    "means": "A small nudge that the back is feeding the hip pain. Leaning back also stretches the front of the hip, so it is not proof.",
+    "fit": {
+     "hipnerve": 1,
+     "plainback": 1,
+     "glutetendon": -1
+    }
+   },
+   {
+    "v": "easier",
+    "t": "My hip was easier after, by 2 or more",
+    "means": "A small nudge that the back is part of it. It counts for more if the change is still there tomorrow.",
+    "fit": {
+     "hipnerve": 1,
+     "plainback": 1
+    }
+   },
+   {
+    "v": "none",
+    "t": "No change in my hip at all",
+    "means": "A small nudge away from the back. It is less likely but not cleared.",
+    "fit": {
+     "hipnerve": -1,
+     "plainback": -1
+    }
+   },
+   {
+    "v": "unsure",
+    "t": "Not sure",
+    "means": "No problem. This one stays out of the ranking.",
+    "fit": {}
+   }
+  ],
+  "trust": "weak",
+  "why_trust": "In people sure their back was not the problem, 22 of 31 with hip pain got better with back treatment. Trained therapists judged that over several visits. This quick home version has not been tested.",
+  "source": {
+   "t": "Rosedale and others, limb pain from the spine, 2020",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8550529/"
+  },
+  "not_if": "Skip it after a fall, if you cannot put weight on the leg, or if you had hip or back surgery in the last 3 months.",
+  "stop": "Stop if pain or tingling runs further down the leg, or if you feel dizzy.",
+  "red": null
+ },
+ {
+  "id": "move_slump_thigh",
+  "region": "thigh",
+  "neighbour": "back",
+  "zones": [
+   "hamstring-semitendinosus",
+   "hamstring-biceps-femoris",
+   "hamstring-semimembranosus"
+  ],
+  "who": "self",
+  "name": "Thigh pain: move only your head",
+  "secs": 75,
+  "asks": "Is this back-of-thigh pain from the muscle, or from a nerve that starts in the back?",
+  "setup": "Sit on the edge of a firm chair with your back rounded and your hands in your lap.",
+  "do": [
+   "Straighten the sore leg slowly until the thigh pain just starts. Hold the leg there.",
+   "Keep the leg still. Tuck your chin to your chest, then look straight ahead again.",
+   "Notice whether the thigh pain changes while only your head moves.",
+   "Lower the leg. Do the other side to compare."
+  ],
+  "look": "The thigh muscle does not reach your neck. So if moving your head changes the thigh pain, a nerve may be part of it.",
+  "normal": "A stretch behind the knee or thigh, much the same on both legs.",
+  "answers": [
+   {
+    "v": "head",
+    "t": "Moving my head changes the thigh pain",
+    "means": "A small nudge toward a sensitive nerve, maybe from the low back. A muscle that has been strained before can do it too.",
+    "fit": {
+     "thighnerve": 1,
+     "sciatica": 1,
+     "hamstring": -1,
+     "sitbone": -1
+    }
+   },
+   {
+    "v": "nohead",
+    "t": "My head makes no difference to it",
+    "means": "A small nudge toward the thigh muscle or its tendon.",
+    "fit": {
+     "hamstring": 1,
+     "sitbone": 1,
+     "thighnerve": -1
+    }
+   },
+   {
+    "v": "stretch",
+    "t": "No pain, only a normal stretch",
+    "means": "This did not bring on your pain, so it says nothing about the cause.",
+    "fit": {}
+   },
+   {
+    "v": "unsure",
+    "t": "Not sure",
+    "means": "No problem. This one stays out of the ranking.",
+    "fit": {}
+   }
+  ],
+  "trust": "weak",
+  "why_trust": "Hamstring experts teach that slumping rarely changes a muscle strain, but often changes thigh pain that comes from the back. That is expert opinion, with no accuracy figure.",
+  "source": {
+   "t": "Heiderscheit and others, hamstring injury guide, 2010",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2867336/"
+  },
+  "not_if": "Skip it with a fresh thigh injury, bruising, or a pop you felt or heard in the last 2 weeks.",
+  "stop": "Stop if pain shoots down the leg or tingling does not fade within a minute.",
+  "red": null
+ },
+ {
+  "id": "move_back_then_shin",
+  "region": "shin",
+  "neighbour": "back",
+  "zones": [
+   "calves",
+   "tibialis",
+   "ankles",
+   "feet",
+   "knees"
+  ],
+  "who": "self",
+  "name": "Move the back, re-test the lower leg",
+  "secs": 100,
+  "asks": "Is this shin, calf or foot pain really coming from the low back?",
+  "setup": "Have a firm chair ready, and stand behind it holding its back.",
+  "do": [
+   "Do 5 slow heel raises on both feet. Score the leg pain from 0 to 10.",
+   "Sit down, feet flat and still. Slump your back, then sit up tall with a small arch. Do 10 slow ones.",
+   "Notice whether the leg pain turns up while only your back moves.",
+   "Do 5 heel raises again. Score it again."
+  ],
+  "look": "Your lower leg stays still while you sit. So pain that turns up there when only your back moves is worth noting. Also compare the two scores.",
+  "normal": "The back loosens a little and nothing happens in the leg.",
+  "answers": [
+   {
+    "v": "brings",
+    "t": "Moving my back brought on the leg pain",
+    "means": "A small nudge that a nerve in the low back is part of it.",
+    "fit": {
+     "sciatica": 1,
+     "achilles": -1,
+     "shinbone": -1,
+     "heel": -1
+    }
+   },
+   {
+    "v": "easier",
+    "t": "Heel raises were easier after, by 2 or more",
+    "means": "Only a small nudge toward the back. A warmed-up tendon can ease in the same way.",
+    "fit": {
+     "sciatica": 1
+    }
+   },
+   {
+    "v": "none",
+    "t": "No change in my leg at all",
+    "means": "A small nudge away from the back, so the sore part is more likely in the leg itself.",
+    "fit": {
+     "sciatica": -1
+    }
+   },
+   {
+    "v": "unsure",
+    "t": "Not sure",
+    "means": "No problem. This one stays out of the ranking.",
+    "fit": {}
+   }
+  ],
+  "trust": "weak",
+  "why_trust": "In one study, 14 of 48 people with ankle or foot pain, and 20 of 78 with knee pain, got better with back treatment. This quick home version has not been tested.",
+  "source": {
+   "t": "Rosedale and others, limb pain from the spine, 2020",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8550529/"
+  },
+  "not_if": "Skip it and be seen the same day if one calf is newly swollen, hot or red, because that can be a clot. Also skip it with a fresh ankle or leg injury.",
+  "stop": "Stop if pain or numbness runs further down the leg and stays there.",
+  "red": null
+ },
+ {
+  "id": "move_hip_turn_for_knee",
+  "region": "knee",
+  "neighbour": "hip",
+  "zones": [
+   "knees",
+   "quad-vastus-medialis",
+   "quad-rectus-femoris"
+  ],
+  "who": "either",
+  "name": "Knee pain: turn the hips",
+  "secs": 45,
+  "asks": "Is this knee or thigh pain really coming from the hip?",
+  "setup": "Sit on a table or high bed with your feet off the floor and your knees touching.",
+  "do": [
+   "Keep your knees together. Let both feet swing out to the sides, as far as is easy.",
+   "Hold for 3 seconds. This turns your hips inwards, though it feels like your feet are doing it.",
+   "Have your partner look, or take a photo from the front, to compare how far each foot goes.",
+   "Bring your feet back. Do it 3 times."
+  ],
+  "look": "See whether one foot swings out clearly less than the other. Notice any pain deep in the groin or down the front of the thigh.",
+  "normal": "Both feet swing out about the same, with a mild pull around the hips.",
+  "answers": [
+   {
+    "v": "pain",
+    "t": "It brings on groin, thigh or knee pain",
+    "means": "A small nudge that the hip is part of it. If it hurt only at the inner side of the knee, it could still be the knee.",
+    "fit": {
+     "hipjoint": 1
+    }
+   },
+   {
+    "v": "less",
+    "t": "The foot on my sore side goes less far",
+    "means": "A small nudge toward a stiff hip joint on that side. A stiff hip can send pain to the knee.",
+    "fit": {
+     "hipjoint": 1
+    }
+   },
+   {
+    "v": "same",
+    "t": "Both go the same, with no pain",
+    "means": "A small nudge away from the hip.",
+    "fit": {
+     "hipjoint": -1
+    }
+   },
+   {
+    "v": "unsure",
+    "t": "Not sure",
+    "means": "No problem. This one stays out of the ranking.",
+    "fit": {}
+   }
+  ],
+  "trust": "fair",
+  "why_trust": "In a review of 1,110 people with hip or groin pain, a hip that turned in less raised the odds of hip wear about 3 times. It was not tested in knee pain.",
+  "source": {
+   "t": "Metcalfe and others, review of hip wear signs, 2019",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7583647/"
+  },
+  "not_if": "Skip it if you have a hip replacement, or a fresh or hot, swollen knee or hip.",
+  "stop": "Stop if you feel a sharp catch in the groin or pain on the inner side of the knee.",
+  "red": null,
+  "group": "hip_turn"
+ }
+]

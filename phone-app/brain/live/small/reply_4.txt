@@ -1,0 +1,3 @@
+Sorry your wife is in that much pain. I've noted that you're stiff in the mornings, and that she has back pain. If her pain comes with numbness between the legs, trouble with pee, or legs getting weaker, get urgent help now. Otherwise she should see a doctor or physio soon.
+@@@
+{"notes": [{"kind": "other", "text": "stiff in the mornings", "quote": "mine's just stiff in the mornings", "who": "me", "when": "now", "sure": "said"}, {"kind": "other", "text": "wife has bad back pain", "quote": "My wife's back is killing her", "who": "other", "when": "now", "sure": "said", "area": "back"}], "quick": ["It's my back that's stiff", "It's my neck that's stiff"]}

@@ -1,0 +1,3 @@
+No problem, I've changed it to your left knee. The rest of what you told me stays as it was: aching that came on gradually over weeks and takes hours to settle. If any of that was about the other knee, or is wrong for the left one, just tell me.
+@@@
+{"update": {"id": "p1", "side": "left", "title": "Left knee, aches"}}

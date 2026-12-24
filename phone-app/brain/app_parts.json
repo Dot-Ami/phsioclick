@@ -1,0 +1,1134 @@
+{
+ "patterns": [
+  {
+   "id": "cuff",
+   "region": "shoulder",
+   "name": "Overworked shoulder tendons",
+   "clues": {
+    "helped.free": 2,
+    "helped.full": 2,
+    "helped.stuck": -4,
+    "worse.overhead": 3,
+    "worse.press": 2,
+    "worse.lying": 2,
+    "worse.across": 1,
+    "worse.behind": 1,
+    "onset.load": 2,
+    "onset.gradual": 1,
+    "feel.weak": 1,
+    "feel.aches": 1,
+    "onset.sudden": -1,
+    "where.area": 1,
+    "worse.all": -2,
+    "worse.neck": -3,
+    "where.far": -2,
+    "where.tingle": -2,
+    "t.arm_raise.hurts": 2
+   }
+  },
+  {
+   "id": "frozen",
+   "region": "shoulder",
+   "name": "A shoulder joint that is stiffening",
+   "clues": {
+    "helped.stuck": 5,
+    "helped.free": -4,
+    "helped.full": -6,
+    "short.less": 1,
+    "short.same": -4,
+    "worse.all": 3,
+    "feel.stiff": 2,
+    "rest.most": 2,
+    "worse.behind": 1,
+    "onset.gradual": 1,
+    "t.arm_raise.less": 1,
+    "t.arm_turnout.less": 4,
+    "t.arm_turnout.same": -5
+   }
+  },
+  {
+   "id": "neckarm",
+   "region": "shoulder",
+   "name": "Pain coming from the neck",
+   "clues": {
+    "helped.full": 1,
+    "worse.neck": 4,
+    "where.far": 3,
+    "where.tingle": 3,
+    "feel.tingling or numb": 2,
+    "t.neck_turn.arm": 4
+   }
+  },
+  {
+   "id": "stiffneck",
+   "region": "neck",
+   "name": "A stiff, guarded neck",
+   "clues": {
+    "which.neck": 1,
+    "which.still": 2,
+    "pressed.easier": 1,
+    "short.less": 1,
+    "worse.turn": 3,
+    "worse.desk": 2,
+    "worse.sleep": 2,
+    "feel.tight": 1,
+    "feel.stiff": 1,
+    "feel.sore spot or knot": 1,
+    "where.far": -3,
+    "where.tingle": -3,
+    "t.neck_turn.less": 2,
+    "t.neck_turn.arm": -4
+   }
+  },
+  {
+   "id": "necknerve",
+   "region": "neck",
+   "name": "An irritated nerve in the neck",
+   "clues": {
+    "where.far": 4,
+    "where.tingle": 4,
+    "worse.up": 2,
+    "feel.tingling or numb": 2,
+    "feel.weak": 1,
+    "t.neck_turn.arm": 4
+   }
+  },
+  {
+   "id": "upperback",
+   "region": "upback",
+   "name": "A stiff, underused upper back",
+   "clues": {
+    "worse.desk": 3,
+    "feel.sore spot or knot": 2,
+    "feel.tight": 2,
+    "feel.stiff": 1,
+    "worse.turn": 1,
+    "worse.lift": 1
+   }
+  },
+  {
+   "id": "plainback",
+   "region": "back",
+   "name": "Ordinary back pain",
+   "clues": {
+    "eased.move": 2,
+    "eased.lie": 1,
+    "eased.sit": -1,
+    "worse.bend": 2,
+    "worse.sit": 1,
+    "worse.lift": 2,
+    "worse.morning": 1,
+    "worse.arch": 1,
+    "feel.tight": 1,
+    "feel.aches": 1,
+    "feel.stiff": 1,
+    "onset.load": 1,
+    "where.area": 1,
+    "where.far": -3,
+    "where.tingle": -3
+   }
+  },
+  {
+   "id": "sciatica",
+   "region": "back",
+   "name": "An irritated nerve from the low back",
+   "clues": {
+    "eased.up": 1,
+    "where.far": 4,
+    "where.tingle": 4,
+    "worse.sit": 2,
+    "worse.bend": 1,
+    "feel.tingling or numb": 2
+   }
+  },
+  {
+   "id": "canal",
+   "region": "back",
+   "name": "Less room for the nerves in the low back",
+   "clues": {
+    "eased.sit": 4,
+    "eased.up": -4,
+    "worse.walk": 3,
+    "worse.arch": 2,
+    "where.far": 3,
+    "where.tingle": 1,
+    "age.older": 2,
+    "age.u45": -5,
+    "worse.sit": -4,
+    "since.long": 1
+   }
+  },
+  {
+   "id": "glutetendon",
+   "region": "hip",
+   "name": "Sore tendons at the side of the hip",
+   "clues": {
+    "worse.lying": 4,
+    "worse.stairs": 3,
+    "worse.sit": 1,
+    "onset.load": 1,
+    "t.one_leg.hurts": 4,
+    "where.far": -3,
+    "where.tingle": -4
+   }
+  },
+  {
+   "id": "hipnerve",
+   "region": "hip",
+   "name": "An irritated nerve from the low back",
+   "clues": {
+    "eased.up": 1,
+    "where.far": 4,
+    "where.tingle": 4,
+    "worse.sit": 2,
+    "feel.tingling or numb": 2,
+    "worse.socks": -1
+   }
+  },
+  {
+   "id": "hipjoint",
+   "region": "hip",
+   "name": "A stiff or irritated hip joint",
+   "clues": {
+    "short.less": 3,
+    "worse.squat": 3,
+    "worse.socks": 4,
+    "feel.stiff": 2,
+    "morning.short": 2,
+    "worse.sit": 1,
+    "feel.clicks or catches": 1
+   }
+  },
+  {
+   "id": "groin",
+   "region": "hip",
+   "name": "A strained groin or hip muscle",
+   "clues": {
+    "worse.sprint": 4,
+    "onset.sudden": 2,
+    "onset.load": 1,
+    "feel.sharp": 1,
+    "feel.tight": 1
+   }
+  },
+  {
+   "id": "hamstring",
+   "region": "thigh",
+   "name": "A strained or overworked thigh muscle",
+   "clues": {
+    "where.sitbone": -3,
+    "short.less": 1,
+    "worse.sprint": 3,
+    "worse.hinge": 2,
+    "worse.squat": 2,
+    "onset.sudden": 2,
+    "onset.load": 2,
+    "worse.sit": 2,
+    "where.finger": 1,
+    "feel.tight": 1,
+    "where.tingle": -3,
+    "where.far": -3
+   }
+  },
+  {
+   "id": "sitbone",
+   "region": "thigh",
+   "name": "A sore tendon at the sitting bone",
+   "clues": {
+    "where.sitbone": 6,
+    "worse.sit": 3,
+    "worse.hinge": 2,
+    "worse.sprint": 1,
+    "onset.gradual": 1,
+    "onset.load": 1,
+    "onset.sudden": -2,
+    "where.tingle": -3,
+    "where.far": -3
+   }
+  },
+  {
+   "id": "thighnerve",
+   "region": "thigh",
+   "name": "A sensitive nerve in the thigh",
+   "clues": {
+    "where.tingle": 4,
+    "where.far": 4,
+    "worse.sit": 1,
+    "feel.tingling or numb": 2
+   }
+  },
+  {
+   "id": "kneecap",
+   "region": "knee",
+   "name": "Sore kneecap from load",
+   "clues": {
+    "where.tingle": -3,
+    "feel.tingling or numb": -2,
+    "puffy.no": 1,
+    "puffy.puffy": -2,
+    "puffy.lock": -3,
+    "worse.stairs": 3,
+    "worse.squat": 3,
+    "worse.sit": 3,
+    "worse.run": 3,
+    "where.outer": -4,
+    "where.below": -2,
+    "where.area": 1,
+    "onset.load": 1,
+    "feel.aches": 1,
+    "t.chair_stand.hurts": 1
+   }
+  },
+  {
+   "id": "kneetendon",
+   "region": "knee",
+   "name": "Overworked tendon below the kneecap",
+   "clues": {
+    "puffy.puffy": -2,
+    "where.below": 4,
+    "where.finger": 1,
+    "worse.jump": 4,
+    "worse.run": 1,
+    "onset.load": 1,
+    "morning.short": 1,
+    "worse.sit": -1,
+    "where.outer": -5
+   }
+  },
+  {
+   "id": "outerknee",
+   "region": "knee",
+   "name": "Sore outer side of the knee from running",
+   "clues": {
+    "where.outer": 5,
+    "worse.run": 2,
+    "onset.load": 1,
+    "worse.stairs": 1
+   }
+  },
+  {
+   "id": "kneejoint",
+   "region": "knee",
+   "name": "A cranky knee joint",
+   "clues": {
+    "where.tingle": -3,
+    "feel.tingling or numb": -2,
+    "puffy.puffy": 3,
+    "puffy.lock": 3,
+    "short.less": 1,
+    "worse.twist": 3,
+    "worse.straight": 3,
+    "morning.short": 2,
+    "feel.clicks or catches": 2,
+    "feel.stiff": 1,
+    "onset.sudden": 1
+   }
+  },
+  {
+   "id": "achilles",
+   "region": "shin",
+   "name": "Overworked calf or Achilles tendon",
+   "clues": {
+    "where.tingle": -3,
+    "feel.tingling or numb": -2,
+    "where.heelback": 5,
+    "where.sole": -5,
+    "where.shin": -4,
+    "short.less": 1,
+    "worse.first": 2,
+    "worse.run": 3,
+    "worse.jump": 3,
+    "morning.short": 1,
+    "onset.load": 2,
+    "feel.tight": 1,
+    "feel.stiff": 1,
+    "z.calves": 3,
+    "z.ankles": 1,
+    "z.tibialis": -6,
+    "z.feet": -1
+   }
+  },
+  {
+   "id": "shinbone",
+   "region": "shin",
+   "name": "Sore shin bone from running",
+   "clues": {
+    "where.tingle": -3,
+    "feel.tingling or numb": -2,
+    "where.shin": 5,
+    "where.sole": -5,
+    "where.heelback": -5,
+    "z.tibialis": 5,
+    "worse.run": 2,
+    "worse.jump": 1,
+    "onset.load": 1,
+    "where.area": 1,
+    "where.finger": -2,
+    "z.calves": -2,
+    "z.feet": -4,
+    "z.ankles": -3
+   }
+  },
+  {
+   "id": "heel",
+   "region": "shin",
+   "name": "Sore tissue under the heel",
+   "clues": {
+    "where.tingle": -3,
+    "feel.tingling or numb": -2,
+    "where.sole": 5,
+    "where.heelback": -4,
+    "where.shin": -5,
+    "worse.first": 4,
+    "worse.stand": 3,
+    "where.finger": 1,
+    "morning.short": 1,
+    "z.feet": 3,
+    "z.calves": -6,
+    "z.tibialis": -6
+   }
+  },
+  {
+   "id": "ankle",
+   "region": "shin",
+   "name": "An ankle that needs its strength and balance back",
+   "clues": {
+    "where.shin": -2,
+    "where.sole": -3,
+    "where.heelback": -2,
+    "worse.uneven": 4,
+    "onset.sudden": 2,
+    "feel.weak": 1,
+    "t.balance.diff": 2,
+    "t.knee_to_wall.diff": 1,
+    "z.ankles": 2,
+    "z.calves": -3,
+    "z.tibialis": -3
+   }
+  },
+  {
+   "id": "elbow",
+   "region": "arm",
+   "name": "Overworked forearm tendons",
+   "clues": {
+    "worse.grip": 3,
+    "worse.twist": 3,
+    "worse.lift": 2,
+    "worse.type": 1,
+    "where.finger": 1,
+    "where.tingle": -3,
+    "z.forearm": 1,
+    "z.hands": -7,
+    "z.biceps": -5,
+    "z.triceps": -5
+   }
+  },
+  {
+   "id": "handnerve",
+   "region": "arm",
+   "name": "An irritated nerve in the wrist, arm or neck",
+   "clues": {
+    "where.tingle": 4,
+    "feel.tingling or numb": 2,
+    "rest.most": 2,
+    "rest.some": 1,
+    "where.far": 1,
+    "worse.type": 1
+   }
+  }
+ ],
+ "zones": [
+  {
+   "id": "chest-upper",
+   "region": "chest",
+   "name": "{s}upper chest",
+   "muscle": "upper chest muscle (pectoralis)"
+  },
+  {
+   "id": "chest-lower",
+   "region": "chest",
+   "name": "{s}chest",
+   "muscle": "chest muscle (pectoralis)"
+  },
+  {
+   "id": "obliques",
+   "region": "belly",
+   "name": "{s}side of the belly",
+   "muscle": "obliques"
+  },
+  {
+   "id": "abs",
+   "region": "belly",
+   "name": "belly",
+   "muscle": "abs (rectus abdominis)"
+  },
+  {
+   "id": "biceps",
+   "region": "arm",
+   "name": "front of the {s}upper arm",
+   "muscle": "biceps"
+  },
+  {
+   "id": "triceps",
+   "region": "arm",
+   "name": "back of the {s}upper arm",
+   "muscle": "triceps"
+  },
+  {
+   "id": "neck:front",
+   "region": "neck",
+   "name": "front of the neck, {s}side",
+   "muscle": "front neck muscles"
+  },
+  {
+   "id": "neck:back",
+   "region": "neck",
+   "name": "back of the neck, {s}side",
+   "muscle": "upper neck muscles"
+  },
+  {
+   "id": "trapezius",
+   "region": "neck",
+   "name": "top of the {s}shoulder",
+   "muscle": "upper trapezius"
+  },
+  {
+   "id": "deltoid-anterior",
+   "region": "shoulder",
+   "name": "front of the {s}shoulder",
+   "muscle": "front deltoid"
+  },
+  {
+   "id": "deltoid-lateral",
+   "region": "shoulder",
+   "name": "outside of the {s}shoulder",
+   "muscle": "side deltoid, over the rotator cuff"
+  },
+  {
+   "id": "deltoid-posterior",
+   "region": "shoulder",
+   "name": "back of the {s}shoulder",
+   "muscle": "rear deltoid"
+  },
+  {
+   "id": "adductors",
+   "region": "hip",
+   "name": "{s}inner thigh and groin",
+   "muscle": "adductors"
+  },
+  {
+   "id": "quad-rectus-femoris",
+   "region": "thigh",
+   "name": "front of the {s}thigh",
+   "muscle": "quads"
+  },
+  {
+   "id": "quad-vastus-lateralis",
+   "region": "thigh",
+   "name": "{s}outer thigh",
+   "muscle": "outer quad"
+  },
+  {
+   "id": "quad-vastus-medialis",
+   "region": "knee",
+   "name": "just above the {s}knee",
+   "muscle": "inner quad"
+  },
+  {
+   "id": "knees",
+   "region": "knee",
+   "name": "{s}knee",
+   "muscle": ""
+  },
+  {
+   "id": "tibialis",
+   "region": "shin",
+   "name": "{s}shin",
+   "muscle": "shin muscle (tibialis anterior)"
+  },
+  {
+   "id": "calves",
+   "region": "shin",
+   "name": "{s}calf",
+   "muscle": "calf (gastrocnemius and soleus)"
+  },
+  {
+   "id": "forearm",
+   "region": "arm",
+   "name": "{s}forearm",
+   "muscle": "forearm muscles"
+  },
+  {
+   "id": "hands",
+   "region": "arm",
+   "name": "{s}hand",
+   "muscle": ""
+  },
+  {
+   "id": "ankles",
+   "region": "shin",
+   "name": "{s}ankle",
+   "muscle": ""
+  },
+  {
+   "id": "feet",
+   "region": "shin",
+   "name": "{s}foot",
+   "muscle": ""
+  },
+  {
+   "id": "trap-upper",
+   "region": "upback",
+   "name": "top of the back, {s}side",
+   "muscle": "upper trapezius"
+  },
+  {
+   "id": "trap-middle",
+   "region": "upback",
+   "name": "between the shoulder blades, {s}side",
+   "muscle": "middle trapezius and rhomboids"
+  },
+  {
+   "id": "trap-lower",
+   "region": "upback",
+   "name": "middle of the back, {s}side",
+   "muscle": "lower trapezius"
+  },
+  {
+   "id": "back-infraspinatus",
+   "region": "shoulder",
+   "name": "{s}shoulder blade",
+   "muscle": "infraspinatus, part of the rotator cuff"
+  },
+  {
+   "id": "back-teres-major",
+   "region": "shoulder",
+   "name": "below the {s}shoulder blade",
+   "muscle": "teres major"
+  },
+  {
+   "id": "back-lats",
+   "region": "upback",
+   "name": "{s}side of the back",
+   "muscle": "lats"
+  },
+  {
+   "id": "lower-back",
+   "region": "back",
+   "name": "low back, {s}side",
+   "muscle": "back extensors"
+  },
+  {
+   "id": "gluteal-medius",
+   "region": "hip",
+   "name": "side of the {s}hip",
+   "muscle": "gluteus medius"
+  },
+  {
+   "id": "gluteal-maximus",
+   "region": "hip",
+   "name": "{s}buttock",
+   "muscle": "gluteus maximus"
+  },
+  {
+   "id": "hamstring-biceps-femoris",
+   "region": "thigh",
+   "name": "back of the {s}thigh, outer part",
+   "muscle": "hamstrings"
+  },
+  {
+   "id": "hamstring-semitendinosus",
+   "region": "thigh",
+   "name": "back of the {s}thigh",
+   "muscle": "hamstrings"
+  },
+  {
+   "id": "hamstring-semimembranosus",
+   "region": "thigh",
+   "name": "back of the {s}thigh, inner part",
+   "muscle": "hamstrings"
+  },
+  {
+   "id": "head",
+   "region": "none",
+   "name": "head",
+   "muscle": ""
+  },
+  {
+   "id": "hair",
+   "region": "none",
+   "name": "head",
+   "muscle": ""
+  }
+ ],
+ "moves": [
+  {
+   "id": "wall_press",
+   "name": "Fist into the wall",
+   "works": "front of the shoulder and rotator cuff, without moving the joint"
+  },
+  {
+   "id": "wall_slide",
+   "name": "Wall slide",
+   "works": "lifting the arm with support"
+  },
+  {
+   "id": "band_row",
+   "name": "Band row",
+   "works": "upper back and back of the shoulder"
+  },
+  {
+   "id": "light_raise",
+   "name": "Light arm raise",
+   "works": "rotator cuff and deltoid"
+  },
+  {
+   "id": "push_up_incline",
+   "name": "Raised push-up",
+   "works": "chest, shoulders and arms"
+  },
+  {
+   "id": "chin_tuck",
+   "name": "Chin tuck",
+   "works": "deep neck muscles"
+  },
+  {
+   "id": "head_turns",
+   "name": "Slow head turns",
+   "works": "the neck joints and the small muscles around them"
+  },
+  {
+   "id": "chair_extension",
+   "name": "Upper back over a chair",
+   "works": "upper back movement"
+  },
+  {
+   "id": "cat_camel",
+   "name": "Cat and camel",
+   "works": "easy back movement"
+  },
+  {
+   "id": "bird_dog",
+   "name": "Bird dog",
+   "works": "back and hip control"
+  },
+  {
+   "id": "rock_back",
+   "name": "Rock back",
+   "works": "hip bend without load"
+  },
+  {
+   "id": "glute_bridge",
+   "name": "Glute bridge",
+   "works": "buttocks and hamstrings"
+  },
+  {
+   "id": "pillow_squeeze",
+   "name": "Pillow squeeze",
+   "works": "inner thigh muscles"
+  },
+  {
+   "id": "hip_push",
+   "name": "Push the floor apart",
+   "works": "the muscles at the side of the hip"
+  },
+  {
+   "id": "thigh_squeeze",
+   "name": "Thigh squeeze",
+   "works": "the front of the thigh"
+  },
+  {
+   "id": "heel_dig",
+   "name": "Heel dig",
+   "works": "the back of the thigh"
+  },
+  {
+   "id": "wrist_hold",
+   "name": "Wrist hold",
+   "works": "forearm muscles on the outer side of the elbow"
+  },
+  {
+   "id": "wrist_lower",
+   "name": "Slow wrist lower",
+   "works": "forearm muscles on the outer side of the elbow"
+  },
+  {
+   "id": "hip_hinge",
+   "name": "Hip hinge",
+   "works": "hamstrings, buttocks and back"
+  },
+  {
+   "id": "sit_to_stand",
+   "name": "Sit to stand",
+   "works": "thighs and buttocks"
+  },
+  {
+   "id": "wall_sit",
+   "name": "Wall sit",
+   "works": "thighs, without moving the knee"
+  },
+  {
+   "id": "split_squat",
+   "name": "Split squat",
+   "works": "thighs and buttocks"
+  },
+  {
+   "id": "step_up",
+   "name": "Step up",
+   "works": "thighs and side of the hip"
+  },
+  {
+   "id": "hip_flexor_stretch",
+   "name": "Kneeling hip stretch",
+   "works": "front of the hip"
+  },
+  {
+   "id": "heel_hold",
+   "name": "Calf raise hold",
+   "works": "calf and Achilles tendon"
+  },
+  {
+   "id": "calf_raise",
+   "name": "Calf raise",
+   "works": "calf and Achilles tendon"
+  },
+  {
+   "id": "sole_stretch",
+   "name": "Sole stretch",
+   "works": "the band under the foot"
+  },
+  {
+   "id": "calf_stretch",
+   "name": "Calf stretch",
+   "works": "calf"
+  },
+  {
+   "id": "knee_to_wall",
+   "name": "Knee to wall",
+   "works": "ankle bend"
+  },
+  {
+   "id": "balance",
+   "name": "One-leg balance",
+   "works": "ankle and hip control"
+  },
+  {
+   "id": "heel_slide",
+   "name": "Heel slide",
+   "works": "easy knee bend"
+  },
+  {
+   "id": "walk",
+   "name": "Easy walk",
+   "works": "whole body, and it calms a sore back"
+  },
+  {
+   "id": "ball_back_shoulder",
+   "name": "Ball behind the shoulder",
+   "works": "the back of the shoulder, to calm it before you train"
+  },
+  {
+   "id": "ball_chest",
+   "name": "Ball on the chest muscle",
+   "works": "the chest muscle in front of the shoulder"
+  },
+  {
+   "id": "ball_upper_back",
+   "name": "Ball beside the shoulder blade",
+   "works": "the muscles between the shoulder blades"
+  },
+  {
+   "id": "roll_upper_back",
+   "name": "Roll the upper back",
+   "works": "the upper back, so it bends back more easily"
+  },
+  {
+   "id": "thumb_traps",
+   "name": "Squeeze the top of the shoulder",
+   "works": "the muscle on top of the shoulder"
+  },
+  {
+   "id": "forearm_press",
+   "name": "Press along the forearm",
+   "works": "the forearm muscles"
+  },
+  {
+   "id": "ball_glute",
+   "name": "Ball on the buttock",
+   "works": "the buttock muscles"
+  },
+  {
+   "id": "roll_thigh",
+   "name": "Roll the front of the thigh",
+   "works": "the front of the thigh"
+  },
+  {
+   "id": "roll_hamstring",
+   "name": "Roll the back of the thigh",
+   "works": "the back of the thigh"
+  },
+  {
+   "id": "roll_calf",
+   "name": "Roll the calf",
+   "works": "the calf"
+  },
+  {
+   "id": "ball_foot",
+   "name": "Ball under the foot",
+   "works": "the sole of the foot"
+  },
+  {
+   "id": "doorway_stretch",
+   "name": "Doorway chest stretch",
+   "works": "the chest and front of the shoulder"
+  },
+  {
+   "id": "cross_body",
+   "name": "Arm across the chest",
+   "works": "the back of the shoulder"
+  },
+  {
+   "id": "stick_turnout",
+   "name": "Stick turn-out",
+   "works": "turning the shoulder outward"
+  },
+  {
+   "id": "neck_tilt",
+   "name": "Ear to shoulder",
+   "works": "the side of the neck"
+  },
+  {
+   "id": "hamstring_stretch",
+   "name": "Lying hamstring stretch",
+   "works": "the back of the thigh"
+  },
+  {
+   "id": "quad_stretch",
+   "name": "Standing thigh stretch",
+   "works": "the front of the thigh"
+  },
+  {
+   "id": "knee_hug",
+   "name": "Knee to chest",
+   "works": "the low back and the back of the hip"
+  },
+  {
+   "id": "band_turnout",
+   "name": "Band turn-out",
+   "works": "the rotator cuff at the back of the shoulder"
+  },
+  {
+   "id": "overhead_press",
+   "name": "Light overhead press",
+   "works": "the shoulder, all the way overhead"
+  }
+ ],
+ "tests": [
+  {
+   "id": "arm_raise",
+   "name": "Arm raise",
+   "how": [
+    "Stand tall, thumbs pointing up.",
+    "Raise both arms out to the sides and overhead, slowly.",
+    "Notice any sore part on the way, and whether one arm stops short."
+   ],
+   "pick": [
+    [
+     "same",
+     "Both the same, no pain"
+    ],
+    [
+     "hurts",
+     "It hurts part of the way"
+    ],
+    [
+     "less",
+     "One arm stops short"
+    ]
+   ],
+   "means": "Pain part of the way up nudges toward the tendons. It cannot prove it."
+  },
+  {
+   "id": "arm_turnout",
+   "name": "Arm turn-out",
+   "how": [
+    "Stand with both elbows bent and tucked at your sides.",
+    "Turn both forearms outward, like opening two doors.",
+    "Compare how far each one goes."
+   ],
+   "pick": [
+    [
+     "same",
+     "Both turn out the same"
+    ],
+    [
+     "less",
+     "The sore one stops well short"
+    ]
+   ],
+   "means": "A sore side that turns out much less points toward a stiffening joint. Someone needs to check it in person."
+  },
+  {
+   "id": "neck_turn",
+   "name": "Neck turn",
+   "how": [
+    "Sit tall.",
+    "Turn your head slowly to the left, then the right.",
+    "Compare how far you get. Stop if you feel dizzy or it travels down your arm."
+   ],
+   "pick": [
+    [
+     "same",
+     "Both sides the same"
+    ],
+    [
+     "less",
+     "One side is less"
+    ],
+    [
+     "arm",
+     "It sends pain down my arm"
+    ]
+   ],
+   "means": "A side that turns less shows stiffness or guarding, not which one."
+  },
+  {
+   "id": "one_leg",
+   "name": "One-leg stand",
+   "how": [
+    "Stand near a wall or counter.",
+    "Stand on the sore leg for up to 30 seconds.",
+    "Notice whether it hurts at the side of the hip."
+   ],
+   "pick": [
+    [
+     "ok",
+     "No pain"
+    ],
+    [
+     "hurts",
+     "It hurts at the side of the hip"
+    ],
+    [
+     "wob",
+     "Too wobbly to tell"
+    ]
+   ],
+   "means": "Pain at the side of the hip here is one of the stronger home clues."
+  },
+  {
+   "id": "chair_stand",
+   "name": "Chair stand, 30 seconds",
+   "how": [
+    "Use a firm chair against a wall. Cross your arms.",
+    "Stand up fully and sit down, as many times as you can in 30 seconds.",
+    "Stop if pain goes past 5 out of 10."
+   ],
+   "means": "This tracks leg strength over time. It does not name a cause."
+  },
+  {
+   "id": "heel_raise",
+   "name": "One-leg heel raises",
+   "how": [
+    "Stand on one leg, fingertips on a wall.",
+    "Rise as high as you can, then lower slowly.",
+    "Count good ones. Do the better side first. Stop past 5 out of 10."
+   ],
+   "means": "This tracks calf strength. Many healthy adults manage about 20."
+  },
+  {
+   "id": "balance",
+   "name": "One-leg balance",
+   "how": [
+    "Stand near a counter, shoes off.",
+    "Lift one foot, hands on hips, eyes open.",
+    "Time it, up to 45 seconds. Then the other side."
+   ],
+   "means": "This tracks balance and ankle control."
+  },
+  {
+   "id": "knee_to_wall",
+   "name": "Knee to wall",
+   "how": [
+    "Face a wall, toes pointing at it.",
+    "Slide your foot back until your knee can only just touch the wall with your heel down.",
+    "Measure big toe to wall. Then the other side."
+   ],
+   "means": "This measures ankle bend well. Changes under 2 cm are just noise."
+  }
+ ],
+ "questions": [
+  {
+   "k": "which",
+   "q": "That spot sits between the neck and the shoulder. What sets it off more?"
+  },
+  {
+   "k": "onset",
+   "q": "How did it start?"
+  },
+  {
+   "k": "since",
+   "q": "How long has it been there?"
+  },
+  {
+   "k": "worse",
+   "q": "What brings it on? Pick all that fit."
+  },
+  {
+   "k": "where",
+   "q": "Where do you feel it? Pick all that fit."
+  },
+  {
+   "k": "settle",
+   "q": "Once it flares up, how long until it settles?"
+  },
+  {
+   "k": "onbone",
+   "q": "Press the sore spot with one finger. What is under it?"
+  },
+  {
+   "k": "step",
+   "q": "When you walk or run, do you feel it deep in the groin?"
+  },
+  {
+   "k": "rest",
+   "q": "Does it bother you at rest or at night?"
+  },
+  {
+   "k": "morning",
+   "q": "How is it first thing in the morning?"
+  },
+  {
+   "k": "age",
+   "q": "How old are you? I only ask once."
+  },
+  {
+   "k": "helped",
+   "q": "Try this now: lift the sore arm, then let your good hand lift it further. What happens?"
+  },
+  {
+   "k": "short",
+   "q": "Reach both arms straight up along a wall. Does the sore side stop sooner?"
+  },
+  {
+   "k": "pressed",
+   "q": "Press the sore spot with your thumb for 30 seconds, then move it again. What changed?"
+  },
+  {
+   "k": "eased",
+   "q": "What eases it?"
+  },
+  {
+   "k": "puffy",
+   "q": "Has the knee been puffy, or has it caught or locked?"
+  },
+  {
+   "k": "limit",
+   "q": "What is the main thing it gets in the way of?"
+  },
+  {
+   "k": "tried",
+   "q": "What have you already tried for it?"
+  }
+ ]
+}

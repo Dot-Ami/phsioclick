@@ -1,0 +1,3 @@
+Thanks for the correction. I have changed that entry to your left knee. So far I can't tell what is behind it, and I need a few more answers before I can point to a direction. This is general information, not a diagnosis.
+@@@
+{"update": {"id": "p1", "side": "left", "title": "Left knee, aches"}, "quick": ["Yes, the left knee", "Sorry, I mixed up the sides"]}

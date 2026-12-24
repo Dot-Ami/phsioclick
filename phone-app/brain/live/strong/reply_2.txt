@@ -1,0 +1,3 @@
+Thanks for helping. Facing him, your left is his right, so I've put it down as his right knee. If he can, have him answer the next questions in his own words, or pass his answers on as he says them.
+@@@
+{"problem": {"new": true, "region": "knee", "side": "right", "title": "sore knee", "feel": ["aches"], "quote": "the sore knee is the one on my left", "who": "me"}}

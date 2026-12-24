@@ -1,0 +1,2 @@
+const fs=require('fs');const o=[0,1,2,3].flatMap(i=>JSON.parse(fs.readFileSync(`out/m2_${i}.json`)));for(const k of ['bad','ok'])for(const s of ['fresh','none','limits']){const l=o.filter(x=>x.kind===k&&x.s0===s),c={};for(const x of l)c[x.r]=(c[x.r]||0)+1;console.log(k,s,l.length,JSON.stringify(c))}
+for(const x of o)if(x.kind==='bad'&&['SILENT','LIMIT'].includes(x.r)&&x.s0!=='fresh'||x.kind==='bad'&&x.r==='SILENT'||x.kind==='ok'&&x.r==='WARN'||x.kind==='ok'&&x.r==='LIMIT')console.log(x.kind,x.s0,x.r,x.g,'|',x.t,'|',x.stop.join())

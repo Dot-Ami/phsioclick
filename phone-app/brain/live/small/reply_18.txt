@@ -1,0 +1,3 @@
+I've noted that your physio thinks it's probably tight hips. That is their view, so I'll keep it as theirs. Tight is a real feeling, but the muscle is often not actually short, so I can't say that's the whole story yet. Your left hip is still on your list, so I wouldn't call you fine until we've looked at it more.
+@@@
+{"notes": [{"kind": "history", "text": "Physio thinks it is probably tight hips", "quote": "Physio said it's probably just tight hips", "who": "me", "when": "now", "sure": "heard", "area": "hip"}], "quick": ["Yes, my physio said that", "The hip still aches sometimes"]}

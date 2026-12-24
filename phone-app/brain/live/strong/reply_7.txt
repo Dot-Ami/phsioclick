@@ -1,0 +1,3 @@
+That sounds like the opposite of wonders, sorry. I've noted the stretches seem to have left you worse, with shoes now a struggle. Don't push on with them for now. I can't tell the cause yet. Did this get worse soon after stretching, or has it been creeping up anyway?
+@@@
+{"update": {"id": "p1", "limit": "can barely tie shoes"}, "answers": {"worse": ["bend"]}, "tried": [{"id": "t1", "way": "stretch", "problem": "p1", "what": "back stretches", "result": "worse"}], "quick": ["Right after stretching", "Creeping up anyway", "Not sure"]}

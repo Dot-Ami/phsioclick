@@ -1,0 +1,3 @@
+That's a good drop, from 8 last week to 3 today, and I've noted the 3. So far the rulebook's best fit is overworked shoulder tendons. That is a possible fit, not a certain one. In that pattern the small shoulder muscles get sore and lose strength when asked for more than they are ready for, and it usually builds up over time rather than from one event. Only a hands-on check can confirm it.
+@@@
+{"update": {"id": "p1", "pain": 3}, "quick": ["Tell me more about the shoulder", "What does that pattern usually take to settle?"]}

@@ -1,0 +1,3 @@
+Good, I've noted that you did 3 sets of 8 with 20 kg yesterday and it felt fine. The rulebook's best guess so far for your shoulder is overworked tendons, which is possible, not certain. One good session does not settle it, so let's see how it feels over the next few days.
+@@@
+{"notes": [{"kind": "training", "text": "did 3 sets of 8 with 20 kg", "quote": "Did 3 sets of 8 with 20 kg yesterday", "who": "me", "when": "past", "sure": "said"}], "quick": ["Yes, it was shoulder work", "No, other training"]}

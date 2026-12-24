@@ -1,0 +1,5 @@
+tests/logs/
+tests/out/
+tests/look/
+*.png
+brain/live/*/played.json

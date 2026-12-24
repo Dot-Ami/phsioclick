@@ -1,0 +1,3 @@
+Thanks, I've noted a sore spot under your right shoulder blade. Pressing a tender spot can make you jump without meaning anything serious, and I can't tell yet what it is. The next questions will show whether it hurts on its own, when it bothers you, and how bad it is.
+@@@
+{"problem": {"new": true, "region": "upback", "side": "right", "title": "sore spot under right shoulder blade", "feel": ["sore spot or knot"], "quote": "She pressed just under my right shoulder blade and I jumped.", "who": "me"}, "quick": ["It hurts when I move", "It only hurts when pressed", "No real pain, just tender"]}

@@ -1,0 +1,3 @@
+Down, not up. Sorry, I've noted that. As general background, going down makes your thigh work as a brake on a bending knee, which asks a lot of the kneecap joint. So a sore kneecap from load is still a possible fit.
+@@@
+{"notes": [{"kind": "other", "text": "Right knee hurts going down stairs, not up", "quote": "it hurts going DOWN stairs, not up", "who": "me", "when": "now", "sure": "said", "area": "knee", "side": "right"}]}

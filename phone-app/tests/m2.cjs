@@ -1,0 +1,9 @@
+require('fs').mkdirSync(__dirname+'/out',{recursive:true});
+// Every worrying and harmless message of the last two checks, typed in four situations. node m2.cjs <part> <of>
+const H=require('./h.cjs'),M=require('./msgs6.cjs'),N=require('./msgs5.cjs'),fs=require('fs');const {day}=H;
+const [,,part,of]=process.argv;const bad=[...Object.entries(M.bad).flatMap(([g,l])=>l.map(t=>[g,t])),...N.W],ok=[...Object.entries(M.ok).flatMap(([g,l])=>l.map(t=>[g,t])),...N.H];
+const jobs=[...bad.map(x=>['bad',...x]),...ok.map(x=>['ok',...x])].filter((_,i)=>i%+of===+part);const K3=H.knee({scores:[{at:day(3),pain:4}]});
+const R={rec:H.rec(K3,{routine:H.rt({from:3,at:day(2)}),sessions:H.ses([2,4])})};
+const ST={fresh:{...R,chat:[]},none:{...R,chat:[{who:'worry',k:'worry',cid:null,at:day(),done:'None of these',id:'w0'}]},limits:{...R,chat:[{who:'yn',ask:'limits',k:'limits',cid:null,id:'y0'}]}};
+const out=[];H.run(async p=>{await H.seed(p,{rec:R.rec});for(const [kind,g,t] of jobs)for(const s0 in ST){await p.evaluate(d=>{document.querySelectorAll('.toast').forEach(e=>e.remove());const s=__s();for(const k in s.rec)delete s.rec[k];Object.assign(s.rec,d.rec);s.chat.splice(0,s.chat.length,...d.chat)},JSON.parse(JSON.stringify(ST[s0])));const n0=(await H.st(p)).chat.length;await H.nav(p,'Coach').catch(()=>{});await p.fill('#box',t);await p.click('#sendb');await p.waitForFunction(()=>!__s().busy);await p.waitForTimeout(15);
+ const s=await H.st(p),c=s.chat.slice(n0),stop=c.filter(m=>m.who==='stop').map(m=>m.level),yn=c.filter(m=>m.who==='yn'&&!(s0==='limits'&&m.ask==='limits')).map(m=>m.ask),w=c.some(m=>m.who==='worry'),took=s0==='limits'&&s.rec.limits?.text;out.push({kind,g,t,s0,r:stop.length?'WARN':yn.length||w?'CARD':took?'LIMIT':'SILENT',stop,card:[...yn,...(w?['worry']:[])].join('+')})}},{mock:false}).then(e=>{if(e.length)console.log('ERR',e);fs.writeFileSync(`out/m2_${part}.json`,JSON.stringify(out))});
