@@ -115,7 +115,7 @@
    "t": "Jia, shoulder shrug sign, 2008",
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2565053/"
   },
-  "not_if": "Skip if you just hurt the shoulder, or if lifting the arm at all gives sharp pain.",
+  "not_if": "Skip if you just hurt the shoulder, or if lifting the arm at all gives sharp pain. Leave it out in the first 3 months after an operation there.",
   "stop": "Stop if pain goes past 5 out of 10.",
   "red": null,
   "group": "shoulder_stiffness"
@@ -376,7 +376,7 @@
    "t": "Gumina, Arm Squeeze Test, 2013",
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3698345/"
   },
-  "not_if": "Skip if the arm is bruised, freshly hurt, hot, swollen or sore from a shot, if it has ever had a blood clot, or if you take blood thinners.",
+  "not_if": "Skip if the arm is bruised, freshly hurt, hot, swollen or sore from a shot, if it has ever had a blood clot, or if you take blood thinners. Leave it out with weak bones or in the first 3 months after an operation there.",
   "stop": "Stop if the squeeze gives sharp pain, or the hand tingles or goes numb.",
   "red": null,
   "group": "shoulder_press",
@@ -504,7 +504,7 @@
    "t": "Uysal, shoulder tender points, 2022",
    "url": "https://pubmed.ncbi.nlm.nih.gov/33431256/"
   },
-  "not_if": "Skip over a fresh injury, a bruise, or a hot or swollen joint.",
+  "not_if": "Skip over a fresh injury, a bruise, or a hot or swollen joint. Leave it out if you take blood thinners, with weak bones or in the first 3 months after an operation there.",
   "stop": "Stop if the pain is sharp or stays after you let go.",
   "red": null,
   "group": "shoulder_press"
@@ -632,7 +632,7 @@
    "t": "Thoomes, neck nerve tests review, 2026",
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13088722/"
   },
-  "not_if": "Skip if you cannot lift the arm that high, if the shoulder has ever popped out, or after a fresh shoulder injury.",
+  "not_if": "Skip if you cannot lift the arm that high, if the shoulder has ever popped out, or after a fresh shoulder injury. Leave it out in the first 3 months after an operation there.",
   "stop": "Stop if the arm goes numb or the pain climbs.",
   "red": null
  },
@@ -698,7 +698,7 @@
    "t": "Thoomes, neck nerve tests review, 2026",
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13088722/"
   },
-  "not_if": "Skip if the arm pain is severe today or the shoulder has ever popped out. If the arm is getting weaker, skip it and be seen today.",
+  "not_if": "Skip if the arm pain is severe today or the shoulder has ever popped out. If the arm is getting weaker, skip it and be seen today. Leave it out in the first 3 months after an operation there.",
   "stop": "Stop if tingling or pain lasts more than a few seconds after you come out of it.",
   "red": null
  },
@@ -818,7 +818,7 @@
    "t": "Rathbone, pressing for sore spots, 2017",
    "url": "https://pubmed.ncbi.nlm.nih.gov/28098584/"
   },
-  "not_if": "Skip after a recent fall or crash, or with a fever and a stiff neck. That pair needs emergency care.",
+  "not_if": "Skip after a recent fall or crash, or with a fever and a stiff neck. That pair needs emergency care. Leave it out if you take blood thinners, with weak bones or in the first 3 months after an operation there.",
   "stop": "Stop if you feel dizzy or faint, or the pain is sharp.",
   "red": null
  },
@@ -880,7 +880,7 @@
    "t": "Beynon, upper back pressing, 2018",
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6278006/"
   },
-  "not_if": "Skip after a fall or knock to the back, with known weak bones, or with a fever or cancer history. Ask a clinician first.",
+  "not_if": "Skip after a fall or knock to the back, with known weak bones, or with a fever or cancer history. Ask a clinician first. Leave it out if you take blood thinners or in the first 3 months after an operation there.",
   "stop": "Stop if the pain is sharp, or if it takes their breath away.",
   "red": null
  },
@@ -942,7 +942,7 @@
    "t": "Johnson, upper back turning, 2012",
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3418115/"
   },
-  "not_if": "Skip after a fresh fall or knock, or after spine surgery, unless your surgeon said twisting is allowed.",
+  "not_if": "Skip after a fresh fall or knock, or after spine surgery, unless your surgeon said twisting is allowed. Leave it out with weak bones.",
   "stop": "Stop at sharp pain, or pain that wraps round the chest.",
   "red": null
  },
@@ -1004,7 +1004,7 @@
    "t": "Van Dillen, shoulder blades held up, 2007",
    "url": "https://pubmed.ncbi.nlm.nih.gov/17885341/"
   },
-  "not_if": "Skip after a recent fall or crash, or if a shoulder is too sore to be lifted.",
+  "not_if": "Skip after a recent fall or crash, or if a shoulder is too sore to be lifted. Leave it out with weak bones or in the first 3 months after an operation there.",
   "stop": "Stop if they feel dizzy or faint.",
   "red": null
  },
@@ -1063,7 +1063,7 @@
    "t": "Langdon, signs of spine fracture, 2010",
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3025244/"
   },
-  "not_if": "Skip if you just fell or were hit, and get seen. Skip if lying flat makes you breathless, and tell a doctor today.",
+  "not_if": "Skip if you just fell or were hit, and get seen. Skip if lying flat makes you breathless, and tell a doctor today. Leave it out with weak bones or in the first 3 months after an operation there.",
   "stop": "Stop and roll to your side if the pain is strong.",
   "red": {
    "v": "cannot",
@@ -1128,7 +1128,7 @@
    "t": "Di Filippo and others, how elbow pain is checked, 2022",
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9222841/"
   },
-  "not_if": "Skip if you just fell on or knocked the elbow, or if it is hot or swollen.",
+  "not_if": "Skip if you just fell on or knocked the elbow, or if it is hot or swollen. Leave it out if you take blood thinners, with weak bones or in the first 3 months after an operation there.",
   "stop": "Stop if pressing sends tingling into the hand.",
   "red": null
  },
@@ -1189,7 +1189,7 @@
    "t": "Dorf, grip and elbow position, 2007",
    "url": "https://pubmed.ncbi.nlm.nih.gov/17606071/"
   },
-  "not_if": "Skip after a fresh injury, or if the hand or elbow is hot or swollen.",
+  "not_if": "Skip after a fresh injury, or if the hand or elbow is hot or swollen. Leave it out in the first 3 months after an operation there.",
   "stop": "Stop at the first real pain. Do not squeeze through it.",
   "red": null,
   "group": "elbow_load"
@@ -1253,7 +1253,7 @@
    "t": "Karanasios, elbow test review, 2022",
    "url": "https://pubmed.ncbi.nlm.nih.gov/33814224/"
   },
-  "not_if": "Skip after a fresh injury, or if the wrist or elbow is hot or swollen.",
+  "not_if": "Skip after a fresh injury, or if the wrist or elbow is hot or swollen. Leave it out in the first 3 months after an operation there.",
   "stop": "Stop at sharp pain, or pain past 5 out of 10.",
   "red": {
    "v": "weak",
@@ -1384,7 +1384,7 @@
    "t": "D'Arcy, carpal tunnel exam review, 2000",
    "url": "https://pubmed.ncbi.nlm.nih.gov/10865306/"
   },
-  "not_if": "Skip after a fresh hand injury, or if the thumb joint is hot or swollen.",
+  "not_if": "Skip after a fresh hand injury, or if the thumb joint is hot or swollen. Leave it out in the first 3 months after an operation there.",
   "stop": "Stop if it hurts.",
   "red": null
  },
@@ -1443,7 +1443,7 @@
    "t": "Yousif, neck nerve exam review, 2025",
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11971784/"
   },
-  "not_if": "Skip if you recently felt a pop or tear in the arm, and get that seen. Skip a hot or swollen elbow.",
+  "not_if": "Skip if you recently felt a pop or tear in the arm, and get that seen. Skip a hot or swollen elbow. Leave it out in the first 3 months after an operation there.",
   "stop": "Stop at sharp pain.",
   "red": {
    "v": "weak",
@@ -1602,7 +1602,7 @@
    "t": "Bruyninckx, chest pain signs review, 2008",
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2233977/"
   },
-  "not_if": "Skip if the pain is new and strong, comes with effort, or spreads to the arm, jaw or back. Call emergency services.",
+  "not_if": "Skip if the pain is new and strong, comes with effort, or spreads to the arm, jaw or back. Call emergency services. Leave it out if you take blood thinners, with weak bones or in the first 3 months after an operation there.",
   "stop": "Stop and call for help if you feel tight, breathless, sweaty, sick or faint.",
   "red": {
    "v": "no",
@@ -1664,7 +1664,7 @@
    "t": "Petilon and others, chest muscle tears, 2005",
    "url": "https://pubmed.ncbi.nlm.nih.gov/15712983/"
   },
-  "not_if": "Skip with new or unexplained chest pain. Skip if you felt a pop, or see a new dent or bruise near the armpit, and get that seen today.",
+  "not_if": "Skip with new or unexplained chest pain. Skip if you felt a pop, or see a new dent or bruise near the armpit, and get that seen today. Leave it out in the first 3 months after an operation there.",
   "stop": "Stop at sharp pain, or if you feel tight, breathless or faint.",
   "red": null
  }

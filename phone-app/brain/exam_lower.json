@@ -54,7 +54,7 @@
    "t": "Grimaldi and others, side of hip tests, 2017",
    "url": "https://pubmed.ncbi.nlm.nih.gov/27633027/"
   },
-  "not_if": "Skip it after a fall onto that hip, or if the skin there is bruised, hot or swollen.",
+  "not_if": "Skip it after a fall onto that hip, or if the skin there is bruised, hot or swollen. Leave it out if you take blood thinners, with weak bones or in the first 3 months after an operation there.",
   "stop": "Stop if the pain climbs past 5 out of 10.",
   "red": null
  },
@@ -244,7 +244,7 @@
    "t": "Metcalfe and others, review of hip wear signs, 2019",
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7583647/"
   },
-  "not_if": "Skip it if you cannot stand evenly on both legs, or after a recent fall.",
+  "not_if": "Skip it if you cannot stand evenly on both legs, or after a recent fall. Leave it out in the first 3 months after an operation there.",
   "stop": "Stop if the pain climbs past 5 out of 10 or the leg feels like it may give way.",
   "red": null
  },
@@ -302,7 +302,7 @@
    "t": "Badhe and others, review of groin tests, 2026",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43158025/"
   },
-  "not_if": "Skip it in the first few days after a sudden groin pull, or if there is a bruise or a new lump in the groin.",
+  "not_if": "Skip it in the first few days after a sudden groin pull, or if there is a bruise or a new lump in the groin. Leave it out in the first 3 months after an operation there.",
   "stop": "Stop as soon as it turns sharp. You do not need full force.",
   "red": null,
   "group": "groin_load"
@@ -424,7 +424,7 @@
    "t": "Maksoud and others, hidden hip breaks, 2026",
    "url": "https://pubmed.ncbi.nlm.nih.gov/42715915/"
   },
-  "not_if": "Skip it after a fall if you cannot stand on the leg. Get emergency help instead.",
+  "not_if": "Skip it after a fall if you cannot stand on the leg. Get emergency help instead. Leave it out in the first 3 months after an operation there.",
   "stop": "Stop at once if it is sharp.",
   "red": {
    "v": "cant",
@@ -494,7 +494,7 @@
    "t": "Sherry, hamstring examination guide, 2012",
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3435908/"
   },
-  "not_if": "Skip it after a sudden pop or a big bruise. Have that seen instead.",
+  "not_if": "Skip it after a sudden pop or a big bruise. Have that seen instead. Leave it out if you take blood thinners, with weak bones or in the first 3 months after an operation there.",
   "stop": "Stop if pressing sends tingling down the leg.",
   "red": null,
   "group": "back_thigh_spot"
@@ -624,7 +624,7 @@
    "t": "Zeren and Oztekin, shoe test, 2006",
    "url": "https://pubmed.ncbi.nlm.nih.gov/16603888/"
   },
-  "not_if": "Skip it if your pain is at the front of the thigh, if the pull was in the last few days, or if there was a pop or a big bruise.",
+  "not_if": "Skip it if your pain is at the front of the thigh, if the pull was in the last few days, or if there was a pop or a big bruise. Leave it out in the first 3 months after an operation there.",
   "stop": "Stop at the first sharp pain. Do not force the shoe.",
   "red": null,
   "group": "back_thigh_spot"
@@ -949,7 +949,7 @@
    "t": "Crossley and others, kneecap pain statement, 2016",
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4975817/"
   },
-  "not_if": "Skip it if the knee is hot, very swollen, locked, or gives way.",
+  "not_if": "Skip it if the knee is hot, very swollen, locked, or gives way. Leave it out in the first 3 months after an operation there.",
   "stop": "Stop if the pain climbs past 5 out of 10.",
   "red": null,
   "group": "knee_bend_load"
@@ -1009,7 +1009,7 @@
    "t": "Cook and others, pressing the knee tendon, 2001",
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1724272/"
   },
-  "not_if": "Skip it after a fall onto the kneecap, or with a hot, red or open patch of skin there.",
+  "not_if": "Skip it after a fall onto the kneecap, or with a hot, red or open patch of skin there. Leave it out if you take blood thinners, with weak bones or in the first 3 months after an operation there.",
   "stop": "Stop if the pain climbs past 5 out of 10.",
   "red": null
  },
@@ -1069,7 +1069,7 @@
    "t": "Noble, outer knee pain in runners, 1979",
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1859686/"
   },
-  "not_if": "Skip it after a twist or a knock to the side of the knee, or if the knee is swollen.",
+  "not_if": "Skip it after a twist or a knock to the side of the knee, or if the knee is swollen. Leave it out if you take blood thinners, with weak bones or in the first 3 months after an operation there.",
   "stop": "Stop if the pain climbs past 5 out of 10.",
   "red": null
  },
@@ -1257,7 +1257,7 @@
    "t": "Ressman and others, watching one-leg squats, 2019",
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6579566/"
   },
-  "not_if": "Skip it if they feel unsteady, if the knee gives way, or if it is hot or swollen.",
+  "not_if": "Skip it if they feel unsteady, if the knee gives way, or if it is hot or swollen. Leave it out in the first 3 months after an operation there.",
   "stop": "Stop if the pain climbs past 5 out of 10 or they lose balance.",
   "red": null,
   "group": "knee_bend_load"
@@ -1321,7 +1321,7 @@
    "t": "Hutchison and others, Achilles tests, 2013",
    "url": "https://pubmed.ncbi.nlm.nih.gov/23548453/"
   },
-  "not_if": "Skip it if you felt a sudden snap or a kick at the back of the leg and now cannot push off. Be seen today instead.",
+  "not_if": "Skip it if you felt a sudden snap or a kick at the back of the leg and now cannot push off. Be seen today instead. Leave it out if you take blood thinners, with weak bones or in the first 3 months after an operation there.",
   "stop": "Stop if the pain climbs past 5 out of 10.",
   "red": null
  },
@@ -1383,7 +1383,7 @@
    "t": "Winters and others, shin pain by hand, 2018",
    "url": "https://pubmed.ncbi.nlm.nih.gov/28179260/"
   },
-  "not_if": "Skip it after a kick or fall onto the shin. If the leg is hot, red, tight or swollen, skip it and be seen today.",
+  "not_if": "Skip it after a kick or fall onto the shin. If the leg is hot, red, tight or swollen, skip it and be seen today. Leave it out if you take blood thinners, with weak bones or in the first 3 months after an operation there.",
   "stop": "Stop if one spot makes you pull away. That is your answer.",
   "red": {
    "v": "spot",
@@ -1448,7 +1448,7 @@
    "t": "Nweke, heel pain review, 2025",
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12294660/"
   },
-  "not_if": "Skip it after a jump or fall onto the heel. Have that seen today instead.",
+  "not_if": "Skip it after a jump or fall onto the heel. Have that seen today instead. Leave it out if you take blood thinners, with weak bones or in the first 3 months after an operation there.",
   "stop": "Stop if the pain climbs past 5 out of 10.",
   "red": {
    "v": "squeeze",
@@ -1631,7 +1631,7 @@
    "t": "Hertel and others, reach test for ankles, 2006",
    "url": "https://pubmed.ncbi.nlm.nih.gov/16596889/"
   },
-  "not_if": "Skip it within 2 weeks of a sprain, or if you cannot stand on that leg for 10 seconds.",
+  "not_if": "Skip it within 2 weeks of a sprain, or if you cannot stand on that leg for 10 seconds. Leave it out in the first 3 months after an operation there.",
   "stop": "Stop if the ankle gives way or the pain climbs past 5 out of 10.",
   "red": null
  },
@@ -1691,7 +1691,7 @@
    "t": "Khalaj and others, ankle strength review, 2020",
    "url": "https://pubmed.ncbi.nlm.nih.gov/31937576/"
   },
-  "not_if": "Skip it within 2 weeks of a sprain. If you could not take 4 steps after it happened, be seen today.",
+  "not_if": "Skip it within 2 weeks of a sprain. If you could not take 4 steps after it happened, be seen today. Leave it out in the first 3 months after an operation there.",
   "stop": "Stop at any sharp pain.",
   "red": null
  }

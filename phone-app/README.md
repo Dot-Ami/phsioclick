@@ -38,10 +38,12 @@ Measured on invented people, with answers written by someone who had not seen th
 | | Right cause first | Right cause in the top three |
 |---|---|---|
 | From answers alone | 46% | 61% |
-| With home checks, on your own | 46% | 65% |
-| With home checks and a second person | 48% | 66% |
+| With home checks, on your own | 47 to 48% | 66 to 67% |
+| With home checks and a second person | 49 to 50% | 68 to 69% |
 
-- When a card says "Fits best", it was right a bit more than half the time. "Best guess so far": a bit less than half.
+- When a card says "Fits best", it was right a bit more than half the time. "Best guess so far": about half. "Possible fit": about 1 time in 6.
+- With only 50 cases, a difference of a few points means little.
+- "Better" or "worse" over time: on steady pain it says so wrongly in 1% of people when days are independent, and in 12 to 18% when a bad day tends to follow a bad day. A true drop of 3 points is seen in 82 to 100%.
 - Home checks help little with naming a cause. They are worth doing for danger signs, for learning, and for seeing change over time.
 - How well untrained people do each check is itself an estimate, made from studies by someone who had not seen the rules.
 - Nobody real has been tested.
@@ -60,7 +62,7 @@ They need Node and Playwright with Chromium.
 
 ```
 cd tests
-bash all.sh mem sync take v1 r1 r2 q1 q2 q3 s1 s3 s4 s6 u2 u3 u4 u5 u6
+bash all.sh mem sync take v1 fix_ui fix_brain deny risk r1 r2 q1 q2 q3 s1 s3 s4 s6 u2 u3 u4 u5 u6
 HANDS=1 node s2.cjs 11 4000     # invented people, does every plan respect every limit
 ```
 

@@ -1,0 +1,11 @@
+// A sign found by hand must lead to the same plan as the answer it stands for. Every sign, every body part it is offered for, 200 invented people each.
+const w=require('./lib2.cjs')(process.env.SITE),K=w.KNOW,W=w.WHY,M=w.MEM;let seed=5;const rnd=()=>{seed=(seed*1664525+1013904223)%4294967296;return seed/4294967296},pick=l=>l[Math.floor(rnd()*l.length)];
+const cards=w.EXAM,day=M.day();let n=0,bad=0,first={};
+const signs=cards.flatMap(x=>x.answers.map(a=>({x,a,s:K.signIn({ex:x.id,v:a.v})})).filter(z=>z.s));console.log(signs.length+' answers count as a sign');
+for(const {x,a,s} of signs)for(let i=0;i<200;i++){const region=x.region;const an={onset:pick(['load','sudden','unsure']),since:pick(['new','weeks','long']),worse:[pick(['sit','stairs','grip','overhead','run','none','turn','walk','lift'])],where:['area'],settle:pick(['fast','hours','next']),rest:pick(['no','some']),morning:pick(['fine','short']),age:pick(['u45','mid','older']),tried:['none']};
+ const mk=(o,h)=>{const c={id:'c1',title:'x',region,side:'right',zones:[],status:'active',feel:['aches'],a:{...an},scores:[{at:day,pain:3}],judged:day,at:day,...o};return {complaints:[c],tests:[],notes:[],tries:[],hands:h||[],prefs:{},nopress:'no',health:'ok',safety:{},sessions:[],days:{}}};
+ const plan=r=>{const p=W.choose(r.complaints[0],r,{});return p.n+' '+p.picked.map(q=>q.id).join(',')};
+ const said=s==='far'?mk({a:{...an,where:['area','far']}}):mk({feel:['aches','tingling or numb']}),pain=[2,3,5][i%3];said.complaints[0].scores[0].pain=pain;const found=mk({},[{id:'h',cid:'c1',ex:x.id,v:a.v,t:a.t,name:x.name,at:day,who:'self'}]);found.complaints[0].scores[0].pain=pain;
+ n++;const hard=r=>{const p=W.choose(r.complaints[0],r,{});return {n:p.n,ids:p.picked.map(q=>q.id),top:Math.max(0,...p.picked.map(q=>q.hard||1))}},A=hard(said),B=hard(found),open=W.nerveOpen(found.complaints[0],found);
+ if(!open||B.n>A.n||B.top>Math.max(1,A.top)){bad++;first[x.id+'.'+a.v+' '+region]??=`open ${open} | said ${plan(said)} | found ${plan(found)}`}}
+console.log(`${n} people, ${bad} got a harder plan from a sign found by hand than from the same sign said`);for(const [k,v] of Object.entries(first))console.log(' ',k,'|',v);process.exitCode=bad?1:0;

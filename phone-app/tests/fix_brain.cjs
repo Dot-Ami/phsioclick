@@ -1,0 +1,21 @@
+// Regression test for the rules, no browser: signs found by hand, one wording, real change against ordinary ups and downs, links that stop holding, facts about other people.
+const w=require('../brain/lib2.cjs')(process.env.SITE||'../site'),K=w.KNOW,W=w.WHY,T=w.THINK,M=w.MEM,P=w.PAT,H=w.HONEST;let bad=0;const ok=(v,t)=>{console.log((v?'ok  ':'BAD ')+t);if(!v)bad++};
+const day=n=>M.day(new Date(Date.now()-n*864e5)),A={onset:'load',since:'weeks',worse:['none'],where:['area'],settle:'hours',rest:'no',morning:'fine',age:'mid'};
+const R=(region,o={},hands=[])=>{const c={id:'c1',title:'x',region,side:'right',zones:[],status:'active',feel:['aches'],a:{...A,...(o.a||{})},scores:[{at:day(0),pain:3}],judged:day(0),at:day(60),...o};c.a={...A,...(o.a||{})};return {complaints:[c],tests:[],notes:[],tries:[],hands,prefs:{},nopress:'no',health:'ok',safety:{},sessions:[],days:{}}};
+const hand=(ex,v)=>({id:'h',cid:'c1',ex,v,t:'t',name:'n',at:day(0),who:'self'});
+// 1. a sign found by hand opens the same guard as the answer it stands for
+for(const x of w.EXAM)for(const a of x.answers){if(!K.signIn({ex:x.id,v:a.v}))continue;const r=R(x.region,{},[hand(x.id,a.v)]),c=r.complaints[0],p=W.choose(c,r,{});if(!W.nerveOpen(c,r)||p.n>1||p.picked.some(q=>(q.hard||1)>1))ok(false,`${x.id}.${a.v}: guard ${W.nerveOpen(c,r)}, plan level ${p.n}`)}
+ok(true,'every sign found by hand was tried');const r0=R('arm',{},[hand('touch_arm_compare','same')]);ok(!W.nerveOpen(r0.complaints[0],r0),'and a clean check opens nothing');
+// 2. the card and the record use one wording
+let n=0,off=0,none=0;const said=new Set(),SAME={'fits best':'Fits best','best guess so far':'Best guess so far',possible:'Possible fit','less likely':'Less likely',unlikely:'Unlikely'};let seed=3;const rnd=()=>{seed=(seed*1664525+1013904223)%4294967296;return seed/4294967296},pick=l=>l[Math.floor(rnd()*l.length)];
+for(let i=0;i<1500;i++){const g=pick(['shoulder','neck','upback','back','hip','thigh','knee','shin','arm']),xs=w.EXAM.filter(x=>x.region===g),hs=Array.from({length:Math.floor(rnd()*4)},()=>{const x=pick(xs);return hand(x.id,pick(x.answers).v)}),r=R(g,{a:{onset:pick(['load','sudden','unsure']),since:pick(['new','weeks','long']),age:pick(['u45','mid','older']),worse:[pick(['sit','stairs','grip','overhead','run','none','turn','walk','lift'])]}},hs),c=r.complaints[0],card=K.judge(c,r)[0],b=T.board(c,r);if(!card){if(!b.lost)off++;none++;continue}if(b.lost){off++;continue}n++;said.add(card.how);const top=b.list[0];if(top.p.id!==card.p.id||SAME[top.how]!==card.how)off++}
+ok(off===0&&n>800&&said.size>=3,`card and record agree on cause and wording: ${n} with a cause (${[...said].join(', ')}), ${none} with none, ${off} differ`);
+// 3. steady pain is not a change, a real drop is
+const days=f=>Object.fromEntries(Array.from({length:60},(_,i)=>[day(59-i),{p:{c1:f(i)},t:Date.now()-(59-i)*864e5}])),tr=f=>{const r=R('knee');r.days=days(f);return P.trend(r,r.complaints[0])};
+let fa=0;for(let k=0;k<200;k++)if(['up','down'].includes(tr(()=>Math.max(0,Math.min(10,Math.round(4+(rnd()+rnd()+rnd()-1.5)*2)))).k||''))fa++;ok(fa<=6,`steady pain called a change in ${fa} of 200`);
+let seen=0;for(let k=0;k<100;k++)if((tr(i=>Math.max(0,Math.round((i<30?6:3)+(rnd()+rnd()+rnd()-1.5)*2))).k||'')==='down')seen++;ok(seen>=80,`a drop of 3 points seen in ${seen} of 100`);
+// 4. other people's facts are not theirs
+const F=(t,q)=>H.fact({kind:'condition',text:cap(q.replace(/^\S+ (a |his |her |their )?/,'')),quote:q,who:'me'},[t]).do,cap=x=>x[0].toUpperCase()+x.slice(1);
+for(const [t,q] of [['my flatmate has a slipped disc and swears by planks','has a slipped disc'],['the guy at my gym has a slipped disc','has a slipped disc'],['my yoga teacher has osteoporosis','has osteoporosis'],['my brother in law has gout and says cherries help','has gout'],['my boss has sciatica, sounds awful','has sciatica']])ok(F(t,q)!=='save','held back, about someone else: '+t+' ('+F(t,q)+')');
+for(const [t,q] of [['I have a slipped disc','have a slipped disc'],['my doctor says I have osteoporosis','have osteoporosis'],['like my dad I have gout','have gout']])ok(F(t,q)==='save','kept, about them: '+t+' ('+F(t,q)+')');
+console.log(bad?bad+' BAD':'ALL FINE');process.exitCode=bad?1:0;

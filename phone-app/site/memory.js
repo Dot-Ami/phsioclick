@@ -12,7 +12,7 @@ const ago = iso => Math.round((date(day()) - date(iso)) / MS);
 const plus = (iso, n) => { const d = date(iso); d.setDate(d.getDate() + n); return day(d); };
 const copy = v => JSON.parse(JSON.stringify(v ?? null)), same = (a, b) => JSON.stringify(a ?? null) === JSON.stringify(b ?? null);
 const cap = s => s ? s[0].toUpperCase() + s.slice(1) : s;
-const norm = s => String(s || '').toLowerCase().replace(/[‘’`´]/g, "'").replace(/[^a-z0-9']+/g, ' ').trim();
+const norm = s => String(s || '').toLowerCase().replace(/[‘’`´]/g, "'").replace(/[^\p{L}\p{M}\p{N}']+/gu, ' ').trim();
 
 // ---------- the drawers of the cabinet ----------
 // fresh: after this many days a line may be out of date, so the app asks. 0 means it never goes stale.
@@ -40,6 +40,30 @@ const GROUPS = { health: 'Health and history', life: 'Work, sleep and life', mov
 const TOPICS = { said: 'Your words', pain: 'Pain', body: 'Problems', hands: 'Tests and checks', plan: 'Routine and what you tried', life: 'Life and health', coach: 'What I concluded', safety: 'Safety' };
 const BY = { said: 'you said', tapped: 'you tapped', test: 'measured', self: 'you felt', partner: 'your partner felt', seen: 'a professional told you', app: 'the app worked it out' };
 
+// ---------- what was deleted ----------
+// Each delete is kept as an id with its time, never with the words. A later "put it back" wins over it, on every device.
+const hash = s => { let a = 5381, b = 52711; for (let i = 0; i < s.length; i++) { const c = s.charCodeAt(i); a = a * 33 ^ c; b = b * 31 ^ c; } return (a >>> 0).toString(36) + (b >>> 0).toString(36); };
+const keyOf = (k, x) => x.id && k !== 'tests' ? x.id : '#' + hash(JSON.stringify(x));
+function cuts(rec) { const m = rec.cuts ||= {}; if (rec.cut) { for (const x of rec.cut) m[x[0] === '{' ? '#' + hash(x) : x] ??= 1; delete rec.cut; } return m; }
+const cut = (rec, key, back) => { const m = cuts(rec), k = Object.keys(m); m[key] = back ? -Date.now() : Date.now(); if (k.length > 500) for (const x of k.sort((a, b) => Math.abs(m[a]) - Math.abs(m[b])).slice(0, k.length - 450)) delete m[x]; };
+const isCut = (rec, key) => cuts(rec)[key] > 0;
+function joinCuts(rec, p) { const m = cuts(rec); for (const [k, t] of Object.entries(cuts(p))) if (!(k in m) || Math.abs(t) > Math.abs(m[k]) || Math.abs(t) === Math.abs(m[k]) && t > 0) m[k] = t; return m; }
+// Takes back one change and nothing else. "prev" and "next" are the thing just before and just after that change, "cur" is the thing now. What changed later stays.
+function unpick(cur, prev, next) {
+  if (same(prev, next)) return cur; if (same(cur, next)) return prev === undefined ? undefined : copy(prev); const list = Array.isArray, obj = v => v && typeof v === 'object' && !list(v);
+  if ((list(prev) || prev == null) && list(next) && list(cur) || list(prev) && list(cur) && next == null) { const P = [...(prev || [])], N = [...(next || [])], out = [...cur], less = (l, x) => { const i = l.findIndex(y => same(x, y)); if (i >= 0) l.splice(i, 1); return i >= 0; }, added = N.filter(x => !less(P, x)), lost = P;
+    for (const x of added) { const i = out.findLastIndex(y => same(x, y)); if (i >= 0) out.splice(i, 1); } for (const x of lost) if (!out.some(y => same(x, y))) out.splice(Math.min(prev.findIndex(y => same(x, y)), out.length), 0, copy(x)); return out; }
+  if ((obj(prev) || prev == null) && obj(next) && obj(cur)) { const out = { ...cur }; for (const k of new Set([...Object.keys(prev || {}), ...Object.keys(next)])) { const v = unpick(cur[k], prev?.[k], next[k]); if (v === undefined) delete out[k]; else out[k] = v; } return out; }
+  return cur;
+}
+
+// A record can come back with a hole in it, from an older version or a save that was cut off. Nothing on screen may fall over because of that.
+function mend(rec) {
+  for (const k of ['complaints', 'notes', 'tests', 'sessions', 'tries', 'hands', 'bets']) if (rec[k] != null || ['complaints', 'notes', 'tests', 'sessions'].includes(k)) rec[k] = (Array.isArray(rec[k]) ? rec[k] : []).filter(x => x && typeof x === 'object');
+  rec.notes = rec.notes.filter(n => typeof n.text === 'string' && n.text); for (const n of rec.notes) { n.at ||= day(); n.kind ||= 'other'; } for (const c of rec.complaints) { c.scores = (Array.isArray(c.scores) ? c.scores : []).filter(s => s && s.pain != null && s.at); c.a ||= {}; c.feel ||= []; c.at ||= day(); c.title ||= 'A sore spot'; c.status ||= 'active'; }
+  if (rec.days) for (const [k, v] of Object.entries(rec.days)) { if (!v || typeof v !== 'object') delete rec.days[k]; else { v.p ||= {}; v.tg ||= []; } } for (const k of ['days', 'links', 'hands', 'bets', 'tries', 'asked', 'saidPast', 'read']) if (rec[k] === null) delete rec[k]; cuts(rec); return rec;
+}
+
 // ---------- facts about the person ----------
 const isNow = n => !n.until && !n.wrong;
 const facts = (rec, all) => (rec.notes || []).filter(n => all || isNow(n));
@@ -50,16 +74,30 @@ const words = s => new Set(norm(s).split(' ').filter(w => w.length > 1 && !STOPW
 const overlap = (a, b) => { const A = words(a), B = words(b); if (!A.size || !B.size) return 0; let n = 0; for (const w of A) if (B.has(w)) n++; return n / (A.size + B.size - n); };
 const flip = s => /\b(no|not|never|without|dont|don't|none|stopped|quit|cant|can't|cannot)\b/.test(norm(s));
 const LR = s => { const t = norm(s); return /\bleft\b/.test(t) ? /\bright\b/.test(t) ? 'both' : 'left' : /\bright\b/.test(t) ? 'right' : ''; };
+// Words that change nothing about what a line says. Any other word that differs makes it another fact: a second medicine, a night shift instead of a day shift.
+const FILL = new Set('take takes taking took use uses using have has had having get gets getting got do does doing daily currently now still also too really quite very bit usually im i\'m i\'ve ive a the of'.split(' ')), stem = w => w.length > 5 ? w.slice(0, 5) : w.replace(/s$/, '');
+const core = s => new Set([...words(s)].filter(w => !FILL.has(w)).map(stem));
+const alike = (a, b) => { const A = core(a), B = core(b); return A.size > 0 && A.size === B.size && [...A].every(w => B.has(w)); };
+// Is the new line about the same thing as the old one? They share a word that carries meaning.
+const about = (a, b) => { const A = core(a), B = core(b); return [...A].some(w => w.length > 2 && !/^(left|right|both|since|years?|month|weeks?|days?|times?|night|morni|eveni|today|last|ago|\d+)$/.test(w) && B.has(w)); };
+const HEALTH = ['condition', 'medicine', 'injury', 'history'], LONG = 4000;
+const fit = (s, n = LONG) => { s = String(s || '').trim(); return s.length > n ? s.slice(0, n).trim() + ' … (the rest did not fit)' : s; };
 // Same thing said twice? Sides, numbers and a "no" have to match, or they are two different facts.
-const twin = (a, b) => a.kind === b.kind && LR(a.text) === LR(b.text) && flip(a.text) === flip(b.text) && String(a.text.match(/\d+([.,]\d+)?/g) || '') === String(b.text.match(/\d+([.,]\d+)?/g) || '') && (norm(a.text) === norm(b.text) || overlap(a.text, b.text) >= .75);
+const twin = (a, b) => a.kind === b.kind && LR(a.text) === LR(b.text) && flip(a.text) === flip(b.text) && String(a.text.match(/\d+([.,]\d+)?/g) || '') === String(b.text.match(/\d+([.,]\d+)?/g) || '') && (norm(a.text) === norm(b.text) || alike(a.text, b.text));
 
 // Adds a fact. Returns { note, was, how } where how is: new, again (already known, date refreshed), or changed (closes an older line).
 function addFact(rec, f) {
-  const n = { id: nid('n'), kind: KINDS[f.kind] ? f.kind : 'other', text: String(f.text || '').trim().slice(0, 280), by: f.by || 'said', at: f.at || day(), ...(f.area ? { area: f.area } : {}), ...(f.side ? { side: f.side } : {}), ...(f.from ? { from: f.from } : {}), ...(f.words ? { words: f.words } : {}), ...(f.mid ? { mid: f.mid } : {}), ...(f.sure ? { sure: f.sure } : {}) };
+  const n = { id: nid('n'), kind: KINDS[f.kind] ? f.kind : 'other', text: fit(f.text), by: f.by || 'said', at: f.at || day(), t: Date.now(), ...(f.area ? { area: f.area } : {}), ...(f.side ? { side: f.side } : {}), ...(f.from ? { from: f.from } : {}), ...(f.words ? { words: f.words } : {}), ...(f.lid ? { lid: f.lid } : {}), ...(f.sure ? { sure: f.sure } : {}) };
   if (!n.text) return null; rec.notes ||= [];
-  const old = facts(rec).find(x => twin(x, n)); if (old) { old.ok = n.at; return { note: old, how: 'again' }; }
-  const was = f.replaces ? facts(rec).find(x => x.id === f.replaces && x.kind === n.kind) : KINDS[n.kind].one ? facts(rec).find(x => x.kind === n.kind) : null;
-  rec.notes.push(n); if (was) { was.until = n.at; was.next = n.id; }
+  const gone = f.replaces ? facts(rec).find(x => x.id === f.replaces) || null : null;
+  // The AI may close a line about health only when the new one is about the same thing. Otherwise the person decides, with a tap. "kept" is that line.
+  const may = gone && (f.by === 'tapped' || about(gone.text, n.text) || gone.kind === n.kind && !HEALTH.includes(gone.kind)), kept = gone && !may ? gone : undefined;
+  const old = facts(rec).find(x => twin(x, n)); if (old && (old !== gone || norm(old.text) === norm(n.text))) {
+    old.ok = n.at; if (old === gone) { if (f.by === 'tapped') old.text = n.text; return { note: old, how: 'again' }; }
+    if (may) { gone.until = n.at; gone.next = old.id; return { note: old, was: gone, how: 'changed' }; } return { note: old, how: 'again', kept }; }
+  const olds = may ? [gone] : KINDS[n.kind].one && !f.past ? facts(rec).filter(x => x.kind === n.kind) : [], was = olds.at(-1) || null;
+  rec.notes.push(n); for (const x of olds) { x.until = n.at; x.next = n.id; }
+  if (kept) return { note: n, was: null, how: 'new', kept };
   return { note: n, was, how: was ? 'changed' : 'new' };
 }
 // The person tapped on a line: still true, changed, never true.
@@ -68,7 +106,7 @@ function factIs(rec, id, v, text) {
   if (v === 'yes') { n.ok = day(); return n; }
   if (v === 'wrong') { n.wrong = 1; n.until = day(); return n; }
   if (v === 'ended') { n.until = day(); return n; }
-  if (v === 'changed') { const r = addFact(rec, { ...n, text, by: 'tapped', at: day(), replaces: n.id, words: undefined, mid: undefined }); return r?.note || null; }
+  if (v === 'changed') { const r = addFact(rec, { ...n, text, by: 'tapped', at: day(), replaces: n.id, words: undefined, lid: undefined }); return r?.note || null; }
   return null;
 }
 
@@ -77,8 +115,8 @@ const HEAD = { onset: 'How it started', since: 'How long', worse: 'What sets it 
 const SIDEY = c => c.title;
 const sayClue = (c, k, v) => { try { return [].concat(v).filter(x => typeof x === 'string').map(x => x === 'skip' ? 'not sure' : k === 'limit' ? x : K().SAY(c)(`${k}.${x}`)).join(', '); } catch { return String(v); } };
 const PAINW = n => `${n} out of 10`;
-const LEVEL3 = { sl: ['', 'slept badly', 'slept okay', 'slept well'], st: ['', 'calm', 'some stress', 'very stressed'], ld: ['a rest day', 'an easy day', 'a normal day', 'a hard day'] };
-const dayLine = (rec, k, d) => { const ps = Object.entries(d.p || {}).map(([id, n]) => { const c = rec.complaints.find(c => c.id === id); return c ? `${c.title} ${n}` : null; }).filter(Boolean); return cap([ps.length ? `pain: ${ps.join(', ')}` : '', d.sl ? LEVEL3.sl[d.sl] : '', d.st ? LEVEL3.st[d.st] : '', d.ld != null ? LEVEL3.ld[d.ld] : '', ...(d.tg || []).map(t => TAGS[t] || t), d.no ? `“${d.no}”` : ''].filter(Boolean).join('. ').replace(/\. ([a-z])/g, '. $1')); };
+const LEVEL3 = { sl: ['', 'slept badly', 'slept okay', 'slept well'], st: ['', 'calm', 'some stress', 'very stressed'], ld: ['a rest day yesterday', 'an easy day yesterday', 'a normal day yesterday', 'a hard day yesterday'] };
+const dayLine = (rec, k, d) => { const ps = Object.entries(d.p || {}).map(([id, n]) => { const c = rec.complaints.find(c => c.id === id); return c ? `${c.title} ${n}` : null; }).filter(Boolean); return cap([ps.length ? `pain: ${ps.join(', ')}` : '', d.sl ? LEVEL3.sl[d.sl] : '', d.st ? LEVEL3.st[d.st] : '', d.ld != null ? LEVEL3.ld[d.ld] : '', ...(d.tg || []).map(t => TAGS[t] || t), d.no ? `“${d.no}”` : ''].filter(Boolean).join('. ').replace(/\. ([a-z])/g, (_, x) => '. ' + x.toUpperCase())); };
 const TAGS = { woke: 'pain woke me', travel: 'long trip or drive', sit: 'sat most of the day', stand: 'stood most of the day', lifted: 'lifted or carried a lot', ill: 'felt ill', shoes: 'new shoes or kit', drink: 'alcohol', newmove: 'did something new', pills: 'took a painkiller', treated: 'had a massage or treatment' };
 
 // What changed between two copies of the record, as lines for the story.
@@ -97,14 +135,14 @@ function diff(a, b, by = 'tapped') {
     }
     for (const [k, v] of Object.entries(c.a || {})) { if (!HEAD[k] || same(v, o?.a?.[k]) || v === 'skip' && o?.a?.[k] == null) continue; const was = o?.a?.[k]; put('body', `${c.title}. ${HEAD[k]}: ${sayClue(c, k, v)}${was != null && was !== 'skip' ? ` (before: ${sayClue(c, k, was)})` : ''}.`, at); }
   }
-  for (const t of b.tests || []) if (!(A.tests || []).some(x => same(x, t))) put('hands', `${K().TESTS[t.id]?.name || t.id}: ${t.text}.`, { cid: t.cid, ref: t.cid, by: 'test' });
+  for (const t of b.tests || []) if (!(A.tests || []).some(x => same(x, t))) put('hands', `${K().TESTS[t.id]?.name || t.id}: ${t.text}.`, { cid: t.cid, ref: keyOf('tests', t), by: 'test' });
   for (const x of b.hands || []) if (!had(A.hands, x.id)) put('hands', `${x.name}: ${x.t}.`, { cid: x.cid, ref: x.id, area: x.area, side: x.side, by: x.who === 'partner' ? 'partner' : 'self' });
   for (const t of b.tries || []) { const o = had(A.tries, t.id); if (same(o, t)) continue; const s = W() ? W().tryLine(t) : t.way; if (o && W() && W().tryLine(o) === s) continue; put('plan', `Tried: ${s}.`, { cid: t.cid, ref: t.id, once: t.id, by: t.by === 'app' ? 'app' : by }); }
   for (const s of b.sessions || []) if (!(A.sessions || []).some(x => x.at === s.at)) put('plan', `Did a routine session${s.next ? `, and felt ${{ fine: 'fine', better: 'better', sore: 'sore', worse: 'worse' }[s.next] || s.next} after` : ''}.`, { cid: s.cid, ref: s.rid });
   if (b.routine && b.routine.id !== A.routine?.id) put('plan', `Took on the routine “${b.routine.title}”: ${(b.routine.items || []).map(x => K().MOVES[x.id]?.name).filter(Boolean).join(', ')}.`, { cid: b.routine.cid, ref: b.routine.id });
   for (const n of b.notes || []) { const o = had(A.notes, n.id); const at = { ref: n.id, area: n.area, side: n.side, by: n.by === 'said' ? 'said' : by, q: n.words, kind: n.kind };
     if (!o) put('life', `${KINDS[n.kind]?.n || 'Note'}: ${n.text}`, at); else if (!o.until && n.until) { if (n.wrong) put('life', `Taken back, it was never right: ${n.text}`, at); else if (!n.next) put('life', `No longer true: ${n.text}`, at); } }
-  for (const [d, v] of Object.entries(b.days || {})) if (!same(v, A.days?.[d])) { const s = dayLine(b, d, v); if (s) put('pain', s, { once: 'day' + d, d, ref: 'day' + d, day: 1 }); }
+  for (const [d, v] of Object.entries(b.days || {})) if (!same(v, A.days?.[d])) { const s = dayLine(b, d, v); if (s) { if (!A.days?.[d] || dayLine(b, d, A.days[d]) !== s) put('pain', s, { once: 'day' + d, d, ref: 'day' + d, day: 1 }); } else if (A.days?.[d]) out.push({ off: 'day' + d }); }
   for (const g of b.bets || []) { const o = had(A.bets, g.id); if (!o) put('coach', `My best guess for ${g.title}: ${g.top.length ? g.top.map((x, i) => (i ? 'then ' : '') + x.n.toLowerCase()).join(', ') : 'I could not tell'}. Locked in, so I can mark it later.`, { cid: g.cid, ref: g.id, by: 'app' }); else if (!o.out && g.out) put('coach', `I marked my guess for ${g.title}: ${g.out.s}`, { cid: g.cid, ref: g.id, by: 'app' }); }
   const S = (k, f) => { if (!same(A[k], b[k])) { const s = f(b[k], A[k]); if (s) put('safety', s); } };
   S('hold', (v, o) => v ? o ? '' : 'Told to wait with exercise. No routine runs.' : 'Allowed to start exercising again.');
@@ -118,31 +156,35 @@ function diff(a, b, by = 'tapped') {
 
 // The story itself: lines with an id, kept in one file per month. Lines are only added. A removed line leaves an empty marker, so another device cannot bring it back.
 function Story(opt = {}) {
-  let lines = [], base = null, dirty = new Set();
-  const month = l => l.d.slice(0, 7), touch = l => { dirty.add(month(l)); opt.changed?.(); };
-  const put = l => { const i = lines.findIndex(x => x.id === l.id); if (i < 0) { lines.push(l); return true; } if (lines[i].gone || !l.gone && (l.t || 0) <= (lines[i].t || 0)) return false; lines[i] = l; return true; };
+  let lines = [], base = null, dirty = new Set(), at = new Map(); const index = () => { at = new Map(lines.map((l, i) => [l.id, i])); };
+  const month = l => l.d.slice(0, 7), touch = l => { dirty.add(month(l)); opt.changed?.(l); };
+  // A removal always wins, except on the line of a day: a check-in made after the removal writes that line again.
+  const put = l => { const i = at.get(l.id) ?? -1; if (i < 0) { at.set(l.id, lines.length); lines.push(l); return true; } const o = lines[i], later = (l.t || 0) > (o.t || 0), day = l.id.startsWith('oday'); if (o.gone ? !(day && later) : !later && (day || !l.gone)) return false; lines[i] = l; return true; };
   const add = (x, now = Date.now()) => { const { once, d, ...r } = x, l = { id: once ? 'o' + once : nid('l'), t: now, d: d || day(new Date(now)), ...JSON.parse(JSON.stringify(r)) }; if (put(l)) touch(l); return l; };
   const S = {
     get lines() { return lines; }, get dirty() { return dirty; },
-    load(l) { lines = (l || []).filter(x => x?.id && x.d); }, base(rec) { if ((rec.wiped || 0) > (base?.wiped || 0) && lines.some(l => (l.t || 0) < rec.wiped)) S.wipe(rec.wiped); base = copy(rec); },
-    see(rec, by) { if (!base) { S.base(rec); return []; } if ((rec.wiped || 0) > (base.wiped || 0)) { S.wipe(rec.wiped); S.base(rec); return []; } const l = diff(base, rec, by).map(x => add(x)); S.base(rec); return l; },
-    say(text) { return add({ k: 'said', s: String(text).slice(0, 4000), by: 'said' }); },
+    load(l) { lines = [...new Map((l || []).filter(x => x?.id && x.d).map(x => [x.id, x])).values()]; index(); }, base(rec) { if ((rec.wiped || 0) > (base?.wiped || 0) && lines.some(l => (l.t || 0) < rec.wiped)) S.wipe(rec.wiped); base = copy(rec); },
+    // The line of one day, written again after two devices were joined.
+    redo(rec, d) { const s = dayLine(rec, d, (rec.days || {})[d] || {}), o = lines[at.get('oday' + d) ?? -1]?.gone ? null : lines[at.get('oday' + d) ?? -1]; if (s ? o?.s === s : !o) return; if (s) add({ once: 'day' + d, k: 'pain', s, d, ref: 'day' + d, day: 1, by: 'tapped' }); else S.forget('day' + d); },
+    see(rec, by) { if (!base) { S.base(rec); return []; } if ((rec.wiped || 0) > (base.wiped || 0)) { S.wipe(rec.wiped); S.base(rec); return []; } const l = diff(base, rec, by).map(x => x.off ? void S.forget(x.off) : add(x)).filter(Boolean); S.base(rec); return l; },
+    say(text) { return add({ k: 'said', s: fit(text, 20000), by: 'said' }); },
     // Lines from another device or from the database. Newer wins, and a removal always wins.
     blend(l, wiped = 0) { let n = 0; for (const x of l || []) if (x?.id && x.d && (x.t || 0) >= wiped && put(x)) n++; return n; },
-    forget(ref) { let n = 0; for (const l of lines) if (!l.gone && (l.ref === ref || l.id === ref)) { n++; const i = lines.indexOf(l); lines[i] = { id: l.id, t: Date.now(), d: l.d, gone: 1 }; touch(l); } return n; },
+    forget(ref) { let n = 0; lines.forEach((l, i) => { if (!l.gone && (l.ref === ref || l.id === ref)) { n++; lines[i] = { id: l.id, t: Date.now(), d: l.d, gone: 1 }; touch(lines[i]); } }); return n; },
+    edit(id, s) { const i = at.get(id) ?? -1; if (i < 0 || lines[i].gone) return; lines[i] = { ...lines[i], s, t: Date.now() }; touch(lines[i]); },
     drop(f) { for (const l of [...lines]) if (!l.gone && f(l)) S.forget(l.id); },
-    wipe(t = Date.now()) { for (const l of lines) dirty.add(month(l)); lines = lines.filter(l => (l.t || 0) >= t); opt.changed?.(); },
+    wipe(t = Date.now()) { for (const l of lines) dirty.add(month(l)); lines = lines.filter(l => (l.t || 0) >= t); index(); opt.changed?.(); },
     months() { const m = {}; for (const l of lines) (m[month(l)] ||= []).push(l); return m; },
     // A record from before the story existed: rebuild what the dates allow. Same ids everywhere, so two phones do not double it.
-    rebuild(rec) { if (lines.length) return 0; const put1 = (id, d, x) => { if (d) add({ once: 'b' + id, d: String(d).slice(0, 10), by: 'tapped', ...x }, Math.max(date(d).getTime(), (rec.wiped || 0) + 1)); };
-      for (const c of rec.complaints || []) { put1(c.id, c.at, { k: 'body', s: `${c.title}: new problem${c.feel?.length ? `. Feels ${c.feel.join(', ')}` : ''}.`, cid: c.id, ref: c.id, area: c.region, side: c.side }); (c.scores || []).forEach((s, i, l) => put1(c.id + 's' + i, s.at, { k: 'pain', s: i ? l[i - 1].pain === s.pain ? `${c.title}: still ${PAINW(s.pain)}.` : `${c.title}: ${l[i - 1].pain} to ${PAINW(s.pain)}.` : `${c.title}: ${PAINW(s.pain)}.`, cid: c.id, ref: c.id, area: c.region, side: c.side })); }
-      (rec.notes || []).forEach(n => put1(n.id, n.at, { k: 'life', s: `${KINDS[n.kind]?.n || 'Note'}: ${n.text}`, ref: n.id, by: n.by === 'said' ? 'said' : 'tapped' }));
-      (rec.tests || []).forEach((t, i) => put1('t' + i + t.id, t.at, { k: 'hands', s: `${K().TESTS[t.id]?.name || t.id}: ${t.text}.`, cid: t.cid, ref: t.cid, by: 'test' }));
-      (rec.tries || []).forEach(t => put1(t.id, t.at, { k: 'plan', s: `Tried: ${W() ? W().tryLine(t) : t.way}.`, cid: t.cid, ref: t.id }));
-      Object.entries(rec.days || {}).forEach(([d, v]) => { const t = dayLine(rec, d, v); if (t) add({ once: 'day' + d, k: 'pain', s: t, d, ref: 'day' + d, day: 1, by: 'tapped' }, Math.max(date(d).getTime(), (rec.wiped || 0) + 1)); });
-      (rec.sessions || []).forEach(s => put1('w' + s.at, s.at, { k: 'plan', s: 'Did a routine session.', cid: s.cid, ref: s.rid })); return lines.length; },
+    rebuild(rec) { const n0 = lines.length, has = new Set(lines.filter(l => l.ref).map(l => l.ref)), first = r => lines.filter(l => l.ref === r).map(l => l.d).sort()[0], put1 = (id, d, x) => { if (d && !(x.new && has.has(x.ref))) { delete x.new; add({ once: 'b' + id, d: String(d).slice(0, 10), by: 'tapped', ...x }, Math.max(date(d).getTime(), (rec.wiped || 0) + 1)); } };
+      for (const c of rec.complaints || []) { const from = first(c.id); put1(c.id, c.at, { new: 1, k: 'body', s: `${c.title}: new problem${c.feel?.length ? `. Feels ${c.feel.join(', ')}` : ''}.`, cid: c.id, ref: c.id, area: c.region, side: c.side }); (c.scores || []).forEach((s, i, l) => (!from || s.at < from) && put1(c.id + 's' + i, s.at, { k: 'pain', s: i ? l[i - 1].pain === s.pain ? `${c.title}: still ${PAINW(s.pain)}.` : `${c.title}: ${l[i - 1].pain} to ${PAINW(s.pain)}.` : `${c.title}: ${PAINW(s.pain)}.`, cid: c.id, ref: c.id, area: c.region, side: c.side })); }
+      (rec.notes || []).forEach(n => put1(n.id, n.at, { new: 1, k: 'life', s: `${KINDS[n.kind]?.n || 'Note'}: ${n.text}`, ref: n.id, by: n.by === 'said' ? 'said' : 'tapped' }));
+      (rec.tests || []).forEach((t, i) => put1('t' + i + t.id, t.at, { new: 1, k: 'hands', s: `${K().TESTS[t.id]?.name || t.id}: ${t.text}.`, cid: t.cid, ref: keyOf('tests', t), by: 'test' }));
+      (rec.tries || []).forEach(t => put1(t.id, t.at, { new: 1, k: 'plan', s: `Tried: ${W() ? W().tryLine(t) : t.way}.`, cid: t.cid, ref: t.id }));
+      Object.entries(rec.days || {}).forEach(([d, v]) => { const t = dayLine(rec, d, v); if (t && !has.has('day' + d)) add({ once: 'day' + d, k: 'pain', s: t, d, ref: 'day' + d, day: 1, by: 'tapped' }, Math.max(date(d).getTime(), (rec.wiped || 0) + 1)); });
+      (rec.sessions || []).forEach(s => (!s.rid || !lines.some(l => l.ref === s.rid && l.d === s.at.slice(0, 10) && l.s.startsWith('Did'))) && put1('w' + s.at, s.at, { k: 'plan', s: 'Did a routine session.', cid: s.cid, ref: s.rid })); return lines.length - n0; },
     // Newest first, grouped by day.
-    view({ topic, area, find } = {}) { const q = [...words(find || '')], ok = l => !l.gone && (!topic || l.k === topic) && (!area || l.area === area) && (!q.length || q.every(w => norm(l.s + ' ' + (l.q || '')).includes(w))); const m = new Map(); for (const l of lines.filter(ok).sort((x, y) => x.d === y.d ? y.t - x.t : x.d < y.d ? 1 : -1)) { if (!m.has(l.d)) m.set(l.d, []); m.get(l.d).push(l); } return [...m]; },
+    view({ topic, area, find } = {}) { const q = norm(find).split(' ').filter(w => w && (/^\d+$/.test(w) || w.length > 1 && !STOPW.has(w))), ok = l => !l.gone && (!topic || l.k === topic) && (!area || l.area === area) && (!q.length || q.every(w => ` ${norm(l.s + ' ' + (l.q || ''))}`.includes(/^\d+$/.test(w) ? ` ${w} ` : ` ${w}`) || /^\d+$/.test(w) && norm(l.s).endsWith(` ${w}`))); const m = new Map(); for (const l of lines.filter(ok).sort((x, y) => x.d === y.d ? y.t - x.t : x.d < y.d ? 1 : -1)) { if (!m.has(l.d)) m.set(l.d, []); m.get(l.d).push(l); } return [...m]; },
     // The lines that best match some words, for "remember when…". Rare words count for more.
     find(text, n = 8) { const q = [...words(text)], live = lines.filter(l => !l.gone); if (!q.length || !live.length) return []; const df = Object.fromEntries(q.map(w => [w, live.filter(l => norm(l.s).split(' ').includes(w)).length])); return live.map(l => { const s = new Set(norm(l.s).split(' ')); let v = 0; for (const w of q) if (s.has(w)) v += Math.log(1 + live.length / (1 + df[w])); return [v, l]; }).filter(x => x[0] > 1.2).sort((a, b) => b[0] - a[0] || b[1].t - a[1].t).slice(0, n).map(x => x[1]); },
   };
@@ -151,22 +193,44 @@ function Story(opt = {}) {
 
 // ---------- the daily check-in ----------
 // { p: { problem: 0-10 }, sl: 1-3 sleep, st: 1-3 stress, ld: 0-3 load, tg: [tags], no: note, t: when }
-const today = rec => rec.days?.[day()] || null;
-function checkIn(rec, d, on = day()) { const o = (rec.days ||= {})[on] || {}; rec.days[on] = { ...o, ...d, p: { ...(o.p || {}), ...(d.p || {}) }, tg: d.tg || o.tg || [], t: Date.now() }; return rec.days[on]; }
-// Two devices, one day: the newest value of each part counts.
-function blendDays(a = {}, b = {}) { const out = { ...a }; for (const [k, v] of Object.entries(b || {})) { const o = out[k]; if (!o) { out[k] = v; continue; } const [x, y] = (v.t || 0) > (o.t || 0) ? [o, v] : [v, o]; out[k] = { ...x, ...y, p: { ...(x.p || {}), ...(y.p || {}) }, tg: [...new Set([...(x.tg || []), ...(y.tg || [])])] }; } return out; }
-// Does a check-in number belong in the main score as well? Days wobble. It counts once a week, at once when it is clearly up, or when it is up two check-ins in a row.
-function countsAsScore(rec, c, n) {
-  const last = c.scores?.at(-1); if (!last) return true; if (ago(last.at) >= 7) return true;
-  if (n >= last.pain + 3 || n >= 8 && n > last.pain) return true;
-  const before = Object.entries(rec.days || {}).filter(([d, v]) => d < day() && d > last.at && v.p?.[c.id] != null).sort((a, b) => a[0] < b[0] ? 1 : -1)[0];
+const today = rec => rec.days?.[day()] || null, FLAT = ['sl', 'st', 'ld', 'no'];
+const partsOf = v => ({ ...Object.fromEntries(Object.entries(v?.p || {}).map(([k, n]) => ['p.' + k, n])), ...Object.fromEntries(FLAT.filter(k => v?.[k] != null).map(k => [k, v[k]])), ...Object.fromEntries((v?.tg || []).map(t => ['tg.' + t, 1])) });
+const dayOf = (l, t, ft) => { const v = { p: {}, tg: [], t }; for (const [k, x] of Object.entries(l)) { if (x == null) continue; if (k.startsWith('p.')) v.p[k.slice(2)] = x; else if (k.startsWith('tg.')) v.tg.push(k.slice(3)); else v[k] = x; } if (ft && Object.keys(ft).length) v.ft = ft; return v; };
+// d: only what they changed. A null takes an answer off again. tg is the full list of ticks, or { tick: 1 or 0 } for only the changed ones.
+function checkIn(rec, d, on = day()) {
+  const all = rec.days ||= {}, o = all[on], l = partsOf(o), now = Date.now(), ft = { ...(o?.ft || {}) }, set = (k, v) => { if ((l[k] ?? null) !== (v ?? null)) { ft[k] = now; if (v == null) delete l[k]; else l[k] = v; } };
+  for (const [k, v] of Object.entries(d.p || {})) set('p.' + k, v); for (const k of FLAT) if (k in d) set(k, d[k]);
+  if (Array.isArray(d.tg)) { for (const t of new Set([...(o?.tg || []), ...d.tg])) set('tg.' + t, d.tg.includes(t) ? 1 : null); } else for (const [t, y] of Object.entries(d.tg || {})) set('tg.' + t, y ? 1 : null);
+  all[on] = dayOf(l, now, ft); for (const k of Object.keys(all)) if (all[k].ft && ago(k) > 10) delete all[k].ft; return all[on];
+}
+function dropDay(rec, on) { if (rec.days) delete rec.days[on]; cut(rec, 'day' + on); }
+// Two devices, one day: the newest word on each part counts, also when that word was "take it off".
+function blendDays(a = {}, b = {}, gone = {}) {
+  const out = {}; for (const k of new Set([...Object.keys(a || {}), ...Object.keys(b || {})])) { const x = a?.[k], y = b?.[k], dead = v => v && gone['day' + k] > 0 && (v.t || 0) <= gone['day' + k]; if (dead(x) || dead(y) || !x || !y) { const v = [x, y].filter(v => v && !dead(v)).sort((p, q) => (q.t || 0) - (p.t || 0))[0]; if (v) out[k] = v; continue; }
+    const A = partsOf(x), B = partsOf(y), fa = x.ft || {}, fb = y.ft || {}, l = {}, ft = {}; for (const n of new Set([...Object.keys(A), ...Object.keys(B), ...Object.keys(fa), ...Object.keys(fb)])) { const ta = fa[n] ?? (n in A ? x.t || 0 : -1), tb = fb[n] ?? (n in B ? y.t || 0 : -1), v = tb > ta || tb === ta && A[n] == null ? B[n] : A[n]; if (v != null) l[n] = v; if (n in fa || n in fb) ft[n] = Math.max(ta, tb); }
+    out[k] = same(l, A) && same(ft, fa) && (x.t || 0) >= (y.t || 0) ? x : dayOf(l, Math.max(x.t || 0, y.t || 0), ft); } return out;
+}
+// The last number they gave for a problem, in the main list or in a check-in. "skip" leaves one day out.
+function lastGiven(rec, c, skip) {
+  const s = c.scores?.at(-1), ds = Object.entries(rec.days || {}).filter(([d, v]) => d !== skip && v.p?.[c.id] != null).sort((x, y) => x[0] < y[0] ? 1 : -1)[0]; if (!ds) return s ? { at: s.at, n: s.pain } : null; if (!s) return { at: ds[0], n: ds[1].p[c.id] };
+  return ds[0] > s.at || ds[0] === s.at && (ds[1].ft?.['p.' + c.id] ?? ds[1].t ?? 0) >= (s.t || 0) ? { at: ds[0], n: ds[1].p[c.id] } : { at: s.at, n: s.pain };
+}
+// Does a check-in number belong in the main score as well? Days wobble. It counts once a week, at once when it is clearly up, or when it is up two days in a row.
+// "was" is the last number they gave before this one. A bone that has healed gets no wobble: every rise counts there.
+function countsAsScore(rec, c, n, was = lastGiven(rec, c, day())?.n) {
+  const last = c.scores?.at(-1); if (!last) return true; if (ago(last.at) >= 7) return true; const low = Math.min(last.pain, was ?? 10);
+  if (n >= low + 3 || n >= 8 && n > low || W()?.hadBreak?.(c) && n > low) return true;
+  const before = Object.entries(rec.days || {}).filter(([d, v]) => d < day() && d >= last.at && v.p?.[c.id] != null).sort((a, b) => a[0] < b[0] ? 1 : -1)[0];
   return n >= last.pain + 2 && !!before && before[1].p[c.id] >= last.pain + 2;
 }
 
 // ---------- the cleaner ----------
 // Tidies what is safe to tidy by itself, and turns the rest into one plain question each.
 function tidy(rec) {
-  const did = [], l = facts(rec); for (let i = 0; i < l.length; i++) for (let j = i + 1; j < l.length; j++) if (isNow(l[i]) && isNow(l[j]) && twin(l[i], l[j])) { const [a, b] = l[i].at <= l[j].at ? [l[i], l[j]] : [l[j], l[i]]; a.ok = [a.ok, b.ok, b.at].filter(Boolean).sort().at(-1); b.until = b.at; b.next = a.id; b.dup = 1; did.push(a.text); }
+  const did = [], seen = new Map(), key = n => [n.kind, LR(n.text), flip(n.text), String(n.text.match(/\d+([.,]\d+)?/g) || ''), [...core(n.text)].sort().join(' ') || norm(n.text)].join('|');
+  for (const n of facts(rec)) { const k = key(n), o = seen.get(k); if (!o) { seen.set(k, n); continue; } const [x, y] = o.at <= n.at ? [o, n] : [n, o]; x.ok = [x.ok, y.ok, y.at].filter(Boolean).sort().at(-1); y.until = y.at; y.next = x.id; y.dup = 1; seen.set(k, x); did.push(x.text); }
+  // One body weight at a time: the newest one is true, also when two phones each added one.
+  for (const k of Object.keys(KINDS).filter(k => KINDS[k].one)) { const l = facts(rec).filter(n => n.kind === k).sort((x, y) => x.at === y.at ? (x.t || 0) - (y.t || 0) : x.at < y.at ? -1 : 1), top = l.pop(); for (const n of l) { n.until = top.at; n.next = top.id; did.push(n.text); } }
   return did;
 }
 const CLASH = [[/\b(no|without|dont have|don't have)\b.*\b(weights?|dumbbells?|equipment|gym|bands?|kettlebells?)\b/, /\b(have|got|own|use|with|at the)\b.*\b(weights?|dumbbells?|equipment|gym|bands?|kettlebells?)\b/], [/\b(work|job)\b.*\b(desk|sit|sitting|office|computer)\b/, /\b(work|job)\b.*\b(on my feet|standing|lifting|warehouse|construction|manual)\b/], [/\b(sleep|sleeping)\b.*\b(well|fine|great|good)\b/, /\b(sleep|sleeping)\b.*\b(bad|badly|poorly|terrible|barely|hardly|awful)\b/]];
@@ -198,7 +262,7 @@ function route(rec, story, { text = '', cid } = {}) {
   const now = facts(rec).map(n => [score(n), n]).sort((a, b) => b[0] - a[0]).slice(0, 30).map(x => x[1]);
   return { now, past: facts(rec, true).filter(n => n.until && !n.wrong && !n.dup).slice(-10), found: text ? story.find(text, 8).filter(l => l.k !== 'said' || norm(l.s) !== norm(text)) : [] };
 }
-const lastDays = (rec, n = 14) => Object.entries(rec.days || {}).filter(([d]) => ago(d) < n).sort((a, b) => a[0] < b[0] ? -1 : 1).map(([d, v]) => ({ on: d, said: dayLine(rec, d, v) }));
+const lastDays = (rec, n = 14) => Object.entries(rec.days || {}).filter(([d]) => ago(d) < n).sort((a, b) => a[0] < b[0] ? -1 : 1).map(([d, v]) => ({ on: d, said: dayLine(rec, d, v) })).filter(x => x.said);
 
-window.MEM = { flip, LR, KINDS, GROUPS, TOPICS, BY, TAGS, NEAR, LEVEL3, facts, isNow, stale, addFact, factIs, twin, overlap, norm, words, diff, Story, today, checkIn, blendDays, countsAsScore, tidy, doubts, asked, coverage, route, lastDays, dayLine, day, ago, plus, date };
+window.MEM = { mend, hash, keyOf, cut, isCut, joinCuts, unpick, lastGiven, dropDay, flip, LR, KINDS, GROUPS, TOPICS, BY, TAGS, NEAR, LEVEL3, facts, isNow, stale, addFact, factIs, twin, about, alike, fit, HEALTH, overlap, norm, words, diff, Story, today, checkIn, blendDays, countsAsScore, tidy, doubts, asked, coverage, route, lastDays, dayLine, day, ago, plus, date };
 }

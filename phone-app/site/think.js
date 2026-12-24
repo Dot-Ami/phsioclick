@@ -18,7 +18,7 @@ const results = (c, rec) => { const m = new Map(); for (const x of rec.hands || 
 // Some checks measure what a question or built-in test already asked. Then only the extra counts.
 const TWIN = { shoulder_stiffness: /^(t\.arm_turnout|helped|short)\./, cuff_strength: /^t\.arm_raise\./, side_hip_load: /^t\.one_leg\./, knee_bend_load: /^(t\.chair_stand\.|worse\.(stairs|squat)$)/ };
 function handsOn(c, rec, id, has) {
-  const by = {}, yes = [], no = []; for (const x of results(c, rec)) { const k = card(x.ex), a = k?.answers.find(a => a.v === x.v), w = a?.fit?.[id]; if (!w) continue; const g = k.group || k.id; if (!by[g] || Math.abs(w) > Math.abs(by[g].w)) by[g] = { w, s: `${k.name.toLowerCase()}: ${a.t.toLowerCase()}` }; }
+  const by = {}, yes = [], no = []; for (const x of results(c, rec)) { const k = card(x.ex), a = k?.answers.find(a => a.v === x.v), w0 = a?.fit?.[id]; if (!w0) continue; const sg = has && K.signIn(x), as = sg && has.has('hand.' + sg) ? cause(id)?.fit[K.ASIF[sg]] || 0 : 0, w = as * w0 > 0 ? Math.sign(w0) * Math.max(0, Math.abs(w0) - Math.abs(as)) : w0; if (!w) continue; const g = k.group || k.id; if (!by[g] || Math.abs(w) > Math.abs(by[g].w)) by[g] = { w, s: `${k.name.toLowerCase()}: ${a.t.toLowerCase()}` }; }
   let n = 0; for (const [g, { w, s }] of Object.entries(by)) { const twin = has && TWIN[g] ? Math.max(0, ...[...has].filter(k => TWIN[g].test(k)).map(k => (cause(id)?.fit[k] || 0) * Math.sign(w))) : 0; n += Math.sign(w) * Math.max(0, Math.abs(w) - twin); (w > 0 ? yes : no).push([s, Math.abs(w)]); } return { n, yes, no };
 }
 function rank(c, rec, opt = {}) {
@@ -39,7 +39,7 @@ const board = (c, rec) => { const l = rank(c, rec), show = l.filter((x, i) => i 
 // Take away one answer at a time. If the best guess changes, it rests on that one answer, so that answer is worth a second look.
 function rests(c, rec) {
   const has = K.clues(c, rec), top = rank(c, rec, { has })[0]; if (!top || top.share < .2) return null; let worst = null;
-  for (const k of has) { if (/^(age|z|since)\./.test(k)) continue; const less = new Set(has); less.delete(k); const l = rank(c, rec, { has: less }), now = l[0], own = l.find(x => x.p.id === top.p.id)?.share || 0, drop = top.share - own; if (now.p.id !== top.p.id && (!worst || drop > worst.drop)) worst = { k, say: K.SAY(c)(k), to: now.p, drop }; }
+  for (const k of has) { if (/^(age|z|since|hand)\./.test(k)) continue; const less = new Set(has); less.delete(k); const l = rank(c, rec, { has: less }), now = l[0], own = l.find(x => x.p.id === top.p.id)?.share || 0, drop = top.share - own; if (now.p.id !== top.p.id && (!worst || drop > worst.drop)) worst = { k, say: K.SAY(c)(k), to: now.p, drop }; }
   return worst;
 }
 // How likely each answer to a check is, if a cause were the true one.
@@ -48,13 +48,57 @@ const H = p => -p.reduce((s, v) => s + (v > 0 ? v * Math.log(v) : 0), 0);
 function gain(x, L) { // expected drop in doubt, in nats
   const now = L.map(l => l.share), P = L.map(l => odds(x, l.p?.id)); let after = 0; x.answers.forEach((_, j) => { const pa = now.reduce((s, q, i) => s + q * P[i][j], 0); if (pa <= 0) return; after += pa * H(now.map((q, i) => q * P[i][j] / pa)); }); return H(now) - after;
 }
-const allowed = (x, c, rec, { partner }) => (x.region === c.region) && (partner || x.who !== 'partner') && !(rec.hands || []).some(r => r.ex === x.id && r.cid === c.id && M.ago(r.at) <= 14) && !((c.scores?.at(-1)?.pain ?? 0) >= 7 && /^(press|strong|move)_/.test(x.id)) && !(c.a?.onset === 'sudden' && c.a?.since === 'new' && /^(press|strong|move)_/.test(x.id)) && !(rec.skipEx || []).includes(x.id);
+// ---------- when a check is not for today ----------
+const W = () => window.WHY, ids = (...l) => x => l.includes(x.id), acts = x => /^(press|strong|move)_/.test(x.id), presses = x => /^press_/.test(x.id);
+const STANDS = ids('move_one_leg_step', 'move_slow_squat_point', 'move_sit_back_squat', 'move_foot_reach', 'move_back_walk_then_sit', 'move_back_then_shin', 'move_back_then_hip', 'strong_heel_toe_walk'), ONELEG = ids('move_one_leg_step', 'move_foot_reach', 'strong_heel_toe_walk');
+const SPINE = ids('move_back_pressups', 'move_back_knee_hugs', 'move_back_which_way', 'move_back_walk_then_sit', 'move_back_then_hip', 'move_back_then_shin', 'move_sit_turn', 'move_lie_flat', 'move_arms_held', 'move_neck_look_up_lean', 'move_slump_thigh', 'move_leg_raise_alone', 'press_belly_tense', 'move_partner_turnout');
+const HIPTURN = ids('move_hip_turn_partner', 'move_figure_four', 'move_hug_and_straighten', 'move_back_knee_hugs', 'move_hip_or_knee', 'move_hip_turn_for_knee', 'strong_knee_squeeze', 'move_sit_back_squat', 'move_leg_off_bed'), ARMOUT = ids('move_partner_turnout', 'move_hand_up_back', 'move_hand_on_head', 'move_hand_on_head_arm', 'move_arm_nerve_reach'), LEG = ['hip', 'thigh', 'knee', 'shin', 'back'];
+const HAD = { weak: /\b(osteopor\w*|osteopeni\w*|(?:weak|brittle|thin|soft|fragile) bones?|low bone density|steroids?(?! (?:injection|shot|jab|cream|inhaler|spray))|prednis\w*|(?:spine|spinal|vertebra\w*|compression|back) (?:fractures?|breaks?)|(?:broke|broken|fractured|cracked) (?:my |a |the |two |some )?(?:back|spine|vertebra\w*))\b/i, op: /\b(surger\w*|surgical|operat\w*|replac\w*|arthroscop\w*|fusion|fused|(?:metal )?plates?|pinned|screws?|implants?|keyhole|resurfac\w*|reconstruct\w*|repair\w*|new (?:hip|knee|shoulder)|c-?section|caesarean)\b/i, joint: /\b(replac\w*|resurfac\w*|new (?:hip|knee|shoulder)|artificial (?:hip|knee|shoulder)|prosthe\w*)\b/i, out: /\b(dislocat\w*|sublux\w*|pop(?:s|ped|ping)? out|came out|comes out|slips? out)\b/i, baby: /\b(pregnant|pregnancy|expecting a baby)\b/i, neck: /\b(rheumatoid|ankylosing|down.?s syndrome|ehlers\w*|hypermobil\w*)\b/i, grim: /\b(cancer|tumou?rs?|myeloma|metasta\w*|chemo\w*)\b/i, tips: /\b(balance (?:problems?|trouble|disorder)|poor balance|bad balance|unsteady|vertigo|dizzy|dizziness|fall (?:a lot|often)|falls(?! asleep))\b/i, hurt: /\b(broke\w*|fractur\w*|crack\w*|tore|torn|sprain\w*|strain\w*|pulled|twist\w*|roll(?:ed)?|fell|fall|crash\w*|accident|dislocat\w*|ruptur\w*|snapp\w*|bruis\w*)\b/i };
+const NUMS = { a: 1, an: 1, one: 1, two: 2, couple: 2, three: 3, few: 3, four: 4, several: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10, eleven: 11, twelve: 12 }, MONTHS = ['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'];
+// How many days ago it happened, as far as the words say. Where the words leave room, the most recent day counts. null: no idea.
+function agoOf(n) {
+  const s = `${n.text} ${n.words || ''}`.toLowerCase(), said = Math.max(0, M.ago(n.at)), at = new Date(String(n.at || M.day()).slice(0, 10) + 'T00:00'), since = d => Math.max(0, Math.round((new Date(M.day() + 'T00:00') - d) / 864e5));
+  const m = s.match(/\b(\d+(?:\.\d+)?|an?|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|(?:a )?few|(?:a )?couple(?: of)?|several)[ -](day|week|wk|month|year|yr)s?\b[ -]?(?=ago|back|old|post|since|after|out|$|,|\.)/); if (m) { const w = m[1].replace(/^a (?=few|couple)/, '').replace(/ of$/, ''); return said + Math.round((NUMS[w] ?? +w) * { day: 1, week: 7, wk: 7, month: 30, year: 365, yr: 365 }[m[2]]); }
+  if (/\b(today|yesterday|this (morning|week|month)|last (night|week)|just (had|got)|recent\w*)\b/.test(s)) return said; if (/\blast month\b/.test(s)) return said + 30;
+  const ys = [...s.matchAll(/\b((?:19|20)\d\d)\b/g)].map(x => +x[1]), y = ys.length ? Math.max(...ys) : /\blast year\b/.test(s) ? at.getFullYear() - 1 : null, mo = MONTHS.findIndex(x => new RegExp(`\\b${x}[a-z]*\\b`).test(s.replace(/\bmay (?=be|have|not)/g, '')));
+  if (y) return since(new Date(y, mo < 0 ? 12 : mo + 1, 0)); if (mo >= 0) return since(new Date(at.getFullYear() - (mo > at.getMonth() ? 1 : 0), mo + 1, 0));
+  if (/\b(years ago|long ago|as a (kid|child|teen\w*)|childhood|in school|in college|decades?|when i was \w+)\b/.test(s)) return 9999; return null;
+}
+const AREA = r => new RegExp(`\\b(${{ shoulder: 'shoulders?|rotator|collar ?bone|labrum', neck: 'neck|cervical', upback: 'upper back|spine|spinal|ribs?', chest: 'chest|ribs?|breast|heart', arm: 'arms?|elbows?|wrists?|hands?|fingers?|thumbs?|carpal', belly: 'belly|stomach|hernia|appendi\\w*|gall ?bladder|c-?section|caesarean|abdom\\w*|bowel', back: 'back|spine|spinal|lumbar|dis[ck]s?', hip: 'hips?|groin|pelvi\\w*', thigh: 'thighs?|hamstrings?|quads?|femur', knee: 'knees?|acl|mcl|pcl|menisc\\w*|kneecap', shin: 'shins?|ankles?|foot|feet|heels?|achilles|calf|calves|toes?|tibia' }[r] || 'none'})\\b`, 'i');
+// Every reason that keeps some checks away from this person today. The careful side wins: a "maybe" counts too.
+function barsOf(c, rec) {
+  const w = W(), L = [], put = (say, no) => L.push({ say, no }), all = () => true;
+  if (rec.hold) put('You were told to wait with exercise.', all); else if (w?.limitsOpen?.(rec)) put('First I need to know which limits you were given.', all); else if (w?.boneOpen?.(c, rec)) put(w.boneSay(c), all); if (L.length) return L;
+  const pain = M.lastGiven?.(rec, c)?.n ?? c.scores?.at(-1)?.pain ?? 0, risk = window.HONEST?.risk || ((re, s) => re.test(s) ? 'yes' : ''), F = M.facts(rec).filter(n => ['injury', 'condition', 'medicine', 'history', 'belief', 'event', 'other'].includes(n.kind)), had = k => F.filter(n => risk(HAD[k], n.text) || n.words && risk(HAD[k], n.words)), text = n => `${n.text} ${n.words || ''}`, here = n => n.area === c.region || AREA(c.region).test(text(n)), placed = n => n.area || Object.keys(window.KNOW.REGIONS).some(r => AREA(r).test(text(n)));
+  if (pain >= 7) put(`Your pain is ${pain} out of 10 now.`, acts);
+  if (c.a?.onset === 'sudden' && c.a?.since === 'new' && M.ago(c.sinceAt || c.at) < 14) put('It only just happened. Give it the first two weeks.', acts);
+  if (had('hurt').some(n => here(n) && agoOf(n) != null && agoOf(n) < 14)) put('You hurt it less than two weeks ago.', acts);
+  if (rec.limits && (rec.limits.text || w?.limitsOf?.(rec).length)) put('You were given limits, and a check could break them.', acts);
+  if (['limit', 'now'].includes(rec.health)) put('A doctor limits your exercise.', x => /^strong_/.test(x.id) || STANDS(x) || ids('move_back_pressups')(x));
+  if (LEG.includes(c.region) && w?.boneWait?.(rec, c)) put('Another spot waits until someone has checked the bone, so no standing or one-leg checks.', STANDS);
+  if (w?.lockOpen?.(c, rec)) put('Your knee catches or locks. Have that looked at first.', x => STANDS(x) || ids('move_hip_or_knee', 'strong_front_thigh')(x));
+  if (rec.nopress === 'yes') put('You told me something makes hard pressing risky for you.', presses);
+  if (had('weak').length) put('You told me about weak bones, steroids or a break in your spine.', x => presses(x) || SPINE(x));
+  const ops = had('op').filter(n => here(n) || !placed(n) && agoOf(n) != null), late = ops.filter(n => (agoOf(n) ?? 0) <= 92); if (late.length) put(agoOf(late[0]) == null ? 'You told me about an operation there, without a date. If it was more than 3 months ago, add the year under About you.' : 'You had an operation less than 3 months ago.', acts);
+  const joint = had('joint'), near = { hip: ['hip', 'thigh', 'back', 'knee'], knee: ['knee'], shoulder: ['shoulder', 'neck', 'arm'] }; for (const [r, l] of Object.entries(near)) if (l.includes(c.region) && joint.some(n => n.area === r || AREA(r).test(text(n)))) put(`You have a new ${r}, and this could push it too far.`, r === 'shoulder' ? ARMOUT : r === 'knee' ? ids('move_hip_or_knee', 'look_knee_flat') : HIPTURN);
+  if (['shoulder', 'neck', 'arm'].includes(c.region) && had('out').some(n => n.area === 'shoulder' || /shoulder/i.test(text(n)))) put('Your shoulder has popped out before.', ARMOUT);
+  if (had('baby').length) put('You are pregnant.', ids('move_back_pressups', 'move_lie_flat', 'press_belly_tense', 'press_back_beside_spine', 'move_back_knee_hugs'));
+  if (c.region === 'neck' && had('neck').length) put('Your joints may be looser or stiffer than usual, so I leave out bending the neck back.', ids('move_neck_look_up_lean'));
+  if (had('grim').length) put('You told me about cancer. A sore spine then needs a person to look at it.', ids('press_upback', 'press_back_beside_spine', 'move_sit_turn', 'move_back_pressups'));
+  if (had('tips').length) put('You told me about your balance.', ONELEG);
+  return L;
+}
+const open1 = (x, c, rec, { partner }) => x.region === c.region && (partner || x.who !== 'partner') && !(rec.hands || []).some(r => r.ex === x.id && r.cid === c.id && M.ago(r.at) <= 14) && !(rec.skipEx || []).includes(x.id);
+const allowed = (x, c, rec, opt) => open1(x, c, rec, opt) && !(opt.bars || barsOf(c, rec)).some(b => b.no(x));
+// Why some checks for this spot are missing today, in plain words.
+const kept = (c, rec, opt = { partner: true }) => { const l = EX().filter(x => open1(x, c, { ...rec, hands: [], skipEx: [] }, opt)); return barsOf(c, rec).filter(b => l.some(b.no)).map(b => b.say); };
 // Checks that look for a danger sign, not a cause. They come first when the story calls for them.
 const nerveSign = c => (c.feel || []).some(f => /tingl|numb/i.test(f)) || [].concat(c.a?.where || []).some(v => ['tingle', 'far'].includes(v)), on = (c, re) => (c.zones || []).some(z => re.test(z));
 const FIRST = { look_chest_warning: () => 1, press_chest_wall: () => 1, press_belly_tense: () => 1, look_calf_size: c => on(c, /^calves/), look_biceps_shape: c => on(c, /^biceps/) && c.a?.onset === 'sudden', look_fist_ten: nerveSign, strong_heel_toe_walk: nerveSign, strong_big_toe: nerveSign };
 const ORDER = Object.keys(FIRST), guard = (c, rec, opt) => ORDER.map(id => card(id)).find(x => x && x.region === c.region && FIRST[x.id](c) && allowed(x, c, rec, opt));
 // The check worth doing next, and why this one.
 function nextCheck(c, rec, opt = {}) {
+  opt = { ...opt, bars: barsOf(c, rec) };
   const safe = guard(c, rec, opt); if (safe) return { x: safe, g: 1, safe: true, why: 'This one looks for a sign that someone should see you soon. It comes before anything about the cause.', left: 2 };
   const l = rank(c, rec).filter(x => x.share >= .02), L = [...l, { p: null, share: l.other ?? Math.max(.02, 1 - l.reduce((s, x) => s + x.share, 0)) }], sum = L.reduce((s, x) => s + x.share, 0); L.forEach(x => { x.share /= sum; });
   const all = EX().filter(x => allowed(x, c, rec, opt)).map(x => ({ x, g: gain(x, L) + (x.red ? .004 : 0) })).sort((a, b) => b.g - a.g), best = all[0]; if (!best || best.g < .008) return null;
@@ -91,6 +135,6 @@ function mark(rec, id, v, words) { const g = (rec.bets || []).find(x => x.id ===
 const tally = rec => { const l = (rec.bets || []).filter(g => g.out && g.out.k !== 'open'); return { n: l.length, right: l.filter(g => g.out.k === 'right').length, near: l.filter(g => g.out.k === 'near').length, wrong: l.filter(g => g.out.k === 'wrong').length }; };
 
 // Every check for this spot that is all right to do now, for people who want to look further.
-const every = (c, rec, opt = {}) => EX().filter(x => x.region === c.region && allowed(x, c, { ...rec, skipEx: [], hands: [] }, { partner: true, ...opt }));
-window.THINK = { every, backed, rank, board, rests, nextCheck, record, moveText, bet, open, mark, tally, handsOn, results, gain, whyThis, FELT, card, HEAT, OTHER };
+const every = (c, rec, opt = {}) => (opt = { ...opt, bars: barsOf(c, rec) }, EX()).filter(x => x.region === c.region && allowed(x, c, { ...rec, skipEx: [], hands: [] }, { partner: true, ...opt }));
+window.THINK = { kept, barsOf, agoOf, every, backed, rank, board, rests, nextCheck, record, moveText, bet, open, mark, tally, handsOn, results, gain, whyThis, FELT, card, HEAT, OTHER };
 }

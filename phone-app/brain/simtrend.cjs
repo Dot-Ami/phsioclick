@@ -1,0 +1,7 @@
+// How often does the trend line call steady pain a real change, and how often does it see a true one? Invented people, seen every day.
+const w=require('./lib2.cjs')(process.env.SITE),P=w.PAT,M=w.MEM;let seed=7;const rnd=()=>{seed=(seed*1664525+1013904223)%4294967296;return seed/4294967296},nor=()=>Math.sqrt(-2*Math.log(rnd()+1e-12))*Math.cos(2*Math.PI*rnd());
+const day=n=>{const d=new Date(Date.now()-n*864e5);return d.toISOString().slice(0,10)};
+function person(N,sd,phi,path){let e=0;const y=[];for(let i=0;i<N;i++){e=phi*e+Math.sqrt(1-phi*phi)*sd*nor();y.push(Math.max(0,Math.min(10,Math.round(path(i)+e))))}return y}
+const run=(y,from)=>{let first=null;for(let n=from;n<=y.length;n++){const days={};for(let i=0;i<n;i++)days[day(n-i)]={p:{c1:y[i]}};const t=P.trend({days,complaints:[]},{id:'c1',scores:[]});if(['up','down'].includes(t.k)){first={n,k:t.k};break}}return first};
+const R=300;for(const phi of [0,.4])for(const sd of [.8,1.2,1.6,2]){let f=0;for(let r=0;r<R;r++)if(run(person(60,sd,phi,()=>5),10))f++;let hit={},med={};for(const drop of [2,3]){const l=[];let bad=0;for(let r=0;r<R/2;r++){const q=run(person(75,sd,phi,i=>6-drop*Math.min(1,Math.max(0,(i-10)/30))),10);if(q?.k==='down')l.push(q.n);else if(q)bad++}hit[drop]=Math.round(100*l.length/(R/2));med[drop]=l.sort((a,b)=>a-b)[l.length>>1]}
+ console.log(`carry-over ${phi}, wobble ${sd}: steady pain called a real change in ${Math.round(100*f/R)}% | true drop of 2 seen in ${hit[2]}% (day ${med[2]}), of 3 in ${hit[3]}% (day ${med[3]})`)}

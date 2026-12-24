@@ -194,7 +194,7 @@
    "t": "Truter and others, back pain checked by video, 2014",
    "url": "https://pubmed.ncbi.nlm.nih.gov/24283249/"
   },
-  "not_if": "Skip it if standing makes you dizzy, or after a fresh fall or injury.",
+  "not_if": "Skip it if standing makes you dizzy, or after a fresh fall or injury. Leave it out with weak bones or in the first 3 months after an operation there.",
   "stop": "Stop if pain shoots down your leg or you feel faint.",
   "red": null,
   "group": "back_direction"
@@ -261,7 +261,7 @@
    "t": "Suri and others, review of spinal narrowing signs, 2010",
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3260477/"
   },
-  "not_if": "Skip it if walking does not bring your pain on, or if a doctor has told you to limit walking.",
+  "not_if": "Skip it if walking does not bring your pain on, or if a doctor has told you to limit walking. Leave it out with weak bones or in the first 3 months after an operation there.",
   "stop": "Stop and call for emergency help if you get chest pain, or if a leg turns cold, pale and numb.",
   "red": null,
   "group": "back_direction"
@@ -321,7 +321,7 @@
    "t": "Suri and others, nerve tests against scans, 2011",
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2978791/"
   },
-  "not_if": "Skip it if your balance is poor, or if you have a fresh foot, ankle or calf injury.",
+  "not_if": "Skip it if your balance is poor, or if you have a fresh foot, ankle or calf injury. Leave it out in the first 3 months after an operation there.",
   "stop": "Stop if you feel you might fall, or if the pain climbs past 5 out of 10.",
   "red": {
    "v": "drops",
@@ -520,7 +520,7 @@
    "t": "van der Windt and others, Cochrane review, 2010",
    "url": "https://pubmed.ncbi.nlm.nih.gov/20166095/"
   },
-  "not_if": "Skip it soon after back or hip surgery, or if lifting the leg already brings on strong pain.",
+  "not_if": "Skip it soon after back or hip surgery, or if lifting the leg already brings on strong pain. Leave it out with weak bones.",
   "stop": "Stop at the first sharp or shooting pain. Do not push past it.",
   "red": null
  },
@@ -577,7 +577,7 @@
    "t": "Seffinger and others, review of feeling the spine, 2004",
    "url": "https://pubmed.ncbi.nlm.nih.gov/15454722/"
   },
-  "not_if": "Skip it and ask to be seen if this began with a fall, or if you have weak bones, long-term steroid use, past cancer or a fever.",
+  "not_if": "Skip it and ask to be seen if this began with a fall, or if you have weak bones, long-term steroid use, past cancer or a fever. Leave it out if you take blood thinners or in the first 3 months after an operation there.",
   "stop": "Stop if a light touch is sharply painful, or if pressing sends pain down the leg.",
   "red": {
    "v": "bone",
@@ -637,7 +637,7 @@
    "t": "Gray and others, belly wall soreness, 1988",
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2498809/"
   },
-  "not_if": "Skip it and get help now if the pain is new and strong, or comes with fever, vomiting, a hard belly, blood, fainting, a lump that beats like a pulse, or a possible pregnancy. Also skip it after belly surgery.",
+  "not_if": "Skip it and get help now if the pain is new and strong, or comes with fever, vomiting, a hard belly, blood, fainting, a lump that beats like a pulse, or a possible pregnancy. Also skip it after belly surgery. Leave it out if you take blood thinners or with weak bones.",
   "stop": "Stop if pressing is sharply painful, or if letting go hurts more than pressing.",
   "red": {
    "v": "less",
@@ -836,7 +836,7 @@
    "t": "Rosedale and others, limb pain from the spine, 2020",
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8550529/"
   },
-  "not_if": "Skip it after a fall, if you cannot put weight on the leg, or if you had hip or back surgery in the last 3 months.",
+  "not_if": "Skip it after a fall, if you cannot put weight on the leg, or if you had hip or back surgery in the last 3 months. Leave it out with weak bones.",
   "stop": "Stop if pain or tingling runs further down the leg, or if you feel dizzy.",
   "red": null
  },
@@ -903,7 +903,7 @@
    "t": "Heiderscheit and others, hamstring injury guide, 2010",
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2867336/"
   },
-  "not_if": "Skip it with a fresh thigh injury, bruising, or a pop you felt or heard in the last 2 weeks.",
+  "not_if": "Skip it with a fresh thigh injury, bruising, or a pop you felt or heard in the last 2 weeks. Leave it out with weak bones or in the first 3 months after an operation there.",
   "stop": "Stop if pain shoots down the leg or tingling does not fade within a minute.",
   "red": null
  },
@@ -972,7 +972,7 @@
    "t": "Rosedale and others, limb pain from the spine, 2020",
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8550529/"
   },
-  "not_if": "Skip it and be seen the same day if one calf is newly swollen, hot or red, because that can be a clot. Also skip it with a fresh ankle or leg injury.",
+  "not_if": "Skip it and be seen the same day if one calf is newly swollen, hot or red, because that can be a clot. Also skip it with a fresh ankle or leg injury. Leave it out with weak bones or in the first 3 months after an operation there.",
   "stop": "Stop if pain or numbness runs further down the leg and stays there.",
   "red": null
  },

@@ -38,6 +38,7 @@ function told(c, rec, id) {
   const [k, v] = id.split(/\.(.*)/);
   if (k === 'try') { const t = (rec.tries || []).find(t => t.id === v); return { id, k, lead: 'You tried:', t: t ? tryLine(t) : '', edit: t && { try: t.id } }; }
   if (k === 'felt') return { id, k, lead: 'In your sessions', t: v };
+  if (k === 'hand') { const g = K.handSigns(c, rec).find(g => g.k === v); return { id, k, lead: 'You found', t: g ? `${g.x.name.toLowerCase()}: ${g.x.t.replace(/\bI\b/g, 'you').replace(/\bmy\b/gi, 'your').toLowerCase()}` : '' }; }
   if (k === 'pain') return { id, k, lead: 'You said', t: `it is ${c.scores.at(-1)?.pain} out of 10 at its worst`, edit: { k: 'pain' } };
   if (k === 'feel') return { id, k, lead: 'You said', t: ITFEELS[v] || `it feels ${v}`, edit: { k: 'feel' } };
   if (k === 'z') return { id, k, lead: c.zones?.length ? 'You tapped' : 'You named', t: 'that spot' };
@@ -62,7 +63,7 @@ function calm(c) {
   step(d.a.rest === 'some', () => { d.a.rest = 'no'; }, 'your nights are quiet');
   return and(say) || 'it has calmed down';
 }
-const nerve = x => { const h = any('where.tingle', 'where.far', 'feel.tingling or numb', 't.neck_turn.arm')(x); return h && h.includes('where.tingle') ? h.filter(k => k !== 'feel.tingling or numb') : h; }, nerve0 = nerve;
+const nerve = x => { const h = any('where.tingle', 'where.far', 'feel.tingling or numb', 't.neck_turn.arm', 'hand.numb', 'hand.weak', 'hand.far')(x); return h && h.includes('where.tingle') ? h.filter(k => k !== 'feel.tingling or numb') : h; }, nerve0 = nerve;
 // One sore spot on a bone in the leg or foot, or bone pain at rest, can be a stress fracture. So can deep groin pain after more running than usual. That is checked first, before any exercise.
 const clue1 = (h, ...k) => k.find(i => h.has(i));
 // What they told me that points at a bone, whatever has been checked since.
@@ -90,7 +91,7 @@ const BONESAY = o => o.bone === 'found' ? `The stress fracture in your ${spotOf(
 const LOOKBONE = 'someone has checked the bone';
 // Something that may be a nerve and that nobody has looked at yet.
 // A check counts for the signs that were there when it was done. A new kind of sign needs a new check.
-const signsOf = x => [...new Set((nerve0(x) || []).map(k => /tingl/.test(k) ? 'tingle' : 'far'))], nerveSeen = x => !!x.c.checked && signsOf(x).every(s => !x.c.checkedFor || x.c.checkedFor.includes(s));
+const signsOf = x => [...new Set((nerve0(x) || []).map(k => /tingl|numb/.test(k) ? 'tingle' : k === 'hand.weak' ? 'weak' : 'far'))], nerveSeen = x => !!x.c.checked && signsOf(x).every(s => !x.c.checkedFor || x.c.checkedFor.includes(s));
 const nerveOpen = (c, rec) => (x => !nerveSeen(x) && !!nerve(x))({ c, has: K.clues(c, rec) });
 // A knee that catches or locks, until someone has looked at it.
 const lockSign = x => x.has.has('puffy.lock') && !x.c.lockAt, lockOpen = (c, rec) => lockSign({ c, has: K.clues(c, rec) });
@@ -228,7 +229,7 @@ const triesFor = (c, rec) => (rec.tries || []).filter(t => (t.cid === c.id || t.
 
 // ---------- 4. weigh it all up ----------
 // The same problem can need the opposite treatment, depending on how new it is or exactly where it sits.
-const fitOf = (id, has) => FIT[id === 'plainback' && has.has('since.new') ? 'plainback_new' : id === 'achilles' && has.has('where.heelback') ? 'achilles_low' : id === 'neckarm' && !['where.tingle', 'where.far', 'feel.tingling or numb', 't.neck_turn.arm'].some(k => has.has(k)) ? 'neckref' : id] || {};
+const fitOf = (id, has) => FIT[id === 'plainback' && has.has('since.new') ? 'plainback_new' : id === 'achilles' && has.has('where.heelback') ? 'achilles_low' : id === 'neckarm' && !['where.tingle', 'where.far', 'feel.tingling or numb', 't.neck_turn.arm', 'hand.numb', 'hand.far'].some(k => has.has(k)) ? 'neckref' : id] || {};
 const CHECKED = 'your strength and feeling have been checked';
 // What has to change before this one comes back: every hold-up that would still keep it out on its own, checks by a person first.
 function holdUps(e, nv) {
@@ -313,7 +314,7 @@ const REASON = { pat: 'This helps tell apart the things it could be.', main: 'Th
 const MUST = { worse: 'What sets it off tells me more than anything else.', since: 'A new problem and an old one need nearly opposite care.', onset: 'If it came on all at once, it may be a fresh strain, and those need care.', puffy: 'A knee that swells or catches needs a different plan.', morning: 'Long morning stiffness can mean something a doctor should check.', age: 'With both sides sore, age changes what it could be.', where: 'One sore spot on a bone needs a different plan from a sore muscle.', rest: 'Pain at rest can mean something a doctor should check first.' };
 const ENOUGH = .55; // below this, no answer would change the plan enough to be worth a tap
 function nextQ(c, rec) {
-  const still = rec.hold || rec.limits || boneWait(rec, c) || c.a?.onset === 'sudden' && c.a?.since === 'new', open = K.questionsFor(c).filter(q => !K.had(c, q.k) && !(q.did && still)); if (!open.length) return null;
+  const still = rec.hold || rec.limits || boneWait(rec, c) || K.handSigns(c, rec).length || c.a?.onset === 'sudden' && c.a?.since === 'new', open = K.questionsFor(c).filter(q => !K.had(c, q.k) && !(q.did && still)); if (!open.length) return null;
   const count = () => open.filter(q => !q.last).map(q => worth(c, rec, q)).filter(r => r.n >= ENOUGH).length + open.filter(q => q.last).length;
   const at = k => open.find(q => q.k === k), stiffish = (c.feel || []).includes('stiff') || [].concat(c.a?.worse || []).some(v => ['morning', 'first', 'sleep'].includes(v)) || c.a?.rest === 'most' || c.side === 'both' || c.a?.puffy === 'puffy', both = ['shoulder', 'hip', 'thigh', 'neck'].includes(c.region) && c.side === 'both', leg = c.region === 'shin' || c.region === 'hip' && c.a?.onset === 'load';
   const must = open.find(q => q.must) || at('feel') || at('worse') || at('since') || (c.a?.since === 'new' && at('onset')) || (c.region === 'knee' && at('puffy')) || (leg && (at('where') || at('rest'))) || open.find(q => q.req) || (stiffish && at('morning')) || (both && at('age'));
@@ -530,9 +531,11 @@ function gates(c, rec, x, mine = triesFor(c, rec).map(t => ({ t, v: verdict(t) }
   const has = x.has, prefs = rec.prefs || {}, nv = !!nerve(x), fr = !!fresh(x), L = level(c, rec, x, mine), sore = new Set(soreOf(c)), zone = (c.zones || []).join(' '), front = c.region === 'thigh' && /\bquad/.test(zone) && !/hamstring/.test(zone), back = c.region === 'thigh' && /hamstring/.test(zone) && !/\bquad/.test(zone);
   const spent = new Set(mine.filter(y => y.t.moves && y.v.k === 'failed').flatMap(y => y.t.moves)), felt = {}, badAt = {}; for (const s of rec.sessions) for (const r of s.res) { (felt[r.id] ||= []).push(r.felt); if (r.felt === 'bad') badAt[r.id] = s.at.slice(0, 10); }
   const sorebone = bone(x), rest = solo ? () => null : others(c, rec), nvOpen = nerve(x) && !nerveSeen(x), spots = [...has].filter(k => k.startsWith('z.')), armOff = c.region === 'arm' && spots.length > 0 && spots.every(z => /^z\.(biceps|triceps|hands)/.test(z)) && (!x.pats.length || spots.every(z => z === 'z.hands'));
+  // A numb patch or a weak spot found by a check stands for the answer they never gave.
+  const isSo = k => has.has(k) || (k === 'feel.tingling or numb' || k === 'where.tingle') && (has.has('hand.numb') || has.has('hand.weak')) || k === 'where.far' && has.has('hand.far');
   const gate = id => {
     const v = MV[id], m = K.MOVES[id], no = (say, when, late) => ({ say, when, late }); if (armOff && !solo) return true; if (sorebone) return no('That sore spot on the bone comes first.', 'once ' + LOOKBONE); if (nvOpen && id === 'wall_sit') return no('It works the leg hard, and a nerve may be involved.', 'once ' + CHECKED);
-    if (v.only && !v.only.some(k => has.has(k)) || front && SIDEOF.back.includes(id) || back && SIDEOF.front.includes(id)) return true;
+    if (v.only && !v.only.some(isSo) || front && SIDEOF.back.includes(id) || back && SIDEOF.front.includes(id)) return true;
     if ((prefs.avoid || []).includes(id)) return { ...no('You asked me to leave it out.'), pick: 1 };
     const y = named(id, mine); if (y?.t.result === 'worse') return no(`You told me ${y.t.what.toLowerCase()} made it worse.`, 'only if the rest feels easy, and lighter'); if (y?.v.k === 'failed') return { ...no(`You gave ${y.t.what.toLowerCase()} a fair try and nothing changed.`), soft: 1 };
     if (spent.has(id)) return { ...no('You did it for weeks in my routine and nothing changed.'), soft: 1 };
@@ -541,11 +544,11 @@ function gates(c, rec, x, mine = triesFor(c, rec).map(t => ({ t, v: verdict(t) }
     if (m.need && prefs.noKit) return { ...no(`It needs a ${m.need}, and you told me you have no equipment.`), pick: 1 };
     if (['press', 'stretch'].includes(v.way) && warned(rec, id)) return no(WARNNO, WARNTILL);
     const wide = rest(id); if (wide) return wide;
-    if (['press', 'stretch'].includes(v.way) && nv) return no('You feel tingling or pain that travels, so no long holds or hard pressure for now.', 'when that has settled');
+    if (['press', 'stretch'].includes(v.way) && nv) return no('Something may be irritating a nerve, so no long holds or hard pressure for now.', 'when that has settled');
     if (['press', 'stretch'].includes(v.way) && fr) return no('It is still fresh, so nothing that pulls or presses hard on it.', 'after the first two weeks');
     if (fr && id === 'knee_to_wall' && !/ankles/.test(zone)) return no('It is still fresh, and this one pulls the calf to its end.', 'after the first two weeks');
     if (lockSign(x) && id === 'quad_stretch') return no('It bends the knee all the way, and yours catches or locks.', 'once someone has looked at it');
-    if (v.no?.some(k => has.has(k) && !(k === 'puffy.lock' && c.lockAt))) return no(v.noSay || 'It doesn’t suit what you told me.');
+    if (v.no?.some(k => isSo(k) && !(k === 'puffy.lock' && c.lockAt))) return no(v.noSay || 'It doesn’t suit what you told me.');
     if (rec.health === 'limit') return null;
     const hit = (v.hits || []).filter(h => sore.has(h)); if (hit.length && v.way === 'stretch' && (L.n < 3 || id === 'knee_hug')) return no(`It holds you right in what sets it off: ${wordOf(c, hit[0])}.`, 'once that eases');
     if (v.hard > L.n) return no(L.say, L.when, 1);
