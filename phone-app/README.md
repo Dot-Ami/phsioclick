@@ -23,6 +23,7 @@ This folder stands on its own. It does not touch the older web app in `bodymap-a
 | `patterns.js` | Looks for links across the record and says how strong each one is. Most "patterns" are luck, so it is strict. |
 | `think.js` | Ranks causes, questions its own best guess, and picks the next check. |
 | `honest.js` | Plain code that checks the AI: nothing is saved that you did not say, and sentences that are too sure are cut. |
+| `reader.js` | The second reader: a small AI call that reads each message again. It may raise a warning, ask, hold a fact or cut a sentence. It can never clear a warning or make a plan harder. |
 | `exam.js`, `muscles.js` | Built from `brain/*.json` by `brain/mkbook.cjs`. Do not edit by hand. |
 | `proof.js` | Built from `brain/fit_a.js`, `fit_b.js` and `moves_part.js` by `brain/mkproof.sh`. Do not edit by hand. |
 | `why.js` | Weighs strength, stretching, hands-on work and rest for one problem, with reasons. |
@@ -38,15 +39,26 @@ Measured on invented people, with answers written by someone who had not seen th
 | | Right cause first | Right cause in the top three |
 |---|---|---|
 | From answers alone | 46% | 61% |
-| With home checks, on your own | 47 to 48% | 66 to 67% |
-| With home checks and a second person | 49 to 50% | 68 to 69% |
+| With home checks, on your own | 49% | 68% |
+| With home checks and a second person | 50% | 68% |
 
-- When a card says "Fits best", it was right a bit more than half the time. "Best guess so far": about half. "Possible fit": about 1 time in 6.
+- When a card says "Fits best", it was right about 6 times in 10. "Best guess so far": about half. "Possible fit": about 1 time in 6.
 - With only 50 cases, a difference of a few points means little.
-- "Better" or "worse" over time: on steady pain it says so wrongly in 1% of people when days are independent, and in 12 to 18% when a bad day tends to follow a bad day. A true drop of 3 points is seen in 82 to 100%.
+- "Better" or "worse" over time: on steady pain it says so wrongly in 1% of people when days are independent, and in 11 to 16% when a bad day tends to follow a bad day. A true drop of 3 points is seen in 81 to 100%.
 - Home checks help little with naming a cause. They are worth doing for danger signs, for learning, and for seeing change over time.
 - How well untrained people do each check is itself an estimate, made from studies by someone who had not seen the rules.
 - Nobody real has been tested.
+
+### The second reader
+
+Tried on 180 messages written by AI writers that had not seen the rules, half worrying and half harmless.
+
+| | Worrying ones noticed | False alarms |
+|---|---|---|
+| Fixed words alone: a warning or a list of danger signs to tick | 65 of 90 | 5 warnings, 42 lists of 90 |
+| With the second reader | 90 of 90 | 0 of 90 |
+
+They are not real people, so expect less in real life. When the second reader can't be reached, the fixed words decide and the message is read again later.
 
 Run them again:
 
@@ -62,12 +74,14 @@ They need Node and Playwright with Chromium.
 
 ```
 cd tests
-bash all.sh mem sync take v1 fix_ui fix_brain deny risk r1 r2 q1 q2 q3 s1 s3 s4 s6 u2 u3 u4 u5 u6
+bash all.sh mem sync take v1 fix_ui fix_brain fix_31 reader deny risk risk_ask r1 r2 q1 q2 q3 s1 s3 s4 s6 u2 u3 u4 u5 u6
 HANDS=1 node s2.cjs 11 4000     # invented people, does every plan respect every limit
+READ=1 UNDO=1 node fuzz.cjs 4 300 7   # random taps, many Undos, a second reader that is wrong, late or broken
+node ../brain/reader/risk_unseen.cjs   # pregnancy, weak bones, operations and more, by the fixed words alone
 ```
 
 `all.sh` prints one line per test. Look at `exit` and `flagged`, not only the last line.
-Two things are known and left as they are: `r3` reports one false alarm on purpose (it is over-careful), and `q1` flags a line that only contains the words "bad heel".
+Three things are known and left as they are: "Fix" on an old pain number while today's is being asked shows two pain cards (`fuzz` calls it "same card twice"), `r3` reports one false alarm on purpose (it is over-careful), and `q1` flags a line that only contains the words "bad heel".
 
 ## Running it
 

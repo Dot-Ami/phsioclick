@@ -53,13 +53,14 @@ const W = () => window.WHY, ids = (...l) => x => l.includes(x.id), acts = x => /
 const STANDS = ids('move_one_leg_step', 'move_slow_squat_point', 'move_sit_back_squat', 'move_foot_reach', 'move_back_walk_then_sit', 'move_back_then_shin', 'move_back_then_hip', 'strong_heel_toe_walk'), ONELEG = ids('move_one_leg_step', 'move_foot_reach', 'strong_heel_toe_walk');
 const SPINE = ids('move_back_pressups', 'move_back_knee_hugs', 'move_back_which_way', 'move_back_walk_then_sit', 'move_back_then_hip', 'move_back_then_shin', 'move_sit_turn', 'move_lie_flat', 'move_arms_held', 'move_neck_look_up_lean', 'move_slump_thigh', 'move_leg_raise_alone', 'press_belly_tense', 'move_partner_turnout');
 const HIPTURN = ids('move_hip_turn_partner', 'move_figure_four', 'move_hug_and_straighten', 'move_back_knee_hugs', 'move_hip_or_knee', 'move_hip_turn_for_knee', 'strong_knee_squeeze', 'move_sit_back_squat', 'move_leg_off_bed'), ARMOUT = ids('move_partner_turnout', 'move_hand_up_back', 'move_hand_on_head', 'move_hand_on_head_arm', 'move_arm_nerve_reach'), LEG = ['hip', 'thigh', 'knee', 'shin', 'back'];
-const HAD = { weak: /\b(osteopor\w*|osteopeni\w*|(?:weak|brittle|thin|soft|fragile) bones?|low bone density|steroids?(?! (?:injection|shot|jab|cream|inhaler|spray))|prednis\w*|(?:spine|spinal|vertebra\w*|compression|back) (?:fractures?|breaks?)|(?:broke|broken|fractured|cracked) (?:my |a |the |two |some )?(?:back|spine|vertebra\w*))\b/i, op: /\b(surger\w*|surgical|operat\w*|replac\w*|arthroscop\w*|fusion|fused|(?:metal )?plates?|pinned|screws?|implants?|keyhole|resurfac\w*|reconstruct\w*|repair\w*|new (?:hip|knee|shoulder)|c-?section|caesarean)\b/i, joint: /\b(replac\w*|resurfac\w*|new (?:hip|knee|shoulder)|artificial (?:hip|knee|shoulder)|prosthe\w*)\b/i, out: /\b(dislocat\w*|sublux\w*|pop(?:s|ped|ping)? out|came out|comes out|slips? out)\b/i, baby: /\b(pregnant|pregnancy|expecting a baby)\b/i, neck: /\b(rheumatoid|ankylosing|down.?s syndrome|ehlers\w*|hypermobil\w*)\b/i, grim: /\b(cancer|tumou?rs?|myeloma|metasta\w*|chemo\w*)\b/i, tips: /\b(balance (?:problems?|trouble|disorder)|poor balance|bad balance|unsteady|vertigo|dizzy|dizziness|fall (?:a lot|often)|falls(?! asleep))\b/i, hurt: /\b(broke\w*|fractur\w*|crack\w*|tore|torn|sprain\w*|strain\w*|pulled|twist\w*|roll(?:ed)?|fell|fall|crash\w*|accident|dislocat\w*|ruptur\w*|snapp\w*|bruis\w*)\b/i };
+const HAD = { weak0: /\b(osteopor\w*|osteopeni\w*|(?:weak|brittle|thin|soft|fragile) bones?|low bone density|steroids?(?! (?:injection|shot|jab|cream|inhaler|spray))|prednis\w*|(?:spine|spinal|vertebra\w*|compression|back) (?:fractures?|breaks?)|(?:broke|broken|fractured|cracked) (?:my |a |the |two |some )?(?:back|spine|vertebra\w*))\b/i, op: /\b(surger\w*|surgical|operat\w*|replac\w*|arthroscop\w*|fusion|fused|(?:metal )?plates?|pinned|screws?|implants?|keyhole|resurfac\w*|reconstruct\w*|repair\w*|new (?:hip|knee|shoulder)|c-?section|caesarean)\b/i, joint: /\b(replac\w*|resurfac\w*|new (?:hip|knee|shoulder)|artificial (?:hip|knee|shoulder)|prosthe\w*)\b/i, out: /\b(dislocat\w*|sublux\w*|pop(?:s|ped|ping)? out|came out|comes out|slips? out)\b/i, baby: /\b(pregnant|pregnancy|expecting a baby)\b/i, neck: /\b(rheumatoid|ankylosing|down.?s syndrome|ehlers\w*|hypermobil\w*)\b/i, grim: /\b(cancer|tumou?rs?|myeloma|metasta\w*|chemo\w*)\b/i, tips: /\b(balance (?:problems?|trouble|disorder)|poor balance|bad balance|unsteady|vertigo|dizzy|dizziness|fall (?:a lot|often)|falls(?! asleep))\b/i, hurt: /\b(broke\w*|fractur\w*|crack\w*|tore|torn|sprain\w*|strain\w*|pulled|twist\w*|roll(?:ed)?|fell|fall|crash\w*|accident|dislocat\w*|ruptur\w*|snapp\w*|bruis\w*)\b/i };
+const RK = window.HONEST.RISKS, join = (...l) => new RegExp(l.map(r => r.source).join('|'), 'i'); Object.assign(HAD, { weak: join(RK.bones, RK.steroid), op: join(HAD.op, RK.op), baby: join(RK.baby), hurt: join(HAD.hurt, RK.hurt) });
 const NUMS = { a: 1, an: 1, one: 1, two: 2, couple: 2, three: 3, few: 3, four: 4, several: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10, eleven: 11, twelve: 12 }, MONTHS = ['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'];
 // How many days ago it happened, as far as the words say. Where the words leave room, the most recent day counts. null: no idea.
 function agoOf(n) {
   const s = `${n.text} ${n.words || ''}`.toLowerCase(), said = Math.max(0, M.ago(n.at)), at = new Date(String(n.at || M.day()).slice(0, 10) + 'T00:00'), since = d => Math.max(0, Math.round((new Date(M.day() + 'T00:00') - d) / 864e5));
   const m = s.match(/\b(\d+(?:\.\d+)?|an?|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|(?:a )?few|(?:a )?couple(?: of)?|several)[ -](day|week|wk|month|year|yr)s?\b[ -]?(?=ago|back|old|post|since|after|out|$|,|\.)/); if (m) { const w = m[1].replace(/^a (?=few|couple)/, '').replace(/ of$/, ''); return said + Math.round((NUMS[w] ?? +w) * { day: 1, week: 7, wk: 7, month: 30, year: 365, yr: 365 }[m[2]]); }
-  if (/\b(today|yesterday|this (morning|week|month)|last (night|week)|just (had|got)|recent\w*)\b/.test(s)) return said; if (/\blast month\b/.test(s)) return said + 30;
+  if (/\b(today|yesterday|this (morning|week|month)|last (night|week)|just (had|got)|recent\w*|(start|beginning|middle) of (the|this) month|the other (day|week)|at the weekend|(on |last )?(mon|tues|wednes|thurs|fri|satur|sun)day)\b/.test(s)) return said; if (/\blast month\b/.test(s)) return said + 30;
   const ys = [...s.matchAll(/\b((?:19|20)\d\d)\b/g)].map(x => +x[1]), y = ys.length ? Math.max(...ys) : /\blast year\b/.test(s) ? at.getFullYear() - 1 : null, mo = MONTHS.findIndex(x => new RegExp(`\\b${x}[a-z]*\\b`).test(s.replace(/\bmay (?=be|have|not)/g, '')));
   if (y) return since(new Date(y, mo < 0 ? 12 : mo + 1, 0)); if (mo >= 0) return since(new Date(at.getFullYear() - (mo > at.getMonth() ? 1 : 0), mo + 1, 0));
   if (/\b(years ago|long ago|as a (kid|child|teen\w*)|childhood|in school|in college|decades?|when i was \w+)\b/.test(s)) return 9999; return null;
@@ -69,10 +70,10 @@ const AREA = r => new RegExp(`\\b(${{ shoulder: 'shoulders?|rotator|collar ?bone
 function barsOf(c, rec) {
   const w = W(), L = [], put = (say, no) => L.push({ say, no }), all = () => true;
   if (rec.hold) put('You were told to wait with exercise.', all); else if (w?.limitsOpen?.(rec)) put('First I need to know which limits you were given.', all); else if (w?.boneOpen?.(c, rec)) put(w.boneSay(c), all); if (L.length) return L;
-  const pain = M.lastGiven?.(rec, c)?.n ?? c.scores?.at(-1)?.pain ?? 0, risk = window.HONEST?.risk || ((re, s) => re.test(s) ? 'yes' : ''), F = M.facts(rec).filter(n => ['injury', 'condition', 'medicine', 'history', 'belief', 'event', 'other'].includes(n.kind)), had = k => F.filter(n => risk(HAD[k], n.text) || n.words && risk(HAD[k], n.words)), text = n => `${n.text} ${n.words || ''}`, here = n => n.area === c.region || AREA(c.region).test(text(n)), placed = n => n.area || Object.keys(window.KNOW.REGIONS).some(r => AREA(r).test(text(n)));
+  const pain = M.lastGiven?.(rec, c)?.n ?? c.scores?.at(-1)?.pain ?? 0, risk = window.HONEST?.risk || ((re, s) => re.test(s) ? 'yes' : ''), F = M.riskFacts(rec), KEYS = { grim: ['cancer'], weak: ['bones', 'steroid'], op: ['op'], baby: ['baby'], hurt: ['hurt'] }, had = k => F.filter(n => KEYS[k]?.includes(n.own) || risk(HAD[k], n.text) || n.words && risk(HAD[k], n.words)), text = n => `${n.text} ${n.words || ''}`, here = n => n.area === c.region || AREA(c.region).test(text(n)), placed = n => n.area || Object.keys(window.KNOW.REGIONS).some(r => AREA(r).test(text(n)));
   if (pain >= 7) put(`Your pain is ${pain} out of 10 now.`, acts);
   if (c.a?.onset === 'sudden' && c.a?.since === 'new' && M.ago(c.sinceAt || c.at) < 14) put('It only just happened. Give it the first two weeks.', acts);
-  if (had('hurt').some(n => here(n) && agoOf(n) != null && agoOf(n) < 14)) put('You hurt it less than two weeks ago.', acts);
+  if (had('hurt').some(n => here(n) && (agoOf(n) ?? (n.own ? M.ago(n.at) : null)) != null && (agoOf(n) ?? M.ago(n.at)) < 14)) put('You hurt it less than two weeks ago.', acts);
   if (rec.limits && (rec.limits.text || w?.limitsOf?.(rec).length)) put('You were given limits, and a check could break them.', acts);
   if (['limit', 'now'].includes(rec.health)) put('A doctor limits your exercise.', x => /^strong_/.test(x.id) || STANDS(x) || ids('move_back_pressups')(x));
   if (LEG.includes(c.region) && w?.boneWait?.(rec, c)) put('Another spot waits until someone has checked the bone, so no standing or one-leg checks.', STANDS);
@@ -88,7 +89,13 @@ function barsOf(c, rec) {
   if (had('tips').length) put('You told me about your balance.', ONELEG);
   return L;
 }
-const open1 = (x, c, rec, { partner }) => x.region === c.region && (partner || x.who !== 'partner') && !(rec.hands || []).some(r => r.ex === x.id && r.cid === c.id && M.ago(r.at) <= 14) && !(rec.skipEx || []).includes(x.id);
+// A check has to be about the part that hurts: the front of the thigh is not the back, the upper arm is not the elbow, the groin is not the side of the hip.
+const PLACES = { thigh: [/^quad/, /^hamstring|^gluteal/, /^adductors/], arm: [/^(biceps|triceps)/, /^forearm/, /^hands/], shin: [/^tibialis/, /^calves/, /^(ankles|foottop|football)/, /^feet/] }, ALSOAT = { 'where.sole': 'feet', 'where.heelback': 'ankles', 'where.shin': 'tibialis', 'where.top': 'foottop', 'where.ball': 'football', 'where.sitbone': 'hamstring' };
+function atSpot(x, c) {
+  const has = K.clues(c, { tests: [], hands: [] }), z = [...has].flatMap(k => k.startsWith('z.') ? [k.slice(2)] : ALSOAT[k] ? [ALSOAT[k]] : []); if (!z.length) return true;
+  if (c.region === 'hip') return !(z.every(v => v === 'adductors') && (x.zones || []).every(v => v === 'gluteal-medius')); const P = PLACES[c.region]; if (!P) return true; return P.some(re => z.some(v => re.test(v)) && (x.zones || []).some(v => re.test(v)));
+}
+const open1 = (x, c, rec, { partner }) => x.region === c.region && atSpot(x, c) && (partner || x.who !== 'partner') && !(rec.hands || []).some(r => r.ex === x.id && r.cid === c.id && M.ago(r.at) <= 14) && !(rec.skipEx || []).includes(x.id);
 const allowed = (x, c, rec, opt) => open1(x, c, rec, opt) && !(opt.bars || barsOf(c, rec)).some(b => b.no(x));
 // Why some checks for this spot are missing today, in plain words.
 const kept = (c, rec, opt = { partner: true }) => { const l = EX().filter(x => open1(x, c, { ...rec, hands: [], skipEx: [] }, opt)); return barsOf(c, rec).filter(b => l.some(b.no)).map(b => b.say); };
@@ -101,7 +108,8 @@ function nextCheck(c, rec, opt = {}) {
   opt = { ...opt, bars: barsOf(c, rec) };
   const safe = guard(c, rec, opt); if (safe) return { x: safe, g: 1, safe: true, why: 'This one looks for a sign that someone should see you soon. It comes before anything about the cause.', left: 2 };
   const l = rank(c, rec).filter(x => x.share >= .02), L = [...l, { p: null, share: l.other ?? Math.max(.02, 1 - l.reduce((s, x) => s + x.share, 0)) }], sum = L.reduce((s, x) => s + x.share, 0); L.forEach(x => { x.share /= sum; });
-  const all = EX().filter(x => allowed(x, c, rec, opt)).map(x => ({ x, g: gain(x, L) + (x.red ? .004 : 0) })).sort((a, b) => b.g - a.g), best = all[0]; if (!best || best.g < .008) return null;
+  const all = EX().filter(x => allowed(x, c, rec, opt)).map(x => ({ x, g: gain(x, L) + (x.red ? .004 : 0) })).sort((a, b) => b.g - a.g), best = all[0]; if (!best || best.g < .008) { // nothing would change the order, but a best guess has to be earned by a check
+    const id = l[0]?.p.id, t = l[0]?.share >= .3 && !backed(c, rec, id) && all.map(a => ({ ...a, f: Math.max(...a.x.answers.map(v => v.fit?.[id] || 0)) })).filter(a => a.f >= 1).sort((a, b) => b.f - a.f || b.g - a.g)[0]; return t ? { x: t.x, g: t.g, why: `It tests my best guess, ${low(l[0].p.n)}. I say what your answer means after you give it.`, left: 1 } : null; }
   return { x: best.x, g: best.g, why: whyThis(best.x, l), left: all.filter(a => a.g >= .008).length };
 }
 const low = s => s[0].toLowerCase() + s.slice(1);
@@ -114,13 +122,13 @@ function whyThis(x, l) {
 function record(rec, c, x, v, side) {
   const before = rank(c, rec), a = x.answers.find(a => a.v === v); (rec.hands ||= []); rec.hands = rec.hands.filter(r => !(r.ex === x.id && r.cid === c.id && r.at === M.day()));
   const r = { id: 'h' + Date.now().toString(36) + Math.random().toString(36).slice(2, 4), ex: x.id, cid: c.id, name: x.name, area: x.region, side: side || c.side || '', who: x.who === 'partner' ? 'partner' : 'self', v, t: a.t, at: M.day() }; rec.hands.push(r);
-  return { r, a, ...shiftOf(before, rank(c, rec)) };
+  const now = board(c, rec); return { r, a, ...shiftOf(before, rank(c, rec)), lost: now.lost, how: now.list[0]?.how };
 }
 function shiftOf(a, b) {
   const s = (l, id) => l.find(x => x.p.id === id)?.share || 0, d = b.map(x => ({ p: x.p, d: x.share - s(a, x.p.id) })).sort((x, y) => Math.abs(y.d) - Math.abs(x.d)), big = d.filter(x => Math.abs(x.d) >= .04).slice(0, 2);
   return { flipped: a[0] && b[0] && a[0].p.id !== b[0].p.id ? b[0].p : null, moves: big.map(x => ({ n: x.p.n, up: x.d > 0, much: Math.abs(x.d) >= .15 })) };
 }
-const moveText = m => m.flipped ? `That changes my best guess. Now it is ${low(m.flipped.n)}.` : m.moves.length ? m.moves.map(x => `${x.much ? 'Much ' : 'A bit '}${x.up ? 'more' : 'less'} likely now: ${low(x.n)}.`).join(' ') : 'That fits, but it doesn’t change the picture.';
+const moveText = m => m.flipped && m.lost ? `This moves ${low(m.flipped.n)} up, but I still can’t tell. Nothing I know fits well yet.` : m.flipped && !/best/.test(m.how || 'best') ? `Now ${low(m.flipped.n)} comes first, but it is only a possible fit.` : m.flipped ? `That changes my best guess. Now it is ${low(m.flipped.n)}.` : m.moves.length ? m.moves.map(x => `${x.much ? 'Much ' : 'A bit '}${x.up ? 'more' : 'less'} likely now: ${low(x.n)}.`).join(' ') : 'That fits, but it doesn’t change the picture.';
 const cap = s => s[0].toUpperCase() + s.slice(1);
 
 // ---------- marking its own work ----------

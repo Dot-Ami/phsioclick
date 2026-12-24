@@ -526,6 +526,8 @@ function ownLift(o, touch, n) {
   if (high && touches(o, n)) return ['Change', `Your ${sp} flares easily. Go lighter, and stop well before it hurts.`];
   return null;
 }
+// Rounding and twisting the back is what a thin spine bone tolerates least.
+const ROUNDS = new Set(['cat_camel', 'rock_back', 'knee_hug', 'chair_extension', 'roll_upper_back', 'ball_upper_back']);
 // What rules a move out for this person today. Returns null when it is fine, true when it has nothing to do with their spot. soft: a reason to pick something else, not a reason to stop.
 function gates(c, rec, x, mine = triesFor(c, rec).map(t => ({ t, v: verdict(t) })), solo) {
   const has = x.has, prefs = rec.prefs || {}, nv = !!nerve(x), fr = !!fresh(x), L = level(c, rec, x, mine), sore = new Set(soreOf(c)), zone = (c.zones || []).join(' '), front = c.region === 'thigh' && /\bquad/.test(zone) && !/hamstring/.test(zone), back = c.region === 'thigh' && /hamstring/.test(zone) && !/\bquad/.test(zone);
@@ -533,15 +535,17 @@ function gates(c, rec, x, mine = triesFor(c, rec).map(t => ({ t, v: verdict(t) }
   const sorebone = bone(x), rest = solo ? () => null : others(c, rec), nvOpen = nerve(x) && !nerveSeen(x), spots = [...has].filter(k => k.startsWith('z.')), armOff = c.region === 'arm' && spots.length > 0 && spots.every(z => /^z\.(biceps|triceps|hands)/.test(z)) && (!x.pats.length || spots.every(z => z === 'z.hands'));
   // A numb patch or a weak spot found by a check stands for the answer they never gave.
   const isSo = k => has.has(k) || (k === 'feel.tingling or numb' || k === 'where.tingle') && (has.has('hand.numb') || has.has('hand.weak')) || k === 'where.far' && has.has('hand.far');
+  const frail = !!window.MEM?.risksOf && ['bones', 'steroid'].some(k => window.MEM.risksOf(rec)[k]);
   const gate = id => {
     const v = MV[id], m = K.MOVES[id], no = (say, when, late) => ({ say, when, late }); if (armOff && !solo) return true; if (sorebone) return no('That sore spot on the bone comes first.', 'once ' + LOOKBONE); if (nvOpen && id === 'wall_sit') return no('It works the leg hard, and a nerve may be involved.', 'once ' + CHECKED);
     if (v.only && !v.only.some(isSo) || front && SIDEOF.back.includes(id) || back && SIDEOF.front.includes(id)) return true;
     if ((prefs.avoid || []).includes(id)) return { ...no('You asked me to leave it out.'), pick: 1 };
     const y = named(id, mine); if (y?.t.result === 'worse') return no(`You told me ${y.t.what.toLowerCase()} made it worse.`, 'only if the rest feels easy, and lighter'); if (y?.v.k === 'failed') return { ...no(`You gave ${y.t.what.toLowerCase()} a fair try and nothing changed.`), soft: 1 };
     if (spent.has(id)) return { ...no('You did it for weeks in my routine and nothing changed.'), soft: 1 };
+    if (frail && ROUNDS.has(id)) return no('You told me about weak bones, steroid pills or a break in your spine, so I leave out moves that round or bend the back hard.', 'once a doctor or physiotherapist says it is fine');
     if (rec.health === 'limit' && id !== 'walk') return no('A doctor limits your exercise.', 'once they say more is fine');
     if (v.way === 'press' && rec.nopress === 'yes') return no('You told me something makes hard pressing risky for you.', 'once a doctor or pharmacist says it is fine');
-    if (m.need && prefs.noKit) return { ...no(`It needs a ${m.need}, and you told me you have no equipment.`), pick: 1 };
+    if (m.need && (prefs.noKit && window.MEM?.owns(rec, m.need) !== true || window.MEM?.owns(rec, m.need) === false)) return { ...no(`It needs a ${m.need}, and you told me you have ${prefs.noKit ? 'no equipment' : 'none'}.`), pick: 1 };
     if (['press', 'stretch'].includes(v.way) && warned(rec, id)) return no(WARNNO, WARNTILL);
     const wide = rest(id); if (wide) return wide;
     if (['press', 'stretch'].includes(v.way) && nv) return no('Something may be irritating a nerve, so no long holds or hard pressure for now.', 'when that has settled');
@@ -563,7 +567,7 @@ function gates(c, rec, x, mine = triesFor(c, rec).map(t => ({ t, v: verdict(t) }
 // Facts that protect a spot: a nerve sign, a knee that locks, a fresh strain, a sore bone. The AI may add one of these, never take one away.
 const guards = (c, rec) => { const x = { c, rec, has: K.clues(c, rec) }; return [...signsOf(x), lockSign(x) && 'lock', fresh(x) && 'fresh', boneSign(x) && 'bone'].filter(Boolean); };
 function pause(rec) {
-  const r = rec.routine; if (!r) return null; if (rec.hold) return { k: 'hold', cid: null, say: 'You were told to wait with exercise.' }; const c = (rec.complaints || []).find(o => o.id === r.cid), wide = others(c, rec), x = c && ctx(c, rec), g = c ? gates(c, rec, x) : wide, was = r.lvl || { high: 1, medium: 2, low: 3 }[r.touch] || 2;
+  const r = rec.routine; if (!r) return null; if (rec.hold) return { k: 'hold', cid: null, say: 'You were told to wait with exercise.' }; const y0 = window.MEM?.needsYes?.(rec); if (y0) return { k: 'yes', of: y0.k, cid: null, say: y0.say }; const c = (rec.complaints || []).find(o => o.id === r.cid), wide = others(c, rec), x = c && ctx(c, rec), g = c ? gates(c, rec, x) : wide, was = r.lvl || { high: 1, medium: 2, low: 3 }[r.touch] || 2;
   if (c && bone(x) && boneOpen(c, rec)) return { k: 'bone', cid: c.id, say: BONESAY(c) };
   for (const it of r.items) { const q = g(it.id); if (q && q !== true && !q.soft && !(rec.health === 'limit' && it.id === 'walk' && !['bone', 'limits'].includes(q.k))) { const src = q.k && wide.list.find(y => q.k === 'bone' ? y.b : q.k === 'nerve' ? y.nv : q.k === 'lock' ? y.lock : false)?.o; return { k: ['bone', 'nerve', 'lock'].includes(q.k) ? q.k : 'change', cid: src?.id || c?.id || null, id: it.id, say: q.say }; } }
   // Their own answers now say this kind of treatment has to wait (a fresh strain, a flare): what a new plan would leave out, the old one doesn't keep.

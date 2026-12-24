@@ -1,3 +1,3 @@
 // Stand-in for window.claude, for testing only. window.__script = array of answers or functions.
-window.__calls=[];window.__script=window.__script||[];
-window.claude={use:async n=>{ if(n==='sample') return async(input,o)=>{window.__calls.push(input);const a=window.__script.shift()||'Got it.\n@@@\n{}';if(a.code)throw a;let t='';for(const w of a.split(/(?<= )/)){t+=w;o.onText?.({text:t});await new Promise(r=>setTimeout(r,2));}return {text:a,truncated:false}}; return null;}};
+window.__calls=[];window.__jcalls=[];window.__script=window.__script||[];
+window.claude={use:async n=>{ if(n==='sample') {const f=async(input,o)=>{window.__calls.push(input);const a=window.__script.shift()||'Got it.\n@@@\n{}';if(a.code)throw a;let t='';for(const w of a.split(/(?<= )/)){t+=w;o.onText?.({text:t});await new Promise(r=>setTimeout(r,2));}return {text:a,truncated:false}}; if(window.__json)f.json=async(input,o)=>{window.__jcalls.push(input);const r=await window.__json(input,o);if(r?.code)throw r;return typeof r==='string'?JSON.parse(r):r};return f;} return null;}};

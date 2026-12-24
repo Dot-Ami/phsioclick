@@ -18,4 +18,21 @@ let seen=0;for(let k=0;k<100;k++)if((tr(i=>Math.max(0,Math.round((i<30?6:3)+(rnd
 const F=(t,q)=>H.fact({kind:'condition',text:cap(q.replace(/^\S+ (a |his |her |their )?/,'')),quote:q,who:'me'},[t]).do,cap=x=>x[0].toUpperCase()+x.slice(1);
 for(const [t,q] of [['my flatmate has a slipped disc and swears by planks','has a slipped disc'],['the guy at my gym has a slipped disc','has a slipped disc'],['my yoga teacher has osteoporosis','has osteoporosis'],['my brother in law has gout and says cherries help','has gout'],['my boss has sciatica, sounds awful','has sciatica']])ok(F(t,q)!=='save','held back, about someone else: '+t+' ('+F(t,q)+')');
 for(const [t,q] of [['I have a slipped disc','have a slipped disc'],['my doctor says I have osteoporosis','have osteoporosis'],['like my dad I have gout','have gout']])ok(F(t,q)==='save','kept, about them: '+t+' ('+F(t,q)+')');
+// 5. checks and guesses fit the spot that was tapped
+const Z=(region,zones,a={},o={})=>{const r=R(region,{zones:zones.map(z=>z+'|right'),a,...o});return [r.complaints[0],r]},ids=(c,r)=>T.every(c,r).map(x=>x.id),lead=(c,r)=>T.board(c,r);
+{let [c,r]=Z('shin',['feet'],{onset:'sudden',worse:['stand'],where:['top']},{foottop:1});ok(K.judge(c,r)[0]?.p.id!=='heel'&&!lead(c,r).list.slice(0,1).some(x=>x.p.id==='heel'&&/best/.test(x.how)),'the top of the foot is not called a sore heel');ok(!ids(c,r).includes('press_heel_spot'),'and no heel check for it');
+[c,r]=Z('shin',['feet'],{worse:['first','stand'],where:['sole'],morning:'short'});ok(K.judge(c,r)[0]?.p.id==='heel','under the heel still is');
+[c,r]=Z('hip',['adductors'],{worse:['stairs'],step:'yes'});ok(lead(c,r).list[0]?.p.id!=='glutetendon'&&!ids(c,r).includes('press_side_hip'),'a groin is not called side-of-hip tendons: '+lead(c,r).list[0]?.p.id);
+[c,r]=Z('hip',['gluteal-medius'],{worse:['stairs','lying']});ok(K.judge(c,r)[0]?.p.id==='glutetendon','the side of the hip still is');
+[c,r]=Z('thigh',['quad-rectus-femoris'],{onset:'sudden',worse:['sprint']});let l=ids(c,r);ok(l.length&&!l.some(x=>/sitting|sit_bone|bridge|heel_dig|hamstring/.test(x)),'front of the thigh gets no checks for the back of it: '+l.join(', '));
+[c,r]=Z('arm',['biceps'],{onset:'sudden',worse:['lift']});l=ids(c,r);ok(!l.some(x=>{const z=w.EXAM.find(e=>e.id===x).zones||[];return z.length&&z.every(v=>v==='forearm'||v==='hands')}),'the upper arm gets no elbow checks: '+l.join(', '));
+ok(/still can’t tell/.test(T.moveText({flipped:{n:'Overworked forearm tendons'},lost:true,l:[]})),'a cause that moves up while nothing fits is not called a best guess')}
+// 6. weak bones, a pregnancy or an operation change the plan, whatever words were used
+const withRisk=(region,k,text,o={})=>{const r=R(region,o);r.risks={[k]:{t:text,at:day(0),w:Date.now()}};return r},ROUND=['cat_camel','rock_back','knee_hug','chair_extension','roll_upper_back','ball_upper_back'];
+for(const g of ['upback','back','neck']){const r=withRisk(g,'bones','on fosamax for my bones'),q=W.choose(r.complaints[0],r,{});ok(!q.picked.some(m=>ROUND.includes(m.id)),`weak bones, ${g}: nothing that rounds or bends the back hard`)}
+for(const [k,t2] of [['baby','9 weeks preggo'],['op','had an op on my knee last month']]){const r=withRisk('knee',k,t2);r.routine={id:'r',cid:'c1',items:[{id:'heel_slide',sets:2,reps:8}],at:day(3),touch:'medium'};ok(W.pause(r)?.k==='yes'&&W.pause(r).of===k,`${k}: the routine waits for a professional`);r.yes={[k]:{at:day(0),v:'ok',w:1}};ok(W.pause(r)?.k!=='yes',`${k}: and goes on after their yes`);if(k==='baby'){r.yes.baby.at=day(95);ok(W.pause(r)?.k==='yes','a yes for a pregnancy is asked again after three months')}}
+{const r=R('knee');r.notes=[{id:'n',kind:'injury',text:'Knee operation in 2015',by:'said',at:day(1)}];ok(!M.needsYes(r),'an old operation asks nothing')}
+// 7. words that sound like it but are not
+const {serious}=K;for(const t of ['had a heart attack when i saw my gym bill','my uncle had a heart attack at xmas','my boss had a stroke last week'])ok(!H.RISKS.heart.test(serious(t)),'no heart condition from: '+t);for(const t of ['had a heart attack in 2015','i had a stroke last year'])ok(H.RISKS.heart.test(serious(t)),'but from: '+t);
+ok(K.DANGER.some(d=>d.re.test('my foot has gone cold and white')),'a cold, white foot is a danger sign');
 console.log(bad?bad+' BAD':'ALL FINE');process.exitCode=bad?1:0;

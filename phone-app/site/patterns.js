@@ -69,15 +69,27 @@ function jump(y) {
   const s = y.slice(-60), n = s.length, a = s.slice(0, Math.min(10, n - 7)), b = s.slice(-7); if (a.length < 3) return { z: 0, d: 0 }; const sd = Math.max(.6, Math.sqrt((sway(a) + sway(b)) / (a.length + b.length - 2)));
   return { z: (mean(b) - mean(a)) / (sd * 1.4 * Math.sqrt(1 / a.length + 1 / b.length)), d: mean(b) - mean(a), was: mean(a), now: mean(b), sd };
 }
+// Every day with a pain number: the check-ins, and what they said in the chat. Two on one day: the later one counts.
+function numbers(rec, c) {
+  const m = new Map(); for (const [d, v] of Object.entries(rec.days || {})) if (v?.p?.[c.id] != null) m.set(d, { d, y: v.p[c.id], t: v.ft?.['p.' + c.id] ?? v.t ?? 0 });
+  for (const s of c.scores || []) { const o = m.get(s.at); if (!o || (s.t || 0) >= o.t) m.set(s.at, { d: s.at, y: s.pain, t: s.t || 0 }); } return [...m.values()].sort((a, b) => a.d < b.d ? -1 : 1);
+}
+const on1 = d => { const n = M().ago(d); return n < 1 ? 'today' : n < 2 ? 'yesterday' : `on ${M().date(d).toLocaleDateString('en-US', { month: 'short', day: 'numeric' })}`; }, apart = (a, b) => Math.round((M().date(b) - M().date(a)) / 864e5), wk = n => n < 14 ? `${n} days` : `about ${Math.round(n / 7)} weeks`;
 function trend(rec, c) {
-  const s = series(rec, c.id), sc = (c.scores || []).map(x => ({ d: x.at, y: x.pain })), all = s.length >= 5 ? s : [...new Map([...sc, ...s].map(x => [x.d, x])).values()].sort((a, b) => a.d < b.d ? -1 : 1);
-  if (!all.length) return { k: 'none', say: 'No pain number yet. One tap a day is enough.' };
-  if (all.length < 2) return { k: 'none', say: 'One number so far. I need a few more before I can see a direction.' };
-  if (s.length < 10) { const d = all.at(-1).y - all[0].y; return { k: 'early', d, say: `${d ? `From ${all[0].y} to ${all.at(-1).y}` : `${all[0].y} then, ${all.at(-1).y} now`}. ${s.length < 5 ? 'Five check-ins would tell me how much it normally wobbles.' : `${10 - s.length} more check-in${s.length === 9 ? '' : 's'} and I can start to tell a real change from a wobble.`}` }; }
-  const y = s.map(x => x.y), j = jump(y), j4 = jump(y.slice(0, -4)), d = r1(j.d), wob = r1(mean(y.slice(-30).slice(1).map((v, i) => Math.abs(v - y.slice(-30)[i])))), was = r1(j.was ?? mean(y)), now = r1(j.now ?? mean(y.slice(-7))), out = { d, wob, now, was }, way = d < 0 ? 'lower' : 'higher', wobbles = wob ? `It moves about ${wob} from one check-in to the next.` : 'It has been the same at every check-in lately.';
-  if (Math.abs(j.d) >= 1 && Math.abs(j.z) >= 2.6 && j4.z * j.z > 0 && Math.abs(j4.z) >= 1.9) return { ...out, k: d < 0 ? 'down' : 'up', say: `It averaged ${was} before and ${now} over the last week, and it has held. That is more than your usual ups and downs, so I count it as ${d < 0 ? 'better' : 'worse'}.` };
-  if (Math.abs(j.d) >= 1 && Math.abs(j.z) >= 1.9) return { ...out, k: 'maybe', say: `The last week looks ${way}: about ${now}, and ${was} before. It can still be a normal wobble. If it holds, I will say so.` };
-  return { ...out, k: 'flat', say: `${wobbles} About ${was} before and ${now} over the last week, so no clear change yet.` };
+  const all = numbers(rec, c), n = all.length; if (!n) return { k: 'none', say: 'No pain number yet. One tap a day is enough.' };
+  const last = all.at(-1), old = M().ago(last.d); if (n < 2) return { k: 'none', say: 'One number so far. I need a few more before I can see a direction.' };
+  if (n < 10) { const a = all[0], d = last.y - a.y, more = 10 - n; return { k: 'early', d, say: `${d ? `From ${a.y} ${on1(a.d)} to ${last.y} ${on1(last.d)}` : `${a.y} ${on1(a.d)}, and ${last.y} ${on1(last.d)}`}. ${n < 5 ? 'Five check-ins would tell me how much it normally wobbles.' : `${more} more check-in${more === 1 ? '' : 's'} and I can start to tell a real change from a wobble.`}` }; }
+  // A long silence says nothing about how it went. What came before it is not "the last week".
+  const y = all.map(x => x.y), steps = all.slice(1).map((x, i) => apart(all[i].d, x.d)), far = Math.max(14, 3 * median(steps.slice(-30))), cut = steps.findLastIndex(x => x > far) + 1, run = all.slice(cut);
+  if (old > far) return { k: 'old', say: `The last number I have is ${last.y}, ${on1(last.d)}. That is ${wk(old)} ago, so I can’t say how it goes now.` };
+  if (cut && run.length < 7) { const b = r1(mean(y.slice(Math.max(0, cut - 7), cut))); return { k: 'gap', say: `${last.y} ${on1(last.d)}. Before a break of ${wk(steps[cut - 1])} it was around ${b}. ${7 - run.length} more check-in${run.length === 6 ? '' : 's'} and I can say whether that is a real change.` }; }
+  const j = jump(y), j4 = jump(y.slice(0, -4)), d = r1(j.d), wob = r1(mean(y.slice(-30).slice(1).map((v, i) => Math.abs(v - y.slice(-30)[i])))), was = r1(j.was ?? mean(y)), now = r1(j.now ?? mean(y.slice(-7))), out = { d, wob, now, was }, lower = d < 0, wobbles = wob ? `It moves about ${wob} from one check-in to the next.` : 'It has been the same at every check-in lately.';
+  const from = all.at(-7).d, week = M().ago(from) <= 8, over = week ? 'over the last week' : `over your last 7 numbers, since ${on1(from).replace(/^on /, '')}`, It = week ? 'The last week looks' : `Your last 7 numbers, since ${on1(from).replace(/^on /, '')}, look`, clear = Math.abs(j.d) >= 1 && Math.abs(j.z) >= 1.9;
+  // The newest number is back where it came from: then it did not hold, whatever the average says.
+  if (clear && Math.abs(last.y - j.was) < Math.abs(last.y - j.now)) return { ...out, k: 'turn', say: `It averaged ${was} before and ${now} ${over}, but the newest number is ${last.y}. So I don’t call it ${lower ? 'better' : 'worse'} yet.` };
+  if (clear && Math.abs(j.z) >= 2.6 && j4.z * j.z > 0 && Math.abs(j4.z) >= 1.9) return { ...out, k: lower ? 'down' : 'up', say: `It averaged ${was} before and ${now} ${over}, and it has held. That is more than your usual ups and downs, so I count it as ${lower ? 'better' : 'worse'}.` };
+  if (clear) return { ...out, k: 'maybe', say: `${It} ${lower ? 'lower' : 'higher'}: about ${now}, and ${was} before. It can still be a normal wobble. If it holds, I will say so.` };
+  return { ...out, k: 'flat', say: `${wobbles} About ${was} before and ${now} ${over}, so no clear change yet.` };
 }
 function flares(rec, c) { const s = series(rec, c.id); if (s.length < 10) return []; const m = median(s.map(x => x.y)), w = 1.48 * median(s.slice(1).map((x, i) => Math.abs(x.y - s[i].y))) || 1; return s.filter(x => x.y >= m + Math.max(2, w * 1.5)); }
 
@@ -120,5 +132,5 @@ const links = rec => LINKS.map(l => { let f = null; try { f = l.f(rec); } catch 
 // Popular claims the app and the AI must not make: studies do not back them.
 const BLOCKED = ['slouching or posture causes back or neck pain', 'a forward head or "text neck" causes neck pain', 'rounded shoulders or a shoulder blade that moves wrong causes shoulder pain', 'weak or "switched off" glutes caused the knee or back pain', 'the pelvis is tilted, twisted or out of place', 'a slightly shorter leg or flat feet causes this', 'tight hamstrings cause back pain', 'one side being stronger means you will get hurt', 'fascia lines carry a problem from one body part to another', 'the weather is making joints ache', 'stored emotion or an organ tightens a muscle', 'an old ankle sprain caused this', 'it is all stress'];
 
-window.PAT = { jump, HABITS, LOOKS, series, look, own, pairs, trend, flares, waiting, links, LINKS, BLOCKED, family, again, level, median };
+window.PAT = { numbers, jump, HABITS, LOOKS, series, look, own, pairs, trend, flares, waiting, links, LINKS, BLOCKED, family, again, level, median };
 }
