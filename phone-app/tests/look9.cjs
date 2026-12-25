@@ -1,0 +1,5 @@
+const {run,seed}=require('./h.cjs'),{three,chats}=require('./three.cjs');const [scheme,tag]=[process.argv[2]||'light',process.argv[3]||'n'];
+(async()=>{const e=await run(async p=>{p.setDefaultTimeout(9000);const W=t=>p.waitForTimeout(t);await seed(p,{rec:three(),chat:undefined,chats:chats()});await p.waitForFunction(()=>document.querySelector('#body.d3'),{timeout:20000}).catch(()=>console.log('no 3D'));
+ await p.click('nav [data-go=issues]');await p.locator('.you:visible').first().click();await p.locator('.tone').nth(4).click();await p.locator('#record summary:has-text("Where the 3D")').click();await p.locator('.tones').scrollIntoViewIfNeeded();await p.evaluate(()=>{const r=document.querySelector('#record');r.scrollTop=r.scrollHeight});await W(400);await p.screenshot({path:`look/${tag}9_tone.png`});
+ await p.click('nav [data-go=body]');await p.click('#views button:has-text("Skin")');await W(900);await p.screenshot({path:`look/${tag}9_skin.png`});await p.click('#flip');await W(1200);await p.screenshot({path:`look/${tag}9_back.png`});
+},{scheme});console.log(e.length?e:'no errors')})();

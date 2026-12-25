@@ -1,0 +1,447 @@
+{
+ "lines": [
+  {
+   "id": "back",
+   "n": "Back line, foot to back of the head",
+   "l": "Superficial back line",
+   "parts": [
+    "Plantar aponeurosis",
+    "Calcaneal tendon",
+    "Medial head of gastrocnemius",
+    "Lateral head of gastrocnemius",
+    "Semimembranosus muscle",
+    "Semitendinosus muscle",
+    "Long head of biceps femoris",
+    "Iliocostalis lumborum muscle",
+    "Longissimus thoracis muscle",
+    "Iliocostalis thoracis muscle",
+    "Spinalis thoracis muscle",
+    "Iliocostalis colli muscle",
+    "Longissimus colli muscle",
+    "Spinalis colli muscle",
+    "Longissimus capitis muscle",
+    "Spinalis capitis muscle"
+   ],
+   "cross": 0,
+   "ev": "strong",
+   "say": "A 2016 review of 14 dissection studies found tissue joining every link it checked, from the sole of the foot to the long back muscles. A small 1995 study found that the link at the heel thins out with age.",
+   "means": "In healthy people, stretching or hands-on treatment of one part of this line can let another part bend further for a short time. That does not show that one sore spot caused another, and proof that it eases pain is still weak.",
+   "src": [
+    {
+     "t": "What is evidence-based about myofascial chains: a systematic review, 2016",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/26281953/"
+    },
+    {
+     "t": "Force passing along myofascial chains: a systematic review, 2016",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5341578/"
+    },
+    {
+     "t": "Achilles tendon and plantar fascia in different age groups, 1995",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/7550955/"
+    },
+    {
+     "t": "Far-off flexibility effects along the back chain: review of trials, 2026",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13812737/"
+    },
+    {
+     "t": "Remote hands-on treatment along the back line: review of trials, 2026",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41773603/"
+    }
+   ]
+  },
+  {
+   "id": "front",
+   "n": "Front line, toes to neck",
+   "l": "Superficial front line",
+   "parts": [
+    "Extensor digitorum longus",
+    "Extensor hallucis longus",
+    "Tibialis anterior muscle",
+    "Rectus femoris muscle",
+    "Rectus abdominis muscle",
+    "Sternocleidomastoid muscle"
+   ],
+   "cross": 0,
+   "ev": "none",
+   "say": "A 2016 review looked at 7 dissection studies and could not confirm a single link in this line. A 2025 review also says it has not been backed up.",
+   "means": "This line gives no good reason to link a sore shin with a sore belly or neck. Look at each sore spot on its own.",
+   "src": [
+    {
+     "t": "What is evidence-based about myofascial chains: a systematic review, 2016",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/26281953/"
+    },
+    {
+     "t": "Myofascial continuity: review of anatomical and functional evidence, 2025",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41316622/"
+    }
+   ]
+  },
+  {
+   "id": "side",
+   "n": "Side line, outer shin to neck",
+   "l": "Lateral line",
+   "parts": [
+    "Fibularis brevis muscle",
+    "Fibularis longus muscle",
+    "Iliotibial tract",
+    "Tensor fasciae latae",
+    "Gluteus maximus muscle",
+    "External abdominal oblique muscle",
+    "Internal abdominal oblique muscle",
+    "External intercostal muscles",
+    "Internal intercostal muscles",
+    "Splenius capitis muscle",
+    "Sternocleidomastoid muscle"
+   ],
+   "cross": 0,
+   "ev": "weak",
+   "say": "A 2016 review could confirm only 2 of the 5 links in this line. A separate study of 14 legs found that the outer thigh band blends into the wrapping of the outer shin.",
+   "means": "Sore spots on the outer thigh and outer shin may share some pull, but that study did not measure how much. The whole line from shin to neck has not been shown, so it cannot explain a sore hip and a sore neck.",
+   "src": [
+    {
+     "t": "What is evidence-based about myofascial chains: a systematic review, 2016",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/26281953/"
+    },
+    {
+     "t": "Outer thigh band and outer shin wrapping: anatomy study, 2016",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/26522465/"
+    }
+   ]
+  },
+  {
+   "id": "spiral",
+   "n": "Spiral line, around the body and down to the shin",
+   "l": "Spiral line",
+   "parts": [
+    "Splenius capitis muscle",
+    "Splenius colli muscle",
+    "Internal abdominal oblique muscle",
+    "Tensor fasciae latae",
+    "Iliotibial tract",
+    "Tibialis anterior muscle",
+    "Fibularis longus muscle",
+    "Long head of biceps femoris",
+    "Iliocostalis lumborum muscle",
+    "Longissimus thoracis muscle",
+    "Longissimus colli muscle",
+    "Longissimus capitis muscle"
+   ],
+   "cross": 1,
+   "far": [
+    "Rhomboid minor muscle",
+    "Rhomboid major muscle",
+    "Serratus anterior muscle",
+    "External abdominal oblique muscle"
+   ],
+   "ev": "moderate",
+   "say": "A 2016 review of 21 dissection studies confirmed 5 of the 9 links in this line. The full loop around the body has not been shown.",
+   "means": "Two sore spots can both sit on this path by chance. The line cannot tell you that one is causing the other, so check each spot by itself.",
+   "src": [
+    {
+     "t": "What is evidence-based about myofascial chains: a systematic review, 2016",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/26281953/"
+    },
+    {
+     "t": "Myofascial continuity: review of anatomical and functional evidence, 2025",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41316622/"
+    }
+   ]
+  },
+  {
+   "id": "arm_front",
+   "n": "Front of the arm, chest to forearm",
+   "l": "Ventral arm chain",
+   "parts": [
+    "Sternocostal head of pectoralis major muscle",
+    "Clavicular head of pectoralis major muscle",
+    "Short head of biceps brachii",
+    "Long head of biceps brachii",
+    "Humeral head of flexor carpi ulnaris",
+    "Ulnar head of flexor carpi ulnaris",
+    "Brachioradialis muscle",
+    "Supinator"
+   ],
+   "cross": 0,
+   "ev": "moderate",
+   "say": "A 2019 review found 5 dissection studies that show tissue joining the chest muscle, the front of the upper arm and the forearm.",
+   "means": "A tight chest and an achy forearm may sit on joined tissue. The review says we still do not know how much this matters when you move, so it is not proof that one caused the other.",
+   "src": [
+    {
+     "t": "Myofascial chains of the upper limb: a systematic review, 2019",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/31226229/"
+    }
+   ]
+  },
+  {
+   "id": "arm_back",
+   "n": "Back of the arm, shoulder blade to forearm",
+   "l": "Dorsal arm chain",
+   "parts": [
+    "Latissimus dorsi muscle",
+    "Teres minor muscle",
+    "Infraspinatus muscle",
+    "Long head of triceps brachii",
+    "Lateral head of triceps brachii",
+    "Medial head of triceps brachii",
+    "Anconeus muscle",
+    "Humeral head of extensor carpi ulnaris",
+    "Ulnar head of extensor carpi ulnaris"
+   ],
+   "cross": 0,
+   "ev": "moderate",
+   "say": "A 2019 review found 6 dissection studies that show tissue joining the back of the shoulder, the back of the upper arm and the back of the forearm.",
+   "means": "Sore spots at the back of the shoulder and near the elbow may sit on joined tissue. The review says we still do not know how much this matters when you move, so treat it as a clue and not as the cause.",
+   "src": [
+    {
+     "t": "Myofascial chains of the upper limb: a systematic review, 2019",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/31226229/"
+    }
+   ]
+  },
+  {
+   "id": "back_cross",
+   "n": "Back cross line, one side of the back to the other hip",
+   "l": "Back functional line",
+   "parts": [
+    "Latissimus dorsi muscle"
+   ],
+   "cross": 1,
+   "far": [
+    "Gluteus maximus muscle",
+    "Vastus lateralis muscle"
+   ],
+   "ev": "strong",
+   "say": "A 2016 review of 8 dissection studies found tissue joining every link, from the broad back muscle to the opposite buttock and outer thigh. In a test of 37 living people, tensing the back muscle also shifted the resting position of the opposite hip.",
+   "means": "Some pull can pass between one side of your back and the opposite buttock. That does not prove that one sore spot caused the other, and a second 2016 review found proof of pull at only one of the two links it looked at.",
+   "src": [
+    {
+     "t": "What is evidence-based about myofascial chains: a systematic review, 2016",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/26281953/"
+    },
+    {
+     "t": "Force passing from the back muscle to the opposite buttock in living people, 2013",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/23394717/"
+    },
+    {
+     "t": "Force passing along myofascial chains: a systematic review, 2016",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5341578/"
+    }
+   ]
+  },
+  {
+   "id": "front_cross",
+   "n": "Front cross line, chest to the other inner thigh",
+   "l": "Front functional line",
+   "parts": [
+    "Sternocostal head of pectoralis major muscle",
+    "(Abdominal part of pectoralis major muscle)",
+    "Rectus abdominis muscle"
+   ],
+   "cross": 1,
+   "far": [
+    "Adductor longus"
+   ],
+   "ev": "moderate",
+   "say": "A 2016 review of 6 dissection studies found tissue joining the chest, the long belly muscle and the opposite inner thigh. A 2017 dissection of 7 bodies partly disagreed: it found that a small muscle in front of the long belly muscle joins the inner thigh tendon, and the long one does not.",
+   "means": "A sore lower belly and a sore groin are close neighbours, so it is fair to look at both. In a pull test on 7 bodies, the tissue on the other side barely stretched on average, so do not assume that one caused the other.",
+   "src": [
+    {
+     "t": "What is evidence-based about myofascial chains: a systematic review, 2016",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/26281953/"
+    },
+    {
+     "t": "The pyramidalis and adductor longus: a new anatomical concept, 2017",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/28866812/"
+    },
+    {
+     "t": "Adductor longus and the lower rectus sheath: anatomy and pull test, 2013",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/23553712/"
+    },
+    {
+     "t": "Force passing along myofascial chains: a systematic review, 2016",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5341578/"
+    }
+   ]
+  },
+  {
+   "id": "deep_front",
+   "n": "Deep front line, inner foot to neck",
+   "l": "Deep front line",
+   "parts": [
+    "Tibialis posterior muscle",
+    "Flexor hallucis longus",
+    "Flexor digitorum longus",
+    "Popliteus muscle",
+    "Adductor magnus",
+    "(Adductor minimus)",
+    "Adductor brevis",
+    "Adductor longus",
+    "Pubococcygeus muscle",
+    "Iliococcygeus muscle",
+    "Iliacus muscle",
+    "Psoas major",
+    "Diaphragm",
+    "Scalenus anterior muscle",
+    "Scalenus medius muscle",
+    "Scalenus posterior muscle",
+    "Longus colli muscle",
+    "Longus capitis muscle"
+   ],
+   "cross": 0,
+   "ev": "none",
+   "say": "We found no dissection study or review that tested this whole line. One 2009 paper does describe the wrapping of a deep hip muscle, the psoas, running on to the breathing muscle above and the pelvic floor below.",
+   "means": "In one small trial of 40 healthy adults, treating the side of the neck let the hip open further right after. It did not look at pain, so it does not show that a sore neck and a sore hip are linked.",
+   "src": [
+    {
+     "t": "Psoas major: review of its anatomy and function, 2009",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2796950/"
+    },
+    {
+     "t": "Treating the scalenes and hip movement: a small trial, 2020",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7708005/"
+    }
+   ]
+  }
+ ],
+ "sheets": [
+  {
+   "part": "Plantar aponeurosis",
+   "n": "Band under the foot",
+   "say": "A strong band from the heel to the toes. It holds up the arch and tightens when your toes bend up as you push off."
+  },
+  {
+   "part": "Calcaneal tendon",
+   "n": "Achilles tendon",
+   "say": "Joins the calf muscles to the heel bone. It points your foot down and works like a spring when you walk, run or jump."
+  },
+  {
+   "part": "Superficial transverse metatarsal ligament",
+   "n": "Cross band at the ball of the foot",
+   "say": "A thin band under the skin near the base of the toes. It helps keep the front of the foot from spreading too wide."
+  },
+  {
+   "part": "Flexor retinaculum of ankle",
+   "n": "Strap on the inner ankle",
+   "say": "Covers the tunnel behind the inner ankle bone. Tendons, blood vessels and a nerve pass under it to reach the sole."
+  },
+  {
+   "part": "Superior extensor retinaculum of ankle",
+   "n": "Upper strap on the front of the ankle",
+   "say": "Holds the tendons that lift the foot and toes close to the shin, so they do not bow outward."
+  },
+  {
+   "part": "Inferior extensor retinaculum of ankle",
+   "n": "Lower strap on the front of the ankle",
+   "say": "A Y-shaped strap across the top of the ankle. It keeps the foot-lifting and toe-lifting tendons in place as the foot moves."
+  },
+  {
+   "part": "Superior fibular retinaculum",
+   "n": "Upper strap on the outer ankle",
+   "say": "Keeps the two outer shin tendons in their groove behind the outer ankle bone."
+  },
+  {
+   "part": "Inferior fibular retinaculum",
+   "n": "Lower strap on the outer ankle",
+   "say": "Holds the same two outer shin tendons against the side of the heel bone."
+  },
+  {
+   "part": "Tendon of extensor digitorum longus",
+   "n": "Toe-lifting tendons",
+   "say": "Cords over the top of the foot to the four smaller toes. They lift the toes and help lift the foot."
+  },
+  {
+   "part": "Lateral patellar retinaculum",
+   "n": "Outer kneecap strap",
+   "say": "Holds the kneecap from the outer side and helps guide it as the knee bends."
+  },
+  {
+   "part": "Medial patellar retinaculum",
+   "n": "Inner kneecap strap",
+   "say": "Holds the kneecap from the inner side and helps stop it from sliding outward."
+  },
+  {
+   "part": "Iliotibial tract",
+   "n": "Outer thigh band (IT band)",
+   "say": "A thick strip in the wrapping of the thigh, from the hip to just below the knee. Two hip muscles pull on it, and it helps steady the hip and the outer knee."
+  },
+  {
+   "part": "Inguinal ligament",
+   "n": "Groin ligament",
+   "say": "A band from the front of the hip bone to the pubic bone. It is the lower edge of a belly muscle, and blood vessels, a nerve and hip muscles pass under it."
+  },
+  {
+   "part": "Iliopectineal arch",
+   "n": "Small divider at the front of the hip",
+   "say": "Splits the space under the groin ligament in two. One side holds the main hip-lifting muscle and a nerve, and the other holds the big blood vessels of the leg."
+  },
+  {
+   "part": "Linea alba",
+   "n": "Midline seam of the belly",
+   "say": "A seam from the breastbone to the pubic bone where the belly muscles of both sides meet. It can widen during pregnancy."
+  },
+  {
+   "part": "Extensor retinaculum of wrist",
+   "n": "Strap on the back of the wrist",
+   "say": "Holds down the tendons that straighten the fingers and wrist, so they do not lift up when you bend the wrist back."
+  },
+  {
+   "part": "Flexor retinaculum of wrist",
+   "n": "Strap on the palm side of the wrist",
+   "say": "Forms the roof of the carpal tunnel. The tendons that bend the fingers and thumb pass under it with one nerve."
+  },
+  {
+   "part": "Superficial transverse metacarpal ligament",
+   "n": "Cross band in the palm",
+   "say": "A thin band under the skin near the base of the fingers. It helps limit how far the fingers spread apart."
+  },
+  {
+   "part": "Cruciform part of fibrous sheath of digit of hand",
+   "n": "Crossed straps on the fingers",
+   "say": "Small crossed fibres that hold the bending tendons close to the finger bones. They fold easily, so the finger can bend."
+  }
+ ],
+ "about": [
+  {
+   "t": "Fascia is tissue that wraps and links your muscles, bones, nerves and organs from head to toe. It is made of tough fibres, water and living cells.",
+   "src": {
+    "t": "Mechanical properties and physiology of fascia: a review, 2023",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10135675/"
+   }
+  },
+  {
+   "t": "Fascia has many nerve endings. Some help you sense position and movement, and some can sense pain.",
+   "src": {
+    "t": "Fascial innervation: a systematic review, 2022",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9143136/"
+   }
+  },
+  {
+   "t": "The lines in this view show which tissues are joined. They do not show that pain travels along them, and the main review says what the lines do still needs study.",
+   "src": {
+    "t": "What is evidence-based about myofascial chains: a systematic review, 2016",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/26281953/"
+   }
+  },
+  {
+   "t": "Foam rolling may help you move more easily or hurt less for a while. There is not enough proof that it works by releasing stuck fascia.",
+   "src": {
+    "t": "Do self-myofascial release devices release myofascia? A review, 2019",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/31256353/"
+   }
+  },
+  {
+   "t": "In a trial of 30 people, one round of foam rolling or stretching did not make the outer thigh band any less stiff.",
+   "src": {
+    "t": "Foam rolling, stretching and iliotibial band stiffness: a trial, 2021",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8169023/"
+   }
+  },
+  {
+   "t": "What a \"knot\" really is has not been settled. One 2015 review said the usual knot theory was wrong, and other experts wrote back to disagree.",
+   "src": {
+    "t": "A critical evaluation of Quintner et al: missing the point, 2015",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/25892372/"
+   }
+  }
+ ]
+}

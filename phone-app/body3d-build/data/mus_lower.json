@@ -1,0 +1,1202 @@
+{
+ "Iliacus muscle": {
+  "n": "Hip bender inside the pelvis",
+  "l": "Iliacus (part of iliopsoas)",
+  "g": "hip_flexors",
+  "nv": [
+   "femoral"
+  ],
+  "rt": [
+   "L2",
+   "L3"
+  ],
+  "jt": [
+   "hip"
+  ],
+  "do": "Lifts your thigh when you climb stairs, march or swing your leg forward to walk.",
+  "deep": 2
+ },
+ "Psoas major": {
+  "n": "Deep spine-to-thigh muscle",
+  "l": "Psoas major (part of iliopsoas)",
+  "g": "hip_flexors",
+  "nv": [
+   "lumbar_branches"
+  ],
+  "rt": [
+   "L1",
+   "L2",
+   "L3"
+  ],
+  "jt": [
+   "low_back",
+   "hip"
+  ],
+  "do": "Lifts your knee toward your chest and helps you sit up from lying down.",
+  "deep": 3
+ },
+ "Gluteus medius muscle": {
+  "n": "Side of the hip muscle",
+  "l": "Gluteus medius",
+  "g": "side_glutes",
+  "nv": [
+   "superior_gluteal"
+  ],
+  "rt": [
+   "L4",
+   "L5",
+   "S1"
+  ],
+  "jt": [
+   "hip"
+  ],
+  "do": "Keeps your hips level each time you stand on one leg or take a step.",
+  "deep": 1
+ },
+ "Gluteus maximus muscle": {
+  "n": "Big buttock muscle",
+  "l": "Gluteus maximus",
+  "g": "glute_max",
+  "nv": [
+   "inferior_gluteal"
+  ],
+  "rt": [
+   "L5",
+   "S1",
+   "S2"
+  ],
+  "jt": [
+   "hip",
+   "pelvis_joint"
+  ],
+  "do": "Drives your hips straight when you stand up, climb stairs, lift or run.",
+  "deep": 0
+ },
+ "Gluteus minimus muscle": {
+  "n": "Deep side hip muscle",
+  "l": "Gluteus minimus",
+  "g": "side_glutes",
+  "nv": [
+   "superior_gluteal"
+  ],
+  "rt": [
+   "L4",
+   "L5",
+   "S1"
+  ],
+  "jt": [
+   "hip"
+  ],
+  "do": "Works under the bigger side hip muscle to steady your pelvis as you walk.",
+  "deep": 2
+ },
+ "Tensor fasciae latae": {
+  "n": "Outer front hip muscle",
+  "l": "Tensor fasciae latae",
+  "g": "outer_thigh",
+  "nv": [
+   "superior_gluteal"
+  ],
+  "rt": [
+   "L4",
+   "L5",
+   "S1"
+  ],
+  "jt": [
+   "hip",
+   "knee"
+  ],
+  "do": "Helps lift your thigh forward and out, and tightens the long band down your outer thigh.",
+  "deep": 0
+ },
+ "Piriformis muscle": {
+  "n": "Deep buttock muscle",
+  "l": "Piriformis",
+  "g": "deep_rotators",
+  "nv": [
+   "sacral_branches"
+  ],
+  "rt": [
+   "S1",
+   "S2"
+  ],
+  "jt": [
+   "hip",
+   "pelvis_joint"
+  ],
+  "do": "Turns your thigh outward and steadies your hip when you stand, walk or change direction.",
+  "deep": 2
+ },
+ "Quadratus femoris muscle": {
+  "n": "Lowest deep buttock muscle",
+  "l": "Quadratus femoris",
+  "g": "deep_rotators",
+  "nv": [
+   "sacral_branches"
+  ],
+  "rt": [
+   "L4",
+   "L5",
+   "S1"
+  ],
+  "jt": [
+   "hip"
+  ],
+  "do": "Turns your thigh outward and helps hold the ball of your hip snug in its socket.",
+  "deep": 2
+ },
+ "Inferior gemellus muscle": {
+  "n": "Small lower hip turner",
+  "l": "Inferior gemellus",
+  "g": "deep_rotators",
+  "nv": [
+   "sacral_branches"
+  ],
+  "rt": [
+   "L4",
+   "L5",
+   "S1"
+  ],
+  "jt": [
+   "hip"
+  ],
+  "do": "A small helper that turns your thigh outward and steadies your hip as you move.",
+  "deep": 2
+ },
+ "Obturator internus": {
+  "n": "Hip turner inside the pelvis",
+  "l": "Obturator internus",
+  "g": "deep_rotators",
+  "nv": [
+   "sacral_branches"
+  ],
+  "rt": [
+   "L5",
+   "S1",
+   "S2"
+  ],
+  "jt": [
+   "hip"
+  ],
+  "do": "Runs from inside your pelvis to your thigh, turns your leg outward and steadies your hip.",
+  "deep": 3
+ },
+ "Superior gemellus muscle": {
+  "n": "Small upper hip turner",
+  "l": "Superior gemellus",
+  "g": "deep_rotators",
+  "nv": [
+   "sacral_branches"
+  ],
+  "rt": [
+   "L5",
+   "S1",
+   "S2"
+  ],
+  "jt": [
+   "hip"
+  ],
+  "do": "A small helper that turns your thigh outward and steadies your hip when you stand.",
+  "deep": 2
+ },
+ "Lateral patellar retinaculum": {
+  "n": "Outer kneecap strap",
+  "l": "Lateral patellar retinaculum",
+  "g": "",
+  "nv": [],
+  "rt": [],
+  "jt": [
+   "kneecap",
+   "knee"
+  ],
+  "do": "A strong sheet that holds the outer side of your kneecap in place as your knee bends.",
+  "deep": 0
+ },
+ "Medial patellar retinaculum": {
+  "n": "Inner kneecap strap",
+  "l": "Medial patellar retinaculum",
+  "g": "",
+  "nv": [],
+  "rt": [],
+  "jt": [
+   "kneecap",
+   "knee"
+  ],
+  "do": "A strong sheet that holds the inner side of your kneecap and helps stop it sliding outward.",
+  "deep": 0
+ },
+ "Rectus femoris muscle": {
+  "n": "Middle front thigh muscle",
+  "l": "Rectus femoris (part of quadriceps)",
+  "g": "front_thigh",
+  "nv": [
+   "femoral"
+  ],
+  "rt": [
+   "L2",
+   "L3",
+   "L4"
+  ],
+  "jt": [
+   "hip",
+   "kneecap",
+   "knee"
+  ],
+  "do": "Straightens your knee and helps lift your thigh when you kick, march or climb.",
+  "deep": 0
+ },
+ "Vastus lateralis muscle": {
+  "n": "Outer front thigh muscle",
+  "l": "Vastus lateralis (part of quadriceps)",
+  "g": "outer_thigh",
+  "nv": [
+   "femoral"
+  ],
+  "rt": [
+   "L2",
+   "L3",
+   "L4"
+  ],
+  "jt": [
+   "kneecap",
+   "knee"
+  ],
+  "do": "Straightens your knee when you stand up, climb stairs or push a pedal.",
+  "deep": 0
+ },
+ "Vastus medialis muscle": {
+  "n": "Teardrop above the knee",
+  "l": "Vastus medialis (part of quadriceps)",
+  "g": "inner_quad",
+  "nv": [
+   "femoral"
+  ],
+  "rt": [
+   "L2",
+   "L3",
+   "L4"
+  ],
+  "jt": [
+   "kneecap",
+   "knee"
+  ],
+  "do": "Straightens your knee and helps keep your kneecap on track.",
+  "deep": 0
+ },
+ "Vastus intermedius muscle": {
+  "n": "Deep front thigh muscle",
+  "l": "Vastus intermedius (part of quadriceps)",
+  "g": "front_thigh",
+  "nv": [
+   "femoral"
+  ],
+  "rt": [
+   "L2",
+   "L3",
+   "L4"
+  ],
+  "jt": [
+   "kneecap",
+   "knee"
+  ],
+  "do": "Lies under the middle thigh muscle and helps straighten your knee when you rise from a chair.",
+  "deep": 1
+ },
+ "Sartorius muscle": {
+  "n": "Long strap across the thigh",
+  "l": "Sartorius",
+  "g": "",
+  "nv": [
+   "femoral"
+  ],
+  "rt": [
+   "L2",
+   "L3"
+  ],
+  "jt": [
+   "hip",
+   "knee"
+  ],
+  "do": "Helps bend your hip and knee together, like when you cross your legs to sit.",
+  "deep": 0
+ },
+ "Adductor magnus": {
+  "n": "Big inner thigh muscle",
+  "l": "Adductor magnus",
+  "g": "inner_thigh",
+  "nv": [
+   "obturator",
+   "sciatic"
+  ],
+  "rt": [
+   "L2",
+   "L3",
+   "L4"
+  ],
+  "jt": [
+   "hip"
+  ],
+  "do": "Pulls your thigh inward and helps straighten your hip when you climb or stand up.",
+  "deep": 2
+ },
+ "Adductor longus": {
+  "n": "Front inner thigh muscle",
+  "l": "Adductor longus",
+  "g": "inner_thigh",
+  "nv": [
+   "obturator"
+  ],
+  "rt": [
+   "L2",
+   "L3",
+   "L4"
+  ],
+  "jt": [
+   "hip"
+  ],
+  "do": "Pulls your thigh inward and steadies your leg as you walk or step sideways.",
+  "deep": 0
+ },
+ "Pectineus muscle": {
+  "n": "Upper inner thigh muscle",
+  "l": "Pectineus",
+  "g": "inner_thigh",
+  "nv": [
+   "femoral"
+  ],
+  "rt": [
+   "L2",
+   "L3"
+  ],
+  "jt": [
+   "hip"
+  ],
+  "do": "Helps lift your thigh and draw it inward, like when you cross your legs.",
+  "deep": 0
+ },
+ "Adductor brevis": {
+  "n": "Short inner thigh muscle",
+  "l": "Adductor brevis",
+  "g": "inner_thigh",
+  "nv": [
+   "obturator"
+  ],
+  "rt": [
+   "L2",
+   "L3",
+   "L4"
+  ],
+  "jt": [
+   "hip"
+  ],
+  "do": "Pulls your thigh inward and helps keep your pelvis steady as you walk.",
+  "deep": 1
+ },
+ "(Adductor minimus)": {
+  "n": "Big inner thigh muscle, top part",
+  "l": "Adductor minimus (upper part of adductor magnus)",
+  "g": "inner_thigh",
+  "nv": [
+   "obturator"
+  ],
+  "rt": [
+   "L2",
+   "L3",
+   "L4"
+  ],
+  "jt": [
+   "hip"
+  ],
+  "do": "Helps the big inner thigh muscle pull your leg in toward the middle.",
+  "deep": 2
+ },
+ "Gracilis muscle": {
+  "n": "Long inner thigh strap",
+  "l": "Gracilis",
+  "g": "inner_thigh",
+  "nv": [
+   "obturator"
+  ],
+  "rt": [
+   "L2",
+   "L3"
+  ],
+  "jt": [
+   "hip",
+   "knee"
+  ],
+  "do": "Draws your thigh inward and helps bend your knee.",
+  "deep": 0
+ },
+ "Obturator externus": {
+  "n": "Deep groin hip turner",
+  "l": "Obturator externus",
+  "g": "deep_rotators",
+  "nv": [
+   "obturator"
+  ],
+  "rt": [
+   "L3",
+   "L4"
+  ],
+  "jt": [
+   "hip"
+  ],
+  "do": "Turns your thigh outward and helps keep the ball of your hip steady in its socket.",
+  "deep": 3
+ },
+ "Long head of biceps femoris": {
+  "n": "Outer hamstring, long part",
+  "l": "Biceps femoris, long head",
+  "g": "hamstrings",
+  "nv": [
+   "sciatic"
+  ],
+  "rt": [
+   "L5",
+   "S1",
+   "S2"
+  ],
+  "jt": [
+   "hip",
+   "knee"
+  ],
+  "do": "Bends your knee and pulls your thigh back when you run, climb or lift from the floor.",
+  "deep": 0
+ },
+ "Short head of biceps femoris": {
+  "n": "Outer hamstring, short part",
+  "l": "Biceps femoris, short head",
+  "g": "hamstrings",
+  "nv": [
+   "sciatic"
+  ],
+  "rt": [
+   "L5",
+   "S1",
+   "S2"
+  ],
+  "jt": [
+   "knee"
+  ],
+  "do": "Bends your knee and helps turn your lower leg outward when the knee is bent.",
+  "deep": 1
+ },
+ "Semimembranosus muscle": {
+  "n": "Deep inner hamstring",
+  "l": "Semimembranosus",
+  "g": "hamstrings",
+  "nv": [
+   "sciatic"
+  ],
+  "rt": [
+   "L5",
+   "S1",
+   "S2"
+  ],
+  "jt": [
+   "hip",
+   "knee"
+  ],
+  "do": "Bends your knee and pulls your thigh back when you walk, run or pick things up.",
+  "deep": 1
+ },
+ "Semitendinosus muscle": {
+  "n": "Long inner hamstring",
+  "l": "Semitendinosus",
+  "g": "hamstrings",
+  "nv": [
+   "sciatic"
+  ],
+  "rt": [
+   "L5",
+   "S1",
+   "S2"
+  ],
+  "jt": [
+   "hip",
+   "knee"
+  ],
+  "do": "Bends your knee, pulls your thigh back and slows your leg down as you run.",
+  "deep": 0
+ },
+ "Extensor digitorum longus": {
+  "n": "Toe lifting muscle",
+  "l": "Extensor digitorum longus",
+  "g": "",
+  "nv": [
+   "deep_fibular"
+  ],
+  "rt": [
+   "L5",
+   "S1"
+  ],
+  "jt": [
+   "ankle",
+   "foot",
+   "toes"
+  ],
+  "do": "Lifts your four smaller toes and helps your foot clear the ground as you walk.",
+  "deep": 0
+ },
+ "Tendon of extensor digitorum longus": {
+  "n": "Toe lifting cords",
+  "l": "Tendons of extensor digitorum longus",
+  "g": "",
+  "nv": [],
+  "rt": [],
+  "jt": [
+   "ankle",
+   "foot",
+   "toes"
+  ],
+  "do": "Cords on top of your foot that carry the pull to lift your four smaller toes.",
+  "deep": 0
+ },
+ "Tibialis anterior muscle": {
+  "n": "Shin muscle",
+  "l": "Tibialis anterior",
+  "g": "shin_muscle",
+  "nv": [
+   "deep_fibular"
+  ],
+  "rt": [
+   "L4",
+   "L5"
+  ],
+  "jt": [
+   "ankle",
+   "foot"
+  ],
+  "do": "Lifts the front of your foot so your toes do not catch as you walk.",
+  "deep": 0
+ },
+ "Fibularis tertius muscle": {
+  "n": "Outer foot lifting muscle",
+  "l": "Fibularis tertius (peroneus tertius)",
+  "g": "",
+  "nv": [
+   "deep_fibular"
+  ],
+  "rt": [
+   "L5",
+   "S1"
+  ],
+  "jt": [
+   "ankle",
+   "foot"
+  ],
+  "do": "Helps lift the outer edge of your foot as you swing your leg forward.",
+  "deep": 0
+ },
+ "Extensor hallucis longus": {
+  "n": "Big toe lifting muscle",
+  "l": "Extensor hallucis longus",
+  "g": "big_toe",
+  "nv": [
+   "deep_fibular"
+  ],
+  "rt": [
+   "L5",
+   "S1"
+  ],
+  "jt": [
+   "ankle",
+   "foot",
+   "toes"
+  ],
+  "do": "Lifts your big toe and helps pull your foot up when you walk.",
+  "deep": 1
+ },
+ "Fibularis longus muscle": {
+  "n": "Long outer shin muscle",
+  "l": "Fibularis longus (peroneus longus)",
+  "g": "side_shin",
+  "nv": [
+   "superficial_fibular"
+  ],
+  "rt": [
+   "L5",
+   "S1"
+  ],
+  "jt": [
+   "ankle",
+   "foot"
+  ],
+  "do": "Tips your sole outward, supports your arch and steadies your ankle on uneven ground.",
+  "deep": 0
+ },
+ "Fibularis brevis muscle": {
+  "n": "Short outer shin muscle",
+  "l": "Fibularis brevis (peroneus brevis)",
+  "g": "side_shin",
+  "nv": [
+   "superficial_fibular"
+  ],
+  "rt": [
+   "L5",
+   "S1"
+  ],
+  "jt": [
+   "ankle",
+   "foot"
+  ],
+  "do": "Tips your sole outward and helps guard your ankle from rolling over.",
+  "deep": 1
+ },
+ "Lateral head of gastrocnemius": {
+  "n": "Big calf muscle, outer half",
+  "l": "Gastrocnemius, lateral head",
+  "g": "calf_big",
+  "nv": [
+   "tibial"
+  ],
+  "rt": [
+   "S1",
+   "S2"
+  ],
+  "jt": [
+   "knee",
+   "ankle"
+  ],
+  "do": "Pushes you off the ground when you walk, run, jump or rise onto your toes.",
+  "deep": 0
+ },
+ "Medial head of gastrocnemius": {
+  "n": "Big calf muscle, inner half",
+  "l": "Gastrocnemius, medial head",
+  "g": "calf_big",
+  "nv": [
+   "tibial"
+  ],
+  "rt": [
+   "S1",
+   "S2"
+  ],
+  "jt": [
+   "knee",
+   "ankle"
+  ],
+  "do": "Pushes you off the ground when you walk, run, jump or rise onto your toes.",
+  "deep": 0
+ },
+ "Calcaneal tendon": {
+  "n": "Heel cord",
+  "l": "Calcaneal tendon (Achilles tendon)",
+  "g": "calf_big",
+  "nv": [],
+  "rt": [],
+  "jt": [
+   "ankle"
+  ],
+  "do": "Joins your calf muscles to your heel and passes on their push when you step or jump.",
+  "deep": 0
+ },
+ "Soleus muscle": {
+  "n": "Deep calf muscle",
+  "l": "Soleus",
+  "g": "calf_deep",
+  "nv": [
+   "tibial"
+  ],
+  "rt": [
+   "S1",
+   "S2"
+  ],
+  "jt": [
+   "ankle"
+  ],
+  "do": "Keeps you steady when you stand and helps push you along on walks and runs.",
+  "deep": 1
+ },
+ "Plantaris muscle": {
+  "n": "Thin calf helper muscle",
+  "l": "Plantaris",
+  "g": "",
+  "nv": [
+   "tibial"
+  ],
+  "rt": [
+   "S1",
+   "S2"
+  ],
+  "jt": [
+   "knee",
+   "ankle"
+  ],
+  "do": "Adds a little pull when you bend your knee or point your foot.",
+  "deep": 1
+ },
+ "Flexor digitorum longus": {
+  "n": "Toe curling muscle",
+  "l": "Flexor digitorum longus",
+  "g": "",
+  "nv": [
+   "tibial"
+  ],
+  "rt": [
+   "L5",
+   "S1",
+   "S2"
+  ],
+  "jt": [
+   "ankle",
+   "foot",
+   "toes"
+  ],
+  "do": "Curls your four smaller toes and helps them grip the ground as you push off.",
+  "deep": 2
+ },
+ "Popliteus muscle": {
+  "n": "Back of the knee muscle",
+  "l": "Popliteus",
+  "g": "",
+  "nv": [
+   "tibial"
+  ],
+  "rt": [
+   "L4",
+   "L5",
+   "S1"
+  ],
+  "jt": [
+   "knee"
+  ],
+  "do": "Unlocks your straight knee so it can start to bend.",
+  "deep": 2
+ },
+ "Tibialis posterior muscle": {
+  "n": "Inner ankle arch muscle",
+  "l": "Tibialis posterior",
+  "g": "inner_ankle",
+  "nv": [
+   "tibial"
+  ],
+  "rt": [
+   "L4",
+   "L5"
+  ],
+  "jt": [
+   "ankle",
+   "foot"
+  ],
+  "do": "Holds up the arch of your foot and turns your sole inward.",
+  "deep": 3
+ },
+ "Flexor hallucis longus": {
+  "n": "Big toe curling muscle",
+  "l": "Flexor hallucis longus",
+  "g": "big_toe",
+  "nv": [
+   "tibial"
+  ],
+  "rt": [
+   "L5",
+   "S1",
+   "S2"
+  ],
+  "jt": [
+   "ankle",
+   "foot",
+   "toes"
+  ],
+  "do": "Bends your big toe and gives you the last push as you step off.",
+  "deep": 2
+ },
+ "Medial head of flexor hallucis brevis": {
+  "n": "Short big toe bender, inner half",
+  "l": "Flexor hallucis brevis, medial head",
+  "g": "big_toe",
+  "nv": [
+   "medial_plantar"
+  ],
+  "rt": [
+   "S1",
+   "S2"
+  ],
+  "jt": [
+   "foot",
+   "toes"
+  ],
+  "do": "Bends your big toe at its base and steadies it when you push off.",
+  "deep": 2
+ },
+ "Lateral head of flexor hallucis brevis": {
+  "n": "Short big toe bender, outer half",
+  "l": "Flexor hallucis brevis, lateral head",
+  "g": "big_toe",
+  "nv": [
+   "medial_plantar"
+  ],
+  "rt": [
+   "S1",
+   "S2"
+  ],
+  "jt": [
+   "foot",
+   "toes"
+  ],
+  "do": "Bends your big toe at its base and steadies it when you push off.",
+  "deep": 2
+ },
+ "Oblique head of adductor hallucis": {
+  "n": "Big toe pull-in muscle, slanted part",
+  "l": "Adductor hallucis, oblique head",
+  "g": "foot_arch",
+  "nv": [
+   "lateral_plantar"
+  ],
+  "rt": [
+   "S2",
+   "S3"
+  ],
+  "jt": [
+   "foot",
+   "toes"
+  ],
+  "do": "Pulls your big toe toward the others and helps support the front of your arch.",
+  "deep": 3
+ },
+ "Transverse head of adductor hallucis": {
+  "n": "Big toe pull-in muscle, straight part",
+  "l": "Adductor hallucis, transverse head",
+  "g": "foot_arch",
+  "nv": [
+   "lateral_plantar"
+  ],
+  "rt": [
+   "S2",
+   "S3"
+  ],
+  "jt": [
+   "foot",
+   "toes"
+  ],
+  "do": "Pulls your big toe toward the others and helps hold the ball of your foot together.",
+  "deep": 3
+ },
+ "Abductor digiti minimi of foot": {
+  "n": "Outer edge foot muscle",
+  "l": "Abductor digiti minimi of the foot",
+  "g": "foot_arch",
+  "nv": [
+   "lateral_plantar"
+  ],
+  "rt": [
+   "S1",
+   "S2",
+   "S3"
+  ],
+  "jt": [
+   "foot",
+   "toes"
+  ],
+  "do": "Moves your little toe outward and supports the outer edge of your foot.",
+  "deep": 0
+ },
+ "Abductor hallucis": {
+  "n": "Inner arch muscle",
+  "l": "Abductor hallucis",
+  "g": "foot_arch",
+  "nv": [
+   "medial_plantar"
+  ],
+  "rt": [
+   "S1",
+   "S2"
+  ],
+  "jt": [
+   "foot",
+   "toes"
+  ],
+  "do": "Moves your big toe away from the others and props up your inner arch.",
+  "deep": 0
+ },
+ "Extensor digitorum brevis": {
+  "n": "Top of foot muscle",
+  "l": "Extensor digitorum brevis",
+  "g": "foot_arch",
+  "nv": [
+   "deep_fibular"
+  ],
+  "rt": [
+   "L5",
+   "S1"
+  ],
+  "jt": [
+   "foot",
+   "toes"
+  ],
+  "do": "Sits on top of your foot and helps lift your middle toes.",
+  "deep": 1
+ },
+ "Extensor hallucis brevis": {
+  "n": "Short big toe lifter",
+  "l": "Extensor hallucis brevis",
+  "g": "big_toe",
+  "nv": [
+   "deep_fibular"
+  ],
+  "rt": [
+   "L5",
+   "S1"
+  ],
+  "jt": [
+   "foot",
+   "toes"
+  ],
+  "do": "Helps lift your big toe at its base as you step.",
+  "deep": 1
+ },
+ "Dorsal interossei muscles of foot": {
+  "n": "Toe spreading muscles",
+  "l": "Dorsal interossei of the foot",
+  "g": "foot_arch",
+  "nv": [
+   "lateral_plantar"
+  ],
+  "rt": [
+   "S2",
+   "S3"
+  ],
+  "jt": [
+   "foot",
+   "toes"
+  ],
+  "do": "Spread your toes apart and steady them when you balance or push off.",
+  "deep": 2
+ },
+ "Flexor digitorum brevis": {
+  "n": "Middle arch muscle",
+  "l": "Flexor digitorum brevis",
+  "g": "foot_arch",
+  "nv": [
+   "medial_plantar"
+  ],
+  "rt": [
+   "S1",
+   "S2"
+  ],
+  "jt": [
+   "foot",
+   "toes"
+  ],
+  "do": "Curls your four smaller toes and supports the middle of your arch when you stand.",
+  "deep": 1
+ },
+ "Flexor digiti minimi of foot": {
+  "n": "Little toe bending muscle",
+  "l": "Flexor digiti minimi brevis of the foot",
+  "g": "foot_arch",
+  "nv": [
+   "lateral_plantar"
+  ],
+  "rt": [
+   "S2",
+   "S3"
+  ],
+  "jt": [
+   "foot",
+   "toes"
+  ],
+  "do": "Bends your little toe at its base and helps steady the outer edge of your foot.",
+  "deep": 1
+ },
+ "Lumbrical muscles of foot": {
+  "n": "Small toe steadying muscles",
+  "l": "Lumbricals of the foot",
+  "g": "foot_arch",
+  "nv": [
+   "medial_plantar",
+   "lateral_plantar"
+  ],
+  "rt": [
+   "S2",
+   "S3"
+  ],
+  "jt": [
+   "toes"
+  ],
+  "do": "Bend your four smaller toes at the base while keeping them long and flat.",
+  "deep": 2
+ },
+ "(Opponens digiti minimi muscle of foot)": {
+  "n": "Extra little toe muscle",
+  "l": "Opponens digiti minimi of the foot (not present in everyone)",
+  "g": "foot_arch",
+  "nv": [
+   "lateral_plantar"
+  ],
+  "rt": [
+   "S2",
+   "S3"
+  ],
+  "jt": [
+   "foot"
+  ],
+  "do": "Not everyone has this small muscle, which helps steady the outer edge of the foot.",
+  "deep": 2
+ },
+ "Plantar interossei muscles": {
+  "n": "Toe closing muscles",
+  "l": "Plantar interossei",
+  "g": "foot_arch",
+  "nv": [
+   "lateral_plantar"
+  ],
+  "rt": [
+   "S2",
+   "S3"
+  ],
+  "jt": [
+   "foot",
+   "toes"
+  ],
+  "do": "Pull your three outer toes in toward the second toe and steady them as you push off.",
+  "deep": 3
+ },
+ "Quadratus plantae muscle": {
+  "n": "Heel to toe helper",
+  "l": "Quadratus plantae (flexor accessorius)",
+  "g": "foot_arch",
+  "nv": [
+   "lateral_plantar"
+  ],
+  "rt": [
+   "S1",
+   "S2",
+   "S3"
+  ],
+  "jt": [
+   "foot",
+   "toes"
+  ],
+  "do": "Straightens the pull of the long toe curling muscle so your toes bend evenly.",
+  "deep": 2
+ },
+ "Iliotibial tract": {
+  "n": "Outer thigh band",
+  "l": "Iliotibial tract (IT band)",
+  "g": "outer_thigh",
+  "nv": [],
+  "rt": [],
+  "jt": [
+   "hip",
+   "knee"
+  ],
+  "do": "A long, strong band that helps steady your hip and the outer side of your knee.",
+  "deep": 0
+ },
+ "Superior extensor retinaculum of ankle": {
+  "n": "Front of ankle strap",
+  "l": "Superior extensor retinaculum of the ankle",
+  "g": "",
+  "nv": [],
+  "rt": [],
+  "jt": [
+   "ankle"
+  ],
+  "do": "Holds the foot and toe lifting cords close to your shin, just above the ankle.",
+  "deep": 0
+ },
+ "Inferior extensor retinaculum of ankle": {
+  "n": "Top of foot strap",
+  "l": "Inferior extensor retinaculum of the ankle",
+  "g": "",
+  "nv": [],
+  "rt": [],
+  "jt": [
+   "ankle",
+   "foot"
+  ],
+  "do": "Holds the foot and toe lifting cords down where they cross the front of your ankle.",
+  "deep": 0
+ },
+ "Superior fibular retinaculum": {
+  "n": "Outer ankle strap",
+  "l": "Superior fibular (peroneal) retinaculum",
+  "g": "",
+  "nv": [],
+  "rt": [],
+  "jt": [
+   "ankle"
+  ],
+  "do": "Holds the two outer shin cords behind your outer ankle bone so they do not slip.",
+  "deep": 0
+ },
+ "Inferior fibular retinaculum": {
+  "n": "Outer heel strap",
+  "l": "Inferior fibular (peroneal) retinaculum",
+  "g": "",
+  "nv": [],
+  "rt": [],
+  "jt": [
+   "ankle",
+   "foot"
+  ],
+  "do": "Holds the two outer shin cords against the outer side of your heel bone.",
+  "deep": 0
+ },
+ "Superficial transverse metatarsal ligament": {
+  "n": "Ball of foot band",
+  "l": "Superficial transverse metatarsal ligament",
+  "g": "",
+  "nv": [],
+  "rt": [],
+  "jt": [
+   "foot",
+   "toes"
+  ],
+  "do": "Runs under the base of your toes and helps hold the ball of your foot together.",
+  "deep": 0
+ },
+ "Plantar aponeurosis": {
+  "n": "Sole of foot band",
+  "l": "Plantar aponeurosis (plantar fascia)",
+  "g": "foot_arch",
+  "nv": [],
+  "rt": [],
+  "jt": [
+   "foot",
+   "toes"
+  ],
+  "do": "A tough band from heel to toes that holds up your arch when you stand and walk.",
+  "deep": 0
+ },
+ "Flexor retinaculum of ankle": {
+  "n": "Inner ankle strap",
+  "l": "Flexor retinaculum of the ankle",
+  "g": "",
+  "nv": [],
+  "rt": [],
+  "jt": [
+   "ankle"
+  ],
+  "do": "Holds the cords, blood vessels and nerve that pass behind your inner ankle bone.",
+  "deep": 0
+ },
+ "Iliopectineal arch": {
+  "n": "Groin divider band",
+  "l": "Iliopectineal arch",
+  "g": "",
+  "nv": [],
+  "rt": [],
+  "jt": [
+   "hip"
+  ],
+  "do": "Splits the space under your groin crease, keeping the hip muscle and nerve apart from blood vessels.",
+  "deep": 2
+ },
+ "Cruciform part of fibrous sheath of digit of hand": {
+  "n": "Finger cord sleeve, crossed part",
+  "l": "Cruciform part of the fibrous sheath of a finger (cruciate pulleys)",
+  "g": "",
+  "nv": [],
+  "rt": [],
+  "jt": [
+   "fingers"
+  ],
+  "do": "Thin crossed bands that help keep the finger bending cords close to the bone and fold as your finger bends.",
+  "deep": 0
+ }
+}

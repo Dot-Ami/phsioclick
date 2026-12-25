@@ -15,5 +15,5 @@ async function drive(p,ans,{until='plan',log=false,max=60}={}){const seen=[];
   else {await p.waitForTimeout(80);if(log)console.log('waiting on',m.who)}
   await p.waitForTimeout(50)}
  return seen}
-async function tapBody(p,x,y,feels=['Tight'],pain=5){await p.click('text=Got it').catch(()=>{});const m=await p.locator('#map').boundingBox();await p.mouse.click(m.x+m.width*x,m.y+m.height*y);await p.waitForTimeout(350);for(const f of feels)await p.click(`.sheet button:has-text("${f}")`);await p.fill('#pain',String(pain)).catch(()=>{});await p.click('text=Ask my coach about it');await p.waitForTimeout(200)}
+async function tapBody(p,x,y,feels=['Tight'],pain=5){await p.click('text=Got it',{timeout:1500}).catch(()=>{});if(!await p.locator('#map').isVisible()){await p.click('nav [data-go=body]');await p.waitForTimeout(150)}const m=await p.locator('#map').boundingBox();await p.mouse.click(m.x+m.width*x,m.y+m.height*y);await p.waitForTimeout(350);for(const f of feels)await p.click(`.sheet button:has-text("${f}")`);await p.fill('#pain',String(pain)).catch(()=>{});await p.click('text=Ask my coach about it');await p.waitForTimeout(200)}
 module.exports={run,drive,tapBody,shot:(p,n,o)=>p.screenshot({path:`${__dirname}/s_${n}.png`,...o})};

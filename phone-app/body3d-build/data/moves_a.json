@@ -1,0 +1,783 @@
+{
+  "wall_press": {
+    "setup": [
+      "Stand facing a wall, about a forearm's length away.",
+      "Bend your elbow to a right angle and keep it at your side.",
+      "Make a loose fist and rest it against the wall."
+    ],
+    "do": [
+      "Press your fist forward, as if pushing the wall away.",
+      "Build up slowly to about half effort.",
+      "Hold that same push. Nothing should move.",
+      "Ease off slowly when the time is up."
+    ],
+    "breath": "Breathe in and out the whole time you press.",
+    "tempo": "Take 2 seconds to build up. Steady means the same half-effort push until you ease off.",
+    "feel": "You should feel firm, even work at the front of your shoulder.",
+    "notfeel": "You should not feel a pinch in the joint or strain in your neck. Press more gently and let your shoulders drop.",
+    "mistakes": [
+      { "x": "Pushing as hard as you can", "fix": "Stay near half effort, so you could still chat." },
+      { "x": "Leaning your body into the wall", "fix": "Stand tall and let only your arm push." },
+      { "x": "Shrugging the shoulder up", "fix": "Let your shoulder drop before you start to press." }
+    ],
+    "stop": "Stop if the pain climbs as you hold, turns sharp, or runs down your arm.",
+    "how": "The front of your shoulder tightens to push, but the wall does not give, so nothing really shortens or lengthens. The top of your chest muscle helps with the push. The rotator cuff, the small muscles around the joint, keeps the ball of the shoulder steady.",
+    "main": ["Clavicular part of deltoid muscle", "Clavicular head of pectoralis major muscle"],
+    "help": ["Supraspinatus muscle", "Infraspinatus muscle", "Coracobrachialis muscle", "Long head of biceps brachii", "Short head of biceps brachii", "Serratus anterior muscle"],
+    "act": "work",
+    "easier": ["Press more gently, even at a quarter of your effort.", "Rest between holds until the shoulder feels calm."],
+    "harder": ["Press a little harder, as long as it stays comfortable.", "When this feels easy, try the light arm raise."],
+    "need": "A wall"
+  },
+  "wall_slide": {
+    "setup": [
+      "Stand facing a wall, one small step away.",
+      "Rest your forearms on the wall, elbows bent and thumbs toward you.",
+      "Let your shoulders drop away from your ears."
+    ],
+    "do": [
+      "Press your forearms lightly into the wall.",
+      "Slide them up as far as is comfortable.",
+      "Pause at the top for one breath.",
+      "Slide back down slowly."
+    ],
+    "breath": "Breathe out as you slide up, and in as you come down.",
+    "tempo": "3 seconds up, one breath at the top, 3 seconds down",
+    "feel": "You should feel light work around your shoulder and along the side of your ribs.",
+    "notfeel": "You should not feel a pinch on top of the shoulder or a pull in your low back. Go less high and keep your ribs down.",
+    "mistakes": [
+      { "x": "Shrugging hard on the way up", "fix": "Keep some space between your ears and shoulders." },
+      { "x": "Arching your low back to go higher", "fix": "Stop where your ribs start to lift, and call that the top." },
+      { "x": "Dropping down fast", "fix": "Count to three on the way down." }
+    ],
+    "stop": "Stop if you feel a sharp catch, or if the ache stays higher after you rest.",
+    "how": "The front of your shoulder shortens to lift your arm, while the wall carries some of its weight. The muscle on the side of your ribs shortens too, and turns your shoulder blade upward. On the way down the same muscles slowly lengthen under a light load, and the rotator cuff, the small muscles around the joint, keeps it steady.",
+    "main": ["Serratus anterior muscle", "Clavicular part of deltoid muscle"],
+    "help": ["Acromial part of deltoid muscle", "Supraspinatus muscle", "Infraspinatus muscle", "Descending part of trapezius muscle", "Ascending part of trapezius muscle"],
+    "act": "work",
+    "easier": ["Put a towel under your forearms so they slide easily.", "Go only half as high."],
+    "harder": ["Lift your forearms just off the wall for a second at the top."],
+    "need": "A wall, and a towel if you like"
+  },
+  "band_row": {
+    "setup": [
+      "Check the band for tears, then hook it on something solid at chest height.",
+      "Hold both ends and step back until you feel a light pull.",
+      "Stand tall with soft knees and your arms out in front."
+    ],
+    "do": [
+      "Pull your elbows straight back, close to your sides.",
+      "Squeeze your shoulder blades gently toward each other.",
+      "Pause for one second.",
+      "Let the band go forward slowly until your arms are straight."
+    ],
+    "breath": "Breathe out as you pull, and in as you let it go.",
+    "tempo": "2 seconds back, 1 second pause, 3 seconds forward",
+    "feel": "You should feel it between your shoulder blades and at the back of your shoulders.",
+    "notfeel": "You should not feel it mostly in your neck or the front of your shoulder. Step closer, and stop the pull when your elbows reach your ribs.",
+    "mistakes": [
+      { "x": "Shrugging as you pull", "fix": "Pull your elbows back, not up." },
+      { "x": "Leaning back to move the band", "fix": "Step closer and keep your chest still." },
+      { "x": "Letting the band snap back", "fix": "Count to three as your arms go forward." }
+    ],
+    "stop": "Stop if you feel sharp pain, tingling down your arm, or the band starts to slip.",
+    "how": "The muscles between your shoulder blades, the back of your shoulder and the big back muscle shorten to pull your elbows back. They lengthen under load as you let the band go forward, so the slow return counts too. The front of your upper arm helps bend the elbow, and your low back muscles only steady you.",
+    "main": ["Transverse part of trapezius muscle", "Rhomboid major muscle", "Rhomboid minor muscle", "Scapular spinal part of deltoid muscle", "Latissimus dorsi muscle"],
+    "help": ["Teres major muscle", "Infraspinatus muscle", "Teres minor muscle", "Ascending part of trapezius muscle", "Long head of biceps brachii", "Short head of biceps brachii", "Brachialis muscle", "Longissimus thoracis muscle"],
+    "act": "work",
+    "easier": ["Stand closer so the band pulls less.", "Use a lighter band."],
+    "harder": ["Take a small step farther back.", "Hold the squeeze for 3 seconds."],
+    "need": "A band and a solid place to hook it"
+  },
+  "light_raise": {
+    "setup": [
+      "Stand tall and hold a light weight or a full water bottle.",
+      "Let your arm hang by your side, thumb pointing forward.",
+      "Let your shoulders drop."
+    ],
+    "do": [
+      "Raise your arm forward and slightly out to the side, thumb up.",
+      "Stop at shoulder height.",
+      "Pause for one second.",
+      "Lower for a count of three."
+    ],
+    "breath": "Breathe out as you raise, and in as you lower.",
+    "tempo": "2 seconds up, 1 second pause, 3 seconds down",
+    "feel": "You should feel it in the front and outside of your shoulder.",
+    "notfeel": "You should not feel a pinch on top of the shoulder or strain in your neck. Use less weight, or stop a little below shoulder height.",
+    "mistakes": [
+      { "x": "Swinging the weight up", "fix": "Start slowly, and go lighter if you still need a swing." },
+      { "x": "Turning your thumb down", "fix": "Keep your thumb pointing to the ceiling as you lift." },
+      { "x": "Shrugging toward your ear", "fix": "Keep your neck long and pick a lighter weight." }
+    ],
+    "stop": "Stop if you feel sharp pain, or your arm suddenly feels weak.",
+    "how": "The front and outside of your shoulder shorten to lift your arm, with help from the small muscle on top of the joint. All three lengthen under load on the slow way down. The other small muscles around the joint (the rotator cuff) and the ones around your shoulder blade steady you.",
+    "main": ["Clavicular part of deltoid muscle", "Acromial part of deltoid muscle", "Supraspinatus muscle"],
+    "help": ["Infraspinatus muscle", "Teres minor muscle", "Subscapularis muscle", "Serratus anterior muscle", "Descending part of trapezius muscle", "Ascending part of trapezius muscle", "Clavicular head of pectoralis major muscle"],
+    "act": "work",
+    "easier": ["Use no weight.", "Raise only as high as feels easy."],
+    "harder": ["Add about 0.5 kg.", "Pause for 3 seconds at the top."],
+    "need": "A light weight, 0.5 to 1 kg, or a full water bottle"
+  },
+  "push_up_incline": {
+    "setup": [
+      "Put your hands on a sturdy counter or bench, a bit wider than your shoulders.",
+      "Walk your feet back until your body is in one line.",
+      "Tighten your belly and buttocks lightly."
+    ],
+    "do": [
+      "Bend your elbows and lower your chest toward the edge.",
+      "Let your elbows point back and a little out.",
+      "Stop just before your chest touches.",
+      "Push away until your arms are straight."
+    ],
+    "breath": "Breathe in on the way down, and out as you push away.",
+    "tempo": "3 seconds down, 1 to 2 seconds up",
+    "feel": "You should feel it in your chest, the front of your shoulders and the back of your arms.",
+    "notfeel": "You should not feel it in your low back or as a pinch in the shoulder. Tighten your belly, go less deep, or use a higher surface.",
+    "mistakes": [
+      { "x": "Letting your hips sag", "fix": "Keep a straight line from your head to your heels." },
+      { "x": "Flaring your elbows straight out", "fix": "Point them halfway between your sides and straight out." },
+      { "x": "Leading with your head", "fix": "Bring your chest to the edge, not your chin." }
+    ],
+    "stop": "Stop if you feel sharp pain in your shoulder or wrist, or can no longer keep one line.",
+    "how": "Your chest, the front of your shoulders and the back of your upper arms lengthen under load as you lower. The same muscles shorten to push you away. Your belly, buttocks and the muscle on the side of your ribs only steady you.",
+    "main": ["Sternocostal head of pectoralis major muscle", "Clavicular head of pectoralis major muscle", "Clavicular part of deltoid muscle", "Lateral head of triceps brachii", "Medial head of triceps brachii", "Long head of triceps brachii"],
+    "help": ["(Abdominal part of pectoralis major muscle)", "Serratus anterior muscle", "Coracobrachialis muscle", "Rectus abdominis muscle", "External abdominal oblique muscle", "Gluteus maximus muscle"],
+    "act": "work",
+    "easier": ["Use a wall.", "Go only halfway down."],
+    "harder": ["Use a lower surface that is just as sturdy.", "Pause for 2 seconds at the bottom."],
+    "need": "A sturdy counter or bench"
+  },
+  "chin_tuck": {
+    "setup": [
+      "Sit tall with both feet on the floor.",
+      "Let your shoulders drop.",
+      "Look straight ahead at one spot."
+    ],
+    "do": [
+      "Slide your head straight back, as if making a double chin.",
+      "Keep your eyes level and your jaw loose.",
+      "Hold for 3 seconds.",
+      "Let go slowly and come back to where you started."
+    ],
+    "breath": "Keep breathing softly through the hold.",
+    "tempo": "2 seconds back, 3 second hold, 2 seconds to let go",
+    "feel": "You should feel light work deep at the front of your neck, and maybe a mild stretch at the base of your skull.",
+    "notfeel": "You should not feel hard strain in the front of your neck or a pinch at the back. Slide back less and use less effort.",
+    "mistakes": [
+      { "x": "Looking down at your chest", "fix": "Keep your eyes level and slide straight back." },
+      { "x": "Pushing as far as you can", "fix": "Stop at about half of your full slide." },
+      { "x": "Clenching your teeth", "fix": "Keep your teeth apart and your lips closed." }
+    ],
+    "stop": "Stop if you feel dizzy, or if pain or tingling travels down your arm.",
+    "how": "Small muscles deep at the front of your neck shorten to tuck your chin. The small muscles at the base of your skull get a little longer. The bigger muscles at the front and back of your neck should only steady your head.",
+    "main": ["Longus capitis muscle", "Longus colli muscle"],
+    "help": ["Rectus anterior capitis muscle", "Sternocleidomastoid muscle", "Scalenus anterior muscle", "Semispinalis colli muscle", "Rectus posterior major capitis muscle", "Rectus posterior minor capitis muscle"],
+    "act": "work",
+    "easier": ["Do it lying down, with your head resting on the bed.", "Make the slide smaller."],
+    "harder": ["Build up to a 5 second hold when 3 seconds feels easy."],
+    "need": "A chair"
+  },
+  "head_turns": {
+    "setup": [
+      "Sit tall with both feet on the floor.",
+      "Let your shoulders go loose.",
+      "Look straight ahead."
+    ],
+    "do": [
+      "Turn your head slowly to one side.",
+      "Stop where it is still comfortable.",
+      "Come back to the middle.",
+      "Turn slowly to the other side."
+    ],
+    "breath": "Breathe out as you turn, and in as you come back.",
+    "tempo": "3 seconds to the side, 3 seconds back",
+    "feel": "You should feel easy movement, and maybe a light pull on the side you turn away from.",
+    "notfeel": "You should not feel a sharp catch, dizziness or anything down your arm. Turn less far and go slower.",
+    "mistakes": [
+      { "x": "Turning your shoulders too", "fix": "Rest your hands on your thighs and move only your head." },
+      { "x": "Pushing past the stiff spot", "fix": "Stop just before it and come back." },
+      { "x": "Going fast", "fix": "Take three slow counts each way." }
+    ],
+    "stop": "Stop if you feel dizzy, or if it travels down your arm.",
+    "how": "To turn right, the muscles at the back right of your neck shorten, along with the long one on the front left. The matching muscles on the other side get longer. The load is tiny, so this is easy movement and not strength work.",
+    "main": ["Sternocleidomastoid muscle", "Splenius capitis muscle", "Splenius colli muscle", "Obliquus inferior capitis muscle", "Rectus posterior major capitis muscle"],
+    "help": ["Longissimus capitis muscle", "Semispinalis colli muscle", "Multifidus colli muscle", "Levator scapulae", "Longus colli muscle"],
+    "act": "move",
+    "easier": ["Turn less far.", "Do it lying on your back, with your head on a pillow."],
+    "harder": [],
+    "need": "A chair"
+  },
+  "chair_extension": {
+    "setup": [
+      "Sit so the top of the chair back is just below your shoulder blades.",
+      "Put both feet flat on the floor.",
+      "Put your hands behind your head to hold its weight."
+    ],
+    "do": [
+      "Lean your upper back slowly over the chair.",
+      "Let your elbows open a little.",
+      "Pause for one breath.",
+      "Come back up slowly."
+    ],
+    "breath": "Breathe out as you lean back, and in as you come up.",
+    "tempo": "3 seconds back, one breath, 3 seconds up",
+    "feel": "You should feel your upper back bend where it meets the chair, and maybe a light stretch in your chest.",
+    "notfeel": "You should not feel it in your low back or neck. Make it smaller, and let your hands carry your head.",
+    "mistakes": [
+      { "x": "Bending from your low back", "fix": "Keep your low back still and bend above the chair." },
+      { "x": "Dropping your head back", "fix": "Rest your head in your hands and look slightly up." },
+      { "x": "Using a chair that rolls or tips", "fix": "Pick a sturdy chair with four legs." }
+    ],
+    "stop": "Stop if you feel sharp pain, dizziness, or tingling in your arms.",
+    "how": "Your belly muscles lengthen under a light load as you lean back, then shorten to bring you up. The muscles along your upper spine shorten as you bend back, and the chair takes much of the work. Your hands hold your head, so your neck only steadies.",
+    "main": ["Longissimus thoracis muscle", "Iliocostalis thoracis muscle", "Spinalis thoracis muscle", "Semispinalis thoracis muscle", "Multifidus thoracis muscle", "Rectus abdominis muscle"],
+    "help": ["External abdominal oblique muscle", "Internal abdominal oblique muscle", "Sternocostal head of pectoralis major muscle", "Longus colli muscle"],
+    "act": "move",
+    "easier": ["Make it smaller.", "Fold a towel over the top of the chair for padding."],
+    "harder": [],
+    "need": "A sturdy chair with a low back"
+  },
+  "wrist_hold": {
+    "setup": [
+      "Rest your forearm on a table, palm down, hand over the edge.",
+      "Keep your fingers loose.",
+      "Put your other hand on top of it."
+    ],
+    "do": [
+      "Push the back of your hand up into your other hand.",
+      "Build the push slowly and stay gentle.",
+      "Hold without letting your wrist move.",
+      "Ease off slowly, then do the other side."
+    ],
+    "breath": "Keep breathing the whole time you push.",
+    "tempo": "Take 2 seconds to build up. Steady means the same gentle push, with a still wrist, until you ease off.",
+    "feel": "You should feel work on top of your forearm, a little below the outer elbow.",
+    "notfeel": "You should not feel sharp pain right on the elbow bone or in the wrist. Push more gently and loosen your fingers.",
+    "mistakes": [
+      { "x": "Making a tight fist", "fix": "Let your fingers hang loose while your wrist pushes." },
+      { "x": "Letting the wrist move", "fix": "Match the push with your top hand so nothing moves." },
+      { "x": "Lifting your forearm off the table", "fix": "Keep your whole forearm resting on the table." }
+    ],
+    "stop": "Stop if the elbow pain climbs as you hold, or your hand tingles.",
+    "how": "The muscles on top of your forearm tighten to lift your hand, but your other hand blocks it, so nothing really shortens or lengthens. These muscles attach near the outer side of your elbow. The finger muscles beside them only help a little.",
+    "main": ["Extensor carpi radialis brevis", "Extensor carpi radialis longus", "Humeral head of extensor carpi ulnaris", "Ulnar head of extensor carpi ulnaris"],
+    "help": ["Extensor digitorum", "Extensor digiti minimi", "Extensor indicis"],
+    "act": "work",
+    "easier": ["Push more gently.", "Bend your elbow more by sliding closer to the table."],
+    "harder": ["Push a little harder, as long as it stays comfortable.", "When this feels easy, try the slow wrist lower."],
+    "need": "A table"
+  },
+  "wrist_lower": {
+    "setup": [
+      "Rest your forearm on a table, palm down, hand over the edge.",
+      "Hold a light weight in that hand.",
+      "Put your other hand under the weight."
+    ],
+    "do": [
+      "Lift the weight up with help from your other hand.",
+      "Take your helping hand away.",
+      "Lower the weight on its own for a count of three.",
+      "Bring your helping hand back for the next lift. Finish all your reps, then swap arms."
+    ],
+    "breath": "Breathe in as you lift, and out as you lower.",
+    "tempo": "1 to 2 seconds up with help, 3 seconds down on its own",
+    "feel": "You should feel work on top of your forearm, a little below the outer elbow.",
+    "notfeel": "You should not feel sharp pain on the elbow bone or a pinch in the wrist. Use a lighter weight, or none.",
+    "mistakes": [
+      { "x": "Lifting without help", "fix": "Let your other hand do most of the lift." },
+      { "x": "Letting the weight drop", "fix": "Count to three, and go lighter if you can't." },
+      { "x": "Squeezing the weight hard", "fix": "Grip just enough to hold it safely." }
+    ],
+    "stop": "Stop if the elbow pain turns sharp, or your grip starts to give way.",
+    "how": "The muscles on top of your forearm slowly lengthen under load as your hand goes down, and that is the main work. Your other hand does most of the lift, so they shorten with little load. The finger muscles only grip the weight.",
+    "main": ["Extensor carpi radialis brevis", "Extensor carpi radialis longus", "Humeral head of extensor carpi ulnaris", "Ulnar head of extensor carpi ulnaris"],
+    "help": ["Extensor digitorum", "Extensor digiti minimi", "Humero-ulnar head of flexor digitorum superficialis", "Radial head of flexor digitorum superficialis", "Flexor digitorum profundus"],
+    "act": "work",
+    "easier": ["Use no weight.", "Lower only halfway."],
+    "harder": ["Add about 0.5 kg.", "Lower for a count of five."],
+    "need": "A table and a light weight, 0.5 to 1 kg"
+  },
+  "ball_back_shoulder": {
+    "setup": [
+      "Stand with your back to a wall.",
+      "Put the ball between the wall and the meaty part behind your shoulder.",
+      "Step your feet out a little so you can control the lean."
+    ],
+    "do": [
+      "Lean in until it is firm but bearable, about 5 out of 10.",
+      "Stay still on a sore spot and let your arm hang loose.",
+      "Wait for it to ease.",
+      "Move the ball to the next spot."
+    ],
+    "breath": "Breathe out slowly and let your shoulder go soft.",
+    "tempo": "Steady means the same pressure with no rubbing. If a spot does not ease in about 30 seconds, just move on.",
+    "feel": "You should feel firm, dull pressure in the muscle at the back of your shoulder.",
+    "notfeel": "You should not feel it on the edge of the shoulder blade, in the armpit or down your arm. Move the ball back onto soft muscle and lean less.",
+    "mistakes": [
+      { "x": "Leaning in until you tense up", "fix": "Back off until you can breathe slowly." },
+      { "x": "Pressing on bone", "fix": "Shift the ball until it sits on something soft." },
+      { "x": "Staying on one spot too long", "fix": "Move on once it eases, or after about 30 seconds." }
+    ],
+    "stop": "Stop if you feel tingling, numbness or sharp pain down your arm.",
+    "how": "No muscle has to work hard here. The ball presses on the muscles that turn your arm out and the back of your shoulder while they rest. Your legs set how hard you lean.",
+    "main": ["Infraspinatus muscle", "Teres minor muscle", "Scapular spinal part of deltoid muscle"],
+    "help": ["Teres major muscle"],
+    "act": "press",
+    "easier": ["Lean in less.", "Use a softer ball."],
+    "harder": [],
+    "need": "A tennis or massage ball, and a wall"
+  },
+  "ball_chest": {
+    "setup": [
+      "Stand facing a wall.",
+      "Put the ball on the muscle just below your collarbone, toward the shoulder.",
+      "Let that arm hang loose by your side."
+    ],
+    "do": [
+      "Lean in until it is firm but bearable.",
+      "Slowly slide your arm up the wall as you hold.",
+      "Slide it back down.",
+      "Ease off before you move the ball."
+    ],
+    "breath": "Breathe out slowly as your arm moves.",
+    "tempo": "3 seconds up, 3 seconds down, with the same pressure all the way",
+    "feel": "You should feel firm, dull pressure in the chest muscle in front of your shoulder.",
+    "notfeel": "You should not feel it on the collarbone, on breast tissue or in the armpit, so move the ball back onto muscle. Skip a side that has a pacemaker or port.",
+    "mistakes": [
+      { "x": "Pressing on the collarbone", "fix": "Move the ball down onto the soft muscle." },
+      { "x": "Leaning in too hard", "fix": "Back off until your arm can move freely." },
+      { "x": "Rushing the arm", "fix": "Take three slow counts each way." }
+    ],
+    "stop": "Stop if your arm tingles or goes numb. If your chest feels tight or you get short of breath, stop and get help right away.",
+    "how": "The ball presses on the top part of your chest muscle and the smaller one under it. As your arm slides up, the top part shortens a little to help lift it, while the smaller one gets longer. That is why you may feel them move under the ball. Your legs set how hard you lean.",
+    "main": ["Clavicular head of pectoralis major muscle", "Pectoralis minor muscle"],
+    "help": ["Sternocostal head of pectoralis major muscle", "Clavicular part of deltoid muscle"],
+    "act": "press",
+    "easier": ["Lean in less.", "Keep your arm still and just hold."],
+    "harder": [],
+    "need": "A tennis or massage ball, and a wall"
+  },
+  "ball_upper_back": {
+    "setup": [
+      "Stand with your back to a wall.",
+      "Put the ball between your shoulder blade and your spine, on soft muscle.",
+      "Step your feet out a little and bend your knees slightly."
+    ],
+    "do": [
+      "Lean in until it is firm but bearable.",
+      "Stay still on the spot.",
+      "Breathe out slowly.",
+      "Move the ball to the next spot."
+    ],
+    "breath": "Take slow breaths, with a long breath out.",
+    "tempo": "Steady means the same pressure with no rubbing. If a spot does not ease in about 30 seconds, just move on.",
+    "feel": "You should feel firm, dull pressure in the muscle between your shoulder blade and spine.",
+    "notfeel": "You should not feel it on the spine, the ribs or the edge of the shoulder blade. Move the ball back onto soft muscle and lean less.",
+    "mistakes": [
+      { "x": "Putting the ball on your spine", "fix": "Move it a few cm out to the side." },
+      { "x": "Holding your breath", "fix": "Lean less until slow breathing feels easy." },
+      { "x": "Rolling up onto your neck", "fix": "Stay below the top of your shoulder blade." }
+    ],
+    "stop": "Stop if you feel sharp pain, tingling, or pain that wraps around your ribs.",
+    "how": "No muscle has to work hard here. The ball presses on the flat muscles that draw your shoulder blade toward your spine while they rest. Your legs set how hard you lean.",
+    "main": ["Rhomboid major muscle", "Rhomboid minor muscle", "Transverse part of trapezius muscle"],
+    "help": ["Ascending part of trapezius muscle", "Iliocostalis thoracis muscle", "Longissimus thoracis muscle"],
+    "act": "press",
+    "easier": ["Lean in less.", "Use a softer ball."],
+    "harder": [],
+    "need": "A tennis or massage ball, and a wall"
+  },
+  "roll_upper_back": {
+    "setup": [
+      "Lie on your back with the roller across your upper back.",
+      "Bend your knees and put your feet flat.",
+      "Put your hands behind your head to hold its weight."
+    ],
+    "do": [
+      "Lift your hips a little.",
+      "Push with your feet to roll slowly between your shoulder blades.",
+      "Stop at the bottom of your ribs and roll back.",
+      "Lower your hips to rest."
+    ],
+    "breath": "Keep breathing slowly as you roll.",
+    "tempo": "About 3 seconds each way, slow and even",
+    "feel": "You should feel firm, easy pressure across the muscles of your upper back.",
+    "notfeel": "You should not feel it in your neck or low back, or sharply on your spine or ribs. Keep your hips down, or use a softer roller.",
+    "mistakes": [
+      { "x": "Rolling onto your neck", "fix": "Turn back at the top of your shoulder blades." },
+      { "x": "Rolling onto your low back", "fix": "Turn back at the bottom of your ribs." },
+      { "x": "Letting your head hang", "fix": "Hold the weight of your head in your hands." }
+    ],
+    "stop": "Stop if you feel sharp pain, and skip this if you have thin bones (osteoporosis) or a recent break.",
+    "how": "The roller presses on the muscles beside your spine and between your shoulder blades while they mostly rest. Your buttocks stay lightly tight to hold your hips up, and your legs do the rolling. Your belly only steadies you.",
+    "main": ["Transverse part of trapezius muscle", "Ascending part of trapezius muscle", "Rhomboid major muscle", "Longissimus thoracis muscle", "Iliocostalis thoracis muscle", "Spinalis thoracis muscle"],
+    "help": ["Rhomboid minor muscle", "Gluteus maximus muscle", "Rectus abdominis muscle"],
+    "act": "press",
+    "easier": ["Keep your hips down.", "Stay still on the roller and just breathe."],
+    "harder": [],
+    "need": "A foam roller and some floor space"
+  },
+  "thumb_traps": {
+    "setup": [
+      "Sit tall and let your shoulders drop.",
+      "Reach across to your other shoulder.",
+      "Take hold of the thick muscle between your neck and shoulder. Stay off the front and side of your neck."
+    ],
+    "do": [
+      "Squeeze until it is firm but bearable.",
+      "Hold the squeeze.",
+      "Slowly tip your head the other way.",
+      "Bring your head back up.",
+      "Let go gently."
+    ],
+    "breath": "Breathe out slowly as you tip your head.",
+    "tempo": "3 seconds to tip, 3 seconds back, with the same squeeze all the way",
+    "feel": "You should feel firm, dull pressure in the thick muscle on top of your shoulder.",
+    "notfeel": "You should not feel it at the front or side of your neck, or on the collarbone. Move your hand out toward your shoulder and squeeze less.",
+    "mistakes": [
+      { "x": "Gripping the side of your neck", "fix": "Slide your hand out toward the shoulder." },
+      { "x": "Pinching only the skin", "fix": "Take a bigger, softer handful of muscle." },
+      { "x": "Tipping your head too far", "fix": "Stop at the first light pull." }
+    ],
+    "stop": "Stop if you feel dizzy, or if pain or tingling goes down your arm.",
+    "how": "Your hand presses on the muscle on top of your shoulder while it rests. When you tip your head away, that muscle gets a little longer under your fingers. The hand that squeezes does the work, and your neck only moves gently.",
+    "main": ["Descending part of trapezius muscle"],
+    "help": ["Levator scapulae", "Supraspinatus muscle"],
+    "act": "press",
+    "easier": ["Squeeze more gently.", "Keep your head still and just hold."],
+    "harder": [],
+    "need": "Nothing"
+  },
+  "forearm_press": {
+    "setup": [
+      "Rest your forearm on a table and let your hand go loose.",
+      "Palm down works the outer side. Palm up works the inner side.",
+      "Put your other thumb on the soft muscle just below the elbow."
+    ],
+    "do": [
+      "Press your thumb in until it is firm but bearable.",
+      "Hold the pressure still.",
+      "Slowly open your hand.",
+      "Slowly close it into a loose fist.",
+      "Ease off, then move to the next spot."
+    ],
+    "breath": "Keep breathing slowly as your hand moves.",
+    "tempo": "2 seconds to open, 2 seconds to close, with the same pressure",
+    "feel": "You should feel firm, dull pressure in the meaty part of your forearm.",
+    "notfeel": "You should not feel it on the elbow bone, in the elbow crease, or as tingling in your hand. Move your thumb onto softer muscle and press less.",
+    "mistakes": [
+      { "x": "Pressing on the elbow bone", "fix": "Move your thumb 2 to 3 cm toward your hand." },
+      { "x": "Making a tight fist", "fix": "Close your hand softly, as if holding an egg." },
+      { "x": "Pressing until your thumb hurts", "fix": "Use less force, or press with two fingers." }
+    ],
+    "stop": "Stop if you feel tingling, numbness or a zap into your hand.",
+    "how": "Your thumb presses on the muscles that lift your wrist and open your fingers. With your palm down, they shorten under your thumb as your hand opens and lengthen as it closes. The gripping muscles on the inner side do the opposite, and the load is very light.",
+    "main": ["Extensor carpi radialis brevis", "Extensor carpi radialis longus", "Extensor digitorum", "Brachioradialis muscle"],
+    "help": ["Humeral head of extensor carpi ulnaris", "Flexor carpi radialis", "Palmaris longus muscle", "Humero-ulnar head of flexor digitorum superficialis"],
+    "act": "press",
+    "easier": ["Press more gently.", "Keep your hand still and just hold."],
+    "harder": [],
+    "need": "A table"
+  },
+  "doorway_stretch": {
+    "setup": [
+      "Stand in a doorway.",
+      "Put your forearm on the door frame, elbow a little below shoulder height.",
+      "Put one foot in front of the other."
+    ],
+    "do": [
+      "Step through slowly until you feel a pull across your chest.",
+      "Keep your ribs down and your chest facing forward.",
+      "Hold and let your shoulder go soft.",
+      "Step back slowly, then do the other side."
+    ],
+    "breath": "Keep breathing, and let the pull soften as you breathe out.",
+    "tempo": "Steady means a light, even pull with no bouncing until the time is up.",
+    "feel": "You should feel a light pull across your chest and the front of your shoulder.",
+    "notfeel": "You should not feel it deep in the shoulder joint or as tingling in your hand. Step back a little, or slide your elbow lower.",
+    "mistakes": [
+      { "x": "Stepping through too far", "fix": "Stop at the first clear pull across your chest." },
+      { "x": "Arching your low back", "fix": "Tighten your belly lightly and keep your ribs down." },
+      { "x": "Shrugging the shoulder", "fix": "Let your shoulder drop before you step." }
+    ],
+    "stop": "Stop if you feel pain in the joint, tingling, or a sense that your shoulder may slip.",
+    "how": "Your big chest muscle and the smaller one under it get longer as your body moves past your arm. They should stay relaxed, so there is no hard work here. Your legs control how far you go, and your belly steadies you.",
+    "main": ["Sternocostal head of pectoralis major muscle", "Clavicular head of pectoralis major muscle", "Pectoralis minor muscle"],
+    "help": ["Clavicular part of deltoid muscle", "(Abdominal part of pectoralis major muscle)", "Coracobrachialis muscle", "Short head of biceps brachii"],
+    "act": "stretch",
+    "easier": ["Step through less.", "Slide your elbow a little lower on the frame."],
+    "harder": ["Step through a little more, as long as the pull stays in your chest."],
+    "need": "A door frame"
+  },
+  "cross_body": {
+    "setup": [
+      "Sit or stand tall.",
+      "Let your shoulders drop.",
+      "Bring one arm across your chest, a little below shoulder height."
+    ],
+    "do": [
+      "Hold that arm just above the elbow with your other hand.",
+      "Draw it gently closer to your chest.",
+      "Hold where you feel a light pull.",
+      "Let go slowly, then do the other side."
+    ],
+    "breath": "Keep breathing, and let your shoulder soften as you breathe out.",
+    "tempo": "Steady means a light, even pull with no tugging until the time is up.",
+    "feel": "You should feel a light pull at the back of your shoulder.",
+    "notfeel": "You should not feel a pinch at the front or top of the shoulder. Pull less, or lower your arm a little.",
+    "mistakes": [
+      { "x": "Pulling on the elbow joint", "fix": "Hold your upper arm, just above the elbow." },
+      { "x": "Turning your whole body", "fix": "Keep your chest facing forward." },
+      { "x": "Letting the shoulder ride up", "fix": "Let it drop, then draw the arm in." }
+    ],
+    "stop": "Stop if you feel a sharp pinch in the joint, or tingling down your arm.",
+    "how": "The muscles at the back of your shoulder get longer as your arm crosses your chest. The one on your shoulder blade that turns your arm out seems to get the most from it, mainly when the blade stays still. Your other arm does the pulling, so the stretched side can rest.",
+    "main": ["Infraspinatus muscle"],
+    "help": ["Scapular spinal part of deltoid muscle", "Teres minor muscle", "Transverse part of trapezius muscle", "Rhomboid major muscle"],
+    "act": "stretch",
+    "easier": ["Pull less.", "Lower your arm a little."],
+    "harder": ["Lean that shoulder blade against a wall to help keep it still."],
+    "need": "Nothing"
+  },
+  "stick_turnout": {
+    "setup": [
+      "Sit or stand tall and hold a stick in both hands.",
+      "Bend your elbows to a right angle.",
+      "Tuck both elbows in at your sides."
+    ],
+    "do": [
+      "Use your good arm to push the sore hand outward, slowly.",
+      "Let the sore arm stay relaxed.",
+      "Stop at the edge of the pull and hold.",
+      "Bring the stick back slowly."
+    ],
+    "breath": "Keep breathing, and breathe out as your hand moves outward.",
+    "tempo": "3 seconds out, a steady hold with no bouncing, 3 seconds back",
+    "feel": "You should feel a light pull at the front of your shoulder or deep inside it.",
+    "notfeel": "You should not feel sharp pain or a pinch, and any ache should settle soon after you stop. Push less far and go slower.",
+    "mistakes": [
+      { "x": "Letting the elbow drift out", "fix": "Keep your elbow touching your side." },
+      { "x": "Forcing past the edge", "fix": "Stop at the first clear pull and wait there." },
+      { "x": "Twisting your body", "fix": "Keep your chest facing forward and move only the stick." }
+    ],
+    "stop": "Stop if the pain turns sharp, or your shoulder feels like it may slip.",
+    "how": "The muscle under your shoulder blade that turns your arm in gets longer as your hand goes out. Your chest muscle and the front of the joint may feel a pull too. Your good arm does the pushing, so the sore side can rest.",
+    "main": ["Subscapularis muscle"],
+    "help": ["Sternocostal head of pectoralis major muscle", "Clavicular head of pectoralis major muscle", "Latissimus dorsi muscle", "Teres major muscle", "Clavicular part of deltoid muscle"],
+    "act": "stretch",
+    "easier": ["Push less far.", "Do it lying on your back, with a towel under your elbow."],
+    "harder": [],
+    "need": "A stick, such as a broom handle"
+  },
+  "neck_tilt": {
+    "setup": [
+      "Sit tall with both feet on the floor.",
+      "Look straight ahead.",
+      "Let one shoulder drop."
+    ],
+    "do": [
+      "Tip your ear slowly toward the other shoulder.",
+      "Stop where you feel a light pull.",
+      "Hold there with your hands resting in your lap.",
+      "Come back up slowly, then do the other side."
+    ],
+    "breath": "Keep breathing, and let the low shoulder sink as you breathe out.",
+    "tempo": "Steady means a light, even pull with your head still until the time is up.",
+    "feel": "You should feel a light pull along the side of your neck, down toward the dropped shoulder.",
+    "notfeel": "You should not feel a pinch on the side you tip toward, or tingling in your arm. Tip less far and come up slowly.",
+    "mistakes": [
+      { "x": "Pulling your head with your hand", "fix": "Let the weight of your head do it." },
+      { "x": "Lifting your shoulder to your ear", "fix": "Keep both shoulders low and move only your head." },
+      { "x": "Turning your face to the side", "fix": "Keep your nose pointing forward." }
+    ],
+    "stop": "Stop if you feel dizzy, or if pain or tingling travels down your arm.",
+    "how": "The muscles on the side you tip away from get longer, from your neck down to your shoulder blade and top ribs. The weight of your head gives the pull, so nothing works hard. The same muscles shorten lightly to bring your head back up.",
+    "main": ["Levator scapulae", "Scalenus medius muscle", "Scalenus posterior muscle"],
+    "help": ["Descending part of trapezius muscle", "Scalenus anterior muscle", "Sternocleidomastoid muscle", "Splenius capitis muscle", "Splenius colli muscle"],
+    "act": "stretch",
+    "easier": ["Tip less far.", "Rest the arm on the dropped side on a pillow."],
+    "harder": [],
+    "need": "A chair"
+  },
+  "band_turnout": {
+    "setup": [
+      "Sit or stand tall and hold a band in both hands, palms up.",
+      "Bend your elbows to a right angle.",
+      "Tuck both elbows in at your sides."
+    ],
+    "do": [
+      "Turn both hands outward against the band.",
+      "Stop when it feels firm and your elbows still touch your sides.",
+      "Pause for one second.",
+      "Come back for a count of three."
+    ],
+    "breath": "Breathe out as you turn out, and in as you come back.",
+    "tempo": "2 seconds out, 1 second pause, 3 seconds back",
+    "feel": "You should feel it at the back of your shoulders, over your shoulder blades.",
+    "notfeel": "You should not feel it mostly in your neck, wrists or the front of your shoulder. Use a lighter band and make the turn smaller.",
+    "mistakes": [
+      { "x": "Letting your elbows leave your sides", "fix": "Pretend you are holding a small towel under each arm." },
+      { "x": "Bending your wrists back", "fix": "Keep your hands in line with your forearms." },
+      { "x": "Letting the band snap back", "fix": "Count to three on the way in." }
+    ],
+    "stop": "Stop if you feel sharp pain in the shoulder, or the ache keeps climbing as you go.",
+    "how": "Two small muscles at the back of your shoulder, part of the rotator cuff, shorten to turn your arms out. They lengthen under load as you come back slowly. The back of your shoulder helps, and the muscles between your shoulder blades only steady you.",
+    "main": ["Infraspinatus muscle", "Teres minor muscle"],
+    "help": ["Scapular spinal part of deltoid muscle", "Supraspinatus muscle", "Transverse part of trapezius muscle", "Ascending part of trapezius muscle", "Rhomboid major muscle"],
+    "act": "work",
+    "easier": ["Use a lighter band.", "Make the turn smaller."],
+    "harder": ["Grip the band a little shorter, so it starts tighter.", "Pause for 3 seconds with your hands out."],
+    "need": "A light band"
+  },
+  "overhead_press": {
+    "setup": [
+      "Stand tall with your feet hip width apart.",
+      "Hold a light weight at your shoulder, elbow a little in front.",
+      "Tighten your belly lightly."
+    ],
+    "do": [
+      "Press the weight up until your arm is straight.",
+      "Pause for one second with your arm near your ear.",
+      "Lower for a count of three."
+    ],
+    "breath": "Breathe out as you press, and in as you lower.",
+    "tempo": "2 seconds up, 1 second pause, 3 seconds down",
+    "feel": "You should feel it in the front and outside of your shoulder, and the back of your upper arm.",
+    "notfeel": "You should not feel a pinch on top of the shoulder or a pull in your low back. Go lighter, press less high, and keep your ribs down.",
+    "mistakes": [
+      { "x": "Leaning back to press", "fix": "Tighten your belly and use a lighter weight." },
+      { "x": "Flaring your elbow out wide", "fix": "Keep your elbow a little in front of your body." },
+      { "x": "Dropping the weight fast", "fix": "Count to three on the way down." }
+    ],
+    "stop": "Stop if you feel sharp pain, or cannot lower the weight with control.",
+    "how": "The front and outside of your shoulder shorten to lift your arm, and the back of your upper arm shortens to straighten your elbow. The same muscles lengthen under load as you lower. The rotator cuff, the small muscles around the joint, keeps it steady, and the muscles around your shoulder blade help turn it upward.",
+    "main": ["Clavicular part of deltoid muscle", "Acromial part of deltoid muscle", "Lateral head of triceps brachii", "Medial head of triceps brachii", "Long head of triceps brachii"],
+    "help": ["Supraspinatus muscle", "Infraspinatus muscle", "Subscapularis muscle", "Serratus anterior muscle", "Descending part of trapezius muscle", "Ascending part of trapezius muscle", "Clavicular head of pectoralis major muscle", "Rectus abdominis muscle", "External abdominal oblique muscle"],
+    "act": "work",
+    "easier": ["Use no weight.", "Press only as high as feels easy."],
+    "harder": ["Add 0.5 to 1 kg.", "Lower for a count of five."],
+    "need": "A light weight, 1 to 2 kg, or a full water bottle"
+  },
+  "cat_camel": {
+    "setup": [
+      "Get on your hands and knees on something soft.",
+      "Put your hands under your shoulders and your knees under your hips."
+    ],
+    "do": [
+      "Round your back up slowly.",
+      "Let your head hang down gently.",
+      "Let your back sag gently the other way.",
+      "Bring your eyes back to the floor in front of you."
+    ],
+    "breath": "Breathe out as you round up, and in as you sag.",
+    "tempo": "3 seconds up, 3 seconds down, with no hard push at either end",
+    "feel": "You should feel easy movement and a light stretch along your back.",
+    "notfeel": "You should not feel a pinch in your low back or strain in your neck. Make it smaller and stay in the easy middle part.",
+    "mistakes": [
+      { "x": "Pushing hard at each end", "fix": "Turn around before you reach your limit." },
+      { "x": "Bending your elbows", "fix": "Keep your arms long and let your back move." },
+      { "x": "Throwing your head back", "fix": "Look at the floor and let your head follow." }
+    ],
+    "stop": "Stop if you feel sharp pain, or if pain or tingling spreads down your leg.",
+    "how": "Your belly muscles shorten to round your back, and the muscles along your spine get longer. Then your belly lets go, and the spine muscles shorten lightly as your back sags. The load is small, and your arms only steady you.",
+    "main": ["Rectus abdominis muscle", "External abdominal oblique muscle", "Longissimus thoracis muscle", "Iliocostalis lumborum muscle", "Multifidus lumborum muscle"],
+    "help": ["Internal abdominal oblique muscle", "Transversus abdominis muscle", "Serratus anterior muscle", "Spinalis thoracis muscle", "Iliocostalis thoracis muscle"],
+    "act": "move",
+    "easier": ["Make it smaller.", "Do it sitting on a chair, with your hands on your thighs."],
+    "harder": [],
+    "need": "A mat or carpet"
+  },
+  "bird_dog": {
+    "setup": [
+      "Get on your hands and knees on something soft.",
+      "Put your hands under your shoulders and your knees under your hips.",
+      "Keep your back flat and tighten your belly lightly."
+    ],
+    "do": [
+      "Reach one arm forward and the opposite leg back.",
+      "Stop when they are level with your back, or lower.",
+      "Pause for 3 seconds.",
+      "Lower your hand and knee slowly.",
+      "Change sides."
+    ],
+    "breath": "Breathe out as you reach, and keep breathing through the pause.",
+    "tempo": "2 seconds out, 3 second pause, 2 seconds back",
+    "feel": "You should feel it in the buttock of the lifted leg and along your low back.",
+    "notfeel": "You should not feel a pinch in your low back or neck. Keep your leg lower, or move only the leg.",
+    "mistakes": [
+      { "x": "Lifting your leg too high", "fix": "Reach your heel back, not up." },
+      { "x": "Letting your hips roll open", "fix": "Keep both hip bones pointing at the floor." },
+      { "x": "Looking up", "fix": "Look at the floor between your hands." }
+    ],
+    "stop": "Stop if you feel sharp back pain, or if pain or tingling spreads down your leg.",
+    "how": "The buttock of your lifted leg shortens to raise it, then lengthens under load as you lower. The muscles along your low back work without much movement, to keep your back flat. Your belly, the side of your hip and the shoulder you lean on only steady you.",
+    "main": ["Gluteus maximus muscle", "Longissimus thoracis muscle", "Multifidus lumborum muscle"],
+    "help": ["Iliocostalis lumborum muscle", "Gluteus medius muscle", "Long head of biceps femoris", "Semitendinosus muscle", "Semimembranosus muscle", "External abdominal oblique muscle", "Internal abdominal oblique muscle", "Transversus abdominis muscle", "Clavicular part of deltoid muscle", "Serratus anterior muscle"],
+    "act": "work",
+    "easier": ["Move only the leg.", "Slide your toes back and keep them on the floor."],
+    "harder": ["Pause for 5 seconds.", "Bring elbow and knee together under you between reaches."],
+    "need": "A mat or carpet"
+  },
+  "rock_back": {
+    "setup": [
+      "Get on your hands and knees on something soft.",
+      "Put your hands under your shoulders and your knees under your hips.",
+      "Keep your back long and easy."
+    ],
+    "do": [
+      "Sit your hips back slowly toward your heels.",
+      "Stop before it pinches.",
+      "Pause for one breath.",
+      "Come forward to where you started."
+    ],
+    "breath": "Breathe out as you sit back, and in as you return.",
+    "tempo": "3 seconds back, one breath, 3 seconds forward",
+    "feel": "You should feel your hips bend easily, with a light stretch in your buttocks.",
+    "notfeel": "You should not feel a pinch at the front of your hip or pain in your knees. Go half as far, or put a folded towel under your knees.",
+    "mistakes": [
+      { "x": "Pushing into the pinch", "fix": "Turn around just before it starts." },
+      { "x": "Rounding your low back early", "fix": "Keep your back long and move from your hips." },
+      { "x": "Dropping back fast", "fix": "Take three slow counts each way." }
+    ],
+    "stop": "Stop if your hip or knee pain turns sharp, and ask your surgeon first after a hip replacement.",
+    "how": "Your buttocks and the front of your thighs slowly get longer as you sit back, and they gently control how far you go. They shorten a little to bring you forward. The load is light, and your arms and belly only steady you.",
+    "main": ["Gluteus maximus muscle", "Vastus lateralis muscle", "Vastus medialis muscle", "Vastus intermedius muscle"],
+    "help": ["Adductor magnus", "Rectus femoris muscle", "Transversus abdominis muscle", "Multifidus lumborum muscle", "Serratus anterior muscle"],
+    "act": "move",
+    "easier": ["Go half as far.", "Set your knees a little wider."],
+    "harder": [],
+    "need": "A mat or carpet"
+  },
+  "knee_hug": {
+    "setup": [
+      "Lie on your back.",
+      "Keep the other leg bent or straight, whichever feels better.",
+      "Let your head and shoulders rest."
+    ],
+    "do": [
+      "Bring one knee up toward your chest.",
+      "Hold it with both hands, just below the kneecap.",
+      "Draw it in until you feel a light pull, and hold.",
+      "Let it go slowly, then do the other side."
+    ],
+    "breath": "Keep breathing, and let your leg get heavy as you breathe out.",
+    "tempo": "Steady means a light, even pull with no rocking until the time is up.",
+    "feel": "You should feel a light pull in your low back and the back of your hip.",
+    "notfeel": "You should not feel a pinch in your groin or pain in your knee. Pull less, or hold behind your thigh.",
+    "mistakes": [
+      { "x": "Pulling hard with your arms", "fix": "Stop at the first light pull and wait there." },
+      { "x": "Lifting your head and shoulders", "fix": "Rest your head on the floor or a pillow." },
+      { "x": "Holding right on the kneecap", "fix": "Hold just below it, or behind your thigh." }
+    ],
+    "stop": "Stop if pain or tingling spreads down your leg, and ask your surgeon first after a hip replacement.",
+    "how": "Your buttock gets longer as your knee comes up. The muscles along your low back get a little longer too, as your pelvis tips. Your arms hold the leg, so your hip and back can rest.",
+    "main": ["Gluteus maximus muscle", "Multifidus lumborum muscle", "Iliocostalis lumborum muscle", "Longissimus thoracis muscle"],
+    "help": ["Adductor magnus", "Gluteus medius muscle"],
+    "act": "stretch",
+    "easier": ["Hold behind your thigh.", "Rest your head on a pillow and pull less."],
+    "harder": ["Draw your knee a little closer as you breathe out."],
+    "need": "A mat, carpet or bed"
+  }
+}

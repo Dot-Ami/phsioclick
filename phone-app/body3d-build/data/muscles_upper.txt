@@ -1,0 +1,127 @@
+Superficial part of masseter
+Deep part of masseter
+Temporalis muscle
+Sternocleidomastoid muscle
+Omohyoid muscle
+Sternothyroid muscle
+Platysma
+Scalenus medius muscle
+Scalenus posterior muscle
+Scalenus anterior muscle
+Longus capitis muscle
+Longus colli muscle
+Rectus anterior capitis muscle
+Rectus lateralis capitis muscle
+Obliquus inferior capitis muscle
+Obliquus superior capitis muscle
+Rectus posterior major capitis muscle
+Rectus posterior minor capitis muscle
+Iliocostalis lumborum muscle
+Iliocostalis thoracis muscle
+Iliocostalis colli muscle
+Longissimus thoracis muscle
+Longissimus capitis muscle
+Longissimus colli muscle
+Spinalis capitis muscle
+Spinalis colli muscle
+Spinalis thoracis muscle
+Splenius capitis muscle
+Splenius colli muscle
+Multifidus colli muscle
+Multifidus thoracis muscle
+Multifidus lumborum muscle
+Semispinalis thoracis muscle
+Semispinalis colli muscle
+Rotatores
+Interspinales colli muscles
+Interspinales thoracis muscles
+Interspinales lumborum muscles
+Ascending part of trapezius muscle
+Descending part of trapezius muscle
+Transverse part of trapezius muscle
+Dorsal parts of lateral intertransversarii lumborum muscles
+Ventral parts of lateral intertransversarii lumborum muscles
+Levator scapulae
+Rhomboid major muscle
+Rhomboid minor muscle
+Latissimus dorsi muscle
+Serratus posterior inferior muscle
+Serratus posterior superior muscle
+Clavicular head of pectoralis major muscle
+Sternocostal head of pectoralis major muscle
+(Abdominal part of pectoralis major muscle)
+Levatores longi costarum
+Levatores breves costarum
+Pectoralis minor muscle
+External intercostal muscles
+Internal intercostal muscles
+Serratus anterior muscle
+Innermost intercostal muscles
+Subclavius muscle
+Transversus thoracis muscle
+Diaphragm
+Rectus abdominis muscle
+Inguinal ligament
+External abdominal oblique muscle
+Internal abdominal oblique muscle
+Transversus abdominis muscle
+Linea alba
+Pyramidalis muscle
+Quadratus lumborum muscle
+Coccygeus muscle
+Iliococcygeus muscle
+Pubococcygeus muscle
+Acromial part of deltoid muscle
+Clavicular part of deltoid muscle
+Scapular spinal part of deltoid muscle
+Subscapularis muscle
+Supraspinatus muscle
+Teres minor muscle
+Infraspinatus muscle
+Teres major muscle
+Long head of biceps brachii
+Short head of biceps brachii
+Brachialis muscle
+Coracobrachialis muscle
+Medial head of triceps brachii
+Lateral head of triceps brachii
+Long head of triceps brachii
+Superficial head of pronator teres
+Deep head of pronator teres
+Humeral head of flexor carpi ulnaris
+Ulnar head of flexor carpi ulnaris
+Humero-ulnar head of flexor digitorum superficialis
+Flexor carpi radialis
+Palmaris longus muscle
+Radial head of flexor digitorum superficialis
+Flexor digitorum profundus
+Flexor pollicis longus
+Pronator quadratus
+Extensor digitorum
+Ulnar head of extensor carpi ulnaris
+Humeral head of extensor carpi ulnaris
+Brachioradialis muscle
+Extensor carpi radialis longus
+Extensor carpi radialis brevis
+Anconeus muscle
+Extensor digiti minimi
+Supinator
+Abductor pollicis longus
+Extensor indicis
+Extensor pollicis brevis
+Extensor pollicis longus
+Superficial head of flexor pollicis brevis
+Deep head of flexor pollicis brevis
+Oblique head of adductor pollicis
+Transverse head of adductor pollicis
+Abductor pollicis brevis
+Opponens pollicis muscle
+Abductor digiti minimi of hand
+Flexor digiti minimi of hand
+Opponens digiti minimi muscle of hand
+Lumbrical muscles of hand
+Dorsal interossei muscles of hand
+Palmar interossei muscles
+Extensor retinaculum of wrist
+Flexor retinaculum of wrist
+Superficial transverse metacarpal ligament

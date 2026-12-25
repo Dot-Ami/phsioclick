@@ -1,0 +1,3936 @@
+{
+ "about": {
+  "note": "Educational only, not a diagnosis. No clinician has checked this file yet.",
+  "ev": {
+   "strong": "Shown in patients or in several studies that agree.",
+   "moderate": "Shown in good studies, but few of them or with limits.",
+   "weak": "Small, mixed or only an association, or based on trigger point charts.",
+   "none": "Many people believe it and the studies we found do not support it."
+  },
+  "load": "What often stirs it up. This is a guide, not proof of a cause.",
+  "nerveRole": "cause = the nerve itself is irritated. supply = the nerve only feeds the area.",
+  "check": "Rows with check true are for get it checked wording only.",
+  "more": "Extra sources for the same row.",
+  "same": "true only when the link needs the same body side.",
+  "test": "Stop any test that makes pain clearly worse or brings numbness or weakness, and get checked."
+ },
+ "roots": {
+  "C3": {
+   "skin": [
+    "neck:back",
+    "neck:front"
+   ],
+   "deep": [
+    "neck:back",
+    "trapezius"
+   ],
+   "muscles": [
+    "neck",
+    "levator_scapulae",
+    "upper_trap",
+    "deep_belly_diaphragm"
+   ],
+   "src": {
+    "t": "Skin areas for each nerve root, 2025",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12097171/"
+   },
+   "more": [
+    {
+     "t": "Neck nerve root tables, 2024",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10982913/"
+    },
+    {
+     "t": "Where neck joint pain is felt, 1996",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/9252002/"
+    }
+   ],
+   "note": "The skin area is the front and upper back of the neck and the back of the head. We found few studies of real C3 pain, so treat the deep list as a rough guide."
+  },
+  "C4": {
+   "skin": [
+    "trapezius",
+    "chest-upper",
+    "neck:back"
+   ],
+   "deep": [
+    "trapezius",
+    "neck:back",
+    "trap-upper"
+   ],
+   "muscles": [
+    "upper_trap",
+    "levator_scapulae",
+    "deep_belly_diaphragm"
+   ],
+   "src": {
+    "t": "Where nerve root pain is really felt, 2009",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2753622/"
+   },
+   "more": [
+    {
+     "t": "Evidence-based map of skin areas for each nerve root, 2008",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/18470936/"
+    },
+    {
+     "t": "Skin areas for each nerve root, 2025",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12097171/"
+    },
+    {
+     "t": "Neck nerve root tables, 2024",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10982913/"
+    },
+    {
+     "t": "Where neck joint pain is felt, 1996",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/9252002/"
+    }
+   ],
+   "note": "Skin maps agree well on the top of the shoulder. Pain mostly stayed in the mapped area, but only 5 C4 roots were studied."
+  },
+  "C5": {
+   "skin": [
+    "deltoid-lateral",
+    "biceps"
+   ],
+   "deep": [
+    "trapezius",
+    "neck:back",
+    "deltoid-lateral",
+    "back-infraspinatus",
+    "biceps"
+   ],
+   "muscles": [
+    "side_deltoid",
+    "front_deltoid",
+    "rear_deltoid",
+    "rotator_cuff",
+    "infraspinatus",
+    "biceps"
+   ],
+   "src": {
+    "t": "Neck or shoulder blade pain and which neck root it points to, 2006",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/16924193/"
+   },
+   "more": [
+    {
+     "t": "Evidence-based map of skin areas for each nerve root, 2008",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/18470936/"
+    },
+    {
+     "t": "Skin areas for each nerve root, 2025",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12097171/"
+    },
+    {
+     "t": "Muscles driven by neck roots C5 to C8, 2021",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7966958/"
+    },
+    {
+     "t": "Where neck nerve root pain is felt when each root is touched, 1998",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/9802168/"
+    }
+   ],
+   "note": "Skin maps agree on the outer upper arm. Real pain often starts higher, above the shoulder blade, before the arm hurts."
+  },
+  "C6": {
+   "skin": [
+    "forearm",
+    "hands"
+   ],
+   "deep": [
+    "trapezius",
+    "neck:back",
+    "back-infraspinatus",
+    "biceps",
+    "forearm",
+    "hands"
+   ],
+   "muscles": [
+    "forearm",
+    "biceps"
+   ],
+   "src": {
+    "t": "Arm symptoms from the C6 and C7 roots, 2017",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/28767636/"
+   },
+   "more": [
+    {
+     "t": "Evidence-based map of skin areas for each nerve root, 2008",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/18470936/"
+    },
+    {
+     "t": "Skin areas for each nerve root, 2025",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12097171/"
+    },
+    {
+     "t": "Muscles driven by neck roots C5 to C8, 2021",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7966958/"
+    },
+    {
+     "t": "Neck or shoulder blade pain and which neck root it points to, 2006",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/16924193/"
+    },
+    {
+     "t": "Where neck nerve root pain is felt when each root is touched, 1998",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/9802168/"
+    }
+   ],
+   "note": "Skin maps agree on the thumb side of the hand. Real pain from C6 and C7 overlaps so much that the spot alone cannot tell them apart."
+  },
+  "C7": {
+   "skin": [
+    "hands",
+    "forearm"
+   ],
+   "deep": [
+    "trap-middle",
+    "neck:back",
+    "back-infraspinatus",
+    "triceps",
+    "forearm",
+    "hands"
+   ],
+   "muscles": [
+    "triceps",
+    "forearm"
+   ],
+   "src": {
+    "t": "Arm symptoms from the C6 and C7 roots, 2017",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/28767636/"
+   },
+   "more": [
+    {
+     "t": "Evidence-based map of skin areas for each nerve root, 2008",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/18470936/"
+    },
+    {
+     "t": "Skin areas for each nerve root, 2025",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12097171/"
+    },
+    {
+     "t": "Muscles driven by neck roots C5 to C8, 2021",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7966958/"
+    },
+    {
+     "t": "Neck or shoulder blade pain and which neck root it points to, 2006",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/16924193/"
+    },
+    {
+     "t": "Where neck nerve root pain is felt when each root is touched, 1998",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/9802168/"
+    }
+   ],
+   "note": "Skin maps point to the middle finger and disagree on how much arm is included. Pain between the shoulder blades is common and is not on most skin maps."
+  },
+  "C8": {
+   "skin": [
+    "hands",
+    "forearm"
+   ],
+   "deep": [
+    "back-infraspinatus",
+    "trap-middle",
+    "neck:back",
+    "forearm",
+    "hands"
+   ],
+   "muscles": [
+    "forearm",
+    "hand"
+   ],
+   "src": {
+    "t": "Neck or shoulder blade pain and which neck root it points to, 2006",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/16924193/"
+   },
+   "more": [
+    {
+     "t": "Evidence-based map of skin areas for each nerve root, 2008",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/18470936/"
+    },
+    {
+     "t": "Skin areas for each nerve root, 2025",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12097171/"
+    },
+    {
+     "t": "Muscles driven by neck roots C5 to C8, 2021",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7966958/"
+    },
+    {
+     "t": "Where neck nerve root pain is felt when each root is touched, 1998",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/9802168/"
+    }
+   ],
+   "note": "Skin maps agree on the little finger side of the hand. Shoulder blade pain is common with C8 and is not on most skin maps."
+  },
+  "T1": {
+   "skin": [
+    "forearm",
+    "biceps"
+   ],
+   "deep": [
+    "trap-upper",
+    "trap-middle",
+    "back-infraspinatus",
+    "trapezius",
+    "forearm"
+   ],
+   "muscles": [
+    "hand"
+   ],
+   "src": {
+    "t": "Where upper back joint pain is felt, 1997",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/9223198/"
+   },
+   "more": [
+    {
+     "t": "Evidence-based map of skin areas for each nerve root, 2008",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/18470936/"
+    },
+    {
+     "t": "Skin areas for each nerve root, 2025",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12097171/"
+    },
+    {
+     "t": "Muscles driven by neck and arm roots, 2026",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12956200/"
+    }
+   ],
+   "note": "Skin maps agree on the inner forearm. The deep list comes from tests on the joints at this level, since we found no good study of T1 root pain."
+  },
+  "T4": {
+   "skin": [
+    "chest-lower",
+    "trap-middle"
+   ],
+   "deep": [
+    "trap-middle",
+    "trap-upper",
+    "trap-lower",
+    "chest-lower"
+   ],
+   "muscles": [],
+   "src": {
+    "t": "Upper back joint pain patterns, 1994",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/8202799/"
+   },
+   "more": [
+    {
+     "t": "Evidence-based map of skin areas for each nerve root, 2008",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/18470936/"
+    },
+    {
+     "t": "Skin areas for each nerve root, 2025",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12097171/"
+    }
+   ],
+   "note": "Skin maps agree on a band at nipple height. Upper back levels overlap a lot: most spots were shared by 3 to 5 joints. It drives small rib muscles that are not in the book."
+  },
+  "T10": {
+   "skin": [
+    "abs",
+    "obliques"
+   ],
+   "deep": [
+    "trap-lower",
+    "back-lats",
+    "abs",
+    "obliques"
+   ],
+   "muscles": [
+    "abs",
+    "obliques",
+    "deep_belly_diaphragm"
+   ],
+   "src": {
+    "t": "Upper back joint pain patterns, 1994",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/8202799/"
+   },
+   "more": [
+    {
+     "t": "Evidence-based map of skin areas for each nerve root, 2008",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/18470936/"
+    },
+    {
+     "t": "Skin areas for each nerve root, 2025",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12097171/"
+    },
+    {
+     "t": "Belly wall nerves, StatPearls, 2023",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/32310494/"
+    }
+   ],
+   "note": "Skin maps agree on a band at belly button height. Studies of where T10 pain is felt are few and small, so treat the deep list as a rough guide."
+  },
+  "L1": {
+   "skin": [
+    "adductors"
+   ],
+   "deep": [
+    "lower-back",
+    "gluteal-maximus",
+    "adductors",
+    "quad-rectus-femoris"
+   ],
+   "muscles": [
+    "hip_flexors",
+    "obliques"
+   ],
+   "src": {
+    "t": "Upper low back disc pain, 2010",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2941853/"
+   },
+   "more": [
+    {
+     "t": "Evidence-based map of skin areas for each nerve root, 2008",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/18470936/"
+    },
+    {
+     "t": "Skin areas for each nerve root, 2025",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12097171/"
+    },
+    {
+     "t": "Back or leg nerve trouble, 2023",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10044821/"
+    }
+   ],
+   "note": "Skin maps agree on the groin crease. Real pain from this level was mostly in the back, buttock and front of the thigh. Few people have been studied."
+  },
+  "L2": {
+   "skin": [
+    "quad-rectus-femoris",
+    "adductors"
+   ],
+   "deep": [
+    "lower-back",
+    "gluteal-maximus",
+    "quad-rectus-femoris",
+    "quad-vastus-lateralis",
+    "adductors"
+   ],
+   "muscles": [
+    "hip_flexors",
+    "inner_thigh",
+    "front_thigh"
+   ],
+   "src": {
+    "t": "Signs of upper low back disc trouble, 2016",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/27053156/"
+   },
+   "more": [
+    {
+     "t": "Evidence-based map of skin areas for each nerve root, 2008",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/18470936/"
+    },
+    {
+     "t": "Skin areas for each nerve root, 2025",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12097171/"
+    },
+    {
+     "t": "Upper low back disc pain, 2010",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2941853/"
+    },
+    {
+     "t": "Groin pain from the low back, 2017",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/28866262/"
+    }
+   ],
+   "note": "Skin maps agree fairly well on the front of the thigh. Real pain matched that, and was often felt in the back and buttock too."
+  },
+  "L3": {
+   "skin": [
+    "adductors",
+    "quad-vastus-medialis",
+    "knees"
+   ],
+   "deep": [
+    "gluteal-maximus",
+    "quad-rectus-femoris",
+    "quad-vastus-medialis",
+    "knees",
+    "tibialis"
+   ],
+   "muscles": [
+    "front_thigh",
+    "inner_quad",
+    "inner_thigh"
+   ],
+   "src": {
+    "t": "Areas of pain and symptoms from L3 to S1 roots, 2012",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/23045402/"
+   },
+   "more": [
+    {
+     "t": "Evidence-based map of skin areas for each nerve root, 2008",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/18470936/"
+    },
+    {
+     "t": "Skin areas for each nerve root, 2025",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12097171/"
+    },
+    {
+     "t": "Signs of upper low back disc trouble, 2016",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/27053156/"
+    },
+    {
+     "t": "Leg muscles driven by L3 to S1 roots, 2024",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/37249375/"
+    },
+    {
+     "t": "Leg muscles and nerve roots mapped in surgery, 2022",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/35561698/"
+    }
+   ],
+   "note": "Skin maps and real pain agree fairly well around the front and inside of the knee. Buttock pain is common too and is not on the skin maps."
+  },
+  "L4": {
+   "skin": [
+    "knees",
+    "tibialis",
+    "ankles"
+   ],
+   "deep": [
+    "gluteal-maximus",
+    "quad-rectus-femoris",
+    "quad-vastus-lateralis",
+    "knees",
+    "tibialis"
+   ],
+   "muscles": [
+    "front_thigh",
+    "inner_quad",
+    "side_glutes",
+    "shin_muscle"
+   ],
+   "src": {
+    "t": "Areas of pain and symptoms from L3 to S1 roots, 2012",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/23045402/"
+   },
+   "more": [
+    {
+     "t": "Evidence-based map of skin areas for each nerve root, 2008",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/18470936/"
+    },
+    {
+     "t": "Skin areas for each nerve root, 2025",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12097171/"
+    },
+    {
+     "t": "Leg muscles driven by L3 to S1 roots, 2024",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/37249375/"
+    },
+    {
+     "t": "Leg muscles and nerve roots mapped in surgery, 2022",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/35561698/"
+    }
+   ],
+   "note": "Maps clash here. Most put L4 on the inner shin, some on the outer thigh. Real pain was often on the front and outer thigh and the outer shin."
+  },
+  "L5": {
+   "skin": [
+    "tibialis",
+    "feet"
+   ],
+   "deep": [
+    "gluteal-maximus",
+    "hamstring-biceps-femoris",
+    "quad-vastus-lateralis",
+    "calves",
+    "tibialis",
+    "feet"
+   ],
+   "muscles": [
+    "shin_muscle",
+    "big_toe",
+    "side_glutes",
+    "side_shin",
+    "inner_ankle"
+   ],
+   "src": {
+    "t": "Leg pain drawings for L5 and S1, 2019",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6778979/"
+   },
+   "more": [
+    {
+     "t": "Evidence-based map of skin areas for each nerve root, 2008",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/18470936/"
+    },
+    {
+     "t": "Skin areas for each nerve root, 2025",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12097171/"
+    },
+    {
+     "t": "Where nerve root pain is really felt, 2009",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2753622/"
+    },
+    {
+     "t": "Where low back nerve root pain is felt, 2019",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/29800710/"
+    },
+    {
+     "t": "Leg muscles driven by L3 to S1 roots, 2024",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/37249375/"
+    },
+    {
+     "t": "Leg muscles and nerve roots mapped in surgery, 2022",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/35561698/"
+    }
+   ],
+   "note": "Skin maps agree on the outer shin and top of the foot. Real pain matched the usual map in only about 1 in 6 people in one study."
+  },
+  "S1": {
+   "skin": [
+    "feet",
+    "ankles",
+    "calves"
+   ],
+   "deep": [
+    "gluteal-maximus",
+    "hamstring-semitendinosus",
+    "hamstring-biceps-femoris",
+    "calves",
+    "ankles",
+    "feet"
+   ],
+   "muscles": [
+    "calf_big",
+    "calf_deep",
+    "glute_max",
+    "side_glutes",
+    "hamstrings",
+    "foot_arch"
+   ],
+   "src": {
+    "t": "Leg pain drawings for L5 and S1, 2019",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6778979/"
+   },
+   "more": [
+    {
+     "t": "Evidence-based map of skin areas for each nerve root, 2008",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/18470936/"
+    },
+    {
+     "t": "Skin areas for each nerve root, 2025",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12097171/"
+    },
+    {
+     "t": "Where nerve root pain is really felt, 2009",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2753622/"
+    },
+    {
+     "t": "Areas of pain and symptoms from L3 to S1 roots, 2012",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/23045402/"
+    },
+    {
+     "t": "Leg muscles driven by L3 to S1 roots, 2024",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/37249375/"
+    },
+    {
+     "t": "Leg muscles and nerve roots mapped in surgery, 2022",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/35561698/"
+    }
+   ],
+   "note": "This is the root that matches its map best. Pain followed the usual S1 area in about 2 out of 3 people."
+  },
+  "S2": {
+   "skin": [
+    "hamstring-semitendinosus",
+    "hamstring-semimembranosus",
+    "calves"
+   ],
+   "deep": [
+    "gluteal-maximus",
+    "hamstring-semitendinosus",
+    "calves"
+   ],
+   "muscles": [
+    "glute_max",
+    "calf_deep",
+    "foot_arch"
+   ],
+   "src": {
+    "t": "Skin areas for each nerve root, 2025",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12097171/"
+   },
+   "more": [
+    {
+     "t": "Evidence-based map of skin areas for each nerve root, 2008",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/18470936/"
+    },
+    {
+     "t": "Inferior gluteal nerve anatomy, StatPearls, 2023",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/30422479/"
+    },
+    {
+     "t": "Squeezed nerves at the base of the spine, StatPearls, 2023",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/30725885/"
+    }
+   ],
+   "note": "Skin maps agree on the back of the thigh and knee. We found no study that tested S2 pain, so the deep list follows the skin map and nearby S1. New numbness between the legs, or new trouble with your bladder or bowels, needs emergency care now."
+  }
+ },
+ "nerves": {
+  "axillary": {
+   "n": "Shoulder cap nerve (axillary)",
+   "path": "It leaves the armpit, slips through a small gap behind the shoulder and wraps around the top of the arm bone.",
+   "skin": [
+    "deltoid-lateral"
+   ],
+   "muscles": [
+    "side_deltoid",
+    "front_deltoid",
+    "rear_deltoid",
+    "rotator_cuff"
+   ],
+   "roots": [
+    "C5",
+    "C6"
+   ],
+   "pinch": [
+    "the gap at the back of the armpit",
+    "around the top of the arm bone after a fall or a shoulder that came out"
+   ],
+   "src": {
+    "t": "Pinched nerves of the arm, 2022",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9556688/"
+   },
+   "more": [
+    {
+     "t": "Axillary nerve anatomy, StatPearls, 2023",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/29630264/"
+    }
+   ],
+   "note": "In the rotator cuff it drives only one small muscle, teres minor."
+  },
+  "suprascapular": {
+   "n": "Top of the shoulder blade nerve (suprascapular)",
+   "path": "It runs from the side of the neck, through a notch at the top of the shoulder blade, then round to the back of the blade.",
+   "skin": [],
+   "muscles": [
+    "rotator_cuff",
+    "infraspinatus"
+   ],
+   "roots": [
+    "C5",
+    "C6"
+   ],
+   "pinch": [
+    "the notch at the top of the shoulder blade",
+    "the notch lower down at the back of the shoulder blade"
+   ],
+   "src": {
+    "t": "Pinched nerves of the arm, 2022",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9556688/"
+   },
+   "more": [
+    {
+     "t": "Suprascapular nerve anatomy, StatPearls, 2022",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/32491803/"
+    },
+    {
+     "t": "Pinched suprascapular nerve, 2007",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/17514177/"
+    }
+   ],
+   "note": "It has no clear skin patch. Trouble shows up as a deep shoulder ache and weak turning out of the arm."
+  },
+  "long_thoracic": {
+   "n": "Side-of-the-ribs nerve (long thoracic)",
+   "path": "It passes through the muscles at the side of the neck and runs down the ribs to the muscle that holds the shoulder blade flat.",
+   "skin": [],
+   "muscles": [
+    "serratus_anterior"
+   ],
+   "roots": [
+    "C5",
+    "C6",
+    "C7"
+   ],
+   "pinch": [
+    "the muscles at the side of the neck",
+    "along the side of the ribs"
+   ],
+   "src": {
+    "t": "Long thoracic nerve anatomy, StatPearls, 2023",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/30571017/"
+   },
+   "note": "It has no skin patch. The usual sign is a shoulder blade that sticks out."
+  },
+  "musculocutaneous": {
+   "n": "Front of the arm nerve (musculocutaneous)",
+   "path": "It passes through a small muscle near the armpit, runs under the biceps and ends as a skin nerve in the outer forearm.",
+   "skin": [
+    "forearm"
+   ],
+   "muscles": [
+    "biceps"
+   ],
+   "roots": [
+    "C5",
+    "C6",
+    "C7"
+   ],
+   "pinch": [
+    "the small muscle near the armpit it passes through",
+    "beside the biceps tendon at the elbow"
+   ],
+   "src": {
+    "t": "Pinched nerves of the arm, 2022",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9556688/"
+   },
+   "more": [
+    {
+     "t": "Musculocutaneous nerve anatomy, StatPearls, 2023",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/30480938/"
+    }
+   ]
+  },
+  "radial": {
+   "n": "Back of the arm nerve (radial)",
+   "path": "It winds around the back of the upper arm bone, crosses the outer elbow and runs down the back of the forearm to the hand.",
+   "skin": [
+    "triceps",
+    "forearm",
+    "hands"
+   ],
+   "muscles": [
+    "triceps",
+    "forearm"
+   ],
+   "roots": [
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "T1"
+   ],
+   "pinch": [
+    "the back of the upper arm, where it lies against the bone",
+    "a tight arch just below the outer elbow"
+   ],
+   "src": {
+    "t": "Pinched nerves of the arm, 2022",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9556688/"
+   },
+   "more": [
+    {
+     "t": "Radial nerve anatomy, StatPearls, 2023",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/30521261/"
+    }
+   ]
+  },
+  "median": {
+   "n": "Carpal tunnel nerve (median)",
+   "path": "It runs down the front of the arm, between the forearm muscles and through the carpal tunnel at the wrist.",
+   "skin": [
+    "hands"
+   ],
+   "muscles": [
+    "forearm",
+    "hand"
+   ],
+   "roots": [
+    "C6",
+    "C7",
+    "C8",
+    "T1"
+   ],
+   "pinch": [
+    "the carpal tunnel at the wrist",
+    "the forearm muscle just below the elbow"
+   ],
+   "src": {
+    "t": "Pinched nerves of the arm, 2022",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9556688/"
+   },
+   "more": [
+    {
+     "t": "Median nerve anatomy, StatPearls, 2025",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/28846302/"
+    }
+   ],
+   "note": "In the hand it is usually felt in the thumb, index and middle fingers."
+  },
+  "ulnar": {
+   "n": "Funny bone nerve (ulnar)",
+   "path": "It runs down the inner arm, behind the bony bump inside the elbow, and into the little finger side of the hand.",
+   "skin": [
+    "hands"
+   ],
+   "muscles": [
+    "forearm",
+    "hand"
+   ],
+   "roots": [
+    "C8",
+    "T1"
+   ],
+   "pinch": [
+    "the groove behind the inner elbow",
+    "the little finger side of the wrist, such as from bike handlebars"
+   ],
+   "src": {
+    "t": "Pinched nerves of the arm, 2022",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9556688/"
+   },
+   "more": [
+    {
+     "t": "Ulnar nerve anatomy, StatPearls, 2023",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/29763067/"
+    }
+   ],
+   "note": "In the hand it is usually felt in the little and ring fingers."
+  },
+  "femoral": {
+   "n": "Front of the thigh nerve (femoral)",
+   "path": "It leaves the low back, runs with the hip flexor muscle and passes under the groin crease to the front of the thigh.",
+   "skin": [
+    "quad-rectus-femoris",
+    "quad-vastus-medialis",
+    "knees",
+    "tibialis"
+   ],
+   "muscles": [
+    "front_thigh",
+    "inner_quad",
+    "hip_flexors"
+   ],
+   "roots": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "pinch": [
+    "inside the pelvis beside the hip flexor muscle",
+    "under the groin crease"
+   ],
+   "src": {
+    "t": "Pinched nerves of the leg, 2023",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10545616/"
+   },
+   "more": [
+    {
+     "t": "Back or leg nerve trouble, 2023",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10044821/"
+    }
+   ]
+  },
+  "obturator": {
+   "n": "Inner thigh nerve (obturator)",
+   "path": "It runs along the inside of the pelvis and through a small opening at the front to the inner thigh.",
+   "skin": [
+    "adductors"
+   ],
+   "muscles": [
+    "inner_thigh"
+   ],
+   "roots": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "pinch": [
+    "the small opening at the front of the pelvis",
+    "tight tissue in the inner thigh muscles, mostly in athletes"
+   ],
+   "src": {
+    "t": "Pinched nerves of the leg, 2023",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10545616/"
+   },
+   "more": [
+    {
+     "t": "Obturator nerve anatomy, StatPearls, 2023",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/31869104/"
+    }
+   ],
+   "note": "It also has small branches to the hip and knee joints."
+  },
+  "superior_gluteal": {
+   "n": "Side-of-hip nerve (superior gluteal)",
+   "path": "It leaves the back of the pelvis above the piriformis muscle and runs forward to the side of the hip.",
+   "skin": [],
+   "muscles": [
+    "side_glutes",
+    "outer_thigh"
+   ],
+   "roots": [
+    "L4",
+    "L5",
+    "S1"
+   ],
+   "pinch": [
+    "the back of the pelvis, above the piriformis muscle",
+    "near the hip after surgery"
+   ],
+   "src": {
+    "t": "Superior gluteal nerve anatomy, StatPearls, 2023",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/30571029/"
+   },
+   "note": "It has no skin patch. In the outer thigh group it drives only the small muscle at the front of the hip."
+  },
+  "inferior_gluteal": {
+   "n": "Buttock muscle nerve (inferior gluteal)",
+   "path": "It leaves the back of the pelvis below the piriformis muscle and goes straight into the big buttock muscle.",
+   "skin": [],
+   "muscles": [
+    "glute_max"
+   ],
+   "roots": [
+    "L5",
+    "S1",
+    "S2"
+   ],
+   "pinch": [
+    "the back of the pelvis, below the piriformis muscle",
+    "near the hip after surgery"
+   ],
+   "src": {
+    "t": "Inferior gluteal nerve anatomy, StatPearls, 2023",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/30422479/"
+   },
+   "note": "It has no skin patch."
+  },
+  "sciatic": {
+   "n": "Sciatic nerve",
+   "path": "It leaves the pelvis under the piriformis muscle, passes near the sitting bone and runs down the back of the thigh to the knee.",
+   "skin": [
+    "tibialis",
+    "calves",
+    "ankles",
+    "feet"
+   ],
+   "muscles": [
+    "hamstrings"
+   ],
+   "roots": [
+    "L4",
+    "L5",
+    "S1",
+    "S2"
+   ],
+   "pinch": [
+    "the deep buttock near the piriformis muscle",
+    "beside the sitting bone"
+   ],
+   "src": {
+    "t": "Pinched nerves of the leg, 2023",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10545616/"
+   },
+   "more": [
+    {
+     "t": "Sciatic nerve anatomy, StatPearls, 2023",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/29494038/"
+    },
+    {
+     "t": "Deep buttock nerve pain, 2024",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/38549816/"
+    }
+   ],
+   "note": "Most sciatica starts at a root in the low back, not in the buttock. It also gets a little from S3."
+  },
+  "tibial": {
+   "n": "Calf and sole nerve (tibial)",
+   "path": "It runs down the middle of the back of the knee, deep in the calf, and behind the inner ankle to the foot.",
+   "skin": [
+    "calves",
+    "feet"
+   ],
+   "muscles": [
+    "calf_big",
+    "calf_deep",
+    "inner_ankle",
+    "big_toe",
+    "foot_arch"
+   ],
+   "roots": [
+    "L4",
+    "L5",
+    "S1",
+    "S2"
+   ],
+   "pinch": [
+    "the tunnel behind the inner ankle",
+    "under the top edge of the deep calf muscle"
+   ],
+   "src": {
+    "t": "Pinched nerves of the leg, 2023",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10545616/"
+   },
+   "more": [
+    {
+     "t": "Tibial nerve anatomy, StatPearls, 2026",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/30725713/"
+    }
+   ],
+   "note": "It also gets a little from S3."
+  },
+  "common_fibular": {
+   "n": "Outer knee nerve (common fibular)",
+   "path": "It splits off behind the knee, wraps around the bone at the outer side just below the knee and runs down the front and outer shin.",
+   "skin": [
+    "tibialis",
+    "feet"
+   ],
+   "muscles": [
+    "shin_muscle",
+    "side_shin",
+    "big_toe"
+   ],
+   "roots": [
+    "L4",
+    "L5",
+    "S1",
+    "S2"
+   ],
+   "pinch": [
+    "the bony bump on the outer side just below the knee, from crossed legs, long squats or a cast"
+   ],
+   "src": {
+    "t": "Pinched nerves of the leg, 2023",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10545616/"
+   },
+   "more": [
+    {
+     "t": "Outer knee nerve palsy review, 2016",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/26700629/"
+    }
+   ],
+   "note": "In the foot it is felt on top. If the foot starts to drop or slap, get it checked right away."
+  },
+  "lateral_thigh_skin": {
+   "n": "Outer thigh skin nerve (lateral femoral cutaneous)",
+   "path": "It runs through the pelvis and passes under the groin crease near the front hip bone to the skin of the outer thigh.",
+   "skin": [
+    "quad-vastus-lateralis",
+    "quad-rectus-femoris"
+   ],
+   "muscles": [],
+   "roots": [
+    "L2",
+    "L3"
+   ],
+   "pinch": [
+    "near the front hip bone, under a tight belt or waistband",
+    "the same spot in pregnancy or with a larger belly"
+   ],
+   "src": {
+    "t": "Outer thigh skin nerve anatomy, StatPearls, 2026",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/30335334/"
+   },
+   "more": [
+    {
+     "t": "Pinched nerves of the leg, 2023",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10545616/"
+    }
+   ],
+   "note": "It is a skin nerve only, so it can burn or go numb but cannot make a muscle weak."
+  },
+  "saphenous": {
+   "n": "Inner knee and shin skin nerve (saphenous)",
+   "path": "It branches from the front of the thigh nerve, runs through a tunnel in the inner thigh and down the inner knee, shin and ankle.",
+   "skin": [
+    "quad-vastus-medialis",
+    "knees",
+    "tibialis",
+    "ankles"
+   ],
+   "muscles": [],
+   "roots": [
+    "L3",
+    "L4"
+   ],
+   "pinch": [
+    "the tunnel in the lower inner thigh",
+    "the inner knee after surgery or a knock"
+   ],
+   "src": {
+    "t": "Saphenous nerve, 2013",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3845465/"
+   },
+   "more": [
+    {
+     "t": "Pinched nerves of the leg, 2023",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10545616/"
+    }
+   ],
+   "note": "It is a skin nerve only."
+  },
+  "sural": {
+   "n": "Outer ankle skin nerve (sural)",
+   "path": "It forms at the back of the calf and runs behind the outer ankle to the outer edge of the foot.",
+   "skin": [
+    "calves",
+    "ankles",
+    "feet"
+   ],
+   "muscles": [],
+   "roots": [
+    "S1",
+    "S2"
+   ],
+   "pinch": [
+    "the lower calf",
+    "behind the outer ankle after a sprain or Achilles surgery"
+   ],
+   "src": {
+    "t": "Sural nerve anatomy, StatPearls, 2023",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/31536245/"
+   },
+   "more": [
+    {
+     "t": "Pinched nerves of the leg, 2023",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10545616/"
+    }
+   ],
+   "note": "It is a skin nerve only."
+  },
+  "plantar": {
+   "n": "Sole of the foot nerves (medial and lateral plantar)",
+   "path": "They split from the calf nerve behind the inner ankle and run under the arch to the toes.",
+   "skin": [
+    "feet"
+   ],
+   "muscles": [
+    "foot_arch",
+    "big_toe"
+   ],
+   "roots": [
+    "S1",
+    "S2"
+   ],
+   "pinch": [
+    "the tunnel behind the inner ankle",
+    "inside the arch, seen in runners",
+    "deep near the heel, which can feel like sore heel tissue"
+   ],
+   "src": {
+    "t": "Pinched nerves of the leg, 2023",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10545616/"
+   },
+   "more": [
+    {
+     "t": "Heel nerve pain, 2025",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40418415/"
+    },
+    {
+     "t": "Tibial nerve anatomy, StatPearls, 2026",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/30725713/"
+    }
+   ]
+  },
+  "occipital": {
+   "n": "Back of the head nerves (occipital)",
+   "path": "They leave the top of the neck, pass through the neck muscles and run up over the back of the head.",
+   "skin": [
+    "neck:back"
+   ],
+   "muscles": [],
+   "roots": [
+    "C2",
+    "C3"
+   ],
+   "pinch": [
+    "the small muscles at the top of the neck",
+    "where they come through the big neck muscle at the base of the skull"
+   ],
+   "src": {
+    "t": "Occipital neuralgia, StatPearls, 2023",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/30855865/"
+   },
+   "note": "It is mostly felt on the back of the head. The app has no head zone, so only the back of the neck is listed. C2 has no entry under roots."
+  }
+ },
+ "refer": [
+  {
+   "from": {
+    "kind": "joint",
+    "id": "neck",
+    "n": "Neck joint, level C2 to C3"
+   },
+   "to": [
+    "neck:back"
+   ],
+   "ev": "strong",
+   "say": "A sore joint near the top of the neck is often felt high on the back of the neck and up the back of the head.",
+   "src": {
+    "t": "Where neck joint pain is felt, 1996",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/9252002/"
+   },
+   "more": [
+    {
+     "t": "Neck joint pain patterns in volunteers, 1990",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/2402682/"
+    },
+    {
+     "t": "Neck joint pain patterns checked in patients, 1990",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/2402683/"
+    }
+   ]
+  },
+  {
+   "from": {
+    "kind": "joint",
+    "id": "neck",
+    "n": "Neck joint, level C3 to C4"
+   },
+   "to": [
+    "neck:back"
+   ],
+   "ev": "strong",
+   "say": "This joint is mostly felt right on the upper and middle part of the back of the neck.",
+   "src": {
+    "t": "Where neck joint pain is felt, 1996",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/9252002/"
+   },
+   "more": [
+    {
+     "t": "Neck joint pain patterns in volunteers, 1990",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/2402682/"
+    },
+    {
+     "t": "Neck joint pain patterns checked in patients, 1990",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/2402683/"
+    }
+   ]
+  },
+  {
+   "from": {
+    "kind": "joint",
+    "id": "neck",
+    "n": "Neck joint, level C4 to C5"
+   },
+   "to": [
+    "neck:back",
+    "trapezius",
+    "trap-upper"
+   ],
+   "ev": "strong",
+   "say": "This joint can be felt on top of the shoulder, not just in the neck.",
+   "src": {
+    "t": "Where neck joint pain is felt, 1996",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/9252002/"
+   },
+   "more": [
+    {
+     "t": "Neck joint pain patterns in volunteers, 1990",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/2402682/"
+    },
+    {
+     "t": "Neck joint pain patterns checked in patients, 1990",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/2402683/"
+    }
+   ]
+  },
+  {
+   "from": {
+    "kind": "joint",
+    "id": "neck",
+    "n": "Neck joint, level C5 to C6"
+   },
+   "to": [
+    "neck:back",
+    "trapezius",
+    "back-infraspinatus"
+   ],
+   "ev": "strong",
+   "say": "This joint can be felt on top of the shoulder and just above the shoulder blade.",
+   "src": {
+    "t": "Where neck joint pain is felt, 1996",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/9252002/"
+   },
+   "more": [
+    {
+     "t": "Neck joint pain patterns in volunteers, 1990",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/2402682/"
+    },
+    {
+     "t": "Neck joint pain patterns checked in patients, 1990",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/2402683/"
+    }
+   ]
+  },
+  {
+   "from": {
+    "kind": "joint",
+    "id": "neck",
+    "n": "Neck joint, level C6 to C7"
+   },
+   "to": [
+    "trap-upper",
+    "back-infraspinatus"
+   ],
+   "ev": "strong",
+   "say": "This joint is often felt at the top inner corner of the shoulder blade.",
+   "src": {
+    "t": "Where neck joint pain is felt, 1996",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/9252002/"
+   },
+   "more": [
+    {
+     "t": "Neck joint pain patterns in volunteers, 1990",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/2402682/"
+    },
+    {
+     "t": "Neck joint pain patterns checked in patients, 1990",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/2402683/"
+    }
+   ]
+  },
+  {
+   "from": {
+    "kind": "joint",
+    "id": "neck",
+    "n": "Joint where the neck meets the upper back, C7 to T1"
+   },
+   "to": [
+    "trap-middle",
+    "trap-upper",
+    "back-infraspinatus",
+    "trapezius"
+   ],
+   "ev": "moderate",
+   "say": "This joint can be felt between the shoulder blades and above the blade.",
+   "src": {
+    "t": "Where upper back joint pain is felt, 1997",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/9223198/"
+   },
+   "more": [
+    {
+     "t": "Where neck joint pain is felt, 1996",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/9252002/"
+    }
+   ]
+  },
+  {
+   "from": {
+    "kind": "joint",
+    "id": "neck",
+    "n": "Neck discs, C3 to C7"
+   },
+   "to": [
+    "neck:back",
+    "trapezius",
+    "trap-middle",
+    "deltoid-lateral",
+    "chest-upper",
+    "biceps",
+    "triceps"
+   ],
+   "ev": "moderate",
+   "say": "A sore neck disc can be felt between the shoulder blades, in the shoulder and arm, and now and then in the chest. Get any new chest pain checked for heart trouble first.",
+   "src": {
+    "t": "Where neck disc pain is felt, 2005",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/15996607/"
+   }
+  },
+  {
+   "from": {
+    "kind": "joint",
+    "id": "upper_back",
+    "n": "Upper back joints, T1 to T3"
+   },
+   "to": [
+    "trap-middle",
+    "back-infraspinatus",
+    "trapezius"
+   ],
+   "ev": "moderate",
+   "say": "Sore joints high in the back can be felt around and above the shoulder blade.",
+   "src": {
+    "t": "Where upper back joint pain is felt, 1997",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/9223198/"
+   }
+  },
+  {
+   "from": {
+    "kind": "joint",
+    "id": "upper_back",
+    "n": "Middle of the back joints, T3 to T11"
+   },
+   "to": [
+    "trap-middle",
+    "trap-lower"
+   ],
+   "ev": "weak",
+   "say": "These joints share so much space that the sore spot does not tell you which one it is.",
+   "src": {
+    "t": "Upper back joint pain patterns, 1994",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/8202799/"
+   }
+  },
+  {
+   "from": {
+    "kind": "joint",
+    "id": "upper_back",
+    "n": "Joint at the bottom of the upper back, T11 to T12"
+   },
+   "to": [
+    "lower-back"
+   ],
+   "ev": "moderate",
+   "say": "This joint can be felt lower down, along the top of the pelvis at the back.",
+   "src": {
+    "t": "Where upper back joint pain is felt, 1997",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/9223198/"
+   }
+  },
+  {
+   "from": {
+    "kind": "joint",
+    "id": "ribs",
+    "n": "Joints where the ribs meet the spine"
+   },
+   "to": [
+    "trap-upper",
+    "trap-middle"
+   ],
+   "ev": "weak",
+   "say": "These joints mostly hurt right where they are, and only the upper ones spread a little up or down.",
+   "src": {
+    "t": "Rib joint pain patterns, 2008",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2587465/"
+   }
+  },
+  {
+   "from": {
+    "kind": "joint",
+    "id": "low_back",
+    "n": "Low back joints (facets)"
+   },
+   "to": [
+    "gluteal-maximus",
+    "gluteal-medius",
+    "adductors",
+    "quad-rectus-femoris",
+    "hamstring-semitendinosus"
+   ],
+   "ev": "moderate",
+   "say": "Sore low back joints can be felt in the buttock, side of the hip, groin or thigh, and usually stop above the knee.",
+   "src": {
+    "t": "Low back joint pain review, 2018",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6206372/"
+   },
+   "more": [
+    {
+     "t": "Where low back joint pain is felt, 1997",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/9430810/"
+    }
+   ]
+  },
+  {
+   "from": {
+    "kind": "joint",
+    "id": "low_back",
+    "n": "Upper low back discs, L1 to L3"
+   },
+   "to": [
+    "gluteal-maximus",
+    "quad-rectus-femoris",
+    "quad-vastus-lateralis"
+   ],
+   "ev": "moderate",
+   "say": "Trouble at the top of the low back is often felt in the buttock and the front or outside of the thigh.",
+   "src": {
+    "t": "Upper low back disc pain, 2010",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2941853/"
+   },
+   "more": [
+    {
+     "t": "Signs of upper low back disc trouble, 2016",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/27053156/"
+    }
+   ]
+  },
+  {
+   "from": {
+    "kind": "joint",
+    "id": "low_back",
+    "n": "Low back discs in general"
+   },
+   "to": [
+    "gluteal-maximus",
+    "hamstring-semitendinosus",
+    "calves"
+   ],
+   "ev": "moderate",
+   "say": "Disc pain starts in the back and moves further down the leg as it gets stronger, sometimes past the knee.",
+   "src": {
+    "t": "Low back disc pain and how far it spreads, 2002",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/12486346/"
+   }
+  },
+  {
+   "from": {
+    "kind": "joint",
+    "id": "low_back",
+    "n": "Low disc, L4 to L5"
+   },
+   "to": [
+    "adductors"
+   ],
+   "ev": "weak",
+   "say": "A few people with a low disc problem, about 4 in 100, feel it in the groin.",
+   "src": {
+    "t": "Groin pain with lower low back disc trouble, 1997",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/9259784/"
+   }
+  },
+  {
+   "from": {
+    "kind": "joint",
+    "id": "pelvis_joint",
+    "n": "Joint between the spine and pelvis (sacroiliac)"
+   },
+   "to": [
+    "gluteal-maximus",
+    "lower-back",
+    "hamstring-semitendinosus",
+    "calves",
+    "adductors"
+   ],
+   "ev": "strong",
+   "say": "This joint is nearly always felt in the buttock, often in the low back, and in about half of people somewhere down the leg.",
+   "src": {
+    "t": "Where sacroiliac joint pain is felt, 2000",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/10724079/"
+   },
+   "more": [
+    {
+     "t": "Sacroiliac pain maps compared, 2006",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/16584942/"
+    },
+    {
+     "t": "Groin pain and the sacroiliac joint, 2017",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/28866262/"
+    }
+   ]
+  },
+  {
+   "from": {
+    "kind": "joint",
+    "id": "hip",
+    "n": "Hip joint"
+   },
+   "to": [
+    "gluteal-maximus",
+    "adductors",
+    "quad-rectus-femoris",
+    "gluteal-medius"
+   ],
+   "ev": "strong",
+   "say": "A sore hip joint is felt in the buttock, groin or thigh, and often in more than one of them.",
+   "src": {
+    "t": "Where hip joint pain is felt, 2008",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/18254763/"
+   },
+   "more": [
+    {
+     "t": "Where people with worn hips feel pain, 2013",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/22492057/"
+    }
+   ]
+  },
+  {
+   "from": {
+    "kind": "joint",
+    "id": "hip",
+    "n": "Hip joint felt at the knee"
+   },
+   "to": [
+    "knees",
+    "tibialis"
+   ],
+   "ev": "moderate",
+   "say": "Some people with a worn hip feel it at the knee, and a few feel it in the lower leg.",
+   "src": {
+    "t": "Where people with worn hips feel pain, 2013",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/22492057/"
+   },
+   "more": [
+    {
+     "t": "Where hip joint pain is felt, 2008",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/18254763/"
+    }
+   ]
+  },
+  {
+   "from": {
+    "kind": "joint",
+    "id": "hip",
+    "n": "Hip growth plate in a child or teen"
+   },
+   "to": [
+    "knees",
+    "quad-rectus-femoris"
+   ],
+   "ev": "strong",
+   "say": "A child or teen with knee or thigh pain and a limp needs the hip checked by a doctor the same day, because a slipped growth plate can feel like a knee problem.",
+   "src": {
+    "t": "Slipped hip growth plate felt at the knee, 2017",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5754864/"
+   },
+   "check": true,
+   "more": [
+    {
+     "t": "Slipped hip growth plate, StatPearls, 2023",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/30855886/"
+    }
+   ]
+  },
+  {
+   "from": {
+    "kind": "joint",
+    "id": "shoulder",
+    "n": "Space under the roof of the shoulder (cuff tendons)"
+   },
+   "to": [
+    "deltoid-lateral",
+    "deltoid-anterior",
+    "biceps",
+    "forearm",
+    "hands"
+   ],
+   "ev": "moderate",
+   "say": "Sore cuff tendons are usually felt on the front and outside of the upper arm, and sometimes down to the hand, but not in the neck.",
+   "src": {
+    "t": "Pain from the top shoulder joint and the space under the roof, 1998",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/9752643/"
+   },
+   "more": [
+    {
+     "t": "Pain maps for common shoulder troubles, 2011",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/22013572/"
+    }
+   ]
+  },
+  {
+   "from": {
+    "kind": "joint",
+    "id": "shoulder",
+    "n": "Main shoulder joint when it is worn"
+   },
+   "to": [
+    "deltoid-lateral",
+    "biceps",
+    "triceps",
+    "forearm",
+    "hands"
+   ],
+   "ev": "moderate",
+   "say": "A worn shoulder joint can ache through the whole arm.",
+   "src": {
+    "t": "Pain maps for common shoulder troubles, 2011",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/22013572/"
+   }
+  },
+  {
+   "from": {
+    "kind": "joint",
+    "id": "collarbone",
+    "n": "Joint at the outer end of the collarbone"
+   },
+   "to": [
+    "trapezius",
+    "neck:front",
+    "deltoid-anterior"
+   ],
+   "ev": "moderate",
+   "say": "This small joint can be felt on top of the shoulder and up the side of the neck.",
+   "src": {
+    "t": "Pain from the top shoulder joint and the space under the roof, 1998",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/9752643/"
+   },
+   "more": [
+    {
+     "t": "Pain maps for common shoulder troubles, 2011",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/22013572/"
+    }
+   ]
+  },
+  {
+   "from": {
+    "kind": "muscle",
+    "id": "upper_trap",
+    "n": "Top of the shoulder muscle"
+   },
+   "to": [
+    "neck:back"
+   ],
+   "ev": "moderate",
+   "say": "When this muscle was made sore in a lab, people felt it up the side and back of the neck.",
+   "src": {
+    "t": "Pain spread from the trapezius muscle, 2006",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/16340592/"
+   }
+  },
+  {
+   "from": {
+    "kind": "muscle",
+    "id": "levator_scapulae",
+    "n": "Neck-to-shoulder-blade muscle"
+   },
+   "to": [
+    "neck:back",
+    "trap-upper"
+   ],
+   "ev": "weak",
+   "say": "Pressing tender spots here can bring on a familiar neck ache, but the exact map comes mostly from trigger point charts.",
+   "src": {
+    "t": "Tender points in neck pain, 2007",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/21882489/"
+   },
+   "more": [
+    {
+     "t": "Tender points in neck and arm muscles of workers, 2012",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/22673484/"
+    }
+   ]
+  },
+  {
+   "from": {
+    "kind": "muscle",
+    "id": "neck",
+    "n": "Side of the neck muscles (scalenes)"
+   },
+   "to": [
+    "chest-upper",
+    "trap-middle",
+    "biceps",
+    "hands"
+   ],
+   "ev": "weak",
+   "say": "Charts say these muscles can be felt in the chest, the inner shoulder blade and down the arm, but the proof is mostly case reports. Get any new chest pain checked for heart trouble first.",
+   "src": {
+    "t": "Muscle pain patterns and nerves, 2024",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11266154/"
+   },
+   "more": [
+    {
+     "t": "Side neck muscle pain that looks like a disc, 2010",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3216145/"
+    }
+   ]
+  },
+  {
+   "from": {
+    "kind": "muscle",
+    "id": "infraspinatus",
+    "n": "Shoulder blade turn-out muscle"
+   },
+   "to": [
+    "deltoid-lateral",
+    "triceps"
+   ],
+   "ev": "moderate",
+   "say": "When this muscle was made sore in a lab, most people felt it in the back and outside of the upper arm.",
+   "src": {
+    "t": "Pain spread from the infraspinatus muscle, 2000",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/10833557/"
+   }
+  },
+  {
+   "from": {
+    "kind": "muscle",
+    "id": "low_back",
+    "n": "Deep low back muscle"
+   },
+   "to": [
+    "quad-rectus-femoris",
+    "hamstring-semitendinosus"
+   ],
+   "ev": "moderate",
+   "say": "When this muscle was made sore in a lab, 13 of 15 people felt it in the front or back of the thigh.",
+   "src": {
+    "t": "Pain spread from the deep low back muscle, 2006",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/16242376/"
+   }
+  },
+  {
+   "from": {
+    "kind": "muscle",
+    "id": "side_low_back",
+    "n": "Side of the low back muscle"
+   },
+   "to": [
+    "gluteal-maximus",
+    "gluteal-medius",
+    "adductors"
+   ],
+   "ev": "weak",
+   "say": "Charts say this muscle can be felt in the buttock, side of the hip and groin, but this has not been tested well.",
+   "src": {
+    "t": "Side of the low back muscle pain, 2022",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9723328/"
+   },
+   "more": [
+    {
+     "t": "Muscle pain charts for the hip and trunk, 2012",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3492521/"
+    }
+   ]
+  },
+  {
+   "from": {
+    "kind": "muscle",
+    "id": "hip_flexors",
+    "n": "Front hip muscles"
+   },
+   "to": [
+    "lower-back",
+    "quad-rectus-femoris"
+   ],
+   "ev": "weak",
+   "say": "Charts say this muscle can be felt up beside the spine and in the front of the thigh, but this has not been tested well.",
+   "src": {
+    "t": "Muscle pain charts for the hip and trunk, 2012",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3492521/"
+   }
+  },
+  {
+   "from": {
+    "kind": "muscle",
+    "id": "side_glutes",
+    "n": "Side of the hip tendons"
+   },
+   "to": [
+    "gluteal-maximus",
+    "quad-vastus-lateralis"
+   ],
+   "ev": "moderate",
+   "say": "Sore tendons at the side of the hip can be felt in the buttock and down the outer thigh, and can pass for a back nerve problem.",
+   "src": {
+    "t": "Side-of-hip pain in people sent for back pain, 2002",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/14589475/"
+   },
+   "more": [
+    {
+     "t": "Hip tendon and muscle pain that spreads, 2014",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/24447510/"
+    }
+   ]
+  },
+  {
+   "from": {
+    "kind": "muscle",
+    "id": "side_glutes",
+    "n": "Small deep muscle at the side of the hip (gluteus minimus)"
+   },
+   "to": [
+    "quad-vastus-lateralis",
+    "knees",
+    "ankles"
+   ],
+   "ev": "weak",
+   "say": "Charts say this muscle can be felt down the outside of the leg as far as the ankle, but this has not been tested well.",
+   "src": {
+    "t": "Muscle pain charts for the hip and trunk, 2012",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3492521/"
+   },
+   "more": [
+    {
+     "t": "Muscle pain patterns and nerves, 2024",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11266154/"
+    }
+   ]
+  },
+  {
+   "from": {
+    "kind": "muscle",
+    "id": "deep_rotators",
+    "n": "Deep buttock muscles near the sciatic nerve"
+   },
+   "to": [
+    "hamstring-semitendinosus",
+    "calves"
+   ],
+   "ev": "weak",
+   "say": "A tight or sore deep buttock may bother the sciatic nerve and be felt down the leg, but experts still argue over how common this is.",
+   "src": {
+    "t": "Piriformis syndrome review, 2009",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/19466717/"
+   },
+   "more": [
+    {
+     "t": "Deep buttock nerve pain, 2024",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/38549816/"
+    },
+    {
+     "t": "Muscle pain charts for the hip and trunk, 2012",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3492521/"
+    }
+   ]
+  },
+  {
+   "from": {
+    "kind": "muscle",
+    "id": "inner_thigh",
+    "n": "Inner thigh muscles"
+   },
+   "to": [
+    "knees"
+   ],
+   "ev": "weak",
+   "say": "Charts say these muscles can be felt down to the inner knee, but in a lab test the pain stayed close to the groin.",
+   "src": {
+    "t": "Muscle pain charts for the hip and trunk, 2012",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3492521/"
+   },
+   "more": [
+    {
+     "t": "Hip tendon and muscle pain that spreads, 2014",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/24447510/"
+    }
+   ]
+  },
+  {
+   "from": {
+    "kind": "muscle",
+    "id": "hamstrings",
+    "n": "Back of the thigh muscles"
+   },
+   "to": [
+    "calves",
+    "gluteal-maximus"
+   ],
+   "ev": "weak",
+   "say": "Charts say these muscles can be felt at the sitting bone and behind the knee into the calf, but this has not been tested well.",
+   "src": {
+    "t": "Muscle pain charts for the hip and trunk, 2012",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3492521/"
+   }
+  },
+  {
+   "from": {
+    "kind": "muscle",
+    "id": "inner_quad",
+    "n": "Teardrop muscle above the knee"
+   },
+   "to": [
+    "knees"
+   ],
+   "ev": "weak",
+   "say": "Tender spots here are common in people with front of knee pain, but nobody knows if they cause it or come from it.",
+   "src": {
+    "t": "Tender points in front of knee pain, 2020",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/31987560/"
+   },
+   "more": [
+    {
+     "t": "Tender points in knee pain after surgery, 2015",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/24762866/"
+    }
+   ]
+  },
+  {
+   "from": {
+    "kind": "muscle",
+    "id": "outer_thigh",
+    "n": "Outer thigh muscle"
+   },
+   "to": [
+    "knees"
+   ],
+   "ev": "weak",
+   "say": "Pressing tender spots here can bring on a familiar knee ache in some people, which does not prove it is the cause.",
+   "src": {
+    "t": "Tender points in knee pain after surgery, 2015",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/24762866/"
+   },
+   "more": [
+    {
+     "t": "Tender points in front of knee pain, 2020",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/31987560/"
+    }
+   ]
+  },
+  {
+   "from": {
+    "kind": "muscle",
+    "id": "calf_deep",
+    "n": "Deep calf muscle"
+   },
+   "to": [
+    "feet",
+    "ankles"
+   ],
+   "ev": "weak",
+   "say": "One small trial eased heel pain more when tender calf spots were treated too, but proof that this muscle sends pain to the heel is thin.",
+   "src": {
+    "t": "Calf tender points and heel pain trial, 2014",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/24800188/"
+   }
+  },
+  {
+   "from": {
+    "kind": "muscle",
+    "id": "foot_arch",
+    "n": "Arch muscles"
+   },
+   "to": [
+    "feet"
+   ],
+   "ev": "weak",
+   "say": "Pressing tender spots in the arch often brings on the same heel pain people already have.",
+   "src": {
+    "t": "Tender points in heel pain, 2020",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/30986304/"
+   }
+  },
+  {
+   "from": {
+    "kind": "muscle",
+    "id": "shin_muscle",
+    "n": "Shin muscle"
+   },
+   "to": [
+    "ankles"
+   ],
+   "ev": "moderate",
+   "say": "When this muscle was made sore in a lab, people felt it at the front of the ankle.",
+   "src": {
+    "t": "Pain spread from the shin muscle, 1997",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/9030420/"
+   },
+   "more": [
+    {
+     "t": "Repeat pain spread from the shin muscle, 2010",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/20227923/"
+    }
+   ]
+  },
+  {
+   "from": {
+    "kind": "muscle",
+    "id": "forearm",
+    "n": "Back of the forearm muscles"
+   },
+   "to": [
+    "forearm"
+   ],
+   "ev": "weak",
+   "say": "A sore gripping muscle can spread along the back of the forearm, and people with elbow pain feel it over a larger area.",
+   "src": {
+    "t": "Pain spread from a wrist muscle, 2005",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/15733637/"
+   },
+   "more": [
+    {
+     "t": "Tender points in outer elbow pain, 2007",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/17449997/"
+    }
+   ]
+  },
+  {
+   "from": {
+    "kind": "organ",
+    "id": "heart",
+    "n": "Heart"
+   },
+   "to": [
+    "chest-upper",
+    "chest-lower",
+    "deltoid-lateral",
+    "biceps",
+    "forearm",
+    "neck:front",
+    "trap-middle",
+    "abs"
+   ],
+   "ev": "strong",
+   "say": "Heart trouble can be felt in one or both arms, the shoulders, neck, jaw, upper belly or back: chest pressure, or pain in these spots that comes on with effort, needs emergency care now.",
+   "check": true,
+   "src": {
+    "t": "Chest pain history and heart attacks, 2005",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/16304077/"
+   },
+   "more": [
+    {
+     "t": "Where heart attack pain is felt, 2013",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/24353577/"
+    }
+   ]
+  },
+  {
+   "from": {
+    "kind": "organ",
+    "id": "aorta_tear",
+    "n": "Tear in the main blood vessel"
+   },
+   "to": [
+    "chest-upper",
+    "trap-middle",
+    "trap-lower"
+   ],
+   "ev": "strong",
+   "say": "Sudden, severe pain in the chest or back is an emergency: call for help right away.",
+   "check": true,
+   "src": {
+    "t": "Tears in the aorta, 2003",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/12970252/"
+   },
+   "more": [
+    {
+     "t": "Tears in the aorta in 464 people, 2000",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/10685714/"
+    }
+   ]
+  },
+  {
+   "from": {
+    "kind": "organ",
+    "id": "aorta_bulge",
+    "n": "Bulge in the main belly blood vessel"
+   },
+   "to": [
+    "lower-back",
+    "abs",
+    "obliques",
+    "adductors"
+   ],
+   "ev": "strong",
+   "say": "New, strong back, side or belly pain can be a swollen or burst blood vessel: get emergency care now, above all if you feel faint, are over 65 or have ever smoked.",
+   "check": true,
+   "src": {
+    "t": "Burst belly aorta, 1994",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/8109601/"
+   },
+   "more": [
+    {
+     "t": "Low back pain that starts outside the spine, 2024",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11075250/"
+    },
+    {
+     "t": "Belly aorta bulge review, 2015",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/25884861/"
+    }
+   ]
+  },
+  {
+   "from": {
+    "kind": "organ",
+    "id": "gallbladder",
+    "n": "Gallbladder"
+   },
+   "to": [
+    "back-infraspinatus",
+    "trapezius",
+    "trap-lower",
+    "abs"
+   ],
+   "ev": "strong",
+   "say": "Gallstone pain in the upper right belly is often felt at the right shoulder blade too: get it checked, and go right away if you have a fever or yellow skin.",
+   "check": true,
+   "src": {
+    "t": "Gallstone disease review, 2023",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10543156/"
+   }
+  },
+  {
+   "from": {
+    "kind": "organ",
+    "id": "diaphragm",
+    "n": "Breathing muscle under the lungs"
+   },
+   "to": [
+    "trapezius"
+   ],
+   "ev": "strong",
+   "say": "Trouble near the breathing muscle can be felt at the tip of the shoulder: get it checked if you cannot explain it, and get care now if you also have belly pain, short breath or had a hard fall.",
+   "check": true,
+   "src": {
+    "t": "Breathing muscle nerve and shoulder pain after surgery, 2017",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/28039653/"
+   },
+   "more": [
+    {
+     "t": "Stitch and shoulder tip pain, 2015",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4281377/"
+    },
+    {
+     "t": "Burst spleen felt at the left shoulder, 2021",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/34026095/"
+    }
+   ]
+  },
+  {
+   "from": {
+    "kind": "organ",
+    "id": "pregnancy_outside_womb",
+    "n": "Pregnancy outside the womb"
+   },
+   "to": [
+    "trapezius",
+    "abs"
+   ],
+   "ev": "moderate",
+   "say": "If you could be pregnant, low belly pain needs a check the same day, and with shoulder tip pain or feeling faint it is an emergency.",
+   "check": true,
+   "src": {
+    "t": "Pregnancy outside the womb, StatPearls, 2025",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/30969682/"
+   },
+   "more": [
+    {
+     "t": "45 pregnancies outside the womb, 1980",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/6109659/"
+    }
+   ]
+  },
+  {
+   "from": {
+    "kind": "organ",
+    "id": "kidney",
+    "n": "Kidney"
+   },
+   "to": [
+    "obliques",
+    "back-lats",
+    "lower-back",
+    "adductors"
+   ],
+   "ev": "strong",
+   "say": "Kidney stone pain starts at the side of the back and moves toward the groin, so get checked soon, and go right away if you have a fever.",
+   "check": true,
+   "src": {
+    "t": "Kidney stone pain, StatPearls, 2024",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/28613743/"
+   },
+   "more": [
+    {
+     "t": "Kidney infection, StatPearls, 2024",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/30137822/"
+    }
+   ]
+  },
+  {
+   "from": {
+    "kind": "organ",
+    "id": "pancreas",
+    "n": "Pancreas"
+   },
+   "to": [
+    "abs",
+    "trap-lower",
+    "lower-back"
+   ],
+   "ev": "strong",
+   "say": "Pain from the pancreas is felt in the upper belly and goes through to the back: strong pain like this needs care now.",
+   "check": true,
+   "src": {
+    "t": "Acute pancreatitis review, 2025",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11816589/"
+   }
+  },
+  {
+   "from": {
+    "kind": "organ",
+    "id": "bowel",
+    "n": "Bowel"
+   },
+   "to": [
+    "abs",
+    "obliques",
+    "lower-back"
+   ],
+   "ev": "moderate",
+   "say": "Bowel pain can be felt all over the belly and may come with back pain: see a doctor about it, and go sooner if your bowel habits change, you see blood or you lose weight.",
+   "check": true,
+   "src": {
+    "t": "Where irritable bowel pain is felt, 1980",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/6106097/"
+   },
+   "more": [
+    {
+     "t": "Other symptoms of irritable bowel, 1986",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/3949235/"
+    },
+    {
+     "t": "Bowel symptoms that need a check, 2011",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/21619747/"
+    }
+   ]
+  },
+  {
+   "from": {
+    "kind": "organ",
+    "id": "lung_top",
+    "n": "Top of the lung"
+   },
+   "to": [
+    "deltoid-lateral",
+    "back-infraspinatus",
+    "forearm",
+    "hands"
+   ],
+   "ev": "moderate",
+   "say": "Shoulder and arm pain that keeps getting worse, with a weak hand or a droopy eyelid, needs a doctor to check the lung.",
+   "check": true,
+   "src": {
+    "t": "Lung top tumour, StatPearls, 2026",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/32310569/"
+   }
+  },
+  {
+   "from": {
+    "kind": "organ",
+    "id": "deep_infection",
+    "n": "Infection beside the front hip muscle"
+   },
+   "to": [
+    "adductors",
+    "lower-back"
+   ],
+   "ev": "weak",
+   "say": "Hip, groin or back pain with a fever or feeling very unwell needs care the same day.",
+   "check": true,
+   "src": {
+    "t": "Infection near the hip in an athlete, 2016",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5089355/"
+   }
+  },
+  {
+   "from": {
+    "kind": "organ",
+    "id": "lung_clot",
+    "n": "Blood clot in the lung"
+   },
+   "to": [
+    "chest-upper",
+    "chest-lower",
+    "trapezius",
+    "trap-lower"
+   ],
+   "ev": "moderate",
+   "say": "A blood clot in the lung can cause chest pain, short breath or fainting, and now and then shoulder or back pain: call for help right away.",
+   "check": true,
+   "src": {
+    "t": "Blood clot in the lung, StatPearls, 2024",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/32809386/"
+   },
+   "more": [
+    {
+     "t": "Lung clot felt in the shoulder and back, 2024",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/39109122/"
+    },
+    {
+     "t": "Lung clot felt from neck to shoulder, 2017",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/29049229/"
+    }
+   ]
+  },
+  {
+   "from": {
+    "kind": "organ",
+    "id": "leg_clot",
+    "n": "Blood clot in a deep leg vein"
+   },
+   "to": [
+    "calves"
+   ],
+   "ev": "moderate",
+   "say": "A new sore or swollen calf can be a blood clot: get it checked the same day, and call for help right away if you also have chest pain or short breath.",
+   "check": true,
+   "src": {
+    "t": "Calf pain and swelling, 2019",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/30761444/"
+   },
+   "more": [
+    {
+     "t": "Blood clot in a deep vein, StatPearls, 2026",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/29939530/"
+    },
+    {
+     "t": "Blood clot in the lung, StatPearls, 2024",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/32809386/"
+    }
+   ]
+  },
+  {
+   "from": {
+    "kind": "organ",
+    "id": "appendix",
+    "n": "Appendix"
+   },
+   "to": [
+    "abs",
+    "obliques"
+   ],
+   "ev": "strong",
+   "say": "Belly pain that moves to the lower right side can be the appendix: get care now, even if you have no fever.",
+   "check": true,
+   "src": {
+    "t": "Signs of appendix trouble, 1996",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/8918857/"
+   },
+   "more": [
+    {
+     "t": "Signs of appendix trouble in children, 2007",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/17652298/"
+    }
+   ]
+  },
+  {
+   "from": {
+    "kind": "organ",
+    "id": "testicle_twist",
+    "n": "Twisted testicle"
+   },
+   "to": [
+    "adductors",
+    "abs"
+   ],
+   "ev": "moderate",
+   "say": "A twisted testicle can hurt in the groin area or only in the belly, mostly in boys and young men: sudden pain like this needs emergency care now, so do not wait.",
+   "check": true,
+   "src": {
+    "t": "Twisted testicle, StatPearls, 2023",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/28846325/"
+   },
+   "more": [
+    {
+     "t": "Twisted testicle felt only in the belly, 2019",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/31768324/"
+    }
+   ]
+  },
+  {
+   "from": {
+    "kind": "organ",
+    "id": "womb",
+    "n": "Womb and period pain"
+   },
+   "to": [
+    "abs",
+    "lower-back",
+    "quad-rectus-femoris"
+   ],
+   "ev": "moderate",
+   "say": "Womb and period pain can spread from the low belly to the low back and upper legs: get it checked, and go sooner if it is new, strong or getting worse.",
+   "check": true,
+   "src": {
+    "t": "Period pain, StatPearls, 2026",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/32809669/"
+   }
+  }
+ ],
+ "causes": {
+  "cuff": {
+   "muscles": [
+    "rotator_cuff",
+    "infraspinatus",
+    "side_deltoid"
+   ],
+   "joints": [
+    "shoulder",
+    "shoulder_blade"
+   ],
+   "nerves": [
+    "suprascapular",
+    "axillary"
+   ],
+   "roots": [
+    "C5",
+    "C6"
+   ],
+   "load": [
+    "overhead",
+    "lifting",
+    "sleep_side"
+   ],
+   "nerveRole": "supply"
+  },
+  "frozen": {
+   "muscles": [
+    "rotator_cuff",
+    "infraspinatus",
+    "front_deltoid"
+   ],
+   "joints": [
+    "shoulder",
+    "shoulder_blade"
+   ],
+   "nerves": [
+    "suprascapular",
+    "axillary"
+   ],
+   "roots": [
+    "C5",
+    "C6"
+   ],
+   "load": [
+    "overhead",
+    "sleep_side"
+   ],
+   "nerveRole": "supply"
+  },
+  "neckarm": {
+   "muscles": [
+    "neck",
+    "upper_trap",
+    "levator_scapulae",
+    "rotator_cuff",
+    "biceps",
+    "triceps"
+   ],
+   "joints": [
+    "neck"
+   ],
+   "nerves": [
+    "axillary",
+    "suprascapular",
+    "musculocutaneous",
+    "radial"
+   ],
+   "roots": [
+    "C5",
+    "C6",
+    "C7"
+   ],
+   "load": [
+    "desk",
+    "sitting"
+   ],
+   "nerveRole": "cause"
+  },
+  "stiffneck": {
+   "muscles": [
+    "neck",
+    "levator_scapulae",
+    "upper_trap"
+   ],
+   "joints": [
+    "neck",
+    "upper_back"
+   ],
+   "nerves": [
+    "occipital"
+   ],
+   "roots": [
+    "C4"
+   ],
+   "load": [
+    "desk",
+    "sitting"
+   ],
+   "nerveRole": "supply"
+  },
+  "necknerve": {
+   "muscles": [
+    "neck",
+    "upper_trap",
+    "biceps",
+    "triceps",
+    "forearm",
+    "hand"
+   ],
+   "joints": [
+    "neck"
+   ],
+   "nerves": [
+    "radial",
+    "median",
+    "ulnar"
+   ],
+   "roots": [
+    "C5",
+    "C6",
+    "C7",
+    "C8"
+   ],
+   "load": [
+    "desk",
+    "sitting"
+   ],
+   "nerveRole": "cause"
+  },
+  "upperback": {
+   "muscles": [
+    "middle_trap",
+    "lower_trap",
+    "levator_scapulae",
+    "upper_trap"
+   ],
+   "joints": [
+    "upper_back",
+    "ribs",
+    "shoulder_blade"
+   ],
+   "nerves": [],
+   "roots": [
+    "T4"
+   ],
+   "load": [
+    "desk",
+    "sitting",
+    "lifting"
+   ],
+   "nerveRole": "supply"
+  },
+  "plainback": {
+   "muscles": [
+    "low_back",
+    "side_low_back",
+    "deep_belly_diaphragm",
+    "obliques"
+   ],
+   "joints": [
+    "low_back",
+    "pelvis_joint"
+   ],
+   "nerves": [],
+   "roots": [
+    "L4",
+    "L5",
+    "S1"
+   ],
+   "load": [
+    "lifting",
+    "sitting"
+   ],
+   "nerveRole": "supply"
+  },
+  "sciatica": {
+   "muscles": [
+    "low_back",
+    "glute_max",
+    "hamstrings",
+    "calf_big",
+    "shin_muscle",
+    "big_toe"
+   ],
+   "joints": [
+    "low_back"
+   ],
+   "nerves": [
+    "sciatic",
+    "tibial",
+    "common_fibular"
+   ],
+   "roots": [
+    "L4",
+    "L5",
+    "S1"
+   ],
+   "load": [
+    "sitting",
+    "lifting"
+   ],
+   "nerveRole": "cause"
+  },
+  "canal": {
+   "muscles": [
+    "low_back",
+    "glute_max",
+    "hamstrings",
+    "calf_big"
+   ],
+   "joints": [
+    "low_back"
+   ],
+   "nerves": [
+    "sciatic",
+    "femoral"
+   ],
+   "roots": [
+    "L3",
+    "L4",
+    "L5",
+    "S1"
+   ],
+   "load": [
+    "walking"
+   ],
+   "nerveRole": "cause"
+  },
+  "glutetendon": {
+   "muscles": [
+    "side_glutes",
+    "outer_thigh",
+    "glute_max"
+   ],
+   "joints": [
+    "hip"
+   ],
+   "nerves": [
+    "superior_gluteal",
+    "inferior_gluteal"
+   ],
+   "roots": [
+    "L4",
+    "L5",
+    "S1"
+   ],
+   "load": [
+    "walking",
+    "running",
+    "stairs",
+    "sleep_side"
+   ],
+   "nerveRole": "supply"
+  },
+  "hipnerve": {
+   "muscles": [
+    "low_back",
+    "glute_max",
+    "side_glutes",
+    "deep_rotators",
+    "hamstrings"
+   ],
+   "joints": [
+    "low_back"
+   ],
+   "nerves": [
+    "sciatic",
+    "superior_gluteal"
+   ],
+   "roots": [
+    "L4",
+    "L5",
+    "S1"
+   ],
+   "load": [
+    "sitting",
+    "lifting"
+   ],
+   "nerveRole": "cause"
+  },
+  "hipjoint": {
+   "muscles": [
+    "hip_flexors",
+    "deep_rotators",
+    "side_glutes",
+    "glute_max"
+   ],
+   "joints": [
+    "hip"
+   ],
+   "nerves": [
+    "obturator",
+    "femoral"
+   ],
+   "roots": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "load": [
+    "walking",
+    "stairs",
+    "sitting"
+   ],
+   "nerveRole": "supply"
+  },
+  "groin": {
+   "muscles": [
+    "inner_thigh",
+    "hip_flexors",
+    "abs"
+   ],
+   "joints": [
+    "hip"
+   ],
+   "nerves": [
+    "obturator",
+    "femoral"
+   ],
+   "roots": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "load": [
+    "running",
+    "lifting"
+   ],
+   "nerveRole": "supply"
+  },
+  "hamstring": {
+   "muscles": [
+    "hamstrings",
+    "glute_max"
+   ],
+   "joints": [
+    "hip",
+    "knee"
+   ],
+   "nerves": [
+    "sciatic"
+   ],
+   "roots": [
+    "L5",
+    "S1"
+   ],
+   "load": [
+    "running",
+    "lifting"
+   ],
+   "nerveRole": "supply"
+  },
+  "sitbone": {
+   "muscles": [
+    "hamstrings",
+    "glute_max"
+   ],
+   "joints": [
+    "hip"
+   ],
+   "nerves": [
+    "sciatic"
+   ],
+   "roots": [
+    "L5",
+    "S1"
+   ],
+   "load": [
+    "running",
+    "sitting",
+    "lifting"
+   ],
+   "nerveRole": "supply"
+  },
+  "thighnerve": {
+   "muscles": [
+    "hamstrings",
+    "outer_thigh"
+   ],
+   "joints": [
+    "low_back",
+    "hip"
+   ],
+   "nerves": [
+    "sciatic",
+    "lateral_thigh_skin"
+   ],
+   "roots": [
+    "L2",
+    "L3",
+    "L5",
+    "S1",
+    "S2"
+   ],
+   "load": [
+    "sitting"
+   ],
+   "nerveRole": "cause"
+  },
+  "kneecap": {
+   "muscles": [
+    "front_thigh",
+    "inner_quad",
+    "outer_thigh",
+    "side_glutes"
+   ],
+   "joints": [
+    "kneecap",
+    "knee"
+   ],
+   "nerves": [
+    "femoral"
+   ],
+   "roots": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "load": [
+    "stairs",
+    "running",
+    "sitting",
+    "lifting"
+   ],
+   "nerveRole": "supply"
+  },
+  "kneetendon": {
+   "muscles": [
+    "front_thigh",
+    "inner_quad"
+   ],
+   "joints": [
+    "kneecap",
+    "knee"
+   ],
+   "nerves": [
+    "femoral"
+   ],
+   "roots": [
+    "L3",
+    "L4"
+   ],
+   "load": [
+    "running",
+    "stairs",
+    "lifting"
+   ],
+   "nerveRole": "supply"
+  },
+  "outerknee": {
+   "muscles": [
+    "outer_thigh",
+    "side_glutes"
+   ],
+   "joints": [
+    "knee",
+    "hip"
+   ],
+   "nerves": [
+    "superior_gluteal"
+   ],
+   "roots": [
+    "L4",
+    "L5"
+   ],
+   "load": [
+    "running",
+    "stairs"
+   ],
+   "nerveRole": "supply"
+  },
+  "kneejoint": {
+   "muscles": [
+    "front_thigh",
+    "inner_quad",
+    "hamstrings",
+    "side_glutes"
+   ],
+   "joints": [
+    "knee",
+    "kneecap"
+   ],
+   "nerves": [
+    "femoral",
+    "obturator",
+    "saphenous"
+   ],
+   "roots": [
+    "L3",
+    "L4"
+   ],
+   "load": [
+    "walking",
+    "stairs",
+    "running"
+   ],
+   "nerveRole": "supply"
+  },
+  "achilles": {
+   "muscles": [
+    "calf_big",
+    "calf_deep"
+   ],
+   "joints": [
+    "ankle"
+   ],
+   "nerves": [
+    "tibial",
+    "sural"
+   ],
+   "roots": [
+    "S1",
+    "S2"
+   ],
+   "load": [
+    "running",
+    "walking",
+    "stairs"
+   ],
+   "nerveRole": "supply"
+  },
+  "shinbone": {
+   "muscles": [
+    "calf_deep",
+    "inner_ankle",
+    "shin_muscle"
+   ],
+   "joints": [
+    "ankle",
+    "foot"
+   ],
+   "nerves": [
+    "tibial",
+    "saphenous"
+   ],
+   "roots": [
+    "L4",
+    "L5",
+    "S1"
+   ],
+   "load": [
+    "running",
+    "walking"
+   ],
+   "nerveRole": "supply"
+  },
+  "heel": {
+   "muscles": [
+    "foot_arch",
+    "calf_big",
+    "calf_deep",
+    "big_toe"
+   ],
+   "joints": [
+    "foot",
+    "ankle",
+    "toes"
+   ],
+   "nerves": [
+    "tibial",
+    "plantar"
+   ],
+   "roots": [
+    "S1",
+    "S2"
+   ],
+   "load": [
+    "walking",
+    "running"
+   ],
+   "nerveRole": "supply"
+  },
+  "ankle": {
+   "muscles": [
+    "side_shin",
+    "shin_muscle",
+    "calf_big",
+    "inner_ankle"
+   ],
+   "joints": [
+    "ankle",
+    "foot"
+   ],
+   "nerves": [
+    "common_fibular",
+    "sural"
+   ],
+   "roots": [
+    "L4",
+    "L5",
+    "S1"
+   ],
+   "load": [
+    "running",
+    "walking",
+    "stairs"
+   ],
+   "nerveRole": "supply"
+  },
+  "elbow": {
+   "muscles": [
+    "forearm",
+    "hand"
+   ],
+   "joints": [
+    "elbow",
+    "forearm_turn",
+    "wrist"
+   ],
+   "nerves": [
+    "radial",
+    "median",
+    "ulnar"
+   ],
+   "roots": [
+    "C6",
+    "C7",
+    "C8"
+   ],
+   "load": [
+    "gripping",
+    "lifting",
+    "desk"
+   ],
+   "nerveRole": "supply"
+  },
+  "handnerve": {
+   "muscles": [
+    "hand",
+    "forearm",
+    "neck"
+   ],
+   "joints": [
+    "wrist",
+    "elbow",
+    "neck",
+    "fingers",
+    "thumb"
+   ],
+   "nerves": [
+    "median",
+    "ulnar"
+   ],
+   "roots": [
+    "C6",
+    "C7",
+    "C8",
+    "T1"
+   ],
+   "load": [
+    "gripping",
+    "desk"
+   ],
+   "nerveRole": "cause"
+  }
+ },
+ "pairs": [
+  {
+   "a": "hip",
+   "b": "back",
+   "same": false,
+   "opposite": false,
+   "ev": "moderate",
+   "say": "When people had a badly worn hip replaced, their back pain often eased too, so a stiff, sore hip may feed back pain.",
+   "dir": "a>b",
+   "test": "For two weeks, do a gentle hip bend and hip turn every day and keep everything else the same. Score your hip and back each night and see if they ease together.",
+   "src": {
+    "t": "Hip and back pain before and after hip replacement, 2007",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/17762811/"
+   },
+   "more": [
+    {
+     "t": "Back pain after hip replacement, 2021",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8523762/"
+    }
+   ]
+  },
+  {
+   "a": "hip",
+   "b": "back",
+   "same": false,
+   "opposite": false,
+   "ev": "weak",
+   "say": "People with back pain tend to have a bit less hip turn, but the proof is very thin and nobody knows which came first.",
+   "dir": "unclear",
+   "test": "For two weeks, do slow hip turns lying on your back, 10 each side, once a day. See if bending or getting up in the morning feels easier on your back.",
+   "src": {
+    "t": "Hip movement and low back pain, 2019",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/31030110/"
+   }
+  },
+  {
+   "a": "hip",
+   "b": "back",
+   "same": false,
+   "opposite": false,
+   "ev": "weak",
+   "say": "Side-of-hip pain and low back pain often show up together, and each can be mistaken for the other.",
+   "dir": "both",
+   "test": "For two weeks, stop lying on the sore hip and stop standing with your weight on one leg. If the back eases along with the hip, they may be linked.",
+   "src": {
+    "t": "Side-of-hip pain in a large group, 2007",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2907104/"
+   },
+   "more": [
+    {
+     "t": "Side-of-hip pain in people sent for back pain, 2002",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/14589475/"
+    },
+    {
+     "t": "Side-of-hip pain with low back pain, 2018",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/29685405/"
+    }
+   ]
+  },
+  {
+   "a": "hip",
+   "b": "back",
+   "same": true,
+   "opposite": false,
+   "ev": "weak",
+   "say": "People with long-lasting back pain often have a weaker side-of-hip muscle on the sore side, but the weakness may come from the pain.",
+   "dir": "unclear",
+   "test": "Do side-lying leg lifts, 2 sets of 10 on each side, three times a week for two weeks. Note whether walking feels easier on your back.",
+   "src": {
+    "t": "Weak side-of-hip muscle in back pain, 2016",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/26006705/"
+   }
+  },
+  {
+   "a": "back",
+   "b": "thigh",
+   "same": true,
+   "opposite": false,
+   "ev": "moderate",
+   "say": "Trouble at the top of the low back can be felt in the front or outside of the thigh, even when the back is quiet.",
+   "dir": "a>b",
+   "test": "For one week, note what your thigh does when you stand a long time, sit, or bend forward. If back positions change the thigh and pressing on the thigh does not, the back may be the source.",
+   "src": {
+    "t": "Upper low back disc pain, 2010",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2941853/"
+   },
+   "more": [
+    {
+     "t": "Signs of upper low back disc trouble, 2016",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/27053156/"
+    }
+   ]
+  },
+  {
+   "a": "back",
+   "b": "shin",
+   "same": true,
+   "opposite": false,
+   "ev": "strong",
+   "say": "A sensitive nerve in the low back can be felt in the calf, shin or foot.",
+   "dir": "a>b",
+   "test": "For one week, note whether sitting, bending or coughing changes the feeling in your leg. New weakness, numbness between the legs or trouble with your bladder or bowels needs emergency care.",
+   "src": {
+    "t": "Leg pain drawings for L5 and S1, 2019",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6778979/"
+   },
+   "more": [
+    {
+     "t": "Where low back nerve root pain is felt, 2019",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/29800710/"
+    },
+    {
+     "t": "Areas of pain and symptoms from L3 to S1 roots, 2012",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/23045402/"
+    }
+   ]
+  },
+  {
+   "a": "back",
+   "b": "hip",
+   "same": true,
+   "opposite": false,
+   "ev": "strong",
+   "say": "The low back joints and nerves are often felt in the buttock, side of the hip or groin.",
+   "dir": "a>b",
+   "test": "For one week, note if the hip pain changes when you change how your back rests, such as leaning forward or lying with knees up. If turning the hip itself does not hurt, the back is more likely.",
+   "src": {
+    "t": "Low back joint pain review, 2018",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6206372/"
+   },
+   "more": [
+    {
+     "t": "Where low back nerve root pain is felt, 2019",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/29800710/"
+    },
+    {
+     "t": "Groin pain and the sacroiliac joint, 2017",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/28866262/"
+    }
+   ]
+  },
+  {
+   "a": "back",
+   "b": "knee",
+   "same": false,
+   "opposite": false,
+   "ev": "weak",
+   "say": "People over 50 with more back trouble got new knee pain more often over 5 years, but this does not prove one causes the other.",
+   "dir": "unclear",
+   "test": "For two weeks, take a short easy walk every day and score both each night. See if they rise and fall on the same days.",
+   "src": {
+    "t": "Back pain and later knee pain, 2019",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6466785/"
+   }
+  },
+  {
+   "a": "hip",
+   "b": "knee",
+   "same": true,
+   "opposite": false,
+   "ev": "moderate",
+   "say": "A sore hip joint can be felt at the knee, with little pain at the hip itself.",
+   "dir": "a>b",
+   "test": "Sit down, keep the knee still and gently roll your thigh in and out a few times on different days. If that brings on the knee pain, get the hip checked, and for a child or teen with a limp do this right away.",
+   "src": {
+    "t": "Where people with worn hips feel pain, 2013",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/22492057/"
+   },
+   "more": [
+    {
+     "t": "Slipped hip growth plate felt at the knee, 2017",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5754864/"
+    }
+   ]
+  },
+  {
+   "a": "hip",
+   "b": "knee",
+   "same": true,
+   "opposite": false,
+   "ev": "weak",
+   "say": "People with side-of-hip pain have a worn knee on the same side much more often than others, but it is not clear which starts first.",
+   "dir": "unclear",
+   "test": "For two weeks, take shorter steps and use the handrail on stairs. Score the hip and knee each night and see if they settle together.",
+   "src": {
+    "t": "Side-of-hip pain in a large group, 2007",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2907104/"
+   }
+  },
+  {
+   "a": "hip",
+   "b": "knee",
+   "same": false,
+   "opposite": true,
+   "ev": "moderate",
+   "say": "When one hip or knee wears out, the next different joint to need replacing is more often on the other side of the body.",
+   "dir": "both",
+   "test": "For two weeks, note on which days you limp and how both joints feel that night. If the far knee or hip is worse after limping days, shifted weight may be part of it.",
+   "src": {
+    "t": "Which joint wears next after a hip or knee, 2002",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/12483722/"
+   },
+   "more": [
+    {
+     "t": "Knee load with one worn hip, 2003",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/12794823/"
+    }
+   ]
+  },
+  {
+   "a": "hip",
+   "b": "knee",
+   "same": true,
+   "opposite": false,
+   "ev": "strong",
+   "say": "Training the hip and thigh together eased kneecap pain more than training the thigh alone, even though people did not test stronger.",
+   "dir": "a>b",
+   "test": "Add side-lying leg lifts, 2 sets of 10, three times a week for two weeks and keep stairs and running the same. See if stairs start to feel easier.",
+   "src": {
+    "t": "Hip and knee training for kneecap pain, 2018",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/29034800/"
+   }
+  },
+  {
+   "a": "hip",
+   "b": "knee",
+   "same": true,
+   "opposite": false,
+   "ev": "none",
+   "say": "Many people believe weak hips cause kneecap pain, but studies that followed people over time did not find that.",
+   "dir": "unclear",
+   "test": "Test load first: cut stairs, hills and deep squats by about a third for two weeks. If the knee settles, it was more about load than about weak hips.",
+   "src": {
+    "t": "Hip strength and kneecap pain risk, 2014",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/24687010/"
+   },
+   "more": [
+    {
+     "t": "Risk factors for kneecap pain, 2019",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/30242107/"
+    }
+   ]
+  },
+  {
+   "a": "thigh",
+   "b": "knee",
+   "same": true,
+   "opposite": false,
+   "ev": "weak",
+   "say": "People with weaker front thigh muscles are somewhat more likely to get a worn, sore knee later on, though the proof was rated low.",
+   "dir": "a>b",
+   "test": "Do slow sit-to-stands from a chair, 2 sets of 8, three times a week for two weeks. Note how the knee feels getting up and on stairs.",
+   "src": {
+    "t": "Weak thigh and later worn knee, 2022",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/34916210/"
+   }
+  },
+  {
+   "a": "knee",
+   "b": "thigh",
+   "same": false,
+   "opposite": false,
+   "ev": "moderate",
+   "say": "After a serious knee ligament injury, athletes had about twice the risk of a hamstring strain later.",
+   "dir": "a>b",
+   "test": "If you have had a knee injury, add slow hamstring bridges, 2 sets of 8, three times a week for two weeks. Compare your two legs and see if one tires much sooner.",
+   "src": {
+    "t": "Later leg injury after an earlier one, 2017",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/28784622/"
+   }
+  },
+  {
+   "a": "knee",
+   "b": "knee",
+   "same": false,
+   "opposite": true,
+   "ev": "weak",
+   "say": "After one worn knee was replaced, about 4 in 10 people had the other one replaced within 10 years, mostly when it was already worn. A later study found no sign that the way they walked caused it.",
+   "dir": "unclear",
+   "test": "For two weeks, note which leg you push up with from a chair and on stairs. Try to share the work evenly and see if the good knee feels less tired.",
+   "src": {
+    "t": "The other knee after a knee replacement, 2003",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/12913941/"
+   },
+   "more": [
+    {
+     "t": "The other knee over time, 2022",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/34775230/"
+    }
+   ]
+  },
+  {
+   "a": "thigh",
+   "b": "back",
+   "same": false,
+   "opposite": false,
+   "ev": "weak",
+   "say": "People with less hamstring stretch were slightly more likely to get back pain later, but the effect was very small.",
+   "dir": "a>b",
+   "test": "For two weeks, do a gentle hamstring stretch, 30 seconds each side, once a day. If your back feels no different, it is fine to drop it.",
+   "src": {
+    "t": "Movement and later back pain, 2017",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5418732/"
+   }
+  },
+  {
+   "a": "thigh",
+   "b": "shin",
+   "same": true,
+   "opposite": false,
+   "ev": "weak",
+   "say": "People with heel pain often have tight hamstrings and calves, but the studies cannot show which came first.",
+   "dir": "unclear",
+   "test": "For two weeks, stretch the calf and hamstring for 30 seconds, twice a day. Score your first steps each morning.",
+   "src": {
+    "t": "Tight back-of-leg muscles and heel pain, 2013",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/23386760/"
+   },
+   "more": [
+    {
+     "t": "Tight hamstrings and heel pain, 2011",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/21368068/"
+    }
+   ]
+  },
+  {
+   "a": "shin",
+   "b": "back",
+   "same": false,
+   "opposite": false,
+   "ev": "weak",
+   "say": "About 7 in 10 people with heel pain also had back pain, against 4 in 10 without it, but this does not show why.",
+   "dir": "unclear",
+   "test": "For two weeks, score your first steps in the morning and your back in the evening. If one gets better and the other does not follow, treat them as two separate things.",
+   "src": {
+    "t": "Back pain in people with heel pain, 2018",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/29202429/"
+   }
+  },
+  {
+   "a": "shin",
+   "b": "hip",
+   "same": true,
+   "opposite": false,
+   "ev": "weak",
+   "say": "People whose ankle keeps rolling often test weaker in the hip and thigh too, but nobody knows which came first.",
+   "dir": "unclear",
+   "test": "Stand on one leg near a counter for 30 seconds, three times a day for two weeks. Compare sides and see if your steadiness improves.",
+   "src": {
+    "t": "Leg strength with an unstable ankle, 2020",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/31937576/"
+   }
+  },
+  {
+   "a": "shin",
+   "b": "knee",
+   "same": true,
+   "opposite": false,
+   "ev": "weak",
+   "say": "People with kneecap pain had arches that dropped a bit more in four small studies, but this does not prove the foot is the cause.",
+   "dir": "unclear",
+   "test": "Wear your most supportive shoes for two weeks and keep your activity the same. See if stairs and squats feel any different.",
+   "src": {
+    "t": "Foot arch and kneecap pain, 2026",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13382359/"
+   }
+  },
+  {
+   "a": "shin",
+   "b": "back",
+   "same": false,
+   "opposite": false,
+   "ev": "weak",
+   "say": "Feet that roll in are a bit more common in people with back pain, but the studies are mixed and do not show that foot shape causes it.",
+   "dir": "unclear",
+   "test": "Do not buy inserts to fix your back yet. Wear comfortable, cushioned shoes for two weeks and see if long days on your feet bother your back less.",
+   "src": {
+    "t": "Foot shape and low back pain, 2024",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11466400/"
+   }
+  },
+  {
+   "a": "hip",
+   "b": "back",
+   "same": false,
+   "opposite": false,
+   "ev": "none",
+   "say": "Many people are told that one short leg causes their back pain, but on average leg length was the same in people with and without back pain.",
+   "dir": "unclear",
+   "test": "If you added a shoe lift on your own, leave it out for now, but keep one that a clinician gave you. Walk 20 minutes on most days for two weeks. If your back eases, leg length was not what held it back.",
+   "src": {
+    "t": "Leg length and back pain, 2025",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/39166267/"
+   }
+  },
+  {
+   "a": "neck",
+   "b": "shoulder",
+   "same": true,
+   "opposite": false,
+   "ev": "strong",
+   "say": "A sensitive nerve in the neck is often felt around the shoulder blade first, before the arm hurts.",
+   "dir": "a>b",
+   "test": "For one week, a few times a day, slowly turn your head and look up. If that changes the shoulder pain but lifting the arm does not, the neck may be the source.",
+   "src": {
+    "t": "Neck or shoulder blade pain and which neck root it points to, 2006",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/16924193/"
+   },
+   "more": [
+    {
+     "t": "Where neck nerve root pain is felt when each root is touched, 1998",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/9802168/"
+    },
+    {
+     "t": "Where neck joint pain is felt, 1996",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/9252002/"
+    }
+   ]
+  },
+  {
+   "a": "neck",
+   "b": "arm",
+   "same": true,
+   "opposite": false,
+   "ev": "strong",
+   "say": "A sensitive nerve in the neck can be felt all the way down the arm, and often not in the exact strip shown on nerve charts.",
+   "dir": "a>b",
+   "test": "For one week, note if the arm changes when you turn or tip your head, or when you rest your hand on top of your head. Get checked soon if the arm or hand gets weak.",
+   "src": {
+    "t": "Where nerve root pain is really felt, 2009",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2753622/"
+   },
+   "more": [
+    {
+     "t": "Arm symptoms from the C6 and C7 roots, 2017",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/28767636/"
+    },
+    {
+     "t": "Patterns of neck nerve root pain, 2019",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/30121324/"
+    }
+   ]
+  },
+  {
+   "a": "neck",
+   "b": "arm",
+   "same": false,
+   "opposite": false,
+   "ev": "weak",
+   "say": "About 1 in 3 people with tennis elbow had stiff or sore spots in the neck too, but this only shows that they go together.",
+   "dir": "unclear",
+   "test": "For two weeks, add gentle neck turns, 10 each way, twice a day, and keep gripping the same. See if a firm grip hurts less.",
+   "src": {
+    "t": "Neck signs in tennis elbow, 2014",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/24378321/"
+   }
+  },
+  {
+   "a": "neck",
+   "b": "arm",
+   "same": false,
+   "opposite": false,
+   "ev": "weak",
+   "say": "Carpal tunnel is common in people with a neck nerve problem, but a worse neck did not mean a worse wrist.",
+   "dir": "unclear",
+   "test": "Wear a straight wrist splint at night for two weeks. If the hand settles, the wrist was doing most of it.",
+   "src": {
+    "t": "Carpal tunnel with a neck nerve problem, 2023",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10509651/"
+   },
+   "more": [
+    {
+     "t": "Double crush idea reviewed, 2015",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/26306807/"
+    }
+   ]
+  },
+  {
+   "a": "neck",
+   "b": "chest",
+   "same": false,
+   "opposite": false,
+   "ev": "weak",
+   "say": "A neck nerve can now and then be felt as chest pain, but the heart always has to be checked first.",
+   "dir": "a>b",
+   "test": "Do not test this at home until a doctor has cleared your heart. After that, note for one week whether turning your head brings the chest ache on.",
+   "src": {
+    "t": "Chest pain that comes from the neck, 2026",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/41723867/"
+   }
+  },
+  {
+   "a": "neck",
+   "b": "shoulder",
+   "same": true,
+   "opposite": false,
+   "ev": "none",
+   "say": "It is easy to think a narrow spot in the neck causes shoulder tendon tears, but in one study the two were not linked, and age mattered more.",
+   "dir": "unclear",
+   "test": "Treat them as two things for two weeks: gentle neck turns daily, light shoulder work every other day. Score each one on its own.",
+   "src": {
+    "t": "Shoulder tendon tears and neck narrowing, 2018",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6133567/"
+   }
+  },
+  {
+   "a": "upback",
+   "b": "neck",
+   "same": false,
+   "opposite": false,
+   "ev": "weak",
+   "say": "Hands-on treatment of the upper back eased neck pain for a short time in some trials, but a 2019 review found it was no better than a fake version.",
+   "dir": "unclear",
+   "test": "For two weeks, do 10 gentle upper back extensions over a chair back, twice a day. Check how far you can turn your head before and after.",
+   "src": {
+    "t": "Upper back treatment for neck pain, 2019",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6373960/"
+   }
+  },
+  {
+   "a": "shoulder",
+   "b": "neck",
+   "same": false,
+   "opposite": false,
+   "ev": "weak",
+   "say": "Adding shoulder blade exercises to neck exercises eased neck pain more than neck exercises alone in 5 small trials, but daily tasks did not get easier.",
+   "dir": "a>b",
+   "test": "Add light rows or shoulder blade squeezes, 2 sets of 10, three times a week for two weeks. Score your neck at the end of each work day.",
+   "src": {
+    "t": "Shoulder blade training for neck pain, 2024",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10853621/"
+   }
+  },
+  {
+   "a": "upback",
+   "b": "neck",
+   "same": false,
+   "opposite": false,
+   "ev": "weak",
+   "say": "Many people blame slouching for neck pain, but teens who slouched did not have more neck pain 5 years later. Adults with neck pain do hold the head a bit further forward, and we do not know which comes first.",
+   "dir": "unclear",
+   "test": "For two weeks, do not chase perfect posture. Change position every 30 minutes and see if moving more helps more than sitting straight.",
+   "src": {
+    "t": "Neck posture and later neck pain, 2021",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/33444448/"
+   },
+   "more": [
+    {
+     "t": "Head posture and neck pain, 2019",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6942109/"
+    }
+   ]
+  },
+  {
+   "a": "upback",
+   "b": "shoulder",
+   "same": false,
+   "opposite": false,
+   "ev": "weak",
+   "say": "Hands-on work on the upper back helped shoulder pain in one review, but in another a single visit was no better than a fake one.",
+   "dir": "a>b",
+   "test": "Lift your arm, note where it starts to hurt, then do 10 upper back turns and lift again. Repeat most days for two weeks and see if the gain lasts.",
+   "src": {
+    "t": "Upper back treatment for shoulder pain, 2025",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/40712864/"
+   },
+   "more": [
+    {
+     "t": "One upper back treatment for shoulder pain, 2018",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/29055216/"
+    }
+   ]
+  },
+  {
+   "a": "upback",
+   "b": "shoulder",
+   "same": false,
+   "opposite": false,
+   "ev": "none",
+   "say": "A rounded upper back is often blamed for shoulder pain, but people with and without shoulder pain had about the same curve.",
+   "dir": "unclear",
+   "test": "Lift your arm slouched, then lift it sitting tall. If tall feels easier, use it for reaching up, but you do not need to fix your curve.",
+   "src": {
+    "t": "Upper back shape and shoulder pain, 2016",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/27475532/"
+   }
+  },
+  {
+   "a": "upback",
+   "b": "shoulder",
+   "same": true,
+   "opposite": false,
+   "ev": "moderate",
+   "say": "Athletes whose shoulder blade moves unevenly were somewhat more likely to get shoulder pain later: about 35 in 100 instead of 25.",
+   "dir": "a>b",
+   "test": "Do wall push-ups and light rows, 2 sets of 10, three times a week for two weeks. See if lifting the arm to the side feels smoother.",
+   "src": {
+    "t": "Shoulder blade movement and later pain, 2018",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/28735288/"
+   }
+  },
+  {
+   "a": "chest",
+   "b": "shoulder",
+   "same": true,
+   "opposite": false,
+   "ev": "none",
+   "say": "A tight chest muscle is often blamed for shoulder pain, but its length was not linked to how much the shoulder hurt.",
+   "dir": "unclear",
+   "test": "If you like the doorway stretch, keep it, but add light shoulder strength work three times a week for two weeks and see which one changes your pain.",
+   "src": {
+    "t": "Tight chest and shoulder pain, 2025",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/39755486/"
+   }
+  },
+  {
+   "a": "shoulder",
+   "b": "shoulder",
+   "same": false,
+   "opposite": true,
+   "ev": "moderate",
+   "say": "Tendon tears are often in both shoulders. In a small study of 45 people, about half of the quiet ones became sore within 3 years.",
+   "dir": "unclear",
+   "test": "For two weeks, note how often you switch jobs to the good arm. Share the work, keep heavy loads below shoulder height, and see if the good side stays calm.",
+   "src": {
+    "t": "Shoulder tendon tears on both sides, 2006",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/16882890/"
+   },
+   "more": [
+    {
+     "t": "Silent tears in the other shoulder, 2001",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/11408898/"
+    }
+   ]
+  },
+  {
+   "a": "shoulder",
+   "b": "arm",
+   "same": false,
+   "opposite": false,
+   "ev": "weak",
+   "say": "People with tennis elbow were more likely to have shoulder tendon trouble too, but this only shows that they go together.",
+   "dir": "unclear",
+   "test": "For two weeks, cut heavy gripping and overhead lifting by about a third. If both ease together, shared load is a good guess.",
+   "src": {
+    "t": "What goes along with tennis elbow, 2013",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/22490998/"
+   },
+   "more": [
+    {
+     "t": "What goes along with cuff trouble, 2014",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/24618192/"
+    }
+   ]
+  },
+  {
+   "a": "arm",
+   "b": "arm",
+   "same": false,
+   "opposite": true,
+   "ev": "weak",
+   "say": "When one elbow was sore, the other arm was more sensitive and a bit slower too, so the nerves and brain may play a part.",
+   "dir": "unclear",
+   "test": "Train light grip or wrist work with both arms, three times a week for two weeks. Note whether the sore side settles.",
+   "src": {
+    "t": "Both arms in one-sided tennis elbow, 2014",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/24144533/"
+   }
+  },
+  {
+   "a": "shoulder",
+   "b": "shin",
+   "same": false,
+   "opposite": false,
+   "ev": "weak",
+   "say": "People with shoulder tendon trouble had Achilles trouble more often, which hints at whole-body causes like diabetes, not one spot feeding the other.",
+   "dir": "unclear",
+   "test": "List your medicines and health conditions and ask your doctor or pharmacist about them. For two weeks, train each spot on its own.",
+   "src": {
+    "t": "What goes along with cuff trouble, 2014",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/24618192/"
+   }
+  },
+  {
+   "a": "neck",
+   "b": "back",
+   "same": false,
+   "opposite": false,
+   "ev": "weak",
+   "say": "Neck and back pain often come together, and a twin study suggests that shared genes explain a good part of it.",
+   "dir": "unclear",
+   "test": "For two weeks, score sleep, stress, neck and back each day. If both flare after bad nights or hard days, work on those first.",
+   "src": {
+    "t": "Neck and back pain over the years, 2009",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/19644338/"
+   },
+   "more": [
+    {
+     "t": "Neck and back pain in twins, 2011",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/21192295/"
+    }
+   ]
+  },
+  {
+   "a": "belly",
+   "b": "back",
+   "same": false,
+   "opposite": false,
+   "ev": "moderate",
+   "say": "Women with bladder leaks, gut trouble or new breathing trouble were more likely to get back pain in later years.",
+   "dir": "both",
+   "test": "For two weeks, note belly, bladder or breathing symptoms next to your back score. If they move together, bring the notes to your doctor.",
+   "src": {
+    "t": "Breathing, bladder and back pain in women, 2009",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/19409859/"
+   }
+  },
+  {
+   "a": "belly",
+   "b": "back",
+   "same": false,
+   "opposite": false,
+   "ev": "weak",
+   "say": "Many people blame a weak core for back pain. Core training helped a bit more at first, but after 6 to 12 months it worked no better than other exercise.",
+   "dir": "a>b",
+   "test": "Pick the exercise you like best, walking or core work, and do it on most days for two weeks. If your back eases, keep the one you will stick with.",
+   "src": {
+    "t": "Core or general exercise for back pain, 2012",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3524111/"
+   }
+  },
+  {
+   "a": "belly",
+   "b": "hip",
+   "same": false,
+   "opposite": false,
+   "ev": "weak",
+   "say": "In athletes with long-lasting groin pain, a sore lower belly muscle nearly always came with sore inner thigh muscles.",
+   "dir": "both",
+   "test": "For two weeks, swap sprinting, kicking and hard sit-ups for easy cycling or walking. Squeeze a pillow between your knees once a week and see if it hurts less.",
+   "src": {
+    "t": "Groin pain in 207 athletes, 2007",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2658954/"
+   },
+   "more": [
+    {
+     "t": "Groin pain in 100 athletes, 2018",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/28654441/"
+    }
+   ]
+  },
+  {
+   "a": "back",
+   "b": "back",
+   "same": false,
+   "opposite": false,
+   "ev": "weak",
+   "say": "Reviews do not agree that how you sit, stand or bend causes back pain, even though the two are sometimes seen together.",
+   "dir": "unclear",
+   "test": "For two weeks, change position often instead of holding one straight posture. See if your back is happier at the end of the day.",
+   "src": {
+    "t": "Spine posture and back pain, 2020",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/31451200/"
+   }
+  }
+ ]
+}

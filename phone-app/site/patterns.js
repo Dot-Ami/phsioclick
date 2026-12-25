@@ -93,12 +93,19 @@ function trend(rec, c) {
 }
 function flares(rec, c) { const s = series(rec, c.id); if (s.length < 10) return []; const m = median(s.map(x => x.y)), w = 1.48 * median(s.slice(1).map((x, i) => Math.abs(x.y - s[i].y))) || 1; return s.filter(x => x.y >= m + Math.max(2, w * 1.5)); }
 
+let webKey = '', webOut = [];
+function linked(rec) {
+  if (!window.WEB) return null; const key = JSON.stringify([M().day(), (rec.complaints || []).map(c => [c.id, c.status, c.title, c.judged, c.a, c.zones, c.scores]), rec.days, rec.safety, rec.stop, rec.health, rec.hold]); if (key === webKey) return webOut;
+  try { webOut = window.WEB.all(rec).pairs.filter(p => ['together', 'follows'].includes(p.time?.k) && ['likely', 'maybe'].includes(p.verdict?.k)); } catch (e) { console.error('overlap', e); webOut = []; } webKey = key; return webOut;
+}
 // What the person sees about their own links.
 function own(rec) {
   const L = rec.links || {}, name = id => (rec.complaints || []).find(c => c.id === id), out = [];
   for (const [id, x] of Object.entries(L)) { const [k, cid] = id.split('>'), c = name(cid), H = HABITS[k]; if (!cid || !c || !H || x.st === 'gone' || x.hide && M().ago(x.hide) < 30) continue; const up = x.d > 0;
     out.push({ id, st: x.st, cid, title: `${M().norm(c.title).length ? c.title : 'It'} and ${H.n}`, say: x.st === 'faded' ? `After ${H.n}, ${c.title} used to be about ${Math.abs(x.d)} ${up ? 'higher' : 'lower'}. Lately it makes no clear difference.` : `After ${H.n}, ${c.title} is about ${Math.abs(x.d2 ?? x.d)} point${Math.abs(x.d2 ?? x.d) === 1 ? '' : 's'} ${up ? 'higher' : 'lower'} than on the days around it.`, sub: x.st === 'faded' ? 'It held up twice, and then stopped showing in your newer days. I no longer count on it.' : x.st === 'holds' ? `It showed up in ${x.na + x.nb} days, and again in the ${x.n2} days after that. So I count this as true for you.` : `Seen over ${x.na + x.nb} days (${x.na} with, ${x.nb} without). It passed my check against luck once. I wait to see it again in new days before I call it true for you.`, why: up && x.st !== 'faded' ? H.lever || '' : '', up }); }
-  for (const p of pairs(rec)) out.push({ id: `pair:${p.a.id}:${p.b.id}`, st: 'clue', cid: p.a.id, title: `${p.a.title} and ${p.b.title}`, say: 'These two rise and fall together.', sub: `Seen over ${p.n} days with both. Something shared may feed both, such as load or sleep, or one may be felt in the place of the other.` });
+  // Two issues that move together: the overlap engine judges that, so every screen gives the same answer.
+  const web = linked(rec); if (web) for (const p of web) out.push({ id: `pair:${p.a}:${p.b}`, st: 'clue', cid: p.a, two: [p.a, p.b], title: `${name(p.a).title} and ${name(p.b).title}`, say: p.time.say, sub: p.verdict.say });
+  else for (const p of pairs(rec)) out.push({ id: `pair:${p.a.id}:${p.b.id}`, st: 'clue', cid: p.a.id, two: [p.a.id, p.b.id], title: `${p.a.title} and ${p.b.title}`, say: 'These two rise and fall together.', sub: `Seen over ${p.n} days with both. Something shared may feed both, such as load or sleep, or one may be felt in the place of the other.` });
   return out;
 }
 // How far along each problem is towards an answer about its habits.

@@ -1,0 +1,2404 @@
+{
+ "Superficial part of masseter": {
+  "n": "Main chewing muscle",
+  "l": "Masseter, superficial part",
+  "g": "",
+  "nv": [
+   "trigeminal"
+  ],
+  "rt": [],
+  "jt": [
+   "jaw"
+  ],
+  "do": "Closes your jaw with force when you bite and chew.",
+  "deep": 0
+ },
+ "Deep part of masseter": {
+  "n": "Main chewing muscle, deeper part",
+  "l": "Masseter, deep part",
+  "g": "",
+  "nv": [
+   "trigeminal"
+  ],
+  "rt": [],
+  "jt": [
+   "jaw"
+  ],
+  "do": "Helps close your jaw and pulls it back a little as you chew.",
+  "deep": 1
+ },
+ "Temporalis muscle": {
+  "n": "Temple chewing muscle",
+  "l": "Temporalis",
+  "g": "",
+  "nv": [
+   "trigeminal"
+  ],
+  "rt": [],
+  "jt": [
+   "jaw"
+  ],
+  "do": "Lifts and pulls back your lower jaw when you bite and chew.",
+  "deep": 0
+ },
+ "Sternocleidomastoid muscle": {
+  "n": "Front-side neck cord",
+  "l": "Sternocleidomastoid",
+  "g": "neck",
+  "nv": [
+   "accessory",
+   "cervical_plexus"
+  ],
+  "rt": [
+   "C2",
+   "C3"
+  ],
+  "jt": [
+   "neck"
+  ],
+  "do": "Turns your head to the other side and helps lift your head off a pillow.",
+  "deep": 0
+ },
+ "Omohyoid muscle": {
+  "n": "Thin shoulder-to-throat strap",
+  "l": "Omohyoid",
+  "g": "neck",
+  "nv": [
+   "cervical_plexus"
+  ],
+  "rt": [
+   "C1",
+   "C2",
+   "C3"
+  ],
+  "jt": [
+   "neck"
+  ],
+  "do": "Pulls the small bone above your voice box back down after you swallow.",
+  "deep": 1
+ },
+ "Sternothyroid muscle": {
+  "n": "Deep voice-box strap muscle",
+  "l": "Sternothyroid",
+  "g": "neck",
+  "nv": [
+   "cervical_plexus"
+  ],
+  "rt": [
+   "C1",
+   "C2",
+   "C3"
+  ],
+  "jt": [
+   "neck"
+  ],
+  "do": "Pulls your voice box down after you swallow or while you talk and sing.",
+  "deep": 2
+ },
+ "Platysma": {
+  "n": "Skin muscle of the neck",
+  "l": "Platysma",
+  "g": "neck",
+  "nv": [
+   "facial"
+  ],
+  "rt": [],
+  "jt": [
+   "jaw"
+  ],
+  "do": "Tightens the skin of your neck and pulls down the corners of your mouth, as in a grimace.",
+  "deep": 0
+ },
+ "Scalenus medius muscle": {
+  "n": "Middle side-of-neck muscle",
+  "l": "Scalenus medius (middle scalene)",
+  "g": "neck",
+  "nv": [
+   "cervical_branches"
+  ],
+  "rt": [
+   "C3",
+   "C4",
+   "C5",
+   "C6",
+   "C7",
+   "C8"
+  ],
+  "jt": [
+   "neck",
+   "ribs"
+  ],
+  "do": "Tips your neck to the side and lifts the top rib when you breathe in deeply.",
+  "deep": 2
+ },
+ "Scalenus posterior muscle": {
+  "n": "Rear side-of-neck muscle",
+  "l": "Scalenus posterior (posterior scalene)",
+  "g": "neck",
+  "nv": [
+   "cervical_branches"
+  ],
+  "rt": [
+   "C6",
+   "C7",
+   "C8"
+  ],
+  "jt": [
+   "neck",
+   "ribs"
+  ],
+  "do": "Tips your neck to the side and lifts the second rib when you breathe in deeply.",
+  "deep": 2
+ },
+ "Scalenus anterior muscle": {
+  "n": "Front side-of-neck muscle",
+  "l": "Scalenus anterior (anterior scalene)",
+  "g": "neck",
+  "nv": [
+   "cervical_branches"
+  ],
+  "rt": [
+   "C4",
+   "C5",
+   "C6"
+  ],
+  "jt": [
+   "neck",
+   "ribs"
+  ],
+  "do": "Helps bend your neck forward and sideways, and lifts the top rib on a deep breath.",
+  "deep": 2
+ },
+ "Longus capitis muscle": {
+  "n": "Deep nodding muscle",
+  "l": "Longus capitis",
+  "g": "neck",
+  "nv": [
+   "cervical_branches"
+  ],
+  "rt": [
+   "C1",
+   "C2",
+   "C3"
+  ],
+  "jt": [
+   "neck"
+  ],
+  "do": "Nods your head and helps keep your chin tucked when you sit tall.",
+  "deep": 3
+ },
+ "Longus colli muscle": {
+  "n": "Deep front neck muscle",
+  "l": "Longus colli",
+  "g": "neck",
+  "nv": [
+   "cervical_branches"
+  ],
+  "rt": [
+   "C2",
+   "C3",
+   "C4",
+   "C5",
+   "C6"
+  ],
+  "jt": [
+   "neck"
+  ],
+  "do": "Steadies the front of your neck and helps it bend forward.",
+  "deep": 3
+ },
+ "Rectus anterior capitis muscle": {
+  "n": "Tiny front head-nodding muscle",
+  "l": "Rectus capitis anterior",
+  "g": "neck",
+  "nv": [
+   "cervical_branches"
+  ],
+  "rt": [
+   "C1",
+   "C2"
+  ],
+  "jt": [
+   "neck"
+  ],
+  "do": "Helps with small nods and keeps your head steady on the top of your neck.",
+  "deep": 3
+ },
+ "Rectus lateralis capitis muscle": {
+  "n": "Tiny side head-tilting muscle",
+  "l": "Rectus capitis lateralis",
+  "g": "neck",
+  "nv": [
+   "cervical_branches"
+  ],
+  "rt": [
+   "C1",
+   "C2"
+  ],
+  "jt": [
+   "neck"
+  ],
+  "do": "Helps tip your head slightly to the side and keeps it steady on your neck.",
+  "deep": 3
+ },
+ "Obliquus inferior capitis muscle": {
+  "n": "Small head-turning muscle",
+  "l": "Obliquus capitis inferior",
+  "g": "neck",
+  "nv": [
+   "suboccipital"
+  ],
+  "rt": [
+   "C1"
+  ],
+  "jt": [
+   "neck"
+  ],
+  "do": "Turns your head to the same side, as when you glance over your shoulder.",
+  "deep": 3
+ },
+ "Obliquus superior capitis muscle": {
+  "n": "Small upper head-tilting muscle",
+  "l": "Obliquus capitis superior",
+  "g": "neck",
+  "nv": [
+   "suboccipital"
+  ],
+  "rt": [
+   "C1"
+  ],
+  "jt": [
+   "neck"
+  ],
+  "do": "Helps tip your head back and a little to the side.",
+  "deep": 3
+ },
+ "Rectus posterior major capitis muscle": {
+  "n": "Larger base-of-skull muscle",
+  "l": "Rectus capitis posterior major",
+  "g": "neck",
+  "nv": [
+   "suboccipital"
+  ],
+  "rt": [
+   "C1"
+  ],
+  "jt": [
+   "neck"
+  ],
+  "do": "Helps you look up and turn your head to the same side.",
+  "deep": 3
+ },
+ "Rectus posterior minor capitis muscle": {
+  "n": "Smaller base-of-skull muscle",
+  "l": "Rectus capitis posterior minor",
+  "g": "neck",
+  "nv": [
+   "suboccipital"
+  ],
+  "rt": [
+   "C1"
+  ],
+  "jt": [
+   "neck"
+  ],
+  "do": "Helps tip your head back in small, fine movements.",
+  "deep": 3
+ },
+ "Iliocostalis lumborum muscle": {
+  "n": "Outer low back muscle",
+  "l": "Iliocostalis lumborum (erector spinae, outer column)",
+  "g": "low_back",
+  "nv": [
+   "spine_branches"
+  ],
+  "rt": [
+   "L1",
+   "L2",
+   "L3",
+   "L4"
+  ],
+  "jt": [
+   "low_back",
+   "ribs",
+   "pelvis_joint"
+  ],
+  "do": "Holds your low back up when you bend, lift or carry on one side.",
+  "deep": 1
+ },
+ "Iliocostalis thoracis muscle": {
+  "n": "Outer mid-back muscle",
+  "l": "Iliocostalis thoracis (erector spinae, outer column)",
+  "g": "low_back",
+  "nv": [
+   "spine_branches"
+  ],
+  "rt": [
+   "T1",
+   "T2",
+   "T3",
+   "T4",
+   "T5",
+   "T6",
+   "T7",
+   "T8",
+   "T9",
+   "T10",
+   "T11",
+   "T12"
+  ],
+  "jt": [
+   "upper_back",
+   "ribs"
+  ],
+  "do": "Helps you sit up straight and lean your upper body to the side.",
+  "deep": 2
+ },
+ "Iliocostalis colli muscle": {
+  "n": "Outer lower neck muscle",
+  "l": "Iliocostalis colli (cervicis) (erector spinae, outer column)",
+  "g": "neck",
+  "nv": [
+   "spine_branches"
+  ],
+  "rt": [
+   "C4",
+   "C5",
+   "C6",
+   "C7",
+   "C8"
+  ],
+  "jt": [
+   "neck",
+   "upper_back",
+   "ribs"
+  ],
+  "do": "Helps hold your lower neck up and tip it to the side.",
+  "deep": 2
+ },
+ "Longissimus thoracis muscle": {
+  "n": "Long back muscle",
+  "l": "Longissimus thoracis (erector spinae, middle column)",
+  "g": "low_back",
+  "nv": [
+   "spine_branches"
+  ],
+  "rt": [
+   "T1",
+   "T2",
+   "T3",
+   "T4",
+   "T5",
+   "T6",
+   "T7",
+   "T8",
+   "T9",
+   "T10",
+   "T11",
+   "T12",
+   "L1",
+   "L2",
+   "L3",
+   "L4",
+   "L5"
+  ],
+  "jt": [
+   "low_back",
+   "upper_back",
+   "ribs",
+   "pelvis_joint"
+  ],
+  "do": "Keeps you upright and brings you back up after you bend forward.",
+  "deep": 1
+ },
+ "Longissimus capitis muscle": {
+  "n": "Long back-of-head muscle",
+  "l": "Longissimus capitis (erector spinae, middle column)",
+  "g": "neck",
+  "nv": [
+   "spine_branches"
+  ],
+  "rt": [
+   "C3",
+   "C4",
+   "C5",
+   "C6",
+   "C7",
+   "C8"
+  ],
+  "jt": [
+   "neck",
+   "upper_back"
+  ],
+  "do": "Helps you look up and turn your head to the same side.",
+  "deep": 2
+ },
+ "Longissimus colli muscle": {
+  "n": "Long back-of-neck muscle",
+  "l": "Longissimus colli (cervicis) (erector spinae, middle column)",
+  "g": "neck",
+  "nv": [
+   "spine_branches"
+  ],
+  "rt": [
+   "C3",
+   "C4",
+   "C5",
+   "C6",
+   "C7",
+   "C8"
+  ],
+  "jt": [
+   "neck",
+   "upper_back"
+  ],
+  "do": "Helps hold your neck upright and tip it back.",
+  "deep": 2
+ },
+ "Spinalis capitis muscle": {
+  "n": "Inner back-of-head muscle",
+  "l": "Spinalis capitis (erector spinae, inner column)",
+  "g": "neck",
+  "nv": [
+   "spine_branches"
+  ],
+  "rt": [
+   "C3",
+   "C4",
+   "C5",
+   "C6",
+   "C7",
+   "C8"
+  ],
+  "jt": [
+   "neck"
+  ],
+  "do": "Helps tip your head back, though it is small and some people do not have it.",
+  "deep": 2
+ },
+ "Spinalis colli muscle": {
+  "n": "Inner back-of-neck muscle",
+  "l": "Spinalis colli (cervicis) (erector spinae, inner column)",
+  "g": "neck",
+  "nv": [
+   "spine_branches"
+  ],
+  "rt": [
+   "C3",
+   "C4",
+   "C5",
+   "C6",
+   "C7",
+   "C8"
+  ],
+  "jt": [
+   "neck"
+  ],
+  "do": "Helps straighten your neck, though it is small and some people do not have it.",
+  "deep": 3
+ },
+ "Spinalis thoracis muscle": {
+  "n": "Inner mid-back muscle",
+  "l": "Spinalis thoracis (erector spinae, inner column)",
+  "g": "low_back",
+  "nv": [
+   "spine_branches"
+  ],
+  "rt": [
+   "T1",
+   "T2",
+   "T3",
+   "T4",
+   "T5",
+   "T6",
+   "T7",
+   "T8",
+   "T9",
+   "T10",
+   "T11",
+   "T12"
+  ],
+  "jt": [
+   "upper_back"
+  ],
+  "do": "Helps straighten your upper back when you sit or stand tall.",
+  "deep": 1
+ },
+ "Splenius capitis muscle": {
+  "n": "Head-turning muscle behind neck",
+  "l": "Splenius capitis",
+  "g": "neck",
+  "nv": [
+   "spine_branches"
+  ],
+  "rt": [
+   "C2",
+   "C3",
+   "C4"
+  ],
+  "jt": [
+   "neck"
+  ],
+  "do": "Tips your head back and turns it to the same side, as in a shoulder check.",
+  "deep": 1
+ },
+ "Splenius colli muscle": {
+  "n": "Neck-turning muscle behind neck",
+  "l": "Splenius colli (cervicis)",
+  "g": "neck",
+  "nv": [
+   "spine_branches"
+  ],
+  "rt": [
+   "C5",
+   "C6",
+   "C7",
+   "C8"
+  ],
+  "jt": [
+   "neck",
+   "upper_back"
+  ],
+  "do": "Tips your neck back and helps turn it to the same side.",
+  "deep": 2
+ },
+ "Multifidus colli muscle": {
+  "n": "Deep neck steadying muscle",
+  "l": "Multifidus colli (cervicis)",
+  "g": "neck",
+  "nv": [
+   "spine_branches"
+  ],
+  "rt": [
+   "C3",
+   "C4",
+   "C5",
+   "C6",
+   "C7",
+   "C8"
+  ],
+  "jt": [
+   "neck"
+  ],
+  "do": "Steadies the small joints of your neck as your head moves.",
+  "deep": 3
+ },
+ "Multifidus thoracis muscle": {
+  "n": "Deep mid-back steadying muscle",
+  "l": "Multifidus thoracis",
+  "g": "low_back",
+  "nv": [
+   "spine_branches"
+  ],
+  "rt": [
+   "T1",
+   "T2",
+   "T3",
+   "T4",
+   "T5",
+   "T6",
+   "T7",
+   "T8",
+   "T9",
+   "T10",
+   "T11",
+   "T12"
+  ],
+  "jt": [
+   "upper_back"
+  ],
+  "do": "Steadies the joints of your upper back as you twist and reach.",
+  "deep": 3
+ },
+ "Multifidus lumborum muscle": {
+  "n": "Deep low back steadying muscle",
+  "l": "Multifidus lumborum",
+  "g": "low_back",
+  "nv": [
+   "spine_branches"
+  ],
+  "rt": [
+   "L1",
+   "L2",
+   "L3",
+   "L4",
+   "L5"
+  ],
+  "jt": [
+   "low_back",
+   "pelvis_joint"
+  ],
+  "do": "Steadies your low back, one level at a time, when you bend, lift or walk.",
+  "deep": 2
+ },
+ "Semispinalis thoracis muscle": {
+  "n": "Deep upper back muscle",
+  "l": "Semispinalis thoracis",
+  "g": "",
+  "nv": [
+   "spine_branches"
+  ],
+  "rt": [
+   "T1",
+   "T2",
+   "T3",
+   "T4",
+   "T5",
+   "T6",
+   "T7",
+   "T8",
+   "T9",
+   "T10",
+   "T11",
+   "T12"
+  ],
+  "jt": [
+   "upper_back",
+   "neck"
+  ],
+  "do": "Helps straighten and turn your upper back.",
+  "deep": 2
+ },
+ "Semispinalis colli muscle": {
+  "n": "Deep back-of-neck muscle",
+  "l": "Semispinalis colli (cervicis)",
+  "g": "neck",
+  "nv": [
+   "spine_branches"
+  ],
+  "rt": [
+   "C3",
+   "C4",
+   "C5",
+   "C6",
+   "C7",
+   "C8"
+  ],
+  "jt": [
+   "neck",
+   "upper_back"
+  ],
+  "do": "Holds your neck up when you look down at a phone or book.",
+  "deep": 3
+ },
+ "Rotatores": {
+  "n": "Tiny spine-turning muscles",
+  "l": "Rotatores (best developed in the thoracic spine)",
+  "g": "",
+  "nv": [
+   "spine_branches"
+  ],
+  "rt": [
+   "T1",
+   "T2",
+   "T3",
+   "T4",
+   "T5",
+   "T6",
+   "T7",
+   "T8",
+   "T9",
+   "T10",
+   "T11",
+   "T12"
+  ],
+  "jt": [
+   "upper_back"
+  ],
+  "do": "Help sense and steady small turns between the bones of your spine.",
+  "deep": 3
+ },
+ "Interspinales colli muscles": {
+  "n": "Tiny neck-bone link muscles",
+  "l": "Interspinales colli (cervicis)",
+  "g": "neck",
+  "nv": [
+   "spine_branches"
+  ],
+  "rt": [
+   "C3",
+   "C4",
+   "C5",
+   "C6",
+   "C7",
+   "C8"
+  ],
+  "jt": [
+   "neck"
+  ],
+  "do": "Help steady your neck bones when you tip your head back.",
+  "deep": 3
+ },
+ "Interspinales thoracis muscles": {
+  "n": "Tiny upper-back link muscles",
+  "l": "Interspinales thoracis",
+  "g": "",
+  "nv": [
+   "spine_branches"
+  ],
+  "rt": [
+   "T1",
+   "T2",
+   "T3",
+   "T4",
+   "T5",
+   "T6",
+   "T7",
+   "T8",
+   "T9",
+   "T10",
+   "T11",
+   "T12"
+  ],
+  "jt": [
+   "upper_back"
+  ],
+  "do": "Help steady the bones of your upper back, though many people have only a few.",
+  "deep": 3
+ },
+ "Interspinales lumborum muscles": {
+  "n": "Tiny low-back link muscles",
+  "l": "Interspinales lumborum",
+  "g": "low_back",
+  "nv": [
+   "spine_branches"
+  ],
+  "rt": [
+   "L1",
+   "L2",
+   "L3",
+   "L4",
+   "L5"
+  ],
+  "jt": [
+   "low_back"
+  ],
+  "do": "Help steady your low back bones when you straighten up.",
+  "deep": 3
+ },
+ "Ascending part of trapezius muscle": {
+  "n": "Lower shoulder blade muscle",
+  "l": "Trapezius, ascending part (lower fibres)",
+  "g": "lower_trap",
+  "nv": [
+   "accessory",
+   "cervical_plexus"
+  ],
+  "rt": [
+   "C3",
+   "C4"
+  ],
+  "jt": [
+   "shoulder_blade"
+  ],
+  "do": "Pulls your shoulder blade down and helps tilt it when you reach overhead.",
+  "deep": 0
+ },
+ "Descending part of trapezius muscle": {
+  "n": "Top of the shoulder muscle",
+  "l": "Trapezius, descending part (upper fibres)",
+  "g": "upper_trap",
+  "nv": [
+   "accessory",
+   "cervical_plexus"
+  ],
+  "rt": [
+   "C3",
+   "C4"
+  ],
+  "jt": [
+   "shoulder_blade",
+   "collarbone",
+   "neck"
+  ],
+  "do": "Shrugs your shoulder and holds it up when you carry a bag.",
+  "deep": 0
+ },
+ "Transverse part of trapezius muscle": {
+  "n": "Between-the-shoulder-blades muscle",
+  "l": "Trapezius, transverse part (middle fibres)",
+  "g": "middle_trap",
+  "nv": [
+   "accessory",
+   "cervical_plexus"
+  ],
+  "rt": [
+   "C3",
+   "C4"
+  ],
+  "jt": [
+   "shoulder_blade"
+  ],
+  "do": "Pulls your shoulder blade back, as when you row or pull open a heavy door.",
+  "deep": 0
+ },
+ "Dorsal parts of lateral intertransversarii lumborum muscles": {
+  "n": "Tiny side low-back links, back part",
+  "l": "Intertransversarii laterales lumborum, dorsal parts",
+  "g": "low_back",
+  "nv": [
+   "lumbar_branches"
+  ],
+  "rt": [
+   "L1",
+   "L2",
+   "L3",
+   "L4"
+  ],
+  "jt": [
+   "low_back"
+  ],
+  "do": "Help steady your low back when you lean to the side.",
+  "deep": 3
+ },
+ "Ventral parts of lateral intertransversarii lumborum muscles": {
+  "n": "Tiny side low-back links, front part",
+  "l": "Intertransversarii laterales lumborum, ventral parts",
+  "g": "low_back",
+  "nv": [
+   "lumbar_branches"
+  ],
+  "rt": [
+   "L1",
+   "L2",
+   "L3",
+   "L4"
+  ],
+  "jt": [
+   "low_back"
+  ],
+  "do": "Help steady your low back when you lean to the side.",
+  "deep": 3
+ },
+ "Levator scapulae": {
+  "n": "Neck-to-shoulder-blade muscle",
+  "l": "Levator scapulae",
+  "g": "levator_scapulae",
+  "nv": [
+   "cervical_plexus",
+   "dorsal_scapular"
+  ],
+  "rt": [
+   "C3",
+   "C4",
+   "C5"
+  ],
+  "jt": [
+   "shoulder_blade",
+   "neck"
+  ],
+  "do": "Lifts your shoulder blade and helps tip your neck, as when you pin a phone to your ear.",
+  "deep": 1
+ },
+ "Rhomboid major muscle": {
+  "n": "Shoulder-blade squeezing muscle",
+  "l": "Rhomboid major",
+  "g": "middle_trap",
+  "nv": [
+   "dorsal_scapular"
+  ],
+  "rt": [
+   "C4",
+   "C5"
+  ],
+  "jt": [
+   "shoulder_blade"
+  ],
+  "do": "Pulls your shoulder blade toward your spine, as when you row or start a mower.",
+  "deep": 1
+ },
+ "Rhomboid minor muscle": {
+  "n": "Upper shoulder-blade squeezing muscle",
+  "l": "Rhomboid minor",
+  "g": "middle_trap",
+  "nv": [
+   "dorsal_scapular"
+  ],
+  "rt": [
+   "C4",
+   "C5"
+  ],
+  "jt": [
+   "shoulder_blade"
+  ],
+  "do": "Helps pull your shoulder blade back and up toward your spine.",
+  "deep": 1
+ },
+ "Latissimus dorsi muscle": {
+  "n": "Big back muscle",
+  "l": "Latissimus dorsi",
+  "g": "lats",
+  "nv": [
+   "thoracodorsal"
+  ],
+  "rt": [
+   "C6",
+   "C7",
+   "C8"
+  ],
+  "jt": [
+   "shoulder",
+   "shoulder_blade",
+   "low_back"
+  ],
+  "do": "Pulls your arm down and back, as when you climb, row or pull a door.",
+  "deep": 0
+ },
+ "Serratus posterior inferior muscle": {
+  "n": "Lower back-rib muscle",
+  "l": "Serratus posterior inferior",
+  "g": "",
+  "nv": [
+   "intercostal"
+  ],
+  "rt": [
+   "T9",
+   "T10",
+   "T11",
+   "T12"
+  ],
+  "jt": [
+   "ribs"
+  ],
+  "do": "May help pull the lowest ribs down and back, though its exact job is not certain.",
+  "deep": 2
+ },
+ "Serratus posterior superior muscle": {
+  "n": "Upper back-rib muscle",
+  "l": "Serratus posterior superior",
+  "g": "",
+  "nv": [
+   "intercostal"
+  ],
+  "rt": [
+   "T2",
+   "T3",
+   "T4",
+   "T5"
+  ],
+  "jt": [
+   "ribs"
+  ],
+  "do": "May help lift the upper ribs, though its exact job is not certain.",
+  "deep": 2
+ },
+ "Clavicular head of pectoralis major muscle": {
+  "n": "Upper chest muscle",
+  "l": "Pectoralis major, clavicular head",
+  "g": "chest",
+  "nv": [
+   "pectoral"
+  ],
+  "rt": [
+   "C5",
+   "C6"
+  ],
+  "jt": [
+   "shoulder",
+   "collarbone"
+  ],
+  "do": "Lifts your arm forward and across, as when you push something up onto a shelf.",
+  "deep": 0
+ },
+ "Sternocostal head of pectoralis major muscle": {
+  "n": "Main chest muscle",
+  "l": "Pectoralis major, sternocostal head",
+  "g": "chest",
+  "nv": [
+   "pectoral"
+  ],
+  "rt": [
+   "C7",
+   "C8",
+   "T1"
+  ],
+  "jt": [
+   "shoulder"
+  ],
+  "do": "Brings your arm across your body, as when you hug someone or do a push-up.",
+  "deep": 0
+ },
+ "(Abdominal part of pectoralis major muscle)": {
+  "n": "Lower chest muscle",
+  "l": "Pectoralis major, abdominal part",
+  "g": "chest",
+  "nv": [
+   "pectoral"
+  ],
+  "rt": [
+   "C7",
+   "C8",
+   "T1"
+  ],
+  "jt": [
+   "shoulder"
+  ],
+  "do": "Pulls your raised arm down and in, as when you push up from a chair.",
+  "deep": 0
+ },
+ "Levatores longi costarum": {
+  "n": "Longer rib-lifting muscles",
+  "l": "Levatores costarum longi",
+  "g": "",
+  "nv": [
+   "spine_branches"
+  ],
+  "rt": [
+   "T8",
+   "T9",
+   "T10",
+   "T11"
+  ],
+  "jt": [
+   "ribs",
+   "upper_back"
+  ],
+  "do": "Help lift the lower ribs and steady them against your spine.",
+  "deep": 3
+ },
+ "Levatores breves costarum": {
+  "n": "Short rib-lifting muscles",
+  "l": "Levatores costarum breves",
+  "g": "",
+  "nv": [
+   "spine_branches"
+  ],
+  "rt": [
+   "C8",
+   "T1",
+   "T2",
+   "T3",
+   "T4",
+   "T5",
+   "T6",
+   "T7",
+   "T8",
+   "T9",
+   "T10",
+   "T11"
+  ],
+  "jt": [
+   "ribs",
+   "upper_back"
+  ],
+  "do": "Help lift the ribs and steady them against your spine.",
+  "deep": 3
+ },
+ "Pectoralis minor muscle": {
+  "n": "Small chest muscle underneath",
+  "l": "Pectoralis minor",
+  "g": "chest",
+  "nv": [
+   "pectoral"
+  ],
+  "rt": [
+   "C8",
+   "T1"
+  ],
+  "jt": [
+   "shoulder_blade",
+   "ribs"
+  ],
+  "do": "Tips your shoulder blade forward and down, as when you reach ahead or push down.",
+  "deep": 1
+ },
+ "External intercostal muscles": {
+  "n": "Outer between-the-ribs muscles",
+  "l": "External intercostals",
+  "g": "",
+  "nv": [
+   "intercostal"
+  ],
+  "rt": [
+   "T1",
+   "T2",
+   "T3",
+   "T4",
+   "T5",
+   "T6",
+   "T7",
+   "T8",
+   "T9",
+   "T10",
+   "T11"
+  ],
+  "jt": [
+   "ribs"
+  ],
+  "do": "Lift your ribs to help you breathe in.",
+  "deep": 2
+ },
+ "Internal intercostal muscles": {
+  "n": "Inner between-the-ribs muscles",
+  "l": "Internal intercostals",
+  "g": "",
+  "nv": [
+   "intercostal"
+  ],
+  "rt": [
+   "T1",
+   "T2",
+   "T3",
+   "T4",
+   "T5",
+   "T6",
+   "T7",
+   "T8",
+   "T9",
+   "T10",
+   "T11"
+  ],
+  "jt": [
+   "ribs"
+  ],
+  "do": "Pull your ribs down when you blow hard, cough or laugh.",
+  "deep": 2
+ },
+ "Serratus anterior muscle": {
+  "n": "Side-of-the-ribs muscle",
+  "l": "Serratus anterior",
+  "g": "serratus_anterior",
+  "nv": [
+   "long_thoracic"
+  ],
+  "rt": [
+   "C5",
+   "C6",
+   "C7"
+  ],
+  "jt": [
+   "shoulder_blade"
+  ],
+  "do": "Holds your shoulder blade against your ribs and turns it so you can reach overhead.",
+  "deep": 1
+ },
+ "Innermost intercostal muscles": {
+  "n": "Deepest between-the-ribs muscles",
+  "l": "Innermost intercostals",
+  "g": "",
+  "nv": [
+   "intercostal"
+  ],
+  "rt": [
+   "T1",
+   "T2",
+   "T3",
+   "T4",
+   "T5",
+   "T6",
+   "T7",
+   "T8",
+   "T9",
+   "T10",
+   "T11"
+  ],
+  "jt": [
+   "ribs"
+  ],
+  "do": "Help steady the ribs and pull them down when you breathe out hard.",
+  "deep": 3
+ },
+ "Subclavius muscle": {
+  "n": "Small muscle under the collarbone",
+  "l": "Subclavius",
+  "g": "",
+  "nv": [
+   "subclavian"
+  ],
+  "rt": [
+   "C5",
+   "C6"
+  ],
+  "jt": [
+   "collarbone"
+  ],
+  "do": "Steadies your collarbone as your shoulder moves.",
+  "deep": 2
+ },
+ "Transversus thoracis muscle": {
+  "n": "Muscle behind the breastbone",
+  "l": "Transversus thoracis",
+  "g": "",
+  "nv": [
+   "intercostal"
+  ],
+  "rt": [
+   "T2",
+   "T3",
+   "T4",
+   "T5",
+   "T6"
+  ],
+  "jt": [
+   "ribs"
+  ],
+  "do": "Pulls the front ribs down when you breathe out hard, laugh or cough.",
+  "deep": 3
+ },
+ "Diaphragm": {
+  "n": "Main breathing muscle",
+  "l": "Diaphragm",
+  "g": "deep_belly_diaphragm",
+  "nv": [
+   "phrenic"
+  ],
+  "rt": [
+   "C3",
+   "C4",
+   "C5"
+  ],
+  "jt": [
+   "ribs",
+   "low_back"
+  ],
+  "do": "Moves down to draw air into your lungs with every breath, even while you sleep.",
+  "deep": 3
+ },
+ "Rectus abdominis muscle": {
+  "n": "Front belly muscle",
+  "l": "Rectus abdominis",
+  "g": "abs",
+  "nv": [
+   "intercostal"
+  ],
+  "rt": [
+   "T7",
+   "T8",
+   "T9",
+   "T10",
+   "T11",
+   "T12"
+  ],
+  "jt": [
+   "low_back",
+   "ribs"
+  ],
+  "do": "Curls your upper body forward, as when you sit up in bed.",
+  "deep": 0
+ },
+ "Inguinal ligament": {
+  "n": "Groin crease band",
+  "l": "Inguinal ligament (lower edge of the external oblique)",
+  "g": "",
+  "nv": [],
+  "rt": [],
+  "jt": [
+   "hip"
+  ],
+  "do": "Forms a tough band at the groin that holds down the vessels and muscles passing to your thigh.",
+  "deep": 1
+ },
+ "External abdominal oblique muscle": {
+  "n": "Outer side belly muscle",
+  "l": "External oblique",
+  "g": "obliques",
+  "nv": [
+   "intercostal"
+  ],
+  "rt": [
+   "T7",
+   "T8",
+   "T9",
+   "T10",
+   "T11",
+   "T12"
+  ],
+  "jt": [
+   "low_back",
+   "ribs"
+  ],
+  "do": "Twists your body and bends it to the side, as when you throw or reach across.",
+  "deep": 0
+ },
+ "Internal abdominal oblique muscle": {
+  "n": "Inner side belly muscle",
+  "l": "Internal oblique",
+  "g": "obliques",
+  "nv": [
+   "intercostal",
+   "iliohypogastric"
+  ],
+  "rt": [
+   "T7",
+   "T8",
+   "T9",
+   "T10",
+   "T11",
+   "T12",
+   "L1"
+  ],
+  "jt": [
+   "low_back",
+   "ribs"
+  ],
+  "do": "Turns your body to the same side and braces your belly when you lift.",
+  "deep": 1
+ },
+ "Transversus abdominis muscle": {
+  "n": "Deep belly wrap muscle",
+  "l": "Transversus abdominis",
+  "g": "deep_belly_diaphragm",
+  "nv": [
+   "intercostal",
+   "iliohypogastric"
+  ],
+  "rt": [
+   "T7",
+   "T8",
+   "T9",
+   "T10",
+   "T11",
+   "T12",
+   "L1"
+  ],
+  "jt": [
+   "low_back",
+   "ribs",
+   "pelvis_joint"
+  ],
+  "do": "Draws your belly in like a belt and braces your trunk when you lift or cough.",
+  "deep": 2
+ },
+ "Linea alba": {
+  "n": "Middle seam of the belly",
+  "l": "Linea alba (midline band between the two rectus muscles)",
+  "g": "",
+  "nv": [],
+  "rt": [],
+  "jt": [
+   "low_back"
+  ],
+  "do": "Joins the left and right belly muscles down the middle so they can pull together.",
+  "deep": 0
+ },
+ "Pyramidalis muscle": {
+  "n": "Small low front belly muscle",
+  "l": "Pyramidalis",
+  "g": "abs",
+  "nv": [
+   "intercostal"
+  ],
+  "rt": [
+   "T12"
+  ],
+  "jt": [],
+  "do": "Tightens the middle seam of the lower belly, though some people do not have it.",
+  "deep": 1
+ },
+ "Quadratus lumborum muscle": {
+  "n": "Side of low back muscle",
+  "l": "Quadratus lumborum",
+  "g": "side_low_back",
+  "nv": [
+   "lumbar_branches"
+  ],
+  "rt": [
+   "T12",
+   "L1",
+   "L2",
+   "L3",
+   "L4"
+  ],
+  "jt": [
+   "low_back",
+   "ribs"
+  ],
+  "do": "Hikes your hip, bends you sideways and steadies you when you carry a bag.",
+  "deep": 2
+ },
+ "Coccygeus muscle": {
+  "n": "Tailbone pelvic floor muscle",
+  "l": "Coccygeus (ischiococcygeus)",
+  "g": "",
+  "nv": [
+   "sacral_branches"
+  ],
+  "rt": [
+   "S4",
+   "S5"
+  ],
+  "jt": [
+   "pelvis_joint"
+  ],
+  "do": "Supports your pelvic organs from below and pulls the tailbone forward.",
+  "deep": 3
+ },
+ "Iliococcygeus muscle": {
+  "n": "Side pelvic floor muscle",
+  "l": "Iliococcygeus (levator ani)",
+  "g": "",
+  "nv": [
+   "sacral_branches",
+   "pudendal"
+  ],
+  "rt": [
+   "S3",
+   "S4",
+   "S5"
+  ],
+  "jt": [
+   "pelvis_joint"
+  ],
+  "do": "Lifts and supports your pelvic organs when you cough, sneeze or lift.",
+  "deep": 3
+ },
+ "Pubococcygeus muscle": {
+  "n": "Front pelvic floor muscle",
+  "l": "Pubococcygeus (levator ani)",
+  "g": "",
+  "nv": [
+   "sacral_branches",
+   "pudendal"
+  ],
+  "rt": [
+   "S3",
+   "S4",
+   "S5"
+  ],
+  "jt": [
+   "pelvis_joint"
+  ],
+  "do": "Supports your bladder and bowel and helps you hold on until you reach a toilet.",
+  "deep": 3
+ },
+ "Acromial part of deltoid muscle": {
+  "n": "Outside of the shoulder muscle",
+  "l": "Deltoid, acromial part (middle or lateral fibres)",
+  "g": "side_deltoid",
+  "nv": [
+   "axillary"
+  ],
+  "rt": [
+   "C5",
+   "C6"
+  ],
+  "jt": [
+   "shoulder"
+  ],
+  "do": "Lifts your arm out to the side, as when you put on a coat.",
+  "deep": 0
+ },
+ "Clavicular part of deltoid muscle": {
+  "n": "Front of the shoulder muscle",
+  "l": "Deltoid, clavicular part (anterior fibres)",
+  "g": "front_deltoid",
+  "nv": [
+   "axillary"
+  ],
+  "rt": [
+   "C5",
+   "C6"
+  ],
+  "jt": [
+   "shoulder"
+  ],
+  "do": "Lifts your arm forward, as when you reach for a shelf.",
+  "deep": 0
+ },
+ "Scapular spinal part of deltoid muscle": {
+  "n": "Back of the shoulder muscle",
+  "l": "Deltoid, scapular spinal part (posterior fibres)",
+  "g": "rear_deltoid",
+  "nv": [
+   "axillary"
+  ],
+  "rt": [
+   "C5",
+   "C6"
+  ],
+  "jt": [
+   "shoulder"
+  ],
+  "do": "Pulls your arm back, as when you row or reach into a back seat.",
+  "deep": 0
+ },
+ "Subscapularis muscle": {
+  "n": "Shoulder turn-in muscle",
+  "l": "Subscapularis (rotator cuff)",
+  "g": "rotator_cuff",
+  "nv": [
+   "subscapular"
+  ],
+  "rt": [
+   "C5",
+   "C6"
+  ],
+  "jt": [
+   "shoulder"
+  ],
+  "do": "Turns your arm in, as when you tuck in the back of your shirt.",
+  "deep": 2
+ },
+ "Supraspinatus muscle": {
+  "n": "Top rotator cuff muscle",
+  "l": "Supraspinatus (rotator cuff)",
+  "g": "rotator_cuff",
+  "nv": [
+   "suprascapular"
+  ],
+  "rt": [
+   "C5",
+   "C6"
+  ],
+  "jt": [
+   "shoulder"
+  ],
+  "do": "Helps start lifting your arm to the side and keeps the shoulder ball centred.",
+  "deep": 1
+ },
+ "Teres minor muscle": {
+  "n": "Small shoulder turn-out muscle",
+  "l": "Teres minor (rotator cuff)",
+  "g": "rotator_cuff",
+  "nv": [
+   "axillary"
+  ],
+  "rt": [
+   "C5",
+   "C6"
+  ],
+  "jt": [
+   "shoulder"
+  ],
+  "do": "Helps turn your arm out and steadies the shoulder when you reach or throw.",
+  "deep": 1
+ },
+ "Infraspinatus muscle": {
+  "n": "Main shoulder turn-out muscle",
+  "l": "Infraspinatus (rotator cuff)",
+  "g": "infraspinatus",
+  "nv": [
+   "suprascapular"
+  ],
+  "rt": [
+   "C5",
+   "C6"
+  ],
+  "jt": [
+   "shoulder"
+  ],
+  "do": "Turns your arm out, as when you reach back for a seat belt.",
+  "deep": 1
+ },
+ "Teres major muscle": {
+  "n": "Big back muscle's helper",
+  "l": "Teres major",
+  "g": "lats",
+  "nv": [
+   "subscapular"
+  ],
+  "rt": [
+   "C5",
+   "C6"
+  ],
+  "jt": [
+   "shoulder"
+  ],
+  "do": "Pulls your arm down, back and in, as when you pull something toward you.",
+  "deep": 1
+ },
+ "Long head of biceps brachii": {
+  "n": "Front upper arm, outer half",
+  "l": "Biceps brachii, long head",
+  "g": "biceps",
+  "nv": [
+   "musculocutaneous"
+  ],
+  "rt": [
+   "C5",
+   "C6"
+  ],
+  "jt": [
+   "shoulder",
+   "elbow",
+   "forearm_turn"
+  ],
+  "do": "Bends your elbow and turns your palm up, as when you lift a grocery bag.",
+  "deep": 0
+ },
+ "Short head of biceps brachii": {
+  "n": "Front upper arm, inner half",
+  "l": "Biceps brachii, short head",
+  "g": "biceps",
+  "nv": [
+   "musculocutaneous"
+  ],
+  "rt": [
+   "C5",
+   "C6"
+  ],
+  "jt": [
+   "shoulder",
+   "elbow",
+   "forearm_turn"
+  ],
+  "do": "Bends your elbow and turns your palm up, as when you bring food to your mouth.",
+  "deep": 0
+ },
+ "Brachialis muscle": {
+  "n": "Main elbow-bending muscle",
+  "l": "Brachialis",
+  "g": "biceps",
+  "nv": [
+   "musculocutaneous",
+   "radial"
+  ],
+  "rt": [
+   "C5",
+   "C6"
+  ],
+  "jt": [
+   "elbow"
+  ],
+  "do": "Bends your elbow whichever way your palm faces, as when you pick up a child.",
+  "deep": 1
+ },
+ "Coracobrachialis muscle": {
+  "n": "Small inner upper arm muscle",
+  "l": "Coracobrachialis",
+  "g": "biceps",
+  "nv": [
+   "musculocutaneous"
+  ],
+  "rt": [
+   "C5",
+   "C6",
+   "C7"
+  ],
+  "jt": [
+   "shoulder"
+  ],
+  "do": "Helps bring your arm forward and in toward your side.",
+  "deep": 1
+ },
+ "Medial head of triceps brachii": {
+  "n": "Back upper arm, deep part",
+  "l": "Triceps brachii, medial head",
+  "g": "triceps",
+  "nv": [
+   "radial"
+  ],
+  "rt": [
+   "C6",
+   "C7",
+   "C8"
+  ],
+  "jt": [
+   "elbow"
+  ],
+  "do": "Straightens your elbow, even in light pushes such as closing a drawer.",
+  "deep": 1
+ },
+ "Lateral head of triceps brachii": {
+  "n": "Back upper arm, outer part",
+  "l": "Triceps brachii, lateral head",
+  "g": "triceps",
+  "nv": [
+   "radial"
+  ],
+  "rt": [
+   "C6",
+   "C7",
+   "C8"
+  ],
+  "jt": [
+   "elbow"
+  ],
+  "do": "Straightens your elbow with force, as when you push a heavy door.",
+  "deep": 0
+ },
+ "Long head of triceps brachii": {
+  "n": "Back upper arm, inner part",
+  "l": "Triceps brachii, long head",
+  "g": "triceps",
+  "nv": [
+   "radial"
+  ],
+  "rt": [
+   "C6",
+   "C7",
+   "C8"
+  ],
+  "jt": [
+   "elbow",
+   "shoulder"
+  ],
+  "do": "Straightens your elbow and helps draw your arm back.",
+  "deep": 0
+ },
+ "Superficial head of pronator teres": {
+  "n": "Palm-down turning muscle",
+  "l": "Pronator teres, superficial (humeral) head",
+  "g": "forearm",
+  "nv": [
+   "median"
+  ],
+  "rt": [
+   "C6",
+   "C7"
+  ],
+  "jt": [
+   "elbow",
+   "forearm_turn"
+  ],
+  "do": "Turns your palm down, as when you pour from a jug, and helps bend the elbow.",
+  "deep": 0
+ },
+ "Deep head of pronator teres": {
+  "n": "Palm-down turning muscle, deeper part",
+  "l": "Pronator teres, deep (ulnar) head",
+  "g": "forearm",
+  "nv": [
+   "median"
+  ],
+  "rt": [
+   "C6",
+   "C7"
+  ],
+  "jt": [
+   "forearm_turn"
+  ],
+  "do": "Helps turn your palm down, as when you turn a key or screwdriver.",
+  "deep": 1
+ },
+ "Humeral head of flexor carpi ulnaris": {
+  "n": "Little-finger-side wrist bender, elbow part",
+  "l": "Flexor carpi ulnaris, humeral head",
+  "g": "forearm",
+  "nv": [
+   "ulnar"
+  ],
+  "rt": [
+   "C7",
+   "C8",
+   "T1"
+  ],
+  "jt": [
+   "elbow",
+   "wrist"
+  ],
+  "do": "Bends your wrist toward the little finger, as when you swing a hammer.",
+  "deep": 0
+ },
+ "Ulnar head of flexor carpi ulnaris": {
+  "n": "Little-finger-side wrist bender, forearm part",
+  "l": "Flexor carpi ulnaris, ulnar head",
+  "g": "forearm",
+  "nv": [
+   "ulnar"
+  ],
+  "rt": [
+   "C7",
+   "C8",
+   "T1"
+  ],
+  "jt": [
+   "wrist"
+  ],
+  "do": "Bends your wrist toward the little finger and steadies it when you grip.",
+  "deep": 0
+ },
+ "Humero-ulnar head of flexor digitorum superficialis": {
+  "n": "Finger-curling muscle, larger part",
+  "l": "Flexor digitorum superficialis, humero-ulnar head",
+  "g": "forearm",
+  "nv": [
+   "median"
+  ],
+  "rt": [
+   "C8",
+   "T1"
+  ],
+  "jt": [
+   "elbow",
+   "wrist",
+   "fingers"
+  ],
+  "do": "Curls your fingers at the middle joints, as when you carry a bag.",
+  "deep": 1
+ },
+ "Flexor carpi radialis": {
+  "n": "Thumb-side wrist bender",
+  "l": "Flexor carpi radialis",
+  "g": "forearm",
+  "nv": [
+   "median"
+  ],
+  "rt": [
+   "C6",
+   "C7"
+  ],
+  "jt": [
+   "elbow",
+   "wrist"
+  ],
+  "do": "Bends your wrist and tips it toward the thumb.",
+  "deep": 0
+ },
+ "Palmaris longus muscle": {
+  "n": "Thin wrist cord muscle",
+  "l": "Palmaris longus",
+  "g": "forearm",
+  "nv": [
+   "median"
+  ],
+  "rt": [
+   "C7",
+   "C8"
+  ],
+  "jt": [
+   "elbow",
+   "wrist"
+  ],
+  "do": "Helps bend your wrist and tighten the palm, though some people do not have it.",
+  "deep": 0
+ },
+ "Radial head of flexor digitorum superficialis": {
+  "n": "Finger-curling muscle, smaller part",
+  "l": "Flexor digitorum superficialis, radial head",
+  "g": "forearm",
+  "nv": [
+   "median"
+  ],
+  "rt": [
+   "C8",
+   "T1"
+  ],
+  "jt": [
+   "wrist",
+   "fingers"
+  ],
+  "do": "Helps curl your fingers at the middle joints when you grip.",
+  "deep": 1
+ },
+ "Flexor digitorum profundus": {
+  "n": "Deep fingertip-curling muscle",
+  "l": "Flexor digitorum profundus",
+  "g": "forearm",
+  "nv": [
+   "median",
+   "ulnar"
+  ],
+  "rt": [
+   "C8",
+   "T1"
+  ],
+  "jt": [
+   "wrist",
+   "fingers"
+  ],
+  "do": "Curls your fingertips, as when you grip a handle or make a tight fist.",
+  "deep": 2
+ },
+ "Flexor pollicis longus": {
+  "n": "Thumb-tip bending muscle",
+  "l": "Flexor pollicis longus",
+  "g": "forearm",
+  "nv": [
+   "median"
+  ],
+  "rt": [
+   "C8",
+   "T1"
+  ],
+  "jt": [
+   "wrist",
+   "thumb"
+  ],
+  "do": "Bends the tip of your thumb, as when you pinch or text.",
+  "deep": 2
+ },
+ "Pronator quadratus": {
+  "n": "Deep palm-down muscle near wrist",
+  "l": "Pronator quadratus",
+  "g": "forearm",
+  "nv": [
+   "median"
+  ],
+  "rt": [
+   "C8",
+   "T1"
+  ],
+  "jt": [
+   "forearm_turn"
+  ],
+  "do": "Turns your palm down, as when you type or turn a key.",
+  "deep": 3
+ },
+ "Extensor digitorum": {
+  "n": "Finger-straightening muscle",
+  "l": "Extensor digitorum",
+  "g": "forearm",
+  "nv": [
+   "radial"
+  ],
+  "rt": [
+   "C7",
+   "C8"
+  ],
+  "jt": [
+   "elbow",
+   "wrist",
+   "fingers"
+  ],
+  "do": "Straightens your fingers, as when you let go of something or type.",
+  "deep": 0
+ },
+ "Ulnar head of extensor carpi ulnaris": {
+  "n": "Little-finger-side wrist lifter, forearm part",
+  "l": "Extensor carpi ulnaris, ulnar head",
+  "g": "forearm",
+  "nv": [
+   "radial"
+  ],
+  "rt": [
+   "C7",
+   "C8"
+  ],
+  "jt": [
+   "wrist"
+  ],
+  "do": "Lifts your wrist and tips it toward the little finger.",
+  "deep": 0
+ },
+ "Humeral head of extensor carpi ulnaris": {
+  "n": "Little-finger-side wrist lifter, elbow part",
+  "l": "Extensor carpi ulnaris, humeral head",
+  "g": "forearm",
+  "nv": [
+   "radial"
+  ],
+  "rt": [
+   "C7",
+   "C8"
+  ],
+  "jt": [
+   "elbow",
+   "wrist"
+  ],
+  "do": "Lifts your wrist and steadies it when you make a fist.",
+  "deep": 0
+ },
+ "Brachioradialis muscle": {
+  "n": "Thumb-side forearm muscle",
+  "l": "Brachioradialis",
+  "g": "forearm",
+  "nv": [
+   "radial"
+  ],
+  "rt": [
+   "C5",
+   "C6"
+  ],
+  "jt": [
+   "elbow",
+   "forearm_turn"
+  ],
+  "do": "Bends your elbow with the thumb up, as when you lift a mug.",
+  "deep": 0
+ },
+ "Extensor carpi radialis longus": {
+  "n": "Longer thumb-side wrist lifter",
+  "l": "Extensor carpi radialis longus",
+  "g": "forearm",
+  "nv": [
+   "radial"
+  ],
+  "rt": [
+   "C6",
+   "C7"
+  ],
+  "jt": [
+   "elbow",
+   "wrist"
+  ],
+  "do": "Lifts your wrist toward the thumb side and steadies it when you grip.",
+  "deep": 0
+ },
+ "Extensor carpi radialis brevis": {
+  "n": "Shorter thumb-side wrist lifter",
+  "l": "Extensor carpi radialis brevis",
+  "g": "forearm",
+  "nv": [
+   "radial"
+  ],
+  "rt": [
+   "C6",
+   "C7"
+  ],
+  "jt": [
+   "elbow",
+   "wrist"
+  ],
+  "do": "Lifts your wrist and keeps it steady when you grip or type.",
+  "deep": 1
+ },
+ "Anconeus muscle": {
+  "n": "Small back-of-elbow muscle",
+  "l": "Anconeus",
+  "g": "triceps",
+  "nv": [
+   "radial"
+  ],
+  "rt": [
+   "C7",
+   "C8"
+  ],
+  "jt": [
+   "elbow"
+  ],
+  "do": "Helps straighten and steady your elbow.",
+  "deep": 0
+ },
+ "Extensor digiti minimi": {
+  "n": "Little finger straightening muscle",
+  "l": "Extensor digiti minimi",
+  "g": "forearm",
+  "nv": [
+   "radial"
+  ],
+  "rt": [
+   "C7",
+   "C8"
+  ],
+  "jt": [
+   "elbow",
+   "wrist",
+   "fingers"
+  ],
+  "do": "Straightens your little finger on its own.",
+  "deep": 0
+ },
+ "Supinator": {
+  "n": "Palm-up turning muscle",
+  "l": "Supinator",
+  "g": "forearm",
+  "nv": [
+   "radial"
+  ],
+  "rt": [
+   "C6",
+   "C7"
+  ],
+  "jt": [
+   "forearm_turn",
+   "elbow"
+  ],
+  "do": "Turns your palm up, as when you turn a doorknob or hold out your hand.",
+  "deep": 2
+ },
+ "Abductor pollicis longus": {
+  "n": "Long thumb-spreading muscle",
+  "l": "Abductor pollicis longus",
+  "g": "forearm",
+  "nv": [
+   "radial"
+  ],
+  "rt": [
+   "C7",
+   "C8"
+  ],
+  "jt": [
+   "wrist",
+   "thumb"
+  ],
+  "do": "Moves your thumb away from your hand, as when you open up to grab a glass.",
+  "deep": 2
+ },
+ "Extensor indicis": {
+  "n": "Pointing finger muscle",
+  "l": "Extensor indicis",
+  "g": "forearm",
+  "nv": [
+   "radial"
+  ],
+  "rt": [
+   "C7",
+   "C8"
+  ],
+  "jt": [
+   "wrist",
+   "fingers"
+  ],
+  "do": "Straightens your index finger on its own so you can point.",
+  "deep": 2
+ },
+ "Extensor pollicis brevis": {
+  "n": "Short thumb-straightening muscle",
+  "l": "Extensor pollicis brevis",
+  "g": "forearm",
+  "nv": [
+   "radial"
+  ],
+  "rt": [
+   "C7",
+   "C8"
+  ],
+  "jt": [
+   "wrist",
+   "thumb"
+  ],
+  "do": "Straightens your thumb at the knuckle, as when you let go of a grip.",
+  "deep": 2
+ },
+ "Extensor pollicis longus": {
+  "n": "Long thumb-straightening muscle",
+  "l": "Extensor pollicis longus",
+  "g": "forearm",
+  "nv": [
+   "radial"
+  ],
+  "rt": [
+   "C7",
+   "C8"
+  ],
+  "jt": [
+   "wrist",
+   "thumb"
+  ],
+  "do": "Straightens the tip of your thumb, as in a thumbs-up.",
+  "deep": 2
+ },
+ "Superficial head of flexor pollicis brevis": {
+  "n": "Thumb-bending palm muscle",
+  "l": "Flexor pollicis brevis, superficial head",
+  "g": "hand",
+  "nv": [
+   "median"
+  ],
+  "rt": [
+   "C8",
+   "T1"
+  ],
+  "jt": [
+   "thumb"
+  ],
+  "do": "Bends your thumb at the knuckle, as when you pinch or hold a pen.",
+  "deep": 0
+ },
+ "Deep head of flexor pollicis brevis": {
+  "n": "Thumb-bending palm muscle, deeper part",
+  "l": "Flexor pollicis brevis, deep head",
+  "g": "hand",
+  "nv": [
+   "ulnar",
+   "median"
+  ],
+  "rt": [
+   "C8",
+   "T1"
+  ],
+  "jt": [
+   "thumb"
+  ],
+  "do": "Helps bend your thumb across the palm when you pinch.",
+  "deep": 2
+ },
+ "Oblique head of adductor pollicis": {
+  "n": "Thumb-to-palm muscle, slanted part",
+  "l": "Adductor pollicis, oblique head",
+  "g": "hand",
+  "nv": [
+   "ulnar"
+  ],
+  "rt": [
+   "C8",
+   "T1"
+  ],
+  "jt": [
+   "thumb"
+  ],
+  "do": "Pulls your thumb in toward the palm, as when you pinch a key.",
+  "deep": 2
+ },
+ "Transverse head of adductor pollicis": {
+  "n": "Thumb-to-palm muscle, straight part",
+  "l": "Adductor pollicis, transverse head",
+  "g": "hand",
+  "nv": [
+   "ulnar"
+  ],
+  "rt": [
+   "C8",
+   "T1"
+  ],
+  "jt": [
+   "thumb"
+  ],
+  "do": "Pulls your thumb in against the hand, as when you hold a sheet of paper.",
+  "deep": 2
+ },
+ "Abductor pollicis brevis": {
+  "n": "Short thumb-lifting muscle",
+  "l": "Abductor pollicis brevis",
+  "g": "hand",
+  "nv": [
+   "median"
+  ],
+  "rt": [
+   "C8",
+   "T1"
+  ],
+  "jt": [
+   "thumb"
+  ],
+  "do": "Lifts your thumb away from the palm, as when you get ready to grab a cup.",
+  "deep": 0
+ },
+ "Opponens pollicis muscle": {
+  "n": "Thumb-to-fingertip muscle",
+  "l": "Opponens pollicis",
+  "g": "hand",
+  "nv": [
+   "median"
+  ],
+  "rt": [
+   "C8",
+   "T1"
+  ],
+  "jt": [
+   "thumb"
+  ],
+  "do": "Swings your thumb across to touch your fingertips, as when you do up a button.",
+  "deep": 1
+ },
+ "Abductor digiti minimi of hand": {
+  "n": "Little finger spreading muscle",
+  "l": "Abductor digiti minimi (hand)",
+  "g": "hand",
+  "nv": [
+   "ulnar"
+  ],
+  "rt": [
+   "C8",
+   "T1"
+  ],
+  "jt": [
+   "fingers"
+  ],
+  "do": "Moves your little finger away from the others, as when you spread your hand.",
+  "deep": 0
+ },
+ "Flexor digiti minimi of hand": {
+  "n": "Little finger bending muscle",
+  "l": "Flexor digiti minimi brevis (hand)",
+  "g": "hand",
+  "nv": [
+   "ulnar"
+  ],
+  "rt": [
+   "C8",
+   "T1"
+  ],
+  "jt": [
+   "fingers"
+  ],
+  "do": "Bends your little finger at the knuckle when you grip.",
+  "deep": 0
+ },
+ "Opponens digiti minimi muscle of hand": {
+  "n": "Little finger cupping muscle",
+  "l": "Opponens digiti minimi (hand)",
+  "g": "hand",
+  "nv": [
+   "ulnar"
+  ],
+  "rt": [
+   "C8",
+   "T1"
+  ],
+  "jt": [
+   "fingers"
+  ],
+  "do": "Draws the little finger side of your hand forward so you can cup your palm.",
+  "deep": 1
+ },
+ "Lumbrical muscles of hand": {
+  "n": "Small finger-control muscles",
+  "l": "Lumbricals of the hand",
+  "g": "hand",
+  "nv": [
+   "median",
+   "ulnar"
+  ],
+  "rt": [
+   "C8",
+   "T1"
+  ],
+  "jt": [
+   "fingers"
+  ],
+  "do": "Bend your knuckles while your fingers stay straight, as when you hold a book.",
+  "deep": 2
+ },
+ "Dorsal interossei muscles of hand": {
+  "n": "Finger-spreading muscles",
+  "l": "Dorsal interossei of the hand",
+  "g": "hand",
+  "nv": [
+   "ulnar"
+  ],
+  "rt": [
+   "C8",
+   "T1"
+  ],
+  "jt": [
+   "fingers"
+  ],
+  "do": "Spread your fingers apart and help hold them steady when you grip or type.",
+  "deep": 2
+ },
+ "Palmar interossei muscles": {
+  "n": "Finger-closing muscles",
+  "l": "Palmar interossei",
+  "g": "hand",
+  "nv": [
+   "ulnar"
+  ],
+  "rt": [
+   "C8",
+   "T1"
+  ],
+  "jt": [
+   "fingers"
+  ],
+  "do": "Bring your fingers together, as when you hold a card between them.",
+  "deep": 3
+ },
+ "Extensor retinaculum of wrist": {
+  "n": "Back-of-wrist strap",
+  "l": "Extensor retinaculum of the wrist",
+  "g": "",
+  "nv": [],
+  "rt": [],
+  "jt": [
+   "wrist"
+  ],
+  "do": "Holds the tendons that straighten your fingers and lift your wrist close to the bone.",
+  "deep": 0
+ },
+ "Flexor retinaculum of wrist": {
+  "n": "Palm-side wrist strap",
+  "l": "Flexor retinaculum of the wrist (roof of the carpal tunnel)",
+  "g": "",
+  "nv": [],
+  "rt": [],
+  "jt": [
+   "wrist"
+  ],
+  "do": "Holds the finger-bending tendons and the median nerve in the tunnel at your wrist.",
+  "deep": 1
+ },
+ "Superficial transverse metacarpal ligament": {
+  "n": "Band across the palm",
+  "l": "Superficial transverse metacarpal ligament",
+  "g": "",
+  "nv": [],
+  "rt": [],
+  "jt": [
+   "fingers"
+  ],
+  "do": "Holds the skin and soft tissue together across the base of your fingers.",
+  "deep": 0
+ }
+}

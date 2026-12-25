@@ -1,0 +1,55 @@
+{
+ "bird_dog": {
+  "both": [
+   "Longissimus thoracis muscle",
+   "Multifidus lumborum muscle",
+   "Iliocostalis lumborum muscle",
+   "External abdominal oblique muscle",
+   "Internal abdominal oblique muscle",
+   "Transversus abdominis muscle"
+  ],
+  "other": [
+   "Clavicular part of deltoid muscle",
+   "Serratus anterior muscle"
+  ]
+ },
+ "overhead_press": {
+  "both": [
+   "Rectus abdominis muscle",
+   "External abdominal oblique muscle"
+  ]
+ },
+ "roll_thigh": {
+  "both": [
+   "Rectus abdominis muscle",
+   "External abdominal oblique muscle",
+   "Serratus anterior muscle"
+  ]
+ },
+ "hip_flexor_stretch": {
+  "both": [
+   "Rectus abdominis muscle"
+  ]
+ },
+ "roll_hamstring": {
+  "both": [
+   "Long head of triceps brachii",
+   "Lateral head of triceps brachii",
+   "Medial head of triceps brachii"
+  ]
+ },
+ "roll_calf": {
+  "both": [
+   "Long head of triceps brachii",
+   "Lateral head of triceps brachii",
+   "Medial head of triceps brachii"
+  ]
+ },
+ "knee_hug": {
+  "both": [
+   "Multifidus lumborum muscle",
+   "Iliocostalis lumborum muscle",
+   "Longissimus thoracis muscle"
+  ]
+ }
+}

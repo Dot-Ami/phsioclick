@@ -357,7 +357,7 @@ const AIM = [[/shelf|overhead|reach/i, 'overhead'], [/press|push|bench/i, 'press
 const NAMED = { band_row: /\brow(s|ing)?\b(?! machine)/i, light_raise: /\b(lateral|front|side|arm|delt) raises?\b/i, push_up_incline: /\b(push|press).?ups?\b/i, overhead_press: /\b((overhead|shoulder|military) press\w*|ohp)\b/i, band_turnout: /\b(external rotation\w*|turn.?outs?)\b/i, chin_tuck: /\bchin tucks?\b/i, glute_bridge: /\b(bridges?|hip thrusts?)\b/i, hip_hinge: /\b(dead ?lifts?|deadlifting|rdls?|good ?mornings?|hinges?)\b/i, split_squat: /\b(lunges?|split squats?|bulgarians?)\b/i, sit_to_stand: /(?<!split )\bsquat(s|ting)?\b/i, wall_sit: /\bwall sits?\b/i, step_up: /\bstep.?ups?\b/i, calf_raise: /\b(calf|heel) (raises?|drops?)\b/i, bird_dog: /\bbird.?dogs?\b/i, cat_camel: /\bcat.?(and.?)?(cow|camel)\b/i, doorway_stretch: /\bdoor(way| ?frame)?\b/i, hamstring_stretch: /\b(toe touch\w*|hamstring stretch\w*)\b/i, calf_stretch: /\bcalf stretch\w*\b/i, wall_slide: /\bwall slides?\b/i, walk: /\bwalk(s|ing)?\b/i };
 const poolOf = (c, js) => { const top = js[0]?.p, plain = root.PROOF.PLAIN[c.region] || []; return [...new Set([...(top ? [...top.moves.high, ...top.moves.medium, ...top.moves.low] : plain), ...Object.keys(MV).filter(id => MV[id].r?.includes(c.region))])].filter(id => K.MOVES[id] && MV[id]); };
 // ---- how hard the moves may be. It starts from how easily the spot flares, and from then on it moves one step at a time.
-const dayOf = t => String(t || '').slice(0, 10), DAY = 864e5, onIt = (c, rec) => rec.routine?.cid === c.id ? rec.routine : null;
+const dayOf = t => String(t || '').slice(0, 10), DAY = 864e5, onIt = (c, rec) => K.routineOf(rec, c.id);
 // The level they are on now, since when, the pain they had when it began, and the pain to get back to.
 function held(c, rec) { const r = onIt(c, rec); if (c.lvl) return { n: c.lvl, at: c.lvlAt || r?.at || c.at, pain: c.lvlPain ?? r?.from ?? null, now: c.lvlNow ?? c.lvlPain ?? r?.from ?? null, base: c.lvlBase ?? null }; return r ? { n: r.lvl || { high: 1, medium: 2, low: 3 }[r.touch] || 1, at: r.at, pain: r.from ?? null, now: r.from ?? null, base: null } : null; }
 // A stress fracture that was found and has been cleared since.
@@ -500,7 +500,7 @@ function others(c, rec) {
       if (y.fr && on && (['load', 'stretch', 'press'].includes(v.way) || STAND.has(id) && v.way === 'hold' || leans(id, o))) return no(isGone(o) ? `Your ${spotOf(o)} strain is less than two weeks old, even if it feels fine. Nothing that loads, pulls or presses on it.` : `Your ${spotOf(o)} has a fresh strain. Nothing that loads, pulls or presses on it.`, 'after the first two weeks', 'fresh');
       if (isGone(o)) continue;
       if (y.t === 'high' && on && leans(id, o)) return no(`Your ${spotOf(o)} flares easily, and this one leans on it.`, 'when it has calmed down', 'other');
-      const g = on && y.gate(id); if (g && g !== true && !g.soft && !g.pick) return no(`Your ${spotOf(o)} has a say too. ${g.say}`, g.when, 'other'); }
+      const g = on && y.gate(id); if (g && g !== true && !g.soft && !g.pick) return no(g.say === 'A step too hard for now.' ? `Too hard for your ${spotOf(o)} for now.` : `Your ${spotOf(o)} has a say too. ${g.say}`, g.when, 'other'); }
     return null; };
   // the same for the lifts they do at the gym
   f.lift = n => strictest(l.map(y => { const o = y.o, leg = LEGLIFT.test(n);
@@ -566,10 +566,10 @@ function gates(c, rec, x, mine = triesFor(c, rec).map(t => ({ t, v: verdict(t) }
 // Does the saved routine still pass today's rules? If not, it says why, and which problem is behind it.
 // Facts that protect a spot: a nerve sign, a knee that locks, a fresh strain, a sore bone. The AI may add one of these, never take one away.
 const guards = (c, rec) => { const x = { c, rec, has: K.clues(c, rec) }; return [...signsOf(x), lockSign(x) && 'lock', fresh(x) && 'fresh', boneSign(x) && 'bone'].filter(Boolean); };
-function pause(rec) {
-  const r = rec.routine; if (!r) return null; if (rec.hold) return { k: 'hold', cid: null, say: 'You were told to wait with exercise.' }; const y0 = window.MEM?.needsYes?.(rec); if (y0) return { k: 'yes', of: y0.k, cid: null, say: y0.say }; const c = (rec.complaints || []).find(o => o.id === r.cid), wide = others(c, rec), x = c && ctx(c, rec), g = c ? gates(c, rec, x) : wide, was = r.lvl || { high: 1, medium: 2, low: 3 }[r.touch] || 2;
+function pause(rec, r = rec.routine) {
+  if (!r) return null; if (rec.hold) return { k: 'hold', cid: null, say: 'You were told to wait with exercise.' }; const y0 = window.MEM?.needsYes?.(rec); if (y0) return { k: 'yes', of: y0.k, cid: null, say: y0.say }; const c = (rec.complaints || []).find(o => o.id === r.cid), wide = others(c, rec), x = c && ctx(c, rec), g = c ? gates(c, rec, x) : wide, was = r.lvl || { high: 1, medium: 2, low: 3 }[r.touch] || 2;
   if (c && bone(x) && boneOpen(c, rec)) return { k: 'bone', cid: c.id, say: BONESAY(c) };
-  for (const it of r.items) { const q = g(it.id); if (q && q !== true && !q.soft && !(rec.health === 'limit' && it.id === 'walk' && !['bone', 'limits'].includes(q.k))) { const src = q.k && wide.list.find(y => q.k === 'bone' ? y.b : q.k === 'nerve' ? y.nv : q.k === 'lock' ? y.lock : false)?.o; return { k: ['bone', 'nerve', 'lock'].includes(q.k) ? q.k : 'change', cid: src?.id || c?.id || null, id: it.id, say: q.say }; } }
+  for (const it of r.items) { const q = g(it.id); if (q && q !== true && !q.soft && !(rec.health === 'limit' && it.id === 'walk' && !['bone', 'limits'].includes(q.k))) { const src = q.k && wide.list.find(y => q.k === 'bone' ? y.b : q.k === 'nerve' ? y.nv : q.k === 'lock' ? y.lock : false)?.o; return { k: ['bone', 'nerve', 'lock'].includes(q.k) ? q.k : 'change', cid: src?.id || c?.id || null, id: it.id, say: q.k === 'other' && MV[it.id]?.name ? `${MV[it.id].name}: ${q.say[0].toLowerCase()}${q.say.slice(1)}` : q.say }; } }
   // Their own answers now say this kind of treatment has to wait (a fresh strain, a flare): what a new plan would leave out, the old one doesn't keep.
   if (c && !isGone(c) && c.judged && rec.health !== 'limit') { const w = weigh(c, rec); for (const it of r.items) { const e = w.by[MV[it.id]?.way]; if ((e?.role === 'later' || e?.role === 'skip' && w.t === 'high' && MV[it.id].way === 'load') && g(it.id) !== true) return { k: 'change', cid: c.id, id: it.id, say: cons(e).find(r => r.until === e.first)?.say || cons(e)[0]?.say || 'Part of it has to wait for now.' }; } }
   // Everything in it was too much. The first time the dose is halved and it goes on. Twice means a week of rest, then the halved dose again.
@@ -655,8 +655,8 @@ function learned(rec) {
 }
 const unknown = rec => (rec.tries || []).map(t => ({ t, k: tryNext(t) })).filter(x => x.k);
 // Turns its own routine into something it has tried, so it can admit when it was wrong.
-function own(rec) {
-  const r = rec.routine, c = r && rec.complaints.find(c => c.id === r.cid); if (!c) return null; const ss = rec.sessions.filter(s => s.rid === r.id), days = Math.round((Date.now() - new Date(r.at + 'T00:00').getTime()) / 864e5), was = r.from ?? c.scores[0]?.pain, now = c.scores.at(-1)?.pain; if (was == null || now == null) return null;
+function own(rec, r = rec.routine) {
+  const c = r && rec.complaints.find(c => c.id === r.cid); if (!c) return null; const ss = rec.sessions.filter(s => s.rid === r.id), days = Math.round((Date.now() - new Date(r.at + 'T00:00').getTime()) / 864e5), was = r.from ?? c.scores[0]?.pain, now = c.scores.at(-1)?.pain; if (was == null || now == null) return null;
   const wk = days / 7, per = ss.length / Math.max(1, wk), F = FAIR[r.main] || {}, change = was - now;
   return { change, days, n: ss.length, fair: days >= 14 && per >= 2, long: wk >= ({ 2: 4, 3: 8, 4: 12 }[F.weeks] || 4), was, now, main: r.main, weeks: wk < 2 ? 'w1' : wk < 6 ? 'w2' : wk < 13 ? 'w3' : 'w4', often: per >= 3 ? 'most' : per >= 1 ? 'some' : 'few' };
 }

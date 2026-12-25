@@ -1,0 +1,15 @@
+The files in this folder (*.bin) are 3D models of the human body.
+
+They were made from Z-Anatomy (https://www.z-anatomy.com/), shared under
+Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0):
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Z-Anatomy builds on BodyParts3D, (c) The Database Center for Life Science,
+licensed under CC Attribution-Share Alike 2.1 Japan:
+https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en
+
+What was changed: fewer triangles, parts joined into layers, positions stored in
+a smaller form, a simple skeleton added so the body can move, a pair of shorts
+and simple hair and eyes added to the skin.
+
+The changed files are shared under CC BY-SA 4.0 as well.

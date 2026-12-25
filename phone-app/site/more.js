@@ -11,7 +11,7 @@ const keepHeld = () => { try { Object.keys(held).length ? localStorage.setItem(D
 const hold = (k, v) => { if (v && (v.text?.trim() || v.on?.length)) held[k] = { ...v, t: Date.now() }; else delete held[k]; keepHeld(); };
 const forget = t => { for (const k of Object.keys(held)) if (!t || held[k].t < t) delete held[k]; keepHeld(); };
 const waits = k => held[k] ? toast(NOTYET) : null, unsaved = () => typing('#record') && Object.keys(held).some(k => /^(add|edit|fix):/.test(k));
-let tab = 'now', topic = '', find = '', adding = '', moreDays = 14;
+let tab = 'you', topic = '', find = '', adding = '', moreDays = 14;
 
 // ---------- a page on top of the app ----------
 // One page lies on top at a time. `up` is where Back leads: the page it was opened from. What lies under a page is out of reach for Tab and for screen readers.
@@ -61,35 +61,25 @@ function quick({ up } = {}) {
     h('div', { class: 'ask1' }, h('h3', {}, 'Anything else?'), txt)], { back: 'Close', up, onclose: () => { if (done) return; const text = txt.value.trim(); if (touched(patch()) || text) { draft = { on, d, text }; toast('Not saved yet. I keep it here until you open this again'); } else draft = null; }, foot: h('button', { class: 'go', onclick: () => { const x = patch(), text = txt.value.trim(); if (!touched(x) && !text) return toast(updated() ? 'Nothing changed' : 'Nothing filled in yet'); done = true; draft = null; saveDay(touched(x) ? x : null, text, pg, on); } }, 'Save') });
 }
 function saveDay(d, text, pg, on) {
-  const rec = A.rec; let up = false;
+  const rec = A.rec; let up = null;
   if (d) { const was = Object.fromEntries(Object.keys(d.p).map(id => [id, A.byId(id) && M.lastGiven(rec, A.byId(id))?.n])); M.checkIn(rec, d, on);
-    for (const [id, n] of Object.entries(d.p)) { const c = A.byId(id); if (c && n != null && M.countsAsScore(rec, c, n, was[id]) && A.setPain(c, n, was[id])) up = true; }
-    for (const id of P.look(rec)) { const l = P.own(rec).find(x => x.id === id); if (l) A.pushMsg({ who: 'app', text: `${l.st === 'holds' ? 'A pattern held up' : l.st === 'faded' ? 'A pattern stopped showing' : 'I may have found a pattern'}. ${l.say} You can see it under Patterns in your record.` }); } }
-  A.save(); if (text) { pg.close('stay'); A.send(text); return; } if (up || A.askNow()) { pg.close('stay'); A.pushMsg({ who: 'app', text: 'That is clearly more than before, so I go through a few questions again.' }); A.go('coach'); A.advance(); return; }
+    for (const [id, n] of Object.entries(d.p)) { const c = A.byId(id); if (c && n != null && M.countsAsScore(rec, c, n, was[id]) && A.setPain(c, n, was[id])) up = c; }
+    for (const id of P.look(rec)) { const l = P.own(rec).find(x => x.id === id); if (l) { if (A.byId(l.cid)) A.open(l.cid); A.pushMsg({ who: 'app', text: `${l.st === 'holds' ? 'A pattern held up' : l.st === 'faded' ? 'A pattern stopped showing' : 'I may have found a pattern'}. ${l.say} ${l.two ? 'Links shows what they share.' : 'You can see it under Patterns in your record.'}` }); } } }
+  A.save(); if (text) { pg.close('stay'); A.send(text); return; } const hurt = up || A.askNow(); if (hurt) { pg.close('stay'); A.open(hurt.id); A.pushMsg({ who: 'app', text: 'That is clearly more than before, so I go through a few questions again.' }); A.go('coach'); A.advance(); return; }
   pg.close(); toast('Saved');
 }
 
 // ---------- the record ----------
-const TABS = [['now', 'Now'], ['story', 'Story'], ['links', 'Patterns'], ['you', 'About you']];
+const TABS = [['you', 'About you'], ['story', 'Story'], ['links', 'Patterns']];
 function drawRecord(old) {
   const root = A.$('#record'), rec = A.rec, keep = root.scrollTop, any = A.any();
   const tabs = h('div', { class: 'tabs', role: 'tablist', 'aria-label': 'Your record' }, ...TABS.map(([k, t]) => h('button', { role: 'tab', 'aria-selected': String(tab === k), onclick: () => { if (k !== tab && unsaved()) toast(NOTYET); tab = k; adding = ''; drawRecord(A.parts()); root.scrollTop = 0; } }, t)));
-  const body = !any ? [h('p', {}, 'Nothing yet. Tap your body or talk to your coach, and it will keep notes here for you to check.')] : tab === 'now' ? now(old) : tab === 'story' ? story() : tab === 'links' ? patterns() : you(old);
-  steady(root, () => root.replaceChildren(h('div', { class: 'pad' }, h('div', {}, h('h1', {}, 'Your record'), h('p', { class: 'small', style: 'margin-top:6px' }, A.where())), any && tabs, ...body)), '[aria-selected=true]'); root.scrollTop = keep;
+  const body = !any ? [h('p', {}, 'Nothing yet. Tap your body or talk to your coach, and it will keep notes here for you to check.')] : tab === 'story' ? story() : tab === 'links' ? patterns() : you(old);
+  steady(root, () => root.replaceChildren(h('div', { class: 'pad' }, h('div', {}, h('h1', {}, 'You'), h('p', { class: 'small', style: 'margin-top:6px' }, A.where())), any && tabs, ...body)), '[aria-selected=true]'); root.scrollTop = keep;
 }
 const updated = () => { const t = M.today(A.rec); return t && Object.keys(t).some(k => k !== 't' && k !== 'p' && k !== 'tg' && t[k] != null || k === 'p' && Object.keys(t.p).length || k === 'tg' && t.tg.length); };
-function now(old) {
-  const rec = A.rec, l = live(), gone = rec.complaints.filter(c => c.status === 'gone'), q = M.doubts(rec)[0];
-  return [h('button', { class: 'go' + (updated() ? ' alt' : ''), onclick: quick }, updated() ? 'Updated today. Change it' : 'Quick update, 10 seconds'),
-    q && doubtCard(q),
-    ...l.map(c => { const b = c.judged ? T.board(c, rec) : null, cv = M.coverage(c, rec), tr = P.trend(rec, c); return h('div', { class: 'card prob' }, h('div', { class: 'qh' }, h('h2', {}, c.title), c.scores.length > 0 && h('b', { class: 'big' }, String(nowPain(c)), h('span', { class: 'small' }, '/10'))),
-      h('p', {}, b ? b.lost ? 'I can’t tell yet what it is.' : h('span', {}, h('b', {}, (HOWN[b.list[0].how] || cap(b.list[0].how)) + ': '), low(b.list[0].p.n) + '.') : 'Not worked out yet.'), c.scores.length > 1 || P.series(rec, c.id).length > 1 ? h('p', { class: 'small' }, tr.say) : null,
-      h('div', { class: 'cover' }, h('div', { class: 'pips', 'aria-hidden': 'true' }, ...cv.list.map(x => h('i', { class: x.ok ? 'on' : '' }))), h('span', { class: 'small' }, `I have ${cv.have} of the ${cv.of} things I’d like to know`)),
-      h('div', { class: 'two' }, h('button', { class: 'go alt', 'aria-label': `Open: ${c.title}`, onclick: () => problem(c) }, 'Open'), A.canCheck(c) ? h('button', { class: 'go alt', 'aria-label': `Check it by hand: ${c.title}`, onclick: () => check(c) }, 'Check it by hand') : h('button', { class: 'go alt', 'aria-label': `${c.judged ? 'Ask my coach' : 'Finish the questions'}: ${c.title}`, onclick: () => { A.go('coach'); A.advance(); } }, c.judged ? 'Ask my coach' : 'Finish the questions')),
-      h('button', { class: 'link', 'aria-label': `It is gone: ${c.title}`, onclick: old.gone(c) }, 'It is gone')); }),
-    gone.length > 0 && h('div', {}, h('h2', {}, 'Gone'), ...gone.map(c => h('div', { class: 'row' }, h('div', {}, h('h3', {}, c.title), h('p', { class: 'small' }, `${nice(c.at)}${c.goneAt ? ' to ' + nice(c.goneAt) : ''}`)), h('div', { class: 'acts' }, h('button', { class: 'link', 'aria-label': `It is back: ${c.title}`, onclick: old.gone(c) }, 'It is back'), h('button', { class: 'link', 'aria-label': `Open: ${c.title}`, onclick: () => problem(c) }, 'Open'))))),
-    old.gaps, ...old.orders, old.told];
-}
+// Into the chat of this issue, with its next question ready.
+const talk = c => { shut(); A.open(c.id); A.go('coach'); A.advance(); };
 const nowPain = c => M.lastGiven(A.rec, c)?.n ?? '';
 // Every sentence they type here goes through the same door as the chat: danger, orders from a professional, and what makes a plan risky.
 function typed(text, note, was) { if (was && was !== note) A.factGone(was); if (note) A.factIn(note, text); A.save(); A.after(text); }
@@ -102,7 +92,7 @@ function settle(q, v, box) {
   if (v === 'changed') { const put = () => { if (!i.value.trim()) return; hold('fix:' + q.id); const t = i.value.trim(), was = M.facts(rec).find(n => n.id === q.nid), r = M.factIs(rec, q.nid, 'changed', t); typed(t, r, was); done(1); }, i = h('input', { class: 'num', 'aria-label': 'What is it now?', value: held['fix:' + q.id]?.text || M.facts(rec).find(n => n.id === q.nid)?.text || '', oninput: e => hold('fix:' + q.id, { text: e.target.value }), onkeydown: enter(() => put()) }); const was0 = held['fix:' + q.id]; box.replaceChildren(h('h3', {}, 'What is it now?'), i, h('button', { class: 'go', onclick: put }, 'Save')); if (!was0) i.focus(); return; }
   if (v === 'yes' || v === 'ended') { const n = M.factIs(rec, q.nid, v); if (v === 'ended' && n) A.factGone(n); } else if (v.startsWith('end:')) { const n = M.factIs(rec, v.slice(4), 'ended'); if (n) A.factGone(n); } else if (v.startsWith('side:')) { const s = v.slice(5); if (c.side === s) c.title = A.turnTo(c.title, s); A.turnSide(c, s); A.follow(c); c.offered = null; }
   else if (v.startsWith('rest:')) { (c.a ||= {}).rest = v.slice(5); if (c.judged) c.offered = null; } else if (v === 'gone') { A.setGone(c); } else if (v === 'checkin') { M.asked(rec, q.id); A.save(); return quick(); }
-  done(); function done(said) { M.asked(rec, q.id); A.save(); if (v === 'gone') A.resume(); if (!said || A.here() === 'record') drawRecord(A.parts()); toast(v === 'later' ? 'I will ask another time' : 'Got it'); }
+  done(); function done(said) { M.asked(rec, q.id); A.save(); if (v === 'gone') A.resume(); A.paint(); toast(v === 'later' ? 'I will ask another time' : 'Got it'); }
 }
 
 // Everything that happened, by day.
@@ -133,12 +123,20 @@ function markPage(g) {
 }
 
 // Facts about the person, sorted in drawers.
+// How the body on screen looks, and where it comes from.
+const TONES = [['#f0cdb5', 'Very light'], ['#dcae8a', 'Light'], ['#c08f72', 'Medium'], ['#9a6a4c', 'Tan'], ['#6f4a35', 'Dark'], ['#4a3026', 'Very dark']];
+function bodyLook() {
+  if (!window.HUMAN?.ok) return null; const now = window.HUMAN.tone || TONES[2][0];
+  return h('div', {}, h('h2', {}, 'The body on your screen'), h('p', { class: 'small', style: 'margin:6px 0 10px' }, 'Pick a skin colour that looks like you.'), h('div', { class: 'tones', role: 'group', 'aria-label': 'Skin colour' }, ...TONES.map(([c, n]) => h('button', { class: 'tone', 'aria-label': n, 'aria-pressed': String(c === now), style: `--t:${c}`, onclick: e => { window.HUMAN.tone = c; try { localStorage.setItem('dot-body-skin', c); } catch { /* it then lasts until the app closes */ } for (const b of e.currentTarget.parentNode.children) b.setAttribute('aria-pressed', String(b === e.currentTarget)); A.colourBody(); } }))));
+}
+const credits = () => h('details', { class: 'more' }, h('summary', {}, 'Where the 3D body comes from'), h('p', { class: 'small' }, 'The 3D body is made from ', h('a', { href: 'https://www.z-anatomy.com/', target: '_blank', rel: 'noopener' }, 'Z-Anatomy'), ', shared under ', h('a', { href: 'https://creativecommons.org/licenses/by-sa/4.0/', target: '_blank', rel: 'noopener' }, 'CC BY-SA 4.0'), '. Z-Anatomy builds on BodyParts3D, © The Database Center for Life Science, ', h('a', { href: 'https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en', target: '_blank', rel: 'noopener' }, 'CC BY-SA 2.1 Japan'), '. I made it smaller, joined parts and gave it a skeleton that can move. The changed 3D files are shared under CC BY-SA 4.0 too.'));
 function you(old) {
+  const q = M.doubts(A.rec).find(d => !A.byId(d.cid));
   const rec = A.rec, all = M.facts(rec), past = M.facts(rec, true).filter(n => n.until && !n.wrong && !n.dup), out = [];
   for (const [g, t] of Object.entries(M.GROUPS)) { const l = all.filter(n => (M.KINDS[n.kind]?.group || 'other') === g).sort((a, b) => a.kind < b.kind ? -1 : 1); if (!l.length && g === 'other') continue; out.push(h('div', {}, h('div', { class: 'qh' }, h('h2', {}, t), h('button', { class: 'link', 'aria-label': `Add to ${t}`, 'aria-expanded': String(adding === g), onclick: () => { adding = adding === g ? '' : g; drawRecord(A.parts()); if (adding) A.$('#record .add1 input')?.focus(); } }, adding === g ? 'Close' : 'Add')), adding === g && addBox(g), ...l.map(n => fact(n)), !l.length && adding !== g ? h('p', { class: 'small' }, { health: 'Nothing yet. Old injuries, surgeries, conditions and medicines change what fits you.', life: 'Nothing yet. Tell me what your days look like.', move: 'Nothing yet. What do you train, and what do you want to do again?', food: 'Nothing yet.' }[g] || '') : null)); }
-  return [...out, past.length > 0 && h('details', { class: 'more' }, h('summary', {}, `Used to be true (${past.length})`), ...past.slice(-20).reverse().map(n => h('div', { class: 'row' }, h('div', {}, h('p', {}, n.text), h('p', { class: 'small' }, `${M.KINDS[n.kind]?.n || 'Note'}, ${nice(n.at)} to ${nice(n.until)}`)), h('button', { class: 'link', 'aria-label': `Delete: ${n.text}`, onclick: e => sure(e.currentTarget.closest('.row'), GOES(n), 'Delete it', () => old.del('notes', n)) }, 'Delete')))),
-    old.learned, old.tries, old.tests, handsList(), old.nopress, old.health, ...(old.risks || []), old.sessions,
-    h('div', {}, h('h2', {}, 'Take it with you'), h('p', { class: 'small', style: 'margin:6px 0 10px' }, 'One page with what matters, for a physiotherapist or doctor.'), h('button', { class: 'go alt', onclick: () => sheet() }, 'Make my page')), old.foot];
+  return [q && doubtCard(q), ...out, past.length > 0 && h('details', { class: 'more' }, h('summary', {}, `Used to be true (${past.length})`), ...past.slice(-20).reverse().map(n => h('div', { class: 'row' }, h('div', {}, h('p', {}, n.text), h('p', { class: 'small' }, `${M.KINDS[n.kind]?.n || 'Note'}, ${nice(n.at)} to ${nice(n.until)}`)), h('button', { class: 'link', 'aria-label': `Delete: ${n.text}`, onclick: e => sure(e.currentTarget.closest('.row'), GOES(n), 'Delete it', () => old.del('notes', n)) }, 'Delete')))),
+    old.learned, ...old.orders, old.told, old.tries, old.tests, old.nopress, old.health, ...(old.risks || []), old.sessions,
+    h('div', {}, h('h2', {}, 'Take it with you'), h('p', { class: 'small', style: 'margin:6px 0 10px' }, 'One page with what matters, for a physiotherapist or doctor.'), h('button', { class: 'go alt', onclick: () => sheet() }, 'Make my page')), bodyLook(), old.foot, credits()];
 }
 const GOES = n => `Delete “${n.text}”? It goes from your record, your story and what your coach reads${n.lid ? ', with the message it came from' : ''}.`;
 const ageOf = n => { const d = M.ago(n.ok || n.at); return d < 1 ? 'today' : d < 60 ? nice(n.ok || n.at) : `${Math.round(d / 30)} months ago`; };
@@ -154,7 +152,7 @@ function addBox(g) {
   const save = () => { const t = i.value.trim(); if (!t) return toast('Write it in the box'); hold(key); const r = M.addFact(A.rec, { kind, text: t, by: 'tapped', ...(area ? { area } : {}) }); adding = ''; typed(t, r?.note); if (A.here() === 'record') drawRecord(A.parts()); toast(r.how === 'again' ? 'I knew that one. Date refreshed' : 'Saved'); };
   return h('div', { class: 'card add1', style: 'margin:8px 0' }, kinds.length > 1 && h('div', { class: 'chips' }, ...kinds.map(([k, x]) => h('button', { class: 'chip', 'aria-pressed': String(k === kind), onclick: e => { kind = k; i.placeholder = ex[k]; note(); for (const b of e.currentTarget.parentNode.children) b.setAttribute('aria-pressed', String(b === e.currentTarget)); } }, x.n))), i, g === 'health' && h('label', { class: 'f' }, 'Which part of the body? (if any)', h('select', { class: 'num', onchange: e => { area = e.target.value; note(); } }, h('option', { value: '' }, 'The whole body'), ...Object.entries(REGIONS).map(([k, n]) => h('option', { value: k, selected: k === area }, n)))), h('button', { class: 'go', onclick: save }, 'Save'));
 }
-const handsList = (c, again) => { const l = (A.rec.hands || []).filter(x => !c || x.cid === c.id); return l.length ? h('div', {}, h('h2', {}, 'Hands-on checks'), ...l.slice(-12).reverse().map(x => h('div', { class: 'row' }, h('div', {}, h('h3', {}, x.name), h('p', {}, x.t), h('p', { class: 'small' }, `${x.who === 'partner' ? 'Your partner felt' : 'You felt'}, ${nice(x.at)}${c ? '' : '. ' + (A.byId(x.cid)?.title || '')}`)), h('button', { class: 'link', 'aria-label': `Delete: ${x.name}, ${nice(x.at)}`, onclick: e => sure(e.currentTarget.closest('.row'), `Delete “${x.name}: ${x.t}”? It goes from your record and your story, and my guess is worked out again without it.`, 'Delete it', () => { A.parts().del('hands', x); toast('Deleted'); c ? problem(c, 1) : drawRecord(A.parts()); }) }, 'Delete')))) : null; };
+const handsList = (c, again) => { const l = (A.rec.hands || []).filter(x => !c || x.cid === c.id); return l.length ? h('div', {}, h('h2', {}, 'Hands-on checks'), ...l.slice(-12).reverse().map(x => h('div', { class: 'row' }, h('div', {}, h('h3', {}, x.name), h('p', {}, x.t), h('p', { class: 'small' }, `${x.who === 'partner' ? 'Your partner felt' : 'You felt'}, ${nice(x.at)}${c ? '' : '. ' + (A.byId(x.cid)?.title || '')}`)), h('button', { class: 'link', 'aria-label': `Delete: ${x.name}, ${nice(x.at)}`, onclick: e => sure(e.currentTarget.closest('.row'), `Delete “${x.name}: ${x.t}”? It goes from your record and your story, and my guess is worked out again without it.`, 'Delete it', () => { A.parts().del('hands', x); toast('Deleted'); A.paint(); }) }, 'Delete')))) : null; };
 
 const SINCE = { new: 'less than two weeks', weeks: 'between two weeks and three months', long: 'more than three months' };
 // ---------- one problem, all of it ----------
@@ -169,29 +167,24 @@ function chart(c) {
 }
 const HOWN = { 'fits best': 'Fits best', 'best guess so far': 'Best guess so far', possible: 'Possible fit', 'less likely': 'Less likely', unlikely: 'Unlikely' };
 function boardView(c) {
-  const b = T.board(c, A.rec), r = T.rests(c, A.rec); if (!c.judged) return h('div', {}, h('h2', {}, 'What it could be'), h('p', {}, 'I need the first questions answered before I rank anything.'), h('button', { class: 'go', style: 'margin-top:10px', onclick: () => { shut(); A.go('coach'); A.advance(); } }, 'Answer them'));
+  const b = T.board(c, A.rec), r = T.rests(c, A.rec); if (!c.judged) return h('div', {}, h('h2', {}, 'What it could be'), h('p', {}, 'I need the first questions answered before I rank anything.'), h('button', { class: 'go', style: 'margin-top:10px', onclick: () => talk(c) }, 'Answer them'));
   return h('div', {}, h('h2', { style: 'margin-bottom:8px' }, 'What it could be'), b.lost ? h('p', {}, 'Nothing I know fits well. That happens, and it is better than a wrong guess.') : null,
     h('div', { class: 'board' }, ...b.list.map(x => h('details', { class: 'more' }, h('summary', {}, h('span', { class: 'bn' }, h('b', {}, x.p.n), h('span', { class: 'meter', 'aria-hidden': 'true' }, h('i', { style: `width:${Math.max(4, Math.round(x.share * 100))}%` })), h('span', { class: 'small' }, HOWN[x.how] + (x.home ? '' : `, coming from your ${REGIONS[x.area].toLowerCase()}`)))), h('p', {}, x.p.what), x.yes.length > 0 && h('p', {}, h('b', {}, 'Points to it: '), x.yes.join(', ') + '.'), x.no.length > 0 && h('p', {}, h('b', {}, 'Doesn’t fit: '), x.no.join(', ') + '.')))),
     r && h('div', { class: 'see' }, h('p', {}, h('b', {}, 'My guess rests on one answer: '), `${r.say}. Without it I would say ${low(r.to.n)}. Did I get that right?`), h('button', { class: 'link', onclick: () => fixIt(c, r.k) }, 'Check that answer')),
     h('p', { class: 'small', style: 'margin-top:10px' }, 'The bars show how well each one fits what you told me. They are not chances, and this is not a diagnosis. A physiotherapist has not checked these rules yet.'));
 }
-function fixIt(c, k) { const q = k.split('.')[0]; if (q === 't' || q === 'x') return check(c); shut(); A.go('coach'); A.fixFact(c, { k: q }); }
-function problem(c, keep) {
-  const rec = A.rec, cv = M.coverage(c, rec), tr = P.trend(rec, c), n = A.canCheck(c) && T.nextCheck(c, rec, { partner: true }), no = c.judged ? T.kept(c, rec) : [], ms = BOOK().filter(m => c.zones?.some(z => m.zones.includes(z.split('|')[0]))).slice(0, 3), links = P.links(rec).filter(l => l.facts.some(f => f.id === c.id)), said = A.story.lines.filter(l => !l.gone && l.cid === c.id).length;
-  const here = () => problem(c, 1), since = SINCE[c.a?.since] || '', off = c.status === 'gone', on = c.sinceAt || c.at, lastN = P.numbers(rec, c).at(-1);
-  page(c.title, [h('p', { class: 'small' }, `${off ? `You marked this as gone${c.goneAt ? ` on ${nice(c.goneAt)}` : ''}. ` : ''}In your record since ${nice(c.at)}.${since ? ` On ${nice(on)} you said it had been there for ${since}.` : ''} ${said} line${said === 1 ? '' : 's'} in your story.`), chart(c), h('p', {}, off ? lastN ? `The last number you gave was ${lastN.y} out of 10, on ${nice(lastN.d)}.` : 'You gave no pain number for this one.' : tr.say), c.more?.length > 0 && h('div', {}, h('h2', {}, 'What you added'), ...c.more.slice(-6).map(x => h('div', { class: 'row' }, h('div', {}, h('p', {}, x.t), h('p', { class: 'small' }, nice(x.at))), h('button', { class: 'link', 'aria-label': `Delete: ${x.t}`, onclick: () => { c.more = c.more.filter(y => y !== x); A.story.drop(l => l.cid === c.id && l.s === `${c.title}: ${x.t}.`); A.save(); problem(c, 1); } }, 'Delete')))), boardView(c),
-    n && h('div', { class: 'card' }, h('p', { class: 'small' }, 'What would tell me most now'), h('h3', {}, n.x.name), h('p', {}, n.why), h('button', { class: 'go', onclick: () => check(c, { up: here }) }, `Do this check, ${n.x.secs < 90 ? 'about a minute' : 'about 2 minutes'}`)),
-    no.length > 0 && h('p', { class: 'small' }, `${n ? 'Some checks' : 'Hands-on checks'} for this spot wait. ${no.slice(0, 2).join(' ')}`),
-    handsList(c), c.judged && !A.asking() && T.every(c, rec).length > 1 && h('button', { class: 'link', onclick: () => allChecks(c) }, 'See every check for this spot'), links.map(l => h('div', { class: 'card' }, h('span', { class: 'tag lo' }, cap(EARN[l.earn])), h('p', {}, l.say))),
-    h('div', {}, h('h2', {}, 'What I have to go on'), h('ul', { class: 'ticks' }, ...cv.list.map(x => h('li', { class: x.ok ? 'on' : '' }, h('span', {}, x.n), x.ok ? h('span', { class: 'small' }, 'have it') : addWay(c, x, here))))),
-    ms.length > 0 && h('div', {}, h('h2', {}, 'The muscles there'), h('div', { class: 'list' }, ...ms.map(m => h('button', { class: 'go alt left', onclick: () => muscle(m, { from: c, up: here }) }, m.name)))),
-    h('button', { class: 'go alt', onclick: () => sheet(c, here) }, 'Make a page for a professional'),
-    h('div', {}, h('button', { class: 'link', onclick: e => sure(e.currentTarget.parentNode, `Delete ${c.title}? Its pain numbers, checks, routine and story lines go too. If it only got better, use “It is gone”, so I can still learn from it.`, 'Delete it', () => { if (A.dropProblem(c)) { shut(); A.paint(); toast('Deleted'); } }) }, 'Delete this problem'))], { keep });
+function fixIt(c, k) { const q = k.split('.')[0]; if (q === 't' || q === 'x') return check(c); shut(); A.open(c.id); A.go('coach'); A.fixFact(c, { k: q }); }
+// The pieces of one issue that spaces.js lays out.
+const problem = c => { shut(); A.go('space', c.id); };
+const added = c => c.more?.length > 0 && h('div', {}, h('h2', {}, 'What you added'), ...c.more.slice(-6).map(x => h('div', { class: 'row' }, h('div', {}, h('p', {}, x.t), h('p', { class: 'small' }, nice(x.at))), h('button', { class: 'link', 'aria-label': `Delete: ${x.t}`, onclick: () => { c.more = c.more.filter(y => y !== x); A.story.drop(l => l.cid === c.id && l.s === `${c.title}: ${x.t}.`); A.save(); A.paint(); } }, 'Delete'))));
+function nextCard(c) {
+  const rec = A.rec, n = A.canCheck(c) && T.nextCheck(c, rec, { partner: true }), no = c.judged ? T.kept(c, rec) : []; if (!n && !no.length) return null;
+  return h('div', { class: 'list' }, n && h('div', { class: 'card' }, h('p', { class: 'small' }, 'What would tell me most now'), h('h3', {}, n.x.name), h('p', {}, n.why), h('button', { class: 'go', onclick: () => check(c) }, `Do this check, ${n.x.secs < 90 ? 'about a minute' : 'about 2 minutes'}`)), no.length > 0 && h('p', { class: 'small' }, `${n ? 'Some checks' : 'Hands-on checks'} for this spot wait. ${no.slice(0, 2).join(' ')}`));
 }
 function addWay(c, x, up) {
   const k = x.k;
-  const toAsk = q => () => { shut(); A.go('coach'); A.fixFact(c, { k: q }); }, a = c.a || {}, miss = l => l.find(q => a[q] == null || a[q] === 'skip' || Array.isArray(a[q]) && a[q][0] === 'skip') || l[0];
-  const go = { story: () => toAsk(miss(['onset', 'since']))(), acts: () => toAsk(miss(['worse', 'settle']))(), spot: () => toAsk(!c.side ? 'side' : 'where')(), night: () => toAsk(miss(['rest', 'morning']))(), past: () => past(c, up), health: () => healthPage(up), life: () => openYou('life'), tried: () => { A.parts().tryFor(c); openYou(''); A.$('#record .trybox')?.scrollIntoView({ block: 'center' }); A.$('#record .trybox button')?.focus({ preventScroll: true }); }, hands: () => check(c, { up }), days: () => quick({ up }) }[k];
+  const toAsk = q => () => { shut(); A.open(c.id); A.go('coach'); A.fixFact(c, { k: q }); }, a = c.a || {}, miss = l => l.find(q => a[q] == null || a[q] === 'skip' || Array.isArray(a[q]) && a[q][0] === 'skip') || l[0];
+  const go = { story: () => toAsk(miss(['onset', 'since']))(), acts: () => toAsk(miss(['worse', 'settle']))(), spot: () => toAsk(!c.side ? 'side' : 'where')(), night: () => toAsk(miss(['rest', 'morning']))(), past: () => past(c, up), health: () => healthPage(up), life: () => openYou('life'), tried: () => { A.parts().tryFor(c); A.spaces.open('prog'); A.go('space', c.id); A.$('#space .trybox')?.scrollIntoView({ block: 'center' }); A.$('#space .trybox button')?.focus({ preventScroll: true }); }, hands: () => check(c, { up }), days: () => quick({ up }) }[k];
   return c.judged || !['hands', 'story', 'acts', 'spot', 'night'].includes(k) ? h('button', { class: 'link', 'aria-label': `Add: ${x.n}`, onclick: go }, 'Add') : h('span', { class: 'small' }, 'coming');
 }
 function openYou(g) { shut(); tab = 'you'; adding = g; A.go('record'); A.$('#record .add1 input')?.focus(); }
@@ -209,9 +202,9 @@ function healthPage(up) {
 // One check at a time, each picked because it would tell the most right now. The person can stop after any of them.
 let partner = null;
 function check(c, opt = {}) {
-  if (A.blocked()) { A.go('coach'); return toast('Your warning comes first'); } if (A.regionWaiting()) { shut(); A.go('coach'); A.advance(); return toast('First the safety questions'); }
-  if (!c.judged) { shut(); A.go('coach'); A.advance(); return toast('First a few questions'); }
-  if (A.asking()) { shut(); A.askedHealth(); A.go('coach'); A.paint(); return toast('One question first'); }
+  if (A.blocked()) { A.go('coach'); return toast('Your warning comes first'); } if (A.unasked(c)) { talk(c); return toast('First the safety questions'); }
+  if (!c.judged) { talk(c); return toast('First a few questions'); }
+  if (A.asking(c.id)) { shut(); A.open(c.id); A.askedHealth(); A.go('coach'); A.paint(); return toast('One question first'); }
   let n = 0; const before = T.rank(c, A.rec)[0]?.p.id;
   const ask = () => { const pg = page('Is someone there to help?', [h('p', { class: 'small' }, `For ${c.title}`), h('p', {}, 'Some checks need a second pair of hands. A partner or friend can do them. I tell them exactly what to do.'), h('div', { class: 'list' }, h('button', { class: 'go', onclick: () => { partner = true; next(); } }, 'Yes, they are here'), h('button', { class: 'go alt', onclick: () => { partner = false; next(); } }, 'No, just me')), h('p', { class: 'small' }, 'Skip these checks for now if you just fell or had an accident, if the spot is hot and swollen, if you think something is broken, or if a doctor told you to wait or to keep weight off it.')], { up: opt.up }); };
   const next = () => {
@@ -221,18 +214,18 @@ function check(c, opt = {}) {
       h('h2', {}, 'What did you find?'), h('div', { class: 'list' }, ...x.answers.map(a => h('button', { class: 'go alt left', onclick: () => answer(x, a) }, a.t)), h('button', { class: 'link', onclick: () => { (A.rec.skipEx ||= []).push(x.id); A.rec.skipEx = A.rec.skipEx.slice(-40); A.save(); opt.x = null; next(); } }, 'Skip this one'))], { back: 'Stop here', up: opt.up, clean: end, onclose: finish });
   };
   const answer = (x, a) => {
-    n++; const o = T.record(A.rec, c, x, a.v); A.save(); if (x.red && [].concat(x.red.v).includes(a.v)) { shut(); c.offered = null; A.raise(x.red.level, x.red.why); A.go('coach'); A.save(); A.paint(); return; }
+    n++; const o = T.record(A.rec, c, x, a.v); A.save(); if (x.red && [].concat(x.red.v).includes(a.v)) { shut(); A.open(c.id); c.offered = null; A.raise(x.red.level, x.red.why); A.go('coach'); A.save(); A.paint(); return; }
     const q = T.nextCheck(c, A.rec, { partner }), trust = { good: 'Studies back this check well.', fair: 'Studies back this check partly.', weak: 'This check is a weak clue on its own.' }[x.trust];
     page('What that tells me', [h('p', { class: 'lead' }, T.moveText(o)), h('p', {}, a.means), h('div', { class: 'card' }, h('p', {}, h('b', {}, 'How much to trust it. '), `${trust} ${x.why_trust || ''}`), x.source?.url && h('p', { class: 'src' }, h('a', { href: x.source.url, target: '_blank', rel: 'noopener' }, x.source.t))), boardView(c)], { back: 'Stop here', foot: q && n < 4 ? h('div', { class: 'two' }, h('button', { class: 'go', onclick: next }, 'Next check'), h('button', { class: 'go alt', onclick: () => done(q) }, 'That’s enough')) : h('button', { class: 'go', onclick: () => done(q) }, 'Finish'), up: opt.up, onclose: finish });
   };
   const finish = () => { if (!n) return false; const k = n; n = 0; A.checked(c, before, k); return true; };
-  const done = q => { const k = n; page(k ? `${k} check${k === 1 ? '' : 's'} done` : 'Nothing more to check', [h('p', {}, k ? q ? 'I saved what you found. There is more I could check another day.' : 'I saved what you found. No other home check would tell me much more.' : partner ? 'Of the checks I have, none would change what I think right now.' : 'None of the checks you can do alone would change what I think right now. With a second person there may be more.'), T.kept(c, A.rec, { partner }).length > 0 && h('p', { class: 'small' }, `Some checks wait. ${T.kept(c, A.rec, { partner }).slice(0, 2).join(' ')}`), boardView(c)], { back: 'Close', foot: k || partner ? h('button', { class: 'go', onclick: () => { shut(); finish(); A.go('coach'); } }, 'Back to my coach') : h('button', { class: 'go', onclick: ask }, 'Someone can help me'), up: opt.up, onclose: finish }); };
+  const done = q => { const k = n; page(k ? `${k} check${k === 1 ? '' : 's'} done` : 'Nothing more to check', [h('p', {}, k ? q ? 'I saved what you found. There is more I could check another day.' : 'I saved what you found. No other home check would tell me much more.' : partner ? 'Of the checks I have, none would change what I think right now.' : 'None of the checks you can do alone would change what I think right now. With a second person there may be more.'), T.kept(c, A.rec, { partner }).length > 0 && h('p', { class: 'small' }, `Some checks wait. ${T.kept(c, A.rec, { partner }).slice(0, 2).join(' ')}`), boardView(c)], { back: 'Close', foot: k || partner ? h('button', { class: 'go', onclick: () => { shut(); finish(); A.open(c.id); A.go('coach'); } }, 'Back to my coach') : h('button', { class: 'go', onclick: ask }, 'Someone can help me'), up: opt.up, onclose: finish }); };
   if (opt.x) { partner = opt.x.who === 'partner'; return next(); }
   ask();
 }
 function allChecks(c) {
   const did = id => (A.rec.hands || []).filter(r => r.cid === c.id && r.ex === id).at(-1), l = T.every(c, A.rec);
-  page(`Every check for your ${REGIONS[c.region].toLowerCase()}`, [h('p', {}, 'I pick the ones that tell me most. These are all of them, if you want to look further.'), h('div', { class: 'list' }, ...l.map(x => h('button', { class: 'go alt left', onclick: () => check(c, { x, up: () => allChecks(c) }) }, h('span', {}, x.name, h('span', { class: 'small', style: 'display:block' }, [x.who === 'partner' ? 'needs a partner' : x.who === 'self' ? 'on your own' : 'alone or with a partner', did(x.id) ? `last done ${nice(did(x.id).at)}` : ''].filter(Boolean).join(', '))))))], { up: () => problem(c, 1) });
+  page(`Every check for your ${REGIONS[c.region].toLowerCase()}`, [h('p', {}, 'I pick the ones that tell me most. These are all of them, if you want to look further.'), h('div', { class: 'list' }, ...l.map(x => h('button', { class: 'go alt left', onclick: () => check(c, { x, up: () => allChecks(c) }) }, h('span', {}, x.name, h('span', { class: 'small', style: 'display:block' }, [x.who === 'partner' ? 'needs a partner' : x.who === 'self' ? 'on your own' : 'alone or with a partner', did(x.id) ? `last done ${nice(did(x.id).at)}` : ''].filter(Boolean).join(', '))))))]);
 }
 
 // ---------- the book ----------
@@ -250,17 +243,20 @@ function seekIn(all, q) {
   const w = q.split(' ').filter(Boolean).map(x => x.length > 4 ? x.replace(/s$/, '') : x), hit = m => { const t = M.norm([m.name, m.latin, ALSO[m.id] || '', REGIONS[m.region]].join(' , ')), full = ` ${M.norm([m.job, m.trouble].join(' '))}`, all1 = (s, x) => (' ' + s).includes(' ' + x); return all1(t, q) ? 3 : w.every(x => all1(t, x)) ? 2 : all1(full, q) ? 1 : 0; };
   return all.map(m => ({ m, n: hit(m) })).filter(x => x.n).sort((x, y) => y.n - x.n).map(x => x.m);
 }
+let shelf = 'muscles';
 function drawLearn() {
   const root = A.$('#learn'), rec = A.rec, keep = root.scrollTop, all = BOOK(), mine = live().flatMap(c => all.filter(m => c.zones?.some(z => m.zones.includes(z.split('|')[0])) || !c.zones?.length && m.region === c.region).slice(0, 3).map(m => ({ m, c }))).filter((x, i, l) => l.findIndex(y => y.m === x.m) === i), next = mine.find(x => !rec.read?.[x.m.id]) || null, list = h('div', { class: 'list' });
   const warn = h('div', { 'aria-live': 'polite' }), fill = () => { danger(warn, seek); const q = M.norm(seek), l = (q ? seekIn(all, q) : all).filter(m => !part || m.region === part); list.replaceChildren(...(l.length ? l.map(m => h('button', { class: 'item book', onclick: () => muscle(m) }, h('div', { class: 'pic' }, mini(m.zones)), h('div', {}, h('h3', {}, m.name), h('p', { class: 'small' }, m.latin), rec.read?.[m.id] && h('p', { class: 'small' }, '✓ read')))) : [h('p', {}, 'Nothing found. Try the name of a body part.')])); };
   fill(); const regs = [...new Set(all.map(m => m.region))];
-  steady(root, () => root.replaceChildren(h('div', { class: 'pad' }, h('div', {}, h('h1', {}, 'How your body works'), h('p', { style: 'margin-top:6px' }, 'What each muscle does, how to feel it work, and what is a myth.')),
+  const head = h('div', { class: 'stop1' }, h('div', {}, h('h1', {}, 'Learn'), h('p', { class: 'small' }, shelf === 'muscles' ? 'What each muscle does, how to feel it work, and what is a myth.' : 'Every exercise, step by step, with the working muscles lit.')), A.spaces.person()), pickS = h('div', { class: 'tabs', role: 'tablist' }, ...[['muscles', 'Muscles'], ['moves', 'Exercises']].map(([k, t]) => h('button', { role: 'tab', 'aria-selected': String(shelf === k), onclick: () => { shelf = k; root.scrollTop = 0; drawLearn(); } }, t)));
+  if (shelf === 'moves') { steady(root, () => root.replaceChildren(h('div', { class: 'pad' }, head, pickS, ...A.moves.library())), 'input'); root.scrollTop = keep; return; }
+  steady(root, () => root.replaceChildren(h('div', { class: 'pad' }, head, pickS,
     next && h('div', { class: 'card' }, h('p', { class: 'small' }, `Start here, because of your ${low(next.c.title)}`), h('h2', {}, next.m.name), h('p', {}, next.m.job), h('button', { class: 'go', onclick: () => muscle(next.m, { from: next.c }) }, 'Read it, 2 minutes')),
     h('input', { class: 'num', type: 'search', placeholder: 'Search muscles or body parts', 'aria-label': 'Search the book', value: seek, oninput: e => { seek = e.target.value; fill(); } }), warn,
     h('div', { class: 'chips scroll', role: 'group', 'aria-label': 'Body part' }, ...[['', 'All'], ...regs.map(r => [r, REGIONS[r]])].map(([k, t]) => h('button', { class: 'chip', 'aria-pressed': String(part === k), onclick: e => { part = k; for (const b of e.currentTarget.parentNode.children) b.setAttribute('aria-pressed', String(b === e.currentTarget)); fill(); } }, t))), list, h('p', { class: 'small' }, `${all.length} pages. For learning, not a diagnosis. Written with study links, and not yet checked by a physiotherapist.`))), 'input'); root.scrollTop = keep;
 }
 function muscle(m, { from, up } = {}) {
-  const rec = A.rec, cs = rec.complaints.filter(c => c.status !== 'gone' && (c.zones?.some(z => m.zones.includes(z.split('|')[0])) || !c.zones?.length && c.region === m.region)), hs = (rec.hands || []).filter(x => cs.some(c => c.id === x.cid)).slice(-3), mv = (l, t) => { const ids = (l || []).filter(id => MOVES[id]); return ids.length ? h('div', {}, h('h2', {}, t), h('div', { class: 'list' }, ...ids.slice(0, 4).map(id => { const pic = h('div', { class: 'pic' }); requestAnimationFrame(() => { if (pic.isConnected) window.FIG.figure(pic, MOVES[id].fig); }); return h('button', { class: 'item', onclick: () => A.showMove({ id }) }, pic, h('div', {}, h('h3', {}, MOVES[id].name))); }))) : null; };
+  const rec = A.rec, cs = rec.complaints.filter(c => c.status !== 'gone' && (c.zones?.some(z => m.zones.includes(z.split('|')[0])) || !c.zones?.length && c.region === m.region)), hs = (rec.hands || []).filter(x => cs.some(c => c.id === x.cid)).slice(-3), mv = (l, t) => { const ids = (l || []).filter(id => MOVES[id]); return ids.length ? h('div', {}, h('h2', {}, t), h('div', { class: 'list' }, ...ids.slice(0, 4).map(id => { return h('button', { class: 'item', onclick: () => A.showMove({ id }, { up: () => muscle(m, { from, up }) }) }, A.moves.pic(id), h('div', {}, h('h3', {}, MOVES[id].name))); }))) : null; };
   const sec = (t, x) => x && h('div', { class: 'sec' }, h('h2', {}, t), h('p', {}, x));
   page(m.name, [h('p', { class: 'small', style: 'margin-top:-8px' }, m.latin), h('div', { class: 'mhead' }, mini(m.zones, 'large'), h('div', {}, h('h2', {}, 'Its job'), h('p', {}, m.job))),
     cs.length > 0 && h('div', { class: 'see' }, h('p', {}, h('b', {}, 'In your record: '), cs.map(c => `${c.title}${c.scores.length ? `, ${nowPain(c)} out of 10` : ''}`).join('; ') + '.', hs.length ? ` You found: ${hs.map(x => `${low(x.name)}, ${low(x.t)}`).join('; ')}.` : '')),
@@ -282,5 +278,5 @@ function sheetText(one) {
 }
 function sheet(one, up) { const t = sheetText(one), e = h('pre', { class: 'sheettext' }, t); page('Your page', [h('p', {}, 'Show it on your phone, or copy it into an email. The app’s guess is on it, but last, so they can look with fresh eyes.'), e], { up, foot: h('button', { class: 'go', onclick: () => navigator.clipboard.writeText(t).then(() => toast('Copied'), () => { getSelection().selectAllChildren(e); toast('Copy was blocked. The text is selected') }) }, 'Copy it') }); }
 
-return { forget, unsaved, shut, arm, sure, typing, seekIn, quick, drawRecord, drawLearn, problem, check, muscle, muscleFor, sheet, sheetText, updated, boardView, open: t => { tab = t; }, mini };
+return { chart, doubtCard, addWay, nextCard, handsList, allChecks, added, saveDay, patterns, page, forget, unsaved, shut, arm, sure, typing, seekIn, quick, drawRecord, drawLearn, problem, check, muscle, muscleFor, sheet, sheetText, updated, boardView, open: t => { tab = t; }, mini };
 };

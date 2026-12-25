@@ -1,0 +1,644 @@
+{
+ "wall_press": {
+  "name": "Fist into the wall",
+  "fig": "wall_press",
+  "how": [
+   "Stand facing a wall, elbow bent at your side, fist against it.",
+   "Press as if pushing the wall away, about half effort.",
+   "Hold and keep breathing."
+  ],
+  "works": "front of the shoulder and rotator cuff, without moving the joint",
+  "easier": "press more gently",
+  "hold": 1
+ },
+ "wall_slide": {
+  "name": "Wall slide",
+  "fig": "wall_slide",
+  "how": [
+   "Rest your forearms on a wall.",
+   "Slide them up as far as is comfortable.",
+   "Slide back down slowly."
+  ],
+  "works": "lifting the arm with support",
+  "easier": "use a towel and go half as high"
+ },
+ "band_row": {
+  "name": "Band row",
+  "fig": "band_row",
+  "how": [
+   "Hook a band at chest height and hold both ends.",
+   "Pull your elbows back and squeeze your shoulder blades.",
+   "Let it go slowly."
+  ],
+  "works": "upper back and back of the shoulder",
+  "easier": "stand closer",
+  "need": "band",
+  "swap": "wall_press"
+ },
+ "light_raise": {
+  "name": "Light arm raise",
+  "fig": "light_raise",
+  "how": [
+   "Hold a light weight, or a full water bottle.",
+   "Raise it forward and slightly out, to shoulder height.",
+   "Lower for a count of three."
+  ],
+  "works": "rotator cuff and deltoid",
+  "easier": "no weight"
+ },
+ "push_up_incline": {
+  "name": "Raised push-up",
+  "fig": "push_up_incline",
+  "how": [
+   "Hands on a counter or bench, body in one line.",
+   "Lower your chest toward the edge.",
+   "Push away."
+  ],
+  "works": "chest, shoulders and arms",
+  "easier": "use a wall"
+ },
+ "chin_tuck": {
+  "name": "Chin tuck",
+  "fig": "chin_tuck",
+  "how": [
+   "Sit tall.",
+   "Slide your head straight back, as if making a double chin.",
+   "Hold for 3 seconds, then let go."
+  ],
+  "works": "deep neck muscles",
+  "easier": "do it lying down"
+ },
+ "head_turns": {
+  "name": "Slow head turns",
+  "fig": "head_turns",
+  "how": [
+   "Sit tall, shoulders loose.",
+   "Turn your head slowly to one side, only as far as is comfortable.",
+   "Come back, then go the other way. Stop if you feel dizzy or it travels down your arm."
+  ],
+  "works": "the neck joints and the small muscles around them",
+  "easier": "turn less far"
+ },
+ "chair_extension": {
+  "name": "Upper back over a chair",
+  "fig": "chair_extension",
+  "how": [
+   "Sit with the chair back just below your shoulder blades. Hands behind your head.",
+   "Lean your upper back over it.",
+   "Come back up slowly."
+  ],
+  "works": "upper back movement",
+  "easier": "make it smaller"
+ },
+ "cat_camel": {
+  "name": "Cat and camel",
+  "fig": "cat_camel",
+  "how": [
+   "On hands and knees.",
+   "Round your back up slowly.",
+   "Then let it sag gently."
+  ],
+  "works": "easy back movement",
+  "easier": "make it smaller"
+ },
+ "bird_dog": {
+  "name": "Bird dog",
+  "fig": "bird_dog",
+  "how": [
+   "On hands and knees, back flat.",
+   "Reach one arm forward and the opposite leg back.",
+   "Pause for 3 seconds, then change sides."
+  ],
+  "works": "back and hip control",
+  "easier": "move only the leg",
+  "side": "each"
+ },
+ "rock_back": {
+  "name": "Rock back",
+  "fig": "rock_back",
+  "how": [
+   "On hands and knees.",
+   "Sit your hips back toward your heels.",
+   "Stop before it pinches, then return."
+  ],
+  "works": "hip bend without load",
+  "easier": "go half as far"
+ },
+ "glute_bridge": {
+  "name": "Glute bridge",
+  "fig": "glute_bridge",
+  "how": [
+   "Lie on your back, knees bent.",
+   "Press through your heels and lift your hips.",
+   "Pause for 2 seconds, then lower."
+  ],
+  "works": "buttocks and hamstrings",
+  "easier": "lift half as high"
+ },
+ "pillow_squeeze": {
+  "name": "Pillow squeeze",
+  "fig": "pillow_squeeze",
+  "how": [
+   "Lie on your back, knees bent, a pillow between your knees.",
+   "Squeeze the pillow, about half effort or less if it is fresh.",
+   "Hold and keep breathing."
+  ],
+  "works": "inner thigh muscles",
+  "easier": "squeeze more gently",
+  "hold": 1
+ },
+ "hip_push": {
+  "name": "Push the floor apart",
+  "fig": "hip_push",
+  "how": [
+   "Stand near a wall, feet a little wider than your hips.",
+   "Press both feet outward, as if sliding the floor apart. Nothing moves.",
+   "Hold and keep breathing."
+  ],
+  "works": "the muscles at the side of the hip",
+  "easier": "press more gently",
+  "hold": 1
+ },
+ "thigh_squeeze": {
+  "name": "Thigh squeeze",
+  "fig": "thigh_squeeze",
+  "how": [
+   "Lie on your back or sit with the leg out straight, a rolled towel under the knee.",
+   "Tighten the front of your thigh and press the knee down into the towel. Nothing else moves.",
+   "About half effort, less if it is fresh. Hold and keep breathing."
+  ],
+  "works": "the front of the thigh",
+  "easier": "press more gently",
+  "hold": 1
+ },
+ "heel_dig": {
+  "name": "Heel dig",
+  "fig": "heel_dig",
+  "how": [
+   "Lie on your back, knees a little bent, heels on the floor.",
+   "Press your heels down and toward you, as if dragging the floor. Nothing moves.",
+   "About half effort, less if it is fresh. Hold and keep breathing."
+  ],
+  "works": "the back of the thigh",
+  "easier": "press more gently",
+  "hold": 1
+ },
+ "wrist_hold": {
+  "name": "Wrist hold",
+  "fig": "wrist_hold",
+  "how": [
+   "Rest your forearm on a table, palm down, hand over the edge.",
+   "Put your other hand on top of it.",
+   "Push up into that hand without letting it move. Keep your grip loose."
+  ],
+  "works": "forearm muscles on the outer side of the elbow",
+  "easier": "push more gently",
+  "hold": 1,
+  "side": "each"
+ },
+ "wrist_lower": {
+  "name": "Slow wrist lower",
+  "fig": "wrist_lower",
+  "how": [
+   "Rest your forearm on a table, palm down, hand over the edge.",
+   "Lift a light weight with help from your other hand.",
+   "Lower it on its own for a count of three."
+  ],
+  "works": "forearm muscles on the outer side of the elbow",
+  "easier": "no weight",
+  "side": "each"
+ },
+ "hip_hinge": {
+  "name": "Hip hinge",
+  "fig": "hip_hinge",
+  "how": [
+   "Hold a weight in front of your thighs, knees soft.",
+   "Push your hips back and slide the weight down your legs.",
+   "Stand tall by squeezing your buttocks."
+  ],
+  "works": "hamstrings, buttocks and back",
+  "easier": "no weight"
+ },
+ "sit_to_stand": {
+  "name": "Sit to stand",
+  "fig": "sit_to_stand",
+  "how": [
+   "Sit at the front of a firm chair.",
+   "Lean forward and stand up.",
+   "Sit down for a count of three."
+  ],
+  "works": "thighs and buttocks",
+  "easier": "push with your hands"
+ },
+ "wall_sit": {
+  "name": "Wall sit",
+  "fig": "wall_sit",
+  "how": [
+   "Back against a wall, feet forward.",
+   "Slide down until it feels like work, not pain.",
+   "Hold and keep breathing."
+  ],
+  "works": "thighs, without moving the knee",
+  "easier": "stay higher",
+  "hold": 1
+ },
+ "split_squat": {
+  "name": "Split squat",
+  "fig": "split_squat",
+  "how": [
+   "One foot forward, one back.",
+   "Lower straight down.",
+   "Push up through the front foot."
+  ],
+  "works": "thighs and buttocks",
+  "easier": "hold a wall and go half as deep",
+  "side": "each"
+ },
+ "step_up": {
+  "name": "Step up",
+  "fig": "step_up",
+  "how": [
+   "Put one foot on a low step.",
+   "Stand up on it without pushing off the back foot.",
+   "Lower slowly."
+  ],
+  "works": "thighs and side of the hip",
+  "easier": "use a lower step",
+  "side": "each"
+ },
+ "hip_flexor_stretch": {
+  "name": "Kneeling hip stretch",
+  "fig": "hip_flexor_stretch",
+  "how": [
+   "Kneel on one knee, tuck your tailbone under.",
+   "Shift forward until you feel the front of the hip.",
+   "Hold and keep breathing."
+  ],
+  "works": "front of the hip",
+  "easier": "hold a chair",
+  "hold": 1,
+  "side": "each"
+ },
+ "heel_hold": {
+  "name": "Calf raise hold",
+  "fig": "heel_hold",
+  "how": [
+   "Stand on flat floor with fingertips on a wall.",
+   "Rise a little way onto your toes, as high as stays comfortable.",
+   "Stay there and keep breathing, then lower slowly."
+  ],
+  "works": "calf and Achilles tendon",
+  "easier": "lean more on your hands, or rise less",
+  "hold": 1
+ },
+ "calf_raise": {
+  "name": "Calf raise",
+  "fig": "calf_raise",
+  "how": [
+   "Stand with fingertips on a wall.",
+   "Rise up onto your toes.",
+   "Lower for a count of three."
+  ],
+  "works": "calf and Achilles tendon",
+  "easier": "use your arms to help"
+ },
+ "sole_stretch": {
+  "name": "Sole stretch",
+  "fig": "sole_stretch",
+  "how": [
+   "Sit and rest the sore foot on your other knee, before your first steps of the day.",
+   "Hold your toes and pull them back toward your shin.",
+   "You should feel the sole go tight like a string. Hold, let go, repeat."
+  ],
+  "works": "the band under the foot",
+  "easier": "pull more gently",
+  "hold": 1,
+  "side": "each"
+ },
+ "calf_stretch": {
+  "name": "Calf stretch",
+  "fig": "calf_stretch",
+  "how": [
+   "Hands on a wall, one foot back.",
+   "Keep the back heel down and lean in.",
+   "Hold and keep breathing."
+  ],
+  "works": "calf",
+  "easier": "bring the back foot closer",
+  "hold": 1,
+  "side": "each"
+ },
+ "knee_to_wall": {
+  "name": "Knee to wall",
+  "fig": "knee_to_wall",
+  "how": [
+   "Face a wall, toes a hand-width away.",
+   "Drive your knee toward the wall, heel down.",
+   "Come back slowly."
+  ],
+  "works": "ankle bend",
+  "easier": "move the foot closer",
+  "side": "each"
+ },
+ "balance": {
+  "name": "One-leg balance",
+  "fig": "balance",
+  "how": [
+   "Stand near a counter.",
+   "Lift one foot.",
+   "Hold steady."
+  ],
+  "works": "ankle and hip control",
+  "easier": "one finger on the counter",
+  "hold": 1,
+  "side": "each"
+ },
+ "heel_slide": {
+  "name": "Heel slide",
+  "fig": "heel_slide",
+  "how": [
+   "Lie on your back, legs straight.",
+   "Slide one heel toward you.",
+   "Slide it back out."
+  ],
+  "works": "easy knee bend",
+  "easier": "use a sock on a smooth floor",
+  "side": "each"
+ },
+ "walk": {
+  "name": "Easy walk",
+  "fig": "walk",
+  "how": [
+   "Walk at a pace where you can talk.",
+   "Relax your arms.",
+   "Turn back before it builds up."
+  ],
+  "works": "whole body, and it calms a sore back",
+  "easier": "split it into short walks",
+  "mins": 1
+ },
+ "ball_back_shoulder": {
+  "name": "Ball behind the shoulder",
+  "fig": "ball_wall",
+  "how": [
+   "Stand with your back to a wall, a ball between the wall and the meaty part behind your shoulder.",
+   "Lean in until it is firm but bearable, about 5 out of 10.",
+   "Stay still on a sore spot. When it eases, move to the next one."
+  ],
+  "works": "the back of the shoulder, to calm it before you train",
+  "easier": "lean in less",
+  "press": 1,
+  "need": "ball",
+  "swap": null
+ },
+ "ball_chest": {
+  "name": "Ball on the chest muscle",
+  "fig": "ball_chest",
+  "how": [
+   "Face a wall, a ball between the wall and the muscle just below your collarbone.",
+   "Lean in until it is firm but bearable.",
+   "Slowly slide your arm up and down while you hold."
+  ],
+  "works": "the chest muscle in front of the shoulder",
+  "easier": "lean in less",
+  "press": 1,
+  "need": "ball",
+  "swap": null
+ },
+ "ball_upper_back": {
+  "name": "Ball beside the shoulder blade",
+  "fig": "ball_wall",
+  "how": [
+   "Stand with your back to a wall, a ball between the shoulder blade and the spine. Keep it on muscle, not bone.",
+   "Lean in until it is firm but bearable.",
+   "Stay still, breathe out slowly, then move to the next spot."
+  ],
+  "works": "the muscles between the shoulder blades",
+  "easier": "lean in less",
+  "press": 1,
+  "need": "ball",
+  "swap": null
+ },
+ "roll_upper_back": {
+  "name": "Roll the upper back",
+  "fig": "roll_back",
+  "how": [
+   "Lie with a foam roller across your upper back, hands behind your head.",
+   "Lift your hips a little and roll slowly between the shoulder blades.",
+   "Stop at the bottom of the ribs. Stay off the neck and low back."
+  ],
+  "works": "the upper back, so it bends back more easily",
+  "easier": "keep your hips down",
+  "press": 1,
+  "need": "roller",
+  "swap": "chair_extension"
+ },
+ "thumb_traps": {
+  "name": "Squeeze the top of the shoulder",
+  "fig": "press_traps",
+  "how": [
+   "Reach across and take hold of the thick muscle between your neck and shoulder.",
+   "Squeeze until it is firm but bearable. Stay off the front and side of the neck, and stop if you feel dizzy.",
+   "Hold, and slowly tip your head the other way."
+  ],
+  "works": "the muscle on top of the shoulder",
+  "easier": "squeeze more gently",
+  "press": 1
+ },
+ "forearm_press": {
+  "name": "Press along the forearm",
+  "fig": "forearm_press",
+  "how": [
+   "Rest your forearm on a table.",
+   "Press your thumb into the muscle just below the elbow, not on the bone.",
+   "Hold, and slowly open and close your hand."
+  ],
+  "works": "the forearm muscles",
+  "easier": "press more gently",
+  "press": 1
+ },
+ "ball_glute": {
+  "name": "Ball on the buttock",
+  "fig": "ball_low",
+  "how": [
+   "Stand with your back to a wall, a ball between the wall and the meaty part of your buttock.",
+   "Bend your knees a little and lean in until it is firm but bearable.",
+   "Stay still on a sore spot. Stop if anything shoots down your leg."
+  ],
+  "works": "the buttock muscles",
+  "easier": "lean in less",
+  "press": 1,
+  "need": "ball",
+  "swap": null
+ },
+ "roll_thigh": {
+  "name": "Roll the front of the thigh",
+  "fig": "roll_thigh",
+  "how": [
+   "Lie face down on your forearms, a foam roller under one thigh.",
+   "Roll slowly from hip to just above the knee.",
+   "Stop on a sore spot and breathe until it eases."
+  ],
+  "works": "the front of the thigh",
+  "easier": "keep more weight on the other leg",
+  "press": 1,
+  "need": "roller",
+  "swap": null
+ },
+ "roll_hamstring": {
+  "name": "Roll the back of the thigh",
+  "fig": "roll_leg",
+  "how": [
+   "Sit with a foam roller under one thigh, hands behind you.",
+   "Roll slowly between the buttock and just above the knee.",
+   "Stay off the sitting bone and off the back of the knee."
+  ],
+  "works": "the back of the thigh",
+  "easier": "keep the other foot on the floor",
+  "press": 1,
+  "need": "roller",
+  "swap": null
+ },
+ "roll_calf": {
+  "name": "Roll the calf",
+  "fig": "roll_leg",
+  "how": [
+   "Sit with a foam roller under one calf, hands behind you.",
+   "Roll slowly between the ankle and the thick part of the calf.",
+   "Stay off the back of the knee."
+  ],
+  "works": "the calf",
+  "easier": "keep the other foot on the floor",
+  "press": 1,
+  "need": "roller",
+  "swap": null
+ },
+ "ball_foot": {
+  "name": "Ball under the foot",
+  "fig": "ball_foot",
+  "how": [
+   "Sit down and put a ball under your bare foot.",
+   "Roll slowly from the front of the heel to the ball of the foot.",
+   "Slow down over sore spots."
+  ],
+  "works": "the sole of the foot",
+  "easier": "press more lightly",
+  "press": 1,
+  "need": "ball",
+  "swap": null
+ },
+ "doorway_stretch": {
+  "name": "Doorway chest stretch",
+  "fig": "doorway",
+  "how": [
+   "Put your forearm on a door frame, elbow a little below shoulder height.",
+   "Step through until you feel a pull across the chest, not in the joint.",
+   "Hold and keep breathing."
+  ],
+  "works": "the chest and front of the shoulder",
+  "easier": "step through less",
+  "hold": 1,
+  "side": "each"
+ },
+ "cross_body": {
+  "name": "Arm across the chest",
+  "fig": "cross_body",
+  "how": [
+   "Bring one arm across your chest.",
+   "Use the other hand to draw it closer, holding above the elbow.",
+   "Hold and keep breathing."
+  ],
+  "works": "the back of the shoulder",
+  "easier": "pull less",
+  "hold": 1,
+  "side": "each"
+ },
+ "stick_turnout": {
+  "name": "Stick turn-out",
+  "fig": "arm_turnout",
+  "how": [
+   "Hold a stick in both hands, elbows bent and tucked in.",
+   "Use the good arm to push the sore hand outward, slowly.",
+   "Hold at the edge of the pull, then come back."
+  ],
+  "works": "turning the shoulder outward",
+  "easier": "push less far",
+  "hold": 1
+ },
+ "neck_tilt": {
+  "name": "Ear to shoulder",
+  "fig": "neck_tilt",
+  "how": [
+   "Sit tall and let one shoulder drop.",
+   "Tip your ear toward the other shoulder.",
+   "Hold where you feel a light pull. Do not pull with your hand."
+  ],
+  "works": "the side of the neck",
+  "easier": "tip less far",
+  "hold": 1,
+  "side": "each"
+ },
+ "hamstring_stretch": {
+  "name": "Lying hamstring stretch",
+  "fig": "ham_stretch",
+  "how": [
+   "Lie on your back and hold behind one thigh.",
+   "Slowly straighten that knee until you feel a pull in the middle of the thigh.",
+   "Hold and keep breathing."
+  ],
+  "works": "the back of the thigh",
+  "easier": "keep the knee more bent",
+  "hold": 1,
+  "side": "each"
+ },
+ "quad_stretch": {
+  "name": "Standing thigh stretch",
+  "fig": "quad_stretch",
+  "how": [
+   "Hold a wall. Bring one heel toward your buttock and take hold of the ankle.",
+   "Keep your knees together and tuck your tailbone under.",
+   "Hold and keep breathing."
+  ],
+  "works": "the front of the thigh",
+  "easier": "loop a towel round your ankle",
+  "hold": 1,
+  "side": "each"
+ },
+ "knee_hug": {
+  "name": "Knee to chest",
+  "fig": "knee_hug",
+  "how": [
+   "Lie on your back.",
+   "Bring one knee toward your chest and hold it there.",
+   "Let it go slowly."
+  ],
+  "works": "the low back and the back of the hip",
+  "easier": "hold behind the thigh",
+  "hold": 1,
+  "side": "each"
+ },
+ "band_turnout": {
+  "name": "Band turn-out",
+  "fig": "arm_turnout",
+  "how": [
+   "Hold a band in both hands, elbows bent and tucked in.",
+   "Turn both hands outward against the band.",
+   "Come back for a count of three."
+  ],
+  "works": "the rotator cuff at the back of the shoulder",
+  "easier": "use a lighter band",
+  "need": "band",
+  "swap": "wall_press"
+ },
+ "overhead_press": {
+  "name": "Light overhead press",
+  "fig": "overhead_press",
+  "how": [
+   "Hold a light weight at your shoulder.",
+   "Press it up until your arm is straight.",
+   "Lower for a count of three."
+  ],
+  "works": "the shoulder, all the way overhead",
+  "easier": "no weight"
+ }
+}

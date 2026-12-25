@@ -1,0 +1,8 @@
+// NOSHIM=1 GL=1 node look8.cjs <w> <h> light|dark <tag>: the You page, a card that points to another chat, and all of Links
+const {run,seed}=require('./h.cjs'),{three,chats}=require('./three.cjs');const [w,h,scheme,tag]=[+process.argv[2]||390,+process.argv[3]||844,process.argv[4]||'light',process.argv[5]||'n'];
+(async()=>{const e=await run(async p=>{p.setDefaultTimeout(9000);const W=t=>p.waitForTimeout(t),shot=async n=>{await W(500);await p.screenshot({path:`look/${tag}8_${n}.png`})},top=(s,y)=>p.evaluate(([s,y])=>document.querySelector(s).scrollTop=y,[s,y]);
+ await seed(p,{rec:three(),chat:undefined,chats:chats()});await p.waitForFunction(()=>document.querySelector('#body.d3'),{timeout:20000}).catch(()=>console.log('no 3D'));
+ if(process.argv[6]!=='short'){await p.click('nav [data-go=issues]');await W(400);await p.locator('.you:visible').first().click();await shot('you');const tabs=await p.locator('#record [role=tab]').allInnerTexts();console.log(tabs);for(let i=1;i<tabs.length;i++){await p.locator('#record [role=tab]').nth(i).click();await shot('you'+i)}}
+ await p.click('nav [data-go=links]');await W(900);for(const y of [0,650,1300,1950]){await top('#links',y);await shot('links'+y)}
+ await p.click('nav [data-go=issues]');await p.click('.iss .ihead');await p.click('.itabs button:has-text("Chat")');await p.fill('#box','my right elbow hurts too');await p.click('#sendb');await W(1500);await shot('rooms');
+},{w,h,scheme,script:['Okay.\n@@@\n{"problem":{"new":true,"region":"arm","side":"right","title":"Right elbow","feel":["aches"],"quote":"my right elbow hurts too","who":"me"}}','ok','ok','ok']});console.log(tag,e.length?e:'no errors')})();

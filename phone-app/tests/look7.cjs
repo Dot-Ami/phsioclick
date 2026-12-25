@@ -1,0 +1,8 @@
+// GL=1 node look7.cjs <w> <h> light|dark <tag>: the exercise pages, the library and the player
+const {run,seed}=require('./h.cjs'),{three,chats}=require('./three.cjs');const [w,h,scheme,tag]=[+process.argv[2]||390,+process.argv[3]||844,process.argv[4]||'light',process.argv[5]||'n'];
+(async()=>{const e=await run(async p=>{p.setDefaultTimeout(9000);const W=t=>p.waitForTimeout(t),shot=async n=>{await W(500);await p.screenshot({path:`look/${tag}7_${n}.png`})},down=(s,y)=>p.evaluate(([s,y])=>{const e=[...document.querySelectorAll(s)].at(-1);e.scrollTop=y},[s,y]);
+ await seed(p,{rec:three(),chat:undefined,chats:chats()});await p.waitForFunction(()=>document.querySelector('#body.d3'),{timeout:20000}).catch(()=>console.log('no 3D'));
+ await p.click('nav [data-go=issues]');await p.click('.iss .ihead');await p.click('.itabs button:has-text("Routine")');await W(1500);await shot('routine');await p.click('#routine .item >> nth=0');await W(2500);await shot('move');await down('.page .pbody',480);await shot('move2');await down('.page .pbody',1150);await shot('move3');await p.click('.page .phead button');
+ await p.click('nav [data-go=learn]');await p.click('#learn [role=tab]:has-text("Exercises")');await W(2500);await shot('lib');await p.click('#learn .chip:has-text("Stretch")');await W(1500);await shot('lib2');
+ await p.click('nav [data-go=today]');await W(400);await shot('today');const b=p.locator('#today .chip.main').first();if(await b.count()){await b.click();await W(2500);await shot('play');await down('#play .mid',420);await shot('play2')}else console.log('no start',await p.locator('#today').innerText());
+},{w,h,scheme});console.log(tag,e.length?e:'no errors')})();
