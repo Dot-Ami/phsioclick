@@ -108,7 +108,8 @@ def bones(r):
     if k == 'S': return ['Sacrum']
     if k == 'C': return ['Axis (C2)' if i == 3 else f'Vertebra C{i-1}', 'Vertebra T1' if i == 8 else f'Vertebra C{i}']
     nxt = {'T12': 'Vertebra L1', 'L5': 'Sacrum'}.get(r, f'Vertebra {k}{i+1}'); return [f'Vertebra {k}{i}', nxt]
-R = {k: {'s': foot(k, v['skin']), 'd': [z for z in foot(k, v['deep']) if z not in foot(k, v['skin'])], 'm': drives(v), 'p': [real(x) for x in bones(k)], 'src': src(v['src'])} for k, v in L['roots'].items()}
+CHESTLEVELS = ('C5', 'C6', 'C7', 'C8', 'T1') # the two nerves of the chest muscle come from these. The list of roots leaves them out, and without them the chest and the shoulder would look as if they had different levels.
+R = {k: {'s': foot(k, v['skin']), 'd': [z for z in foot(k, v['deep']) if z not in foot(k, v['skin'])], 'm': sorted({*drives(v), *(['chest'] if k in CHESTLEVELS else [])}), 'p': [real(x) for x in bones(k)], 'src': src(v['src'])} for k, v in L['roots'].items()}
 
 # ---- pain felt somewhere else. Rows marked check are only ever used to say "get this checked".
 FITS = {'Deep buttock muscles near the sciatic nerve': ['hipnerve'], 'Hip joint': ['hipjoint'], 'Hip joint felt at the knee': ['hipjoint'], 'Space under the roof of the shoulder (cuff tendons)': ['cuff'], 'Main shoulder joint when it is worn': ['frozen'], 'Side of the hip tendons': ['glutetendon'], 'Neck discs, C3 to C7': ['necknerve', 'neckarm'], 'Upper low back discs, L1 to L3': ['sciatica', 'canal'], 'Low back discs in general': ['sciatica', 'canal']} # a row like this needs one of these causes in the running
@@ -133,6 +134,7 @@ import re; dangling = [r['say'] for r in RF if re.search(r'\b(this|these) (small
 # Get this checked. v: 3 and up = something in the row can be an emergency, 2 = soon, 1 = get it looked at. The worst one is always said first.
 # In a row of 3 and up the first sentence is the emergency one. The engine puts that sentence in front of its answer.
 # A third value says how many sentences go in front, when one is not enough. The rows without a source are from the app's own safety list. {} = the spots it is about.
+# ALT: the same warning in other words, for when weakness is part of it. Tingling, numbness and weakness count as one group, side by side.
 CHECK = {
  'stroke': (8, 'Sudden numbness or weakness in the arm and leg on one side can be a stroke: call for help right away. Do that even if it has gone away again.'),
  'heart': (7, 'Chest pressure, or chest, arm or neck pain that comes on with effort, can be your heart: get emergency care now. Heart pain can also be felt in the arms, shoulders, neck, jaw, upper belly or back.'),
@@ -142,7 +144,7 @@ CHECK = {
  'aorta_bulge': (5, 'New, strong back, side or belly pain can be a burst blood vessel: get emergency care now. This matters most if you feel faint, are over 65 or have ever smoked.'),
  'both_legs': (4, 'Tingling in both legs needs emergency care now if you go numb between the legs, lose strength, or have new bladder or bowel trouble. Without those signs, still have it checked soon.'),
  'hands_feet': (4, 'Tingling in both hands and both feet needs a check soon. Go today if your hands get clumsy or your walking gets unsteady. Get emergency care now if you go numb between the legs, lose strength, or have new bladder or bowel trouble.', 3),
- 'weak_legs': (4, 'New weakness in both legs next to a sore back or neck needs emergency care now. The same goes for numbness between the legs and for new bladder or bowel trouble.', 2),
+ 'weak_legs': (4.5, 'New weakness in both legs next to a sore back or neck needs emergency care now. The same goes for numbness between the legs and for new bladder or bowel trouble.', 2),
  'cancer': (2.9, 'You told me about cancer. Have new pain in {} looked at before you compare or test anything.', 2),
  'both_arms': (2, 'Tingling or numbness in both arms or hands needs a check, because it does not always start at the wrists. Go today if your hands get clumsy or your walking gets unsteady.', 2),
  'pancreas': (2, 'Pain from the pancreas is felt in the upper belly and goes through to the back. Strong pain like this needs care now.'),
@@ -151,8 +153,13 @@ CHECK = {
  'gallbladder': (1, 'Gallstone pain in the upper right belly is often felt at the right shoulder blade too, so have it checked. Go right away if you have a fever or yellow skin.'),
  'bowel': (1, 'Bowel pain can be felt all over the belly and may come with back pain, so see a doctor about it. Go sooner if your bowel habits change, you see blood or you lose weight.'),
  'womb': (1, 'If you have a womb: womb and period pain can spread to the low back and upper legs, so have it checked. Go sooner if it is new, strong or getting worse.')}
+ALT = {
+ 'both_legs': ('Tingling or numbness in one leg and weakness in the other can come from the low back, so have it checked today. Get emergency care now if it came on fast, if you go numb between the legs, or if you have new bladder or bowel trouble.', 2),
+ 'weak_legs': ('New weakness in one leg, with tingling or numbness in the other and a sore back or neck, needs emergency care now. The same goes for numbness between the legs and for new bladder or bowel trouble.', 2),
+ 'hands_feet': ('Tingling, numbness or weakness in both arms and both legs needs a check today. Get emergency care now if you lose more strength, go numb between the legs, or have new bladder or bowel trouble.', 2),
+ 'both_arms': ('Weak or tingling arms or hands on both sides need a check soon, because the cause can be in the neck. Go today if it came on fast, if your hands get clumsy or if your walking gets unsteady.', 2)}
 XR = {r['from']['id']: r for r in L['refer'] if r.get('check')}; assert set(CHECK) - set(XR) == {'both_legs', 'both_arms', 'hands_feet', 'weak_legs', 'stroke', 'cancer'}
-CK = [{'id': k, 'v': v, 'to': wide(XR[k]['to'] + (THIGH if k == 'leg_clot' else [])) if k in XR else [], 'say': say or XR[k]['say'], 'src': src(XR[k]['src']) if k in XR else None, **({'f': f[0]} if f else {})} for k, (v, say, *f) in CHECK.items()]
+CK = [{'id': k, 'v': v, 'to': wide(XR[k]['to'] + (THIGH if k == 'leg_clot' else [])) if k in XR else [], 'say': say or XR[k]['say'], 'src': src(XR[k]['src']) if k in XR else None, **({'f': f[0]} if f else {}), **({'alt': {'say': ALT[k][0], 'f': ALT[k][1]}} if k in ALT else {})} for k, (v, say, *f) in CHECK.items()]
 
 # ---- fascia lines. ev is about the tissue being joined, not about pain. Cross lines reach the other side of the body.
 # z: next-door links that the reviews really found, as pairs of tapped spots, with 1 when the link crosses to the other side. The side and spiral lines have none: the review does not say here which of their links it found.

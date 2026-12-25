@@ -1418,8 +1418,9 @@ function drawRoutine() {
     ...(off ? [] : orders(legs?.k !== 'hold')),
     off ? null : quiet ? h('div', { class: 'card day1' }, h('p', {}, t.say), h('button', { class: 'go alt', onclick: () => startRoutine() }, t.k === 'wait' ? 'Do it today anyway' : 'Do it anyway'))
       : h('button', { class: 'go' + (legs ? ' alt' : ''), onclick: () => startRoutine() }, !legs && partOf(r) ? `Carry on, ${doneOf(r)} of ${r.items.length} done` : legs ? legs.k === 'warn' ? 'See the warning' : legs.k === 'card' ? 'Answer it' : legs.k === 'safe' ? 'Answer them' : legs.k === 'hold' ? 'They say I can start' : legs.k === 'yes' ? 'They say it is fine' : legs.k === 'change' ? 'Show me one that fits' : legs.k === 'rest' ? 'Check how it is now' : 'See what has to happen first' : 'Start'),
+    !off && h('p', { class: 'small' }, STOPNOW),
     h('div', { class: 'list' }, ...r.items.map(x => { return h('button', { class: 'item', onclick: () => showMove(x) }, MOVEUI.pic(x.id, { side: MOVEUI.sideOf(x) }), h('div', {}, h('h3', {}, MOVES[x.id].name), h('p', { class: 'small' }, dose(x)), twice(x), x.note && h('p', { class: 'small' }, x.note))); })),
-    r.keep && !off && h('p', {}, r.keep), !off && h('p', { class: 'small' }, STOPNOW),
+    r.keep && !off && h('p', {}, r.keep),
     L && h('div', { class: 'row' }, h('div', {}, h('h3', {}, 'Is it working?'), h('p', { class: 'small' }, L.n <= 0 ? 'Time to check.' : `Check in ${L.n} day${L.n === 1 ? '' : 's'}, or any time.`)), h('button', { class: 'link', onclick: () => checkNow(own) }, 'Check now')),
     !off && h('button', { class: 'go alt', onclick: () => { go('coach'); fillBox('I want to change my routine: '); } }, 'Ask to change it'));
   root.replaceChildren(el);

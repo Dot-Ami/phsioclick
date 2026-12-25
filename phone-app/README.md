@@ -18,7 +18,7 @@ This folder stands on its own. It does not touch the older web app in `bodymap-a
 
 ### How issues stay apart
 
-Every issue has its own space with four tabs: Overview, Chat, Routine and Progress. Its chat, best guess, checks, pain numbers and routine belong to it alone. When you mention another issue in the wrong chat, the app stores it where it belongs and shows a button to that chat. What concerns the whole person (allergies, a doctor's limit, a danger sign) counts everywhere. Two issues only meet on the Links screen.
+Every issue has its own space with four tabs: Overview, Chat, Routine and Progress. Its chat, best guess, checks, pain numbers and routine belong to it alone. When you mention another issue in the wrong chat, the app stores it where it belongs and shows a button to that chat. What concerns the whole person (allergies, a doctor's limit, a danger sign) counts everywhere. Two issues only meet on the Links screen. One more thing joins them: two routines that load the same muscle are put on different days, and the card says so.
 
 ### Inside `site/`
 
@@ -88,6 +88,10 @@ bash all.sh rooms sync_rooms web mem sync take v1 fix_ui fix_brain fix_31 reader
 HANDS=1 node s2.cjs 11 4000     # invented people, does every plan respect every limit
 READ=1 UNDO=1 node fuzz_rooms.cjs 3 400 7   # random taps over many issues at once, many Undos, a second reader that is wrong, late or broken
 GL=1 node pick3.cjs            # taps all over the 3D body: right part, right side
+GL=1 bash all.sh gl_b new_a3    # the moving exercises, the finer spots and the views in 3D
+bash all.sh rooms new_a new_b new_c new_d   # one script per group of repairs
+node taps_d.cjs                 # random taps through whole sessions: put off, carried on, reloaded
+GL=1 node walk_d.cjs 3 390 844 light out/walk   # a picture of every screen, for a look by eye
 node ../brain/reader/risk_unseen.cjs   # pregnancy, weak bones, operations and more, by the fixed words alone
 ```
 
