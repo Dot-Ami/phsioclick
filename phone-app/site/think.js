@@ -70,7 +70,7 @@ const AREA = r => new RegExp(`\\b(${{ shoulder: 'shoulders?|rotator|collar ?bone
 // Every reason that keeps some checks away from this person today. The careful side wins: a "maybe" counts too.
 function barsOf(c, rec) {
   const w = W(), L = [], put = (say, no) => L.push({ say, no }), all = () => true;
-  if (rec.hold) put('You were told to wait with exercise.', all); else if (w?.limitsOpen?.(rec)) put('First I need to know which limits you were given.', all); else if (w?.boneOpen?.(c, rec)) put(w.boneSay(c), all); if (L.length) return L;
+  if (rec.hold) put('You were told to wait with exercise.', all); else if (w?.limitsOpen?.(rec)) put('First I need to know which limits you were given.', all); else if (w?.noTest?.(c, rec)) put(w.noTest(c, rec), all); if (L.length) return L;
   const pain = M.lastGiven?.(rec, c)?.n ?? c.scores?.at(-1)?.pain ?? 0, risk = window.HONEST?.risk || ((re, s) => re.test(s) ? 'yes' : ''), F = M.riskFacts(rec), KEYS = { grim: ['cancer'], weak: ['bones', 'steroid'], op: ['op'], baby: ['baby'], hurt: ['hurt'] }, had = k => F.filter(n => KEYS[k]?.includes(n.own) || risk(HAD[k], n.text) || n.words && risk(HAD[k], n.words)), text = n => `${n.text} ${n.words || ''}`, here = n => n.area === c.region || AREA(c.region).test(text(n)), placed = n => n.area || Object.keys(window.KNOW.REGIONS).some(r => AREA(r).test(text(n)));
   if (pain >= 7) put(`Your pain is ${pain} out of 10 now.`, acts);
   if (c.a?.onset === 'sudden' && c.a?.since === 'new' && M.ago(c.sinceAt || c.at) < 14) put('It only just happened. Give it the first two weeks.', acts);

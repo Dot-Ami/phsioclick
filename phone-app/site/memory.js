@@ -43,7 +43,16 @@ const BY = { said: 'you said', tapped: 'you tapped', test: 'measured', self: 'yo
 // ---------- what was deleted ----------
 // Each delete is kept as an id with its time, never with the words. A later "put it back" wins over it, on every device.
 const hash = s => { let a = 5381, b = 52711; for (let i = 0; i < s.length; i++) { const c = s.charCodeAt(i); a = a * 33 ^ c; b = b * 31 ^ c; } return (a >>> 0).toString(36) + (b >>> 0).toString(36); };
-const keyOf = (k, x) => x.id && k !== 'tests' ? x.id : '#' + hash(JSON.stringify(x));
+const keyOf = (k, x) => k === 'sessions' && !x.id ? '#' + hash(`${x.at}|${x.rid}|${x.cid || ''}`) : x.id && k !== 'tests' ? x.id : '#' + hash(JSON.stringify(x));
+// One session that two phones know, or that an older version kept twice. The newest answer about the morning after counts; without a time on it, the worse one. The longer list of moves stays.
+const AFTER = ['fine', 'better', 'sore', 'worse'];
+function joinSession(o, x) {
+  if (x.next && ((x.nt || 0) > (o.nt || 0) || !x.nt && !o.nt && AFTER.indexOf(x.next) > AFTER.indexOf(o.next))) { o.next = x.next; if (x.nt) o.nt = x.nt; }
+  if ((x.res || []).length > (o.res || []).length) { o.res = x.res; o.at = x.at > o.at ? x.at : o.at; if (x.of) o.of = x.of; else delete o.of; } return o;
+}
+// "2 of 3 moves", and which of them another issue's session had already done that day.
+const doneOnce = (s, rec) => { const y = (s.res || []).filter(x => x.by), c = y.length && (rec.complaints || []).find(c => c.id === y[0].by), n = c ? window.PAT?.name?.(c) || c.title : 'full body routine'; return `${s.of ? `, ${s.res.length} of ${s.of} moves` : ''}${y.length ? `, ${y.length === s.res.length ? 'all' : y.length === 1 ? 'one' : y.length} of them done with your ${n[0].toLowerCase() + n.slice(1)}` : ''}`; };
+const oneOfEach = l => { const m = new Map(); for (const s of l || []) { const k = keyOf('sessions', s); m.has(k) ? joinSession(m.get(k), s) : m.set(k, s); } return [...m.values()]; };
 function cuts(rec) { const m = rec.cuts ||= {}; if (rec.cut) { for (const x of rec.cut) m[x[0] === '{' ? '#' + hash(x) : x] ??= 1; delete rec.cut; } return m; }
 const cut = (rec, key, back) => { const m = cuts(rec), k = Object.keys(m); m[key] = back ? -Date.now() : Date.now(); if (k.length > 500) for (const x of k.sort((a, b) => Math.abs(m[a]) - Math.abs(m[b])).slice(0, k.length - 450)) delete m[x]; };
 const isCut = (rec, key) => cuts(rec)[key] > 0;
@@ -140,7 +149,7 @@ function diff(a, b, by = 'tapped') {
   for (const t of b.tests || []) if (!(A.tests || []).some(x => same(x, t))) put('hands', `${K().TESTS[t.id]?.name || t.id}: ${t.text}.`, { cid: t.cid, ref: keyOf('tests', t), by: 'test' });
   for (const x of b.hands || []) if (!had(A.hands, x.id)) put('hands', `${x.name}: ${x.t}.`, { cid: x.cid, ref: x.id, area: x.area, side: x.side, by: x.who === 'partner' ? 'partner' : 'self' });
   for (const t of b.tries || []) { const o = had(A.tries, t.id); if (same(o, t)) continue; const s = W() ? W().tryLine(t) : t.way; if (o && W() && W().tryLine(o) === s) continue; put('plan', `Tried: ${s}.`, { cid: t.cid, ref: t.id, once: t.id, by: t.by === 'app' ? 'app' : by }); }
-  for (const s of b.sessions || []) if (!(A.sessions || []).some(x => x.at === s.at)) put('plan', `Did a routine session${s.next ? `, and felt ${{ fine: 'fine', better: 'better', sore: 'sore', worse: 'worse' }[s.next] || s.next} after` : ''}.`, { cid: s.cid, ref: s.rid });
+  for (const s of b.sessions || []) if (!(A.sessions || []).some(x => keyOf('sessions', x) === keyOf('sessions', s))) put('plan', `Did a routine session${doneOnce(s, b)}${s.next ? `, and felt ${{ fine: 'fine', better: 'better', sore: 'sore', worse: 'worse' }[s.next] || s.next} after` : ''}.`, { cid: s.cid, ref: s.rid });
   for (const r of K().routines(b)) if (!K().routines(A).some(x => x.id === r.id)) put('plan', `Took on the routine “${r.title}”: ${(r.items || []).map(x => K().MOVES[x.id]?.name).filter(Boolean).join(', ')}.`, { cid: r.cid, ref: r.id });
   for (const n of b.notes || []) { const o = had(A.notes, n.id); const at = { ref: n.id, area: n.area, side: n.side, by: n.by === 'said' ? 'said' : by, q: n.words, kind: n.kind };
     if (!o) put('life', `${KINDS[n.kind]?.n || 'Note'}: ${n.text}`, at); else if (!o.until && n.until) { if (n.wrong) put('life', `Taken back, it was never right: ${n.text}`, at); else if (!n.next) put('life', `No longer true: ${n.text}`, at); } }
@@ -173,6 +182,8 @@ function Story(opt = {}) {
     // Lines from another device or from the database. Newer wins, and a removal always wins.
     blend(l, wiped = 0) { let n = 0; for (const x of l || []) if (x?.id && x.d && (x.t || 0) >= wiped && put(x)) n++; return n; },
     forget(ref) { let n = 0; lines.forEach((l, i) => { if (!l.gone && (l.ref === ref || l.id === ref)) { n++; lines[i] = { id: l.id, t: Date.now(), d: l.d, gone: 1 }; touch(lines[i]); } }); return n; },
+    // A line that was removed by mistake, back as a new one.
+    again(l) { const x = { ...l, id: nid('l') }; put(x); touch(x); return x; },
     // The quote under a line goes when the message it came from goes.
     unquote(ref) { lines.forEach((l, i) => { if (!l.gone && l.ref === ref && l.q) { const { q: _, ...x } = l; lines[i] = { ...x, t: Date.now() }; touch(lines[i]); } }); },
     edit(id, s) { const i = at.get(id) ?? -1; if (i < 0 || lines[i].gone) return; lines[i] = { ...lines[i], s, t: Date.now() }; touch(lines[i]); },
@@ -292,5 +303,5 @@ function risksOf(rec) { const H = window.HONEST, out = {}; if (!H?.RISKS) return
 // Pregnancy and a fresh operation: someone who knows them has to say yes first. A yes counts until they tell me about it anew.
 function needsYes(rec) { const r = risksOf(rec), ago1 = window.THINK?.agoOf, asked = (k, l) => l.find(n => !((rec.yes || {})[k]?.at >= String(n.at || '').slice(0, 10))); const b = r.baby && !((rec.yes || {}).baby?.v !== 'no' && (rec.yes || {}).baby && ago(rec.yes.baby.at) < 90) && asked('baby', r.baby); if (b) return { k: 'baby', n: b, say: 'You told me about a pregnancy. This app is not made for that, so your midwife, doctor or physiotherapist has to say yes to exercises like these first.' };
   const o = (r.op || []).filter(n => { const d = ago1?.(n); return d != null && d <= 92; }), p = asked('op', o); return p ? { k: 'op', n: p, say: 'You told me about an operation in the last three months. Follow the plan your surgeon gave you. I wait until they say you can start.' } : null; }
-window.MEM = { risksOf, riskFacts, needsYes, owns, stem, mend, hash, keyOf, cut, isCut, joinCuts, unpick, lastGiven, dropDay, lateDays, flip, LR, KINDS, GROUPS, TOPICS, BY, TAGS, NEAR, LEVEL3, facts, isNow, stale, addFact, factIs, twin, about, alike, fit, HEALTH, overlap, norm, words, diff, Story, today, checkIn, blendDays, countsAsScore, tidy, doubts, asked, coverage, route, lastDays, dayLine, day, ago, plus, date };
+window.MEM = { joinSession, oneOfEach, risksOf, riskFacts, needsYes, owns, stem, mend, hash, keyOf, cut, isCut, joinCuts, unpick, lastGiven, dropDay, lateDays, flip, LR, KINDS, GROUPS, TOPICS, BY, TAGS, NEAR, LEVEL3, facts, isNow, stale, addFact, factIs, twin, about, alike, fit, HEALTH, overlap, norm, words, diff, Story, today, checkIn, blendDays, countsAsScore, tidy, doubts, asked, coverage, route, lastDays, dayLine, day, ago, plus, date };
 }

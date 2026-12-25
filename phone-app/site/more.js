@@ -24,9 +24,37 @@ let tab = 'you', topic = '', find = '', adding = '', moreDays = 14;
 let cur = null, pageBack = null; const tops = new Map(), broad = matchMedia('(min-width:860px)');
 const nameOf = e => (e.getAttribute('aria-label') || e.placeholder || e.textContent || '').trim().slice(0, 90);
 const under = on => { A.$('#app').inert = on && !broad.matches; for (const s of document.querySelectorAll('.screen:not(#body)')) s.inert = on && broad.matches; };
-// The phone's own Back button closes the page instead of leaving the app.
-const arm = () => { try { if (!history.state?.dot) history.pushState({ dot: 1 }, ''); } catch { /* not allowed here: the button on the page still works */ } };
-addEventListener('popstate', () => { if (cur) return cur.close(); const p = document.querySelector('#play'); if (p) (p.querySelector('.x') || p.querySelector('.foot .go:last-child'))?.click(); });
+// The phone's own Back button goes back one step inside the app: it closes what lies on top (a sheet, a page, a session), then goes to the screen before, and it only leaves from the first screen.
+// way: the screen that was open before each step. Every step is one entry in the browser's history, and the entry knows its number, so the two can't drift apart.
+// All tabs of one issue count as one place. A screen they come back to by themselves cuts the loop: Back goes on from there.
+const way = [], INISSUE = new Set(['coach', 'routine', 'space']); let still = false;
+const placeOf = (to, r) => ({ to: to === 'body' && broad.matches ? 'issues' : to, r, t: A.spaces?.tab }), keyOf = p => INISSUE.has(p.to) ? 'in ' + p.r : p.to, samePlace = (a, b) => keyOf(a) === keyOf(b), placeNow = () => placeOf(A.here(), A.roomOf());
+const enterStep = p => { try { history.pushState({ dot: way.length + 1 }, ''); way.push(p); } catch { /* not allowed here: the buttons on the screen still work */ } };
+// Something opens on top of the screen they are on.
+const arm = () => { const p = placeNow(); if (!(way.length && samePlace(way.at(-1), p) && history.state?.dot === way.length)) enterStep(p); };
+// The app goes to another screen.
+function stepTo(to, r) {
+  const from = placeNow(), next = placeOf(to, r); if (still || samePlace(from, next)) return; const j = way.findIndex(p => samePlace(p, next));
+  if (j >= 0) for (let i = j; i < way.length; i++) way[i] = next; else if (!way.length || !samePlace(way.at(-1), from)) enterStep(from); else way[way.length - 1] = from;
+}
+// Moves without leaving a step behind, for what the app does by itself when it opens.
+const quietly = f => { still = true; try { f(); } finally { still = false; } };
+// Closes what lies on top. Says whether there was something.
+function closeTop() {
+  const o = document.querySelector('body > .over .x'), s = cur?.e.querySelector('.sheet'), p = document.querySelector('#play'); if (o) return o.click(), true; if (s) return s.remove(), true; if (cur) return cur.close(), true;
+  if (p) return (p.querySelector('.x') || p.querySelector('.foot .go:last-child'))?.click(), true; return !!A.undock?.();
+}
+const goPlace = p => { const gone = INISSUE.has(p.to) && p.r !== 'gen' && !A.byId(p.r); if (p.to === 'space' && p.t) A.spaces.open(p.t); if (gone) A.go('issues'); else INISSUE.has(p.to) ? A.go(p.to, p.r) : A.go(p.to); };
+for (let i = history.state?.dot || 0; i > 0; i--) way.push(placeNow()); // the page was loaded again: these steps are from before
+let going = false;
+addEventListener('popstate', () => {
+  const n = history.state?.dot || 0; if (going) { going = false; if (!n) history.back(); return; } if (n >= way.length) { while (way.length < n) way.push(placeNow()); return; }
+  const here = placeNow(), was = way.slice(), lost = was[n]; way.length = n; if (closeTop()) { if (!samePlace(lost, here)) enterStep(lost); return; }
+  let m = n; while (m >= 0 && samePlace(was[m], here)) m--; if (m < 0) { if (n) { going = true; history.go(-n); } else history.back(); return; } // nothing before this: leave, as they asked
+  for (let i = m; i < n; i++) way[i] = was[m]; quietly(() => goPlace(was[m]));
+});
+// The issue this screen was opened from, if it was one.
+const cameFrom = () => { const p = way.findLast(p => p && !samePlace(p, placeNow())); return p && INISSUE.has(p.to) && A.byId(p.r) ? p : null; };
 // Takes the page away and goes nowhere. For when the app itself moves on.
 function shut() { if (!cur) return; const c = cur; cur = null; tops.set(c.title, c.e.querySelector('.pbody').scrollTop); c.e.remove(); removeEventListener('keydown', c.esc); c.clean?.(); under(false); }
 function page(title, body, { foot, back = 'Back', onclose, up, clean, keep } = {}) {
@@ -40,7 +68,7 @@ function page(title, body, { foot, back = 'Back', onclose, up, clean, keep } = {
 // A screen that is drawn again keeps the place of whoever was typing or tabbing through it.
 function steady(root, draw, or) {
   const el = root.contains(document.activeElement) ? document.activeElement : null, tag = el?.tagName, nm = el && nameOf(el), like = () => [...root.querySelectorAll(tag)].filter(x => nameOf(x) === nm), n = el ? like().indexOf(el) : 0, at = el && /INPUT|TEXTAREA/.test(tag) ? [el.selectionStart, el.selectionEnd] : null;
-  draw(); if (!el || root.contains(el)) return; const l = like(), to = l[n] || l[0] || root.querySelector(or); if (!to) return; to.focus({ preventScroll: true }); if (at?.[0] != null && l.length) try { to.setSelectionRange(...at); } catch { /* not a text box */ }
+  draw(); if (!el || root.contains(el)) return; const l = like(), to = l[n] || l[0] || root.querySelector(or); if (!to) return; if (to.tabIndex < 0) to.tabIndex = -1; to.focus({ preventScroll: true }); if (at?.[0] != null && l.length) try { to.setSelectionRange(...at); } catch { /* not a text box */ }
 }
 // Words in a box that is not saved yet. The screen is not drawn again over them.
 const typing = sel => [...document.querySelectorAll(`${sel} input:not([type=search]):not([type=checkbox]):not([type=range]), ${sel} textarea`)].some(x => x.value.trim());
@@ -54,7 +82,8 @@ const seg = (opts, val, on, label) => h('div', { class: 'chips', role: 'group', 
 let draft = null;
 function quick({ up } = {}) {
   if (A.blocked()) { A.spaces.warn(); return toast('Your warning comes first'); }
-  const on = M.day(), t = M.today(A.rec) || {}, start = { p: { ...(t.p || {}) }, sl: t.sl ?? null, ld: t.ld ?? null, st: t.st ?? null, tg: [...(t.tg || [])] }, kept = draft?.on === on ? draft : null, d = kept ? kept.d : { ...start, p: { ...start.p }, tg: [...start.tg] }, cs = live(), txt = h('textarea', { class: 'num', rows: 2, style: 'height:auto', 'aria-label': 'Anything else?', placeholder: 'New pain, new shoes, a hard week, a good day…' }); if (kept?.text) txt.value = kept.text;
+  const on = M.day(), t = M.today(A.rec) || {}, start = { p: { ...(t.p || {}), ...Object.fromEntries(live().map(c => [c.id, M.lastGiven(A.rec, c)]).filter(([, b]) => b?.at === on).map(([k, b]) => [k, b.n])) }, sl: t.sl ?? null, ld: t.ld ?? null, st: t.st ?? null, tg: [...(t.tg || [])] }, kept = draft?.on === on ? draft : null, d = kept ? kept.d : { ...start, p: { ...start.p }, tg: [...start.tg] }, cs = live(), txt = h('textarea', { class: 'num', rows: 2, style: 'height:auto', 'aria-label': 'Anything else?', placeholder: 'New pain, new shoes, a hard week, a good day…' }); if (kept?.text) txt.value = kept.text;
+  for (const c of live()) { const b = M.lastGiven(A.rec, c); if (b?.at === on && start.p[c.id] == null) { start.p[c.id] = b.n; if (!kept || kept.d.p[c.id] === undefined) d.p[c.id] = b.n; } } // a number given in the chat today is marked here too
   const last = c => { const b = M.lastGiven(A.rec, c); return b ? b.at === on ? 'You gave this one today' : `Last: ${b.n}, ${nice(b.at)}` : 'No number yet'; };
   // One scale is open at a time. A number closes it and opens the next issue that has none.
   const rows = cs.map(c => { const val = h('b', { class: 'qv' }), scale = h('div', { hidden: true }, h('div', { class: 'scale eleven', role: 'group', 'aria-label': `${nm(c)}, pain from 0, none, to 10, the worst` }, ...Array.from({ length: 11 }, (_, n) => h('button', { class: 'chip', type: 'button', onclick: () => { d.p[c.id] = d.p[c.id] === n ? null : n; show(); if (d.p[c.id] != null) open(rows.find(r => r !== me && d.p[r.c.id] == null) || null); } }, String(n)))), h('div', { class: 'ends', 'aria-hidden': 'true' }, h('span', {}, '0 is none'), h('span', {}, '10 is the worst'))), head = h('button', { class: 'qhead', type: 'button', 'aria-expanded': 'false', onclick: () => open(scale.hidden ? me : null) }, h('i', { class: 'hue', 'aria-hidden': 'true' }), h('span', {}, h('b', {}, nm(c)), h('span', { class: 'small', style: 'display:block' }, last(c))), val);
@@ -86,10 +115,10 @@ function saveDay(d, text, pg, on) {
 // ---------- the record ----------
 const TABS = [['you', 'About you'], ['story', 'Story'], ['links', 'Patterns']];
 function drawRecord(old) {
-  const root = A.$('#record'), rec = A.rec, keep = root.scrollTop, any = A.any();
+  const root = A.$('#record'), rec = A.rec, from = cameFrom(), keep = root.scrollTop, any = A.any();
   const tabs = h('div', { class: 'tabs', role: 'tablist', 'aria-label': 'Your record' }, ...TABS.map(([k, t]) => h('button', { role: 'tab', 'aria-selected': String(tab === k), onclick: () => { if (k !== tab && unsaved()) toast(NOTYET); tab = k; adding = ''; drawRecord(A.parts()); root.scrollTop = 0; } }, t)));
   const body = !any ? [h('p', {}, 'Nothing yet. Tap your body or talk to your coach, and it will keep notes here for you to check.')] : tab === 'story' ? story() : tab === 'links' ? patterns() : you(old);
-  steady(root, () => root.replaceChildren(h('div', { class: 'pad' }, h('div', {}, h('h1', {}, 'You'), h('p', { class: 'small', style: 'margin-top:6px' }, A.where())), any && tabs, ...body)), '[aria-selected=true]'); root.scrollTop = keep;
+  steady(root, () => root.replaceChildren(h('div', { class: 'pad' }, from && h('button', { class: 'link backto', onclick: () => goPlace(from) }, `‹ Back to ${A.short(A.byId(from.r))}`), h('div', {}, h('h1', {}, 'You'), h('p', { class: 'small', style: 'margin-top:6px' }, A.where())), !!any && tabs, ...body)), '[aria-selected=true]'); root.scrollTop = keep;
 }
 const updated = () => { const t = M.today(A.rec); return t && Object.keys(t).some(k => k !== 't' && k !== 'p' && k !== 'tg' && t[k] != null || k === 'p' && Object.keys(t.p).length || k === 'tg' && t.tg.length); };
 // Into the chat of this issue, with its next question ready.
@@ -173,7 +202,7 @@ function fact(n) {
 }
 function edit(n, e, quiet) { const k = 'edit:' + n.id, put = () => { const v = i.value.trim(); hold(k); if (!v || v === n.text) return drawRecord(A.parts()); const r = M.factIs(A.rec, n.id, 'changed', v); A.save(); drawRecord(A.parts()); toast(r === n ? 'Changed' : 'Changed. I kept the old one in your story'); typed(v, r, n); }, i = h('input', { class: 'num', value: held[k]?.text || n.text, 'aria-label': 'What is true now?', oninput: e => hold(k, { text: e.target.value }), onkeydown: enter(() => put()) }); e.replaceChildren(h('label', { class: 'f' }, 'What is true now?', i), h('div', { class: 'acts' }, h('button', { class: 'link', onclick: put }, 'Save'), h('button', { class: 'link', onclick: () => { hold(k); drawRecord(A.parts()); } }, 'Never mind'))); if (!quiet) i.focus(); }
 function addBox(g) {
-  const key = 'add:' + g, was = held[key]; let kind = was?.kind || Object.keys(M.KINDS).find(k => M.KINDS[k].group === g), area = was?.area || ''; const ex = { injury: 'Broke my left ankle in 2019', condition: 'Diabetes, type 2', medicine: 'Blood thinner since March', history: '', belief: 'I think it is my rotator cuff', work: 'Desk job, 9 hours a day', sleep: 'About 6 hours a night', stress: 'Moving house this month', event: 'New running shoes last week', training: 'Gym 3 times a week, heavy bench', goal: 'Ten pull-ups by summer', equipment: 'One band and two 10 kg dumbbells', preference: 'I hate lunges', weight: '82 kg', meal: '', other: '' };
+  const key = 'add:' + g, was = held[key]; let kind = was?.kind || Object.keys(M.KINDS).find(k => M.KINDS[k].group === g), area = was?.area || ''; const ex = { injury: 'Broke my left ankle in 2019', condition: 'Diabetes, type 2', medicine: 'Blood thinner since March', history: '', belief: 'I think it is my rotator cuff', work: 'Desk job, 9 hours a day', sleep: 'About 6 hours a night', stress: 'Moving house this month', event: 'New running shoes last week', training: 'Gym 3 times a week, heavy bench', goal: 'Ten pull-ups by summer', equipment: 'One band and two 20-pound dumbbells', preference: 'I hate lunges', weight: '82 kg', meal: '', other: '' };
   const i = h('input', { class: 'num', 'aria-label': 'What should I remember?', placeholder: ex[kind], value: was?.text || '', oninput: () => note(), onkeydown: enter(() => save()) }), note = () => hold(key, { text: i.value, kind, area }), kinds = Object.entries(M.KINDS).filter(([k, x]) => x.group === g && k !== 'history');
   const save = () => { const t = i.value.trim(); if (!t) return toast('Write it in the box'); hold(key); const r = M.addFact(A.rec, { kind, text: t, by: 'tapped', ...(area ? { area } : {}) }); adding = ''; typed(t, r?.note); if (A.here() === 'record') drawRecord(A.parts()); toast(r.how === 'again' ? 'I knew that one. Date refreshed' : 'Saved'); };
   return h('div', { class: 'card add1', style: 'margin:8px 0' }, kinds.length > 1 && h('div', { class: 'chips' }, ...kinds.map(([k, x]) => h('button', { class: 'chip', 'aria-pressed': String(k === kind), onclick: e => { kind = k; i.placeholder = ex[k]; note(); for (const b of e.currentTarget.parentNode.children) b.setAttribute('aria-pressed', String(b === e.currentTarget)); } }, x.n))), i, g === 'health' && h('label', { class: 'f' }, 'Which part of the body? (if any)', h('select', { class: 'num', onchange: e => { area = e.target.value; note(); } }, h('option', { value: '' }, 'The whole body'), ...Object.entries(REGIONS).map(([k, n]) => h('option', { value: k, selected: k === area }, n)))), h('button', { class: 'go', onclick: save }, 'Save'));
@@ -227,7 +256,7 @@ function healthPage(up) {
 // ---------- hands-on checks ----------
 // One check at a time, each picked because it would tell the most right now. The person can stop after any of them.
 let partner = null;
-const NOTNOW = 'Leave these checks for now if you just fell or had an accident, if the spot is hot and swollen, if something may be broken, or if a doctor told you to wait or to keep weight off it.';
+const NOTNOW = 'Not now if you just fell or had an accident, if it is hot and swollen, if something may be broken, or if a doctor said to wait or to keep weight off it.';
 function check(c, opt = {}) {
   if (A.blocked()) { A.go('coach'); return toast('Your warning comes first'); } if (A.unasked(c)) { talk(c); return toast('First the safety questions'); }
   if (!c.judged) { talk(c); return toast('First a few questions'); }
@@ -236,11 +265,11 @@ function check(c, opt = {}) {
   const ask = () => { const pg = page('Is someone there to help?', [h('p', { class: 'small' }, `For ${A.spaces.yours(c)}`), h('p', {}, 'The next check needs a second pair of hands. A partner or friend can do it. I tell them exactly what to do. Without help I pick one you can do alone.'), h('div', { class: 'list' }, h('button', { class: 'go', onclick: () => { partner = true; next(); } }, 'Yes, they are here'), h('button', { class: 'go alt', onclick: () => { partner = false; next(); } }, 'No, just me')), h('p', { class: 'small' }, NOTNOW)], { back: n ? 'Stop here' : 'Back', up: opt.up, onclose: finish }); };
   const next = () => {
     const one = opt.x && !n && opt.x, q = one ? { x: one, why: 'You picked this one. I say what your answer means after you give it.' } : T.nextCheck(c, A.rec, { partner: partner !== false }); if (!q || n >= 4 && !opt.more) return done(q); if (partner === null && q.x.who === 'partner') return ask(); // asked only when the next check needs it
-    const x = q.x, m = x.region === c.region && x.neighbour;
+    const x = window.KNOW.noSides(c, q.x), m = x.region === c.region && x.neighbour;
     const skip = () => { (A.rec.skipEx ||= []).push(x.id); A.rec.skipEx = A.rec.skipEx.slice(-40); A.save(); opt.x = null; next(); }, run = {}, fig = A.moves.look(x.id, { side: c.side, who: x.who, name: x.name, alt: () => mini(x.zones || []) });
-    page(x.name, [h('p', { class: 'small' }, `For ${A.spaces.yours(c)}. ${q.why}`), x.who === 'partner' && h('p', {}, h('span', { class: 'tag' }, 'For your partner to read')),
+    page(x.name, [h('p', { class: 'small' }, `For ${A.spaces.yours(c)}. ${window.KNOW.noSide(c, q.why)}`), x.who === 'partner' && h('p', {}, h('span', { class: 'tag' }, 'For your partner to read')),
       // Who should not do it comes before how to do it.
-      h('div', { class: 'card halt' }, h('h3', {}, 'Not for everyone'), !n && h('p', {}, NOTNOW), x.not_if && h('p', {}, x.not_if), h('button', { class: 'link', onclick: skip }, 'That is me, skip this check')), fig.el,
+      h('div', { class: 'card halt' }, h('h3', {}, 'Not for everyone'), x.not_if && h('p', {}, x.not_if), !n && h('p', { class: 'small' }, NOTNOW), h('button', { class: 'link', onclick: skip }, 'That is me, skip this check')), fig.el,
       h('p', {}, h('b', {}, 'Get ready. '), x.setup), h('ol', { class: 'steps' }, ...x.do.map(t => h('li', {}, t))), x.stop && h('p', { class: 'stopat' }, x.stop), ...[].concat(x.clock || []).map((k, i) => A.moves.clock(run, i, k.s || k, { what: k.t })), h('div', { class: 'see' }, h('b', {}, x.who === 'partner' ? 'What to look and feel for. ' : 'What to notice. '), x.look), x.normal && h('p', {}, h('b', {}, 'Ordinary: '), x.normal),
       h('h2', {}, 'What did you find?'), h('div', { class: 'list' }, ...x.answers.map(a => h('button', { class: 'go alt left', onclick: () => answer(x, a) }, a.t)), h('button', { class: 'link', onclick: skip }, 'Skip this one'))], { back: 'Stop here', up: opt.up, clean: fig.stop, onclose: finish });
   };
@@ -309,5 +338,5 @@ function sheetText(one) {
 }
 function sheet(one, up) { const t = sheetText(one), e = h('pre', { class: 'sheettext' }, t); page('Your page', [h('p', {}, 'Show it on your phone, or copy it into an email. The app’s guess is on it, but last, so they can look with fresh eyes.'), e], { up, foot: h('button', { class: 'go', onclick: () => navigator.clipboard.writeText(t).then(() => toast('Copied'), () => { getSelection().selectAllChildren(e); toast('Copy was blocked. The text is selected') }) }, 'Copy it') }); }
 
-return { chart, doubtCard, addWay, nextCard, handsList, allChecks, added, saveDay, patterns, page, forget, unsaved, shut, arm, sure, typing, seekIn, quick, drawRecord, drawLearn, problem, check, muscle, muscleFor, sheet, sheetText, updated, named, linesOf, openStory, boardView, open: t => { tab = t; }, mini };
+return { chart, doubtCard, addWay, nextCard, handsList, allChecks, added, saveDay, patterns, page, steady, forget, unsaved, shut, arm, stepTo, quietly, sure, typing, seekIn, quick, drawRecord, drawLearn, problem, check, muscle, muscleFor, sheet, sheetText, updated, named, linesOf, openStory, boardView, open: t => { tab = t; }, mini };
 };
