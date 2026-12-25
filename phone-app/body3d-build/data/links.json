@@ -3804,6 +3804,34 @@
   },
   {
    "a": "shoulder",
+   "b": "shoulder",
+   "same": false,
+   "opposite": true,
+   "ev": "weak",
+   "say": "In one study of 223 people with a frozen shoulder, 1 in 5 had it in both shoulders. It did not show that one sets off the other.",
+   "dir": "unclear",
+   "test": null,
+   "src": {
+    "t": "Frozen shoulder over the years, 2008",
+    "u": "https://doi.org/10.1016/j.jse.2007.05.009"
+   }
+  },
+  {
+   "a": "arm",
+   "b": "arm",
+   "same": false,
+   "opposite": true,
+   "ev": "moderate",
+   "say": "A review found that carpal tunnel trouble is in both hands more often than in one, in about 6 of 10 people. It did not show that one hand sets off the other.",
+   "dir": "unclear",
+   "test": null,
+   "src": {
+    "t": "Carpal tunnel trouble in both hands, 2018",
+    "u": "https://doi.org/10.1016/j.pjnns.2017.09.009"
+   }
+  },
+  {
+   "a": "shoulder",
    "b": "arm",
    "same": false,
    "opposite": false,

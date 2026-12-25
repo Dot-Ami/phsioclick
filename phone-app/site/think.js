@@ -23,7 +23,7 @@ function handsOn(c, rec, id, has) {
 }
 function rank(c, rec, opt = {}) {
   const has = opt.has || K.clues(c, rec), here = K.score(c, rec, has).map(x => ({ ...x, home: true })), ids = new Set(here.map(x => x.p.id)), out = here;
-  for (const [id, area] of FELT[c.region] || []) { const p = cause(id); if (!p || ids.has(id)) continue; const near = (rec.complaints || []).some(o => o.id !== c.id && o.status !== 'gone' && o.region === area && (!o.side || !c.side || o.side === c.side || [o.side, c.side].includes('both'))), old = M.facts(rec).some(n => n.kind === 'injury' && n.area === area), nerve = ['necknerve', 'sciatica'].includes(id), sign = ['where.tingle', 'where.far', 'feel.tingling or numb'].filter(k => has.has(k)), ho = opt.noHands ? { n: 0, yes: [], no: [] } : handsOn(c, rec, id, has);
+  for (const [id, area] of FELT[c.region] || []) { const p = cause(id); if (!p || ids.has(id)) continue; const near = (rec.complaints || []).some(o => o.id !== c.id && o.status !== 'gone' && o.region === area && (!o.side || !c.side || o.side === c.side || /both|middle/.test(o.side + c.side))), old = M.facts(rec).some(n => n.kind === 'injury' && n.area === area), nerve = ['necknerve', 'sciatica'].includes(id), sign = ['where.tingle', 'where.far', 'feel.tingling or numb'].filter(k => has.has(k)), ho = opt.noHands ? { n: 0, yes: [], no: [] } : handsOn(c, rec, id, has);
     let n = NEXTDOOR + (near ? 2 : 0) + (old ? 1 : 0) + (nerve && sign.length ? 3 : 0) + (id === 'necknerve' && has.has('worse.neck') ? 3 : 0) + (id === 'hipjoint' && has.has('step.yes') ? 2 : 0) + ho.n; const yes = [...(near ? [[`your ${K.REGIONS[area].toLowerCase()} is sore too`, 2]] : []), ...(nerve && sign.length ? [['it travels, tingles or feels numb', 3]] : []), ...ho.yes];
     out.push({ p, n, yes: yes.sort((x, y) => y[1] - x[1]).slice(0, 3).map(x => x[0]), no: ho.no.slice(0, 3).map(x => x[0]), home: false, area }); }
   const w = out.map(x => Math.exp(HEAT * x.n)), sum = w.reduce((a, b) => a + b, 0) + Math.exp(HEAT * OTHER); out.forEach((x, i) => { x.share = w[i] / sum; });
@@ -32,7 +32,8 @@ function rank(c, rec, opt = {}) {
 // Has something been felt or moved that backs this cause? Answers alone put the right cause first in about half of the invented cases I was tested on, so "fits best" has to be earned by a check.
 const backed = (c, rec, id) => handsOn(c, rec, id).n >= 2 || [...K.clues(c, rec)].some(k => k.startsWith('t.') && (cause(id)?.fit[k] || 0) >= 2);
 // The words for it. Never a percentage: these shares are my own scale, not a measured chance.
-const band = (x, i, l, ok) => i === 0 && x.share >= .55 && x.share >= 2 * (l[1]?.share || 0) ? ok ? 'fits best' : 'best guess so far' : x.share >= .2 ? 'possible' : x.share >= .07 ? 'less likely' : 'unlikely';
+// One set of words for how sure I am, on every screen: fits best, best guess so far, possible fit, less likely, unlikely.
+const band = (x, i, l, ok) => i === 0 && x.share >= .55 && x.share >= 2 * (l[1]?.share || 0) ? ok ? 'fits best' : 'best guess so far' : x.share >= .2 ? 'possible fit' : x.share >= .07 ? 'less likely' : 'unlikely';
 const board = (c, rec) => { const l = rank(c, rec), show = l.filter((x, i) => i === 0 && x.share > l.other * .6 || x.share >= .07 && (x.home || x.yes.length)).slice(0, 5); return { list: show.map(x => ({ ...x, how: band(x, l.indexOf(x), l, l.indexOf(x) === 0 && backed(c, rec, x.p.id)) })), other: l.other, lost: !show.length || l[0].share < l.other }; };
 
 // ---------- questioning itself ----------

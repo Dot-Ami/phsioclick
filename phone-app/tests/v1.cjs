@@ -5,7 +5,7 @@ const {run,seed,st,nav,rec,knee,ses,rt,say,day}=require('./h.cjs');const fails=[
  ok(await p.locator('nav button:not(.t)').count()===5,'five tabs');
  await p.click('nav [data-go=body]');ok(await p.locator('#dayb').isVisible(),'quick update button on the body screen');
  await p.click('#dayb');await p.waitForTimeout(200);ok(await p.locator('.page h1').innerText()==='How is today?','quick update opens');
- await p.locator('.scale.eleven button').nth(4).click();await p.locator('.page button:has-text("Badly")').click();await p.locator('.page button:has-text("Hard")').click();await p.locator('.pfoot button').click();await p.waitForTimeout(250);
+ await p.locator('.scale.eleven button').nth(4).click();ok(!await p.locator('.page button:has-text("Badly")').isVisible(),'sleep and stress wait in a fold');await p.locator('.page .habits summary').click();await p.locator('.page button:has-text("Badly")').click();await p.locator('.page button:has-text("Hard")').click();await p.locator('.pfoot button').click();await p.waitForTimeout(250);
  let s=await st(p);const d=Object.values(s.rec.days||{})[0];ok(d&&d.p.c1===4&&d.sl===1&&d.ld===3,'day saved '+JSON.stringify(d));
  await p.click('nav [data-go=issues]');let t=await p.locator('#issues').innerText();ok(/Your issues/.test(t)&&/Left knee/.test(t),'the issues screen');ok(/best guess so far/i.test(t)||/possible/i.test(t),'guess wording: '+(t.match(/(Best guess so far|Fits best|Possible)[^\n]*/)||[])[0]);
  await nav(p,'Record');for(const n of ['Story','Patterns','About you']){await p.locator(`.tabs button:has-text("${n}")`).click();await p.waitForTimeout(120);const x=await p.locator('#record').innerText();ok(x.length>60,n+' tab draws: '+x.replace(/\n+/g,' | ').slice(0,260));}

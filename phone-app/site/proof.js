@@ -3,6 +3,8 @@
 // w: from -3 (likely sets it back) to 3 (first choice). Our reading of the studies, not a number from any study.
 // say: the reason, in plain words. g: how good the proof is, A to D. Last two: what the study is, and its PubMed or PMC number.
 const STUDY = {}, f = (w, say, g, t, id) => { if (id) STUDY[id] = { t, u: /^PMC/.test(id) ? `https://pmc.ncbi.nlm.nih.gov/articles/${id}/` : `https://pubmed.ncbi.nlm.nih.gov/${id}/` }; return { w, say, g, s: id || null }; };
+// Some studies were on people whose pain was new, or old. Told to someone who is not like them, the line says so. First match counts.
+const or = (e, ...alt) => ({ ...e, alt });
 const NERVE_STRETCH = 'The sore part may be a nerve, not a short muscle. A hard stretch can pull on it. That is reasoning, not proof.';
 const FIT = {
   // nothing fits well yet: the general case
@@ -37,16 +39,16 @@ const FIT = {
   necknerve: {
     move: f(1.7, 'Small, easy neck movement is the usual gentle start. It hasn’t been tested on its own.', 'D'),
     ease: f(1, 'Skip the positions that send it down your arm. Many of these settle, but it can take months.', 'D'),
-    load: f(1.5, 'Neck strength work in the early weeks helped new arm pain settle faster. A physiotherapist guided it, so that is the way to start it.', 'B', 'Trial of 205 people with new arm pain from the neck', 'PMC2758937'),
+    load: or(f(1.5, 'Neck strength work in the early weeks helped new arm pain settle faster. A physiotherapist guided it, so that is the way to start it.', 'B', 'Trial of 205 people with new arm pain from the neck', 'PMC2758937'), ['since.long', 'Neck strength work helped arm pain that was new. Yours has been there longer, so this is a good guess. A physiotherapist guided it, so that is the way to start it.']),
     hands: f(1, 'Hands-on care can add a little, once someone has checked your strength and feeling.', 'C', 'Review of joint and nerve work', '40576779'),
     stretch: f(-1, NERVE_STRETCH, 'D', 'Review of nerve glides and nerve stretching', '35710209'),
     press: f(-1, 'No study tests pressing here, and a sore nerve can react to it.', 'D'),
-    support: f(0, 'A collar plus rest for three weeks helped in one trial, but a professional has to fit it and wean you off it.', 'B', 'Trial of 205 people with new arm pain from the neck', 'PMC2758937'),
+    support: or(f(0, 'A collar plus rest for three weeks helped in one trial, but a professional has to fit it and wean you off it.', 'B', 'Trial of 205 people with new arm pain from the neck', 'PMC2758937'), ['since.long', 'A collar plus rest helped in one trial, but only for arm pain that was new.']),
   },
   stiffneck: {
-    load: f(2.8, 'Regular exercise helps lasting neck pain, and no kind is clearly best. Two minutes a day with a band did nearly as much as twelve.', 'B', 'Trial of 198 people with neck pain', '21177034'),
+    load: or(f(2.8, 'Regular exercise helps lasting neck pain, and no kind is clearly best. Two minutes a day with a band did nearly as much as twelve.', 'B', 'Trial of 198 people with neck pain', '21177034'), ['since.new', 'Regular exercise helps neck pain that lasts, and no kind is clearly best. For a new one it is a good guess.']),
     hold: f(1.5, 'A year of neck holds plus dumbbell work beat stretching plus fitness training, in women with office jobs.', 'B', 'Year-long trial of 180 women', '12759322'),
-    move: f(2, 'A few home movements did as well as twelve weeks of adjustments for newer neck pain.', 'B', 'Trial of home moves, adjustments and pills', '22213489'),
+    move: or(f(2, 'A few home movements did as well as twelve weeks of adjustments for newer neck pain.', 'B', 'Trial of home moves, adjustments and pills', '22213489'), ['since.long', 'Easy turns keep the neck moving. The study that backs this was on newer neck pain, so for an old one it is a good guess.']),
     stretch: f(1, 'One trial found stretching eased neck pain in four weeks. A Cochrane review found that stretching alone may not help.', 'C', 'Cochrane review of exercise for neck pain', '25629215'),
     hands: f(1, 'Massage was ahead at seven weeks. After a year, pain was level with plain advice.', 'C', 'Trial of 619 people with neck pain', '31655314'),
     press: f(1, 'Pressing a sore neck muscle makes it less tender for a while.', 'C', 'Review of 15 sore-spot studies', '36872769'),
@@ -141,7 +143,7 @@ const FIT = {
     load: f(2.6, 'Strength work that lengthens the muscle got footballers back in 28 days, against 51 with usual exercises. Whether it prevents a repeat isn’t proven.', 'B', 'Trial of 75 footballers', '23536466'),
     move: f(1.5, 'Footwork and trunk work led to fewer repeat strains than stretching, in one study of 24 athletes.', 'C', 'Trial of 24 athletes', '15089024'),
     ease: f(1, 'A few easier days, not weeks of rest.', 'C', 'Trial of starting early or late', '30043997'),
-    hold: f(1, 'Short holds are a gentle start in the first two weeks.', 'D'),
+    hold: or(f(1, 'Short holds are a gentle start in the first two weeks.', 'D'), ['since.weeks', 'Short holds are a gentle way back in.'], ['since.long', 'Short holds are a gentle way back in.']),
     stretch: f(.5, 'Two small studies disagree on stretching a strain. Gentle only, and not in the first days.', 'C', 'Trial of 80 athletes', '15126706'),
     press: f(0, 'I know of no study of rolling a strained muscle. Never press on a fresh strain or bruise.', 'D'),
   },
@@ -185,7 +187,7 @@ FIT.neckarm = FIT.necknerve; FIT.hipnerve = FIT.sciatica;
 Object.assign(FIT, {
   kneecap: {
     load: f(3, 'Exercise took about 1.5 points out of ten off the pain compared with no exercise. Hips and thighs both count.', 'C', 'Cochrane review of kneecap pain exercise', '25603546'),
-    ease: f(2, 'For runners, sensible load advice alone did as well as advice plus exercises.', 'C', 'Trial of 69 runners', '28476901'),
+    ease: f(2, 'Good advice on how much to do worked as well as advice plus exercises. That was tested in runners.', 'C', 'Trial of 69 runners', '28476901'),
     support: f(1, 'Tape or ready-made shoe insoles can take the edge off while you get stronger.', 'C', 'Best practice guide for kneecap pain', '39401870'),
     stretch: f(.7, 'Loosening a tight thigh may help a little. No study shows it can replace strength work.', 'C', 'Summary of the US kneecap guideline', 'PMC7815180'),
     press: f(.7, 'Rolling plus stretching left 90% of runners pain-free, rolling alone 60%, stretching alone 40%. None of them did strength work.', 'C', 'Trial of 80 runners, rolling and stretching', '32445557'),
@@ -262,8 +264,8 @@ Object.assign(FIT, {
   ankle: {
     load: f(2.7, 'Balance and strength work probably makes another sprain less likely. How much is uncertain.', 'B', 'Review of rehab after a sprain', 'PMC8824326'),
     support: f(2.3, 'In athletes, a brace worn for all sport for a year did best: 15% sprained it again, against 27% with balance work.', 'B', 'Trial of brace or balance training', 'PMC4145426'),
-    move: f(2, 'Starting gentle movement in the first week got people walking sooner, without more pain.', 'B', 'Trial of exercise in the first week', '20457737'),
-    ease: f(.7, 'Go easy for one to three days, then get moving. Long rest doesn’t help a sprain.', 'B', 'Ankle sprain guideline', '29514819'),
+    move: or(f(2, 'Starting gentle movement in the first week got people walking sooner, without more pain.', 'B', 'Trial of exercise in the first week', '20457737'), ['since.weeks', 'Gentle movement got people walking sooner after a sprain, without more pain. They started in the first week.'], ['since.long', 'Gentle movement got people walking sooner after a sprain, without more pain. They started in the first week, so for an old one it is a good guess.']),
+    ease: or(f(.7, 'Go easy for one to three days, then get moving. Long rest doesn’t help a sprain.', 'B', 'Ankle sprain guideline', '29514819'), ['since.weeks', 'Long rest doesn’t help a sprain, so keep moving.'], ['since.long', 'Long rest doesn’t help a sprain, so keep moving.']),
     hands: f(.7, 'A few visits next to exercise can add a little.', 'C', 'Trial of hands-on care plus exercise', '23628755'),
     press: f(.5, 'If the ankle feels stiff later on, rolling the calf freed it more than a stretch did, in one tiny test.', 'C', 'Test of 16 people, roller or stretch', '39663081'),
     stretch: f(.7, 'After a fresh sprain, a calf stretch may bring your ankle bend back sooner. It doesn’t steady the ankle.', 'C', 'Review of ankle bend after a sprain', 'PMC3784372'),

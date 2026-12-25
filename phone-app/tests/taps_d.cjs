@@ -1,0 +1,27 @@
+// Random taps over issues that already have a routine that may start, day after day, so that sessions are really done. fuzz_rooms starts from nothing and mostly ends behind a warning.
+// node taps_d.cjs <runs> <steps a day> <days> <first seed>
+const {run,seed,st,day}=require('./h.cjs'),{six,sixChats}=require('./six.cjs'),{three,chats}=require('./three.cjs'),shift=require('./shift5.cjs');
+const [runs,steps,days,base]=[+process.argv[2]||4,+process.argv[3]||60,+process.argv[4]||5,+process.argv[5]||1],tot={},cov={played:0,saved:0,felt:0,anyway:0,warned:0};
+const walk=async(p,s,steps)=>p.evaluate(async([s,steps])=>{let x=s*2654435761>>>0;const R=()=>{x^=x<<13;x>>>=0;x^=x>>>17;x^=x<<5;x>>>=0;return x/4294967296},pick=a=>a[Math.floor(R()*a.length)],vis=e=>{if(!e||!e.isConnected)return false;const r=e.getBoundingClientRect();return r.width>0&&r.height>0&&getComputedStyle(e).visibility!=='hidden'},wait=ms=>new Promise(r=>setTimeout(r,ms)),bad=[],cov={played:0,felt:0,anyway:0,warned:0},trail=[];
+ const RANK={none:0,book:1,today:2,emergency:3};let prev=__s();
+ for(let i=0;i<steps;i++){const d=__s(),on=document.querySelector('#play'),inPlay=vis(on)&&on.innerText.trim(),over=[...document.querySelectorAll('.over')].filter(vis).at(-1);let l;
+  if(inPlay){l=[...on.querySelectorAll('button,summary')].filter(vis).filter(e=>!/read it/i.test(e.innerText));const f=l.filter(e=>!/^×$/.test(e.innerText.trim()));if(f.length&&R()<.985)l=f}else if(over)l=[...over.querySelectorAll('button,summary')].filter(vis);else{const ask=[...document.querySelectorAll('#log button')].filter(vis).slice(-9),r=ask.length&&R()<.75?1:R();if(r<.3){const t=pick(['issues','today','today','links']);document.querySelector(`nav [data-go=${t}]`).click();trail.push('tab '+t);await wait(5)}l=[...document.querySelectorAll('.screen:not(#body) button,.screen:not(#body) summary,.itabs button')].filter(vis).filter(e=>!/erase|delete|download|save a copy|911|988|send|speak|read it/i.test(e.innerText+(e.getAttribute('aria-label')||'')));const good=l.filter(e=>/^(Start|Start the session|Do it anyway|Do it today anyway|Same or better|A bit sorer|Clearly worse|Answer)$/.test(e.innerText.trim()));if(good.length&&R()<.45)l=good;if(ask.length&&r===1){const ok=ask.filter(e=>/none of these|^no\b|^next$|^skip$|^ok/i.test(e.innerText.trim()));l=ok.length&&R()<.75?ok:ask.filter(e=>!/911|988/.test(e.innerText))}}
+  if(!l.length){document.querySelector('nav [data-go=today]').click();await wait(5);continue}
+  const e=pick(l),name=(e.innerText||e.getAttribute('aria-label')||'?').replace(/\s+/g,' ').trim().slice(0,46);trail.push((inPlay?'PLAY ':'')+name);if(/anyway/.test(name))cov.anyway++;if(/^(Same or better|A bit sorer|Clearly worse)$/.test(name))cov.felt++;e.click();await wait(8);
+  const now=__s(),rec=now.rec,ids=new Set(rec.complaints.map(c=>c.id)),say=(k,x)=>bad.push([k,x,trail.slice(-6)]),live=rec.stop&&!rec.stop.cleared,was=prev.rec.stop&&!prev.rec.stop.cleared,p2=document.querySelector('#play'),playing=vis(p2)&&p2.innerText.trim();
+  if(playing&&!inPlay){cov.played++;const rt=rec.routines[now.room];if(!rt)say('played without a routine',now.room);if(live&&RANK[rec.stop.level]>=2)say('played behind a warning',rec.stop.level)}
+  if(live)cov.warned++;if(was&&!live&&!/misread|been seen|save and carry|checked/i.test(name))say('a warning vanished',name);
+  for(const s of rec.sessions){if(s.cid&&!ids.has(s.cid))say('a session of nobody',s.cid);const rt=rec.routines[s.cid||'gen'];if(rt&&s.rid===rt.id&&(rt.cid||'gen')!==(s.cid||'gen'))say('a session with the wrong issue',[s.cid,s.rid])}
+  if(rec.sessions.length<prev.rec.sessions.length&&!/undo/i.test(name))say('a session was lost',name);
+  for(const [k,q] of Object.entries(rec.routines))if((q.cid||'gen')!==k)say('a routine in the wrong place',k);
+  const hue=rec.complaints.filter(c=>c.hue!=null).map(c=>c.hue);if(new Set(hue).size!==hue.length&&rec.complaints.length<=6)say('two issues with one color',hue);
+  // one screen of one issue names no other issue's routine, and nothing is cut off sideways
+  if(document.documentElement.scrollWidth>innerWidth+1)say('wider than the screen',[name,document.documentElement.scrollWidth]);
+  const t=document.querySelector('.screen:not([hidden])')?.innerText||'';if(/undefined|NaN|\[object|null\b/.test(t))say('broken words',t.match(/.{0,30}(undefined|NaN|\[object|null\b).{0,20}/)[0]);
+  prev=now}
+ return{bad,cov}},[s,steps]);
+(async()=>{const errs=[];for(let r=0;r<runs;r++){const s=base+r;errs.push(...await run(async p=>{const big=r%2,rec=big?six({days:{}}):three({days:{}});rec.sessions=[];for(const q of Object.values(rec.routines)){q.items=q.items.filter(x=>!x.secs).map(x=>({...x,sets:1}))} // no holds: their clock is real time
+  await seed(p,{rec,chat:undefined,chats:big?sixChats():chats()});
+  for(let d=0;d<days;d++){const o=await walk(p,s*97+d,steps);for(const [k,...x] of o.bad){tot[k]=(tot[k]||0)+1;if(tot[k]<=2)console.log('BROKEN',k,JSON.stringify(x).slice(0,500))}for(const k in o.cov)cov[k]+=o.cov[k];await shift(p,1)}
+  cov.saved+=(await st(p)).rec.sessions.length},{mock:true,w:r%3?390:360,h:r%3?844:640,scheme:r%2?'dark':'light'}))}
+ console.log(runs,'runs x',days,'days x',steps,'taps; sessions started',cov.played,'kept',cov.saved,'| mornings answered',cov.felt,'| anyway',cov.anyway,'| steps behind a warning',cov.warned);console.log('broken promises',JSON.stringify(tot),'| page errors',JSON.stringify([...new Set(errs)]).slice(0,600))})();

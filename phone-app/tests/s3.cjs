@@ -6,7 +6,7 @@ const last=s=>s.chat.at(-1),lp=s=>s.chat.filter(m=>m.who==='plan').at(-1)?.plan,
 const HARD=/split_squat|step_up|hip_hinge|calf_raise|sit_to_stand|balance|heel_hold|wall_sit/;
 const back=(o={})=>knee({id:'b1',title:'Low back, aches',region:'back',side:'',zones:['lower-back|'],a:{onset:'gradual',since:'weeks',worse:['hinge','sit'],where:['tingle'],settle:'hours',rest:'no',morning:'fine',age:'mid',limit:'Bending',tried:['none'],eased:'move'},limit:'Bending',scores:[{at:day(3),pain:5}],...o});
 const canStart=async p=>{await nav(p,'Routine');const b=p.locator('#routine button',{hasText:/^Start$/});if(!await b.count())return false;await b.first().click();await p.waitForTimeout(300);return !!(await p.locator('#play').count()&&await p.locator('#play').isVisible())};
-const fix=async(p,t)=>{await p.locator('#log summary:has-text("What I went by")').last().click();await p.waitForTimeout(100);await p.locator(`#log .row:has-text("${t}")`).first().locator('button').click();await p.waitForTimeout(200)};
+const fix=async(p,t)=>{const o=p.locator('#log summary:has-text("what else I weighed")').last();if(!await o.evaluate(e=>e.parentElement.open))await o.click();await p.locator('#log summary:has-text("What I went by")').last().click();await p.waitForTimeout(100);await p.locator(`#log .row:has-text("${t}")`).first().locator('button').click();await p.waitForTimeout(200)};
 const book={level:'book',why:'A ligament may be hurt',at:day()};
 const T={
  // rules 1

@@ -44,7 +44,7 @@ function told(c, rec, id) {
   if (k === 'z') return { id, k, lead: c.zones?.length ? 'You tapped' : 'You named', t: 'that spot' };
   if (k === 't') { const [tid] = v.split('.'), t = rec.tests.filter(t => t.cid === c.id && t.id === tid).at(-1); return { id, k, lead: K.TESTS[tid].name, t: yours(t?.text || '') }; }
   const q = Q(c, k), o = q && optsOf(q, c).find(o => o.v === v);
-  return { id, k, lead: q?.did ? 'You checked' : 'You said', t: BACK[id] || (o ? (k === 'worse' ? v === 'none' ? 'nothing you can name sets it off' : `it is set off by ${yours(o.t.toLowerCase())}` : yours(o.t.toLowerCase())) : v), edit: { k } };
+  return { id, k, lead: q?.did ? 'You checked' : k === 'where' && c.spot && ![].concat(c.a?.where || []).includes(v) ? (c.zones?.length ? 'You tapped' : 'You named') : 'You said', t: BACK[id] || (o ? (k === 'worse' ? v === 'none' ? 'nothing you can name sets it off' : `it is set off by ${yours(o.t.toLowerCase())}` : yours(o.t.toLowerCase())) : v), edit: { k } };
 }
 
 // ---------- 2. what each answer does ----------
@@ -68,7 +68,7 @@ const nerve = x => { const h = any('where.tingle', 'where.far', 'feel.tingling o
 const clue1 = (h, ...k) => k.find(i => h.has(i));
 // What they told me that points at a bone, whatever has been checked since.
 // A bone that broke before, in the same spot, is asked about again when pain comes back there.
-const brokeHere = x => (x.c.scores?.at(-1)?.pain ?? 0) >= 3 && (x.rec?.complaints || []).some(o => o.id !== x.c.id && o.hadBone && o.region === x.c.region && (!o.side || !x.c.side || [o.side, x.c.side].includes('both') || o.side === x.c.side));
+const brokeHere = x => (x.c.scores?.at(-1)?.pain ?? 0) >= 3 && (x.rec?.complaints || []).some(o => o.id !== x.c.id && o.hadBone && o.region === x.c.region && (!o.side || !x.c.side || [o.side, x.c.side].some(s => /both|middle/.test(s)) || o.side === x.c.side));
 function boneSign(x) {
   if (brokeHere(x)) return ['past.bone'];
   const h = x.has, rest = clue1(h, 'rest.most', 'rest.some'), impact = clue1(h, 'worse.run', 'worse.jump', 'onset.load', 'worse.sprint');
@@ -86,7 +86,16 @@ const isGone = o => o.status === 'gone', boneOpen = (o, rec) => (!isGone(o) || [
 const boneWait = (rec, but) => (rec.complaints || []).some(c => c.id !== but?.id && boneOpen(c, rec));
 const STAND = new Set(Object.keys(root.PROOF.MV).filter(id => root.PROOF.MV[id].stands)), HIPBONE = new Set(['glute_bridge', 'pillow_squeeze', 'knee_hug', 'rock_back', 'heel_dig']);
 const LEGLIFT = /squat|lunge|leg press|running|sprint|jump|deadlift|carries|hip thrust/i, IMPACT = /running|sprint|jump/i;
-const spotOf = o => { const z = [...K.clues(o, { tests: [] })].join(' '), n = o.region === 'shin' ? /z\.feet|where\.sole/.test(z) ? 'foot' : /z\.ankles/.test(z) ? 'ankle' : /z\.tibialis|where\.shin/.test(z) ? 'shin' : /z\.calves/.test(z) ? 'calf' : 'lower leg' : (K.REGIONS[o.region] || 'body').toLowerCase(); return `${['left', 'right'].includes(o.side) ? o.side + ' ' : ''}${n}`; };
+// Where it is, in the words people use: the tapped or typed spot, not the whole region. `d` is what sets two in one spot apart.
+const EXACT = { neck: [[/\b(top of|upper) .*shoulder|\btraps?\b/i, 'upper shoulder']], shoulder: [[/shoulder blade/i, 'shoulder blade'], [/collar ?bone/i, 'collarbone'], [/armpit/i, 'armpit']], arm: [[/\bwrists?\b/i, 'wrist'], [/\bthumbs?\b/i, 'thumb'], [/\bfingers?\b/i, 'fingers'], [/\belbows?\b/i, 'elbow'], [/\bforearms?\b/i, 'forearm'], [/\b(hands?|palms?|knuckles?)\b/i, 'hand'], [/\bupper arms?\b|\bbiceps?\b|\btriceps?\b/i, 'upper arm']], chest: [[/\bribs?\b/i, 'ribs']], back: [[/tail ?bone/i, 'tailbone']], upback: [[/\bmid(dle)?\b.*\bback\b/i, 'mid back']], hip: [[/\binner thighs?\b/i, 'inner thigh'], [/\bgroins?\b/i, 'groin'], [/\b(buttocks?|glutes?|butt)\b/i, 'buttock']], thigh: [[/\bouter thighs?\b/i, 'outer thigh']], knee: [[/\bknee ?caps?\b/i, 'kneecap']], shin: [[/\b(big )?toes?\b/i, 'toes'], [/\bheels?\b/i, 'heel'], [/\bankles?\b/i, 'ankle'], [/\bachilles|\b(calf|calves)\b/i, 'calf'], [/\bshins?\b/i, 'shin'], [/\b(foot|feet|sole|arch)\b/i, 'foot']] };
+const SPOTS = { 'chest-upper': ['chest', 'upper part'], 'chest-lower': ['chest', 'lower part'], obliques: ['side of the belly'], abs: ['belly'], biceps: ['upper arm', 'front'], triceps: ['upper arm', 'back'], 'neck:front': ['neck', 'front'], 'neck:back': ['neck', 'back'], neck: ['neck'], trapezius: ['upper shoulder'], 'deltoid-anterior': ['shoulder', 'front'], 'deltoid-lateral': ['shoulder', 'outer side'], 'deltoid-posterior': ['shoulder', 'back'], adductors: ['inner thigh'], 'quad-rectus-femoris': ['thigh', 'front'], 'quad-vastus-lateralis': ['outer thigh'], 'quad-vastus-medialis': ['knee', 'just above'], knees: ['knee', 'front'], tibialis: ['shin'], calves: ['calf'], forearm: ['forearm'], hands: ['hand'], ankles: ['ankle'], feet: ['foot', 'sole'], 'trap-upper': ['upper back', 'top'], 'trap-middle': ['upper back', 'near the spine'], 'trap-lower': ['mid back'], 'back-infraspinatus': ['shoulder blade'], 'back-teres-major': ['shoulder blade', 'below it'], 'back-lats': ['mid back', 'side'], 'lower-back': ['low back'], 'gluteal-medius': ['hip', 'side'], 'gluteal-maximus': ['buttock'], 'hamstring-biceps-femoris': ['thigh', 'outer back'], 'hamstring-semitendinosus': ['thigh', 'back'], 'hamstring-semimembranosus': ['thigh', 'inner back'] }, WIDE = { shin: 'lower leg', arm: 'arm', hip: 'hip' };
+function spotAt(o) {
+  const own = o.spot && K.spotWord?.(o); if (own) return { n: own.w, side: ['left', 'right', 'both'].includes(o.side) ? o.side : '', d: own.d }; // a smaller spot has a word of its own
+  const z = String(o.zones?.[0] || '').split('|')[0], s = SPOTS[z] || SPOTS[z.split(':')[0]], head = String(o.title || '').split(',')[0], word = (EXACT[o.region] || []).find(([re]) => re.test(head))?.[1], has = z ? '' : [...K.clues(o, { tests: [] })].join(' ');
+  const n = word && (!s || word !== s[0] && !(s[0] === 'inner thigh' && word === 'groin')) ? word : s ? s[0] : o.region === 'shin' ? /z\.f(eet|oot)|where\.(sole|top|ball)/.test(has) ? 'foot' : /z\.ankles/.test(has) ? 'ankle' : /z\.tibialis|where\.shin/.test(has) ? 'shin' : /z\.calves/.test(has) ? 'calf' : WIDE.shin : WIDE[o.region] || (K.REGIONS[o.region] || 'body').toLowerCase();
+  return { n, side: ['left', 'right', 'both'].includes(o.side) ? o.side : '', d: s?.[0] === n ? z === 'feet' && o.foottop ? 'top' : s[1] || '' : '' };
+}
+const spotOf = o => { const x = spotAt(o); return `${x.side && x.side !== 'both' ? x.side + ' ' : ''}${x.n}`; };
 const BONESAY = o => o.bone === 'found' ? `The stress fracture in your ${spotOf(o)} has to heal first.` : `The bone in your ${spotOf(o)} has to be checked first.`;
 const LOOKBONE = 'someone has checked the bone';
 // Something that may be a nerve and that nobody has looked at yet.
@@ -224,12 +233,13 @@ function verdict(t) {
   return { k: 'open', tag: 'Hard to say', text: 'We can find out: change one thing at a time and check it after two weeks.', eff };
 }
 const seen = t => t.now === 'seen' || !!t.checked; // a professional has looked at what it set off
-const sameSide = (t, c) => !t.side || !c.side || t.side === c.side || t.side === 'both' || c.side === 'both';
+const sameSide = (t, c) => !t.side || !c.side || t.side === c.side || /both|middle/.test(t.side + c.side);
 const triesFor = (c, rec) => (rec.tries || []).filter(t => (t.cid === c.id || t.region === c.region && sameSide(t, c)) && !(t.how === 'rise' && t.from != null && c.scores.at(-1)?.pain <= t.from));
 
 // ---------- 4. weigh it all up ----------
 // The same problem can need the opposite treatment, depending on how new it is or exactly where it sits.
-const fitOf = (id, has) => FIT[id === 'plainback' && has.has('since.new') ? 'plainback_new' : id === 'achilles' && has.has('where.heelback') ? 'achilles_low' : id === 'neckarm' && !['where.tingle', 'where.far', 'feel.tingling or numb', 't.neck_turn.arm', 'hand.numb', 'hand.far'].some(k => has.has(k)) ? 'neckref' : id] || {};
+const fitFor = (id, has) => FIT[id === 'plainback' && has.has('since.new') ? 'plainback_new' : id === 'achilles' && has.has('where.heelback') ? 'achilles_low' : id === 'neckarm' && !['where.tingle', 'where.far', 'feel.tingling or numb', 't.neck_turn.arm', 'hand.numb', 'hand.far'].some(k => has.has(k)) ? 'neckref' : id] || {};
+const fitOf = (id, has) => { const F = fitFor(id, has), out = {}; let n = 0; for (const [k, e] of Object.entries(F)) { const a = e.alt?.find(([w]) => has.has(w)); out[k] = a ? (n++, { ...e, say: a[1] }) : e; } return n ? out : F; };
 const CHECKED = 'your strength and feeling have been checked';
 // What has to change before this one comes back: every hold-up that would still keep it out on its own, checks by a person first.
 function holdUps(e, nv) {
@@ -274,7 +284,7 @@ function headline(w) {
   if (w.bone === 'found') return 'Let the bone heal first. No running, jumping or loading it until you are cleared.';
   if (w.bone) return 'Get the bone checked first. No running, jumping or loading it until then.';
   if (!w.main) return 'Nothing here clearly wins yet.'; const nm = e => WAYS[e.id].low, rival = w.list.filter(e => ACTIVE.includes(e.id) && e.id !== w.main && !e.cap && e.have && RANK[e.role] >= 2).sort((a, b) => b.s - a.s)[0], near = rival && rival.s >= 1.5 && w.by[w.main].s - rival.s < .6, helps = w.list.filter((e, i, l) => e.role === 'helps' && e.id !== w.main && !(near && e === rival) && !DUO.some(g => g.includes(e.id) && l.some((y, j) => g.includes(y.id) && y.role === 'helps' && y.id !== w.main && (y.s > e.s || y.s === e.s && j < i)))), no = w.list.filter(e => ['skip', 'later', 'none'].includes(e.role) && ['stretch', 'press', 'load'].includes(e.id));
-  return `${cap(WAYS[w.main].low)}${w.failed.includes(w.main) ? ' again, but not the same way' : ' first'}${near ? `, just ahead of ${WAYS[rival.id].low}` : ''}${helps.length ? `, with ${and(helps.slice(0, 2).map(nm))} to help` : ''}.${no.length ? ` ${cap(and(no.map(nm)))} can wait.` : ''}`;
+  return `${w.failed.includes(w.main) ? cap(WAYS[w.main].low) : `Mainly ${WAYS[w.main].low}`}${w.failed.includes(w.main) ? ' again, but not the same way' : ''}${near ? `, with ${WAYS[rival.id].low} close behind` : ''}${helps.length ? `${near ? ' and' : ', with'} ${and(helps.slice(0, 2).map(nm))} to help` : ''}.${no.length ? ` ${cap(and(no.map(nm)))} can wait.` : ''}`;
 }
 // When a stronger reason ruled that kind of treatment out, say so instead of promising it a place.
 const SOBUT = { short: ['stretch', 'There is movement to win back, but stretching isn’t the best way there right now.', 1], knot: ['press', 'Pressure often calms a sore spot, but something else counts more here.', 1], pressyes: ['press', 'Pressing helps, but something else rules it out for now.'], weak: ['load', 'Only strength work changes that, once this can take it.'], long: ['load', 'Old problems need building up, once this can take it.'], steady: ['load', 'It settles fast, which is a good sign.'], quiet: ['load', 'It is quiet at rest, which is a good sign.'] };
@@ -315,10 +325,10 @@ const MUST = { worse: 'What sets it off tells me more than anything else.', sinc
 const ENOUGH = .55; // below this, no answer would change the plan enough to be worth a tap
 function nextQ(c, rec) {
   const still = rec.hold || rec.limits || boneWait(rec, c) || K.handSigns(c, rec).length || c.a?.onset === 'sudden' && c.a?.since === 'new', open = K.questionsFor(c).filter(q => !K.had(c, q.k) && !(q.did && still)); if (!open.length) return null;
-  const count = () => open.filter(q => !q.last).map(q => worth(c, rec, q)).filter(r => r.n >= ENOUGH).length + open.filter(q => q.last).length;
-  const at = k => open.find(q => q.k === k), stiffish = (c.feel || []).includes('stiff') || [].concat(c.a?.worse || []).some(v => ['morning', 'first', 'sleep'].includes(v)) || c.a?.rest === 'most' || c.side === 'both' || c.a?.puffy === 'puffy', both = ['shoulder', 'hip', 'thigh', 'neck'].includes(c.region) && c.side === 'both', leg = c.region === 'shin' || c.region === 'hip' && c.a?.onset === 'load';
+    const at = k => open.find(q => q.k === k), stiffish = (c.feel || []).includes('stiff') || [].concat(c.a?.worse || []).some(v => ['morning', 'first', 'sleep'].includes(v)) || c.a?.rest === 'most' || c.side === 'both' || c.a?.puffy === 'puffy', both = ['shoulder', 'hip', 'thigh', 'neck'].includes(c.region) && c.side === 'both', leg = c.region === 'shin' || c.region === 'hip' && c.a?.onset === 'load';
   const must = open.find(q => q.must) || at('feel') || at('worse') || at('since') || (c.a?.since === 'new' && at('onset')) || (c.region === 'knee' && at('puffy')) || (leg && (at('where') || at('rest'))) || open.find(q => q.req) || (stiffish && at('morning')) || (both && at('age'));
-  if (must) return { q: must, why: must.why || MUST[must.k] || '', left: Math.max(count(), 1) };
+  // How many are still to come: this one, the ones I have to ask, and the ones that could change the plan.
+  if (must) return { q: must, why: must.why || MUST[must.k] || '', left: open.filter(q => q === must || q.must || q.req || q.last || worth(c, rec, q).n >= ENOUGH).length };
   const ranked = open.filter(q => !q.last).map(q => worth(c, rec, q)).sort((a, b) => b.n - a.n), best = ranked[0], left = ranked.filter(r => r.n >= ENOUGH).length;
   if (best && best.n >= ENOUGH) return { q: best.q, why: best.q.why || REASON[best.why.top] || 'It helps me choose between the options.', left: left + open.filter(q => q.last).length, n: best.n };
   const last = open.find(q => q.last); return last ? { q: last, why: last.why || '', left: open.filter(q => q.last).length } : null;
@@ -335,7 +345,7 @@ function flips(c, rec) {
   const now = weigh(c, rec), out = [], push = (g, x) => { if (g.n >= 1.2) out.push({ n: g.n, ...x }); };
   const tell = (after, big) => { const ch = ORDER.filter(w => (['load', 'stretch', 'press'].includes(w) || !big && ['hold', 'move'].includes(w) || after.main === w) && after.by[w].role !== 'none' && now.by[w].role !== 'none' && after.by[w].role !== now.by[w].role && !(after.by[w].role === 'later' && now.by[w].role === 'skip')).map(w => ({ w, d: RANK[after.by[w].role] - RANK[now.by[w].role], role: after.by[w].role })).sort((a, b) => Math.abs(b.d) - Math.abs(a.d)); if (!ch.length) { const p = after.js[0]?.p; return p && p.id !== now.js[0]?.p.id ? `it would look more like this: ${p.n.toLowerCase()}` : ''; } const m = ch.find(x => x.role === 'main') || ch[0]; return `${WAYS[m.w].low} would ${m.role === 'main' ? 'become the main job' : m.d > 0 ? 'move up' : 'move down'}`; };
   for (const q of K.questionsFor(c)) if (!K.had(c, q.k) && !['limit', 'tried', 'age'].includes(q.k)) for (const o of optsOf(q, c)) { const a = weigh(withAnswer(c, q, o.v), rec), t = tell(a); if (t) push(gap(now, a), { k: q.k, q: K.askText(q, c), a: o.t, then: t }); }
-  for (const [id, T0] of Object.entries(K.TESTS)) if (now.js.some(j => j.p.test === id) && !rec.tests.some(t => t.cid === c.id && t.id === id) && T0.pick && testOk(c, rec, id)) for (const [v, txt] of T0.pick) { const a = weigh(c, { ...rec, tests: [...rec.tests, { id, cid: c.id, flag: v, text: txt }] }), t = tell(a); if (t) push(gap(now, a), { test: id, q: `${T0.name} test`, a: txt, then: t }); }
+  for (const [id, T0] of Object.entries(K.TESTS)) if (now.js.some(j => j.p.test === id) && !rec.tests.some(t => t.cid === c.id && t.id === id) && T0.pick && !didIt(c, id) && testOk(c, rec, id)) for (const [v, txt] of T0.pick) { const a = weigh(c, { ...rec, tests: [...rec.tests, { id, cid: c.id, flag: v, text: txt }] }), t = tell(a); if (t) push(gap(now, a), { test: id, q: `${T0.name} test`, a: txt, then: t }); }
   if (now.t !== 'low') { const d = { ...c, a: { ...c.a, settle: 'fast', rest: 'no' }, scores: [...c.scores, { pain: 2 }] }, a = weigh(d, rec), t = tell(a, 1); if (t) push({ n: 9 }, { time: 1, q: 'It calms down', a: and([c.scores.at(-1)?.pain > 2 && 'the worst is about 2 out of 10', c.a?.settle !== 'fast' && 'it settles within minutes', c.a?.rest !== 'no' && 'your nights are quiet'].filter(Boolean)), then: t }); }
   for (const q of K.questionsFor(c)) { const v = c.a?.[q.k]; if (q.many || q.last || !v || v === 'skip' || ['age', 'which'].includes(q.k)) continue; for (const o of optsOf(q, c)) if (o.v !== v && o.v !== 'unsure') { const a = weigh(withAnswer(c, q, o.v), rec); if (a.main && a.main !== now.main) push({ n: gap(now, a).n - 3 }, { k: q.k, was: 1, q: K.askText(q, c), a: q.k === 'since' && o.v === 'long' ? 'more than 3 months' : o.t, then: `I would start with ${WAYS[a.main].low}` }); } }
   const best = {}; for (const f of out.sort((a, b) => b.n - a.n)) best[f.k || f.test || 'time'] ||= f; return Object.values(best).slice(0, 3);
@@ -343,6 +353,8 @@ function flips(c, rec) {
 
 // Which home tests are fine for this person today. Hard efforts wait while it is fresh, flares easily, locks or may be a nerve or a bone.
 const HARDTEST = ['heel_raise', 'chair_stand', 'balance', 'one_leg'];
+// A question that already had them do the same thing. The test would only ask it again.
+const SAMEAS = { neck_turn: ['same', 'less', 'unsure'], arm_raise: ['less'], knee_to_wall: ['same', 'less', 'unsure'] }, didIt = (c, id) => !!SAMEAS[id]?.includes(c.a?.short);
 const TESTMOVE = { heel_raise: 'calf_raise', chair_stand: 'sit_to_stand', balance: 'balance', one_leg: 'balance', knee_to_wall: 'knee_to_wall', neck_turn: 'head_turns', arm_raise: 'wall_slide', arm_turnout: 'wall_slide' };
 function testOk(c, rec, id) {
   const x = { c, rec, has: K.clues(c, rec), t: K.touch(c), pats: [] }, fr = !!fresh(x); if (rec.hold || TESTMOVE[id] && others(c, rec)(TESTMOVE[id]) || id === 'neck_turn' && c.a?.onset === 'sudden' || id === 'knee_to_wall' && (fr || bone(x) || boneWait(rec, c))) return false;
@@ -365,7 +377,7 @@ const hadBreak = o => o.bone === 'healed' || !!o.hadBone && o.bone === 'ok';
 const isBad = s => s.res.some(r => r.felt === 'bad') || ['sore', 'worse'].includes(s.next);
 // Sessions for this problem since the level began, and the good ones since the last bad one.
 function runOf(c, rec) {
-  const h = held(c, rec), all = rec.sessions.filter(s => (s.cid ? s.cid === c.id : onIt(c, rec)?.id === s.rid) && (!h?.at || dayOf(s.at) >= dayOf(h.at)) && (!hadBreak(c) || dayOf(s.at) >= dayOf(c.boneAt)) && Date.now() - new Date(s.at).getTime() < 42 * DAY), good = all.slice(all.findLastIndex(isBad) + 1); return { all, good };
+  const h = held(c, rec), all = rec.sessions.filter(s => (s.cid ? s.cid === c.id : onIt(c, rec)?.id === s.rid) && (!h?.at || dayOf(s.at) >= dayOf(h.at)) && (!hadBreak(c) || dayOf(s.at) >= dayOf(c.boneAt)) && Date.now() - new Date(s.at).getTime() < 42 * DAY && (!(s.of > s.res.length * 2) || isBad(s))), good = all.slice(all.findLastIndex(isBad) + 1); return { all, good };
 }
 // Two good weeks: four or more sessions over ten days or more at this level, none too much and no worse the next morning. A bad one starts the count again.
 const goodWeeks = (c, rec) => { const g = runOf(c, rec).good; return g.length >= 4 && new Date(g.at(-1).at) - new Date(g[0].at) >= 10 * DAY; };
@@ -373,7 +385,7 @@ const ctx = (c, rec) => ({ c, rec, has: K.clues(c, rec), t: K.touch(c), pats: K.
 // How hard the moves may be today: 1 easy to 3 hard, and why.
 function level(c, rec, x, mine) {
   const open = rec.stop && !rec.stop.cleared, base = open ? 1 : { high: 1, medium: 2, low: 3 }[x.t];
-  if (open) return { n: 1, say: 'Too much while your warning is still open.', when: 'when that has been checked' };
+  if (open) return { n: 1, say: `Too much while ${warnFrom(rec)} is still open.`, when: 'when that has been checked' };
   if (rec.limits) return { n: 1, base: 1, say: 'Too much for the limits you were given.', when: 'once they lift your limits' };
   if (nerve(x) && !nerveSeen(x)) return { n: 1, base: 1, say: 'Too much until your strength and feeling have been checked.', when: 'once ' + CHECKED };
   if (fresh(x)) return { n: 1, base: 1, say: 'Too much for a fresh strain.', when: 'after the first two weeks' };
@@ -397,7 +409,7 @@ const LOCKNO = new Set(['split_squat', 'step_up', 'hip_hinge', 'quad_stretch']),
 // A bone that has just healed: easy steps only for six weeks, unless two good weeks have earned the next one sooner.
 const healing = (o, rec) => hadBreak(o) && daysAgo(o.boneAt) < 42 && (isGone(o) || !(o.lvl > 1 && dayOf(o.lvlAt) >= dayOf(o.boneAt) && daysAgo(o.boneAt) > 9) && !goodWeeks(o, rec)), HEALED = o => `The bone in your ${spotOf(o)} has only just healed.`, NERVESAY = o => `Something may be irritating a nerve in your ${spotOf(o)}. Have your strength and feeling checked first.`, LOCKSAY = o => `Your ${spotOf(o)} catches or locks. Have that looked at first.`;
 // Warnings that are still open, and whether a move works the part one of them is about.
-const warnsOf = rec => rec.stop && !rec.stop.cleared ? [rec.stop, ...(rec.stop.also || [])].filter(s => !s.health) : [], warned = (rec, id) => warnsOf(rec).some(s => !s.region || worksOn(id, s.region)), WARNNO = 'No pressing or stretching there while your warning is still open.', WARNTILL = 'when that has been checked';
+const warnFrom = rec => { const o = (rec.complaints || []).find(o => o.id === (rec.stop?.cid || rec.stop?.room)); return o ? `the warning from your ${spotOf(o)}` : 'your warning'; }, warnsOf = rec => rec.stop && !rec.stop.cleared ? [rec.stop, ...(rec.stop.also || [])].filter(s => !s.health) : [], warned = (rec, id) => warnsOf(rec).some(s => !s.region || worksOn(id, s.region)), WARNNO = rec => `No pressing or stretching there while ${warnFrom(rec)} is still open.`, WARNTILL = 'when that has been checked';
 // ---- limits a professional gave them, in their own words. What I can read takes moves out. The words are also shown next to every plan, because I can read them wrong.
 // Reading is only the first half: the app then shows what it read as ticks, and no plan starts until the person has said that is right.
 const PART = { leg: '(?:legs?|foot|feet|ankles?|knees?|hips?|shins?|cal(?:f|ves)|heels?|thighs?|hamstrings?|quads?|glutes?|groin|achilles|lower body)', arm: '(?:arms?|shoulders?|wrists?|hands?|elbows?|biceps?|triceps?|forearms?|thumbs?|fingers?|upper body)', back: '(?:back|spine|lumbar)', neck: '(?:neck|head)', chest: '(?:chest|pecs?)', core: '(?:core|abs|belly|stomach|tummy)' };
@@ -491,7 +503,8 @@ function others(c, rec) {
   const l = (rec.complaints || []).filter(o => o.id !== c?.id).map(o => { const x = ctx(o, rec), b = boneOpen(o, rec), h = !b && healing(o, rec); const fr = !!fresh(x); if (isGone(o)) return b || h || fr ? { o, b, h, fr } : null; return { o, b, h, t: x.t, nv: !nerveSeen(x) && !!nerve(x), lock: lockSign(x), fr, gate: gates(o, rec, x, undefined, true) }; }).filter(Boolean).sort((a, b) => !!b.b - !!a.b || !!b.nv - !!a.nv);
   const no = (say, when, k) => ({ say, when, k }), half = (y, id) => LEGHALF.includes(y.o.region) ? STAND.has(id) || LEGHALF.some(r => worksOn(id, r)) : !['back', 'hip', 'thigh', 'knee', 'shin'].some(r => MV[id].r?.includes(r)) || id === 'hip_hinge';
   const f = id => { const v = MV[id]; if (!v) return null; const warn = rec.stop && !rec.stop.cleared; if (rec.limits && limitNo(rec, id)) return no(LIMSAY, 'once they lift your limits', 'limits');
-    if (!c && warn && v.hard > 1) return no('Too much while your warning is still open.', WARNTILL, 'warn'); if (!c && ['press', 'stretch'].includes(v.way) && warned(rec, id)) return no(WARNNO, WARNTILL, 'warn'); if (!c && rec.limits && v.hard > 1) return no('Too much for the limits you were given.', 'once they lift your limits', 'limits');
+    if (!c && ROUNDS.has(id) && window.MEM?.risksOf && ['bones', 'steroid'].some(k => window.MEM.risksOf(rec)[k])) return no(FRAILNO, FRAILTILL, 'frail');
+    if (!c && warn && v.hard > 1) return no(`Too much while ${warnFrom(rec)} is still open.`, WARNTILL, 'warn'); if (!c && ['press', 'stretch'].includes(v.way) && warned(rec, id)) return no(WARNNO(rec), WARNTILL, 'warn'); if (!c && rec.limits && v.hard > 1) return no('Too much for the limits you were given.', 'once they lift your limits', 'limits');
     for (const y of l) { const o = y.o, on = worksOn(id, o.region);
       if (y.b && (STAND.has(id) || o.region === 'hip' && HIPBONE.has(id) || on && v.way !== 'move')) return no(BONESAY(o), 'once ' + LOOKBONE, 'bone');
       if (y.h && (STAND.has(id) || on) && v.hard > 1) return no(`${HEALED(o)} One easy step at a time.`, 'after two good weeks of sessions', 'healed');
@@ -500,7 +513,7 @@ function others(c, rec) {
       if (y.fr && on && (['load', 'stretch', 'press'].includes(v.way) || STAND.has(id) && v.way === 'hold' || leans(id, o))) return no(isGone(o) ? `Your ${spotOf(o)} strain is less than two weeks old, even if it feels fine. Nothing that loads, pulls or presses on it.` : `Your ${spotOf(o)} has a fresh strain. Nothing that loads, pulls or presses on it.`, 'after the first two weeks', 'fresh');
       if (isGone(o)) continue;
       if (y.t === 'high' && on && leans(id, o)) return no(`Your ${spotOf(o)} flares easily, and this one leans on it.`, 'when it has calmed down', 'other');
-      const g = on && y.gate(id); if (g && g !== true && !g.soft && !g.pick) return no(g.say === 'A step too hard for now.' ? `Too hard for your ${spotOf(o)} for now.` : `Your ${spotOf(o)} has a say too. ${g.say}`, g.when, 'other'); }
+      const g = on && y.gate(id); if (g && g !== true && !g.soft && !g.pick) return no(g.say === 'A step too hard for now.' ? `Too hard for your ${spotOf(o)} for now.` : warn ? g.say : /^A step too hard /.test(g.say) ? g.say.replace('too hard', `too hard for your ${spotOf(o)}`) : `Your ${spotOf(o)} has a say too. ${g.say}`, g.when, warn ? 'warn' : 'other'); }
     return null; };
   // the same for the lifts they do at the gym
   f.lift = n => strictest(l.map(y => { const o = y.o, leg = LEGLIFT.test(n);
@@ -527,6 +540,7 @@ function ownLift(o, touch, n) {
   return null;
 }
 // Rounding and twisting the back is what a thin spine bone tolerates least.
+const FRAILNO = 'You told me about weak bones, steroid pills or a break in your spine, so I leave out moves that round or bend the back hard.', FRAILTILL = 'once a doctor or physiotherapist says it is fine';
 const ROUNDS = new Set(['cat_camel', 'rock_back', 'knee_hug', 'chair_extension', 'roll_upper_back', 'ball_upper_back']);
 // What rules a move out for this person today. Returns null when it is fine, true when it has nothing to do with their spot. soft: a reason to pick something else, not a reason to stop.
 function gates(c, rec, x, mine = triesFor(c, rec).map(t => ({ t, v: verdict(t) })), solo) {
@@ -542,11 +556,11 @@ function gates(c, rec, x, mine = triesFor(c, rec).map(t => ({ t, v: verdict(t) }
     if ((prefs.avoid || []).includes(id)) return { ...no('You asked me to leave it out.'), pick: 1 };
     const y = named(id, mine); if (y?.t.result === 'worse') return no(`You told me ${y.t.what.toLowerCase()} made it worse.`, 'only if the rest feels easy, and lighter'); if (y?.v.k === 'failed') return { ...no(`You gave ${y.t.what.toLowerCase()} a fair try and nothing changed.`), soft: 1 };
     if (spent.has(id)) return { ...no('You did it for weeks in my routine and nothing changed.'), soft: 1 };
-    if (frail && ROUNDS.has(id)) return no('You told me about weak bones, steroid pills or a break in your spine, so I leave out moves that round or bend the back hard.', 'once a doctor or physiotherapist says it is fine');
+    if (frail && ROUNDS.has(id)) return no(FRAILNO, FRAILTILL);
     if (rec.health === 'limit' && id !== 'walk') return no('A doctor limits your exercise.', 'once they say more is fine');
     if (v.way === 'press' && rec.nopress === 'yes') return no('You told me something makes hard pressing risky for you.', 'once a doctor or pharmacist says it is fine');
     if (m.need && (prefs.noKit && window.MEM?.owns(rec, m.need) !== true || window.MEM?.owns(rec, m.need) === false)) return { ...no(`It needs a ${m.need}, and you told me you have ${prefs.noKit ? 'no equipment' : 'none'}.`), pick: 1 };
-    if (['press', 'stretch'].includes(v.way) && warned(rec, id)) return no(WARNNO, WARNTILL);
+    if (['press', 'stretch'].includes(v.way) && warned(rec, id)) return no(WARNNO(rec), WARNTILL);
     const wide = rest(id); if (wide) return wide;
     if (['press', 'stretch'].includes(v.way) && nv) return no('Something may be irritating a nerve, so no long holds or hard pressure for now.', 'when that has settled');
     if (['press', 'stretch'].includes(v.way) && fr) return no('It is still fresh, so nothing that pulls or presses hard on it.', 'after the first two weeks');
@@ -593,13 +607,13 @@ function choose(c, rec, prefs = rec.prefs || {}) {
     if (e.role === 'skip') { drop(cons(e)[0]?.say || `${WAYS[v.way].n} has little to offer here.`); continue; }
     if (e.role === 'later') { drop(cons(e).find(r => r.until === e.first)?.say || cons(e)[0]?.say || 'It waits for now.', 'when ' + e.until); continue; }
     if (g?.felt && !g.rest) tired.push(id); if (g) { drop(g.say, g.when); continue; }
-    const hit = (v.hits || []).filter(h => gate.sore.has(h)), y = named(id, mine), good = (gate.felt[id] || []).filter(z => z === 'fine').length;
+    const hit = (v.hits || []).filter(h => gate.sore.has(h)), to = aim && v.aim?.includes(aim), y = named(id, mine), good = (gate.felt[id] || []).filter(z => z === 'fine').length;
     let s = (first.includes(id) ? 4 - first.indexOf(id) * .5 : lists.medium.includes(id) || lists.low.includes(id) || lists.high.includes(id) ? 1 : 0) + ({ main: 3.5, helps: 1 }[e.role] ?? -1.5); if (hit.length && L.n < 3) s -= .5;
     if (y) { s += 1; why.push(`You told me ${y.t.what.toLowerCase()} helped.`); }
     if (good > 1) { s += 1; why.push(`You did it ${good} times and it felt fine.`); }
     const r = pros(e).find(r => r.facts.length) || pros(e)[0], role = v.role?.[top?.id] || v.does; if (role) why.unshift(cap(role) + '.');
-    if (hit.length && L.n === 3 && v.way === 'load') why.push(`It trains the exact thing that hurts (${wordOf(c, hit[0])}), at a weight you can handle.`); else if (sore.length && !sore.includes('all') && !hit.length && v.hits && v.way !== 'press') why.push(`It stays away from what sets it off (${wordOf(c, sore[0])}).`);
-    if (aim && v.aim?.includes(aim)) { s += 1; why.push(`It is a step back toward: ${yours((c.limit || c.a.limit).toLowerCase())}.`); }
+    if (hit.length && L.n === 3 && v.way === 'load') why.push(`It trains the exact thing that hurts (${wordOf(c, hit[0])}), at a weight you can handle.`); else if (sore.length && !sore.includes('all') && !hit.length && v.hits && v.way !== 'press' && !(to && gate.sore.has(aim))) why.push(`It stays away from what sets it off (${wordOf(c, sore[0])}).`);
+    if (to) { const goal = yours((c.limit || c.a.limit).toLowerCase()); s += 1; why.push(gate.sore.has(aim) && !hit.length ? `It builds you up for this again, without the part that hurts: ${goal}.` : `It is a step back toward: ${goal}.`); }
     out.push({ id, s, way: v.way, why, because: r ? { say: r.say, facts: r.facts } : null, hard: v.hard });
   }
   // everything was too much last time: one easy move at half the dose, so there is a way back in
@@ -618,6 +632,10 @@ function choose(c, rec, prefs = rec.prefs || {}) {
   return { picked, gone: gone.sort((a, b) => b.rank - a.rank), w, t, n: L.n, base: L.base ?? L.n };
 }
 const short = rec => (rec.tries || []).some(t => t.stopped === 'time');
+// Did they ever say that they train? Only then do lifts and the gym come up. Squatting or lifting a bag is daily life.
+const GYMSAY = /\b(gym|crossfit|leg day|work(ing|ed)? ?outs?|train(ing|ed|s)?|barbells?|dumb ?bells?|kettle ?bells?|bench(ing|ed| press\w*)?|dead ?lift\w*|weight ?lift\w*|lift(ing)? weights|pull ?ups?|push ?ups?|runs?|running|runner|jog\w*|sprint\w*|jumping|sports?|football|soccer|tennis|basketball|volleyball|climbing|cycling|triathlon|marathon)\b/i, NOGYM = /\b(don'?t|do not|never|not|no|without|stopped|quit|hate) (\w+ ){0,3}(gym|train\w*|lift\w*|work ?outs?|work(ing)? out|sports?|run\w*)\b/i;
+const saysTrains = t => GYMSAY.test(t || '') && !NOGYM.test(t);
+const trains = rec => (rec.notes || []).some(n => !n.until && !n.wrong && (n.kind === 'training' ? !NOGYM.test(n.text || '') : ['goal', 'work', 'equipment'].includes(n.kind) && saysTrains(n.text))) || (rec.tries || []).some(t => t.by !== 'app' && (t.kind === 'gym' || namedIn(t.what || '').length > 0 || saysTrains(t.what))) || (rec.complaints || []).some(c => c.hurts?.length || saysTrains(c.limit || c.a?.limit) || [].concat(c.a?.worse || []).some(v => ['press', 'run', 'sprint', 'jump'].includes(v)));
 // The same lift under the names people use for it.
 const LIFTRE = { 'Bench press': /\b(bench\w*|chest press)\b/i, 'Overhead press': NAMED.overhead_press, Dips: /\bdips?\b/i, 'Lateral raise': NAMED.light_raise, Rows: NAMED.band_row, 'Bent-over row': NAMED.band_row, 'Pull-ups or pulldowns': /\b((pull|chin).?ups?|pull ?downs?)\b/i, 'Pull-ups and rows': /\b((pull|chin).?ups?|pull ?downs?|rows?|rowing)\b/i, Deadlift: NAMED.hip_hinge, Squat: NAMED.sit_to_stand, Lunges: NAMED.split_squat, 'Leg press': /\bleg press\w*\b/i, 'Hip thrust': NAMED.glute_bridge, 'Leg curl': /\b(leg|hamstring) curls?\b/i, Running: /\b(run(ning|s)?|jog\w*)\b/i, Sprinting: /\bsprint\w*\b/i, Jumping: /\b(jump\w*|plyo\w*)\b/i, Cycling: /\b(cycl\w*|bik(e|es|ing)|spin(ning)?)\b/i, Curls: /(?<!leg )(?<!hamstring )\bcurls?\b/i, 'Shrugs and heavy carries': /\b(shrugs?|carr(y|ies)|farmer\w*)\b/i };
 // The home version of each lift: when that is ruled out today, the lift can't be a plain "keep".
@@ -645,7 +663,7 @@ function lifts(c, rec) {
 // ---------- 7. what it has learned about this person ----------
 function learned(rec) {
   const out = [], T = rec.tries || [], by = {}; for (const t of T) if (t.result) (by[t.way] ||= []).push({ t, v: verdict(t) });
-  const spot = t => { const c = rec.complaints.find(c => c.id === t.cid); return (t.side ? t.side + ' ' : c?.side ? c.side + ' ' : '') + (K.REGIONS[t.region || c?.region] || 'body').toLowerCase(); };
+  const spot = t => { const c = rec.complaints.find(c => c.id === t.cid); return (t.side ? t.side + ' ' : c?.side && c.side !== 'middle' ? c.side + ' ' : '') + (K.REGIONS[t.region || c?.region] || 'body').toLowerCase(); };
   for (const [way, l] of Object.entries(by)) { const n = TRY[way].n, k = l.map(x => x.v.k), uniq = [...new Set(k)], where = and([...new Set(l.map(x => spot(x.t)))]);
     if (uniq.length === 1 || l.length === 1) out.push({ way, t: `${n}: ${{ works: 'works for you', window: 'eases things, doesn’t hold', failed: 'fair try, no change', unfair: 'not properly tested yet', dose: 'fine, but start lighter', bad: 'sets you back', open: 'still unclear' }[k[0]]}`, sub: `${cap(where)}. ${way === 'press' && rec.nopress === 'yes' && ['works', 'window'].includes(k[0]) ? NOPRESSING : l[0].v.text}`, ids: l.map(x => x.t.id), n: l.length }); else out.push({ way, t: `${n}: depends on the spot`, sub: l.map(x => `${cap(spot(x.t))}: ${x.v.tag.toLowerCase()}`).join('. ') + '.', ids: l.map(x => x.t.id), n: l.length }); }
   if (short(rec)) out.push({ t: 'Long plans don’t last with you', sub: 'You stopped something for lack of time, so I keep routines to two moves.' });
@@ -667,6 +685,16 @@ const DONE = /\b(tried|trying|have been|i['’]?ve been|been (stretching|rolling
 const NEVER = /\b(did(n['’]?t| not) try|have(n['’]?t| not) (tried|done|had|used)|never (really |actually |even |once )*(tried|did|done|had|used|got|went|saw|took|been)|(was|were|been|got) (offered|referred|told to (try|get|see|do))|offered (me )?(physio|massage)|referral|(should|could|would)(['’]?ve| have) (tried|done|had|gone|got|seen)|tried to (get|book|see|find|arrange|schedule)|wish (i|we) (had|['’]?d)|(almost|nearly) (got|had|tried|went)|(was|were) going to (get|try|see|go)|wait(ing)?[- ]?list|(said|says|told me) (i|to) (should )?(try|get|see)|waiting (for|to))\b/i;
 const NOTME = /\b(my (wife|husband|mom|mum|dad|brother|sister|friend|buddy|partner|son|daughter|coach)|should i|can i|could i|would|do you think|is it (ok|okay|good)|what about|how do i|haven['’]?t tried|not tried|never tried|want to try|thinking (of|about)|going to try)\b/i;
 const NUM = { a: 1, an: 1, one: 1, two: 2, couple: 2, three: 3, few: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10, twelve: 12, several: 4 };
+// "No running for two weeks" runs out one day. Gives that day, or nothing when no end was named. A time that already passed ("sore for two weeks") is not an end.
+const NUMS = `\\d{1,2}|${Object.keys(NUM).join('|')}`, DAYN = ['sunday', 'monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday'], MONN = ['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'], MONRE = `(${MONN.join('|')})[a-z]*`;
+const SPAN = new RegExp(`(?:\\bfor|\\bnext|\\banother|\\bwithin|\\bin|\\bwait|\\brest|^|[,.;:]|\\band|\\bfirst) ?(?:(?:about|around|at least|the|next|another|up to|roughly|maybe|a good|first) )*(?:a )?(${NUMS})(?: ?(?:-|to|or) ?(${NUMS}))?(?: more| of)? (day|week|month)s?\\b(?! (?:ago|now|already|since))`, 'g');
+const TILL = new RegExp(`\\b(?:until|till|til) (?:about |around |at least )?(?:(tomorrow|next week|next month)|(?:next |this |the )?(${DAYN.join('|')})|${MONRE} (\\d{1,2})|(?:the )?(\\d{1,2})(?:st|nd|rd|th)?(?: of)? ${MONRE}|(?:the )?end of (?:the |this |next )?(week|month|${MONRE}))\\b`, 'g');
+function limitEnd(text, now = new Date()) {
+  const t = limText(text), out = [], at = (y, m, d) => new Date(y, m, d), y = now.getFullYear(), m = now.getMonth(), d = now.getDate(), coming = (mo, da) => { const x = at(y, mo, da); return x < at(y, m, d) ? at(y + 1, mo, da) : x; };
+  for (const x of t.matchAll(SPAN)) { if (/\b(had|have|has|been|hurts?|hurting|sore|ach\w+|pains?|injur\w+|felt|feels?|bothering|bothered)\b[^,.;]{0,30}$/.test(t.slice(0, x.index))) continue; const n = Math.max(...[x[1], x[2]].filter(Boolean).map(v => NUM[v] || +v)); if (n) out.push(x[3] === 'month' ? at(y, m + n, d) : at(y, m, d + n * (x[3] === 'week' ? 7 : 1))); }
+  for (const x of t.matchAll(TILL)) { const [, w, wd, mo, da, da2, mo2, end, mo3] = x; out.push(w ? w === 'tomorrow' ? at(y, m, d + 1) : w === 'next week' ? at(y, m, d + 7) : at(y, m + 1, d) : wd ? at(y, m, d + ((DAYN.indexOf(wd) - now.getDay() + 7) % 7 || 7)) : mo ? coming(MONN.indexOf(mo), +da) : da2 ? coming(MONN.indexOf(mo2), +da2) : end === 'week' ? at(y, m, d + ((7 - now.getDay()) % 7 || 7)) : end === 'month' ? at(y, m + 1, 0) : coming(MONN.indexOf(mo3) + 1, 0)); }
+  const x = out.sort((a, b) => a - b)[0]; return x ? `${x.getFullYear()}-${String(x.getMonth() + 1).padStart(2, '0')}-${String(x.getDate()).padStart(2, '0')}` : '';
+}
 const N0 = "(?:\\d+(?:\\.\\d+)?|a couple(?: of)?|a few|an?|one|two|three|four|five|six|seven|eight|nine|ten|twelve|several|once|twice)", U0 = '(?:day|week|month|year)s?';
 const num1 = v => +v || NUM[v.toLowerCase().replace(/^a (couple|few).*/, '$1')] || 1;
 // How often, from phrases like "10 minutes a day" or "twice a week".
@@ -750,5 +778,5 @@ function readAnswer(t, k, text) {
 const setOff = l => { const w = l.filter(f => f.t.startsWith('it is set off by ')), r = l.filter(f => !w.includes(f)); return [...(w.length ? ['it is set off by ' + and(w.map(f => f.t.slice(17)))] : []), ...r.map(f => f.t)]; };
 // "Running made it worse": something they do, not a treatment they tried.
 const DOES = ['Running', 'Sprinting', 'Jumping', 'Cycling', 'Shrugs and heavy carries'], hearHurts = text => text.split(/(?<=[.!?\n])\s+|\n+|,\s*|\b(?:but|and then|although|though)\b/i).flatMap(p => p && !NOTME.test(p) && !/\?\s*$/.test(p) && !/\b(did(n['’]?t| not)|does(n['’]?t| not)|never|don['’]?t) (make|flare|hurt|aggravate)/i.test(p) && howWent(p).result === 'worse' ? DOES.filter(n => LIFTRE[n].test(p)) : []);
-root.WHY = { limName, LIMWAY, limitsOpen, readLimits, limitsOf, limitNo, guards: (c, rec) => guards(c, rec), worksOn, lockOpen, lockSay: LOCKSAY, signsOf: (c, rec) => signsOf({ c, has: K.clues(c, rec) }), hadBreak, healing, stillThere, setOff, boneWait, boneOpen, boneSign: (c, rec) => boneSign({ c, rec, has: K.clues(c, rec) }), nerveSign: (c, rec) => !!nerve({ c, has: K.clues(c, rec) }), boneSay: BONESAY, nerveSay: NERVESAY, spotOf, others, pause, daysAgo, nerveOpen, goodWeeks, held, hearHurts, STAND, testOk, levelOf, sameSide, plainFirst, WAYS, ROLES, RANK, GRADES, STUDY, TRY, TRYWAYS, TRYQ, RESULTS, RULES, told, weigh, pros, cons, headline, versus, nextQ, worth, skipped, moved, flips, trail, choose, lifts, verdict, tryNext, tryLine, triesFor, learned, unknown, own, hearTries, readAnswer, whoDid, namedIn, FAIR, and };
+root.WHY = { limName, LIMWAY, limitsOpen, readLimits, limitEnd, limitsOf, limitNo, guards: (c, rec) => guards(c, rec), worksOn, lockOpen, lockSay: LOCKSAY, signsOf: (c, rec) => signsOf({ c, has: K.clues(c, rec) }), hadBreak, healing, stillThere, setOff, boneWait, boneOpen, boneSign: (c, rec) => boneSign({ c, rec, has: K.clues(c, rec) }), nerveSign: (c, rec) => !!nerve({ c, has: K.clues(c, rec) }), boneSay: BONESAY, nerveSay: NERVESAY, spotOf, spotAt, others, pause, daysAgo, nerveOpen, goodWeeks, held, hearHurts, STAND, testOk, didIt, trains, saysTrains, levelOf, sameSide, plainFirst, WAYS, ROLES, RANK, GRADES, STUDY, TRY, TRYWAYS, TRYQ, RESULTS, RULES, told, weigh, pros, cons, headline, versus, nextQ, worth, skipped, moved, flips, trail, choose, lifts, verdict, tryNext, tryLine, triesFor, learned, unknown, own, hearTries, readAnswer, whoDid, namedIn, FAIR, and };
 })(typeof window !== 'undefined' ? window : globalThis);

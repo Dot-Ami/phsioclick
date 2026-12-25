@@ -4,7 +4,7 @@
 //  - what a problem looks like, the tests, the moves and the amounts all come from knowledge.js, not from Claude
 //  - Claude listens, explains, and writes down what was said. Every note it saves is shown and can be undone
 {
-const { ZONES, REGIONS, MOVES, TESTS, SAFETY, DANGER, LEVELS, LIMIT, FEELS, questionsFor, judge, flagTest, makePlan, brief, adjust, PATTERNS, askText } = window.KNOW, W = window.WHY, MEM = window.MEM, THINK = window.THINK, PAT = window.PAT, HON = window.HONEST;
+const { ZONES, SPOTS, CENTRAL, baseOf, sided, placeName, spotWord, REGIONS, MOVES, TESTS, SAFETY, DANGER, LEVELS, LIMIT, FEELS, questionsFor, judge, flagTest, makePlan, brief, adjust, PATTERNS, askText } = window.KNOW, W = window.WHY, MEM = window.MEM, THINK = window.THINK, PAT = window.PAT, HON = window.HONEST;
 const $ = s => document.querySelector(s);
 const h = (tag, props = {}, ...kids) => {
   const e = document.createElement(tag);
@@ -27,10 +27,15 @@ const blank = () => ({ v: 1, complaints: [], notes: [], tests: [], tries: [], se
 // Every issue has a room of its own: its own chat, its own routine, its own best guess. "gen" is the room for everything that isn't one issue.
 // `chat` is always the list of the room that is open, and `rec.routine` is always the routine of that room. The others stay where they are.
 let rec = fitRec(blank()), chats = { gen: [] }, room = 'gen', chat = chats.gen, store = null, storeState = 'opening';
-function fitRec(r) {
+// Which side each move of a routine is done on comes from its issue. Older routines did not say.
+function sidesOf(r) { for (const [k, x] of Object.entries(r.routines)) window.KNOW.sidesFor(x, (r.complaints || []).find(c => c.id === (x.cid || k))); return r; }
+function fitRec(r, chs) {
   const old = r.routine; delete r.routine; r.routines ||= {}; for (const [k, v] of Object.entries(r.routines)) if (!v) delete r.routines[k];
   if (old) { const k = old.cid || 'gen'; r.routines[k] ||= old; if (r.tick?.routine) { r.tick['r:' + k] ||= r.tick.routine; delete r.tick.routine; } }
-  Object.defineProperty(r, 'routine', { configurable: true, enumerable: false, get: () => r.routines[room] || null, set: v => { if (v) r.routines[v.cid || room] = v; else delete r.routines[room]; } }); return r;
+  // The safety answers were kept per part of the body once, so one knee's answer counted for the other. Now each issue has its own.
+  // When the old chats show that only one of two was really asked, only that one keeps the answer.
+  const S = r.safety ||= {}; for (const k of Object.keys(S)) if (Object.hasOwn(REGIONS, k)) { const { for: ids = [], ...s } = S[k] || {}, l = (r.complaints || []).filter(c => c.region === k && ids.includes(c.id)), own = l.length > 1 && chs ? l.filter(c => (chs[c.id] || []).some(m => m.who === 'safety' && m.region === k && m.done && (m.step || m.done.length))) : []; delete S[k]; if (s.at) for (const c of own.length ? own : l) S[c.id] ??= { ...s, w: r.tick?.safety || 1 }; }
+  Object.defineProperty(r, 'routine', { configurable: true, enumerable: false, get: () => r.routines[room] || null, set: v => { if (v) r.routines[v.cid || room] = v; else delete r.routines[room]; } }); return sidesOf(r);
 }
 const setChat = l => { chats[room] = chat = l; }, allMsgs = () => Object.values(chats).flat(), routinesOf = r => Object.values(r?.routines || {}).filter(Boolean), theIssue = () => room === 'gen' ? null : byId(room) || null;
 const openRoom = r => { chats[r] ||= []; room = r; chat = chats[r]; }, isRoom = r => r === 'gen' || !!byId(r);
@@ -42,16 +47,28 @@ function inRoom(r, fn) {
   try { return fn(); } finally { openRoom(isRoom(was) ? was : 'gen'); if (top) { const d = hush; outer = hush = null; carry(); if (d.go) go(d.go); else if (d.paint) paint(); } }
 }
 // A warning, and a question about the whole person, follow them: they stand in the chat that is open. Everything else stays with its issue.
-const wholePerson = m => !m.done && (m.who === 'worry' || m.who === 'yn' && !m.cid);
-function carry() { for (const [k, l] of Object.entries(chats)) if (k !== room) for (let i = 0; i < l.length; i++) if (wholePerson(l[i])) chat.push(...l.splice(i--, 1)); if (stopActive() && !chat.some(m => m.who === 'stop' && m.why === rec.stop.why && m.level === rec.stop.level)) lastStop(); }
+const HERE = ['whose', 'keep'], wholePerson = m => !m.done && (m.who === 'worry' || m.who === 'yn' && !m.cid && !HERE.includes(m.ask)); // "which one is it?" stays where the words were written
+function carry() { const c = theIssue(), first = c && unasked(c); // a safety check that is due here goes before the question whether a limit is over
+  for (const [k, l] of Object.entries(chats)) if (k !== room) for (let i = 0; i < l.length; i++) if (wholePerson(l[i]) && !(first && l[i].ask === 'over')) { l[i].home ??= k; chat.push(...l.splice(i--, 1)); } if (stopActive() && !chat.some(m => m.who === 'stop' && m.why === rec.stop.why && m.level === rec.stop.level)) lastStop(); }
 // Something that belongs to another issue goes in that issue's own chat. Here stands a card that points to it.
 function there(o, fn, text) { const r = typeof o === 'string' ? o : o.id; if (r === room || o.status === 'gone') return fn(); inRoom(r, fn); const z = chat.at(-1); if (!(z?.who === 'rooms' && z.ids.includes(r))) pushMsg({ who: 'rooms', ids: [r], text: text || (r === 'gen' ? '' : `There is a question waiting for you about your ${W.spotOf(byId(r))}.`), kind: 'a card that points to another issue' }); }
+// A question about the whole person is asked in the chat that is open. The answer, and what follows from it, belongs to the chat where the words were written. Here a card says what came of it.
+const strayed = m => m.home && m.home !== room && isRoom(m.home) ? m.home : null, chatOf = k => byId(k) ? `your ${called(byId(k))}’s chat` : 'the general chat';
+function settle(m, fn) {
+  const h = strayed(m), i = chat.indexOf(m); if (!h || i < 0) { delete m.home; return fn(); }
+  const card = { who: 'rooms', ids: [h], back: 1, text: '', w: Date.now(), kind: 'a card that points to another issue' }, z = chat[i - 1]; chat.splice(i, 1); if (z?.back && z.ids[0] === h) chat.splice(i - 1, 1); chat.push(card);
+  inRoom(h, () => { delete m.home; chat.push(m); const n = chat.length; fn(); const l = chat.slice(n).filter(x => x.who === 'app').map(x => x.text); card.text = `${l.join(' ') || 'Noted.'} This is kept in ${chatOf(h)}, where you wrote it.`; }); if (!openYn() && !blocked() && theIssue()) advance(); save(); paint();
+}
+// What they wrote, and where, for a card that is answered in another chat.
+const wroteIn = m => { const k = strayed(m); if (!k) return null; const t = m.text || (m.said ? '' : (chats[k] || []).findLast(x => x.who === 'me' && x.text && (x.w || 0) <= (m.w || Date.now()))?.text); return h('p', {}, t ? `You wrote in ${chatOf(k)}: “${str(t, 160)}”` : `This is about what you wrote in ${chatOf(k)}.`); };
 // The issue that is open counts first when two would fit.
 const near = (l = live()) => [...l.filter(c => c.id !== room), ...l.filter(c => c.id === room)];
 // Cards that were answered in another chat meanwhile are closed, and the chat goes on where it was.
+// A card that stood between two of the same question may have moved to another chat. One of the two is enough then.
+const oneEach = l => { for (let i = l.length - 1; i > 0; i--) { const a = l[i - 1], b = l[i]; if (!a.done && !b.done && a.who === b.who && a.cid === b.cid && a.k === b.k && !a.step === !b.step && ['q', 'try', 'next', 'safety', 'health', 'presschk'].includes(b.who)) { if (a.on && !b.on) b.on = a.on; l.splice(i - 1, 1); } } }; // ticks that were made stay
 function enter(r) {
-  openRoom(isRoom(r) ? r : 'gen'); carry(); const z = chat.at(-1), c = theIssue(); if (busy?.room === room) return; if (z && !z.done) { if (z.who === 'health' && rec.health && rec.health !== 'now' || z.who === 'presschk' && rec.nopress != null) z.done = 'Answered already'; else if (z.who === 'safety' && c && !unasked(c)) z.done = rec.safety[c.region]?.yes || []; else if (z.who === 'yn' && ['nerve', 'lock', 'seen', 'bone'].includes(z.ask) && c && z.cid === c.id && !waitsFor(c) && !z.gone) z.done = 'Answered already'; }
-  if (c && (!z || z.done || ['me', 'sys', 'app', 'why', 'think', 'verdict', 'bot', 'rooms'].includes(z.who) || z.who === 'stop' && !stopActive())) advance();
+  openRoom(isRoom(r) ? r : 'gen'); carry(); oneEach(chat); const z = chat.at(-1), c = theIssue(); if (busy?.room === room) return; if (z && !z.done) { if (z.who === 'health' && rec.health && rec.health !== 'now' || z.who === 'presschk' && rec.nopress != null) z.done = 'Answered already'; else if (z.who === 'safety' && c && !unasked(c)) z.done = safeOf(c)?.yes || []; else if (z.who === 'yn' && ['nerve', 'lock', 'seen', 'bone'].includes(z.ask) && c && z.cid === c.id && !waitsFor(c) && !z.gone) z.done = 'Answered already'; }
+  if (c && (!z || z.done || ['me', 'sys', 'app', 'why', 'think', 'verdict', 'bot', 'rooms'].includes(z.who) || z.who === 'stop' && !blocked())) advance();
 }
 // The room with the latest word in it, for when the app starts.
 const lastRoom = () => { let k = null, t = 0; for (const [r, l] of Object.entries(chats)) if (isRoom(r)) for (const m of l) if ((m.w || m.t || 1) >= t) { t = m.w || m.t || 1; k = r; } return k || live().at(-1)?.id || 'gen'; };
@@ -119,8 +136,8 @@ function addLate(x) {
   return n > 0;
 }
 function keepStop(o, since = 0) {
-  const p = o?.rec && fitRec(MEM.mend(copy(o.rec))); if (!p) return false; mark(1); const there = chatsOf(o, p);
-  if ((p.wiped || 0) > (rec.wiped || 0)) { const late = lateOf(rec, chats, p.wiped), asked = busy?.room; era++; busy?.ctl.abort(); busy = null; rec = fitRec({ ...blank(), ...p }); chats = there; openRoom(isRoom(room) ? room : 'gen'); last = {}; mark(); addLate(late); story.base(rec); swept = -1; mark(1); MORE.forget(p.wiped); if (asked && chats[isRoom(asked) ? asked : 'gen']?.at(-1)?.who === 'me' && !blocked()) queueMicrotask(() => inRoom(asked, () => { ask(); })); return true; } // erased over there
+  const p = o?.rec && fitRec(MEM.mend(copy(o.rec)), o.chats); if (!p) return false; mark(1); const there = chatsOf(o, p);
+  if ((p.wiped || 0) > (rec.wiped || 0)) { const late = lateOf(rec, chats, p.wiped), asked = busy?.room; era++; busy?.ctl.abort(); busy = null; dropTyped(); rec = fitRec({ ...blank(), ...p }); chats = there; openRoom(isRoom(room) ? room : 'gen'); last = {}; mark(); addLate(late); story.base(rec); swept = -1; mark(1); MORE.forget(p.wiped); if (asked && chats[isRoom(asked) ? asked : 'gen']?.at(-1)?.who === 'me' && !blocked()) queueMicrotask(() => inRoom(asked, () => { ask(); })); return true; } // erased over there
   if ((rec.wiped || 0) > (p.wiped || 0)) { const y = addLate(lateOf(p, there, rec.wiped)); if (y) { mark(); } return y; }
   const core = () => sig([rec.complaints, rec.hold, rec.limits, rec.health, rec.nopress, rec.hands, rec.risks, rec.yes, openStops(rec)]), core0 = core(), before = sig(rec), n0 = allMsgs().length, T = (r, k) => r.tick?.[k] || 0, rank = x => LEVELS[x.level]?.rank || 0, union = (k, f) => [...new Set([...(rec[k] || []), ...(p[k] || [])])].slice(f);
   const cuts = MEM.joinCuts(rec, p), days0 = rec.days || {}; if (rec.closed || p.closed) rec.closed = union('closed', -60); const cut = { has: k => cuts[k] > 0 }, closed = new Set([...(rec.closed || []), ...[rec.stop, p.stop].filter(x => x?.cleared).map(stopKey)]);
@@ -128,9 +145,11 @@ function keepStop(o, since = 0) {
   const top0 = openStops(rec)[0], all = [...openStops(rec), ...openStops(p)].filter((x, i, l) => !closed.has(stopKey(x)) && l.findIndex(y => y.why === x.why) === i).map((x, i) => [x, i]).sort((x, y) => rank(y[0]) - rank(x[0]) || x[1] - y[1]).map(x => x[0]);
   if (all.length) { const [{ also: _, ...top }, ...rest] = all, more = { after: rec.stop?.after || p.stop?.after, later: rec.stop?.later || p.stop?.later }; rec.stop = { ...top, ...JSON.parse(JSON.stringify(more)), ...(rest.length ? { also: rest.map(({ also: _, ...x }) => x).reverse() } : {}) }; if (!top0 || stopKey(top0) !== stopKey(top)) pushMsg({ who: 'stop', level: top.level, why: top.why, home: top.room }); }
   else if (stopActive()) rec.stop.cleared = p.stop?.cleared || day(); else if (!rec.stop && p.stop) rec.stop = p.stop;
-  for (const k of FIELDS) { const a = rec[k] ?? null, b = p[k] ?? null; if (sig(a) === sig(b)) { if (T(p, k) > T(rec, k)) (rec.tick ||= {})[k] = T(p, k); continue; } const ta = T(rec, k), tb = T(p, k), both = ta > since && tb > since || !ta && !tb, STRICT = { health: ['now', 'limit', 'seen', 'ok'], nopress: ['yes', 'no'] }[k]; let v = tb > ta ? b : a;
-    if (k === 'hold' && a && b) { const on = r => r.on || [{ k: r.k, cid: r.cid || null }]; v = { ...b, ...a, on: [...on(a), ...on(b)].filter((x, i, l) => l.findIndex(y => y.k === x.k && (y.cid || null) === (x.cid || null) && y.why === x.why) === i) }; }
-    else if (k === 'limits' && a && b && a.text !== b.text && both) v = { at: a.at > b.at ? a.at : b.at, text: [...new Set([a.text, b.text].filter(Boolean).flatMap(t => t.split('; ')))].join('; '), no: [...new Set([...(a.no || []), ...(b.no || [])])], ...(a.ok && b.ok ? { ok: 1 } : {}) };
+  // Each issue's safety answers have their own time too. When nobody knows which word is newer, it is asked again.
+  for (const [k, s] of Object.entries(p.safety)) { const o = rec.safety[k]; if (!cut.has(k) && (!o || (s.w || 0) > (o.w || 0) || (s.w || 0) === (o.w || 0) && !o.ask && (s.ask || s.half))) rec.safety[k] = s; } for (const k of Object.keys(rec.safety)) if (cut.has(k)) delete rec.safety[k];
+  for (const k of FIELDS) { if (k === 'safety') continue; const a = rec[k] ?? null, b = p[k] ?? null; if (sig(a) === sig(b)) { if (T(p, k) > T(rec, k)) (rec.tick ||= {})[k] = T(p, k); continue; } const ta = T(rec, k), tb = T(p, k), both = ta > since && tb > since || !ta && !tb, STRICT = { health: ['now', 'limit', 'seen', 'ok'], nopress: ['yes', 'no'] }[k]; let v = tb > ta ? b : a;
+    if (k === 'hold' && a && b) { const on = r => r.on || [{ k: r.k, cid: r.cid || null }]; v = { ...b, ...a, on: [...on(a), ...on(b)].filter((x, i, l) => l.findIndex(y => y.k === x.k && (y.cid || null) === (x.cid || null) && y.why === x.why) === i) }; const e = tb > ta ? b.end || a.end : a.end || b.end; if (e) v.end = e; }
+    else if (k === 'limits' && a && b && a.text !== b.text && both) v = { at: a.at > b.at ? a.at : b.at, text: [...new Set([a.text, b.text].filter(Boolean).flatMap(t => t.split('; ')))].join('; '), no: [...new Set([...(a.no || []), ...(b.no || [])])], ...(a.ok && b.ok ? { ok: 1 } : {}), ...(a.end || b.end ? { end: soonest(a.end, b.end) } : {}) };
     else if (both && STRICT) v = STRICT.find(x => x === a || x === b) ?? v; else if (both && !tb) v = a ?? b;
     if (v == null) delete rec[k]; else rec[k] = v; if (Math.max(ta, tb)) (rec.tick ||= {})[k] = Math.max(ta, tb); }
   // Each issue's routine has its own time, so a change to one on this phone and to another over there both stay.
@@ -142,12 +161,13 @@ function keepStop(o, since = 0) {
     if ([sig(a.a), sig(a.scores), sig(a.feel)].join() !== was) a.judged = a.offered = null; for (const k in c) delete c[k]; Object.assign(c, a); }
   for (const x of p.notes || []) { const i = rec.notes.findIndex(n => n.id === x.id); if (i >= 0 && !cut.has(x.id) && (x.t || 0) > (rec.notes[i].t || 0)) rec.notes[i] = x; }
   for (const x of p.bets || []) { const g = rec.bets?.find(g => g.id === x.id); if (g) { g.out ||= x.out; g.next ||= x.next; } }
+  for (const x of p.sessions || []) if (x.next) { const o = rec.sessions.find(y => y.at === x.at); if (o && MORNING.indexOf(x.next) > MORNING.indexOf(o.next)) o.next = x.next; } // the morning after, answered on the other phone: the worse answer counts
   rec.days = MEM.blendDays(rec.days, p.days, cuts); for (const k of ['risks', 'yes']) for (const [i, x] of Object.entries(p[k] || {})) if (!((rec[k]?.[i]?.w || 0) >= (x.w || 0)) && !cut.has(x.lid)) (rec[k] ||= {})[i] = x; for (const k of ['asked', 'saidPast', 'read']) if (p[k]) { const o = rec[k] ||= {}; for (const [i, d] of Object.entries(p[k])) if (!(o[i] >= d)) o[i] = d; } if (p.saidHealth && !(rec.saidHealth >= p.saidHealth)) rec.saidHealth = p.saidHealth; if (p.skipEx) rec.skipEx = [...new Set([...(rec.skipEx || []), ...p.skipEx])];
   for (const [k, v] of Object.entries(p.links || {})) { const o = (rec.links ||= {})[k], n = x => typeof x === 'number' ? x : ({ clue: 1, gone: 2, holds: 3 })[x?.st] || 0; if (o == null || n(v) > n(o)) rec.links[k] = { ...(typeof v === 'object' ? { ...(o || {}), ...v } : {}) }, typeof v === 'number' && (rec.links[k] = v); else if (v?.hide > (o.hide || '')) o.hide = v.hide; }
   for (const k of ['notes', 'tries', 'tests', 'sessions', 'hands', 'bets']) { const id = x => MEM.keyOf(k, x), have = new Set((rec[k] || []).map(id)); for (const x of p[k] || []) if (!have.has(id(x)) && !cut.has(id(x))) (rec[k] ||= []).push(x); }
   for (const k of LISTS) if (rec[k]?.some(x => cut.has(MEM.keyOf(k, x)))) rec[k] = rec[k].filter(x => !cut.has(MEM.keyOf(k, x))); MEM.tidy(rec);
   for (const d of Object.keys({ ...days0, ...rec.days })) if (sig(rec.days[d]) !== sig(days0[d]) || p.days?.[d] && sig(rec.days[d]) !== sig(p.days[d])) story.redo(rec, d);
-  rec.sessions.sort((x, y) => x.at < y.at ? -1 : x.at > y.at ? 1 : 0); rec.hello ||= p.hello; if (p.told) rec.told = 1;
+  sidesOf(rec); rec.sessions.sort((x, y) => x.at < y.at ? -1 : x.at > y.at ? 1 : 0); rec.hello ||= p.hello; if (p.told) rec.told = 1;
   for (const x of p.unread || []) if (!cut.has(x.lid) && !(rec.unread || []).some(y => y.t === x.t)) (rec.unread ||= []).push(x); if (rec.unread) rec.unread = rec.unread.filter(x => !cut.has(x.lid)).slice(-10);
   // a question that was open over there is open here too, and an answer over there counts here
   for (const [r, l] of Object.entries(there)) { if (r !== 'gen' && byId(r) && !chats[r]?.length) { chats[r] = l; if (r === room) chat = l; continue; }
@@ -156,13 +176,13 @@ function keepStop(o, since = 0) {
   const TALK = ['me', 'bot', 'app', 'sys', 'rooms'], key = m => m.lid || `${m.who}|${m.w}|${(m.text || '').slice(0, 40)}`, have = new Set(allMsgs().map(key));
   for (const [r, l] of Object.entries(there)) { if (!isRoom(r)) continue; const to = chats[r] ||= [], from = to.length > 75 ? to.find(m => m.w)?.w || 0 : 0;
     for (const m of l) { if (!TALK.includes(m.who) || !m.w || m.w < from || have.has(key(m)) || cut.has(m.lid) || m.who !== 'me' && m.w < since - 12e4) continue; have.add(key(m)); const z = to.at(-1); let i = to.findLastIndex(x => !(x.w > m.w)) + 1; if (i === to.length && z && !z.done && !TALK.includes(z.who)) i--; to.splice(i, 0, m); } }
-  if (all.length) lastStop(); if (!purge() && sig(rec) === before && allMsgs().length === n0) return false; if (core() !== core0) for (const c of live()) if (c.judged) c.offered = null; mark(); return true;
+  dropEnds(); if (all.length) lastStop(); if (!purge() && sig(rec) === before && allMsgs().length === n0) return false; if (core() !== core0) for (const c of live()) if (c.judged) c.offered = null; mark(); return true;
 }
 addEventListener('storage', e => { if (e.key === KEY && seenHere && keepStop(local.get(), seenHere)) paint(); if ((e.key === LOGKEY || e.key === NEWKEY) && e.newValue && story.blend(logHere.get()?.lines, rec.wiped || 0)) { purge(); if (screen === 'record') paint(); } });
 let sent = null; const save = () => { const q = saveNow(); sent = q; return q; };
 async function saveNow() {
   mark(1); const here = local.get(); if (seenHere && here?.at > seenHere && keepStop(here, seenHere)) queueMicrotask(paint);
-  const warn = rec.stop && !rec.stop.cleared && chat.findLast(m => m.who === 'stop'); for (const k of Object.keys(chats)) if (chats[k].length > 80) chats[k] = chats[k].slice(-80); openRoom(room); if (warn && !chat.includes(warn)) chat.unshift(warn); seenHere = Date.now(); local.set({ rec, chats, room: front(), at: seenHere });
+  const warn = rec.stop && !rec.stop.cleared && chat.findLast(m => m.who === 'stop'); for (const k of Object.keys(chats)) { oneEach(chats[k]); if (chats[k].length > 80) chats[k] = chats[k].slice(-80); } openRoom(room); if (warn && !chat.includes(warn)) chat.unshift(warn); seenHere = Date.now(); local.set({ rec, chats, room: front(), at: seenHere });
   if (!store) return; if (saving) { dirty = true; return; }
   saving = true;
   try { const now = await store.get(), there = now.exists ? now.data() : null; if (there?.at > seenThere && keepStop(there, seenThere)) paint(); seenThere = Date.now();
@@ -171,7 +191,7 @@ async function saveNow() {
   saving = false; if (dirty) { dirty = false; save(); }
 }
 async function openStore() {
-  const mine = local.get(); if (mine?.rec) { rec = fitRec(MEM.mend({ ...blank(), ...mine.rec })); chats = chatsOf(mine, rec); openRoom(mine.room && isRoom(mine.room) ? mine.room : lastRoom()); seenHere = mine.at || 0; }
+  const mine = local.get(); if (mine?.rec) { rec = fitRec(MEM.mend({ ...blank(), ...mine.rec }), mine.chats); chats = chatsOf(mine, rec); openRoom(mine.room && isRoom(mine.room) ? mine.room : lastRoom()); seenHere = mine.at || 0; }
   story.load([]); story.blend(logHere.get().lines, rec.wiped || 0); if (mine?.rec) paint();
   mark(); keepBone(); const oldChat = new Set(allMsgs());
   const C = window.claude, alone = () => { storeState = 'device'; oldStory(); }; if (!C?.use) return alone();
@@ -184,10 +204,10 @@ async function openStore() {
     if (snap.exists && !snap.metadata?.fromCache) { const d = copy(snap.data()); seenThere = d.at || 0;
       if (!mineNow?.at || (d.at || 0) > (mine?.at || 0)) { // newer than what this device had when it opened: that is the base, and everything said here goes on top
         mark(1); const here = { rec: copy(rec), chats: copy(chats) }, late = Object.entries(chats).map(([k, l]) => [k, l.filter(m => !oldChat.has(m))]), wiped = (here.rec.wiped || 0) > (d.rec?.wiped || 0);
-        if (!wiped) { rec = fitRec(MEM.mend({ ...blank(), ...d.rec })); chats = chatsOf(d, rec); for (const [k, l] of late) if (l.length) (chats[k] ||= []).push(...l); if (!mine?.rec && !late.some(([, l]) => l.length)) openRoom(lastRoom()); else openRoom(room); last = {}; mark(); keepStop(here, mine?.sync || mine?.at || 0); openRoom(isRoom(room) ? room : 'gen'); if (busy && chats[busy.room]) { const l = chats[busy.room]; l.push(...l.splice(l.findLastIndex(m => m.who === 'me'), 1)); } } }
+        if (!wiped) { rec = fitRec(MEM.mend({ ...blank(), ...d.rec }), d.chats); chats = chatsOf(d, rec); for (const [k, l] of late) if (l.length) (chats[k] ||= []).push(...l); if (!mine?.rec && !late.some(([, l]) => l.length)) openRoom(lastRoom()); else openRoom(room); last = {}; mark(); keepStop(here, mine?.sync || mine?.at || 0); openRoom(isRoom(room) ? room : 'gen'); if (busy && chats[busy.room]) { const l = chats[busy.room]; l.push(...l.splice(l.findLastIndex(m => m.who === 'me'), 1)); } } }
       else keepStop(d, mine?.sync || 0); }
     if (!snap.metadata?.fromCache) { store = doc; openStory(db, id).then(() => { if (screen === 'record') paint(); }).catch(() => {}); }
-    MEM.tidy(rec); keepBone(); storeState = store ? 'saved' : 'device'; if (store && (mineNow?.at || 0) !== ((snap.exists && snap.data().at) || 0)) save();
+    MEM.tidy(rec); keepBone(); closeParts(); storeState = store ? 'saved' : 'device'; if (store && (mineNow?.at || 0) !== ((snap.exists && snap.data().at) || 0)) save();
   } catch { storeState = 'device'; }
   paint();
 }
@@ -201,11 +221,11 @@ function go(to, r) {
   MORE.shut(); if (screen === 'body' && to !== 'body' && picked) closeSheet(); SPACES.leave(); if (wide.matches && to === 'body') to = 'issues'; screen = to;
   for (const s of document.querySelectorAll('.screen')) s.hidden = s.id !== to;
   const tabOf = INSPACE.has(to) ? 'issues' : to; for (const b of document.querySelectorAll('nav button')) b.dataset.go === tabOf ? b.setAttribute('aria-current', 'page') : b.removeAttribute('aria-current');
-  if (r && to === 'space') { openRoom(isRoom(r) ? r : 'gen'); carry(); } else if (r) enter(r); else if (to === 'coach') carry(); if (to === 'coach') drawChat(); drawScreen(to); if (to === 'body') { colourBody(); } SPACES.bar(to); seat();
+  if (r && to === 'space') { openRoom(isRoom(r) ? r : 'gen'); carry(); } else if (r) enter(r); else if (to === 'coach') carry(); if (to === 'coach') { arrived = true; drawChat(); } drawScreen(to); if (to === 'body') { colourBody(); } SPACES.bar(to); seat();
 }
 const INSPACE = new Set(['coach', 'routine', 'space']), DRAW = { routine: () => drawRoutine(), record: () => drawRecord(), learn: () => MORE.drawLearn(), issues: () => SPACES.drawIssues(), space: () => SPACES.drawSpace(), today: () => SPACES.drawToday(), links: () => SPACES.drawLinks() };
 const drawScreen = s => { if (s === 'record' && MORE.typing('#record')) return; DRAW[s]?.(); };
-function paint() { if (hush) { hush.paint = 1; return; } colourBody(); if (screen === 'coach' || wide.matches) drawChat(); drawScreen(screen); SPACES.bar(screen); $('#dayb').hidden = !live().length || !!MORE.updated(); $('nav [data-go=today] .dot').hidden = !routinesOf(rec).some(r => !rec.sessions.some(s => s.at.slice(0, 10) === day() && (s.cid || null) === (r.cid || null))); }
+function paint() { if (hush) { hush.paint = 1; return; } colourBody(); if (screen === 'coach' || wide.matches) drawChat(); drawScreen(screen); SPACES.bar(screen); $('#dayb').hidden = !live().length || blocked() || !!MORE.updated(); $('nav [data-go=today] .dot').hidden = !SPACES.todo(); }
 // The little note at the bottom sits above the box you type in, so it never covers Send.
 const seat = () => { const e = $('.toast'), f = $('#say'); if (!e) return; const r = f?.offsetParent && !$('.page') && !$('#play') ? f.getBoundingClientRect() : null; e.style.bottom = r && r.height ? Math.max(12, innerHeight - r.top + 10) + 'px' : ''; };
 let toastT; const toast = (t, act) => { $('.toast')?.remove(); const e = h('div', { class: 'toast' + (act ? ' act' : ''), role: 'status' }, h('span', {}, t), act && h('button', { onclick: () => { e.remove(); act[1](); } }, act[0])); document.body.append(e); seat(); clearTimeout(toastT); toastT = setTimeout(() => e.remove(), act ? 9000 : Math.max(2600, t.length * 65)); };
@@ -213,7 +233,9 @@ let toastT; const toast = (t, act) => { $('.toast')?.remove(); const e = h('div'
 // ---------- body ----------
 let view = 'front', picked = null, feel = new Set(), pain = 4;
 const sideOf = (v, s) => s === 'c' ? '' : (v === 'front') === (s === 'l') ? 'right' : 'left';
-const zone = (slug, v) => ZONES[slug + ':' + v] || ZONES[slug] || { n: slug, m: '', r: 'other' };
+const zone = (slug, v) => SPOTS[slug] || ZONES[slug + ':' + v] || ZONES[slug] || { n: slug, m: '', r: 'other' };
+// The zones a spot counts for in every rule. In the middle and on both sides it is the left and the right half.
+const zonesOf = k => { const [slug, side] = k.split('|'), b = baseOf(slug); return sided(side) ? [`${b}|${side}`] : side ? [`${b}|left`, `${b}|right`] : []; };
 let pts = [], at = null, zoomT;
 const HOME = { front: [20, 84, 684, 1268], back: [744, 84, 684, 1268] };
 // Slides the picture so the tapped spot sits in the gap above the sheet.
@@ -227,7 +249,7 @@ function frameSpot() {
 }
 function drawBody() {
   const svg = $('#map'); svg.replaceChildren(); pts = [];
-  svg.setAttribute('viewBox', HOME[view].join(' '));
+  cancelAnimationFrame(zoomT); svg.setAttribute('viewBox', HOME[view].join(' ')); // a zoom still running would push the other side out of view
   for (const [slug, s, d] of window.BODY[view]) {
     const p = document.createElementNS(svg.namespaceURI, 'path'); p.setAttribute('d', d); const z = zone(slug, view);
     p.dataset.k = slug + '|' + sideOf(view, s); p.dataset.r = z.r; if (z.r === 'none') p.classList.add('inert'); svg.append(p);
@@ -235,17 +257,17 @@ function drawBody() {
   }
   colourBody();
 }
-let ATL = null, tapSpot = null; const deep = () => !!ATL?.on; // the detailed 3D body, once it is there
+let ATL = null, tapSpot = null, tapPts = {}; const deep = () => !!ATL?.on; // the detailed 3D body, once it is there
 function colourBody() {
   if (deep()) { if ($('#body').offsetParent) ATL.draw(); $('#bodysub').textContent = 'Tap the spot. Drag to turn, pinch to zoom.'; return; }
   const act = rec.complaints.filter(c => c.status !== 'gone'); $('#bodysub').textContent = act.length ? 'Yellow is what you’ve told me about.' : 'Tap the spot. Close is good enough.';
   for (const p of document.querySelectorAll('#map path[data-k]')) {
     const [slug, side] = p.dataset.k.split('|');
-    p.classList.toggle('old', act.some(c => c.zones?.length ? c.zones.includes(p.dataset.k) : c.region === p.dataset.r && (!c.side || c.side === 'both' || !side || c.side === side)));
-    p.classList.toggle('on', picked === p.dataset.k);
+    p.classList.toggle('old', act.some(c => c.zones?.length ? c.zones.includes(p.dataset.k) : c.region === p.dataset.r && (!sided(c.side) || !side || c.side === side)));
+    p.classList.toggle('on', !!picked && (zonesOf(picked).includes(p.dataset.k) || zonesOf(picked).some(z => z.replace(':' + view, '') === p.dataset.k)));
   }
 }
-const zname = k => { const [slug, side] = k.split('|'), z = zone(slug, view); return cap(side && !z.mid ? z.n.replace('{s}', side + ' ') : z.n.replace(', {s}side', '').replace('{s}', '')); };
+const zname = k => { const [slug, side] = k.split('|'); return cap(placeName(zone(slug, view), side)); };
 function tapBody(ev) {
   if ($('#hello')) return;
   const svg = $('#map'), m = svg.getScreenCTM().inverse(), q = new DOMPoint(ev.clientX, ev.clientY).matrixTransform(m);
@@ -253,27 +275,52 @@ function tapBody(ev) {
   if (hit) best.set(hit, 0);
   for (const [x, y, p] of pts) { const d = Math.hypot(x - q.x, y - q.y); if (!(best.get(p) <= d)) best.set(p, d); }
   const near = [...best].sort((a, b) => a[1] - b[1]); if (!near.length || near[0][1] > 70) { closeSheet(); return; }
-  const seen = new Set(), names = []; for (const [p, d] of near) { if (d > 95) break; const n = zname(p.dataset.k); if (!seen.has(n)) { seen.add(n); names.push(p.dataset.k); } if (names.length === 4) break; }
+  const seen = new Set(), names = []; for (const [p, d] of near) { if (d > 95) break; const slug = p.dataset.k.split('|')[0], id = ZONES[slug + ':' + view] ? slug + ':' + view : slug, k = CENTRAL.has(id) && Math.abs(q.x - HOME[view][0] - 342) < 19 ? slug + '|middle' : p.dataset.k, n = zname(k); if (!seen.has(n)) { seen.add(n); names.push(k); } if (names.length === 4) break; }
   const ring = document.createElementNS(svg.namespaceURI, 'circle'); ring.setAttribute('cx', q.x); ring.setAttribute('cy', q.y); ring.setAttribute('r', 46); ring.setAttribute('class', 'ring'); svg.append(ring); setTimeout(() => ring.remove(), 520);
-  navigator.vibrate?.(8); pick(names[0], names.slice(1));
+  navigator.vibrate?.(8); feel = new Set(); pick(names[0], names.slice(1));
 }
-function closeSheet() { if ($('#hello')) return; if (picked && !deep()) zoomTo(HOME[view]); picked = null; at = null; tapSpot = null; ATL?.close(); $('#sheet').replaceChildren(); $('.hint').hidden = false; colourBody(); }
+let opener = null; // where the focus was before the sheet came up
+function closeSheet() { if ($('#hello')) return; const had = $('#sheet').contains(document.activeElement); if (picked && !deep()) zoomTo(HOME[view]); picked = null; at = null; tapSpot = null; tapPts = {}; $('#sheet').replaceChildren(); ATL?.close(); $('.hint').hidden = false; colourBody(); if (had && opener?.isConnected) opener.focus({ preventScroll: true }); opener = null; }
+$('#sheet').addEventListener('keydown', e => { if (e.key === 'Escape') { e.preventDefault(); $('#sheet .x')?.click(); } });
+// Puts a sheet up and the focus in it. A sheet that is drawn again keeps the focus where it was.
+function putSheet(box, again) {
+  const a = document.activeElement, inside = $('#sheet').contains(a), t = inside && (a.id || a.getAttribute('aria-label') || a.textContent), was = again ? $('#sheet .sheet')?.scrollTop || 0 : 0; if (!inside) opener = a && a !== document.body ? a : $('#listb'); $('#sheet').replaceChildren(box); $('.hint').hidden = true; if (again) box.scrollTop = was;
+  (again && t && [...box.querySelectorAll('button, input, summary')].find(b => (b.id || b.getAttribute('aria-label') || b.textContent) === t) || box.querySelector('h2')).focus({ preventScroll: true });
+}
+// The same spots as a list, for a keyboard, a screen reader, or when a finger is too big.
+const LIST = [['Neck and shoulder', 'neck:front', 'neck:back', 'trapezius', 'collarbone', 'deltoid-anterior', 'deltoid-lateral', 'deltoid-posterior', 'back-infraspinatus'], ['Arm and hand', 'biceps', 'triceps', 'elbow', 'forearm', 'wrist', 'thumb', 'hands', 'fingers'], ['Chest and belly', 'chest-upper', 'chest-lower', 'breastbone', 'ribs', 'abs', 'obliques'], ['Back', 'trap-upper', 'trap-middle', 'trap-lower', 'back-lats', 'lower-back', 'sacrum', 'tailbone'], ['Hip and thigh', 'hipfront', 'gluteal-medius', 'gluteal-maximus', 'groin', 'adductors', 'quad-rectus-femoris', 'quad-vastus-lateralis', 'hamstring-semitendinosus'], ['Knee and lower leg', 'knees', 'kneebelow', 'kneein', 'kneeout', 'kneeback', 'tibialis', 'calves', 'achilles'], ['Ankle and foot', 'ankles', 'heel', 'sole', 'foottop', 'toes']];
+function pickList() {
+  if ($('#hello')) return; ATL?.close(); picked = null; tapSpot = null;
+  putSheet(h('div', { class: 'sheet list1', role: 'dialog', 'aria-label': 'Choose a body part' }, h('div', { class: 'top' }, h('h2', { tabindex: -1 }, 'Choose a body part'), h('button', { class: 'x', 'aria-label': 'Close', onclick: closeSheet }, '×')),
+    ...LIST.map(([n, ...l]) => h('div', { class: 'which' }, h('h3', {}, n), h('div', { class: 'chips' }, ...l.map(k => h('button', { class: 'chip', onclick: () => { feel = new Set(); tapSpot = null; tapPts = {}; if (/^neck/.test(k)) view = k.split(':')[1]; const side = SPOTS[k]?.mid === 2 ? 'middle' : ''; ATL?.aim(k, side); pick(`${k}|${side}`, []); } }, cap(placeName(zone(k, view), '')))))))));
+}
+// Left, right or both, and the middle where a spot can be there. The tap fills it in, and they can change it.
+function sideRow(k, others, open) {
+  const [slug, side] = k.split('|'), z = zone(slug, view), id = ZONES[slug + ':' + view] ? slug + ':' + view : slug, mid = z.mid === 2 || CENTRAL.has(id);
+  const to = v => { const s = z.mid === 2 && v !== 'middle' ? { breastbone: 'chest-lower', tailbone: 'sacrum' }[slug] : slug, p = ATL?.aim(s, v, tapSpot); if (tapSpot && p) tapSpot = p; pick(`${s}|${v}`, others.map(o => v === 'middle' ? o : `${o.split('|')[0]}|${v}`), open || undefined); };
+  return h('div', { class: 'near', role: 'group', 'aria-label': 'Which side' }, h('span', { class: 'small' }, 'Side'), ...[['left', 'Left'], ...(mid ? [['middle', 'Middle']] : []), ['right', 'Right'], ['both', 'Both']].map(([v, t]) => h('button', { class: 'chip', 'aria-pressed': String(side === v), onclick: () => to(v) }, t)));
+}
+// An issue saved before the smaller spots had names still has the exact place of the tap.
+const spotId = c => { if (c.spot || !c.at3) return c.spot; const z = window.HUMAN?.zoneAt(c.at3)?.z; return SPOTS[z] && c.zones?.some(k => k.split('|')[0] === SPOTS[z].as) ? z : undefined; };
 function pick(k, others, into) {
-  if (picked !== k) { feel = new Set(); } picked = k; if (!deep()) colourBody(); $('.hint').hidden = true;
-  const z = zone(k.split('|')[0], view);
-  const side = k.split('|')[1], same = live().filter(c => c.zones?.includes(k) || c.region === z.r && (z.mid || !c.side || c.side === 'both' || c.side === side)); let open = into === undefined ? live().find(c => c.zones?.includes(k)) : into;
-  const out = h('output', {}, String(pain)), words = h('span', { class: 'small' }, painWord(pain));
-  const box = h('div', { class: 'sheet', role: 'dialog', 'aria-label': 'Describe how it feels' },
-    h('div', { class: 'top' }, h('div', {}, h('h2', {}, zname(k)), z.m && h('p', { class: 'small' }, z.m)), h('button', { class: 'x', 'aria-label': 'Close', onclick: closeSheet }, '×')),
-    others.length > 0 && h('div', { class: 'near' }, h('span', { class: 'small' }, 'Or is it the'), ...others.map(o => h('button', { class: 'chip', onclick: () => pick(o, [k, ...others.filter(x => x !== o)]) }, zname(o)[0].toLowerCase() + zname(o).slice(1)))),
-    same.length > 0 && h('div', { class: 'which' }, h('h3', {}, 'Which issue is this?'), h('div', { class: 'chips', role: 'group', 'aria-label': 'Which issue is this?' }, ...same.map(c => h('button', { class: 'chip isschip', style: SPACES.hue(c), 'aria-pressed': String(open === c), onclick: () => pick(k, others, c) }, h('i', { class: 'hue' }), c.title)), h('button', { class: 'chip', 'aria-pressed': String(!open), onclick: () => pick(k, others, null) }, 'A new issue')), open && h('p', { class: 'small' }, 'I add this to that issue, in its own chat.')),
+  const fresh = into === undefined && !picked; picked = k; if (!deep()) colourBody();
+  const [slug, side] = k.split('|'), z = zone(slug, view), keys = zonesOf(k), word = spotWord({ region: z.r, spot: SPOTS[slug] && slug, zones: keys }).w, apart = c => sided(c.side) && sided(side) && c.side !== side, mine = c => c.zones?.some(x => keys.includes(x));
+  const same = live().filter(c => mine(c) || c.region === z.r && !apart(c)), old = rec.complaints.filter(c => c.status === 'gone' && !apart(c) && (mine(c) || !c.zones?.length && c.region === z.r)), hit = l => l.findLast(c => mine(c) && !apart(c) && spotWord({ ...c, spot: spotId(c) }).w === word);
+  let open = into === undefined ? hit(live()) || hit(old) || !same.length && old.at(-1) || undefined : into; const back = !same.length && old.length === 1 && old[0]; same.push(...old);
+  const out = h('output', {}, String(pain)), words = h('span', { class: 'small' }, painWord(pain)), T = deep() && ATL.touched(), t = T && !zname(k).toLowerCase().includes(T.t.toLowerCase()) && T, or = others.filter((o, i) => zname(o) !== zname(k) && zname(o).toLowerCase() !== t?.full?.toLowerCase() && others.findIndex(x => zname(x) === zname(o)) === i).slice(0, 3);
+  const m = window.BOOK?.find(x => x.id === SPOTS[slug]?.b) || MORE.muscleFor(baseOf(slug) + ':' + view) || MORE.muscleFor(baseOf(slug)), mn = m && m.name.split(',')[0], many = m && /\bmuscles\b| and its /i.test(m.name);
+  putSheet(h('div', { class: 'sheet', role: 'dialog', 'aria-label': 'Describe how it feels' },
+    h('div', { class: 'top' }, h('div', {}, h('h2', { tabindex: -1 }, t ? cap(t.full) : zname(k)), t ? h('p', { class: 'small' }, `At this spot: ${low1(zname(k))}. Pain here does not have to come from the ${t.t[0].toLowerCase() + t.t.slice(1)}, so I ask about the spot.`) : z.m && h('p', { class: 'small' }, z.m)), h('button', { class: 'x', 'aria-label': 'Close', onclick: closeSheet }, '×')),
+    sideRow(k, others, into),
+    or.length > 0 && h('div', { class: 'near', role: 'group', 'aria-label': 'Or is it' }, h('span', { class: 'small' }, 'Or is it'), ...or.map(o => h('button', { class: 'chip', onclick: () => { const [s, d] = o.split('|'), q = tapPts[s] || tapPts['']; if (q) tapSpot = ATL.aim(s, d, q) || q; pick(o, [k, ...others.filter(x => x !== o)], into); } }, low1(zname(o))))),
+    same.length > 0 && h('div', { class: 'which' }, h('h3', {}, back ? `You had this until ${nice(back.goneAt || day())}. Is it back?` : 'Which issue is this?'), h('div', { class: 'chips', role: 'group', 'aria-label': back ? 'Is it back?' : 'Which issue is this?' }, ...same.map(c => h('button', { class: 'chip isschip', style: SPACES.hue(c), 'aria-pressed': String(open === c), onclick: () => pick(k, others, c) }, h('i', { class: 'hue' }), back ? 'Yes, it is back' : c.status === 'gone' ? `${c.title}, gone since ${nice(c.goneAt || day())}` : c.title)), h('button', { class: 'chip', 'aria-pressed': String(!open), onclick: () => pick(k, others, null) }, back ? 'No, a new issue' : 'A new issue')), open && h('p', { class: 'small' }, 'I add this to that issue, in its own chat.')),
     deep() && ATL.here(),
     h('h3', {}, 'What does it feel like?'),
     h('div', { class: 'chips' }, ...FEELS.map(f => h('button', { class: 'chip', 'aria-pressed': String(feel.has(f)), onclick: e => { feel.has(f) ? feel.delete(f) : feel.add(f); e.currentTarget.setAttribute('aria-pressed', String(feel.has(f))); } }, f))),
     h('div', { class: 'pain' }, h('div', {}, h('h3', { id: 'painlab' }, 'How bad does it get?'), out), h('input', { type: 'range', min: 0, max: 10, value: pain, id: 'pain', 'aria-labelledby': 'painlab', oninput: e => { pain = +e.target.value; out.textContent = pain; words.textContent = painWord(pain); } }), words),
-    (m => m && h('button', { class: 'link', style: 'justify-self:start', onclick: () => MORE.muscle(m) }, `What does the ${m.name[0].toLowerCase() + m.name.slice(1)} do?`))(MORE.muscleFor(k.split('|')[0] + ':' + view) || MORE.muscleFor(k.split('|')[0])),
-    h('div', { class: 'stick' }, h('button', { class: 'go', onclick: () => sendTap(k, z, open) }, 'Ask my coach about it')));
-  const was = $('#sheet .sheet')?.scrollTop || 0; $('#sheet').replaceChildren(box); if (into !== undefined) box.scrollTop = was; if (!deep()) frameSpot();
+    m && h('button', { class: 'link', style: 'justify-self:start', onclick: () => MORE.muscle(m) }, `What ${many ? 'do' : 'does'} the ${low1(mn)} do?`),
+    h('div', { class: 'stick' }, h('button', { class: 'go', onclick: () => sendTap(k, z, open) }, 'Ask my coach about it'))), !fresh);
+  if (!deep()) frameSpot();
 }
 const painWord = n => n === 0 ? 'No pain, just not right' : n <= 3 ? 'Mild. I can ignore it' : n <= 5 ? 'Bothers me' : n <= 7 ? 'Hard to ignore' : 'Severe';
 // Things they told me about this area before they tapped it belong to this problem now.
@@ -282,11 +329,11 @@ function adopt(c) { for (const t of rec.tries || []) if (!t.cid && t.region === 
 function setPain(c, n, from) {
   const z = c.scores.at(-1)?.pain, given = from ?? MEM.lastGiven(rec, c)?.n, was = z == null ? z : Math.min(z, given ?? 10), first = c.newBase, since = c.scores.filter(s => !c.boneAt || s.at >= c.boneAt).map(s => s.pain), broke = W.hadBreak(c), low = c.wasGone ? 0 : c.basePain ?? (since.length ? Math.min(...since) : 0), up = was != null && n >= was + 2, back = n >= 3 && (broke ? n > low : since.length > 0 && n >= low + 2);
   c.scores.push({ at: day(), pain: n, t: Date.now() }); delete c.newBase; if (first) c.basePain = n; else if (c.basePain != null) c.basePain = Math.min(c.basePain, n);
-  if (up) { if (c.a?.onset && c.flared !== day()) c.flare = 1; delete rec.safety[c.region]; c.judged = c.offered = null; if (W.nerveSign(c, rec)) delete c.checked; } if (!first && (up || back)) reopenBone(c); return up;
+  if (up) { if (c.a?.onset && c.flared !== day()) c.flare = 1; reask(c); c.judged = c.offered = null; if (W.nerveSign(c, rec)) delete c.checked; } if (!first && (up || back)) reopenBone(c); return up;
 }
 // A bone that was cleared is only cleared for the pain it had then. When the pain returns, the question returns.
 function reopenBone(c) { if (W.hadBreak(c)) { c.hadBone = 1; c.bone = 'ask'; c.offered = null; delete c.basePain; return true; } if (c.bone === 'ok') { delete c.bone; c.offered = null; } return false; }
-const BONEBACK = c => `A bone that has healed should not start hurting again. I stop loading your ${W.spotOf(c)} until someone has looked at it again.`;
+const BONEBACK = c => `A bone that has healed should not start hurting again. I stop loading your ${called(c)} until someone has looked at it again.`;
 // A session that was too much, or a clearly worse morning, on a bone that has healed: that is not a normal flare.
 function boneFlare(ids) { const o = live().find(o => W.hadBreak(o) && ids.some(id => W.worksOn(id, o.region))); if (!o) return false; reopenBone(o); there(o, () => { pushMsg({ who: 'app', text: BONEBACK(o) }); askBone(o); }, BONEBACK(o)); return true; }
 // Once a bone waits to be checked it keeps waiting, whatever the next answers are, until they say what was found.
@@ -306,21 +353,31 @@ const again = () => { for (const x of live()) if (x.judged) x.offered = null; };
 const regionsNow = () => [...new Set(live().map(c => c.region))];
 function setLimits(text) {
   text = String(text || '').trim().slice(0, 2000); const old = rec.limits?.text || '', all = !text || old.toLowerCase().includes(text.toLowerCase()) ? old : old ? `${old}; ${text}` : text;
-  rec.limits = { at: day(), text: all.slice(-4000), no: [...new Set([...W.limitsOf(rec), ...W.readLimits(text, regionsNow())])] }; if (text) noteIn(`Limits you were given: ${text}`, text); again();
+  const end = soonest(rec.limits?.end, W.limitEnd(text)); rec.limits = { at: day(), text: all.slice(-4000), no: [...new Set([...W.limitsOf(rec), ...W.readLimits(text, regionsNow())])], ...(end ? { end } : {}) }; if (text) noteIn(`Limits you were given: ${text}`, text); again();
 }
+// "For two weeks" runs out one day. Until they say so the limit counts, but on that day I ask. A new end next to an old one: the first of them.
+const soonest = (...l) => l.filter(Boolean).sort()[0] || '', isDue = of => !!rec[of]?.end && day() >= rec[of].end;
+const dropEnds = () => { const seen = new Set(); for (const l of Object.values(chats)) for (let i = l.length - 1; i >= 0; i--) { const m = l[i]; if (m.who === 'yn' && m.ask === 'over' && !m.done) { if (!isDue(m.of) || seen.has(m.of)) l.splice(i, 1); seen.add(m.of); } } };
+// Asked once nothing else is open here, because a question about danger or about a new issue comes first.
+const OPENQ = ['q', 'safety', 'try', 'test', 'health', 'presschk', 'yn', 'worry'];
+function askEnds() {
+  dropEnds(); const z = chat.at(-1), c = theIssue(), of = ['hold', 'limits'].find(isDue); if (!of || blocked() || c && unasked(c) || z && !z.done && OPENQ.includes(z.who) || allMsgs().some(m => m.who === 'yn' && m.ask === 'over' && !m.done)) return;
+  if (z?.who === 'next') chat.pop(); askYn('over', null, { of, k: 'over.' + of }); // the button to go on comes back after the answer
+}
+const liftLimits = () => { delete rec.limits; again(); pushMsg({ who: 'app', text: LIFTED }); for (const m of allMsgs()) if (m.who === 'yn' && !m.done && (['limits', 'limok'].includes(m.ask) || m.ask === 'over' && m.of === 'limits')) { m.q = ynHead(m); m.done = 'They lifted them'; } };
 function askLimok() { const on = [...new Set([...(rec.limits?.no || []), ...(rec.limits?.ok ? [] : W.readLimits(rec.limits?.text || '', regionsNow()))])], m = askYn('limok', null, { on }); m.on = [...new Set([...(m.on || []), ...on])]; return m; }
 const WAITMSG = 'Then I hold every routine until they say you can start. When that changes, tap “They say I can start” on your routine or in your record.';
 function limitsDone(m, other) {
   const on = m.on || [], l = rec.limits ||= { at: day(), text: '' }, had = l.no?.some(k => k !== 'none'); l.no = on.filter(k => k !== 'none'); l.ok = 1; again();
   if (other) { setHold('told', null, 1); pushMsg({ who: 'app', text: 'I can’t plan safely around something I can’t read, so every routine waits. Ask the person who gave you the limit which exercises are fine. When you know, tap “They say I can start” on your routine.' }); }
   else if (on.includes('none')) { if (!l.no.length && !had) delete rec.limits; setHold('told', null, 1); pushMsg({ who: 'app', text: WAITMSG }); }
-  else pushMsg({ who: 'app', text: `Then ${on.length ? 'I leave those out, and ' : ''}I keep every plan at the easiest step. Running, jumping and heavy lifts wait until they lift your limits. You can change this on your routine or in your record.` });
+  else pushMsg({ who: 'app', text: `Then ${on.length ? 'I leave those out, and ' : ''}I keep every plan at the easiest step. Running, jumping and heavy lifts wait until they lift your limits. ${l.end ? `On ${nice(l.end)} I ask you whether that is over. ` : ''}You can change this on your routine or in your record.` });
 }
 // Told to wait: nothing starts until they say so. It remembers what each order was about, so ending it never clears something else.
 const holdsOf = () => rec.hold ? rec.hold.on || [{ k: rec.hold.k, cid: rec.hold.cid || null }] : [];
-function setHold(k, cid, quiet) {
+function setHold(k, cid, quiet, till) {
   const c = byId(cid), x = { k, cid: cid || null, ...(k === 'stop' ? { why: rec.stop?.why, t: rec.stop?.t } : {}), ...(c ? { signs: W.signsOf(c, rec) } : {}) }, on = holdsOf().filter(y => y.k !== k || y.cid !== x.cid || y.why !== x.why);
-  rec.hold = { at: rec.hold?.at || day(), k, cid: cid || null, on: [...on, x] }; again(); if (!quiet) pushMsg({ who: 'app', text: WAITMSG });
+  const end = soonest(rec.hold?.end, till); rec.hold = { at: rec.hold?.at || day(), k, cid: cid || null, on: [...on, x], ...(end ? { end } : {}) }; again(); if (!quiet) pushMsg({ who: 'app', text: WAITMSG + (till > day() ? ` On ${nice(end)} I ask you whether that is over.` : '') });
 }
 const sameStop = (s, x) => x.k === 'stop' && x.why != null && s.why === x.why && s.t === x.t;
 const holdSay = () => { if (!rec.hold) return ''; const l = [...new Set(holdsOf().map(x => x.k === 'stop' ? 'the warning you were seen about' : byId(x.cid) ? `your ${W.spotOf(byId(x.cid))}` : 'what they told you'))]; return l.length === 1 && l[0] === 'what they told you' ? '' : `This is about ${W.and(l)}.`; };
@@ -328,10 +385,13 @@ const holdSay = () => { if (!rec.hold) return ''; const l = [...new Set(holdsOf(
 // They had the side wrong. Everything that is still in use moves along: the name, the spot, the routine, an open plan and my locked-in guess. What happened stays as it was written.
 const turnTo = (s, side) => side === 'left' || side === 'right' ? String(s || '').replace(/\b(left|right)\b/i, w => /^[A-Z]/.test(w) ? cap(side) : side) : s;
 function follow(c) {
-  const plans = [rec.routines[c.id], ...allMsgs().filter(m => m.who === 'plan' && !m.done).map(m => m.plan)].filter(p => p?.cid === c.id); for (const p of plans) p.title = turnTo(p.title, c.side);
+  const plans = [rec.routines[c.id], ...allMsgs().filter(m => m.who === 'plan' && !m.done).map(m => m.plan)].filter(p => p?.cid === c.id); for (const p of plans) { p.title = turnTo(p.title, c.side); window.KNOW.sidesFor(p, c); }
   for (const g of rec.bets || []) if (g.cid === c.id) g.title = turnTo(g.title, c.side);
 }
-function turnSide(c, side) { if (!SIDES.includes(side) || c.side === side) return; c.title = turnTo(c.title, side); c.side = side; c.zones = [...new Set((c.zones || []).map(z => side === 'both' ? z : z.replace(/\|(left|right)$/, '|' + side)))]; if (c.judged) c.offered = null; follow(c); }
+function turnSide(c, side) {
+  if (![...SIDES, 'middle'].includes(side) || c.side === side) return; const k = spotId(c) || c.zones?.[0]?.split('|')[0], old = k && cap(placeName(zone(k, view), c.side)); c.title = old && c.title.startsWith(old) ? cap(placeName(zone(k, view), side)) + c.title.slice(old.length) : turnTo(c.title, side); c.side = side;
+  c.zones = [...new Set((c.zones || []).flatMap(z => zonesOf(z.split('|')[0] + '|' + side)))]; if (c.at3 && sided(side) && Math.abs(c.at3[0]) > .02 && c.at3[0] > 0 !== (side === 'left')) c.at3[0] = -c.at3[0]; // the picture turns along
+  if (c.judged) c.offered = null; follow(c); }
 // "It is gone" and "it is back".
 function setGone(c) {
   if (W.boneOpen(c, rec)) { pushMsg({ who: 'app', text: `Good that it feels better. ${W.boneSay(c)} A stress fracture can go quiet with rest and still be there, so I keep it on the list until you know.` }); askBone(c, 1); return false; }
@@ -339,17 +399,17 @@ function setGone(c) {
 }
 // A check of the nerves or the knee was about last time. When the problem comes back, it has to be looked at again, like a bone.
 const endChecks = c => { for (const k of ['checked', 'checkedFor', 'lockAt']) delete c[k]; };
-function setBack(c) { c.status = 'active'; delete c.wasGone; if (c.judged) c.flare = 1; endChecks(c); delete rec.safety[c.region]; if (c.judged) { reopenBone(c); c.offered = null; c.recheck = ['pain', ['next', 'hours'].includes(c.a?.settle) && 'settle', ['some', 'most'].includes(c.a?.rest) && 'rest'].filter(Boolean); } }
-const askYn = (ask, c, x = {}) => pushCard({ who: 'yn', ask, k: ask, cid: c?.id || null, ...x, kind: { bone: 'asked what they found when the bone was checked', nerve: 'asked whether someone has tested their strength and feeling', lock: 'asked whether someone has looked at the knee that catches', seen: 'asked whether someone has looked at it', hold: 'asked whether they may start again', told: 'asked whether they were given limits or told to wait', look: 'asked which spot was checked', limits: 'asked what limits they were given', limok: 'asked whether I read their limits right', gone: 'asked whether it is gone' }[ask] });
+function setBack(c) { c.status = 'active'; delete c.wasGone; if (c.judged) c.flare = 1; endChecks(c); reask(c); if (c.judged) { reopenBone(c); c.offered = null; c.recheck = ['pain', ['next', 'hours'].includes(c.a?.settle) && 'settle', ['some', 'most'].includes(c.a?.rest) && 'rest'].filter(Boolean); } }
+const askYn = (ask, c, x = {}) => pushCard({ who: 'yn', ask, k: ask, cid: c?.id || null, ...x, kind: { bone: 'asked what they found when the bone was checked', nerve: 'asked whether someone has tested their strength and feeling', lock: 'asked whether someone has looked at the knee that catches', seen: 'asked whether someone has looked at it', hold: 'asked whether they may start again', told: 'asked whether they were given limits or told to wait', look: 'asked which spot was checked', limits: 'asked what limits they were given', limok: 'asked whether I read their limits right', gone: 'asked whether it is gone', over: 'asked whether the time for their limits or their order to wait is over' }[ask] });
 const askBone = (c, gone) => askYn('bone', c, gone ? { gone: 1 } : {});
 // Words they used for the spot, so "my wrist" counts the same as a tap on the hand.
-const hearParts = (c, ...texts) => { if (c.zones?.length) return; const l = [...new Set([...(c.parts || []), ...texts.flatMap(t => window.KNOW.partsIn(t, c.region))])]; if (l.length) c.parts = l; };
+const hearParts = (c, ...texts) => { if (c.zones?.length) return; const l = [...new Set([...(c.parts || []), ...texts.flatMap(t => window.KNOW.partsIn(t, c.region))])], s = [...new Set(texts.map(t => window.KNOW.spotIn(t, c.region)).filter(Boolean))]; if (l.length) c.parts = l; if (!c.spot && s.length === 1 && (!l.length || l[0] === baseOf(s[0]))) c.spot = s[0]; };
 function sendTap(k, z, open) {
   const name = zname(k), f = [...feel].map(x => x.toLowerCase());
   const text = `${name}. ${f.length ? cap(f.join(', ')) + '. ' : ''}${pain} out of 10 at its worst.`;
-  let c = open; const side = k.split('|')[1];
-  if (!c) { c = { id: nid('c'), title: `${name}${f.length ? ', ' + f.join(' and ') : ''}`, region: z.r, side: z.mid ? '' : side, zones: [k], status: 'active', feel: f, a: {}, scores: [], at: day() }; rec.complaints.push(c); adopt(c); }
-  if (/^feet/.test(k)) { if (view === 'front' && !(open && c.zones?.some(z => /^feet/.test(z)) && !c.foottop)) c.foottop = 1; else delete c.foottop; } setPain(c, pain); c.feel = [...new Set([...(c.feel || []), ...f])]; if (open && f.includes('tingling or numb')) delete rec.safety[z.r]; if (open && !c.zones?.includes(k)) c.zones = [...(c.zones || []), k]; if (tapSpot && (!open || !c.at3)) c.at3 = tapSpot.map(v => +v.toFixed(3)); if (open) c.judged = c.offered = null; closeSheet(); openRoom(c.id); carry(); pushMsg({ who: 'me', text }); go('coach'); advance();
+  let c = open; const [slug, side] = k.split('|'), b = baseOf(slug), keys = zonesOf(k), S = SPOTS[slug], back = open?.status === 'gone'; if (back) { setBack(open); open.recheck = open.recheck?.filter(k => k !== 'pain'); }
+  if (!c) { c = { id: nid('c'), title: `${name}${f.length ? ', ' + f.join(' and ') : ''}`, region: z.r, side: side || null, zones: keys, ...(keys.length ? {} : { parts: [b] }), status: 'active', feel: f, a: {}, scores: [], at: day() }; rec.complaints.push(c); adopt(c); }
+  if (b === 'feet') { if ((S ? S.top : view === 'front') && !(open && c.zones?.some(z => /^feet/.test(z)) && !c.foottop)) c.foottop = 1; else delete c.foottop; } if (S && (!open || !c.at3 && !c.spot)) c.spot = slug; setPain(c, pain); c.feel = [...new Set([...(c.feel || []), ...f])]; if (open && f.includes('tingling or numb')) reask(c); if (open) { if (!c.side && side) c.side = side; c.zones = [...new Set([...(c.zones || []), ...keys])]; } if (tapSpot && (!open || !c.at3)) c.at3 = tapSpot.map(v => +v.toFixed(3)); if (open && !back) c.judged = c.offered = null; closeSheet(); openRoom(c.id); carry(); pushMsg({ who: 'me', text }); go('coach'); advance();
 }
 
 // ---------- coach ----------
@@ -357,7 +417,7 @@ function sendTap(k, z, open) {
 // -> one home test -> routine. Those come from knowledge.js. Claude is asked only when the person types, or to explain.
 let sample, busy = null, era = 0, reread = false;
 const useCoach = async () => sample !== undefined ? sample : (sample = window.claude?.use ? await window.claude.use('sample') : null);
-const pushMsg = m => { m.w ??= Date.now(); if (m.who === 'me' && m.text) m.lid = story.say(m.text).id; chat.push(m); return m; };
+const pushMsg = m => { m.w ??= Date.now(); if (m.who === 'me' && m.text) m.lid = story.say(m.text, room === 'gen' ? '' : room).id; chat.push(m); return m; };
 // The same card twice helps nobody: bring back the one that is already waiting, ticks and all, with any new words added to it.
 const pushCard = m => {
   const z = chat.at(-1); if (z && !z.done && !z.again === !m.again && !z.flare === !m.flare && z.who === m.who && z.cid === m.cid && z.k === m.k && !m.text) return z;
@@ -367,18 +427,26 @@ const pushCard = m => {
   return pushMsg(m.who === 'safety' ? { ...m, on: chat.findLast(x => x.who === 'safety' && !x.done && x.cid === m.cid && !x.step === !m.step)?.on } : m); };
 const live = () => rec.complaints.filter(c => c.status !== 'gone');
 const byId = id => rec.complaints.find(c => c.id === id);
-const unasked = c => !!SAFETY[c.region] && c.status !== 'gone' && !(rec.safety[c.region] && daysSince(rec.safety[c.region].at) <= 28 && rec.safety[c.region].for?.includes(c.id) && !rec.safety[c.region].half);
+// Every issue has its own answers to the safety questions, kept under its id: { at, yes, half, w }. "ask" means they have to be asked again, "was" are the answers from before that.
+const safeOf = c => c && rec.safety[c.id] || null, reask = c => { const s = safeOf(c); rec.safety[c.id] = { ask: 1, w: Date.now(), ...(s && (!s.ask || s.was) ? { was: s.was || s } : {}) }; };
+const unasked = c => !!SAFETY[c.region] && c.status !== 'gone' && (s => !s || !!s.ask || !!s.half || !s.at || daysSince(s.at) > 28)(safeOf(c));
 // The safety questions of the issue that is open. Another issue asks its own in its own chat.
 const regionWaiting = () => { const c = theIssue(); return c && unasked(c) ? c : null; };
 // A routine also waits for another issue when it works that part of the body. The one for the whole body waits for all of them.
 // Danger signs of the trunk and neck concern the whole person, so those are asked before any session. Those of an arm or leg only when a move loads it.
 const TRUNK = ['neck', 'chest', 'belly', 'upback', 'back'], holdsUp = r => live().find(c => unasked(c) && (!r?.cid || c.id === r.cid || TRUNK.includes(c.region) || (r.items || []).some(x => W.worksOn(x.id, c.region)))) || null;
 const stopActive = () => rec.stop && !rec.stop.cleared;
+// The one name of an issue, inside a sentence: "your left knee".
+const called = c => low1(SPACES.short(c));
+// "Left knee: a quick safety check". Every card that asks something says which issue it is about.
+const headed = (m, t) => { const c = byId(m.cid); return c && !t.toLowerCase().includes(called(c)) ? `${SPACES.short(c)}: ${t}` : cap(t); }, forOther = m => { const o = m.for && byId(m.for); return o ? h('p', {}, `This comes before the routine for your ${called(o)}${TRUNK.includes(byId(m.cid)?.region) ? '.' : ', because its moves use this part too.'}`) : null; };
+// "From your left knee, today": which issue a warning is about, or the chat it came up in.
+const whence = (m, s = openStops(rec).find(x => x.why === m.why)) => { const k = s?.cid || s?.room || m.home, c = byId(k), n = daysSince(s?.at || day(new Date(m.w || Date.now()))); return c || k === 'gen' ? `From ${c ? 'your ' + called(c) : 'the general chat'}, ${n < 1 ? 'today' : n === 1 ? 'yesterday' : nice(s?.at || day(new Date(m.w)))}` : ''; };
 const blocked = () => stopActive() && LEVELS[rec.stop.level].rank >= 2;
 // Age is asked once and then used for every problem.
 function knowAge() { for (const c of rec.complaints) { const a = c.a?.age; if (a && a !== 'skip') rec.age = a; } if (rec.age) for (const c of live()) if (!c.a?.age) (c.a ||= {}).age = rec.age; }
 // A short question with buttons stays at the bottom until it is answered.
-const spotIn = m => byId(m.cid) ? W.spotOf(byId(m.cid)) : 'body', CLEARED = () => [['ok', 'Yes, and I can do everything'], ['limits', 'Yes, and they gave me limits'], ['wait', 'Yes, and they said to wait'], ['no', 'Not yet']];
+const spotIn = m => byId(m.cid) ? called(byId(m.cid)) : 'body', CLEARED = () => [['ok', 'Yes, and I can do everything'], ['limits', 'Yes, and they gave me limits'], ['wait', 'Yes, and they said to wait'], ['no', 'Not yet']];
 const YN = {
   bone: { h: m => `What did they find about the bone in your ${spotIn(m)}?`, o: m => { const f = byId(m.cid)?.bone === 'found'; return [['ok', f ? 'They say I can load it again' : 'The bone is fine'], ['limits', f ? 'I can load it, with limits' : 'Fine, but they gave me limits'], ['found', f ? 'It still needs time' : 'A stress fracture'], ['wait', 'Not sure yet, or waiting for results']]; } },
   nerve: { h: m => `Has someone tested your strength and feeling for your ${spotIn(m)}?`, p: 'A physiotherapist or doctor does this by hand, in one visit.', o: CLEARED },
@@ -388,10 +456,13 @@ const YN = {
   gone: { h: m => `Is the trouble with your ${spotIn(m)} gone?`, p: 'I ask because my safety rules for this spot stop when it is gone.', o: () => [['yes', 'Yes, it is gone'], ['no', 'No, it is still there']] },
   limok: { h: m => m.on?.length ? 'Did I get your limits right?' : 'What is off limits for you?', o: () => [['save', 'These are my limits'], ['other', 'It is something that is not on this list']] },
   told: { h: 'What did they tell you?', p: 'I want to get this right before I change your plan.', o: () => [['limits', 'To stay within limits'], ['wait', 'To wait with exercise'], ['none', 'Neither of those']] },
-  look: { h: 'Which one did they check?', o: m => [...(m.ids || []).map(byId).filter(Boolean).map(c => [c.id, cap(W.spotOf(c))]), ['none', 'None of these']] },
+  look: { h: 'Which one did they check?', o: m => [...(m.ids || []).map(byId).filter(Boolean).map(c => [c.id, cap(called(c))]), ['none', 'None of these']] },
+  over: { h: m => m.of === 'hold' ? 'The time to wait is up. Can you start again?' : 'The time for your limits is up. Are they over?', p: m => `${rec[m.of]?.text ? `You told me: “${rec[m.of].text}”. ` : ''}Given ${nice(rec[m.of]?.at || day())}. If you are not sure, ${m.of === 'hold' ? 'wait until you have asked' : 'they still count'}.`, o: m => m.of === 'hold' ? [['ok', 'Yes, I can do everything again'], ['limits', 'Yes, but with limits'], ['no', 'No, I still have to wait']] : [['ok', 'Yes, they are over'], ['some', 'Some of them are over'], ['no', 'No, they still count']] },
   limits: { h: 'What are your limits?', p: 'For example: no running for two weeks, nothing over 10 kg. I show it on your routine.', form: 1, o: () => [['skip', 'Skip']] },
   yes: { h: m => m.of === 'baby' ? 'Has your midwife, doctor or physiotherapist said these exercises are fine for you?' : 'Has your surgeon or physiotherapist said you can start exercising?', p: () => 'Show them your routine or your record. They know you, I do not.', o: () => [['ok', 'Yes, they said it is fine'], ['limits', 'Yes, but with limits'], ['wait', 'Not yet'], ['no', 'That is not about me, or no longer true']] },
   sign: { h: 'Is this happening to you, now or lately?', p: m => `${RD.SIGNS.find(s => s.k === m.sk)?.ask || ''}. I ask because you wrote: “${str(m.said, 160)}”`, o: () => [['yes', 'Yes'], ['no', 'No'], ['list', 'Something else is wrong']] },
+  whose: { h: m => whoseHead(m), p: m => `You wrote: “${str(m.text, 160)}”${whoseOf(m).filter(c => c.status === 'gone').map(c => ` You marked your ${called(c)} as gone on ${nice(c.goneAt || day())}.`).join('')}`, o: m => whoseSays(m) },
+  keep: { h: m => `Do you want to keep your ${m.spot} as an issue of its own?`, p: m => `You wrote: “${str(m.text, 160)}” I only kept the warning so far. As an issue it gets its own chat, its own questions and its own routine.`, o: () => [['yes', 'Yes, keep it'], ['no', 'No, it is over']] },
   after: { h: 'Did that start after the treatment?', p: 'I ask because something new after hands-on treatment can need checking right away.', o: () => [['yes', 'Yes, it started after'], ['no', 'No, I had it before'], ['gone', 'It did, and it is gone now']] },
 };
 const ynHead = m => typeof YN[m.ask].h === 'function' ? YN[m.ask].h(m) : YN[m.ask].h;
@@ -402,17 +473,18 @@ function boneFine(m, c) {
   const first = c.bone === 'found', had = first || !!c.hadBone; c.bone = first ? 'healed' : 'ok'; if (had) c.hadBone = 1; c.boneAt = day(); delete c.basePain; if (had) for (const k of ['lvl', 'lvlAt', 'lvlPain', 'lvlNow', 'lvlBase']) delete c[k]; if (had) delete rec.routines[c.id]; again();
   if (m.gone) { c.status = 'gone'; c.goneAt = day(); pushMsg({ who: 'app', text: had ? 'Good news. I marked it as gone. For the next six weeks I still keep that leg to easy steps.' : 'Good. I marked it as gone.' }); return; }
   if (c.status !== 'gone' && had) { c.newBase = 1; c.recheck = ['pain']; }
-  pushMsg({ who: 'app', text: had ? `Good news about your ${W.spotOf(c)}. I start at the gentlest step, and we build from there.` : `Good, so the bone in your ${W.spotOf(c)} is fine. This is how it looks now.` }); whyTo(c);
+  pushMsg({ who: 'app', text: had ? `Good news about your ${called(c)}. I start at the gentlest step, and we build from there.` : `Good, so the bone in your ${called(c)} is fine. This is how it looks now.` }); whyTo(c);
 }
-function answerYn(m, v, label) {
+const answerYn = (m, v, label) => settle(m, () => answerYn1(m, v, label));
+function answerYn1(m, v, label) {
   m.q = ynHead(m); m.done = label; const c = byId(m.cid) || null, k = m.ask;
   if (k === 'bone' && c) {
     if (v === 'ok' || v === 'limits') { boneFine(m, c); if (v === 'limits') { setLimits(''); askYn('limits', null); } }
-    else if (v === 'found') { c.bone = 'found'; c.hadBone = 1; c.boneAt = day(); if (c.status === 'gone') c.status = 'active'; again(); pushMsg({ who: 'app', text: `Thanks for telling me. The bone in your ${W.spotOf(c)} needs to heal first, so I follow whatever plan they gave you.` }); whyTo(c); }
-    else pushMsg({ who: 'app', text: `Okay. I keep holding off for your ${W.spotOf(c)}. When you know, tap “Someone has checked this” on the card, or “See what has to happen first” on your routine.` });
+    else if (v === 'found') { c.bone = 'found'; c.hadBone = 1; c.boneAt = day(); if (c.status === 'gone') c.status = 'active'; again(); pushMsg({ who: 'app', text: `Thanks for telling me. The bone in your ${called(c)} needs to heal first, so I follow whatever plan they gave you.` }); whyTo(c); }
+    else { if (!whyUp(c)) whyTo(c); pushMsg({ who: 'app', text: `Okay. I keep holding off for your ${called(c)}. When you know, tap “Someone has checked this” on the card, or “See what has to happen first” on your routine.` }); }
   }
   if (['nerve', 'lock', 'seen'].includes(k) && c) {
-    if (v === 'ok' || v === 'limits') { markSeen(k, c); again(); pushMsg({ who: 'app', text: `Good, so your ${W.spotOf(c)} has been looked at. This is how it looks now.` }); whyTo(c); if (v === 'limits') { setLimits(''); askYn('limits', null); } }
+    if (v === 'ok' || v === 'limits') { markSeen(k, c); again(); pushMsg({ who: 'app', text: `Good, so your ${called(c)} has been looked at. This is how it looks now.` }); whyTo(c); if (v === 'limits') { setLimits(''); askYn('limits', null); } }
     else if (v === 'wait') setHold(k, c.id);
     else { pushMsg({ who: 'app', text: k === 'nerve' ? 'Then that comes first. Go today if your strength or grip is getting worse, or if the numbness is spreading.' : 'Then that comes first. A physiotherapist can do it in one visit.' }); if (m.from && rec.routine && !rec.hold) { const mine = byId(rec.routine.cid) || null; if (mine) mine.offered = null; if (!regionWaiting() && !(mine && !mine.judged)) { pushMsg({ who: 'app', text: 'Until then, here is an easier one that leaves it alone.' }); offer(mine); } } }
   }
@@ -422,10 +494,18 @@ function answerYn(m, v, label) {
     if (top) { clearStop(v, ''); return; }
     if (v === 'limits') askYn('limits', null); else if (blocked()) { pushMsg({ who: 'app', text: 'Good, so that order to wait is over. The warning below is about something else, and it still has to be checked.' }); lastStop(); } else pushMsg({ who: 'app', text: 'Good. I checked your plan again with that in mind.' }); }
   if (k === 'hold' && v === 'wait') { if (rec.hold) pushMsg({ who: 'app', text: 'Okay. Everything stays on hold.' }); else setHold('told', null); }
-  if (k === 'told') { if (v === 'limits') { setLimits(m.text); m.text ? askLimok() : askYn('limits', null); } else if (v === 'wait') setHold('told', null); else { save(); paint(); ask({ open: m.open }); return; } }
+  if (k === 'told') { if (v === 'limits') { setLimits(m.text); m.text ? askLimok() : askYn('limits', null); } else if (v === 'wait') setHold('told', null, 0, W.limitEnd(m.text || '')); else { save(); paint(); ask({ open: m.open }); return; } }
   if (k === 'look') { const o = byId(v); if (o) there(o, () => askCheck(o)); else { save(); paint(); ask({ open: m.open }); return; } }
   if (k === 'limits') { if (v === 'save') setLimits(label); else if (!rec.limits) setLimits(''); askLimok(); if (v === 'save' && alarmIn(label)) return; }
   if (k === 'limok') limitsDone(m, v === 'other');
+  if (k === 'over') {
+    const x = rec[m.of]; if (x && v === 'no') { const d = new Date(); d.setDate(d.getDate() + 7); x.end = day(d); pushMsg({ who: 'app', text: `Okay. ${m.of === 'hold' ? 'Everything stays on hold' : 'They still count'}. I ask again in a week.` }); }
+    else if (x && m.of === 'hold') { const rest = holdsOf().filter(y => y.k !== 'told'); if (!rest.length) return answerYn1({ ...m, ask: 'hold' }, v, label); // another order to wait stands until someone answers for that one
+      rec.hold = { at: x.at, k: rest.at(-1).k, cid: rest.at(-1).cid, on: rest }; if (v === 'limits') { setLimits(''); askYn('limits', null); } again(); pushMsg({ who: 'app', text: `Good, that wait is over. Another one still holds your routines back. ${holdSay()}` }); }
+    else if (x && v === 'some') { delete x.end; askLimok(); } else if (x) liftLimits();
+  }
+  if (k === 'whose') fileIt(m, v);
+  if (k === 'keep' && v === 'yes') fileIt(m, 'new');
   if (k === 'gone' && c && v === 'yes' && c.status !== 'gone') { if (setGone(c)) pushMsg({ who: 'app', text: 'Good. I marked it as gone. Tell me if it comes back.' }); }
   if (k === 'sign') { const s = RD.SIGNS.find(s => s.k === m.sk); m.q = `${s?.ask || ''}. Is this happening to you, now or lately?`; if (v === 'yes' && s) { raise(s.level, s.why, { said: m.src }); save(); paint(); return; } if (v === 'list') { pushWorry(); save(); paint(); return; } pushMsg({ who: 'app', text: 'Good, then we go on.' }); }
   if (k === 'yes') { if (v === 'wait') pushMsg({ who: 'app', text: 'Okay. Your record, the book and your questions still work. The routine waits.' }); else { (rec.yes ||= {})[m.of] = { at: day(), v, w: Date.now() }; if (v === 'no') { if (rec.risks?.[m.of]) rec.risks[m.of] = { off: 1, w: Date.now() }; for (const n of MEM.risksOf(rec)[m.of] || []) MEM.factIs(rec, n.id, 'ended'); } again(); if (v === 'limits') { setLimits(''); askYn('limits', null); } else pushMsg({ who: 'app', text: v === 'no' ? 'Thanks. I took it out of what your plan is based on.' : 'Good. I noted that they said yes.' }); } }
@@ -447,6 +527,7 @@ function readYn(m, text) { const t = window.KNOW.mend(text).toLowerCase().replac
     if (!yes && (new RegExp(`^((i|it|this|that|its|i'?ve|ive) )*(always |already )?(had|have|has|was|were|been|started|came|there)( (it|this|that|them|there|on|like (this|that)|had|numb|tingly|been))* (way |long |well )?${OLD}${WHEN}$`).test(r) || new RegExp(`^(its )?(way |long |well )?(before${WHEN}|always( (been )?(there|like that))?)$`).test(r) || /^(i )?(always|already) (had|have) (it|this|that)$/.test(r))) return by('no');
     if (/\b(before|already|always)\b/.test(r) && !/^i already (said|told you)\b/.test(r)) return null; if (/\b(after|afterwards?|since|during|right away|straight away|that (day|night|evening)|(next|same) (day|morning))\b/.test(r) || yes1 || /\bit did$/.test(t)) return by('yes'); if (/^(i )?had it$/.test(r)) return by('no'); return no && !r ? by('no') : null; }
   if (n > 6) return null;
+  if (m.ask === 'whose') { const l = whoseOf(m), s = t.match(/\b(left|right)\b/)?.[1], f = l.filter(c => s ? c.side === s : new RegExp(`\\b${sideless(c)}\\b`).test(t)); return /\b(new|neither|none|another|different|something else)\b/.test(t) ? by('new') : f.length === 1 ? by(f[0].id) : l.length === 1 ? no ? by('new') : yes ? by(l[0].id) : null : null; }
   if (m.ask === 'sign') return no ? by('no') : yes ? by('yes') : null; if (m.ask === 'yes') return no || /\bnot yet\b/.test(t) ? by('wait') : yes && n <= 4 ? by('ok') : null;
   if (m.ask === 'bone') return /^(yes )?(it's |its |it is |i have )?(a |an )?(stress )?(fracture|broken|cracked)$/.test(t) ? by('found') : no || /\b(waiting|not sure|don't know|dont know)\b/.test(t) ? by('wait') : null;
   if (m.ask === 'limok') return /^(yes|yeah|yep|yup|correct|right|thats right|that's right|yes thats right|yes that's right|ok|okay)$/.test(t) ? by('save') : null; if (m.ask === 'gone') return no ? by('no') : yes && n <= 4 ? by('yes') : null;
@@ -468,9 +549,9 @@ function raise(level, why, extra = {}) {
 // What they had done goes in the record as something that made it worse, above the warning. A treatment that helped once and hurt this time is two lines, not one.
 function noteTreated(text) {
   const K = window.KNOW, t0 = K.mend(text), m = { who: 'sys', saved: [], text: 'I noted what you tried.' }, WHO = /\b(chiro\w*|massage\w*|masseu\w*|physio\w*|osteo\w*|dry needl\w*|acupunct\w*|cupping|deep tissue|adjust\w*|crack\w*|manipulat\w*)\b/i, who = t0.match(WHO)?.[0].toLowerCase() || 'hands-on treatment', got = W.hearTries(text), spine = /^(chiro|adjust|crack|manipulat|osteo)/.test(who), r0 = areaIn(text);
-  for (const g of got.filter(g => g.way !== 'hands')) { const c = near().findLast(c => c.region === r0); tryLog(m, addTry({ ...g, cid: c?.id, region: r0 || null })); }
+  const side0 = saidIn(text); for (const g of got.filter(g => g.way !== 'hands')) { const c = r0 && whose(r0, side0, text, { tried: 1 }).c; tryLog(m, addTry({ ...g, cid: c?.id, region: r0 || null })); }
   // an arm that goes numb after an adjustment is about the neck, not about the arm
-  const area = /\bneck\b/i.test(text) || spine && (!r0 || r0 === 'arm') ? 'neck' : r0, c = near().findLast(c => c.region === area) || null, g = got.find(g => g.way === 'hands') || {};
+  const area = /\bneck\b/i.test(text) || spine && (!r0 || r0 === 'arm') ? 'neck' : r0, c = area && whose(area, side0, text, { tried: 1 }).c || null, g = got.find(g => g.way === 'hands') || {};
   const t = addTry({ way: 'hands', what: g.what || (/^(adjust|crack|manipulat)/.test(who) ? 'adjustment' : who), kind: g.kind || (/^(chiro|adjust|crack|manipulat)/.test(who) ? 'chiro' : /^(massage|masseu|deep)/.test(who) ? 'massage' : undefined), cid: c?.id, region: area || null, result: 'worse', how: 'new', now: 'yes' }, false); delete t.was;
   Object.assign(t, { result: 'worse', how: 'new', now: 'yes', told: 'yes', ask: false, due: 1, guess: 1 }); delete t.checked; rec.stop.tid ??= t.id; m.saved.push({ label: `Noted, you tried: ${W.tryLine(t)}`, t: 'y', id: t.id, prev: null }); pushMsg(m); lastStop();
 }
@@ -535,32 +616,33 @@ function send(text) {
   // "My physio tested it, all normal": they may be telling me a check was done, so I ask with the card instead of guessing. The card names the spot.
   const LOOKED = /\b(tested|checked|examined|scan\w*|x ?-?rays?|mri|cleared|looked at|all clear|got the results?)\b/i, WHOM = /\b(physio\w*|doctor|doc|dr|gp|hospital|er|clinic|specialist|surgeon|x ?-?rays?|mri|scan\w*|results?)\b/i;
   if (!yn && !(open?.who === 'try') && LOOKED.test(text) && WHOM.test(text) && !/\b(teeth|tooth|dent\w*|eyes?|ears?|blood (pressure|test|work)|vision|skin|heart|lungs?|bloods?)\b/i.test(text) && !/\b(should|need to|going to|gonna|have to|tomorrow|next week|book\w*|waiting|when|if)\b/i.test(text)) {
-    const r = areaIn(text), side = text.match(/\b(left|right)\b(?! (after|away|before|now|then|there|when|at|on|in)\b)/i)?.[1].toLowerCase(), fit0 = rec.complaints.filter(c => waitsFor(c) && (!r || c.region === r) && (!side || !c.side || c.side === 'both' || c.side === side)), fits = fit0.some(c => c.id === room) ? fit0.filter(c => c.id === room) : fit0, part = text.match(/\b(foot|ankle|shin|calf)\b/i)?.[1].toLowerCase(), sure = fits.length === 1 && !(part && fits[0].region === 'shin' && !W.spotOf(fits[0]).endsWith(part));
+    const r = areaIn(text), side = text.match(/\b(left|right)\b(?! (after|away|before|now|then|there|when|at|on|in)\b)/i)?.[1].toLowerCase(), fit0 = rec.complaints.filter(c => waitsFor(c) && (!r || c.region === r) && (!side || !['left', 'right'].includes(c.side) || c.side === side)), fits = fit0.some(c => c.id === room) ? fit0.filter(c => c.id === room) : fit0, part = text.match(/\b(foot|ankle|shin|calf)\b/i)?.[1].toLowerCase(), sure = fits.length === 1 && !(part && fits[0].region === 'shin' && !W.spotOf(fits[0]).endsWith(part));
     if (fits.length) { sure ? there(fits[0], () => askCheck(fits[0])) : askYn('look', null, { ids: fits.map(c => c.id), text, open }); if (K.toldLimit(text) && !clear) { askYn('told', null, { text, open }); } end(); return; } }
   if (clear) { askYn('hold', null); end(); return; }
   // Limits, or an order to wait, change every plan. So those are asked back too, never just taken as chat.
   if (!(open?.who === 'try') && K.toldLimit(text)) { askYn('told', null, { text, open }); end(); return; }
-  if (AGAIN.test(text)) { const r = areaIn(text), c = near(rec.complaints).findLast(c => c.judged && (r ? c.region === r : c.id === room || room === 'gen' && live().length < 2)); if (c) { if (c.status === 'gone') setBack(c); else c.recheck ||= ['pain']; c.flare = 'tore'; delete c.flared; if (c.id !== room) there(c, advance); } }
+  if (AGAIN.test(text)) { const r = areaIn(text), w = r && whose(r, saidIn(text), text), c = r ? [w.c || w.ask?.length === 1 && w.ask[0].status === 'gone' && w.ask[0]].find(c => c?.judged) : near(rec.complaints).findLast(c => c.judged && (c.id === room || room === 'gen' && live().length < 2)); if (c) { if (c.status === 'gone') setBack(c); else c.recheck ||= ['pain']; c.flare = 'tore'; delete c.flared; if (c.id !== room) there(c, advance); } }
   save(); paint(); ask({ open, check: sign && (yn || before), ear });
 }
 // Decides what the app shows next. No AI in here.
 function advance() {
-  knowAge(); keepBone(); if (askedHealth()) { save(); paint(); return; }
+  knowAge(); keepBone(); dropEnds(); if (askedHealth()) { save(); paint(); return; }
   const me = theIssue(), mine = me && me.status !== 'gone' ? [me] : [];
   const mix = !blocked() && mine.find(c => questionsFor(c).some(q => q.k === 'which') && !c.a?.which); // the top of the shoulder: find out which area it is before the safety list
   if (mix) { pushCard({ who: 'q', k: 'which', cid: mix.id }); save(); paint(); return; }
-  const w = !(stopActive() && LEVELS[rec.stop.level].rank === 3) && regionWaiting(), sf = w && rec.safety[w.region];
-  if (w) pushCard({ who: 'safety', region: w.region, cid: w.id, step: sf?.half && sf.for.includes(w.id) ? 1 : 0 });
+  const w = !(stopActive() && LEVELS[rec.stop.level].rank === 3) && regionWaiting(), sf = w && safeOf(w);
+  if (w) pushCard({ who: 'safety', region: w.region, cid: w.id, step: sf?.half ? 1 : 0 });
   else if (!blocked()) {
     const tr = nextTry(), rc = !tr && mine.find(c => c.recheck?.length && c.judged), c = mine.find(c => !c.judged);
-    const fl = mine.find(c => c.flare); if (fl && !fl.a?.onset) delete fl.flare; if (fl?.flare) pushCard({ who: 'q', k: 'onset', cid: fl.id, flare: 1, ...(fl.flare === 'tore' ? { tore: 1 } : {}), again: true, title: `What happened to your ${W.spotOf(fl)} this time?`, ask: 'It came back or got clearly worse, so I ask about now, not about the first time.' });
+    const fl = mine.find(c => c.flare); if (fl && !fl.a?.onset) delete fl.flare; if (fl?.flare) pushCard({ who: 'q', k: 'onset', cid: fl.id, flare: 1, ...(fl.flare === 'tore' ? { tore: 1 } : {}), again: true, title: `What happened to your ${called(fl)} this time?`, ask: 'It came back or got clearly worse, so I ask about now, not about the first time.' });
     else if (rc) { const k = rc.recheck[0], T = rec.routine?.recheck?.test; pushCard(k === 'test' && T ? { who: 'test', id: T, cid: rc.id, again: true, kind: 're-test' } : { who: 'q', k: k === 'test' ? 'pain' : k, cid: rc.id, again: true, ask: rc.newBase ? 'I compare with this number from now on.' : undefined }); }
     else if (tr) pushCard({ who: 'try', cid: tr.t.cid, tid: tr.t.id, k: tr.t.id + ':' + tr.k, tk: tr.k, kind: `asked about something they tried (${tr.t.id}): ${W.TRYQ[tr.k].q(W.TRY[tr.t.way].n)}` });
-    else if (c) { const q = W.nextQ(c, rec); if (q) { const p = chat.findLast(m => m.who === 'q' && m.cid === c.id && m.cap != null), room = p ? p.k === q.q.k && !p.done ? p.cap : p.cap - 1 : 99, cap = Math.min(q.left, room); pushCard({ who: 'q', k: q.q.k, cid: c.id, ask: q.why, cap, left: q.left === 1 || cap > 1 ? cap : 0 }); } else return conclude(c); }
+    else if (c) { const q = W.nextQ(c, rec); if (q) { const p = chat.slice(chat.findLastIndex(m => m.who === 'think') + 1).findLast(m => m.who === 'q' && m.cid === c.id && m.cap != null), cap = Math.min(q.left, p ? p.cap : 99); pushCard({ who: 'q', k: q.q.k, cid: c.id, ask: q.why, cap, left: q.left === 1 || cap > 1 ? cap : 0 }); } else return conclude(c); }
     else { const p = mine.find(c => c.judged && !c.offered); if (p) pushCard({ who: 'next', cid: p.id }); }
   }
   if (blocked() && ['me', 'sys', 'bot'].includes(chat.at(-1)?.who)) lastStop(); // the warning stays in sight
   const z = chat.at(-1); if (blocked() && (z?.who === 'me' || (z?.who === 'safety' && z.done))) pushMsg({ who: 'stop', level: rec.stop.level, why: rec.stop.why }); // never answer with silence
+  askEnds();
   save(); paint();
 }
 // A warning about a treatment has to stay the last thing on screen, so whatever is added around it goes above it.
@@ -577,9 +659,10 @@ function alarm(t) {
   raise(neck ? 'emergency' : 'today', neck ? 'Something new, like numbness, weakness, dizziness or trouble seeing or speaking, after neck treatment has to be checked right away.' : `Something new, like numbness or weakness, came on after ${nm} and is still there. That has to be checked.`);
 }
 const nextTry = () => { const done = []; let q = null; for (const t of rec.tries || []) if (t.ask && (byId(t.cid) ? t.cid === room : room === 'gen')) { const k = W.tryNext(t); if (k) q ||= { t, k }; else done.push(t); } if (done.length) closeTry(...done); return q; };
+const saidIn = text => String(text || '').match(/\b(left|right)(?! (after|away|before|now|then|there|back|when|at|on|in)\b)\b/i)?.[1].toLowerCase() || '';
 const areaIn = text => { const t = ' ' + text.toLowerCase().replace(/\b(c[ao]me?s?|coming|go(es|ing)?|went|bounced|crept) (right |straight |always |slowly |all )?back\b|\b(cut|scaled?|held|hold) back\b|(?<!\b(?:my|low|lower|upper|mid|middle|the|his|her) )\bback (to|again|off|then|when|in|after|within|at)\b/g, ' ') + ' '; for (const [k, r] of [...Object.entries(ALSO), ['upper back', 'upback'], ['back', 'back'], ...Object.keys(REGIONS).map(r => [r, r])]) if (new RegExp(`\\b${k}s?\\b`).test(t)) return r; return null; };
 // Undo needs to know what a line looked like before it was added to.
-const tryLog = (m, t) => { const prev = t.was || null; delete t.was; (m.saved ||= []).push({ label: `Noted, you tried: ${W.tryLine(t)}`, t: 'y', id: t.id, prev }); alarm(t); };
+const tryLog = (m, t) => { const prev = t.was || null; delete t.was; (m.saved ||= []).push({ label: `Noted, you tried: ${W.tryLine(t)}${byId(t.cid) ? ` (${called(byId(t.cid))})` : ''}`, t: 'y', id: t.id, prev }); alarm(t); };
 function addTry(o, ask = true) {
   rec.tries ||= []; const c = byId(o.cid), region = o.region || c?.region || null, who = x => x.kind === 'physio' ? 'physio' : W.whoDid(x.what) || x.kind || '', same = (x, y) => !x || !y || x === y;
   const lift = x => x.way === 'load' ? W.namedIn(x.what || '').sort().join() : x.what || '';
@@ -589,11 +672,36 @@ function addTry(o, ask = true) {
 }
 // Reads "I tried X and it didn't help" without the AI. Runs only when the AI did not already store it.
 function hearTries(text, m) {
-  const got = W.hearTries(text), acts = W.hearHurts(text); if (!got.length && !acts.length) return 0; const r0 = areaIn(text), said = text.match(/\b(left|right)(?! (after|away|before|now|then|there|back|when|at|on|in)\b)\b/i)?.[1].toLowerCase() || '';
-  for (const g of got) { const r = g.way === 'hands' && /\bneck\b/i.test(text) ? 'neck' : r0, here = near().filter(c => r ? c.region === r : theIssue() ? c.id === room : c.id === askedCid || !askedCid), fits = c => !said || !c.side || c.side === said || c.side === 'both', c = here.findLast(c => said && c.side === said) || here.findLast(fits) || (r ? null : near().findLast(fits)) || null;
-    const t = addTry({ ...g, cid: c?.id, region: r || c?.region || null, side: c ? '' : said }); m ? tryLog(m, t) : delete t.was; }
-  if (acts.length) { const c = near().findLast(c => (!r0 || c.region === r0) && (!said || !c.side || c.side === said || c.side === 'both')); if (c) { const prev = JSON.stringify(c); c.hurts = [...new Set([...(c.hurts || []), ...acts])]; const l = [].concat(c.a?.worse || []).filter(v => !['skip', 'none'].includes(v)), add = acts.map(n => ({ Running: 'run', Sprinting: 'sprint', Jumping: 'jump' }[n])).filter(v => v && !l.includes(v) && questionsFor(c, true).find(q => q.k === 'worse').o(c.region).some(o => o.v === v)); if (add.length && l.length) c.a.worse = [...l, ...add]; if (c.offered) c.offered = null; if (m) (m.saved ||= []).push({ label: `Noted, ${W.and(acts.map(n => n.toLowerCase()))} made it worse`, t: 'c', id: c.id, prev }); } else if (!got.length) return 0; }
+  const got = W.hearTries(text), acts = W.hearHurts(text); if (!got.length && !acts.length) return 0; const r0 = areaIn(text), said = saidIn(text);
+  // The spot they named, or the issue that is open. Two that fit: they say which.
+  const fits = c => !said || !['left', 'right'].includes(c.side) || c.side === said, find = r => { if (r) return whose(r, said, text, { tried: 1 }); const l = [live().filter(c => c.id === room), live().filter(c => c.id === askedCid), live()].map(l => l.filter(fits)).find(l => l.length) || []; return l.length > 1 ? { ask: l } : { c: l[0] }; };
+  for (const g of got) { const r = g.way === 'hands' && /\bneck\b/i.test(text) ? 'neck' : r0, w = find(r); w.ask ? askWhose(w, { got: [g], acts: [], r, side: said }, text) : fileTry(g, w.c || null, r, said, m); }
+  if (acts.length) { const w = find(r0); if (w.ask) askWhose(w, { got: [], acts, r: r0, side: said }, text); else if (w.c) fileActs(acts, w.c, m); else if (!got.length) return 0; }
   return got.length + acts.length;
+}
+const fileTry = (g, c, r, side, m) => { const t = addTry({ ...g, cid: c?.id, region: r || c?.region || null, side: c ? '' : side }); m ? tryLog(m, t) : delete t.was; };
+function fileActs(acts, c, m) {
+  const prev = JSON.stringify(c); c.hurts = [...new Set([...(c.hurts || []), ...acts])]; const l = [].concat(c.a?.worse || []).filter(v => !['skip', 'none'].includes(v)), add = acts.map(n => ({ Running: 'run', Sprinting: 'sprint', Jumping: 'jump' }[n])).filter(v => v && !l.includes(v) && questionsFor(c, true).find(q => q.k === 'worse').o(c.region).some(o => o.v === v)); if (add.length && l.length) c.a.worse = [...l, ...add]; if (c.offered) c.offered = null; if (m) (m.saved ||= []).push({ label: `Noted, ${W.and(acts.map(n => n.toLowerCase()))} made it worse (${called(c)})`, t: 'c', id: c.id, prev });
+}
+// Whose words are these? One issue that fits is taken: the open one first, then the spot and side they named. When it could be two of them, a spot close by, or one that was gone, they are asked, and nothing is filed until they say.
+const famOf = z => /^(feet|foot)/.test(z) ? 'foot' : z.match(/^(quad|hamstring|gluteal)/)?.[0] || z, WHEREPART = { 'where.sole': ['foot'], 'where.top': ['foot'], 'where.ball': ['foot'], 'where.heelback': ['calves', 'foot'], 'where.shin': ['tibialis'] };
+const partsOf = c => new Set([...window.KNOW.clues(c, { tests: [] })].flatMap(k => k.startsWith('z.') ? [famOf(k.slice(2))] : WHEREPART[k] || []));
+function whose(r, side, words, o = {}) {
+  const me = theIssue(), other = /\b(my|the) other\b/i.test(`${words} ${lastSaid()}`), p = window.KNOW.partsIn(words, r).map(famOf); if (other && !side && me?.region === r && ['left', 'right'].includes(me.side)) side = me.side === 'left' ? 'right' : 'left';
+  const l = rec.complaints.filter(c => c.region === r), on = l.filter(c => c.status !== 'gone'), sided = c => !side || !['left', 'right', 'both'].includes(c.side) || c.side === side || o.tried && (c.side === 'both' || side === 'both'), hit = c => p.some(x => partsOf(c).has(x)), far = c => p.length > 0 && partsOf(c).size > 0 && !hit(c);
+  const fit = on.filter(c => sided(c) && !far(c)), here = !(other && !side) && fit.find(c => c.id === room); if (here) return { c: here };
+  const sure = [fit.filter(hit), fit.filter(c => side && c.side === side), fit].find(x => x.length) || []; if (sure.length === 1) return { c: sure[0] }; if (sure.length) return { ask: sure };
+  const near = on.filter(c => !o.fresh?.includes(c.id) && (sided(c) && far(c) || side && side !== 'both' && c.side === 'both' && !far(c))), back = o.tried ? null : l.filter(c => c.status === 'gone' && sided(c) && !far(c)).at(-1); return near.length || back ? { ask: [...near, ...(back ? [back] : [])] } : {};
+}
+// The card keeps what they said and what it was about, so it can be filed the moment they answer.
+function askWhose(w, d, text = lastSaid()) { const ids = w.ask.map(c => c.id), z = chat.findLast(m => m.who === 'yn' && m.ask === 'whose' && !m.done && m.text === text && sig(m.ids) === sig(ids)); if (z) { z.d.push(d); return z; } return pushMsg({ who: 'yn', ask: 'whose', k: nid('whose'), cid: null, ids, d: [d], text, t: nid('m'), kind: `asked which issue “${str(text, 120)}” is about; nothing is saved from it until they answer` }); }
+const whoseOf = m => (m.ids || []).map(byId).filter(Boolean), sideless = c => W.spotOf({ ...c, side: '' });
+function whoseHead(m) { const l = whoseOf(m), [a, b] = l; return l.length === 1 ? a.status === 'gone' ? `Is your ${called(a)} back?` : `Is this your ${called(a)}, or something new?` : l.length === 2 && l.every(c => ['left', 'right'].includes(c.side)) && a.side !== b.side && sideless(a) === sideless(b) ? `Left or right ${sideless(a)}?` : 'Which one is this about?'; }
+const whoseSays = m => { const l = whoseOf(m), one = l.length === 1; return [...l.map(c => [c.id, c.status === 'gone' ? one ? 'Yes, it is back' : `My ${called(c)}, it is back` : one ? `My ${called(c)}` : cap(SPACES.short(c))]), ['new', one && l[0].status === 'gone' ? 'No, something new' : 'Something new']]; };
+function fileIt(m, v) {
+  const s = { who: 'sys', text: '', saved: [] }, o = byId(v) || null; saidNow = m.text;
+  try { for (const d of m.d) { if (d.problem) store1({ problem: { ...d.problem, to: v }, ...(d.answers ? { answers: d.answers } : {}) }, s); else if (d.update) store1(o ? { update: { ...d.update, id: o.id } } : { problem: { region: byId(d.update.id)?.region, title: d.title, pain: d.update.pain, to: 'new' } }, s); else if (d.tried) store1({ tried: [{ ...d.tried, problem: o?.id || '', region: d.r, to: v }] }, s); else if (d.got) { for (const g of d.got) fileTry(g, o, d.r, d.side, s); if (d.acts.length && o) fileActs(d.acts, o, s); } } } finally { saidNow = null; }
+  pushMsg(s); mark(1, 'said'); newRooms(s);
 }
 // A typed answer to the question that is open about something they tried, read without the AI.
 function readTry(t, k, text, m) { const got = W.readAnswer(t, k, text); if (!Object.keys(got).length) return 0; t.was = JSON.stringify(t); Object.assign(t, got); tryLog(m, t); return 1; }
@@ -612,7 +720,8 @@ function closeTry(...ts) {
   for (const c of cs) { const was = W.weigh(c, { ...rec, tries: rec.tries.filter(y => !ts.includes(y)) }), now = W.weigh(c, rec), d = W.moved(was, now); if (d.up || d.down) { pushMsg({ who: 'app', text: movedText(d) }); if (!rung) pushMsg(whyCard(c)); c.offered = null; } }
   if (rung) lastStop();
 }
-const movedText = d => [d.pat && `Now it looks more like: ${d.pat.toLowerCase()}.`, d.up && `Moved up: ${d.up}.`, d.down && `Moved down: ${d.down}.`].filter(Boolean).join(' ');
+// What an answer or a check changed, said as what it means for them. Only used once they have seen what should help.
+const movedText = d => [d.pat && `Now it looks more like: ${d.pat.toLowerCase()}.`, d.up ? `That speaks for ${d.up} more than before${d.down ? `, and for ${d.down} less` : ''}.` : d.down && `That speaks for ${d.down} less than before.`].filter(Boolean).join(' ');
 function whyCard(c) { const w = W.weigh(c, rec); return { who: 'why', cid: c.id, head: W.headline(w), kind: `card "What should help, and why" for "${c.title}": ${w.list.map(e => `${W.WAYS[e.id].n}: ${W.ROLES[e.role]}`).join('; ')}` }; }
 function thinkCard(c) {
   const js = judge(c, rec), d = c.title, far = js.length ? THINK.board(c, rec).list.filter(x => !x.home && x.how !== 'unlikely').slice(0, 1) : [], rest = js.length ? THINK.rests(c, rec) : null;
@@ -622,11 +731,11 @@ function thinkCard(c) {
 const boneFirst = c => W.weigh(c, rec).bone;
 const hasPlan = c => PATTERNS.some(p => p.r === c.region) && planFor(c, {}).items.length > 0;
 function conclude(c) {
-  c.judged = day(); THINK.bet(rec, c); pushMsg(thinkCard(c)); const got = hasPlan(c); if (got || boneFirst(c) || W.nerveOpen(c, rec)) pushMsg(whyCard(c)); save(); paint();
-  ask({ after: advance, task: `The app has just shown its finding card for "${c.title}" (problem ${c.id}), ${got ? 'and a second card that weighs the kinds of treatment' : 'and it has no exercises it trusts for this one'}. Explain it to them in 60 to 120 words as one connected story: which pattern fits best and how that matches what they told you, ${got ? 'then why the main job beats the other options for them' : 'then who should look at it and what to tell them'}. Every reason must come from "weighing" for this problem, tied to their own words. If something they already tried changed the plan, say how. If nothing fits well, say so and say who could work it out. Do not repeat the cards word for word, do not list exercises, and do not ask a question. The app shows a quick test or a routine right after you.` });
+  const tw = twinOf(c, topTest(c)), used = tw && tw.flag !== 'hurts' && useTwin(c); c.judged = day(); THINK.bet(rec, c); pushMsg(thinkCard(c)); const got = hasPlan(c); if (got || boneFirst(c) || W.nerveOpen(c, rec)) pushMsg(whyCard(c)); if (used) pushMsg(used); save(); paint();
+  ask({ after: advance, next: c.id, task: `The app has just shown its finding card for "${c.title}" (problem ${c.id}), ${got ? 'and a second card that weighs the kinds of treatment' : 'and it has no exercises it trusts for this one'}. Explain it to them in 40 to 70 words, as one short connected story: which pattern fits best and how that matches what they told you, ${got ? 'then why the main job beats the other options for them' : 'then who should look at it and what to tell them'}. Every reason must come from "weighing" for this problem, tied to their own words. If something they already tried changed the plan, say how. If nothing fits well, say so and say who could work it out. Do not repeat the cards word for word, do not list exercises, and do not ask a question. The app shows a quick test or a routine right after you.` });
 }
 // A question about safety that still waits for an answer. Checks wait with it.
-const asking = (r = room) => allMsgs().some(wholePerson) || (chats[r] || []).some(m => !m.done && (m.who === 'worry' || m.who === 'yn' && ['told', 'hold', 'limits', 'limok', 'bone', 'stop'].includes(m.k || m.ask) || m.who === 'safety'));
+const asking = (r = room) => allMsgs().some(wholePerson) || (chats[r] || []).some(m => !m.done && (m.who === 'worry' || m.who === 'yn' && (HERE.includes(m.ask) || ['told', 'hold', 'limits', 'limok', 'bone', 'stop'].includes(m.k || m.ask)) || m.who === 'safety'));
 const canCheck = c => !!c?.judged && !blocked() && !unasked(c) && !asking(c.id) && !!THINK.nextCheck(c, rec, { partner: true });
 // Back from the hands-on checks: say what they changed, show the new picture if there is one, and lock the new guess.
 function checked(c, before, k) {
@@ -635,18 +744,30 @@ function checked(c, before, k) {
   pushMsg({ who: 'app', kind: `they did ${k} hands-on check${k === 1 ? '' : 's'} for "${c.title}"`, text: b.lost ? `Thanks. With what you felt, nothing I know fits ${c.title} well. I would rather say that than guess.` : top.p.id !== before ? `Thanks. What you felt changed my mind about ${c.title}. ${/best/.test(top.how) ? 'My best guess is now' : 'First on my list, but only as a possible fit, is now'} ${top.p.n[0].toLowerCase() + top.p.n.slice(1)}.` : `Thanks. What you felt still points the same way for ${c.title}: ${top.p.n[0].toLowerCase() + top.p.n.slice(1)}.` });
   if (b.lost || top.p.id !== before) pushMsg(thinkCard(c)); THINK.bet(rec, c); advance(); go('coach');
 }
-const testFor = c => { const p = judge(c, rec)[0]?.p; return p?.test && W.testOk(c, rec, p.test) && !boneFirst(c) && !rec.tests.some(t => t.cid === c.id && t.id === p.test && daysSince(t.at) < 3) ? p.test : null; };
-function toTest(c) {
-  if (blocked()) return; if (rec.hold) { offer(c); save(); paint(); return; } if (regionWaiting()) return advance(); const t = testFor(c); if (t && ['heel_raise', 'chair_stand'].includes(t) && !rec.health) pushMsg({ who: 'health', cid: c.id, test: 1, kind: 'one health question before the first test' }); else if (t) pushMsg({ who: 'test', id: t, cid: c.id, kind: `home test: ${TESTS[t].name}` }); else offer(c);
+const topTest = c => { const p = judge(c, rec)[0]?.p; return p?.test && W.testOk(c, rec, p.test) && !W.didIt(c, p.test) && !boneFirst(c) && !rec.tests.some(t => t.cid === c.id && t.id === p.test && daysSince(t.at) < 3) ? p.test : null; };
+// The same test, done these days for another issue. A count is about the person, so it is used here too. Where it hurt is about one spot, so that only counts for the same spot and side.
+const twinOf = (c, id) => id && rec.tests.findLast(t => { const o = byId(t.cid); return t.id === id && t.cid !== c.id && daysSince(t.at) < 3 && (TESTS[id].unit || id === 'neck_turn' || o && o.region === c.region && o.side === c.side); }) || null;
+const testFor = c => { const id = topTest(c); return twinOf(c, id) ? null : id; };
+function useTwin(c) {
+  const t = twinOf(c, topTest(c)); if (!t) return null; const o = byId(t.cid), n = daysSince(t.at), when = `${n < 1 ? 'today' : n === 1 ? 'yesterday' : 'two days ago'}${o ? ` for your ${called(o)}` : ''}`, name = TESTS[t.id].name;
+  if (t.flag === 'hurts') return { who: 'app', text: `The test I would use here is “${name}”. It hurt too much ${when}, so I leave it out.` };
+  rec.tests.push({ ...t, cid: c.id }); return { who: 'app', tw: 1, text: `You did “${name}” ${when}: ${t.text}. I use that here too.` };
+}
+const HEALTHFIRST = ['heel_raise', 'chair_stand'];
+// skip: they chose to go on without the test. Everything that holds a routine back still counts.
+function toTest(c, skip) {
+  if (blocked()) return; if (rec.hold) { offer(c); save(); paint(); return; } if (regionWaiting()) return advance(); const t = !skip && testFor(c), tw = !skip && !t && useTwin(c); if (tw) pushMsg(tw); if (t && HEALTHFIRST.includes(t) && !rec.health) pushMsg({ who: 'health', cid: c.id, test: 1, kind: 'one health question before the first test' }); else if (t) pushMsg({ who: 'test', id: t, cid: c.id, kind: `home test: ${TESTS[t].name}` }); else offer(c);
   save(); paint();
 }
+// The card with "Someone has checked this" may not be in this chat, as when an old issue came back. Then the question itself is asked.
+const whyUp = c => chat.some(m => m.who === 'why' && m.cid === c.id), upHere = (c, t) => whyUp(c) ? 'tap “Someone has checked this” on the card above.' : t;
 function offer(c) {
   if (blocked()) return; if (c) c.offered = day(); const y0 = MEM.needsYes(rec); if (y0 && !rec.hold) { if (c) c.offered = null; if (openYn()?.ask === 'yes') { askedHealth(); return; } pushMsg({ who: 'app', text: y0.say }); askYn('yes', null, { of: y0.k }); if (c) c.offered = day(); return; } if (rec.hold) { if (openYn()?.ask === 'hold') { askedHealth(); return; } pushMsg({ who: 'app', text: 'You were told to wait with exercise, so I make no plan yet.' }); askYn('hold', null); return; }
   if (W.limitsOpen(rec)) { if (c) c.offered = null; if (rec.limits.text || rec.limits.no?.length) askLimok(); else askYn('limits', null); return; }
   const plan = !c || PATTERNS.some(p => p.r === c.region) ? planFor(c) : null;
   const far = !plan?.items.length && !(c && boneFirst(c)) && W.others(c, rec).list.find(y => y.b);
   if (far) { pushMsg({ who: 'app', text: `${W.boneSay(far.o)} That leg stays out of every plan until then${c ? ', for this spot too' : ', so there is no walk either'}.` }); there(far.o, () => askBone(far.o)); return; }
-  if (!plan?.items.length) { pushMsg({ who: 'app', text: c && boneFirst(c) === 'found' ? 'I keep this leg out of every plan until they say you can load it again. Follow the plan you were given. When they clear you, tap “Someone has checked this” on the card above.' : c && boneFirst(c) ? 'I hold off on exercises for this spot until someone has checked the bone. Sometimes that takes a scan. Until then, skip running, jumping and standing exercises on that leg.' + (c.region === 'hip' ? ' Walk as little as you can.' : ' Cycling or swimming is fine if it doesn’t hurt.') + ' Once you have been seen, tap “Someone has checked this” on the card above.' : plan && rec.prefs?.avoid?.length && planFor(c, {}).items.length ? 'Everything I have for this is on the list of moves you asked me to leave out. Tell me which one I may bring back.' : c && W.nerveOpen(c, rec) ? 'It travels, tingles, goes numb or gave way in a check, so I hold off on exercises here until someone has tested your strength and feeling. A physiotherapist or doctor can do that in one visit. Go today if your grip or strength is getting worse.' : plan?.gone?.length ? `I hold off on exercises here for now. ${plan.gone[0].say}${plan.gone[0].when ? ` They come back ${plan.gone[0].when}.` : ''}` : 'I don’t have rules I trust for this area, so I won’t guess at a routine. A physiotherapist or doctor is the right next step. I’ve kept your answers in your record so you can show them.' }); advance(); return; }
+  if (!plan?.items.length) { pushMsg({ who: 'app', text: c && boneFirst(c) === 'found' ? 'I keep this leg out of every plan until they say you can load it again. Follow the plan you were given. When they clear you, ' + upHere(c, 'tell me here.') : c && boneFirst(c) ? 'I hold off on exercises for this spot until someone has checked the bone. Sometimes that takes a scan. Until then, skip running, jumping and standing exercises on that leg.' + (c.region === 'hip' ? ' Walk as little as you can.' : ' Cycling or swimming is fine if it doesn’t hurt.') + ' Once you have been seen, ' + upHere(c, 'tell me here.') : plan && rec.prefs?.avoid?.length && planFor(c, {}).items.length ? 'Everything I have for this is on the list of moves you asked me to leave out. Tell me which one I may bring back.' : c && W.nerveOpen(c, rec) ? 'It travels, tingles, goes numb or gave way in a check, so I hold off on exercises here until someone has tested your strength and feeling. A physiotherapist or doctor can do that in one visit. Go today if your grip or strength is getting worse.' : plan?.gone?.length ? `I hold off on exercises here for now. ${plan.gone[0].say}${plan.gone[0].when ? ` They come back ${plan.gone[0].when}.` : ''}` : 'I don’t have rules I trust for this area, so I won’t guess at a routine. A physiotherapist or doctor is the right next step. I’ve kept your answers in your record so you can show them.' }); if (c && boneFirst(c) && !whyUp(c)) askBone(c); advance(); return; }
   if (!rec.health || rec.health === 'now') { if (c) c.offered = null; pushMsg({ who: 'health', cid: c?.id || null, kind: 'one health question before the first routine' }); return; }
   if (rec.nopress == null && plan.items.some(x => MOVES[x.id].press)) { if (c) c.offered = null; pushMsg({ who: 'presschk', cid: c?.id || null, kind: 'one safety question before any deep tissue work' }); return; }
   pushMsg({ who: 'plan', plan, kind: `routine card "${plan.title}": ${plan.items.map(x => MOVES[x.id].name).join(', ')}` });
@@ -659,13 +780,19 @@ function general(p, prefs) {
 }
 // Amounts and safety limits come from makePlan. Which exercises, and why, come from why.js.
 function planFor(c, prefs = rec.prefs || {}) {
-  const p = makePlan(c, rec, prefs); if (!c) return general(p, prefs); const x = W.choose(c, rec, prefs), d = window.KNOW.DOSE[x.t]; if (rec.health !== 'limit') { p.days = d.days; p.cap = d.cap; p.touch = x.t; }
+  const p = makePlan(c, rec, prefs); if (!c) return general(p, prefs); p.title = `${SPACES.short(c)} routine`; const x = W.choose(c, rec, prefs), d = window.KNOW.DOSE[x.t]; if (rec.health !== 'limit') { p.days = d.days; p.cap = d.cap; p.touch = x.t; }
   const halve = i => ({ ...i, sets: 1, half: 1, ...(i.reps ? { reps: Math.max(5, Math.round(i.reps / 2)) } : { secs: i.secs > 60 ? Math.max(120, Math.round(i.secs / 120) * 60) : Math.max(10, Math.round(i.secs / 2)) }) });
-  p.items = x.picked.map(m => ({ ...(m.half ? halve(window.KNOW.itemFor(m.id, d)) : window.KNOW.itemFor(m.id, d)), why: m.why, warm: m.warm || 0, because: m.because?.say || '' })); p.gone = x.gone.filter(g => g.say).slice(0, 5).map(({ id, say, when }) => ({ id, say, when: when || '' })); p.lifts = W.lifts(c, rec); p.keep = keepLine(p); p.lvl = x.n; p.base = x.base; p.main = x.w.main; p.from = c.scores.at(-1)?.pain ?? null;
+  p.items = x.picked.map(m => ({ ...(m.half ? halve(window.KNOW.itemFor(m.id, d, c)) : window.KNOW.itemFor(m.id, d, c)), why: m.why, warm: m.warm || 0, because: m.because?.say || '' })); p.gone = x.gone.filter(g => g.say).slice(0, 5).map(({ id, say, when }) => ({ id, say, when: when || '' })); p.lifts = W.lifts(c, rec); p.keep = keepLine(p, c); p.lvl = x.n; p.base = x.base; p.main = x.w.main; p.from = c.scores.at(-1)?.pain ?? null;
   const wk = { 2: 4, 3: 8, 4: 12 }[W.FAIR[p.main]?.weeks] || 4, by = new Date(); by.setDate(by.getDate() + wk * 7); p.bet = p.from >= 3 && p.main ? { weeks: wk, by: day(by) } : null; return p;
 }
+// Lifts and the gym only come up for people who said that they train, on a button, in the record or in their own words.
+const trains = () => W.trains(rec) || allMsgs().some(m => m.who === 'me' && W.saysTrains(m.text));
 // The one line about their other training. It has to say the same as the list of lifts, because the routine screen shows only this.
-function keepLine(p) {
+function keepLine(p, c) {
+  if (!trains() && rec.health !== 'limit' && p.lifts) { // the same advice in the words of daily life
+    const off = p.lifts.filter(l => l.do === 'Pause' && l.n !== 'Cycling'), own = judge(c, rec)[0]?.p.keep0 || p.keep.replace(/^Keep training everything/, 'Keep doing everything'), hard = off.some(l => /Running|Jumping|Sprinting/.test(l.n)); if (!off.length) return own;
+    return [`No ${hard ? 'running, jumping or ' : ''}heavy lifting for now. ${off[0].say}`, /^Keep /.test(own) ? 'Keep doing everything else that does not hurt.' : own].join(' ');
+  }
   if (rec.health === 'limit') return p.keep; if (rec.limits && !p.lifts) return p.keep; const L = p.lifts.filter(l => l.n !== 'Cycling'), off = L.filter(l => l.do === 'Pause'), told = L.filter(l => l.told && l.do !== 'Pause'), low = l => W.and(l.map(x => x.n.toLowerCase().replace(/^(squat|deadlift|hip thrust|leg curl|lateral raise|bent-over row)$/, '$1s'))), own = /^Keep /.test(p.keep) ? '' : p.keep; if (!off.length && !told.length) return p.keep;
   const say = off.length && `Pause ${low(off)} for now. ${off[0].say}`, ease = told.length && `Go lighter on ${low(told)}: you told me that made it worse.`; return [say, ease, off.length === L.length ? 'You can still train the parts this does not involve.' : 'The rest of your training can go on if it does not hurt.', own].filter(Boolean).join(' ');
 }
@@ -676,40 +803,39 @@ function answerHealth(m, v, label) {
   m.done = label; rec.health = v; const c = byId(m.cid) || null;
   if (v === 'now') { raise('today', 'Chest pain, fainting or unusual breathlessness with effort has to be checked before you exercise. If you have it right now, or it lasts more than 15 minutes, call 911.', { health: 1 }); }
   else if (v === 'ok' && m.start) pushMsg({ who: 'app', text: 'Good. Your routine is ready when you are.' });
-  else { if (v === 'limit') { raise('book', 'A doctor should say what exercise is safe for you first. Until then I will only offer an easy walk.', { health: 1 }); if (c && chat.some(x => x.who === 'why' && x.cid === c.id)) pushMsg(whyCard(c)); } m.test && v === 'ok' && c ? toTest(c) : offer(c); }
+  else { if (v === 'limit') { raise('book', 'A doctor should say what exercise is safe for you first. Until then I will only offer an easy walk.', { health: 1 }); if (c && chat.some(x => x.who === 'why' && x.cid === c.id)) pushMsg(whyCard(c)); } if (m.test && v === 'ok' && c) return toTest(c); offer(c); }
   advance();
 }
 function answerSafety(msg, ticked) {
   if (!ticked.length && !msg.step && SAFETY[msg.region].some(s => LEVELS[s.act].rank < 3)) { msg.step = 1; msg.on = null; save(); paint(); return; } // nothing urgent: now the rest
   msg.done = ticked.map(i => SAFETY[msg.region][i].q);
-  const was = rec.safety[msg.region]; if (msg.step && was?.half) msg.done = [...(was.yes || []), ...msg.done];
-  rec.safety[msg.region] = { at: day(), for: live().filter(c => c.region === msg.region).map(c => c.id), yes: msg.done, half: !msg.step && ticked.length > 0 };
-  ticked.map(i => SAFETY[msg.region][i]).sort((a, b) => LEVELS[b.act].rank - LEVELS[a.act].rank).filter((w, i, all) => all.findIndex(x => x.act === w.act) === i).forEach(w => raise(w.act, w.why, { region: msg.region }));
+  const c = byId(msg.cid) || theIssue(), was = safeOf(c); if (msg.step && was?.half) msg.done = [...(was.yes || []), ...msg.done];
+  if (c) rec.safety[c.id] = { at: day(), yes: msg.done, half: !msg.step && ticked.length > 0, w: Date.now() }; // for this issue only: another knee has its own answers
+  ticked.map(i => SAFETY[msg.region][i]).sort((a, b) => LEVELS[b.act].rank - LEVELS[a.act].rank).filter((w, i, all) => all.findIndex(x => x.act === w.act) === i).forEach(w => raise(w.act, w.why, { region: msg.region, cid: msg.cid }));
   advance();
   if (reread && !regionWaiting()) { reread = false; if (!blocked() && !ticked.length && chat.at(-1)?.done) ask(); } // they said the warning misread them: now answer what they wrote
 }
 function answerQ(m, c, vals, label) {
   if (m.fix && vals === 'skip' && window.KNOW.had(c, m.k)) { m.q = questionText(m, c); m.done = 'I left it as it was'; advance(); return; }
-  if (m.flare) { m.q = m.title; m.done = label; delete c.flare; c.flared = day(); if (vals === 'sudden' || vals === 'skip' && (c.a?.onset === 'sudden' || m.tore)) { const n = c.scores.at(-1)?.pain ?? null; Object.assign(c.a ||= {}, { onset: 'sudden', since: 'new' }); Object.assign(c, { sinceAt: day(), offered: null, lvl: 1, lvlAt: day(), lvlPain: n, lvlNow: n, lvlBase: null }); delete rec.safety[c.region]; if (c.judged) c.recheck ||= ['pain']; pushMsg({ who: 'app', text: `Then I treat it as a fresh strain. For the next two weeks, nothing that loads, pulls or presses on your ${W.spotOf(c)}.` }); } advance(); return; }
-  m.done = label; m.q = questionText(m, c); const v = Array.isArray(vals) ? vals : [vals], was0 = W.weigh(c, rec);
-  if (m.k === 'pain') { const was = c.scores.at(-1)?.pain, first = c.newBase, had = W.hadBreak(c), up = setPain(c, vals), broke = had && !W.hadBreak(c), waits = !broke && m.again && W.boneOpen(c, rec); if (broke) { pushMsg({ who: 'app', text: BONEBACK(c) }); if (m.again) delete c.recheck; askBone(c); } else if (m.again && first) pushMsg({ who: 'app', text: vals >= 5 && had ? 'Noted. That is a lot for a bone that was just cleared, so tell them about it before you load it more.' : 'Noted. I compare with this number from now on.' }); else if (waits) pushMsg({ who: 'app', text: `Noted. The bone in your ${W.spotOf(c)} still has to be checked, whatever the number says.` }); else if (m.again) { pushMsg({ who: 'app', text: was == null ? 'Noted.' : changeText(was, vals, rec.routine?.cid === c.id && daysSince(rec.routine.at) >= 28) }); if (up) for (const k of ['settle', 'rest']) if (c.a) delete c.a[k]; } }
+  if (m.flare) { m.q = m.title; m.done = label; delete c.flare; c.flared = day(); if (vals === 'sudden' || vals === 'skip' && (c.a?.onset === 'sudden' || m.tore)) { const n = c.scores.at(-1)?.pain ?? null; Object.assign(c.a ||= {}, { onset: 'sudden', since: 'new' }); Object.assign(c, { sinceAt: day(), offered: null, lvl: 1, lvlAt: day(), lvlPain: n, lvlNow: n, lvlBase: null }); reask(c); if (c.judged) c.recheck ||= ['pain']; pushMsg({ who: 'app', text: `Then I treat it as a fresh strain. For the next two weeks, nothing that loads, pulls or presses on your ${called(c)}.` }); } advance(); return; }
+  m.done = label; m.q = questionText(m, c); const v = Array.isArray(vals) ? vals : [vals];
+  if (m.k === 'pain') { const was = c.scores.at(-1)?.pain, first = c.newBase, had = W.hadBreak(c), up = setPain(c, vals), broke = had && !W.hadBreak(c), waits = !broke && m.again && W.boneOpen(c, rec); if (broke) { pushMsg({ who: 'app', text: BONEBACK(c) }); if (m.again) delete c.recheck; askBone(c); } else if (m.again && first) pushMsg({ who: 'app', text: vals >= 5 && had ? 'Noted. That is a lot for a bone that was just cleared, so tell them about it before you load it more.' : 'Noted. I compare with this number from now on.' }); else if (waits) pushMsg({ who: 'app', text: `Noted. The bone in your ${called(c)} still has to be checked, whatever the number says.` }); else if (m.again) { pushMsg({ who: 'app', text: was == null ? 'Noted.' : changeText(was, vals, rec.routine?.cid === c.id && daysSince(rec.routine.at) >= 28) }); if (up) for (const k of ['settle', 'rest']) if (c.a) delete c.a[k]; } }
   else if (m.k === 'side') { c.side = vals; for (const t of rec.tries || []) if (t.cid === c.id && !t.side && SIDES.includes(vals)) t.side = vals; } else if (m.k === 'feel') c.feel = vals === 'skip' ? ['not sure'] : v; else if (m.again && vals === 'skip' && window.KNOW.had(c, m.k)) m.done = 'Skipped, so I kept your last answer'; else { (c.a ||= {})[m.k] = questionsFor(c).find(q => q.k === m.k)?.many ? v : vals; if (m.k === 'limit' && vals !== 'skip') c.limit = vals; }
-  if (m.k === 'which' && vals !== 'skip') { const to = vals === 'arm' ? 'shoulder' : 'neck'; if (c.region !== to) { c.region = to; delete rec.safety[to]; } }
+  if (m.k === 'which' && vals !== 'skip') { const to = vals === 'arm' ? 'shoulder' : 'neck'; if (c.region !== to) { c.region = to; reask(c); } }
   if (m.k === 'tried') for (const w of v) if (W.TRY[w]) delete addTry({ way: w, cid: c.id }).was;
-  if (!m.again && !['limit', 'tried', 'which'].includes(m.k)) { const d = W.moved(was0, W.weigh(c, rec)); if (d.up || d.down) m.moved = movedText({ ...d, pat: '' }); }
-  if (m.k === 'since') c.sinceAt = day(); if (m.fix) { delete c.flare; if (c.bone === 'ask' && !c.hadBone) { const has = window.KNOW.clues(c, rec), out = (c.boneBy || []).filter(f => f.startsWith(m.k + '.') && !has.has(f)); if (out.length) { delete c.bone; delete c.boneBy; } } c.judged = c.offered = null; if (['where', 'onset', 'feel', 'pain'].includes(m.k)) delete rec.safety[c.region]; }
+  if (m.k === 'since') c.sinceAt = day(); if (m.fix) { delete c.flare; if (c.bone === 'ask' && !c.hadBone) { const has = window.KNOW.clues(c, rec), out = (c.boneBy || []).filter(f => f.startsWith(m.k + '.') && !has.has(f)); if (out.length) { delete c.bone; delete c.boneBy; } } c.judged = c.offered = null; if (['where', 'onset', 'feel', 'pain'].includes(m.k)) reask(c); }
   if (m.again && c.recheck && m.k in { pain: 1, settle: 1, rest: 1 }) { c.recheck = c.recheck.filter(k => k !== m.k); if (m.k === 'pain' && !c.judged) { delete c.recheck; checkMyself(c); } else if (m.k === 'pain' && c.wasGone && vals <= 1) { delete c.recheck; delete c.wasGone; if (setGone(c)) pushMsg({ who: 'app', text: 'Good, so it is still gone.' }); } else if (!c.recheck.length) finishCheck(c); if (m.k === 'pain' && c.wasGone && vals > 1 && c.a?.onset && c.flared !== day()) c.flare = 1; }
   advance();
 }
 // A check-in: the test if there is one, then the pain, then how it settles and the nights if those were a problem. The plan waits on these, so they have to be asked again.
 // Does the saved routine still say what I would say today? Sets and seconds may differ: sessions adjust those.
-const samePlan = c => { const p = planFor(c), r = rec.routine, ids = l => l.map(x => x.id).sort().join(); return ids(p.items) === ids(r.items) && p.lvl === (W.held(c, rec)?.n ?? p.lvl) && (p.keep || '') === (r.keep || ''); };
+const samePlan = c => { const p = planFor(c), r = rec.routine, ids = l => l.map(x => x.id).sort().join(), off = l => l.filter(x => x.do === 'Pause' || x.told).map(x => x.n + x.do).sort().join(); return ids(p.items) === ids(r.items) && p.lvl === (W.held(c, rec)?.n ?? p.lvl) && (r.lifts && p.lifts ? off(p.lifts) === off(r.lifts) : (p.keep || '') === (r.keep || '')); }; // what it asks them to leave alone counts, not how that is worded
 function startCheck(c) {
   const T = rec.routine?.recheck?.test, hard = ['heel_raise', 'chair_stand'].includes(T); if (c.status === 'gone') { c.status = 'active'; c.wasGone = 1; endChecks(c); pushMsg({ who: 'app', text: 'You marked this one as gone, so I check whether it is back.' }); }
   c.recheck = [T && (rec.health || !hard) && W.testOk(c, rec, T) && 'test', 'pain', ['next', 'hours'].includes(c.a?.settle) && 'settle', ['some', 'most'].includes(c.a?.rest) && 'rest'].filter(Boolean); advance();
 }
 function finishCheck(c) {
-  delete c.recheck; delete c.wasGone; const n = chat.length; checkMyself(c); if (!c.judged || rec.routine?.cid !== c.id || c.offered == null || samePlan(c)) return; c.offered = null;
+  delete c.recheck; delete c.wasGone; c.lookedAt = day(); const n = chat.length; checkMyself(c); if (!c.judged || rec.routine?.cid !== c.id || c.offered == null || samePlan(c)) return; c.offered = null;
   pushMsg({ who: 'app', text: 'Your plan changes with this. Here is how it looks now.' }); if (!chat.slice(n).some(m => m.who === 'why')) pushMsg(whyCard(c));
 }
 // The app marks its own work: if a fair try of its routine did nothing, it says so and changes the plan.
@@ -733,18 +859,19 @@ const pushSign = () => { if (stopActive() && LEVELS[rec.stop.level].rank === 3) 
 const pushWorry = () => pushCard({ who: 'worry', k: 'worry', cid: null, at: day(), kind: 'asked whether any of the signs that can’t wait is happening' });
 // "None of these" is an answer about that message. A later message with a sign in it gets the list again; only the catch-all for plain messages rests for the day.
 function askWorry(text, read) { const sign = signIn(text); if (stopActive() && LEVELS[rec.stop.level].rank === 3) { if (sign) rec.stop.later = 1; return; } const last = allMsgs().some(m => m.who === 'worry' && m.done && m.at === day()); if (sign || !read && !last && !CHAT.test(text.trim()) && text.trim().split(/\s+/).length >= 3) pushWorry(); }
-function answerWorry(m, ticked) {
+const answerWorry = (m, ticked) => settle(m, () => answerWorry1(m, ticked));
+function answerWorry1(m, ticked) {
   m.done = ticked.length ? ticked.map(i => WORRY[i][0]).join('; ') : 'None of these';
   ticked.map(i => WORRY[i]).sort((a, b) => LEVELS[b[1]].rank - LEVELS[a[1]].rank).filter((w, i, all) => all.findIndex(x => x[1] === w[1]) === i).forEach(w => raise(w[1], w[2])); advance();
 }
 const lastWorry = () => { const i = chat.findLastIndex(m => m.who === 'worry' && !m.done); if (i >= 0 && i < chat.length - 1) chat.push(...chat.splice(i, 1)); };
 const UNREAD = 'If what you wrote is sudden, severe or scary, do not wait for me: call 911, or 811 for a nurse’s advice.';
-async function ask({ task, open, after, check, ear } = {}) {
+async function ask({ task, open, after, check, ear, next } = {}) {
   if (busy) { if (busy.room === room) return; cutOff(); }
   // They may have gone to another chat by the time the answer is there. It still belongs to this one.
-  let home = room; const on = fn => inRoom(home, () => { const v = fn(); if (outer == null) home = room; return v; }), ctl = new AbortController(), me = busy = { ctl, room, text: '', typed: !task && chat.findLast(m => m.who === 'me')?.text || '' }, era0 = era; paint(); const s = await useCoach(); if (store) await Promise.race([sent, new Promise(z => setTimeout(z, 1500))]); if (era !== era0) return; const then = after || advance, eyes = !!RD && typeof s?.json === 'function'; me.eyes = eyes; if (eyes && !task && !ear && me.typed) ear = on(() => hear(me.typed, chat.findLast(m => m.who === 'me')?.lid));
+  let home = room; const on = fn => inRoom(home, () => { const v = fn(); if (outer == null) home = room; return v; }), ctl = new AbortController(), me = busy = { ctl, room, text: '', next, typed: !task && chat.findLast(m => m.who === 'me')?.text || '' }, era0 = era; paint(); const s = await useCoach(); if (store) await Promise.race([sent, new Promise(z => setTimeout(z, 1500))]); if (era !== era0) return; const then = after || advance, eyes = !!RD && typeof s?.json === 'function'; me.eyes = eyes; if (eyes && !task && !ear && me.typed) ear = on(() => hear(me.typed, chat.findLast(m => m.who === 'me')?.lid));
   const ot = open?.who === 'try' && (rec.tries || []).find(t => t.id === open.tid), typed = me.typed;
-  if (!s) { busy = null; return on(() => { let read = 0; if (typed) { const m = { who: 'sys', saved: [], text: 'I noted what you already tried.' }; read = ot ? readTry(ot, open.tk, typed, m) : 0; const heard = !read && hearTries(typed, m); if (read || heard) pushMsg(m); if (read && !W.tryNext(ot)) closeTry(ot); askWorry(typed, read || heard); } if (read) { then(); return; } if (!task) pushMsg({ who: 'sys', text: 'The coach can only read what you type when this page is open inside Claude. The buttons and your routine still work here. ' + UNREAD }); if (typed) lastWorry(); then(); }); }
+  if (!s) { busy = null; return on(() => { let read = 0; if (typed) { const m = { who: 'sys', saved: [], text: 'I noted what you already tried.' }; read = ot ? readTry(ot, open.tk, typed, m) : 0; const heard = !read && hearTries(typed, m); if (m.saved.length) pushMsg(m); if (read && !W.tryNext(ot)) closeTry(ot); askWorry(typed, read || heard); } if (read) { then(); return; } if (!task) pushMsg({ who: 'sys', text: 'The coach can only read what you type when this page is open inside Claude. The buttons and your routine still work here. ' + UNREAD }); if (typed) lastWorry(); then(); }); }
   const step = t => { if (busy !== me) return; me.step = t; const b = $('#live'); if (b?.className === 'wait') b.lastChild.textContent = t; };
   paint(); let ok = false;
   const c = open && byId(open.cid), q = c && questionsFor(c).find(q => q.k === open.k);
@@ -768,7 +895,7 @@ async function ask({ task, open, after, check, ear } = {}) {
 function newRooms(m) {
   const own = (m?.saved || []).filter(s => s.t === 'c' && !s.undone && byId(s.id)), ids = [...new Set(own.filter(s => !s.prev).map(s => s.id))], also = [...new Set(own.map(s => s.id))].filter(id => id !== room);
   if (room === 'gen' && ids.length === 1 && also.length === 1) {
-    const c = byId(ids[0]), j = chat.findLastIndex((x, k) => x.who === 'me' && k < chat.indexOf(m)), l = chat.splice(j >= 0 ? j : chat.indexOf(m)); (chats[c.id] ||= []).push(...l); pushMsg({ who: 'rooms', ids, text: 'This got a space of its own.', kind: 'a card that points to another issue' }); openRoom(c.id); if (outer == null) { carry(); toast(`${c.title} has its own space now`); } return;
+    const c = byId(ids[0]), next = typed.gen; if (next) { keepTyped('gen', ''); keepTyped(c.id, next); boxOf = null; } const j = chat.findLastIndex((x, k) => x.who === 'me' && k < chat.indexOf(m)), l = chat.splice(j >= 0 ? j : chat.indexOf(m)); (chats[c.id] ||= []).push(...l); pushMsg({ who: 'rooms', ids, text: 'This got a space of its own.', kind: 'a card that points to another issue' }); openRoom(c.id); if (outer == null) { carry(); toast(`${c.title} has its own space now`); } return;
   }
   const word = chat.findLast((x, k) => x.who === 'me' && x.text && k < Math.max(chat.indexOf(m), 0)); if (word) for (const id of ids) if (id !== room && !chats[id]?.length) (chats[id] ||= []).push({ who: 'me', text: word.text, lid: word.lid, w: word.w });
   if (also.length) pushMsg({ who: 'rooms', ids: also, text: !ids.length ? '' : room === 'gen' ? `That is ${also.length === 1 ? 'one issue' : also.length + ' different issues'}. I keep them apart: each one has its own chat, its own checks and its own routine. Pick one to start with.` : also.length === 1 ? 'That is a different issue, so it has its own space. We stay with this one here.' : 'Those are different issues, so each has its own space. We stay with this one here.', kind: 'a card that points to another issue' });
@@ -779,7 +906,7 @@ function take(raw, explaining, v2) {
   const b0 = HON.block(raw, idsNow()), d = b0.d; let words = b0.words, bad = b0.lost || b0.part ? 1 : 0;
   words = words.replace(/^(null|undefined|\[object Object\])$/, ''); if (!words) bad = 1; const seen = HON.reply(words, replyCtx(raw, explaining)); if (v2?.cut.length) { seen.text = HON.without(seen.text, v2.cut.map(x => x.t)); seen.cut.push(...v2.cut); } if (seen.cut.length) words = seen.text; if (v2) d.seen = v2;
   const m = pushMsg({ who: 'bot', ...(seen.cut.length ? { cut: [...new Set(seen.cut.map(x => x.why))] } : {}), text: words.trim() || (seen.cut.length ? 'I had an answer, but I could not back it up from your record, so I left it out. Ask me another way, or tell me more.' : '') || (explaining ? '' : 'I lost my words there. Say it once more, or use the buttons.'), ...(bad ? { bad } : {}), quick: (Array.isArray(d.quick) ? d.quick : []).filter(q => typeof q === 'string' && q.trim()).slice(0, 3).map(q => str(q, 80)), saved: [] });
-  if (!explaining) { if (b0.lost) m.saved.push({ label: 'My notes on that came out garbled, so nothing was saved. Please say it once more.', t: 'no' }); store1(d, m); trueNow(m, d); mark(1, 'said'); if (m.kept) { pushMsg({ who: 'app', text: `I kept “${m.kept}”, because my safety rules depend on it. If it is wrong, tap Fix next to it on the card.` }); delete m.kept; } if (m.lost) pushMsg({ who: 'app', text: 'I could not tell which part of the body that is. Tap the spot on the body picture so I can check it properly.' }); }
+  const sw = Date.now(); if (!explaining) { if (b0.lost) m.saved.push({ label: 'My notes on that came out garbled, so nothing was saved. Please say it once more.', t: 'no' }); store1(d, m); trueNow(m, d); mark(1, 'said'); for (const s of m.saved) if (s.t === 'c' && safeOf(byId(s.id))?.ask && safeOf(byId(s.id)).w >= sw) s.sw = safeOf(byId(s.id)).w; if (m.kept) { pushMsg({ who: 'app', text: `I kept “${m.kept}”, because my safety rules depend on it. If it is wrong, tap Fix next to it on the card.` }); delete m.kept; } if (m.lost) pushMsg({ who: 'app', text: 'I could not tell which part of the body that is. Tap the spot on the body picture so I can check it properly.' }); }
   const s0 = [].concat(d.stop ?? [])[0], s1 = typeof s0 === 'string' ? { level: s0 } : s0;
   const lv = [String(s1?.level || '').toLowerCase(), raw.match(/"stop"[^}]*?"(emergency|crisis|today|eating|book)"/i)?.[1].toLowerCase()].find(x => Object.hasOwn(LEVELS, x || '')) || (s1?.level && !/^(none|no|null|false|ok|n\/a|clear)$/i.test(String(s1.level).trim()) ? 'today' : '');
   if (lv) { const why = str(s1?.why, 240) || 'What you told me needs a person to look at it.';
@@ -809,7 +936,7 @@ const SIDES = ['left', 'right', 'both'];
 const goodFeel = a => (Array.isArray(a) ? a : []).map(x => String(x).toLowerCase()).filter(x => FEELS.some(f => f.toLowerCase() === x));
 const ALSO = { ankle: 'shin', foot: 'shin', feet: 'shin', heel: 'shin', calf: 'shin', 'lower leg': 'shin', toe: 'shin', elbow: 'arm', hand: 'arm', wrist: 'arm', forearm: 'arm', finger: 'arm', groin: 'hip', glute: 'hip', buttock: 'hip', hamstring: 'thigh', quad: 'thigh', 'low back': 'back', 'lower back': 'back', 'upper back': 'upback', stomach: 'belly', abdomen: 'belly' };
 // The AI may write down a worse number at once. A better one makes the plan harder, so that has to be in the person's own words.
-const NUMW = 'zero one two three four five six seven eight nine ten'.split(' '), lastSaid = () => chat.findLast(m => m.who === 'me')?.text || '';
+const NUMW = 'zero one two three four five six seven eight nine ten'.split(' '), lastSaid = () => saidNow ?? (chat.findLast(m => m.who === 'me')?.text || ''); let saidNow = null; // set while words from earlier are filed
 const painFrom = (x, v, m) => { const n = num(v), was = x?.scores.at(-1)?.pain; if (n == null) return null; if (!HON.painSaid(lastSaid(), n, askedNow()?.k === 'pain')) { if (was != null && n < was) m.kept = `${was} out of 10`; else if (was != null && n > was && !(m.saved ||= []).some(s => s.pn != null)) m.saved.push({ label: `Is the pain ${n} out of 10 now? I could not find that number in your words.`, t: 'hold', pn: n, on: x.id, yes: `Yes, ${n}` }); return null; } return n; };
 // A side counts only if they said it. Someone facing them sees left as right.
 const saidSide = v => { const l = mine().join(' '); return !SIDES.includes(v) || HON.FACING.test(HON.plain(lastSaid())) ? undefined : v === 'both' || new RegExp(`\\b${v}`, 'i').test(l) ? v : undefined; };
@@ -859,9 +986,10 @@ function trueNow(m, d) {
 function addProblem(p, m, did, d, i) {
   let c = null; p.region = regionOf(p.region); if (p.region && !p.sure && notMine(p)) { m.saved.push({ label: `Not saved: ${str(p.title, 80) || REGIONS[p.region]}. That sounds like it is about someone else.`, t: 'hold', p: { ...p, sure: 1 }, yes: 'It is mine' }); if (!i) delete d.answers; p.region = null; } else if (!p.region) { if (!i) delete d.answers; m.lost = true; }
   if (p && p.region) {
-    const side = p.sure && SIDES.includes(p.side) ? p.side : saidSide(p.side), dup = near().findLast(x => x.region === p.region && (!side || !x.side || x.side === side));
-    if (dup) { c = dup; const prev = JSON.stringify(dup); if (dup.judged || daysSince(rec.safety[p.region]?.at || day()) > 0) { delete rec.safety[p.region]; dup.judged = dup.offered = null; } { const n = painFrom(dup, p.pain, m); if (n != null) setPain(dup, n); } hearParts(dup, p.title, chat.findLast(m => m.who === 'me')?.text); if (!dup.side && side) dup.side = side; const f = goodFeel(p.feel); dup.feel = [...new Set([...(dup.feel || []), ...f])]; did(`Added to: ${dup.title}`, 'c', dup.id, prev); }
-    else { c = { id: nid('c'), title: cap(str(p.title, 80)) || REGIONS[p.region], region: p.region, side, zones: [], status: 'active', feel: goodFeel(p.feel), a: {}, at: day(), scores: painFrom(null, p.pain, m) != null ? [{ at: day(), pain: num(p.pain) }] : [] }; rec.complaints.push(c); hearParts(c, p.title, p.part, chat.findLast(m => m.who === 'me')?.text); adopt(c); did(`Saved: ${c.title}`, 'c', c.id, null); }
+    const side = p.sure && SIDES.includes(p.side) ? p.side : saidSide(p.side), named = [p.title, p.part, p.quote].filter(x => typeof x === 'string').join('. '), w = p.to ? { c: byId(p.to) } : whose(p.region, side, window.KNOW.partsIn(named, p.region).length ? named : `${named}. ${lastSaid()}`, { fresh: d.fresh }), dup = w.c;
+    if (w.ask) { d.asked = askWhose(w, { problem: p, answers: i ? p.answers : d.answers || p.answers }); if (!i) delete d.answers; delete p.answers; return null; }
+    if (dup) { c = dup; const prev = JSON.stringify(dup); if (dup.status === 'gone') setBack(dup); if (dup.judged || daysSince(safeOf(dup)?.at || day()) > 0) { reask(dup); dup.judged = dup.offered = null; } { const n = painFrom(dup, p.pain, m); if (n != null) setPain(dup, n); } hearParts(dup, p.title, chat.findLast(m => m.who === 'me')?.text); if (!dup.side && side) dup.side = side; const f = goodFeel(p.feel); dup.feel = [...new Set([...(dup.feel || []), ...f])]; did(`Added to: ${dup.title}`, 'c', dup.id, prev); }
+    else { c = { id: nid('c'), title: cap(str(p.title, 80)) || REGIONS[p.region], region: p.region, side, zones: [], status: 'active', feel: goodFeel(p.feel), a: {}, at: day(), scores: painFrom(null, p.pain, m) != null ? [{ at: day(), pain: num(p.pain) }] : [] }; rec.complaints.push(c); hearParts(c, p.title, p.part, chat.findLast(m => m.who === 'me')?.text); adopt(c); (d.fresh ||= []).push(c.id); did(`Saved: ${c.title}`, 'c', c.id, null); }
   }
   if (c && !c.side && ['left', 'right'].includes(p.side) && HON.FACING.test(HON.plain(lastSaid()))) m.saved.push({ label: `Seen from the front, sides swap. Is it the ${p.side} one?`, t: 'hold', sd: p.side, on: c.id, yes: `Yes, the ${p.side}` });
   return c;
@@ -874,14 +1002,17 @@ function storeAnswers(target, n, m, did) {
     if (!target.scores.length && painFrom(target, n.pain, m) != null) { target.scores.push({ at: day(), pain: num(n.pain) }); got.push(`${num(n.pain)} out of 10`); } if (!a.limit && str(n.limit)) { a.limit = target.limit = str(n.limit, 160); got.push(a.limit); }
     for (const q of questionsFor(target)) { const v = n[q.k]; if (v == null || ['pain', 'side', 'feel', 'limit', 'which', 'tried'].includes(q.k)) continue; const ok = optionsOf(q, target).map(o => o.v), vs = (Array.isArray(v) ? v : [v]).filter(x => ok.includes(x)); if (!vs.length) continue; const fine = q.many ? optionsOf(q, target).filter(o => saysFine(o.t) && !/ or /.test(o.t)).map(o => o.v) : [], was = a[q.k], had = W.guards(target, rec), put = q.many ? [...new Set([...(Array.isArray(was) ? was : []), ...vs])].filter(x => !fine.includes(x)).filter((x, _, l) => l.length < 2 || !['none', 'skip'].includes(x)) : vs[0]; a[q.k] = put; const left = W.guards(target, rec); if (had.some(g => !left.includes(g)) || was !== undefined && was !== 'skip' && CALMER[q.k] && CALMER[q.k].indexOf(a[q.k]) < CALMER[q.k].indexOf(was)) { was === undefined ? delete a[q.k] : a[q.k] = was; m.kept = optionsOf(q, target).find(o => o.v === [].concat(was)[0])?.t; continue; } if (q.k === 'since' && a.since === 'new' && was === 'new' && daysSince(target.sinceAt || target.at || day()) > 14 && target.flared !== day()) target.flare = target.a.onset ? 'tore' : undefined; if (q.k === 'since' && was !== a.since) target.sinceAt = day(); if (sig(was) !== sig(a[q.k]) || a[q.k] === 'new') got.push(...vs.filter(x => !fine.includes(x)).map(x => optionsOf(q, target).find(o => o.v === x).t)); if (q.k === 'worse') { const off = fine.filter(x => [].concat(was || []).includes(x)); got.push(...off.map(x => `no longer: ${low1(optionsOf(q, target).find(o => o.v === x).t)}`)); if (a.eased && [].concat(a.worse || []).includes({ sit: 'sit', up: 'walk' }[a.eased])) { delete a.eased; got.push('what eases it is open again'); } for (const o of optionsOf(q, target).filter(o => / or /.test(o.t) && saysFine(o.t) && [].concat(a.worse || []).includes(o.v) && !vs.includes(o.v))) m.saved.push({ label: `“${o.t}” is still on your list of what brings it on. Is all of that fine now?`, t: 'hold', un: { k: 'worse', v: o.v, t: o.t }, on: target.id, yes: 'Yes, take it off' }); } }
     if (got.length && JSON.stringify(target) !== prev) { did(`Noted: ${got.join('; ')}`, 'c', target.id, prev);
-      if (target.judged) { const was = JSON.parse(prev).a || {}; if (['where', 'onset'].some(k => String(was[k]) !== String(a[k]))) delete rec.safety[target.region]; target.judged = target.offered = null; } }
+      if (target.judged) { const was = JSON.parse(prev).a || {}; if (['where', 'onset'].some(k => String(was[k]) !== String(a[k]))) reask(target); target.judged = target.offered = null; } }
 }
+// The AI named an issue, but their words fit another one just as well, or better. A change of side is their own correction.
+function unsure(u) { const o = byId(u.id), t = lastSaid(), r = areaIn(t), side = saidIn(t); if (!r || saidNow || u.side || o.region !== r || o.id === room) return null; const w = whose(r, side, t); return w.ask ? w.ask.length > 1 && w.ask.includes(o) ? w : null : w.c && w.c !== o && side && o.side && o.side !== side ? w : null; }
 function store1(d, m) {
   const did = (label, t, id, prev) => m.saved.push({ label, t, id, prev });
   let c = null; const ups = [].concat(d.update ?? []).filter(u => u && byId(u.id)), all = [].concat(d.problem ?? []).filter(p => p && typeof p === 'object').slice(0, 3), more = [];
   all.forEach((p, i) => { const first = c, o = addProblem(p, m, did, d, i); c = first || o; if (o && p.answers && typeof p.answers === 'object') more.push([o, p.answers]); });
   for (const u of ups) {
-    const x = byId(u.id), prev = JSON.stringify(x), bits = []; c ||= x;
+    const w0 = unsure(u); if (w0?.ask) { askWhose(w0, { update: u, title: `${cap(sideless(byId(u.id)))}` }); continue; }
+    const x = w0?.c || byId(u.id), prev = JSON.stringify(x), bits = []; c ||= x;
     { const n = painFrom(x, u.pain, m); if (n != null) { setPain(x, n); bits.push(`${n} out of 10`); } }
     if (['active', 'better', 'gone'].includes(u.status) && u.status !== x.status) { let to = u.status; if (to === 'gone') { const w = waitsFor(x); if (w === 'bone') to = setGone(x) ? 'gone' : 'better'; else if (w) { askCheck(x); to = 'better'; } else if (W.guards(x, rec).length || !GONESAID.test(lastSaid())) { askYn('gone', x); to = null; } else setGone(x); } else if (x.status === 'gone') setBack(x); if (to) { x.status = to; bits.push({ active: 'active again', better: 'getting better', gone: 'marked as gone' }[to]); } }
     if (u.limit) { x.limit = str(u.limit, 160); (x.a ||= {}).limit = x.limit; bits.push(`gets in the way of: ${x.limit}`); } if (saidSide(u.side) && u.side !== x.side) { turnSide(x, u.side); bits.push(`${u.side} side`); } if (u.title) { x.title = cap(str(u.title, 80)); }
@@ -895,13 +1026,14 @@ function store1(d, m) {
     if (eye === 'no' && r.do === 'save') { r.do = 'hold'; r.why = 'I read your words again and could not find it'; } else if (eye === 'past' && r.do === 'save' && !['past', 'plan'].includes(r.f.when)) r.f.when = 'past'; else if (eye === 'yes' && r.do === 'hold' && r.soft) r.do = 'save';
     const own = r.do === 'save' && detailOf(r.f, t, target); if (own) { const prev = JSON.stringify(own); if ((own.more || []).some(x => MEM.overlap(x.t, r.f.text) >= .75)) m.saved.push({ label: `I knew that one: ${r.f.text}`, t: 'no' }); else { own.more = [...(own.more || []), { t: r.f.text, at: day() }].slice(-12); did(`Added to ${own.title}: ${r.f.text}`, 'c', own.id, prev); } } else if (r.do === 'save') saveFact(m, r.f); else m.saved.push({ label: `Not saved${r.do === 'hold' ? ' yet' : ''}: “${t}”. ${r.why}.`, ...(r.do === 'hold' ? { t: 'hold', f: r.f, yes: 'It is right, save it' } : { t: 'no' }) }); }
   if (d.remove_tried) { const t = (rec.tries || []).find(x => x.id === d.remove_tried && x.by !== 'app'); if (t) { rec.tries = rec.tries.filter(x => x !== t); cutId(t); did(`Removed, you tried: ${W.tryLine(t)}`, 'y', t.id, JSON.stringify(t)); } }
-  for (const y of Array.isArray(d.tried) ? d.tried.slice(0, 5) : []) { const has = (k, l) => l.includes(y?.[k]) ? y[k] : null, on = (rec.tries || []).find(t => t.id === y?.id && t.by !== 'app'); if (on) y.way = on.way; if (!W.TRYWAYS.includes(y?.way)) continue; const pc = byId(on?.cid) || byId(y.problem) || target || null, r = pc?.region || regionOf(y.region);
+  for (const y of Array.isArray(d.tried) ? d.tried.slice(0, 5) : []) { const has = (k, l) => l.includes(y?.[k]) ? y[k] : null, on = (rec.tries || []).find(t => t.id === y?.id && t.by !== 'app'); if (on) y.way = on.way; if (!W.TRYWAYS.includes(y?.way)) continue; if (d.asked && !on && !y.problem) { d.asked.d.push({ tried: y, r: regionOf(y.region) }); continue; }
+    const t0 = lastSaid(), r0 = areaIn(t0), w = !on && !y.to && r0 && whose(r0, saidIn(t0), t0, { tried: 1 }), g0 = byId(on?.cid) || byId(y.problem) || (y.to ? null : target) || null; if (w?.ask && g0?.id !== room && (!g0 || w.ask.includes(g0))) { askWhose(w, { tried: y, r: r0 }); continue; } const pc = g0 || w?.c || null, r = pc?.region || regionOf(y.region);
     const o = addTry({ id: on?.id, way: y.way, kind: y.way === 'hands' ? ['harder', 'sheet', 'hands', 'talk'].includes(y.got) ? 'physio' : W.whoDid(y.what) || null : null, cid: pc?.id, region: r, what: str(y.what, 60), weeks: has('weeks', ['w1', 'w2', 'w3', 'w4']), often: has('often', ['few', 'some', 'most']), result: has('result', ['lasted', 'brief', 'none', 'worse', 'unsure']), relief: has('relief', ['hour', 'day', 'days', 'weeks', 'until']), now: has('now', ['yes', 'gone', 'seen']), how: has('how', ['during', 'next', 'days', 'new']), harder: has('harder', ['yes', 'no', 'hard']), trigger: has('trigger', ['same', 'less', 'none', 'dunno']), got: has('got', ['harder', 'sheet', 'hands', 'talk']), stopped: has('stopped', ['still', 'hurt', 'time', 'nowork', 'better']) }); tryLog(m, o); }
   if (d.remove_note) { const n = rec.notes.find(x => x.id === d.remove_note && MEM.isNow(x)); if (n) { if (['condition', 'medicine', 'injury', 'history'].includes(n.kind)) m.saved.push({ label: `Still in your record: “${n.text}”. My safety rules use it.`, t: 'hold', off: n.id, yes: 'It is wrong, take it off' }); else { const prev = JSON.stringify(n); if (/\b(forget|delete|remove|erase)\b/i.test(lastSaid())) dropNote(n); else { MEM.factIs(rec, n.id, 'wrong'); factGone(n); } did(`Removed: ${n.text}`, 'n', n.id, prev); } } }
 }
 // "It hurts going down stairs" is part of a problem, not a fact about the person. Old injuries and findings stay facts.
 const SYMPTOM = /\b(hurts?|hurting|pain\w*|ach(e|es|ing)|stiff\w*|sore\w*|swell\w*|swollen|numb\w*|tingl\w*|click\w*|catch\w*|weak\w*|tight\w*|burn\w*|throb\w*|trouble|worse|better|eases?)\b/i;
-const detailOf = (f, t, target) => { if (!['other', 'injury', 'condition'].includes(f.kind) || f.when === 'past' || !SYMPTOM.test(t) || /\b(19|20)\d\d\b|\b(tore|torn|broke\w*|surgery|operat\w*|diagnos\w*|replac\w*)\b/i.test(t)) return null; const ok = c => c && (!f.side || !c.side || c.side === 'both' || f.side === 'both' || c.side === f.side) && !(/\b(left|right)\b/i.test(t) && c.side && c.side !== 'both' && !new RegExp(`\\b${c.side}\\b`, 'i').test(t)); return f.area ? near().findLast(c => c.region === f.area && ok(c)) || null : (theIssue() ? target === theIssue() : live().length === 1) && ok(target) ? target : null; };
+const detailOf = (f, t, target) => { if (!['other', 'injury', 'condition'].includes(f.kind) || f.when === 'past' || !SYMPTOM.test(t) || /\b(19|20)\d\d\b|\b(tore|torn|broke\w*|surgery|operat\w*|diagnos\w*|replac\w*)\b/i.test(t)) return null; const ok = c => c && (!f.side || !['left', 'right'].includes(c.side) || f.side === 'both' || c.side === f.side) && !(/\b(left|right)\b/i.test(t) && ['left', 'right'].includes(c.side) && !new RegExp(`\\b${c.side}\\b`, 'i').test(t)); return f.area ? (c => ok(c) ? c : null)(whose(f.area, ['left', 'right'].includes(f.side) ? f.side : saidIn(t), t).c) : (theIssue() ? target === theIssue() : live().length === 1) && ok(target) ? target : null; };
 // Saves one checked fact, says what it did, and lets it change what it has to change.
 function saveFact(m, f) {
   const r = MEM.addFact(rec, { ...f, lid: chat.findLast(x => x.who === 'me' && x.lid)?.lid, ...(f.when === 'past' ? { past: 1 } : {}) }); if (!r) return; const n = r.note; const still = () => { if (r.kept) m.saved.push({ label: `Still in your record: “${r.kept.text}”. Is that no longer true?`, t: 'hold', off: r.kept.id, end: 1, yes: 'No longer true' }); }; if (r.how === 'again') { m.saved.push({ label: `I knew that one: ${n.text}`, t: 'no' }); still(); return; }
@@ -937,7 +1069,7 @@ function noteRisk(k, text, lid) {
   (rec.risks ||= {})[k] = { t: MEM.fit(bit.trim()).slice(0, 200), at: day(), w: Date.now(), ...(lid ? { lid } : {}) }; if (!had) tellRisk(k);
 }
 function tellRisk(k) {
-  again(); const y = MEM.needsYes(rec), say = k === y?.k && y.say || k === 'bones' && 'With weak bones I leave out moves that round or bend your back hard, and checks that press on it.' || k === 'cancer' && live().some(c => ['neck', 'upback', 'back'].includes(c.region)) && 'Thank you for telling me. With cancer now or in the past, new pain in the neck or back is worth a second look, so I ask those safety questions again.'; if (k === 'bones' || k === 'cancer') { const l = live().filter(c => ['neck', 'upback', 'back'].includes(c.region) && rec.safety[c.region] && c.judged); for (const c of l) { rec.safety[c.region] = { at: day(), for: live().filter(x => x.region === c.region).map(x => x.id), yes: [], half: true }; c.judged = null; } if (l.length) queueMicrotask(() => { if (!busy && !blocked() && regionWaiting()) { advance(); go('coach'); } }); }
+  again(); const y = MEM.needsYes(rec), say = k === y?.k && y.say || k === 'bones' && 'With weak bones I leave out moves that round or bend your back hard, and checks that press on it.' || k === 'cancer' && live().some(c => ['neck', 'upback', 'back'].includes(c.region)) && 'Thank you for telling me. With cancer now or in the past, new pain in the neck or back is worth a second look, so I ask those safety questions again.'; if (k === 'bones' || k === 'cancer') { const l = live().filter(c => ['neck', 'upback', 'back'].includes(c.region) && safeOf(c) && c.judged); for (const c of l) { if (!safeOf(c).ask) rec.safety[c.id] = { at: day(), yes: [], half: true, w: Date.now() }; c.judged = null; } if (l.length) queueMicrotask(() => { if (!busy && !blocked() && regionWaiting()) { advance(); go('coach'); } }); }
   if (say && live().length + routinesOf(rec).length) pushMsg({ who: 'app', text: say });
 }
 // A checked fact now says the same, so their words are not needed for it any more.
@@ -955,10 +1087,10 @@ function keepHeld(s) { if (s.done) return; s.done = 1; const m = { saved: [] }; 
 let askedCid = null;
 const LATERPAIN = ['bone', 'boneBy', 'hadBone', 'boneAt', 'basePain', 'flare', 'flared', 'checked', 'checkedFor', 'lockAt', 'recheck'];
 // What hangs on a problem goes with it: numbers, checks, tries, sessions, its routine, its links and its story.
-const hangs = s => s.t === 'c' && !s.prev && !!byId(s.id) && (byId(s.id).scores.length > 1 || ['tests', 'hands', 'tries', 'sessions'].some(k => (rec[k] || []).some(x => x.cid === s.id)));
+const hangs = s => s.t === 'c' && !s.prev && !!byId(s.id) && (byId(s.id).scores.length > 1 || ['tests', 'hands', 'tries', 'sessions'].some(k => (rec[k] || []).some(x => x.cid === s.id)) || (chats[s.id] || []).some(m => m.cid === s.id && m.done && ['q', 'safety'].includes(m.who) ) || (chats[s.id] || []).filter(m => m.who === 'me' && m.text).length > 1);
 function sweep(id) {
   const refs = new Set([id]); for (const k of ['tests', 'hands', 'tries', 'bets', 'sessions']) rec[k] = (rec[k] || []).filter(x => { if (x.cid !== id) return true; cutId(x, k); refs.add(MEM.keyOf(k, x)); return false; });
-  delete rec.routines[id]; for (const k of Object.keys(rec.links || {})) if (k.endsWith('>' + id) || k.startsWith('pair:') && k.includes(id)) delete rec.links[k];
+  delete rec.routines[id]; delete rec.safety[id]; for (const k of Object.keys(rec.links || {})) if (k.endsWith('>' + id) || k.startsWith('pair:') && k.includes(id)) delete rec.links[k];
   story.drop(l => l.cid === id || refs.has(l.ref)); const days = Object.entries(rec.days || {}).filter(([, v]) => v.p && id in v.p); for (const [, v] of days) { delete v.p[id]; if (v.ft) delete v.ft['p.' + id]; } story.base(rec); for (const [d] of days) story.redo(rec, d);
 }
 // "Delete this problem". A bone that may still be broken is asked about first, as with "It is gone".
@@ -967,57 +1099,74 @@ function dropProblem(c) {
   for (const m of allMsgs()) if (m.saved) m.saved = m.saved.filter(s => s.id !== c.id); rec.complaints = rec.complaints.filter(x => x !== c); cutId(c, 'complaints'); sweep(c.id); closeRoom(c.id); mark(); save(); resume(); return true;
 }
 // The issue is not in the record any more, so its chat goes too. When it was only taken back, the words they typed go back to the general chat.
-function closeRoom(id, keep) { const l = chats[id] || []; delete chats[id]; for (const m of allMsgs()) if (m.who === 'rooms') m.ids = m.ids.filter(x => x !== id); chats.gen = chats.gen.filter(m => m.who !== 'rooms' || m.ids.length); if (keep) chats.gen.push(...l.filter(m => ['me', 'bot', 'sys', 'app'].includes(m.who) || wholePerson(m))); else chats.gen.push(...l.filter(wholePerson)); if (room === id) openRoom('gen'); else openRoom(room); carry(); }
+function closeRoom(id, keep) { const l = chats[id] || []; delete chats[id]; if (typed[id]) { if (keep && !typed.gen) keepTyped('gen', typed[id]); keepTyped(id, ''); boxOf = null; } for (const m of allMsgs()) if (m.who === 'rooms') m.ids = m.ids.filter(x => x !== id); chats.gen = chats.gen.filter(m => m.who !== 'rooms' || m.ids.length); if (keep) chats.gen.push(...l.filter(m => ['me', 'bot', 'sys', 'app'].includes(m.who) || wholePerson(m))); else chats.gen.push(...l.filter(wholePerson)); if (room === id) openRoom('gen'); else openRoom(room); carry(); }
 function undo(s) {
   const l = listOf(s), i = l.findIndex(x => x.id === s.id), cur = l[i], prev = s.prev ? JSON.parse(s.prev) : null, next = s.next ? JSON.parse(s.next) : null; if (cur) mark(1);
   if (prev && !cur) { l.push(prev); MEM.cut(rec, s.id, 1); } // it was taken out: put it back
   else if (prev) {
     const z = next ? JSON.parse(JSON.stringify(MEM.unpick(cur, prev, next))) : prev, more = next && sig(z) !== sig(prev) && (({ t, ...x }) => sig(x))(z) !== (({ t, ...x }) => sig(x))(prev);
     if (s.t === 'c' && next) { const later = (cur.scores || []).slice(-1)[0], own = next.scores || []; if (later && !own.some(x => sig(x) === sig(later))) for (const k of LATERPAIN) { if (cur[k] === undefined) delete z[k]; else z[k] = cur[k]; } if (more) z.judged = z.offered = null; }
-    for (const k in cur) delete cur[k]; Object.assign(cur, z); if (s.t === 'c') follow(cur); if (s.t === 'c' && next?.a?.age != null && !cur.a?.age) { delete rec.age; for (const c of rec.complaints) if (c.a) delete c.a.age; }
+    for (const k in cur) delete cur[k]; Object.assign(cur, z); if (s.t === 'c') follow(cur); { const sf = s.t === 'c' && safeOf(cur); if (sf && s.sw && sf.w === s.sw && sf.was && !more) rec.safety[cur.id] = { ...sf.was, w: Date.now() }; } /* what had opened its safety questions again is taken back */ if (s.t === 'c' && next?.a?.age != null && !cur.a?.age) { delete rec.age; for (const c of rec.complaints) if (c.a) delete c.a.age; }
   } else if (cur) { // it was new: take it out, and whatever hangs on it
     for (const x of allMsgs().flatMap(m => m.saved || [])) if (x !== s && x.t === s.t && x.id === s.id) { x.undone = true; delete x.prev; delete x.next; }
     l.splice(i, 1); cutId(cur); story.forget(s.id); if (s.t === 'c') { sweep(s.id); closeRoom(s.id, 1); } if (s.t === 'n') { factGone(cur); reopen(cur); }
   }
   if (s.t === 'c' && prev && next && cur) for (const x of (next.scores || []).filter(x => !(prev.scores || []).some(y => sig(y) === sig(x)))) { const i = cur.scores.findIndex(y => (y.t || 0) > (x.t || 0)), was = cur.scores[i - 1]?.pain; if (i > 0) for (const l of story.lines) if (!l.gone && l.ref === s.id && l.k === 'pain' && l.t > (x.t || 0) && l.s.startsWith(`${cur.title}: ${x.pain} to `)) { story.edit(l.id, l.s.replace(`: ${x.pain} to `, `: ${was} to `)); break; } }
   for (const id of s.ln || []) story.forget(id); story.base(rec); s.undone = true; delete s.prev; delete s.next; delete s.ln;
-  const z = chat.at(-1); if ((['q', 'safety', 'health', 'presschk', 'yn'].includes(z?.who) && !z.done && z.cid && !byId(z.cid)) || (z?.who === 'try' && !z.done && !rec.tries.some(t => t.id === z.tid))) { chat.pop(); } resume();
+  const z = chat.at(-1); if ((['q', 'safety', 'health', 'presschk', 'yn'].includes(z?.who) && !z.done && z.cid && (!byId(z.cid) || z.who === 'safety' && !unasked(byId(z.cid)))) || (z?.who === 'try' && !z.done && !rec.tries.some(t => t.id === z.tid))) { chat.pop(); } resume();
 }
 // A fact is taken out. What it had closed is true again, unless something newer took its place.
 function reopen(n) { const old = rec.notes.filter(x => x.next === n.id), heir = n.next && rec.notes.find(x => x.id === n.next); for (const x of old) if (heir) { x.next = heir.id; x.until = n.until; } else { delete x.next; delete x.until; delete x.wrong; delete x.dup; factIn(x); } MEM.tidy(rec); }
 const resume = () => { const z = chat.at(-1); if (!z || z.done || ['me', 'bot', 'sys', 'app', 'rooms'].includes(z.who)) advance(); else { save(); paint(); } };
 
 const paras = t => t.trim().split(/\n{2,}|\n(?=[-•])/).map(p => h('p', {}, p.replace(/\*\*(.+?)\*\*/g, '$1').replace(/^#+\s*/, '')));
-const anchor = () => { const i = chat.findLastIndex(m => m.who === 'think'); return i >= 0 && chat.slice(i + 1).every(m => ['bot', 'next', 'sys', 'why'].includes(m.who)) ? [...document.querySelectorAll('#log .think')].at(-1) : null; };
+const anchor = () => { const i = chat.findLastIndex(m => m.who === 'think'); return i >= 0 && chat.slice(i + 1).every(m => ['bot', 'next', 'sys', 'why'].includes(m.who) || m.tw) ? [...document.querySelectorAll('#log .think')].at(-1) : null; };
+// What is half typed stays in the chat it was typed in, also after a restart. It is kept on this device only and goes when they erase.
+const TYPED = 'dot-body-chat-drafts-1'; let typed = {}, boxOf = null, opening = true; try { typed = JSON.parse(localStorage.getItem(TYPED)) || {}; } catch { /* nothing kept then */ }
+const keepTyped = (r, t) => { if (t && t.trim()) typed[r] = t.slice(0, 6000); else delete typed[r]; try { Object.keys(typed).length ? localStorage.setItem(TYPED, JSON.stringify(typed)) : localStorage.removeItem(TYPED); } catch { /* private window */ } };
+const boxTo = () => { if (boxOf === room) return; const b = $('#box'); if (opening && document.activeElement === b && b.value.trim() && !typed[room]) { const t = b.value; keepTyped(boxOf, ''); keepTyped(room, t); } boxOf = room; b.value = typed[room] || ''; grow(); }, dropTyped = () => { typed = {}; keepTyped('gen', ''); boxOf = null; $('#box').value = ''; };
+// Starts a sentence for them. What they had already typed here stays behind it.
+const fillBox = t => { boxTo(); const b = $('#box'); if (!b.value.startsWith(t)) b.value = t + b.value; grow(); b.focus(); b.setSelectionRange(b.value.length, b.value.length); };
 const keepDown = () => { if (anchor()) return; const l = $('#log'); if (l.scrollHeight - l.scrollTop - l.clientHeight < 260) l.scrollTop = l.scrollHeight; };
-let drawn = '', shown = '', shownAt = 0;
+let drawn = '', shown = '', shownAt = 0, arrived = false, drawnIn = null, warnAt = null; // arrived: the chat has just come up, so it lands on what matters most
 $('#log').addEventListener('click', e => { if (e.isTrusted && performance.now() - shownAt < 350) { e.stopPropagation(); e.preventDefault(); } }, true); // the second half of a double tap is not an answer
 let tapAt = -1e9, tapX = 0, tapY = 0; // the same everywhere else: two taps on one spot are one tap
 document.addEventListener('click', e => { if (!e.isTrusted || !e.detail || e.target.closest?.('input,textarea,select,label,summary,a')) return; const now = performance.now(), again = now - tapAt < 400 && Math.hypot(e.clientX - tapX, e.clientY - tapY) < 30; if (again) { e.stopPropagation(); e.preventDefault(); return; } tapAt = now; tapX = e.clientX; tapY = e.clientY; }, true);
 const busyHere = () => busy && busy.room === room ? busy : null, sendIcon = () => { const btn = $('#sendb'), stop = busyHere() && !$('#box').value.trim(); btn.replaceChildren(icon(stop ? 'M7 7h10v10H7z' : 'M12 19V5M5.5 11.5L12 5l6.5 6.5')); btn.setAttribute('aria-label', stop ? 'Stop' : 'Send'); };
 function drawChat() {
-  const log = $('#log'), q = $('#quick'), kids = []; askedCid = askedNow()?.cid || null;
+  const log = $('#log'), q = $('#quick'), kids = []; askedCid = askedNow()?.cid || null; boxTo();
   if (!chat.length) kids.push(h('div', { class: 'empty' }, h('h1', {}, 'Tell me what you feel'), h('p', {}, 'Plain words are fine. “My shoulder feels weak and achy” is a good start. I will ask a few quick questions, show you what it looks like and why, and build you a routine.')));
   chat.forEach((m, i) => { try { kids.push(...drawMsg(m, i).filter(Boolean)); } catch (e) { console.error('draw', m.who, e); kids.push(h('div', { class: m.who === 'stop' ? 'stop' : 'small' }, m.who === 'stop' ? `${LEVELS[m.level].title}. ${m.why} ${LEVELS[m.level].what}` : 'I could not show this card. Everything you told me is still saved.')); } });
-  if (busyHere()) kids.push(busy.text ? h('div', { class: 'bot', id: 'live' }, ...paras(busy.text)) : h('div', { class: 'wait', id: 'live', role: 'status' }, h('i'), busy.step || 'Reading your record'));
+  if (busyHere()) kids.push(busy.text ? h('div', { class: 'bot', id: 'live' }, ...paras(busy.text)) : h('div', { class: 'wait', id: 'live', role: 'status' }, h('i'), busy.step || 'Reading your record')); if (busyHere() && byId(busy.next)) kids.push(nextBar(byId(busy.next)));
   log.replaceChildren(...kids); const z = chat.at(-1), sig = `${room}|${chat.length}|${z?.who}|${z?.k}|${z?.step}`; if (sig !== shown) { shown = sig; shownAt = performance.now(); }
   const lastBot = chat.findLast(m => m.who === 'bot'), fresh = lastBot && chat.indexOf(lastBot) >= chat.length - 2 && !['q', 'safety', 'health', 'presschk', 'yn', 'worry', 'test', 'stop', 'plan', 'try'].includes(chat.at(-1).who);
   q.replaceChildren(...(!busyHere() && fresh ? (lastBot.quick || []).map(t => h('button', { class: 'chip', onclick: () => send(t) }, t)) : []));
   sendIcon();
-  const grew = sig !== drawn || busyHere(); drawn = sig; if (!grew) return;
-  requestAnimationFrame(() => { const a = anchor(); if (a) { log.scrollTop = a.offsetTop - log.offsetTop - 14; return; } const e = log.lastElementChild; if (!e) return; const top = x => x.offsetTop - log.offsetTop - 14, said = [...log.children].findLast(x => x.classList.contains('bot') || x.classList.contains('me')), room = said && said !== e && log.scrollHeight - top(said) > log.clientHeight; log.scrollTop = said && said !== e && said.classList.contains('bot') && room && chat.slice(-3).some(m => m.who === 'bot' && m.text) ? top(said) : e.offsetHeight > log.clientHeight * .7 ? top(e) : log.scrollHeight; });
+  const warn = stopActive() ? chat.findLast(m => m.who === 'stop') : null, up = arrived || drawnIn !== room, rang = warn && warn !== warnAt, grew = sig !== drawn || busyHere() || up || rang; arrived = false; drawnIn = room; warnAt = warn; drawn = sig; if (!grew) return;
+  requestAnimationFrame(() => { const top = x => x.offsetTop - log.offsetTop - 14, e = (x => x?.classList.contains('nextbar') && x.previousElementSibling || x)(log.lastElementChild), w = warn && !busyHere() && (up || rang || blocked()) && [...log.querySelectorAll('.stop')].at(-1); if (w) { log.scrollTop = top(w); return; } // a warning comes before everything else, whichever way they got here
+    const a = anchor(); if (a) { log.scrollTop = a.offsetTop - log.offsetTop - 14; return; } if (!e) return; if (!busyHere() && !z?.done && (up || ['yn', 'worry', 'safety', 'health', 'presschk'].includes(z?.who))) { log.scrollTop = e.offsetHeight > log.clientHeight - 14 ? top(e) : log.scrollHeight; return; } // so does a question that waits
+    const said = [...log.children].findLast(x => x.classList.contains('bot') || x.classList.contains('me')), room = said && said !== e && log.scrollHeight - top(said) > log.clientHeight; log.scrollTop = said && said !== e && said.classList.contains('bot') && room && chat.slice(-3).some(m => m.who === 'bot' && m.text) ? top(said) : e.offsetHeight > log.clientHeight * .7 ? top(e) : log.scrollHeight; });
 }
 const optionsOf = (q, c) => (typeof q.o === 'function' ? q.o(c.region) : q.o) || (q.limit ? (LIMIT[c.region] || []).map(t => ({ v: t, t })) : []);
 const questionText = (m, c) => m.title || (q => q ? askText(q, c) : '')(questionsFor(c, true).find(q => q.k === m.k));
 function drawQ(m, i) {
-  const c = byId(m.cid); if (m.done) return [h('div', { class: 'qa' }, h('span', {}, m.q), h('b', {}, m.done), m.moved && h('small', { class: 'mv' }, m.moved))]; if (!c || i !== chat.length - 1 || busyHere()) return [];
+  const c = byId(m.cid); if (m.done) return [h('div', { class: 'qa' }, h('span', {}, m.q), h('b', {}, m.done))]; if (!c || i !== chat.length - 1 || busyHere()) return [];
   const q = questionsFor(c, true).find(q => q.k === m.k); if (!q) return []; const kids = [];
   if (q.scale) kids.push(h('div', { class: 'scale' }, ...Array.from({ length: 11 }, (_, n) => h('button', { class: 'chip', onclick: () => answerQ(m, c, n, `${n} out of 10`) }, String(n)))), h('p', { class: 'small' }, '0 is nothing, 10 is the worst you can imagine.'));
   else {
     const on = new Set(m.fix && q.many ? (q.k === 'feel' ? c.feel || [] : [].concat(c.a?.[q.k] || [])).filter(v => optionsOf(q, c).some(o => o.v === v) && v !== 'none') : []), done = h('button', { class: 'go', disabled: !on.size, onclick: () => { const o = optionsOf(q, c).filter(x => on.has(x.v)); answerQ(m, c, o.map(x => x.v), o.map(x => x.t).join(', ')); } }, 'Next');
     kids.push(h('div', { class: 'chips' }, ...optionsOf(q, c).map(o => h('button', { class: 'chip', 'aria-pressed': q.many ? String(on.has(o.v)) : null, onclick: e => { if (!q.many) return answerQ(m, c, o.v, o.t); if (o.v === 'none') return answerQ(m, c, ['none'], o.t); on.has(o.v) ? on.delete(o.v) : on.add(o.v); e.currentTarget.setAttribute('aria-pressed', String(on.has(o.v))); done.disabled = !on.size; } }, o.t)))); if (q.many) kids.push(done);
   }
-  return [h('div', { class: 'card' }, h('div', { class: 'qh' }, h('h3', {}, m.title || askText(q, c)), !m.again && !m.fix && m.left > 0 && h('span', { class: 'small' }, m.left === 1 ? 'Last one' : `Up to ${m.left} left`)), m.ask && h('p', { class: 'small ask' }, m.ask), ...kids, h('div', { class: 'qf' }, h('span', { class: 'small' }, 'Or type it your own way below.'), !q.must && h('button', { class: 'link', onclick: () => answerQ(m, c, 'skip', 'Skipped') }, m.fix && window.KNOW.had(c, m.k) ? 'Leave it as it was' : 'Skip')))];
+  return [h('div', { class: 'card' }, !m.again && !m.fix && m.left > 0 && h('p', { class: 'small togo' }, m.left === 1 ? 'The last question' : `About ${m.left} questions to go`), h('h3', {}, headed(m, m.title || askText(q, c))), m.ask && h('p', { class: 'small ask' }, m.ask), ...kids, h('div', { class: 'qf' }, h('span', { class: 'small' }, 'Or type it your own way below.'), !q.must && h('button', { class: 'link', onclick: () => answerQ(m, c, 'skip', 'Skipped') }, m.fix && window.KNOW.had(c, m.k) ? 'Leave it as it was' : 'Skip')))];
+}
+// How many questions are still to come before my guess. A count that is wrong is worse than none, so it says "about".
+const toCome = c => { const n = c && !c.judged && W.nextQ(c, rec)?.left || 0; return n > 1 ? `about ${n} questions` : n ? 'one question' : ''; };
+// The way on. It stays in view at the bottom of the chat, also while I am still writing and when they scroll up to read.
+function nextBar(c) {
+  const t = testFor(c), p = rec.hold || W.limitsOpen(rec) || MEM.needsYes(rec) || !PATTERNS.some(x => x.r === c.region) ? null : planFor(c), plan = p?.items.length > 0, n = plan ? (!rec.health || rec.health === 'now') + (rec.nopress == null && p.items.some(x => MOVES[x.id].press)) : 0;
+  const on = skip => () => { if (busyHere()) { cutOff(); advance(); } if (chat.at(-1)?.who !== 'next') return; chat.pop(); toTest(c, skip); }, check = !busyHere() && canCheck(c);
+  const ask = t && !rec.health && HEALTHFIRST.includes(t); // the question comes before a hard test, not after it
+  return h('div', { class: 'nextbar' }, plan && (t || n > 0) && h('p', { class: 'small' }, `${t ? 'After that' : 'First'}${n > !!ask ? `: ${n - !!ask > 1 ? 'two health questions' : 'one health question'}, then your routine.` : t ? ' comes your routine.' : ''}`), h('button', { class: 'go', onclick: on(0) }, t ? ask ? 'Next: a question and a quick test' : 'Next: one quick test' : plan ? 'Show me my routine' : 'Show me what to do'), (check || t) && h('div', { class: 'qf' }, check && h('button', { class: 'link', onclick: () => MORE.check(c) }, 'Check it by hand first'), t && h('button', { class: 'link', onclick: on(1) }, 'Skip the test')));
 }
 function drawMsg(m, i) {
   const last = i === chat.length - 1;
@@ -1026,7 +1175,7 @@ function drawMsg(m, i) {
   if (m.who === 'sys') return [m.saved?.length ? h('div', {}, ...savedLines(m, i)) : null, h('div', { class: 'small' }, m.saved?.length ? null : m.text, m.retry && last && !busyHere() ? h('button', { class: 'link', onclick: () => { chat.pop(); ask(); } }, 'Try again') : null)];
   if (m.who === 'q') return drawQ(m, i);
   if (m.who === 'rooms') { const l = m.ids.filter(isRoom); return l.length ? [h('div', { class: 'card rooms' }, m.text && h('p', {}, m.text), h('div', { class: 'list' }, ...l.map(id => h('button', { class: 'go alt', onclick: () => go('coach', id) }, id === 'gen' ? 'Open the general chat' : `Open: ${byId(id).title}`))))] : []; }
-  if (m.who === 'next') { const c = byId(m.cid); return last && c && !busyHere() ? [h('button', { class: 'go', onclick: () => { chat.pop(); toTest(c); } }, testFor(c) ? 'Next: one quick test' : 'Show me what to do'), canCheck(c) && h('button', { class: 'go alt', onclick: () => MORE.check(c) }, 'Check it by hand first')] : []; }
+  if (m.who === 'next') { const c = byId(m.cid); return last && c && !busyHere() ? [nextBar(c)] : []; }
   if (m.who === 'stop') {
     const L = LEVELS[m.level], open = i === chat.map(x => x.who).lastIndexOf('stop') && stopActive();
     const say = v => { const t = f.firstChild.value.trim().slice(0, 2000); if (v === 'no') { f.hidden = true; return toast('Then that comes first'); }
@@ -1039,33 +1188,33 @@ function drawMsg(m, i) {
       if (v === 'wait') { noteIn(`Told to wait${t ? ': ' + t : ''}`, t); setHold('stop', null); lastStop(); } else clearStop(v, t);
       const left = fresh.filter(d => !openStops(rec).some(s => s.why === d.why)); if (left.length) ringAll(left, t); else if (!hits.length && signIn(t)) pushSign(); save(); paint(); };
     const f = h('form', { class: 'list', hidden: true, onsubmit: e => e.preventDefault() }, h('textarea', { class: 'num', rows: 2, 'aria-label': 'Who did you see, and what did they say? You can leave this empty.', placeholder: 'Who did you see, and what did they say? (optional)', style: 'height:auto' }), ...[['ok', 'I can do everything again'], ['limits', 'I can exercise, with limits'], ['wait', 'They told me to wait'], ['no', 'Not seen yet']].map(([v, t]) => h('button', { class: 'go alt', type: 'button', onclick: () => say(v) }, t))); f.insertBefore(f.tell = h('p', { hidden: true, role: 'status', style: 'font-weight:600' }), f.children[1]);
-    return [h('div', { class: 'stop', role: 'alert' }, h('h2', {}, L.title), h('p', {}, m.why), h('p', {}, L.what), L.call && h('a', { class: 'call', href: 'tel:' + L.call }, 'Call ' + L.call),
+    return [h('div', { class: 'stop', role: 'alert' }, (t => t && h('p', { class: 'small from' }, t))(whence(m)), h('h2', {}, L.title), h('p', {}, m.why), h('p', {}, L.what), L.call && h('a', { class: 'call', href: 'tel:' + L.call }, 'Call ' + L.call),
       open && h('div', { class: 'qf' }, h('button', { class: 'link', onclick: () => { f.hidden = false; f.scrollIntoView({ block: 'end' }); } }, 'I have been seen'), h('button', { class: 'link', onclick: () => clearStop('misread', '') }, 'You misread me')), open && f)];
   }
   if (m.who === 'yn') {
     if (m.done) return [h('div', { class: 'qa' }, h('span', {}, m.q || ynHead(m)), h('b', {}, m.done))]; if (!last || busyHere()) return []; if (m.ask === 'limok') return [drawLimok(m)]; const ta = YN[m.ask].form && h('textarea', { class: 'num', rows: 2, 'aria-label': ynHead(m), style: 'height:auto', oninput: e => { m.dr = e.target.value; } }); if (ta && m.dr) ta.value = m.dr;
-    return [h('div', { class: 'card' }, h('h3', {}, ynHead(m)), (t => t && h('p', {}, t))(typeof YN[m.ask].p === 'function' ? YN[m.ask].p(m) : YN[m.ask].p), h('div', { class: 'list' }, ta, ta && h('button', { class: 'go', onclick: () => ta.value.trim() ? answerYn(m, 'save', ta.value.trim()) : toast('Write it in the box, or tap Skip') }, 'Save'), ...YN[m.ask].o(m).map(([v, t]) => h('button', { class: 'go alt', onclick: () => answerYn(m, v, t) }, t))))];
+    return [h('div', { class: 'card' }, h('h3', {}, headed(m, ynHead(m))), wroteIn(m), (t => t && h('p', {}, t))(typeof YN[m.ask].p === 'function' ? YN[m.ask].p(m) : YN[m.ask].p), h('div', { class: 'list' }, ta, ta && h('button', { class: 'go', onclick: () => ta.value.trim() ? answerYn(m, 'save', ta.value.trim()) : toast('Write it in the box, or tap Skip') }, 'Save'), ...YN[m.ask].o(m).map(([v, t]) => h('button', { class: 'go alt', onclick: () => answerYn(m, v, t) }, t))))];
   }
   if (m.who === 'health') {
     if (m.done) return [h('div', { class: 'qa' }, h('span', {}, 'Before your first routine'), h('b', {}, m.done))]; if (!last || busyHere()) return [];
     const opt = (v, t) => h('button', { class: 'go alt', onclick: () => answerHealth(m, v, t) }, t);
-    return [h('div', { class: 'card' }, h('h3', {}, 'One question before your first routine'), h('p', {}, 'Has a doctor told you to limit exercise, or do you have a heart condition, or chest pain, fainting or unusual breathlessness with effort?'), h('div', { class: 'list' }, opt('ok', 'No, none of that'), opt('limit', 'A doctor limits my exercise, or I have a heart condition'), opt('now', 'I get chest pain, faint or run out of breath with effort')))];
+    return [h('div', { class: 'card' }, h('h3', {}, 'One question before your first routine'), h('p', { class: 'small' }, 'I ask this once, and it counts for all your issues.'), h('p', {}, 'Has a doctor told you to limit exercise, or do you have a heart condition, or chest pain, fainting or unusual breathlessness with effort?'), h('div', { class: 'list' }, opt('ok', 'No, none of that'), opt('limit', 'A doctor limits my exercise, or I have a heart condition'), opt('now', 'I get chest pain, faint or run out of breath with effort')))];
   }
   if (m.who === 'presschk') {
     if (m.done) return [h('div', { class: 'qa' }, h('span', {}, 'Before any deep tissue work'), h('b', {}, m.done))]; if (!last || busyHere()) return [];
-    return [h('div', { class: 'card' }, h('h3', {}, 'Before I add deep tissue work'), h('p', {}, 'Does any of this fit you?'), h('ul', {}, ...['You take blood thinners, or you bleed or bruise easily', 'You have or had a blood clot', 'You have weak bones (osteoporosis), or you broke or badly hurt something there lately', 'You are pregnant', 'The skin there is numb, broken or infected'].map(t => h('li', {}, t))), h('div', { class: 'list' }, h('button', { class: 'go alt', onclick: () => answerPress(m, 'no', 'None of these') }, 'None of these'), h('button', { class: 'go alt', onclick: () => answerPress(m, 'yes', 'One of these fits') }, 'One of these fits')))];
+    return [h('div', { class: 'card' }, h('h3', {}, 'Before I add deep tissue work'), h('p', { class: 'small' }, 'I ask this once, and it counts for all your issues.'), h('p', {}, 'Does any of this fit you?'), h('ul', {}, ...['You take blood thinners, or you bleed or bruise easily', 'You have or had a blood clot', 'You have weak bones (osteoporosis), or you broke or badly hurt something there lately', 'You are pregnant', 'The skin there is numb, broken or infected'].map(t => h('li', {}, t))), h('div', { class: 'list' }, h('button', { class: 'go alt', onclick: () => answerPress(m, 'no', 'None of these') }, 'None of these'), h('button', { class: 'go alt', onclick: () => answerPress(m, 'yes', 'One of these fits') }, 'One of these fits')))];
   }
   if (m.who === 'safety') {
     const all = SAFETY[m.region], first = !m.step, qs = all.map((s, i) => ({ ...s, i })).filter(s => (LEVELS[s.act].rank === 3) === first); if (m.done) return [h('div', { class: 'qa' }, h('span', {}, 'Safety check'), h('b', {}, m.done.length ? m.done.join('; ') : 'None of these'))];
     if (!last) return [];
     const boxes = qs.map((s, n) => h('input', { type: 'checkbox', id: 'sf' + n, checked: !!m.on?.includes(s.i), onchange: () => { m.on = boxes.flatMap((x, j) => x.checked ? [qs[j].i] : []); b.textContent = boxes.some(b => b.checked) ? 'I have ticked what applies' : 'None of these'; save(); } }));
     const b = h('button', { class: 'go', onclick: () => answerSafety(m, boxes.flatMap((x, n) => x.checked ? [qs[n].i] : [])) }, m.on?.length ? 'I have ticked what applies' : 'None of these');
-    return [h('div', { class: 'card' }, h('h3', {}, first ? 'First, a quick safety check' : 'Good. A few more, then we’re done'), h('p', { class: 'small' }, first ? 'I ask this for every new problem. These ones can’t wait. Tick any that are true.' : 'These need a person to look at them, but they’re not for 911. Tick any that are true.'), h('div', {}, ...qs.map((s, n) => h('label', { class: 'check' }, boxes[n], h('span', {}, s.q)))), b)];
+    return [h('div', { class: 'card' }, h('h3', {}, headed(m, first ? 'a quick safety check' : `one more safety list${(t => t && `, then ${t}`)(toCome(byId(m.cid)))}`)), forOther(m), h('p', { class: 'small' }, first ? `${safeOf(byId(m.cid))?.was ? 'Something changed here, so I ask these again.' : 'I ask this for every new issue.'} These ones can’t wait. Tick any that are true.${all.some(s => LEVELS[s.act].rank < 3) ? (t => ` Then one more list${t && ` and ${t}`}.`)(toCome(byId(m.cid))) : ''}` : 'These need a person to look at them, but they’re not for 911. Tick any that are true.'), h('div', {}, ...qs.map((s, n) => h('label', { class: 'check' }, boxes[n], h('span', {}, s.q)))), b)];
   }
   if (m.who === 'worry') {
     if (m.done) return [h('div', { class: 'qa' }, h('span', {}, 'Is any of this happening?'), h('b', {}, m.done))]; if (!last || busyHere()) return [];
     const boxes = WORRY.map((w, n) => h('input', { type: 'checkbox', id: 'wo' + n, checked: !!m.on?.includes(n), onchange: () => { m.on = boxes.flatMap((x, j) => x.checked ? [j] : []); b.textContent = m.on.length ? 'I have ticked what applies' : 'None of these'; save(); } })), b = h('button', { class: 'go', onclick: () => answerWorry(m, boxes.flatMap((x, j) => x.checked ? [j] : [])) }, m.on?.length ? 'I have ticked what applies' : 'None of these');
-    return [h('div', { class: 'card' }, h('h3', {}, 'Is any of this happening?'), h('p', { class: 'small' }, 'I may have missed something in what you typed, so I ask about the things that can’t wait. Tick any that are true.'), h('div', {}, ...WORRY.map((w, n) => h('label', { class: 'check' }, boxes[n], h('span', {}, w[0])))), b)];
+    return [h('div', { class: 'card' }, h('h3', {}, headed(m, 'is any of this happening?')), wroteIn(m), h('p', { class: 'small' }, 'I may have missed something in what you typed, so I ask about the things that can’t wait. Tick any that are true.'), h('div', {}, ...WORRY.map((w, n) => h('label', { class: 'check' }, boxes[n], h('span', {}, w[0])))), b)];
   }
   if (m.who === 'think') return [drawThink(m)];
   if (m.who === 'why') return [drawWhy(m, i)];
@@ -1081,13 +1230,13 @@ function drawMsg(m, i) {
 function drawLimok(m) {
   const on = new Set(m.on || []), extra = [...on].filter(k => /^[mg]:/.test(k) && W.limName(k)), text = rec.limits?.text, b = h('button', { class: 'go', onclick: () => answerYn(m, 'save', m.on.length ? W.and([...new Set(m.on.map(W.limName))].filter(Boolean).map((t, i) => i ? t[0].toLowerCase() + t.slice(1) : t)) : 'None of these') }, '');
   const say = () => { b.textContent = m.on.length ? 'These are my limits' : 'None of these are off limits'; }, box = ([k, t], n) => { const x = h('input', { type: 'checkbox', checked: on.has(k), onchange: () => { x.checked ? on.add(k) : on.delete(k); m.on = [...on]; say(); save(); } }); return h('label', { class: 'check' }, x, h('span', {}, t)); }; m.on ||= []; say();
-  return h('div', { class: 'card' }, h('h3', {}, ynHead(m)), text && h('p', {}, `You told me: “${text}”`), h('p', { class: 'small' }, on.size ? 'I ticked what I read in that. Fix it until it is right, because I leave out everything that is ticked.' : `${text ? 'I can’t tell from those words which moves are out. ' : ''}Tick everything you were told not to do.`),
+  return h('div', { class: 'card' }, h('h3', {}, ynHead(m)), text && h('p', {}, `${strayed(m) ? 'In ' + chatOf(strayed(m)) + ' you told me' : 'You told me'}: “${text}”`), h('p', { class: 'small' }, on.size ? 'I ticked what I read in that. Fix it until it is right, because I leave out everything that is ticked.' : `${text ? 'I can’t tell from those words which moves are out. ' : ''}Tick everything you were told not to do.`),
     ...W.LIMWAY.map(([name, l], g) => { const mine = g === 0 ? [...l, ...extra.map(k => [k, W.limName(k)])] : l, n = mine.filter(([k]) => on.has(k)).length; return h('details', { class: 'more', open: !on.size || n > 0 }, h('summary', {}, n ? `${name} (${n} ticked)` : name), h('div', {}, ...mine.map(box))); }), h('div', { class: 'list' }, b, h('button', { class: 'go alt', onclick: () => answerYn(m, 'other', 'Something that is not on this list') }, 'It is something that is not on this list')));
 }
 const savedLines = (m, i) => m.saved.map(s => h('div', { class: 'saved' + (s.undone ? ' un' : '') + (s.t === 'hold' ? ' held' : '') }, h('span', {}, s.label), s.undone ? h('b', {}, 'Undone') : s.t === 'hold' ? h('button', { onclick: () => keepHeld(s) }, s.yes) : s.t !== 'no' && i >= chat.length - 4 && h('button', { 'aria-label': `Undo: ${s.label}`, onclick: e => { const b = e.currentTarget; if (hangs(s) && !b.dataset.sure) { b.dataset.sure = 1; b.textContent = 'Tap again. What you added to it goes too'; return; } undo(s); } }, 'Undo')));
 function drawTry(m, i) {
   const t = (rec.tries || []).find(t => t.id === m.tid); if (m.done) return [h('div', { class: 'qa' }, h('span', {}, m.q), h('b', {}, m.done))]; if (!t || i !== chat.length - 1 || busyHere()) return [];
-  const q = W.TRYQ[m.tk], os = q.o(t) || []; return [h('div', { class: 'card' }, h('h3', {}, q.q(t.what && t.what !== W.TRY[t.way].n.toLowerCase() && m.tk === 'result' ? cap(t.what) : W.TRY[t.way].n)), h('p', { class: 'small ask' }, q.why), h('div', { class: 'chips' }, ...os.map(o => h('button', { class: 'chip', onclick: () => answerTry(m, o.v, o.t) }, o.t))), h('div', { class: 'qf' }, h('span', { class: 'small' }, 'Or type it your own way below.'), h('button', { class: 'link', onclick: () => answerTry(m, 'skip', 'Skipped') }, 'Skip')))];
+  const q = W.TRYQ[m.tk], os = q.o(t) || []; return [h('div', { class: 'card' }, h('h3', {}, headed(m, q.q(t.what && t.what !== W.TRY[t.way].n.toLowerCase() && m.tk === 'result' ? cap(t.what) : W.TRY[t.way].n).replace(/: what/, ', what'))), h('p', { class: 'small ask' }, q.why), h('div', { class: 'chips' }, ...os.map(o => h('button', { class: 'chip', onclick: () => answerTry(m, o.v, o.t) }, o.t))), h('div', { class: 'qf' }, h('span', { class: 'small' }, 'Or type it your own way below.'), h('button', { class: 'link', onclick: () => answerTry(m, 'skip', 'Skipped') }, 'Skip')))];
 }
 // The card that shows its working. Everything on it comes from why.js, none of it from the AI.
 const opened = new Set(), keep = (key, sum, ...kids) => h('details', { class: 'more', open: opened.has(key), ontoggle: e => { e.target.open ? opened.add(key) : opened.delete(key); } }, h('summary', {}, ...[].concat(sum)), ...kids);
@@ -1109,25 +1258,34 @@ function drawWhy(m, i) {
   const main = w.main, rivals = w.main ? ['stretch', 'press', 'load', 'hands', 'move'].filter(x => x !== main && RIVAL(w, x)).slice(0, 4) : [], shown = main && m.vs && w.by[m.vs] && m.vs !== main ? W.versus(w, main, m.vs) : null;
   const all = [...w.list.flatMap(e => e.why.flatMap(r => r.facts || [])), ...(c.feel || []).filter(f => f !== 'not sure').map(f => 'feel.' + f), ...Object.entries(c.a || {}).filter(([k]) => !['tried', 'limit', 'which'].includes(k)).flatMap(([k, v]) => [].concat(v).filter(v => v && v !== 'skip').map(v => `${k}.${v}`)), c.scores.length && 'pain.now', ...(rec.tries || []).filter(t => t.cid === c.id && t.result).map(t => 'try.' + t.id)].filter(Boolean);
   const used = [...new Map([...new Set(all)].map(id => W.told(c, rec, id)).filter(f => f.t).map(f => [factText(f), f])).values()], fl = flipsOf(c);
-  const box = h('div', { class: 'card why' }, h('div', {}, h('h3', { class: 'small' }, 'What should help, and why'), h('h2', { style: 'margin-top:4px' }, head)), h('ol', { class: 'trail' }, ...tr.map(r => h('li', {}, h('span', {}, factLine(r.facts)), h('b', {}, r.so), r.grade && h('span', { class: 'src' }, `${W.GRADES[r.grade]}. `, W.STUDY[r.study] && h('a', { href: W.STUDY[r.study].u, target: '_blank', rel: 'noopener' }, W.STUDY[r.study].t))))),
+  const box = h('div', { class: 'card why' }, h('div', {}, h('h3', { class: 'small' }, headed(m, 'what should help')), h('h2', { style: 'margin-top:4px' }, head)),
+    w.see && h('p', { class: 'see' }, w.see, w.look && !blocked() && !busyHere() ? h('button', { class: 'link', onclick: () => { w.bone ? askBone(c) : askYn(w.ask, c); save(); paint(); } }, 'Someone has checked this') : null), keep(key('all'), 'Why, and what else I weighed', h('ol', { class: 'trail' }, ...tr.map(r => h('li', {}, h('span', {}, factLine(r.facts)), h('b', {}, r.so), r.grade && h('span', { class: 'src' }, `${W.GRADES[r.grade]}. `, W.STUDY[r.study] && h('a', { href: W.STUDY[r.study].u, target: '_blank', rel: 'noopener' }, W.STUDY[r.study].t))))),
     main && W.cons(w.by[main])[0] && h('p', {}, h('b', {}, `The strongest point against ${W.WAYS[main].low}: `), W.cons(w.by[main])[0].say),
     h('div', {}, h('h3', {}, 'All the options, weighed'), h('p', { class: 'small' }, 'Blue speaks for it, pink against. Tap one for the reasons.')), h('div', { class: 'ways' }, ...w.list.filter(big).map(row)), w.list.some(e => !big(e)) && keep(key('rest'), 'The other options', h('div', { class: 'ways' }, ...w.list.filter(e => !big(e)).map(row))),
-    w.see && h('p', { class: 'see' }, w.see, w.look && !blocked() && !busyHere() ? h('button', { class: 'link', onclick: () => { w.bone ? askBone(c) : askYn(w.ask, c); save(); paint(); } }, 'Someone has checked this') : null), w.tip && h('p', {}, h('b', {}, 'Good to know: '), w.tip),
+    w.tip && h('p', {}, h('b', {}, 'Good to know: '), w.tip),
     rivals.length > 0 && h('div', { class: 'vs' }, h('h3', {}, `Why ${W.WAYS[main].low} and not…`), h('div', { class: 'chips' }, ...rivals.map(x => h('button', { class: 'chip', 'aria-pressed': String(m.vs === x), onclick: () => { m.vs = m.vs === x ? null : x; save(); const y = $('#log').scrollTop; drawChat(); $('#log').scrollTop = y; } }, cap(W.WAYS[x].low)))), shown && h('div', { class: 'ans' }, w.by[m.vs].miss && h('p', {}, w.by[m.vs].miss), h('ul', {}, ...shown.plus.map(r => reasonLi(c, r)), ...shown.minus.map(r => reasonLi(c, r))), !shown.minus.length && (w.by[m.vs].note ? noteP(w.by[m.vs].note) : h('p', {}, `I have nothing against ${W.WAYS[m.vs].low}. It just has less behind it here.`)), shown.good && h('p', {}, h('b', {}, `What ${W.WAYS[m.vs].low} has going for it: `), shown.good.say), shown.close && h('p', { class: 'small' }, 'It is close. If you prefer the other one, that is a fair choice.'))),
     fl.length > 0 && h('div', {}, h('h3', {}, 'What would change my mind'), h('ul', {}, ...fl.map(f => h('li', {}, f.time ? `Once ${f.a}, ${f.then}.` : f.was ? `“${f.q}” If you had said “${f.a.toLowerCase()}”, ${f.then}.` : f.test ? `${f.q}: if “${f.a.toLowerCase()}”, ${f.then}.` : `“${f.q}” If you say “${f.a.toLowerCase()}”, ${f.then}.`)))),
     used.length > 0 && keep(key('used'), `What I went by (${used.length})`, h('div', {}, ...used.map(f => h('div', { class: 'row' }, h('p', {}, factText(f)), f.edit && h('button', { class: 'link', onclick: () => fixFact(c, f.edit) }, 'Fix'))))),
-    h('p', { class: 'small' }, rec.safety[c.region] && !rec.safety[c.region].yes?.length && 'You didn’t report any warning signs for this spot. ', 'Fixed rules worked this out from your answers, not the AI. A physiotherapist hasn’t checked the rules yet.'));
+    h('p', { class: 'small' }, safeOf(c)?.at && !safeOf(c).half && !safeOf(c).yes?.length && 'You didn’t report any warning signs for this spot. ', 'Fixed rules worked this out from your answers, not the AI. A physiotherapist hasn’t checked the rules yet.')));
   return box;
 }
 const RIVAL = (w, x) => ['stretch', 'press', 'load'].includes(x) || w.by[x].why.length > 1;
 // A warning that is over goes back to the chat it came up in.
 function stopHome() { for (let i = chat.length - 1; i >= 0; i--) { const m = chat[i]; if (m.who === 'stop' && m.home && m.home !== room && isRoom(m.home) && !(stopActive() && m.why === rec.stop.why)) { chat.splice(i, 1); (chats[m.home] ||= []).push(m); } } }
+// The spot a warning was about, when they typed it and no issue holds it yet.
+function spotSaid(said) {
+  const r = said && areaIn(said); if (!r) return null; const side = saidIn(said), w = whose(r, side, said); if (w.c || w.ask?.some(c => c.status !== 'gone' && c.side === side)) return null; const part = said.match(/\b(ankle|foot|heel|calf|shin|toes?|elbow|hand|wrist|forearm|fingers?|groin|buttock|hamstring|quad)\b/i)?.[1].toLowerCase(), name = `${side ? side + ' ' : ''}${part && ALSO[part.replace(/s$/, '')] === r ? part : REGIONS[r].toLowerCase()}`, n = said.match(/\b(\d+)\s*(?:\/|out of)\s*10\b/i)?.[1];
+  return { name, p: { region: r, side, title: cap(name), feel: FEELS.filter(f => new RegExp(`\\b${f.split(' ')[0].replace(/s$/, '')}`, 'i').test(said)), ...(n ? { pain: +n } : {}), to: 'new' } };
+}
+// Names the warning in a note. A "blood clot" in my own words would later read as a clot they had, so then only the spot is named.
+const aboutStop = s => { const c = byId(s.cid || s.room), n = spotSaid(s.said)?.name || (s.cid || s.region) && c && called(c) || c && called(c) || s.region && REGIONS[s.region].toLowerCase(), ok = !Object.values(HON.RISKS).some(re => re.test(s.why)); return `the warning${n ? ` for your ${n}` : ''}${ok ? ` (${low1(s.why).replace(/\.$/, '')})` : ''}`; };
 // The open warning has been dealt with: they were seen, or I misread them.
 function clearStop(v, text) {
   const note = v !== 'misread' && (text || 'yes'), heart = rec.stop.health, late = rec.stop.after, later = rec.stop.later; delete rec.stop.after; delete rec.stop.later; rec.stop.cleared = day(); closeStop(rec.stop); if (note && rec.hold) { const on = holdsOf().filter(x => x.k !== 'stop' || x.why != null && !sameStop(rec.stop, x)); if (on.length) rec.hold = { ...rec.hold, ...on.at(-1), on }; else delete rec.hold; } if (heart) rec.health = !note ? null : v === 'limits' ? 'limit' : 'seen'; else if (v === 'limits') setLimits(text);
-  if (note) noteIn(`Seen about the warning, ${v === 'limits' ? 'cleared with limits' : 'cleared for everything'}${text ? ': ' + text : ''}`, text); else for (const k in rec.safety) delete rec.safety[k];
+  if (note) noteIn(`Seen about ${aboutStop(rec.stop)}, ${v === 'limits' ? 'cleared with limits' : 'cleared for everything'}${text ? ': ' + text : ''}`, text); else { const o = byId(rec.stop.cid || rec.stop.room); for (const c of o && o.status !== 'gone' ? [o] : live()) reask(c); } // read in one issue's chat: that one is asked again. Read anywhere else: all of them
   const c = theIssue()?.judged && theIssue().status !== 'gone' ? theIssue() : null, js = live().filter(c => c.judged); if (heart) for (const c of js) c.offered = null; const seenT = note && (rec.tries || []).filter(t => t.id === rec.stop.tid || t.due);
   if (seenT) for (const t of seenT) { t.checked = 1; const c = byId(t.cid); if (c) { markSeen('nerve', c); c.offered = null; } } else for (const t of rec.tries || []) if (t.id === rec.stop.tid || t.due) { for (const k of ['how', 'now', 'told', 'due', ...(t.guess ? ['result', 'guess'] : [])]) delete t[k]; t.ask = true; }
+  const spot = (!byId(rec.stop.cid) && !heart && (note || live().length)) ? spotSaid(rec.stop.said) : null; if (spot) pushCard({ who: 'yn', ask: 'keep', k: 'keep.' + spot.name, cid: null, spot: spot.name, d: [{ problem: spot.p }], text: rec.stop.said, kind: 'asked whether to keep the spot behind the warning as an issue' });
   const rest = rec.stop.also?.pop(); if (late && !rest) pushMsg({ who: 'yn', ask: 'after', k: 'after', text: late, kind: 'asked whether it started after the treatment' });
   if (rest) { rec.stop = { ...rest, also: rec.stop.also, ...(late ? { after: late } : {}), ...(later ? { later } : {}) }; pushMsg({ who: 'sys', text: note ? 'Saved to your record. There is one more thing to deal with.' : 'Okay. There is one more thing to deal with.' }); if (note && v === 'limits' && !heart) text ? askLimok() : askYn('limits', null); stopHome(); pushMsg({ who: 'stop', level: rest.level, why: rest.why, home: rest.room }); advance(); return; }
   reread = !note && live().length > 0; pushMsg({ who: 'sys', kind: note ? undefined : 'the user said the warning misread them, so the safety questions are asked again', text: note ? v === 'limits' ? heart ? 'Saved to your record. I keep it to an easy walk until they say more is fine.' : 'Saved to your record. I keep every plan at the easiest step, with no running, jumping or heavy lifts, until they lift your limits.' : 'Saved to your record. We can carry on.' : live().length ? 'Okay. I will run the safety check again so we are both sure.' : 'Okay. Let me read that again.' });
@@ -1142,22 +1300,26 @@ function fixFact(c, e) {
 const WATCH = /Go to emergency the same day.*?both legs\./;
 // Measured on invented cases the rules had not been fitted to (v2/accuracy_hands.cjs, held half). Round, on purpose.
 const HITS = { 'Fits best': 'a bit more than half the time', 'Best guess so far': 'about half the time', 'Possible fit': 'about 1 time in 6' };
+// The guess in two lines: its name, and what they said that fits it. Who should look at it stays in sight. The rest is one tap away.
 function drawThink(m) {
-  if (!m.list.length) return h('div', { class: 'card think' }, h('h3', {}, 'I can’t tell yet'), h('p', {}, 'What you told me does not fit one of the patterns I know well. That happens a lot, and it is better than a wrong guess. A physiotherapist can feel and test things a phone cannot. '), m.see && h('p', {}, m.see));
+  if (!m.list.length) return h('div', { class: 'card think' }, h('h3', {}, headed(m, 'I can’t tell yet')), h('p', {}, 'What you told me does not fit one of the patterns I know well. That happens a lot, and it is better than a wrong guess. A physiotherapist can feel and test things a phone cannot. '), m.see && h('p', {}, m.see));
   const [a, ...rest] = m.list, watch = !WATCH.test(a.see || '') && rest.map(r => r.see?.match(WATCH)?.[0]).find(Boolean);
-  return h('div', { class: 'card think' }, h('span', { class: 'tag' + (/best/i.test(a.how) ? '' : ' lo') }, a.how), h('h2', {}, a.n), HITS[a.how] && h('p', { class: 'small' }, `How often is that right? On invented people, ${HITS[a.how]}.`), h('p', {}, a.what), h('p', {}, a.why),
+  const see = [a.see, watch].filter(Boolean).join(' ');
+  return h('div', { class: 'card think' }, h('div', { class: 'qh' }, h('h3', { class: 'small' }, headed(m, 'my guess')), h('span', { class: 'tag' + (/best/i.test(a.how) ? '' : ' lo') }, a.how)), h('h2', {}, a.n), a.yes.length > 0 && h('p', {}, `It fits this: ${W.and(W.plainFirst(a.yes).slice(0, 3))}.`), see && h('p', { class: 'see' }, see),
+    h('p', { class: 'small' }, `${HITS[a.how] ? `In tests on made-up cases, “${a.how.toLowerCase()}” was right ${HITS[a.how]}. ` : ''}Not a diagnosis.${see ? '' : ' No better in 4 to 6 weeks? Have it looked at.'}`),
+    keep(m.cid + '|think', 'Why I think so, and what else it could be', h('p', {}, a.what), h('p', {}, a.why),
     a.yes.length > 0 && h('p', {}, h('b', {}, 'Points to it: '), W.plainFirst(a.yes).join(', ') + '.'), a.no.length > 0 && h('p', {}, h('b', {}, 'Doesn’t fit: '), a.no.join(', ') + '.'),
     rest.length > 0 && h('div', {}, h('h3', {}, 'Could also be'), ...rest.map(r => h('p', { style: 'margin-top:6px' }, h('b', {}, r.n + '. '), r.yes.length ? `Because of: ${r.yes.join(', ')}.` : ''))),
     m.far && h('p', {}, h('b', {}, `It may not come from there. `), `${m.far.n} in your ${m.far.from} can be felt in this spot too.${m.far.yes.length ? ` Because: ${m.far.yes.join(', ')}.` : ''}`),
     m.rest && h('div', { class: 'see' }, h('p', {}, h('b', {}, 'I checked myself. '), `My guess rests on one answer: ${m.rest.say}. Without it I would say ${m.rest.to[0].toLowerCase() + m.rest.to.slice(1)}.`), byId(m.cid) && m === chat.findLast(x => x.who === 'think' && x.cid === m.cid) && h('button', { class: 'link', onclick: () => fixFact(byId(m.cid), { k: m.rest.k }) }, 'Check that answer')),
-    h('p', { class: 'small' }, `${a.time ? `Usually takes ${a.time}. ` : ''}${a.see || 'If it is no better in 4 to 6 weeks, have it looked at.'} ${watch ? watch + ' ' : ''}This is a pattern match from draft rules a physiotherapist hasn’t checked yet, not a diagnosis.`));
+    h('p', { class: 'small' }, `${a.time ? `Usually takes ${a.time}. ` : ''}This comes from draft rules that a physiotherapist hasn’t checked yet.`)));
 }
 function drawTest(m, i) {
-  const t = TESTS[m.id], pic = h('div', { class: 'pic' }), ready = !m.done && !busyHere() && i === chat.length - 1;
+  const t = TESTS[m.id], ready = !m.done && !busyHere() && i === chat.length - 1;
   if (m.done) return h('div', { class: 'qa' }, h('span', {}, t.name), h('b', {}, m.done)); if (!ready) return h('div', { class: 'small' }, `${t.name}: not done.`);
-  requestAnimationFrame(() => window.FIG.figure(pic, t.fig));
-  const inp = {}, field = k => h('label', { class: 'f' }, k === 'one' ? cap(t.unit) : `${cap(k)} side`, inp[k] = h('input', { class: 'num', inputMode: 'decimal', id: 'tv-' + k, placeholder: t.unit, autocomplete: 'off' }));
-  return h('div', { class: 'card' }, h('div', {}, h('h3', {}, 'One quick test'), h('h2', { style: 'margin-top:4px' }, t.name)), pic, h('ol', {}, ...t.how.map(x => h('li', {}, x))), h('p', { class: 'small' }, t.means),
+  const pic = MOVEUI.look('t_' + m.id, { side: byId(m.cid)?.side, name: t.name, fig: t.fig }).el;
+  const inp = {}, field = k => h('label', { class: 'f' }, k === 'one' ? cap(t.unit) : `${cap(k)} side`, inp[k] = h('input', { class: 'num', inputMode: 'decimal', id: 'tv-' + k, placeholder: t.unit, autocomplete: 'off', value: MOVEUI.timed(m, k) ?? '' }), t.up && MOVEUI.clock(m, k, t.clock, { up: 1, lead: 3, done: n => { const e = document.getElementById('tv-' + k); if (e) e.value = n; } }));
+  return h('div', { class: 'card' }, h('div', {}, h('h3', {}, headed(m, 'one quick test')), h('h2', { style: 'margin-top:4px' }, t.name)), pic, h('ol', {}, ...t.how.map(x => h('li', {}, x))), t.clock && !t.up && MOVEUI.clock(m, 't', t.clock, { lead: 3 }), h('p', { class: 'small' }, t.means),
     t.pick ? h('div', { class: 'chips' }, ...t.pick.map(([v, w]) => h('button', { class: 'chip', onclick: () => testDone(m, v, w) }, w))) : h('div', { class: 'list' }, h('div', { class: t.sides ? 'two' : '' }, ...(t.sides ? ['left', 'right'] : ['one']).map(field)), h('button', { class: 'go', onclick: () => { const v = Object.entries(inp).map(([k, e]) => [k, parseFloat(e.value.replace(',', '.'))]); if (v.some(([, n]) => !(n >= 0 && n < 1000))) { toast('Add a number for each box'); return; } testDone(m, Object.fromEntries(v), v.map(([k, n]) => (k === 'one' ? '' : k + ' ') + n + ' ' + t.unit).join(', ')); } }, 'Save my result')),
     h('div', { class: 'qf' }, h('button', { class: 'link', onclick: () => testDone(m, 'hurt', 'Stopped, it hurt too much') }, 'It hurts too much'), h('button', { class: 'link', onclick: () => testDone(m, null, 'Skipped') }, 'Skip')));
 }
@@ -1165,7 +1327,7 @@ function testDone(m, v, text) {
   m.done = text; const c = byId(m.cid), was1 = c && W.weigh(c, rec), t = TESTS[m.id], before = rec.tests.filter(x => x.id === m.id && x.vals).at(-1);
   if (v != null) rec.tests.push({ id: m.id, cid: m.cid, at: day(), text, vals: typeof v === 'object' ? v : null, flag: v === 'hurt' ? 'hurts' : flagTest(m.id, v) });
   if (typeof v === 'object' && v && before) pushMsg({ who: 'app', text: Object.keys(v).map(k => { const d = v[k] - before.vals[k], w = k === 'one' ? 'It' : cap(k); return `${w} went from ${before.vals[k]} to ${v[k]} ${t.unit}${Math.abs(d) >= t.real ? (d > 0 ? ', a real gain' : ', a real drop') : ', about the same'}.`; }).join(' ') + ` I only call it a real change past ${t.real} ${t.unit}.` });
-  if (c && m.again && v === 'hurt') { delete rec.safety[c.region]; c.judged = c.offered = null; pushMsg({ who: 'app', text: 'Good call to stop. If a check hurts that much, your plan needs another look, so I will go through the safety questions again first.' }); }
+  if (c && m.again && v === 'hurt') { reask(c); c.judged = c.offered = null; pushMsg({ who: 'app', text: 'Good call to stop. If a check hurts that much, your plan needs another look, so I will go through the safety questions again first.' }); }
   if (c && m.again) { c.recheck = c.recheck?.filter(k => k !== 'test'); if (!c.judged) delete c.recheck; }
   if (!c || m.again) { advance(); return; }
   const was = chat.findLast(x => x.who === 'think' && x.cid === c.id), now = thinkCard(c);
@@ -1176,7 +1338,7 @@ function testDone(m, v, text) {
 }
 // Taking a plan works it out again first: something may have changed since the card was made.
 // Another issue has to answer its safety questions before this routine can run.
-const first = w => { if (w.id !== room) toast(`First a few safety questions about your ${W.spotOf(w)}`); const same = w.id === room; go('coach', w.id); if (same) advance(); };
+const first = w => { const from = theIssue(); if (w.id !== room) toast(`First a few safety questions about your ${called(w)}`); const same = w.id === room; go('coach', w.id); if (same) advance(); const z = chat.at(-1); if (!same && from && z?.who === 'safety' && !z.done) { z.for = from.id; drawChat(); } };
 function takePlan(m) {
   const c = byId(m.plan.cid) || null, ids = l => l.map(x => x.id).sort().join(); if (rec.hold || W.limitsOpen(rec)) { m.done = 'Something changed since I made this plan.'; offer(c); save(); paint(); return; } if (c?.status === 'gone' && !c.judged) { m.done = 'Something changed since I made this plan.'; startCheck(c); return; } if (regionWaiting() || c && !c.judged) { m.done = 'Something changed since I made this plan.'; advance(); return; } if (!c) { const w = holdsUp(null); if (w) { m.done = 'Something changed since I made this plan.'; first(w); return; } }
   const p = planFor(c); if (ids(p.items) !== ids(m.plan.items) || p.lvl !== m.plan.lvl || p.cap !== m.plan.cap) { m.done = 'Something changed since I made this plan.'; pushMsg({ who: 'app', text: 'Something changed since I made that plan, so I worked it out again.' }); offer(c); save(); paint(); return; }
@@ -1186,14 +1348,18 @@ function takePlan(m) {
   rec.routine = { ...JSON.parse(JSON.stringify(p)), id: nid('r'), at: day() }; m.done = 'This is your routine now.'; advance(); go('routine');
 }
 const STOPNOW = 'Stop and call 911 if you get chest pressure, feel faint or can’t catch your breath.';
+// Names what kind of move it is in the words of the card before, so the two can be held side by side.
+const kindOf = x => (w => w && !new RegExp(`^${w}\\b`, 'i').test(x.why[0]) ? h('b', {}, `${w}: `) : null)(W.WAYS[window.PROOF.MV[x.id]?.way]?.n);
+const planBtns = m => [h('button', { class: 'go', onclick: () => takePlan(m) }, 'Make this my routine'), h('button', { class: m === chat.at(-1) ? 'link' : 'go alt', onclick: () => { $('#box').focus(); toast('Tell me what to change'); } }, 'Change something')];
 function drawPlan(m, open) {
-  const p = m.plan; return h('div', { class: 'card' }, h('h2', {}, p.title), h('div', { class: 'moves' }, ...(said => p.items.map(x => { const w = (x.why || []).filter(t => !said.has(t) && said.add(t)); return h('div', {}, h('p', {}, h('b', {}, MOVES[x.id].name), `, ${dose(x)}${x.warm ? ', as a warm-up' : ''}`), w.length > 0 && h('p', { class: 'small' }, w.join(' '))); }))(new Set())), h('p', {}, `${p.days}. Some discomfort is fine up to ${p.cap} out of 10, as long as it settles by the next morning.`), p.keep && h('p', {}, p.keep), open && rec.limits?.text && h('p', {}, h('b', {}, 'Your limits: '), `${rec.limits.text}. I may read that wrong, so check every move against it.`.replace('..', '.')), p.bet && h('p', {}, `My bet: your ${p.from} out of 10 is down by at least 2 by ${nice(p.bet.by)}. If not, I got it wrong and we change the plan.${p.bet.weeks > 4 ? ' If nothing has moved in 4 weeks, we change something sooner.' : ''}`),
-    p.gone?.length > 0 && keep((p.cid || '') + '|gone', 'What I left out, and why', h('ul', {}, ...p.gone.map(g => h('li', {}, h('b', {}, MOVES[g.id].name + '. '), g.say, g.when ? ` Back ${g.when}.` : '')))), p.lifts?.length > 0 && keep((p.cid || '') + '|lifts', 'What about my usual lifts?', h('ul', {}, ...p.lifts.map(l => h('li', {}, h('b', {}, `${l.n}: ${l.do.toLowerCase()}. `), l.do === 'Keep' ? '' : l.say)))),
+  const p = window.KNOW.sidesFor(m.plan, byId(m.plan.cid)); return h('div', { class: 'card' }, h('h2', {}, p.title), open && rec.limits?.text && h('p', {}, h('b', {}, 'Your limits: '), `${rec.limits.text}. I may read that wrong, so check every move against it.`.replace('..', '.')), h('div', { class: 'moves' }, ...p.items.map(x => h('div', {}, h('p', {}, h('b', {}, MOVES[x.id].name), `, ${dose(x)}${x.warm ? ', as a warm-up' : ''}`), x.why?.length > 0 && h('p', { class: 'small' }, kindOf(x), kindOf(x) ? low1(x.why[0]) : x.why[0])))), h('p', {}, `${p.days}. Some discomfort is fine up to ${p.cap} out of 10, as long as it settles by the next morning.`), p.keep && h('p', {}, p.keep), p.bet && h('p', {}, `My bet: your ${p.from} out of 10 is down by at least 2 by ${nice(p.bet.by)}. If not, I got it wrong and we change the plan.${p.bet.weeks > 4 ? ' If nothing has moved in 4 weeks, we change something sooner.' : ''}`),
+    p.items.some(x => x.why?.length > 1) && keep((p.cid || '') + '|moves', 'Why these moves', h('ul', {}, ...p.items.filter(x => x.why?.length > 1).map(x => h('li', {}, h('b', {}, MOVES[x.id].name + '. '), x.why.slice(1).join(' '))))),
+    p.gone?.length > 0 && keep((p.cid || '') + '|gone', 'What I left out, and why', h('ul', {}, ...p.gone.map(g => h('li', {}, h('b', {}, MOVES[g.id].name + '. '), g.say, g.when ? ` Back ${g.when}.` : '')))), p.lifts?.length > 0 && trains() && keep((p.cid || '') + '|lifts', 'What about my usual lifts?', h('ul', {}, ...p.lifts.map(l => h('li', {}, h('b', {}, `${l.n}: ${l.do.toLowerCase()}. `), l.do === 'Keep' ? '' : l.say)))),
     h('p', { class: 'small' }, STOPNOW),
-    m.done ? h('p', { class: 'small' }, m.done) : open && !busyHere() && h('div', { class: 'list' }, h('button', { class: 'go', onclick: () => takePlan(m) }, 'Make this my routine'), h('button', { class: 'go alt', onclick: () => { $('#box').focus(); toast('Tell me what to change'); } }, 'Change something')));
+    m.done ? h('p', { class: 'small' }, m.done) : open && !busyHere() && h('div', { class: m === chat.at(-1) ? 'nextbar' : 'list' }, ...planBtns(m))); // the newest one keeps its button in view
 }
 const mins = s => s >= 120 ? `${Math.round(s / 60)} minutes` : `${s} seconds`;
-const dose = x => `${x.sets > 1 || x.reps ? x.sets + ' × ' : ''}${x.secs ? mins(x.secs) : x.reps}${x.side === 'each' ? ' each side' : ''}`;
+const dose = x => `${x.sets > 1 || x.reps ? x.sets + ' × ' : ''}${x.secs ? mins(x.secs) : x.reps}${x.side === 'each' ? ', each side' : x.side ? `, ${x.side} side` : ''}`;
 const clock = s => s >= 60 ? `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}` : `${s}s`;
 
 // ---------- routine ----------
@@ -1207,14 +1373,16 @@ function unpause(P) {
   save(); go('coach');
 }
 // Limits and "wait" can be lifted from the routine and from the record.
-const orders = record => [record && rec.hold && h('div', { class: 'row' }, h('div', {}, h('h3', {}, 'You were told to wait'), h('p', { class: 'small' }, `Since ${nice(rec.hold.at)}. No routine until they say so.`)), h('button', { class: 'link', onclick: () => { askYn('hold', null); save(); go('coach'); } }, 'They say I can start')),
-  rec.limits && h('div', { class: 'row', style: 'grid-template-columns:minmax(0,1fr)' }, h('div', {}, h('h3', {}, 'Your limits'), h('p', { class: 'small' }, `${rec.limits.text ? rec.limits.text + '. ' : ''}Given ${nice(rec.limits.at)}. ${limList() ? `Off limits: ${limList()}. ` : ''}Easy steps only, no running, jumping or heavy lifts. I may read your limits wrong, so check every move against them.`.replace('..', '.'))), h('div', { style: 'display:flex;gap:22px' }, h('button', { class: 'link', onclick: () => { delete rec.limits; again(); pushMsg({ who: 'app', text: LIFTED }); for (const m of allMsgs()) if (m.who === 'yn' && !m.done && ['limits', 'limok'].includes(m.ask)) { m.q = ynHead(m); m.done = 'They lifted them'; } advance(); go('coach'); } }, 'They lifted them'), h('button', { class: 'link', onclick: () => { askLimok(); save(); paint(); go('coach'); } }, 'Change')))];
+const tillSay = x => x.end ? x.end > day() ? ` On ${nice(x.end)} I ask you whether that is over.` : ' The time you named is up, so I ask you about it in the chat.' : '';
+const orders = record => [record && rec.hold && h('div', { class: 'row' }, h('div', {}, h('h3', {}, 'You were told to wait'), h('p', { class: 'small' }, `Since ${nice(rec.hold.at)}. No routine until they say so.${tillSay(rec.hold)}`)), h('button', { class: 'link', onclick: () => { askYn('hold', null); save(); go('coach'); } }, 'They say I can start')),
+  rec.limits && h('div', { class: 'row', style: 'grid-template-columns:minmax(0,1fr)' }, h('div', {}, h('h3', {}, 'Your limits'), h('p', { class: 'small' }, `${rec.limits.text ? rec.limits.text + '. ' : ''}Given ${nice(rec.limits.at)}.${tillSay(rec.limits)} ${limList() ? `Off limits: ${limList()}. ` : ''}Easy steps only, no running, jumping or heavy lifts. I may read your limits wrong, so check every move against them.`.replace('..', '.'))), h('div', { style: 'display:flex;gap:22px' }, h('button', { class: 'link', onclick: () => { liftLimits(); advance(); go('coach'); } }, 'They lifted them'), h('button', { class: 'link', onclick: () => { askLimok(); save(); paint(); go('coach'); } }, 'Change')))];
 const limList = () => W.limitsOpen(rec) ? '' : W.and([...new Set((rec.limits?.no || []).map(W.limName))].filter(Boolean).map(t => t[0].toLowerCase() + t.slice(1)));
 // Why the routine of the open room waits, or nothing when it can start.
-const legsNow = () => blocked() ? { k: 'warn', say: 'There is a warning in your chat. Get that checked first.' } : cardWaits() || W.limitsOpen(rec) && !rec.hold ? { k: 'card', say: 'There is a question waiting in your chat.' } : W.pause(rec), pauseOf = r => { const was = room; openRoom(isRoom(r) ? r : 'gen'); try { return rec.routine ? legsNow() : null; } finally { openRoom(was); } };
+const MORNING = ['fine', 'better', 'sore', 'worse'], legsNow = () => { if (blocked()) return { k: 'warn', say: 'There is a warning in your chat. Get that checked first.' }; if (cardWaits() || W.limitsOpen(rec) && !rec.hold) return { k: 'card', say: 'There is a question waiting in your chat.' }; const p = W.pause(rec), o = !['hold', 'yes'].includes(p?.k) && rec.routine && holdsUp(rec.routine); return o ? { k: 'safe', cid: o.id, say: o.id === rec.routine.cid ? 'A few safety questions about this one come first.' : `A few safety questions about your ${called(o)} come first${TRUNK.includes(o.region) ? '' : ', because these moves use it too'}.` } : p; }, pauseOf = r => { const was = room; openRoom(isRoom(r) ? r : 'gen'); try { return rec.routine ? legsNow() : null; } finally { openRoom(was); } };
 // Every road into a session goes through here, so nothing starts past a warning, a pause or an open question.
-function startRoutine() {
-      const r = rec.routine, legs = legsNow(); if (!r) return go('routine'); if (blocked()) { toast('Get the warning in your chat checked first'); return go('coach'); }
+// from: the screen it was started on, so leaving goes back there.
+function startRoutine(from) {
+      const r = rec.routine, legs = legsNow(); if (!r || theIssue()?.status === 'gone') return go('routine'); if (blocked()) { toast('Get the warning in your chat checked first'); return SPACES.warn(); }
       if (busyHere()) return toast('One moment, I am still reading your last message');
       if (legs?.k === 'card') { if (!cardWaits()) askLimok(); advance(); return go('coach'); } if (['hold', 'yes'].includes(legs?.k)) return unpause(legs);
       const hu = holdsUp(r); if (hu) return first(hu);
@@ -1224,44 +1392,117 @@ function startRoutine() {
       if (mine && mine.status !== 'gone' && !(mine.judged && mine.offered)) { advance(); return go('coach'); }
       if ((stopActive() && r.touch !== 'high') || (rec.health === 'limit' && r.items.some(x => x.id !== 'walk'))) { offer(byId(r.cid) || null); save(); return go('coach'); }
       if (legs) return unpause(legs);
-      play();
+      if (SPACES.morning(r)) return SPACES.askMorning(room, () => startRoutine(from)); // how the last one went decides what this one is
+      play(from);
 }
+// The morning after, for one issue. Every screen asks it, and the answer lands in that issue's own room. Says 'fine' when the next session can start.
+function morningIs(k, v) {
+  const r = rec.routines[k], s = SPACES.morning(r); if (!s) { paint(); return ''; } let out = v;
+  inRoom(k, () => { s.next = v; const a = adjust(rec), c = byId(r.cid); r.note = a; const now = c && W.held(c, rec), up = v === 'fine' && c?.judged && c.offered && !blocked() && !c.recheck && now && W.levelOf(c, rec) > now.n, key = up && now.n + '|' + now.at;
+    if (up && c.asked !== key) { c.asked = key; c.offered = null; r.note = ''; pushMsg({ who: 'app', text: W.goodWeeks(c, rec) ? 'That makes two good weeks. You are ready for one step more, so I can update your routine.' : 'It has calmed down since we started, so I can take you one step further.' }); advance(); out = 'chat'; }
+    else if (v === 'worse') { if (!boneFlare(r.items.map(x => x.id))) pushMsg({ who: 'app', text: a }); advance(); out = 'chat'; } });
+  save(); if (out === 'chat') { go('coach', k); return out; } paint(); toast(r.note || 'Routine updated'); return out;
+}
+// "Is it working?", for one issue.
+function checkNow(c) { if (blocked()) { toast('Get the warning in your chat checked first'); return SPACES.warn(); } openRoom(c.id); carry(); if (regionWaiting()) { advance(); return go('coach'); } go('coach'); startCheck(c); }
+// The question about the whole person that every session waits for.
+function whole() { const k = Object.keys(chats).find(k => chats[k].some(m => !m.done && ['worry', 'yn'].includes(m.who) && (!m.cid || ['after', 'told', 'limits', 'limok', 'sign'].includes(m.ask)))); if (!cardWaits()) { askLimok(); advance(); return go('coach'); } go('coach', k && isRoom(k) && k !== room && chats[k].some(m => !m.done && m.cid && m.who === 'yn') ? k : undefined); }
 function drawRoutine() {
-  const r = rec.routine, root = $('#routine'); if (!r) { const c = theIssue(), x = c && c.status !== 'gone' ? SPACES.step(c) : null; root.replaceChildren(h('div', { class: 'pad empty' }, h('h1', {}, 'No routine yet'), h('p', {}, c ? `Your ${W.spotOf(c)} gets a routine of its own. ${x ? x.say : ''}` : 'Tap where it bothers you, or tell your coach. You will have a short routine after a few questions.'), h('button', { class: 'go', onclick: () => x ? x.go() : go(wide.matches ? 'coach' : 'body') }, x ? x.b : 'Start with my body'))); return; }
-  const legs = legsNow(), look = legs?.k === 'change' && [...near()].reverse().find(c => ['nerve', 'lock'].includes(waitsFor(c))), last = rec.sessions.filter(s => s.rid === r.id).at(-1), ask2 = last && !last.next && last.at.slice(0, 10) < day();
-  const el = h('div', { class: 'pad' }, h('div', {}, h('h1', {}, r.title), h('p', { class: 'small', style: 'margin-top:6px' }, `${r.days}. Started ${nice(r.at)}. ${(n => n ? `Done ${n === 1 ? 'once' : n + ' times'}.` : 'Not done yet.')(rec.sessions.filter(s => s.rid === r.id).length)}`)),
-    ask2 && h('div', { class: 'card' }, h('h3', {}, 'How was it the morning after?'), h('p', { class: 'small' }, 'This decides whether we add or ease off.'), h('div', { class: 'three' }, ...[['fine', 'Same or better'], ['sore', 'A bit sorer'], ['worse', 'Clearly worse']].map(([v, t]) => h('button', { class: 'go alt', style: 'background:var(--bg)', onclick: () => { last.next = v; const a = adjust(rec), c = byId(r.cid); r.note = a; const now = c && W.held(c, rec), up = v === 'fine' && c?.judged && c.offered && !blocked() && !c.recheck && now && W.levelOf(c, rec) > now.n, key = up && now.n + '|' + now.at; if (up && c.asked !== key) { c.asked = key; c.offered = null; r.note = ''; pushMsg({ who: 'app', text: W.goodWeeks(c, rec) ? 'That makes two good weeks. You are ready for one step more, so I can update your routine.' : 'It has calmed down since we started, so I can take you one step further.' }); advance(); go('coach'); return; } if (v === 'worse') { if (!boneFlare(r.items.map(x => x.id))) pushMsg({ who: 'app', text: a }); advance(); go('coach'); return; } save(); paint(); toast('Routine updated'); } }, t)))),
-    r.note && h('p', {}, r.note),
+  const r = rec.routine, root = $('#routine'), own = theIssue(), off = own?.status === 'gone'; if (!r) { const c = own, x = c && !off ? SPACES.step(c) : null; root.replaceChildren(h('div', { class: 'pad empty' }, h('h1', {}, 'No routine yet'), off ? SPACES.backCard(c) : h('p', {}, c ? `${cap(SPACES.yours(c))} gets a routine of its own. ${x ? x.say : ''}` : 'Tap where it bothers you, or tell your coach. You will have a short routine after a few questions.'), !off && h('button', { class: 'go', onclick: () => x ? x.go() : go(wide.matches ? 'coach' : 'body') }, x ? x.b : 'Start with my body'))); return; }
+  const legs = off ? null : legsNow(), look = legs?.k === 'change' && [...near()].reverse().find(c => ['nerve', 'lock'].includes(waitsFor(c))), t = SPACES.when(r), L = own && !off && SPACES.lookDue(own, r), quiet = !legs && ['done', 'rest', 'wait'].includes(t.k);
+  const twice = x => { const c = !off && SPACES.didToday(x.id, r.cid); return c && h('p', { class: 'small' }, `You already did this today${c.id ? ` for ${SPACES.yours(c)}` : ''}.`); };
+  const el = h('div', { class: 'pad' }, h('div', {}, h('h1', { class: own ? 'sr' : '' }, own ? `${SPACES.short(own)} routine` : r.title), h('p', { class: 'small' }, `${r.days}. Started ${nice(r.at)}. ${SPACES.count(r)}`)), off && SPACES.backCard(own),
+    !off && SPACES.morningCard(r.cid || 'gen'),
+    r.note && !off && h('p', {}, r.note),
     legs && h('div', { class: 'card' }, h('h3', {}, 'Paused'), h('p', {}, `${legs.say} ${legs.k === 'change' ? 'I can make you one that fits today.' : legs.k === 'rest' ? '' : 'This routine waits until then.'}`), look && h('button', { class: 'link', onclick: () => { askYn(waitsFor(look), look, { from: 1 }); save(); go('coach'); } }, `Someone has checked my ${W.spotOf(look)}`)),
-    ...orders(legs?.k !== 'hold'),
-    h('button', { class: 'go' + (legs ? ' alt' : ''), onclick: () => startRoutine() }, legs ? legs.k === 'warn' ? 'See the warning' : legs.k === 'card' ? 'Answer it' : legs.k === 'hold' ? 'They say I can start' : legs.k === 'yes' ? 'They say it is fine' : legs.k === 'change' ? 'Show me one that fits' : legs.k === 'rest' ? 'Check how it is now' : 'See what has to happen first' : 'Start'),
-    h('div', { class: 'list' }, ...r.items.map(x => { return h('button', { class: 'item', onclick: () => showMove(x) }, MOVEUI.pic(x.id, { side: MOVEUI.sideOf(x) }), h('div', {}, h('h3', {}, MOVES[x.id].name), h('p', { class: 'small' }, dose(x)), x.note && h('p', { class: 'small' }, x.note))); })),
-    r.keep && h('p', {}, r.keep), h('p', { class: 'small' }, STOPNOW),
-    r.cid && h('div', { class: 'row' }, h('div', {}, h('h3', {}, 'Is it working?'), h('p', { class: 'small' }, daysSince(r.at) >= r.recheck.days ? 'Time to check.' : `Check in ${r.recheck.days - daysSince(r.at)} days, or any time.`)), h('button', { class: 'link', onclick: () => { const c = byId(r.cid); if (!c) return; if (blocked()) return toast('Get the warning in your chat checked first'); if (regionWaiting()) { advance(); return go('coach'); } go('coach'); startCheck(c); } }, 'Check now')),
-    h('button', { class: 'go alt', onclick: () => { go('coach'); $('#box').value = 'I want to change my routine: '; $('#box').focus(); } }, 'Ask to change it'));
+    ...(off ? [] : orders(legs?.k !== 'hold')),
+    off ? null : quiet ? h('div', { class: 'card day1' }, h('p', {}, t.say), h('button', { class: 'go alt', onclick: () => startRoutine() }, t.k === 'wait' ? 'Do it today anyway' : 'Do it anyway'))
+      : h('button', { class: 'go' + (legs ? ' alt' : ''), onclick: () => startRoutine() }, !legs && partOf(r) ? `Carry on, ${doneOf(r)} of ${r.items.length} done` : legs ? legs.k === 'warn' ? 'See the warning' : legs.k === 'card' ? 'Answer it' : legs.k === 'safe' ? 'Answer them' : legs.k === 'hold' ? 'They say I can start' : legs.k === 'yes' ? 'They say it is fine' : legs.k === 'change' ? 'Show me one that fits' : legs.k === 'rest' ? 'Check how it is now' : 'See what has to happen first' : 'Start'),
+    h('div', { class: 'list' }, ...r.items.map(x => { return h('button', { class: 'item', onclick: () => showMove(x) }, MOVEUI.pic(x.id, { side: MOVEUI.sideOf(x) }), h('div', {}, h('h3', {}, MOVES[x.id].name), h('p', { class: 'small' }, dose(x)), twice(x), x.note && h('p', { class: 'small' }, x.note))); })),
+    r.keep && !off && h('p', {}, r.keep), !off && h('p', { class: 'small' }, STOPNOW),
+    L && h('div', { class: 'row' }, h('div', {}, h('h3', {}, 'Is it working?'), h('p', { class: 'small' }, L.n <= 0 ? 'Time to check.' : `Check in ${L.n} day${L.n === 1 ? '' : 's'}, or any time.`)), h('button', { class: 'link', onclick: () => checkNow(own) }, 'Check now')),
+    !off && h('button', { class: 'go alt', onclick: () => { go('coach'); fillBox('I want to change my routine: '); } }, 'Ask to change it'));
   root.replaceChildren(el);
 }
 const showMove = (x, o) => MOVEUI.page(x, o);
 
 let tts; const voice = async t => { tts ??= window.claude?.use ? await window.claude.use('tts') : null; if (tts) tts.speak(t).catch(() => {}); };
-function play() {
-  const r = rec.routine, res = r.items.map(() => null); let n = 0, set = 1, timer = 0, left = 0, talk = false, fig, lock; const root = h('div', { id: 'play', role: 'dialog', 'aria-label': 'Routine' }); document.body.append(root); MORE.arm();
-  navigator.wakeLock?.request('screen').then(l => { lock = l; }).catch(() => {});
-  const quit = () => { clearInterval(timer); fig?.stop(); tts?.stop?.(); lock?.release?.(); root.remove(); };
-  const bar = () => h('div', { class: 'bar' }, ...r.items.map((_, k) => h('i', { class: k < n ? 'done' : k === n ? 'now' : '' })), h('button', { class: 'x', 'aria-label': 'Leave routine', onclick: quit }, '×'));
-  const says = id => MOVEUI.info(id)?.do || MOVES[id].how, cue = () => { const id = r.items[n].id, e = MOVEUI.info(id); if (talk) voice(`${MOVES[id].name}. ${[...(e?.setup || []), ...says(id), e?.breath || ''].join(' ')}`); };
-  const step = () => {
-    clearInterval(timer); fig?.stop(); let on = false; const x = r.items[n], m = MOVES[x.id], e = MOVEUI.info(x.id), P = fig = MOVEUI.player(x.id, { x }); left = x.secs || 0;
-    const count = h('div', { class: 'count' }, x.secs ? clock(x.secs) : `${x.reps}`), lab = h('p', { class: 'small' }, `Set ${set} of ${x.sets}${x.side === 'each' ? ', both sides' : x.side ? `, ${x.side} side` : ''}${!x.secs && e?.tempo ? `. ${e.tempo}` : ''}`);
-    const doneSet = () => { clearInterval(timer); navigator.vibrate?.(30); if (set < x.sets) { set++; step(); } else rate(); };
-    const b = h('button', { class: 'go', onclick: () => { if (!x.secs) return doneSet(); if (!on) { on = true; b.textContent = m.mins ? 'Finish early' : 'Hold…'; timer = setInterval(() => { left--; count.textContent = clock(left); if (left <= 0) doneSet(); }, 1000); } else doneSet(); } }, x.secs ? 'Start the clock' : 'Set done');
-    root.replaceChildren(bar(), h('div', { class: 'mid' }, h('h1', {}, m.name), P.box, P.bar, MOVEUI.legend(x.id), set === 1 && e && h('div', {}, h('h2', {}, 'Get set'), h('ol', { class: 'steps' }, ...e.setup.map(t => h('li', {}, t)))), h('div', {}, h('h2', {}, 'Do it'), h('ol', { class: 'steps' }, ...says(x.id).map(t => h('li', {}, t)))), e && h('p', {}, e.breath), e && h('p', {}, e.feel), e && h('p', {}, e.stop)), h('div', { class: 'foot' }, h('div', { style: 'display:flex;justify-content:space-between;align-items:end' }, h('div', {}, count, lab), h('button', { class: 'link', id: 'talk', hidden: tts === null, onclick: async e => { talk = !talk; e.target.textContent = talk ? 'Stop reading' : 'Read it to me'; if (talk) cue(); else tts?.stop?.(); } }, talk ? 'Stop reading' : 'Read it to me')), b));
-    if (set === 1) cue();
+// Two short tones, for eyes that are not on the screen: a hold is over, or it is time to change sides.
+let ear; const ping = (up = 1) => { try { ear ??= new AudioContext(); ear.resume?.(); [[660, 0], [up ? 880 : 520, .16]].forEach(([f, t]) => { const o = ear.createOscillator(), g = ear.createGain(), a = ear.currentTime + t; o.frequency.value = f; g.gain.setValueAtTime(.0001, a); g.gain.exponentialRampToValueAtTime(.18, a + .02); g.gain.exponentialRampToValueAtTime(.0001, a + .15); o.connect(g).connect(ear.destination); o.start(a); o.stop(a + .17); }); } catch { /* no sound here: the buzz and the words still tell */ } };
+// What was done of a session is kept on its routine when it is put off until later (part), so it opens at the same place for the rest of that day, also on another phone.
+const partOf = r => r?.part && r.part.d === day() && r.part.ids === r.items.map(x => x.id).join() ? r.part : null;
+const doneOf = r => partOf(r)?.res.length || 0;
+// A session goes into the history with the moves that were really done. of: how many there were, when it was not all of them.
+function keepSession(r, res, at) { if (!res.length) return; const s = { at, rid: r.id, cid: r.cid, res, ...(res.length < r.items.length ? { of: r.items.length } : {}) }; if (!rec.sessions.some(x => x.at === s.at && x.rid === s.rid)) rec.sessions.push(s); }
+// "Too much" makes the routine lighter, also when the session was cut short. Returns what to tell them, or 1 when an old bone injury has to be asked about first.
+function tooMuch(r, res) { const bad = res.filter(x => x.felt === 'bad').map(x => x.id); if (!bad.length) return ''; const note = adjust(rec, r), flare = boneFlare(bad); if (note) r.note = flare ? '' : note; return flare ? 1 : note; }
+// One that was put off and never picked up again counts as what it was, on the day it was done.
+function closeParts() { let n = 0; for (const r of routinesOf(rec)) if (r.part && !partOf(r)) { const p = r.part; delete r.part; keepSession(r, p.res || [], p.at); tooMuch(r, p.res || []); n++; } if (n) rec.sessions.sort((x, y) => x.at < y.at ? -1 : x.at > y.at ? 1 : 0); return n; }
+// Presses where the ball stays on one spot, so the figure stands still too.
+const STAYS = new Set(['ball_back_shoulder', 'ball_upper_back', 'ball_glute']);
+// Moves where every single repeat changes sides, so there is no "now the other side".
+const TURNS = new Set(['bird_dog']);
+const CHANGE = 8; // seconds to change sides
+function play(from) {
+  closeParts(); const r = rec.routine, c = byId(r.cid), list = r.items, kept = partOf(r), felt = id => kept?.res.find(y => y.id === id)?.felt || null, res = list.map(x => felt(x.id));
+  let n = Math.min(kept?.n || 0, list.length - 1), set = Math.min(kept?.set || 1, list[n].sets || 1), leg = 0, run = null, talk = false, tight = false, ready = false, fig = null, lock = null, gone = false, ui = {}; const root = h('div', { id: 'play', role: 'dialog', 'aria-modal': 'true', 'aria-label': 'Session' }); document.body.append(root); MORE.arm(); $('#app').inert = true;
+  navigator.wakeLock?.request('screen').then(l => { if (gone) l.release?.(); else lock = l; }).catch(() => {});
+  const esc = e => { if (e.key === 'Escape') leave(); }, refit = () => fitIn(); addEventListener('keydown', esc); addEventListener('resize', refit);
+  const quit = () => { gone = true; halt(); fig?.stop(); tts?.stop?.(); lock?.release?.(); removeEventListener('keydown', esc); removeEventListener('resize', refit); root.remove(); $('#app').inert = false; };
+  // Back to the screen they started from.
+  const home = () => { if (from === 'space') return go('space', isRoom(r.cid) ? r.cid : 'gen'); if (from && from !== 'routine' && from !== 'coach') return go(from); if (screen !== 'routine') return go('routine'); paint(); };
+  const count = () => res.filter(Boolean).length, done = () => list.map((x, k) => ({ id: x.id, felt: res[k] })).filter(x => x.felt), stamp = () => new Date().toISOString().replace(/^.{10}/, day());
+  const later = () => { r.part = { d: day(), at: stamp(), ids: list.map(x => x.id).join(), n, set, res: done() }; save(); quit(); home(); toast(count() ? `I keep your place today: ${count()} of ${list.length} done` : 'I keep your place today'); };
+  const drop = () => { delete r.part; save(); quit(); home(); };
+  const leave = () => {
+    if (root.querySelector('.bar.done')) return root.querySelector('.foot .go:last-child').click(); MORE.arm(); const open = root.querySelector('.over'); if (open) { open.remove(); ui.main?.focus(); return; } if (!count() && set === 1 && !leg && !run) return drop();
+    if (run && !run.off) hold(); const k = count(), box = h('div', { class: 'sheet', role: 'dialog', 'aria-modal': 'true', 'aria-label': 'Stop here?' }, h('h2', { tabIndex: -1 }, `Stop here? ${k} of ${list.length} done.`), k > 0 && h('button', { class: 'go', onclick: () => end() }, 'Save what I did'), h('button', { class: 'go alt', onclick: later }, 'Carry on later'), h('p', { class: 'small' }, 'Later means any time today. I open it at the same place.'), h('button', { class: 'link bad', onclick: drop }, 'Leave without saving'), h('button', { class: 'link', onclick: leave }, 'Keep going'));
+    root.append(h('div', { class: 'over', onclick: e => { if (e.target === e.currentTarget) leave(); } }, box)); box.querySelector('h2').focus();
   };
-  const rate = () => { tts?.stop?.(); root.replaceChildren(bar(), h('div', { class: 'mid', style: 'align-content:center' }, h('h1', {}, 'How did that one feel?'), h('p', {}, 'Some discomfort is fine. It should settle by tomorrow.')), h('div', { class: 'foot' }, ...[['fine', 'Fine'], ['some', `Some discomfort, up to ${r.cap || 4} out of 10`], ['bad', `Too much, over ${r.cap || 4}`]].map(([v, t]) => h('button', { class: 'go' + (v === 'fine' ? '' : v === 'bad' ? ' bad' : ' alt'), onclick: () => { res[n] = v; if (++n < r.items.length) { set = 1; step(); } else end(); } }, t)))); };
-  const end = () => { rec.sessions.push({ at: new Date().toISOString().replace(/^.{10}/, day()), rid: r.id, cid: r.cid, res: r.items.map((x, k) => ({ id: x.id, felt: res[k] })) }); const bad = r.items.filter((_, k) => res[k] === 'bad'); const note = bad.length ? adjust(rec) : ''; const flare = bad.length > 0 && boneFlare(bad.map(x => x.id)); if (note) r.note = flare ? '' : note; save(); lock?.release?.();
-    root.replaceChildren(h('div', { class: 'bar' }), h('div', { class: 'mid', style: 'align-content:center' }, h('h1', {}, 'Done. That counts.'), h('p', {}, flare ? 'That spot had a stress fracture, so I want to ask you something first.' : note || 'I will ask how it felt tomorrow morning, then decide whether to add a little.')), h('div', { class: 'foot' }, bad.length && !flare ? h('button', { class: 'go', onclick: () => { quit(); send(`I just did my routine. ${bad.map(x => MOVES[x.id].name).join(' and ')} was too much today.`); } }, 'Tell my coach what hurt') : null, h('button', { class: 'go' + (bad.length && !flare ? ' alt' : ''), onclick: () => { quit(); if (bad.length) { advance(); go('coach'); } else paint(); } }, 'Finish'))); };
-  step();
+  const name = c ? SPACES.short(c) : r.title, head = back => [h('div', { class: 'ptop', style: c ? `--hue:${SPACES.solid(c)}` : '' }, h('button', { class: 'back', 'aria-label': 'Back one step', disabled: !back, onclick: back || null }, '‹'), h('div', { class: 'who' }, h('b', {}, c && h('i', { class: 'hue', 'aria-hidden': 'true' }), name), h('span', { class: 'small' }, `Move ${n + 1} of ${list.length}`)), h('button', { class: 'x', 'aria-label': 'Leave the session', onclick: leave }, '×')),
+    h('div', { class: 'bar', 'aria-hidden': 'true' }, ...list.map((_, k) => h('i', { class: k === n ? 'now' : res[k] ? 'done' : k < n ? 'skip' : '' })))];
+  const says = id => MOVEUI.info(id)?.do || MOVES[id].how, legs = x => x.side === 'each' && !TURNS.has(x.id) ? [x.first || 'left', x.first === 'right' ? 'left' : 'right'] : [x.side === 'each' ? '' : x.side || ''], key = s => s === 'right' ? 'r' : s === 'left' ? 'l' : undefined;
+  // The clock goes by the time of day, so it stays right when the phone was busy.
+  const halt = () => { clearInterval(run?.id); run = null; };
+  const beat = () => { if (!run || run.off) return; const left = Math.max(0, Math.ceil((run.end - Date.now()) / 1000)); if (left !== run.left) { run.left = left; ui.big.textContent = clock(left); } if (!left) { const go = run.then; halt(); go(); } };
+  const start = (secs, change, then) => { halt(); run = { end: Date.now() + secs * 1000, left: null, change, then, id: 0 }; beat(); run.id = setInterval(beat, 250); };
+  const hold = () => { if (!run) return; if (run.off) { run.end = Date.now() + run.off; run.off = 0; } else { run.off = Math.max(1, run.end - Date.now()); } draw(); };
+  // One turn of the clock on one side. Then the other side, with a moment to change, then the round is done.
+  const begin = () => { const x = list[n], m = MOVES[x.id]; ping(1); start(x.secs, 0, () => { navigator.vibrate?.([60, 60, 60]); ping(0); sideDone(); }); fig.hold(!m.mins && (m.hold || STAYS.has(x.id))); draw(); };
+  const sideDone = () => {
+    const x = list[n], l = legs(x); halt(); navigator.vibrate?.(30); fig.hold(0); if (leg + 1 < l.length) { leg++; fig.side(key(l[leg])); if (x.secs) { start(CHANGE, 1, begin); if (talk) voice(`Now the ${l[leg]} side`); } return draw(); }
+    leg = 0; if (set < (x.sets || 1)) { set++; fig.side(key(l[0])); if (talk) voice(`Round ${set}`); return draw(); } rate();
+  };
+  const next = () => { set = 1; leg = 0; if (++n < list.length) step(); else end(); };
+  // The steps have to be readable without scrolling. The figure takes the room that is left, and when even that is too little (a small phone, big letters) the two lists take turns: first how to get set, then what to do.
+  const fitIn = () => { const mid = root.querySelector('.mid'), f = mid?.querySelector('.first'); if (!f) return; tight = false; root.classList.remove('long'); draw(); root.style.setProperty('--mid', mid.clientHeight + 'px'); const over = () => f.scrollHeight > mid.clientHeight - 14; if (!ui.set.hidden && over()) { tight = true; draw(); } let far = over(); if (tight && !ready) { ready = true; draw(); far ||= over(); ready = false; draw(); } root.classList.toggle('long', far); };
+  // What the bottom of the screen says and does right now.
+  const draw = () => {
+    const x = list[n], m = MOVES[x.id], e = MOVEUI.info(x.id), l = legs(x), s = l[leg], sets = x.sets || 1, on = run && !run.change, two = l.length > 1;
+    ui.sub.textContent = m.mins ? MOVEUI.len(x.secs) : `Round ${set} of ${sets}: ${x.secs ? MOVEUI.len(x.secs) : x.reps + ' times'}${s ? `, ${s} side` : x.side === 'each' ? ' each side' : ''}${two ? leg ? '' : `, then the ${l[1]}` : ''}`;
+    if (!run) ui.big.textContent = x.secs ? clock(x.secs) : `${x.reps}`; ui.lab.textContent = run?.change ? `Now the ${s} side. Change over` : run ? run.off ? 'Paused' : `Hold${s ? `, ${s} side` : ''}`.replace(/^Hold/, m.hold || STAYS.has(x.id) ? 'Hold' : 'Keep going') : leg ? `Now the ${s} side` : set > 1 && MOVEUI.rest(x) ? MOVEUI.rest(x).replace(' between rounds', ' first').replace(' in between', ' first') : m.mins ? 'Start it when you set off' : x.secs ? 'Get into place first' : 'times';
+    const one = tight && set === 1 && !leg && !run && !!e, first = one && !ready; ui.tabs.hidden = !one; [...ui.tabs.children].forEach((b, i) => b.setAttribute('aria-pressed', String(first === !i))); root.classList.toggle('tight', one);
+    ui.main.textContent = first ? m.mins ? 'I am ready' : 'I am in place' : run?.change ? 'I am ready' : run ? run.off ? 'Go on' : 'Pause' : x.secs ? 'Start the clock' : two && !leg ? `${cap(s)} side done` : 'Round done'; ui.main.onclick = () => first ? (ready = true, draw()) : run?.change ? begin() : run ? hold() : x.secs ? begin() : sideDone();
+    ui.skip.textContent = on ? m.mins ? 'Finish early' : 'Skip the rest of this hold' : res[n] ? 'Done before, go on' : 'Skip this move'; ui.skip.onclick = () => on ? sideDone() : (halt(), next());
+    ui.set.hidden = set > 1 || leg > 0 || tight && !first; ui.do.hidden = first; fig?.say(run?.change ? `Now the ${s} side` : s ? `${cap(s)} side` : '');
+  };
+  const cue = () => { const x = list[n], e = MOVEUI.info(x.id); if (talk) voice(`${MOVES[x.id].name}. ${[...(e?.setup || []), ...says(x.id), e?.breath || ''].join(' ')}`); };
+  const step = () => {
+    halt(); fig?.stop(); ready = tight = false; const x = list[n], m = MOVES[x.id], e = MOVEUI.info(x.id), l = legs(x), P = fig = MOVEUI.player(x.id, { x, small: 1, side: key(l[0]) || (x.side === 'each' && x.first === 'right' ? 'r' : undefined) }), ol = t => h('ol', { class: 'steps' }, ...t.map(t => h('li', {}, t)));
+    ui = { sub: h('p', { class: 'sub', 'aria-live': 'polite' }), big: h('div', { class: 'count' }), lab: h('p', { class: 'small', 'aria-live': 'polite' }), main: h('button', { class: 'go' }), skip: h('button', { class: 'link' }), set: h('div', {}, e && [h('h2', {}, 'Get set'), ol(e.setup)]), do: h('div', {}, h('h2', {}, 'Do it'), ol(says(x.id))), tabs: h('div', { class: 'which', role: 'group', 'aria-label': 'The steps', hidden: true }, ...['1. Get set', '2. Do it'].map((t, i) => h('button', { class: 'vchip', onclick: () => { ready = i > 0; draw(); } }, t))) };
+    const read = h('button', { class: 'link', id: 'talk', hidden: tts === null, onclick: ev => { talk = !talk; ev.target.textContent = talk ? 'Stop reading' : 'Read it to me'; if (talk) cue(); else tts?.stop?.(); } }, talk ? 'Stop reading' : 'Read it to me');
+    root.replaceChildren(h('div', {}, ...head(n ? () => { n--; set = 1; leg = 0; step(); } : null)), h('div', { class: 'mid' }, h('div', { class: 'first' }, h('div', {}, h('h1', { tabIndex: -1 }, m.name), ui.sub), P.box, ui.tabs, ui.set, ui.do),
+      P.flat,       e?.tempo && h('p', {}, h('b', {}, x.reps ? 'Speed. ' : 'Meanwhile. '), e.tempo), e && h('p', {}, h('b', {}, 'Breathing. '), e.breath), e && h('p', {}, h('b', {}, 'Stop. '), e.stop), e?.care && h('p', {}, e.care), h('p', {}, MOVEUI.FINE(r.cap || 4)), e && h('details', { class: 'more' }, h('summary', {}, 'What works, and how it should feel'), MOVEUI.legend(x.id), h('p', {}, e.feel), h('p', {}, e.notfeel))),
+      h('div', { class: 'foot' }, h('div', { class: 'now' }, h('div', {}, ui.big, ui.lab), ui.main), h('div', { class: 'now' }, ui.skip, read)));
+    fitIn(); root.querySelector('h1').focus({ preventScroll: true }); cue();
+  };
+  const rate = () => { halt(); tts?.stop?.(); fig?.stop(); root.replaceChildren(h('div', {}, ...head(() => { step(); })), h('div', { class: 'mid', style: 'align-content:center' }, h('h1', { tabIndex: -1 }, 'How did that one feel?'), h('p', {}, `${MOVES[list[n].id].name}. Some discomfort is fine. It should settle by tomorrow.`)), h('div', { class: 'foot' }, ...[['fine', 'Fine'], ['some', `Some discomfort, up to ${r.cap || 4} out of 10`], ['bad', `Too much, over ${r.cap || 4}`]].map(([v, t]) => h('button', { class: 'go' + (v === 'fine' ? '' : v === 'bad' ? ' bad' : ' alt'), onclick: () => { res[n] = v; next(); } }, t)))); root.querySelector('h1').focus(); };
+  const end = () => {
+    halt(); fig?.stop(); tts?.stop?.(); lock?.release?.(); delete r.part; const l = done(); if (!l.length) { save(); quit(); home(); return toast('Nothing was done, so nothing is saved'); } keepSession(r, l, stamp());
+    const bad = list.filter((_, k) => res[k] === 'bad'), note = tooMuch(r, l), flare = note === 1; save();
+    root.replaceChildren(h('div', { class: 'bar done' }), h('div', { class: 'mid', style: 'align-content:center' }, h('h1', { tabIndex: -1 }, l.length < list.length ? `${l.length} of ${list.length} done. That counts.` : 'Done. That counts.'), h('p', {}, c && h('b', {}, `${name}. `), flare ? 'That spot had a stress fracture, so I want to ask you something first.' : note || 'I will ask how it felt tomorrow morning, then decide whether to add a little.')), h('div', { class: 'foot' }, bad.length && !flare ? h('button', { class: 'go', onclick: () => { quit(); send(`I just did my routine. ${bad.map(x => MOVES[x.id].name).join(' and ')} was too much today.`); } }, 'Tell my coach what hurt') : null, h('button', { class: 'go' + (bad.length && !flare ? ' alt' : ''), onclick: () => { quit(); if (bad.length) { advance(); go('coach'); } else home(); } }, 'Finish'))); root.querySelector('h1').focus();
+  };
+  if (kept && res[n]) { const k = res.findIndex((v, i) => !v && i > n); if (k > 0) { n = k; set = 1; } } step(); if (kept) toast(`Carrying on: ${count()} of ${list.length} done`);
 }
 
 // ---------- record ----------
@@ -1270,15 +1511,15 @@ function parts(only) {
   const del = (arr, x) => { if (arr === 'notes') dropNote(x); else { rec[arr] = (rec[arr] || []).filter(y => y !== x); cutId(x, arr); story.forget(MEM.keyOf(arr, x)); const c = byId(x.cid); if (c) c.offered = null; } story.base(rec); if (arr === 'tries') for (const l of Object.values(chats)) { const z = l.at(-1); if (z?.who === 'try' && !z.done && z.tid === x.id) l.pop(); } resume(); };
   const fits = (t, c) => t.cid ? t.cid === c.id : t.region === c.region && W.sameSide(t, c), mineOf = t => only ? fits(t, only) : !rec.complaints.some(c => fits(t, c)); // with no issue asked for: only what no issue shows
   const mineT = rec.tests.filter(mineOf), tests = Object.entries(Object.groupBy ? Object.groupBy(mineT, t => t.id) : mineT.reduce((o, t) => ((o[t.id] ||= []).push(t), o), {}));
-  const tries = (rec.tries || []).filter(mineOf), got = W.learned(rec), gaps = [...W.unknown(rec).filter(x => !only || x.t.cid === only.id).map(x => ({ q: `${x.t.what ? cap(x.t.what) : W.TRY[x.t.way].n}: ${W.TRYQ[x.k].q(W.TRY[x.t.way].n).replace(/^.*?: /, '')}`, go: () => { x.t.ask = true; for (const k of TK) if (x.t[k] === 'skip') delete x.t[k]; go('coach', byId(x.t.cid) ? x.t.cid : 'gen'); advance(); } })), ...live().filter(c => c.judged && SAFETY[c.region] && (!only || c === only)).flatMap(c => questionsFor(c).filter(q => (c.a?.[q.k] === 'skip' || !window.KNOW.had(c, q.k)) && !q.last && !['age', 'which'].includes(q.k)).map(q => ({ q: `${cap([c.side && c.side !== 'both' ? c.side : '', (REGIONS[c.region] || c.title).toLowerCase()].filter(Boolean).join(' '))}: ${askText(q, c)}`, go: () => { if (c.a?.[q.k] === 'skip') delete c.a[q.k]; openRoom(c.id); go('coach'); fixFact(c, { k: q.k }); } }))).slice(0, 3)];
-  return { del, dropWords, orders: orders(1),
+  const tries = (rec.tries || []).filter(mineOf), got = W.learned(rec), gaps = [...W.unknown(rec).filter(x => !only || x.t.cid === only.id).map(x => ({ k: 'try', get t() { return this.q; }, q: `${x.t.what ? cap(x.t.what) : W.TRY[x.t.way].n}: ${W.TRYQ[x.k].q(W.TRY[x.t.way].n).replace(/^.*?: /, '')}`, go: () => { x.t.ask = true; for (const k of TK) if (x.t[k] === 'skip') delete x.t[k]; go('coach', byId(x.t.cid) ? x.t.cid : 'gen'); advance(); } })), ...live().filter(c => c.judged && SAFETY[c.region] && (!only || c === only)).flatMap(c => questionsFor(c).filter(q => (c.a?.[q.k] === 'skip' || !window.KNOW.had(c, q.k)) && !q.last && !['age', 'which'].includes(q.k)).map(q => ({ k: q.k, t: askText(q, c), q: `${SPACES.short(c)}: ${askText(q, c)}`, go: () => { if (c.a?.[q.k] === 'skip') delete c.a[q.k]; openRoom(c.id); go('coach'); fixFact(c, { k: q.k }); } }))).slice(0, 3)];
+  return { del, dropWords, orders: orders(1), open: gaps,
     risks: Object.entries(rec.risks || {}).filter(([, x]) => !x.off).map(([k, x]) => h('div', { class: 'row' }, h('div', {}, h('p', {}, `“${x.t}”`), h('p', { class: 'small' }, `Your words, ${nice(x.at)}. They change which moves and checks are all right for you.`)), h('button', { class: 'link', 'aria-label': `Not true any more: ${x.t}`, onclick: () => { rec.risks[k] = { off: 1, w: Date.now() }; again(); save(); drawRecord(); toast('Taken out of what your plan is based on'); } }, 'Not any more'))),
     gone: c => () => { openRoom(c.id); carry(); if (c.status === 'gone') { setBack(c); if (c.judged) { go('coach'); advance(); return; } return resume(); }
-      const was = copy({ c, routine: rec.routines[c.id] || null, safe: rec.safety[c.region] ?? null, chat, on: holdsOf() }), said = () => (chats[c.id] || []).filter(m => m.who === 'me').length, n = said(); if (!setGone(c)) { save(); go('coach'); return; } resume();
-      toast(`Marked as gone: ${c.title}`, ['Undo', () => { if (said() !== n || !byId(c.id)) return; const x = byId(c.id); for (const k in x) delete x[k]; Object.assign(x, was.c); if (was.routine) rec.routines[c.id] ||= was.routine; if (was.safe) rec.safety[x.region] = was.safe; chats[c.id] = was.chat; openRoom(room); carry(); const l = story.lines.findLast(l => !l.gone && l.ref === x.id && l.s.endsWith(': marked as gone.')); if (l) story.forget(l.id); story.base(rec); save(); paint(); toast('Back as it was'); }]); },
+      const was = copy({ c, routine: rec.routines[c.id] || null, safe: safeOf(c), chat, on: holdsOf() }), said = () => (chats[c.id] || []).filter(m => m.who === 'me').length, n = said(); if (!setGone(c)) { save(); go('coach'); return; } resume();
+      toast(`Marked as gone: ${SPACES.short(c)}`, ['Undo', () => { if (said() !== n || !byId(c.id)) return; const x = byId(c.id); for (const k in x) delete x[k]; Object.assign(x, was.c); if (was.routine) rec.routines[c.id] ||= was.routine; if (was.safe) rec.safety[x.id] = { ...was.safe, w: Date.now() }; else delete rec.safety[x.id]; chats[c.id] = was.chat; openRoom(room); carry(); const l = story.lines.findLast(l => !l.gone && l.ref === x.id && l.s.endsWith(': marked as gone.')); if (l) story.forget(l.id); story.base(rec); save(); paint(); toast('Back as it was'); }]); },
     tryFor: c => { adding = c.id; },
     learned: any() > 0 && h('div', {}, h('h2', {}, 'What I’ve learned about you'), got.length ? h('div', {}, ...got.map(g => h('div', { class: 'row one' }, h('div', {}, h('h3', {}, g.t), h('p', { class: 'small' }, g.sub))))) : h('p', { class: 'small', style: 'margin-top:6px' }, 'This fills up as you tell me what you have tried, and as you do your routine.')),
-    tries: any() > 0 && h('div', {}, h('h2', {}, only ? 'What you tried for it' : 'What you have tried'), ...tries.map(t => h('div', { class: 'row' }, h('div', {}, h('p', {}, cap(W.tryLine(t))), h('p', { class: 'small' }, `${W.verdict(t).tag}. ${byId(t.cid)?.title || REGIONS[t.region] || 'General'}, ${t.by === 'app' ? 'scored by the app' : 'you said'}, ${nice(t.at)}`)), h('button', { class: 'link', 'aria-label': `Delete: ${W.tryLine(t)}`, onclick: e => MORE.sure(e.currentTarget.closest('.row'), `Delete “${cap(W.tryLine(t))}”? My advice is then worked out without it.`, 'Delete it', () => { del('tries', t); toast('Deleted'); }) }, 'Delete'))), addTryBox(only)),
+    tries: any() > 0 && h('div', {}, h('h2', {}, only ? 'What you tried for it' : 'What you have tried'), ...tries.map(t => h('div', { class: 'row' }, h('div', {}, h('p', {}, cap(W.tryLine(t))), h('p', { class: 'small' }, `${W.verdict(t).tag}. ${byId(t.cid) ? SPACES.short(byId(t.cid)) : REGIONS[t.region] || 'General'}, ${t.by === 'app' ? 'scored by the app' : 'you said'}, ${nice(t.at)}`)), h('button', { class: 'link', 'aria-label': `Delete: ${W.tryLine(t)}`, onclick: e => MORE.sure(e.currentTarget.closest('.row'), `Delete “${cap(W.tryLine(t))}”? My advice is then worked out without it.`, 'Delete it', () => { del('tries', t); toast('Deleted'); }) }, 'Delete'))), addTryBox(only)),
     gaps: gaps.length > 0 && h('div', {}, h('h2', {}, 'What I still don’t know'), ...gaps.slice(0, 5).map(g => h('div', { class: 'row' }, h('p', {}, g.q), h('button', { class: 'link', 'aria-label': `Answer: ${g.q}`, onclick: g.go }, 'Answer')))),
     tests: tests.length > 0 && h('div', {}, h('h2', {}, 'Movement tests'), ...tests.map(([id, ts]) => h('div', { class: 'row' }, h('div', {}, h('h3', {}, TESTS[id]?.name || id), h('p', {}, ts.slice(-4).map(t => `${nice(t.at)}: ${t.text}`).join(' → '))), h('button', { class: 'link', 'aria-label': `Delete the last result: ${TESTS[id]?.name || id}`, onclick: e => MORE.sure(e.currentTarget.closest('.row'), `Delete “${ts.at(-1).text}”? My guess is then worked out without it.`, 'Delete it', () => { del('tests', ts.at(-1)); toast('Deleted'); }) }, 'Delete last')))),
     nopress: rec.nopress && h('div', { class: 'row' }, h('div', {}, h('h3', {}, 'Is deep tissue work safe for me?'), h('p', { class: 'small' }, rec.nopress === 'yes' ? 'You said something makes hard pressing risky, so I leave it out.' : 'You said nothing on the list fits you.')), h('button', { class: 'link', onclick: () => { rec.nopress = null; for (const c of live()) if (c.judged) c.offered = null; save(); drawRecord(); toast('I will ask again before any deep tissue work'); } }, 'Ask me again')),
@@ -1290,42 +1531,44 @@ function parts(only) {
 const any = () => rec.complaints.length + rec.notes.length + rec.tests.length + (rec.tries || []).length + story.lines.filter(l => !l.gone).length + (rec.stop || rec.hold || rec.limits ? 1 : 0);
 // A fact that made something unsafe is gone, so that question is asked again. Never answered for them.
 function factGone(n) { if (riskIn(PRESSRISK, n.text) && rec.nopress === 'yes' && !MEM.facts(rec).some(x => x !== n && riskIn(PRESSRISK, x.text) === 'yes')) askPress(null); }
-const BRIDGE = { colourBody: () => colourBody(), dose: x => dose(x), h, cap, nice, toast, W, REGIONS, ZONES, TESTS, MOVES, $, get rec() { return rec; }, byId, blocked, stopActive, regionWaiting, asking, canCheck, askedHealth, turnSide, turnTo, follow, go, setPain, pushMsg, save, send, advance, paint, resume, setGone, dropProblem, raise, fixFact, any, parts, unasked, open: id => { openRoom(id); carry(); }, near, roomOf: () => room, routineOf: c => rec.routines[c.id] || null, story, keepStory, factIn, factGone, checked,
+const BRIDGE = { ping: up => ping(up), colourBody: () => colourBody(), dose: x => dose(x), partOf: r => partOf(r), h, cap, nice, toast, W, REGIONS, ZONES, TESTS, MOVES, $, get rec() { return rec; }, byId, blocked, stopActive, regionWaiting, asking, canCheck, askedHealth, turnSide, turnTo, follow, go, setPain, pushMsg, save, send: t => { openRoom('gen'); carry(); return send(t); }, advance, paint, resume, setGone, dropProblem, raise, fixFact, any, parts, unasked, open: id => { openRoom(id); carry(); }, near, roomOf: () => room, routineOf: c => rec.routines[c.id] || null, story, keepStory, factIn, factGone, checked,
   danger: t => hitsIn(t || '').sort((x, y) => rankOf(y) - rankOf(x))[0]?.level, showMove: (x, o) => showMove(x, o), here: () => screen, askNow: () => live().find(c => c.bone === 'ask' && !c.offered && W.hadBreak(c) && !allMsgs().some(m => m.who === 'yn' && !m.done && m.cid === c.id)), after: t => { if (alarmIn(t)) go('coach'); },
   where: () => storeState === 'saved' ? 'Saved privately to your Claude account. Your coach reads this before every answer.' : storeState === 'opening' ? 'Opening your record.' : 'Saved on this device only for now. Your coach reads this before every answer.' };
-Object.assign(BRIDGE, { live, asking, pauseOf, startRoutine, closeSheet, zoneName: zname, EVID: { strong: 'Good proof that these are joined.', moderate: 'Some proof that these are joined.', weak: 'Thin proof.', none: 'Popular idea, but not shown in studies.' }, pickZone: (k, near, face, p) => { view = face; tapSpot = p; pick(k, near); } });
+Object.assign(BRIDGE, { live, asking, pauseOf, startRoutine, morningIs, checkNow, whole, wholeOpen: () => cardWaits() || !!W.limitsOpen(rec) && !rec.hold, rooms: () => Object.entries(chats), closeSheet, zoneName: zname, EVID: { strong: 'Good proof that these are joined.', moderate: 'Some proof that these are joined.', weak: 'Thin proof.', none: 'Popular idea, but not shown in studies.' }, pickZone: (k, near, face, p, pts) => { view = face; tapSpot = p; tapPts = { ...pts, '': p }; feel = new Set(); picked = null; pick(k, near); } });
 const MORE = window.MORE(BRIDGE), SPACES = window.SPACES(BRIDGE, MORE); Object.assign(BRIDGE, { hue: SPACES.hue, solid: SPACES.solid, short: SPACES.short, painNow: SPACES.painNow, spaces: SPACES });
 const MOVEUI = window.MOVEUI(BRIDGE, MORE); BRIDGE.moves = MOVEUI;
 const drawRecord = () => MORE.drawRecord(parts());
 // Add something you tried without having to type it.
 let adding = false;
+// A box opened for one issue stays with that issue.
 function addTryBox(only) {
-  if (!adding) return h('button', { class: 'go alt', style: 'margin-top:10px', onclick: () => { adding = only ? only.id : live().length === 1 ? live()[0].id : true; paint(); } }, 'Add something you tried');
-  const cs = live(); if (adding === true && cs.length > 1) return h('div', { class: 'card', style: 'margin-top:10px' }, h('h3', {}, 'For which one?'), h('div', { class: 'chips' }, ...cs.map(c => h('button', { class: 'chip', onclick: () => { adding = c.id; paint(); } }, c.title))));
-  return h('div', { class: 'card trybox', style: 'margin-top:10px' }, h('h3', {}, 'What did you try?'), h('div', { class: 'chips' }, ...W.TRYWAYS.map(w => h('button', { class: 'chip', onclick: () => { delete addTry({ way: w, cid: adding === true ? null : adding, fresh: 1 }).was; { const r = adding === true ? 'gen' : adding; adding = false; openRoom(isRoom(r) ? r : 'gen'); carry(); if (chat.at(-1)?.who === 'next') chat.pop(); go('coach'); advance(); } } }, W.TRY[w].n))), h('button', { class: 'link', onclick: () => { adding = false; paint(); } }, 'Never mind'));
+  if (!adding || only && adding !== only.id) return h('button', { class: 'go alt', style: 'margin-top:10px', onclick: () => { adding = only ? only.id : live().length === 1 ? live()[0].id : true; paint(); } }, 'Add something you tried');
+  const cs = live(); if (adding === true && cs.length > 1) return h('div', { class: 'card', style: 'margin-top:10px' }, h('h3', {}, 'For which one?'), h('div', { class: 'chips' }, ...cs.map(c => h('button', { class: 'chip', onclick: () => { adding = c.id; paint(); } }, SPACES.short(c)))));
+  return h('div', { class: 'card trybox', style: 'margin-top:10px' }, h('h3', {}, byId(adding) ? `What did you try for ${SPACES.yours(byId(adding))}?` : 'What did you try?'), h('div', { class: 'chips' }, ...W.TRYWAYS.map(w => h('button', { class: 'chip', onclick: () => { delete addTry({ way: w, cid: adding === true ? null : adding, fresh: 1 }).was; { const r = adding === true ? 'gen' : adding; adding = false; openRoom(isRoom(r) ? r : 'gen'); carry(); if (chat.at(-1)?.who === 'next') chat.pop(); go('coach'); advance(); } } }, W.TRY[w].n))), h('button', { class: 'link', onclick: () => { adding = false; paint(); } }, 'Never mind'));
 }
-function eraseBtn() { let sure = 0; const b = h('button', { class: 'go bad', onclick: () => { if (sure && performance.now() - sure < 900) return; if (!sure) { sure = performance.now(); b.textContent = 'Tap again to erase'; setTimeout(() => { sure = 0; b.textContent = 'Erase everything'; }, 4000); return; } era++; busy?.ctl.abort(); busy = null; try { localStorage.removeItem('dot-body-skin'); } catch { /* nothing kept then */ } if (window.HUMAN) window.HUMAN.tone = null; rec = fitRec({ ...blank(), hello: day(), wiped: Date.now() }); chats = { gen: [] }; openRoom('gen'); last = {}; rec.told = 1; swept = -1; MORE.forget(); story.wipe(rec.wiped); story.base(rec); save(); soonStory(50); paint(); toast('Erased'); } }, 'Erase everything'); return b; }
+function eraseBtn() { let sure = 0; const b = h('button', { class: 'go bad', onclick: () => { if (sure && performance.now() - sure < 900) return; if (!sure) { sure = performance.now(); b.textContent = 'Tap again to erase'; setTimeout(() => { sure = 0; b.textContent = 'Erase everything'; }, 4000); return; } era++; busy?.ctl.abort(); busy = null; try { localStorage.removeItem('dot-body-skin'); } catch { /* nothing kept then */ } if (window.HUMAN) window.HUMAN.tone = null; rec = fitRec({ ...blank(), hello: day(), wiped: Date.now() }); chats = { gen: [] }; openRoom('gen'); last = {}; rec.told = 1; swept = -1; MORE.forget(); dropTyped(); story.wipe(rec.wiped); story.base(rec); save(); soonStory(50); paint(); toast('Erased'); } }, 'Erase everything'); return b; }
 
 // ---------- start ----------
 $('#map').addEventListener('click', tapBody);
 $('#flip').addEventListener('click', () => { if (deep()) return ATL.flip(); view = view === 'front' ? 'back' : 'front'; $('#flipt').textContent = view === 'front' ? 'Back' : 'Front'; closeSheet(); drawBody(); });
 $('#youb').addEventListener('click', () => go('record'));
-$('#hintb').addEventListener('click', () => { go('coach'); $('#box').focus(); });
+$('#hintb').addEventListener('click', () => { go('coach', 'gen'); $('#box').focus(); }); // never into the chat of the issue that was open last
+$('#listb').addEventListener('click', pickList);
 $('#dayb').addEventListener('click', () => MORE.quick());
 for (const b of document.querySelectorAll('nav button')) b.addEventListener('click', () => go(b.dataset.go));
 const box = $('#box'); const grow = () => { box.style.height = '48px'; box.style.height = Math.min(130, box.scrollHeight + 4) + 'px'; };
-box.addEventListener('input', () => { grow(); if (busyHere()) sendIcon(); window.claude?.hot?.snapshot?.(() => ({ draft: box.value })); });
+box.addEventListener('input', () => { grow(); keepTyped(room, box.value); boxOf = room; if (busyHere()) sendIcon(); window.claude?.hot?.snapshot?.(() => ({ draft: box.value, room })); });
 box.addEventListener('keydown', e => { if (e.key === 'Enter' && !e.shiftKey && matchMedia('(pointer:fine)').matches) { e.preventDefault(); $('#say').requestSubmit(); } });
-$('#say').addEventListener('submit', e => { e.preventDefault(); if (busyHere() && !box.value.trim()) { busy.ctl.abort(); return; } const t = box.value; box.value = ''; grow(); send(t); });
+$('#say').addEventListener('submit', e => { e.preventDefault(); if (busyHere() && !box.value.trim()) { busy.ctl.abort(); return; } const t = box.value; box.value = ''; keepTyped(room, ''); grow(); send(t); });
 wide.addEventListener('change', () => go(screen));
 function hello() {
-  if (rec.hello || $('#hello')) return;
-  const s = h('div', { class: 'sheet', id: 'hello', role: 'dialog', 'aria-label': 'Before we start' }, h('h2', {}, 'Before we start'), h('p', {}, 'I’m an AI coach. I can help you spot patterns, try simple checks and build a routine. I can’t examine you, and I can be wrong.'),
+  if (rec.hello || $('#hello')) return; const rest = [...$('#body').children, $('nav')], shut = () => { rec.hello = day(); for (const e of rest) e.inert = false; s.remove(); $('.hint').hidden = false; save(); $('#listb').focus({ preventScroll: true }); }; // nothing behind it can be reached until they have read it
+  const s = h('div', { class: 'sheet', id: 'hello', role: 'dialog', 'aria-modal': 'true', 'aria-label': 'Before we start' }, h('h2', { tabindex: -1 }, 'Before we start'), h('p', {}, 'I’m an AI coach. I can help you spot patterns, try simple checks and build a routine. I can’t examine you, and I can be wrong.'),
     h('p', {}, 'This is a trial. The rules behind it are a draft that no physiotherapist has checked yet, so use it to see how it feels, not to treat something that worries you. It’s for adults, and not if you’re pregnant or had surgery in the last three months.'), h('p', { class: 'small' }, 'What you type goes to Claude so it can answer. Your record is private to you, and you can erase it any time.'),
-    h('button', { class: 'go', onclick: () => { rec.hello = day(); s.remove(); $('.hint').hidden = false; save(); } }, 'Got it'));
-  $('.hint').hidden = true; $('#body').append(s);
+    h('div', { class: 'stick' }, h('button', { class: 'go', onclick: shut }, 'Got it')));
+  $('.hint').hidden = true; for (const e of rest) e.inert = true; $('#body').append(s); s.querySelector('h2').focus({ preventScroll: true });
 }
-drawBody(); go('body'); paint(); ATL = window.ATLAS?.body(BRIDGE) || null; openStore().then(() => { if (screen === 'body' && !picked && live().length && rec.hello && !box.value) go(wide.matches ? 'coach' : 'issues'); const z = chat.at(-1); if (z?.who === 'me' && !busy) { pushMsg({ who: 'sys', text: 'The page closed before the coach could answer. ' + UNREAD, retry: true }); askWorry(z.text, 0); }
-  if (!busy && ['think', 'why', 'me', 'bot', 'app', 'sys', 'verdict', 'rooms'].includes(chat.at(-1)?.who)) advance(); hello(); });
-const start = d => { if (d?.draft && !box.value) { box.value = d.draft; grow(); } }; window.claude?.hot?.ready ? window.claude.hot.ready(start) : start(window.claude?.hot?.data);
+drawBody(); go('body'); paint(); ATL = window.ATLAS?.body(BRIDGE) || null; openStore().then(() => { opening = false; if (screen === 'body' && !picked && live().length && rec.hello && document.activeElement !== box) go(wide.matches ? 'coach' : 'issues'); const z = chat.at(-1); if (z?.who === 'me' && !busy) { pushMsg({ who: 'sys', text: 'The page closed before the coach could answer. ' + UNREAD, retry: true }); askWorry(z.text, 0); }
+  if (!busy && ['think', 'why', 'me', 'bot', 'app', 'sys', 'verdict', 'rooms'].includes(chat.at(-1)?.who)) advance(); else if (!busy && ['hold', 'limits'].some(isDue)) { askEnds(); save(); paint(); } hello(); });
+const start = d => { const r = d?.room || 'gen'; if (d?.draft && !typed[r]) { keepTyped(r, d.draft); boxOf = null; boxTo(); } }; window.claude?.hot?.ready ? window.claude.hot.ready(start) : start(window.claude?.hot?.data);
 }

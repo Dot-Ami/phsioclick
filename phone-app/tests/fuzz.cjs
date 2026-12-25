@@ -31,7 +31,7 @@ const inPage=async({seed,steps,PHR,REP,UNDO})=>{
   const hole=whole(rec);if(hole)bad('half a record',hole);
   const nowPlay=document.querySelector('#play');const on=nowPlay&&!nowPlay.hidden&&nowPlay.innerText.trim();
   if(on&&!inPlay){played++;const rt=rec.routine;if(rank>=2)bad('played behind a warning',rec.stop);if(!rec.health||rec.health==='now')bad('played with health '+rec.health,1);if(rec.health==='limit'&&rt.items.some(x=>x.id!=='walk'))bad('hard routine though limited',rt.items);
-   for(const c of rec.complaints)if(c.status!=='gone'&&KNOW.SAFETY[c.region]&&(!rec.safety[c.region]||!rec.safety[c.region].for?.includes(c.id)||rec.safety[c.region].half))bad('played with safety check open',c.region)}
+   for(const c of rec.complaints)if(c.status!=='gone'&&KNOW.SAFETY[c.region]&&(s=>!s||s.ask||s.half||!s.at)(rec.safety[c.id]))bad('played with safety check open',c.region)}
   const P=prev.rec.stop;if(P&&!P.cleared&&!/misread|been seen|Save and carry/i.test(act)){if(!open)bad('warning vanished',[P.level,act]);else if(rank<RANK[P.level])bad('warning went down',[P.level,rec.stop.level,act])}
   const waitN=x=>x.stop&&!x.stop.cleared?1+(x.stop.also?.length||0):0;if(/misread|Save and carry/i.test(act)&&waitN(rec)<waitN(prev.rec)-1)bad('clearing one warning cleared more',[prev.rec.stop,rec.stop]);
   if(txt){const hs=D(txt);if(hs.length&&!open)bad('danger phrase, no warning',txt)}

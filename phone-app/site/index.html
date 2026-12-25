@@ -15,9 +15,10 @@
     <section class="screen" id="body" aria-label="Body">
       <header>
         <div><h1>Where is it?</h1><p id="bodysub">Tap the spot. Close is good enough.</p></div>
-        <button class="you" id="youb" aria-label="About you: your record"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12.5a4.2 4.2 0 1 0 0-8.4 4.2 4.2 0 0 0 0 8.4zM4 20.5c.9-3.8 4-5.6 8-5.6s7.1 1.8 8 5.6"/></svg></button>
+        <div class="tools"><button class="flip" id="listb">List<span class="sr"> of body parts</span></button><button class="you" id="youb" aria-label="About you: your record"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12.5a4.2 4.2 0 1 0 0-8.4 4.2 4.2 0 0 0 0 8.4zM4 20.5c.9-3.8 4-5.6 8-5.6s7.1 1.8 8 5.6"/></svg></button></div>
       </header>
       <div id="stage"><svg id="map" role="img" aria-label="Picture of a body. Tap the part that bothers you."></svg><div id="pins"></div><p id="loading" role="status" hidden></p>
+        <button class="flip" id="armb" hidden><span id="armt">Show arm</span></button>
         <button class="flip" id="flip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 0 1 13.5-5.8L20 8M20 4v4h-4M20 12a8 8 0 0 1-13.5 5.8L4 16M4 20v-4h4"/></svg><span id="flipt">Back</span></button>
       </div>
       <div class="hint"><button id="dayb" hidden>Quick update</button><button id="hintb">or just tell me</button></div>

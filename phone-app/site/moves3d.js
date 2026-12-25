@@ -1,8 +1,8 @@
-// Poses for the 3D human, one entry per exercise. Made by mkmoves.py from data/poses_A.js to poses_D.js: change those, not this file.
+// Poses for the 3D human, one entry per exercise. This file is the source: change the poses here.
 window.MOVES3D = {
 // The wall ends just past the fist, so the front of the shoulder and the contact both show.
 wall_press: {
-  cam: { yaw: 82, pitch: 7, at: [.1, 1.16, .1], zoom: 1.7 }, side: 'l', t: [2], hold: [.8, 4], back: [1.6],
+  cam: { yaw: 78, pitch: 8, at: [.08, 1.2, .1], zoom: 1.45 }, side: 'l', t: [2], hold: [.8, 4], back: [1.6],
   k: [
     { at: [0, .86, 0],
       B: { ft: [.1, .08] },
@@ -15,13 +15,13 @@ wall_press: {
   ],
   props: [
     { s: 'box', p: [-.14, .9, .37], k: [.82, 1.8, .05], c: '#8fa3e6' },
-    { push: [0, 0, 1], from: [.2, 1.2, .15], l: .13 },
+    { push: [0, 0, 1], from: [.3, 1.1, .1], l: .15, r: .016 },
   ],
 },
 
 // The body leans in a little at the top: that keeps the forearms on the wall while the elbows rise.
 wall_slide: {
-  cam: { yaw: 112, pitch: 7 }, t: [3], hold: [.6, 2], back: [3],
+  cam: { yaw: 112, pitch: 12, at: [0, 1.35, .1], zoom: 1.35 }, t: [3], hold: [.6, 2], back: [3],
   k: [
     { at: [0, .86, -.005],
       B: { ft: [.1, .075], arm: [.12, -.2, 1], fore: [.02, 1, .022], palm: [-1, 0, 0], grip: .1 } },
@@ -49,7 +49,7 @@ band_row: {
 },
 
 light_raise: {
-  cam: { yaw: 84, pitch: 7 }, side: 'l', t: [2], hold: [.5, 1], back: [3],
+  cam: { yaw: 100, pitch: 12, at: [.1, 1.22, .12], zoom: 1.45 }, side: 'l', t: [2], hold: [.5, 1], back: [3],
   k: [
     { at: [0, .86, 0],
       B: { ft: [.1, .08] },
@@ -101,7 +101,7 @@ doorway_stretch: {
 
 // The right hand cups the left upper arm from below, just above the elbow, and stays there.
 cross_body: {
-  cam: { yaw: 66, pitch: 14 }, deep: .1, side: 'l', t: [2.4], hold: [.6, 4], back: [2.2],
+  cam: { yaw: 112, pitch: 18, at: [.03, 1.25, 0], zoom: 1.6 }, deep: .12, side: 'l', t: [2.4], hold: [.6, 4], back: [2.2],
   k: [
     { at: [0, .86, 0],
       B: { ft: [.1, .08] },
@@ -117,7 +117,7 @@ cross_body: {
 // Both forearms turn by the same angle, so the grip width on the stick never changes.
 // The stick is three pieces: between the hands, and a stub past each hand.
 stick_turnout: {
-  cam: { yaw: 24, pitch: 24 }, side: 'l', t: [3], hold: [.6, 3], back: [3],
+  cam: { yaw: 6, pitch: 12, at: [.03, 1.2, 0], zoom: 1.7 }, deep: .2, side: 'l', t: [3], hold: [.6, 3], back: [3],
   k: [
     { at: [0, .86, 0],
       B: { ft: [.1, .08], arm: [.1, -1, .06], fore: [0, 0, 1], palm: [0, 1, 0], grip: .95 } },
@@ -135,7 +135,7 @@ stick_turnout: {
 
 // Seen from behind: the muscles that work are on the back of the shoulder.
 band_turnout: {
-  cam: { yaw: 145, pitch: 20 }, t: [2], hold: [.5, 1], back: [3],
+  cam: { yaw: 150, pitch: 12, at: [.02, 1.2, 0], zoom: 1.5 }, t: [2], hold: [.5, 1], back: [3],
   k: [
     { at: [0, .86, 0],
       B: { ft: [.1, .08], arm: [.1, -1, .06], fore: [-.12, .02, 1], palm: [0, 1, 0], grip: .9 } },
@@ -148,7 +148,7 @@ band_turnout: {
 },
 
 overhead_press: {
-  cam: { yaw: 48, pitch: 6 }, side: 'l', t: [2], hold: [.5, 1], back: [3],
+  cam: { yaw: 48, pitch: 6, at: [.08, 1.5, 0], zoom: 1.5 }, side: 'l', t: [2], hold: [.5, 1], back: [3],
   k: [
     { at: [0, .86, 0],
       B: { ft: [.1, .08] },
@@ -288,7 +288,7 @@ thumb_traps: { side: 'l', cam: { yaw: 28, pitch: 10, at: 'nk1', zoom: 2.2 }, t: 
   props: [{ s: 'box', p: [0, .38, .03], k: [.46, .08, .46], c: '#8fa3e6', soft: [0, 1, 0] }, { s: 'box', p: [0, .72, -.19], k: [.42, .3, .03], c: '#8fa3e6', soft: [0, 0, 1] },
     { s: 'box', p: [.2, .185, .23], k: [.04, .37, .04], c: '#8fa3e6' }, { s: 'box', p: [-.2, .185, .23], k: [.04, .37, .04], c: '#8fa3e6' },
     { s: 'box', p: [.2, .43, -.195], k: [.04, .86, .035], c: '#8fa3e6' }, { s: 'box', p: [-.2, .43, -.195], k: [.04, .86, .035], c: '#8fa3e6' }] },
-chair_extension: { cam: { yaw: 82, pitch: 6 }, t: [3], hold: [.5, 1.5], back: [3],
+chair_extension: { cam: { yaw: 118, pitch: 9 }, deep: .2, t: [3], hold: [.5, 1.5], back: [3],
   k: [{ at: [0, .535, 0], lean: -3, chest: [2, 0, 0], neck: [3, 0, 0],
         B: { ft: [.11, .5], hat: [.105, 1.261, -.132], elb: [1, -.1, .6], palm: [.1, 0, 1], hand: [-1, .26, -.29], scap: [-7, 0] } },
       { at: [0, .535, 0], lean: -3, back: [-2, 0, 0], chest: [-24, 0, 0], neck: [4, 0, 0],
@@ -297,28 +297,28 @@ chair_extension: { cam: { yaw: 82, pitch: 6 }, t: [3], hold: [.5, 1.5], back: [3
     { s: 'box', p: [.2, .185, .23], k: [.04, .37, .04], c: '#8fa3e6' }, { s: 'box', p: [-.2, .185, .23], k: [.04, .37, .04], c: '#8fa3e6' },
     { s: 'box', p: [.2, .43, -.158], k: [.04, .86, .035], c: '#8fa3e6' }, { s: 'box', p: [-.2, .43, -.158], k: [.04, .86, .035], c: '#8fa3e6' }] },
 // The body moves over the roller and the roller rolls along under it. The scap numbers keep the shoulders down.
-roll_upper_back: { cam: { yaw: 90, pitch: 7 }, deep: .15, t: [3], hold: [.3, .3], back: [3],
+roll_upper_back: { wide: 1, cam: { yaw: 72, pitch: 16 }, deep: .2, t: [3], hold: [.3, .3], back: [3],
   k: [{ at: [0, .23, .1], lean: -84, chest: [-6, 0, 0], neck: [10, 0, 0],
         B: { ft: [.12, .5], knee: [.03, 1, .3], hat: [.105, .2, -.72], elb: [1, .4, .5], palm: [0, 1, 0], hand: [-1, 0, -.2], scap: [-7, 0] } },
       { at: [0, .23, -.12], lean: -84, chest: [-6, 0, 0], neck: [10, 0, 0],
         B: { ft: [.12, .5], knee: [.03, 1, .3], hat: [.105, .2, -.94], elb: [1, .4, .5], palm: [0, 1, 0], hand: [-1, 0, -.2], scap: [-7, 0] } }],
   props: [{ s: 'cyl', p: [[0, .075, -.36], [0, .075, -.45]], k: [.15, .6, .15], rot: [0, 0, 90], c: '#3f59c9' }] },
-ball_back_shoulder: { side: 'l', loose: 1, cam: { yaw: 88, pitch: 4 }, t: [2], hold: [.6, 4], back: [2],
+ball_back_shoulder: { side: 'l', loose: 1, cam: { yaw: 142, pitch: 10, at: [.03, 1.2, 0], zoom: 1.5 }, deep: .04, t: [2], hold: [.6, 4], back: [2],
   k: [{ at: [0, .84, .004], turn: 22, lean: -6, B: { arm: [.1, -1, .02], fore: [.05, -1, .15] }, L: { ft: [.167, .149] }, R: { ft: [-.019, .223] } },
       { at: [0, .834, -.006], turn: 22, lean: -6.5, B: { arm: [.1, -1, .02], fore: [.05, -1, .15] }, L: { ft: [.167, .149] }, R: { ft: [-.019, .223] } }],
   props: [{ s: 'ball', p: [.065, 1.27, -.238], k: [.075, .075, .075], c: '#ff7a45' }, { s: 'box', p: [-.22, .95, -.305], k: [.9, 1.9, .06], c: '#8fa3e6' }] },
 // Turned a little to the right, so the left chest comes forward and the nose stays off the wall.
-ball_chest: { side: 'l', loose: 1, cam: { yaw: 102, pitch: 6 }, t: [3], hold: [.6, .6], back: [3],
+ball_chest: { side: 'l', loose: 1, cam: { yaw: 30, pitch: 8, at: [.03, 1.32, 0], zoom: 1.5 }, deep: .045, t: [3], hold: [.6, .6], back: [3],
   k: [{ at: [0, .857, 0], turn: -12, lean: 3, neck: [-3, 0, 0], R: { ft: [-.102, -.001] },
         L: { ft: [.094, .04], hat: [.4, 1.08, .138], elb: [.8, -1, -.6], palm: [0, 0, 1], hand: [.25, 1, 0], grip: .06 } },
       { at: [0, .857, 0], turn: -12, lean: 3, neck: [-3, 0, 0], R: { ft: [-.102, -.001] },
         L: { ft: [.094, .04], hat: [.42, 1.72, .138], elb: [1, -.6, -.6], palm: [0, 0, 1], hand: [.2, 1, 0], grip: .06 } }],
-  props: [{ s: 'ball', p: [.118, 1.382, .137], k: [.075, .075, .075], c: '#ff7a45' }, { s: 'box', p: [0, 1.05, .2045], k: [1.6, 2.1, .06], c: '#8fa3e6', a: .55 }] },
-ball_upper_back: { side: 'l', loose: 1, cam: { yaw: 122, pitch: 8 }, t: [2], hold: [.6, 4], back: [2],
+  props: [{ s: 'ball', p: [.118, 1.382, .137], k: [.075, .075, .075], c: '#ff7a45' }, { s: 'box', p: [0, 1.05, .2045], k: [1.6, 2.1, .06], c: '#8fa3e6' }] },
+ball_upper_back: { side: 'l', loose: 1, cam: { yaw: 156, pitch: 10, at: [.03, 1.2, 0], zoom: 1.5 }, deep: .04, t: [2], hold: [.6, 4], back: [2],
   k: [{ at: [0, .83, .001], lean: -6.2, neck: [5, 0, 0], B: { ft: [.1, .23], arm: [.1, -1, .02], fore: [.05, -1, .15] } },
       { at: [0, .82, -.006], lean: -6.6, neck: [5, 0, 0], B: { ft: [.1, .23], arm: [.1, -1, .02], fore: [.05, -1, .15] } }],
-  props: [{ s: 'ball', p: [.055, 1.26, -.21], k: [.075, .075, .075], c: '#ff7a45' }, { s: 'box', p: [-.22, .95, -.278], k: [.9, 1.9, .06], c: '#8fa3e6', a: .4 }] },
-cat_camel: { loose: 1, cam: { yaw: 82, pitch: 8 }, t: [2.5, 3], hold: [.3, .5, .5], back: [2.5], loop: 'round',
+  props: [{ s: 'ball', p: [.055, 1.26, -.21], k: [.075, .075, .075], c: '#ff7a45' }, { s: 'box', p: [-.22, .95, -.278], k: [.9, 1.9, .06], c: '#8fa3e6' }] },
+cat_camel: { wide: 1, loose: 1, cam: { yaw: 106, pitch: 20 }, deep: .15, t: [2.5, 3], hold: [.3, .5, .5], back: [2.5], loop: 'round',
   k: [{ at: [0, .483, 0], lean: 82.7, neck: [4, 0, 0],
         B: { thigh: [.006, -.411, 0], shin: [0, -.08, -1], knee: [0, -1, .02], toe: [0, -.45, -1], sole: [0, 1, -.45], hat: [.17, .028, .52], elb: [.35, 0, -1], palm: [0, -1, 0], hand: [.05, -.02, 1], grip: .04 } },
       { at: [0, .483, .01], lean: 52, back: [30, 0, 0], chest: [30, 0, 0], neck: [22, 0, 0],
@@ -326,7 +326,7 @@ cat_camel: { loose: 1, cam: { yaw: 82, pitch: 8 }, t: [2.5, 3], hold: [.3, .5, .
       { at: [0, .483, 0], lean: 102, back: [-26, 0, 0], chest: [-10, 0, 0], neck: [8, 0, 0],
         B: { thigh: [.006, -.411, 0], shin: [0, -.08, -1], knee: [0, -1, .02], toe: [0, -.45, -1], sole: [0, 1, -.45], hat: [.17, .028, .52], elb: [.35, 0, -1], palm: [0, -1, 0], hand: [.05, -.02, 1], grip: .04 } }],
   props: [{ s: 'box', p: [0, -.004, .15], k: [.62, .012, 1.4], c: '#b9c6f5' }] },
-bird_dog: { side: 'l', loose: 1, cam: { yaw: 78, pitch: 8 }, t: [2], hold: [.5, 3], back: [2],
+bird_dog: { wide: 1, side: 'l', loose: 1, cam: { yaw: 100, pitch: 18 }, deep: .15, t: [2], hold: [.5, 3], back: [2],
   k: [{ at: [0, .483, 0], lean: 82.7, neck: [4, 0, 0],
         B: { thigh: [.006, -.411, 0], shin: [0, -.08, -1], knee: [0, -1, .02], toe: [0, -.45, -1], sole: [0, 1, -.45], hat: [.17, .028, .52], elb: [.35, 0, -1], palm: [0, -1, 0], hand: [.05, -.02, 1], grip: .04 } },
       { at: [0, .483, 0], lean: 82.7, neck: [4, 0, 0],
@@ -335,14 +335,14 @@ bird_dog: { side: 'l', loose: 1, cam: { yaw: 78, pitch: 8 }, t: [2], hold: [.5, 
         R: { thigh: [-.006, -.411, 0], shin: [0, -.08, -1], knee: [0, -1, .02], toe: [0, -.45, -1], sole: [0, 1, -.45], hat: [-.18, .62, 1.125], elb: [-.7, -1, 0], palm: [1, 0, 0], hand: [0, .08, 1] } }],
   props: [{ s: 'box', p: [0, -.004, .15], k: [.62, .012, 1.4], c: '#b9c6f5' }] },
 // The hips move in a straight line and not in an arc: the knees sit 0.5 cm high at both ends to sink less halfway.
-rock_back: { loose: 1, cam: { yaw: 82, pitch: 8 }, t: [3], hold: [.5, 1.5], back: [3],
+rock_back: { wide: 1, loose: 1, cam: { yaw: 82, pitch: 8 }, t: [3], hold: [.5, 1.5], back: [3],
   k: [{ at: [0, .488, 0], lean: 83.4, neck: [4, 0, 0],
         B: { thigh: [.006, -.411, 0], shin: [0, -.08, -1], knee: [0, -1, .02], toe: [0, -.45, -1], sole: [0, 1, -.45], hat: [.17, .028, .52], elb: [.35, 0, -1], palm: [0, -1, 0], hand: [.05, -.02, 1], grip: .04 } },
       { at: [0, .398, -.26], lean: 76.6, back: [4, 0, 0], neck: [4, 0, 0],
         B: { thigh: [.006, -.321, .26], shin: [0, -.08, -1], knee: [0, -1, .02], toe: [0, -.45, -1], sole: [0, 1, -.45], hat: [.17, .028, .52], elb: [.35, 0, -1], palm: [0, -1, 0], hand: [.05, -.02, 1], grip: .04 } }],
   props: [{ s: 'box', p: [0, -.004, .15], k: [.62, .012, 1.4], c: '#b9c6f5' }] },
 // The second pose brings the hands up beside the knee, so they do not pass through the leg.
-knee_hug: { side: 'l', loose: 1, cam: { yaw: 74, pitch: 12 }, t: [1.8, 1, 1.6], hold: [.4, 0, .2, 4], back: [1.8, 1, 1.6],
+knee_hug: { wide: 1, side: 'l', loose: 1, cam: { yaw: 74, pitch: 12 }, t: [1.8, 1, 1.6], hold: [.4, 0, .2, 4], back: [1.8, 1, 1.6],
   k: [{ rest: ['trunk', -.006], at: [0, .1, 0], lean: -92.5, neck: [4, 0, 0],
         B: { hat: [.27, .05, -.03], elb: [1, .3, -.3], palm: [0, -1, 0], hand: [.1, -.05, 1], grip: .05 },
         L: { thigh: [-.004, .29, .292], shin: [-.022, -.379, .052], knee: [.03, 1, .3], ank: -8 }, R: { ft: [-.11, .44], knee: [-.03, 1, .3] } },
@@ -356,12 +356,12 @@ knee_hug: { side: 'l', loose: 1, cam: { yaw: 74, pitch: 12 }, t: [1.8, 1, 1.6], 
         L: { thigh: [.02, .73, -.68], shin: [0, -.2, 1], knee: [.03, 1, .3], ank: -15, hat: [.182, .46, -.21], elb: [1, .3, -.3], palm: [-.3, -1, -.1], hand: [-1, .25, .1] },
         R: { ft: [-.11, .44], knee: [-.03, 1, .3], hat: [.02, .46, -.21], elb: [-1, .3, -.3], palm: [.3, -1, -.1], hand: [1, .25, .1] } }],
   props: [{ s: 'box', p: [0, -.004, -.15], k: [.62, .012, 1.6], c: '#b9c6f5' }] },
-glute_bridge: { cam: { yaw: 78, pitch: 10 }, t: [2], hold: [.5, 2], back: [3],
+glute_bridge: { wide: 1, cam: { yaw: 78, pitch: 10 }, t: [2], hold: [.5, 2], back: [3],
   k: [{ rest: ['trunk', -.012], at: [0, .1, 0], lean: -92, neck: [4, 0, 0],
         B: { ft: [.12, .46], knee: [.05, 1, .3], hat: [.3, .035, -.02], elb: [1, -.45, 0], palm: [0, -1, 0], hand: [0, 0, 1], grip: .1 } },
       { rest: ['trunk', -.012], at: [0, .3, -.045], lean: -112, chest: [10, 0, 0], neck: [23, 0, 0], nod: -4,
         B: { ft: [.12, .46], knee: [.05, 1, .3], hat: [.3, .035, -.02], elb: [1, -.45, 0], palm: [0, -1, 0], hand: [0, 0, 1], grip: .1 } }] },
-pillow_squeeze: { cam: { yaw: 132, pitch: 28 }, t: [1.2], hold: [.8, 4], back: [1.2],
+pillow_squeeze: { wide: 1, cam: { yaw: 132, pitch: 28 }, t: [1.2], hold: [.8, 4], back: [1.2],
   k: [{ rest: ['trunk', -.012], at: [0, .1, 0], lean: -92, neck: [4, 0, 0],
         B: { ft: [.13, .46], toe: [.12, 0, 1], knee: [.17, 1, .3], hat: [.3, .035, -.02], elb: [1, -.45, 0], palm: [0, -1, 0], hand: [0, 0, 1], grip: .1 } },
       { rest: ['trunk', -.012], at: [0, .1, 0], lean: -92, neck: [4, 0, 0],
@@ -386,7 +386,7 @@ hip_push: { cam: { yaw: 155, pitch: 8 }, t: [1.4], hold: [.8, 4], back: [1.4],
         R: { hat: [-.43, 1.19, .2], elb: [-.4, -1, -.3], palm: [-1, -.35, 0], hand: [-.42, 1, .15], grip: .1 } }],
   props: [{ s: 'box', p: [-.54, .85, .1], k: [.06, 1.7, .9], c: '#8fa3e6' },
     { push: [1, 0, 0], from: [.27, .03, .04], l: .09 }, { push: [-1, 0, 0], from: [-.27, .03, .04], l: .09 }] },
-thigh_squeeze: { side: 'l', cam: { yaw: 72, pitch: 14 }, t: [1.2], hold: [.8, 4], back: [1.2],
+thigh_squeeze: { wide: 1, side: 'l', cam: { yaw: 72, pitch: 14 }, t: [1.2], hold: [.8, 4], back: [1.2],
   k: [{ rest: ['trunk', -.012], at: [0, .1, 0], lean: -92, neck: [4, 0, 0],
         B: { hat: [.3, .035, -.02], elb: [1, -.45, 0], palm: [0, -1, 0], hand: [0, 0, 1], grip: .1 },
         L: { ft: [.1, .137, .862], heel: -65, knee: [0, 1, 0], toe: [.12, 0, 1] }, R: { ft: [-.12, .46], knee: [-.05, 1, .3], toe: [-.12, 0, 1] } },
@@ -395,7 +395,7 @@ thigh_squeeze: { side: 'l', cam: { yaw: 72, pitch: 14 }, t: [1.2], hold: [.8, 4]
         L: { ft: [.1, .142, .856], heel: -72, knee: [0, 1, 0], toe: [.12, 0, 1] }, R: { ft: [-.12, .46], knee: [-.05, 1, .3], toe: [-.12, 0, 1] } }],
   props: [{ s: 'cyl', p: [.115, .057, .41], k: [.115, .27, .115], rot: [0, 0, 90], c: '#ffffff' },
     { push: [0, -1, 0], from: [.08, .4, .4], l: .12 }] },
-heel_dig: { cam: { yaw: 72, pitch: 10 }, t: [1.2], hold: [.8, 4], back: [1.2],
+heel_dig: { wide: 1, cam: { yaw: 72, pitch: 10 }, t: [1.2], hold: [.8, 4], back: [1.2],
   k: [{ rest: ['trunk', -.012], at: [0, .1, 0], lean: -92, neck: [4, 0, 0],
         B: { ft: [.11, .061, .83], heel: -25, knee: [.05, 1, 0], toe: [.12, 0, 1], hat: [.3, .035, -.02], elb: [1, -.45, 0], palm: [0, -1, 0], hand: [0, 0, 1], grip: .1 } },
       { rest: ['trunk', -.012], at: [0, .1, 0], lean: -92, neck: [4, 0, 0],
@@ -446,7 +446,7 @@ step_up: { side: 'l', cam: { yaw: 66, pitch: 8 }, t: [1.1, .9], hold: [.5, 0, .7
         B: { arm: [.14, -1, .04], fore: [.05, -1, .25], palm: [-1, 0, 0] },
         L: { ft: [.1, .12, .25] }, R: { ft: [-.1, .12, .25], heel: 0 } }],
   props: [{ s: 'box', p: [0, .06, .23], k: [.5, .12, .36], c: '#8fa3e6' }] },
-hip_flexor_stretch: { side: 'l', cam: { yaw: 50, pitch: 8 }, t: [2], hold: [.8, 4], back: [1.8],
+hip_flexor_stretch: { side: 'l', cam: { yaw: 58, pitch: 8, zoom: 1.1 }, deep: .2, t: [2], hold: [.8, 4], back: [1.8],
   k: [{ at: [0, .5, -.02], lean: -4, back: [6, 0, 0],
         L: { thigh: [0, -1, 0], shin: [0, -.1, -1], ank: -60, hat: [.2, .635, -.02], elb: [1, 0, -.6], palm: [-1, 0, 0], hand: [-.35, -.15, 1] },
         R: { ft: [-.1, .55], hat: [-.12, .56, .2], elb: [-1, 0, -.6], palm: [0, -1, 0], hand: [0, -.1, 1] } },
@@ -454,13 +454,13 @@ hip_flexor_stretch: { side: 'l', cam: { yaw: 50, pitch: 8 }, t: [2], hold: [.8, 
         L: { thigh: [0, -1, -.3], shin: [0, -.1, -1], ank: -60, hat: [.2, .62, .1], elb: [1, 0, -.6], palm: [-1, 0, 0], hand: [-.35, -.15, 1] },
         R: { ft: [-.1, .55], hat: [-.12, .56, .28], elb: [-1, 0, -.6], palm: [0, -1, 0], hand: [0, -.1, 1] } }],
   props: [{ s: 'box', p: [.085, .015, -.03], k: [.24, .03, .22], c: '#ffffff' }] },
-heel_slide: { side: 'l', cam: { yaw: 72, pitch: 12 }, t: [3], hold: [.5, .6], back: [3],
+heel_slide: { wide: 1, side: 'l', cam: { yaw: 72, pitch: 12 }, t: [3], hold: [.5, .6], back: [3],
   k: [{ rest: ['trunk', -.012], at: [0, .1, 0], lean: -92, neck: [4, 0, 0],
         B: { ft: [.1, .137, .868], heel: -65, knee: [0, 1, 0], toe: [.12, 0, 1], hat: [.3, .035, -.02], elb: [1, -.45, 0], palm: [0, -1, 0], hand: [0, 0, 1], grip: .1 } },
       { rest: ['trunk', -.012], at: [0, .1, 0], lean: -92, neck: [4, 0, 0],
         B: { ft: [.1, .137, .868], heel: -65, knee: [0, 1, 0], toe: [.12, 0, 1], hat: [.3, .035, -.02], elb: [1, -.45, 0], palm: [0, -1, 0], hand: [0, 0, 1], grip: .1 },
         L: { ft: [.1, .055, .6], heel: -20, toe: [.12, 0, 1] } }] },
-hamstring_stretch: { side: 'l', cam: { yaw: 72, pitch: 10 }, t: [2.4], hold: [.8, 4], back: [2],
+hamstring_stretch: { wide: 1, side: 'l', cam: { yaw: 72, pitch: 10 }, t: [2.4], hold: [.8, 4], back: [2],
   k: [{ rest: ['trunk', -.012], at: [0, .1, 0], lean: -92, neck: [4, 0, 0],
         L: { thigh: [0, 1, -.4], shin: [0, .05, 1], knee: [0, .2, -1], ank: -12, scap: [0, 6], hat: [.187, .39, -.1], elb: [1, .1, 0], palm: [-1, 0, -.25], hand: [-.3, 0, 1], grip: .45 },
         R: { ft: [-.11, .46], knee: [-.05, 1, .3], toe: [-.12, 0, 1], scap: [0, 6], hat: [-.012, .39, -.1], elb: [-1, .1, 0], palm: [1, 0, -.25], hand: [.3, 0, 1], grip: .45 } },
@@ -503,7 +503,7 @@ calf_stretch: { side: 'l', cam: { yaw: 98, pitch: 6 }, t: [2], hold: [.6, 4], ba
         L: { ft: [.09, -.36], toe: [0, 0, 1] }, R: { ft: [-.09, .25], toe: [0, 0, 1] } }],
   props: [{ s: 'box', p: [-.12, .9, .54], k: [.8, 1.8, .06], c: '#8fa3e6' }] },
 // Toes about a hand width from the wall; the knee just touches it.
-knee_to_wall: { side: 'l', cam: { yaw: 95, pitch: 6 }, t: [2], hold: [.4, .8], back: [2],
+knee_to_wall: { side: 'l', cam: { yaw: 112, pitch: 8 }, t: [2], hold: [.4, .8], back: [2],
   k: [{ at: [0, .82, -.12], lean: 4,
         B: { hat: [.23, 1.36, .25], elb: [.8, -1, -.2], palm: [0, -.4, 1], hand: [0, 1, .1], grip: .05 },
         L: { ft: [.09, .14], toe: [0, 0, 1] }, R: { ft: [-.09, -.3], toe: [-.1, 0, 1], heel: 8 } },
@@ -548,7 +548,7 @@ ball_glute: { side: 'l', cam: { yaw: 84, pitch: 6 }, t: [1.6], hold: [.6, 4], ba
   props: [{ s: 'ball', p: [.1, .865, -.17], k: [.08, .08, .08], c: '#ff7a45' },
           { s: 'box', p: [-.18, .9, -.24], k: [.8, 1.8, .06], c: '#8fa3e6' }] },
 // The roller travels under the body, about half as far as the body moves.
-roll_thigh: { side: 'l', cam: { yaw: 62, pitch: 14 }, t: [7], hold: [.5, .5], back: [7],
+roll_thigh: { wide: 1, side: 'l', cam: { yaw: 74, pitch: 9, zoom: 1.12 }, t: [7], hold: [.5, .5], back: [7],
   k: [{ at: [0, .2, -.02], lean: 84, back: [-10, 0, 0], chest: [-4, 0, 0], neck: [-10, 0, 0],
         B: { hat: [.17, .035, .85], elb: [.12, -1, 0], palm: [0, -1, 0], hand: [0, 0, 1], grip: .1 },
         L: { thigh: [.02, 0, -1], shin: [0, .06, -1], ank: -45 },
@@ -558,7 +558,7 @@ roll_thigh: { side: 'l', cam: { yaw: 62, pitch: 14 }, t: [7], hold: [.5, .5], ba
         L: { thigh: [.02, 0, -1], shin: [0, .06, -1], ank: -45 },
         R: { thigh: [-.33, -.33, -.88], shin: [-.05, 0, -1], ank: -55 } }],
   props: [{ s: 'cyl', p: [[.2, .06, -.14], [.2, .06, -.05]], k: [.12, .36, .12], rot: [0, 0, 90], c: '#3f59c9' }] },
-roll_hamstring: { side: 'l', cam: { yaw: 70, pitch: 12 }, t: [7], hold: [.5, .5], back: [7],
+roll_hamstring: { wide: 1, side: 'l', cam: { yaw: 74, pitch: 5, zoom: 1.1 }, t: [7], hold: [.5, .5], back: [7],
   k: [{ at: [0, .247, .07], lean: -62.5, back: [10, 0, 0], chest: [6, 0, 0], neck: [26, 0, 0],
         B: { hat: [.26, .036, -.56], elb: [.2, 0, -1], palm: [-.3, -1, .25], hand: [.8, 0, -.6], grip: .05 },
         L: { thigh: [.02, -.12, 1], shin: [0, -.13, 1], knee: [0, 1, 0], ank: -10 },
@@ -568,7 +568,7 @@ roll_hamstring: { side: 'l', cam: { yaw: 70, pitch: 12 }, t: [7], hold: [.5, .5]
         L: { thigh: [.02, -.06, 1], shin: [0, -.12, 1], knee: [0, 1, 0], ank: -10 },
         R: { ft: [-.13, .55], knee: [-.1, 1, .2] } }],
   props: [{ s: 'cyl', p: [[.2, .06, .23], [.2, .06, .15]], k: [.12, .36, .12], rot: [0, 0, 90], c: '#3f59c9' }] },
-roll_calf: { side: 'l', cam: { yaw: 70, pitch: 12 }, t: [6], hold: [.5, .5], back: [6],
+roll_calf: { wide: 1, side: 'l', cam: { yaw: 70, pitch: 12 }, t: [6], hold: [.5, .5], back: [6],
   k: [{ at: [0, .205, -.12], lean: -53.5, back: [10, 0, 0], chest: [6, 0, 0], neck: [20, 0, 0],
         B: { hat: [.26, .036, -.56], elb: [.2, 0, -1], palm: [-.3, -1, .25], hand: [.8, 0, -.6], grip: .05 },
         L: { thigh: [.02, -.08, 1], shin: [0, -.01, 1], knee: [0, 1, 0], ank: -10 }, R: { ft: [-.13, .55], knee: [-.1, 1, .2] } },
@@ -600,3 +600,182 @@ quad_stretch: { side: 'l', cam: { yaw: 78, pitch: 6 }, t: [2, 1.4], hold: [.5, .
         R: { ft: [-.09, .02], hat: [-.66, 1.27, .12], elb: [0, -.15, -1], palm: [-1, -.35, -.1], hand: [0, 1, .25], grip: .05 } }],
   props: [{ s: 'box', p: [-.722, .9, .05], k: [.06, 1.8, 1], c: '#8fa3e6' }] },
 };
+
+// ---------- the muscle pages ----------
+// Which parts of the body a page of the muscle book is about, and where to look from. p: names in the muscles layer (left and right are both lit),
+// c: camera [turn, height, distance, x, y, z], seen from the person's left. bare: the muscles on top of it are taken away, because it lies deep.
+window.BOOK3D = {
+  neck: { p: ['Sternocleidomastoid muscle', 'Splenius capitis muscle', 'Splenius colli muscle', 'Longissimus capitis muscle', 'Scalenus anterior muscle', 'Scalenus medius muscle', 'Longus colli muscle', 'Longus capitis muscle'], c: [100, 4, 1.7, 0, 1.5, 0] },
+  upper_trap: { p: ['Descending part of trapezius muscle'], c: [160, 14, 2.3, .03, 1.42, 0] },
+  middle_trap: { p: ['Transverse part of trapezius muscle', 'Rhomboid major muscle', 'Rhomboid minor muscle'], c: [172, 8, 2.3, .02, 1.32, 0] },
+  lower_trap: { p: ['Ascending part of trapezius muscle'], c: [172, 6, 2.5, .02, 1.26, 0] },
+  levator_scapulae: { p: ['Levator scapulae'], c: [140, 8, 2, .03, 1.46, 0], bare: 1 },
+  chest: { p: ['Clavicular head of pectoralis major muscle', 'Sternocostal head of pectoralis major muscle', '(Abdominal part of pectoralis major muscle)', 'Pectoralis minor muscle'], c: [14, 6, 2.3, .03, 1.3, 0] },
+  front_deltoid: { p: ['Clavicular part of deltoid muscle'], c: [30, 8, 2, .13, 1.34, 0] },
+  side_deltoid: { p: ['Acromial part of deltoid muscle'], c: [72, 8, 2, .14, 1.33, 0] },
+  rear_deltoid: { p: ['Scapular spinal part of deltoid muscle'], c: [140, 8, 2, .13, 1.33, 0] },
+  rotator_cuff: { p: ['Supraspinatus muscle', 'Infraspinatus muscle', 'Teres minor muscle', 'Subscapularis muscle'], c: [152, 12, 2, .09, 1.34, 0], bare: 1 },
+  infraspinatus: { p: ['Infraspinatus muscle'], c: [160, 8, 2, .1, 1.32, 0] },
+  lats: { p: ['Latissimus dorsi muscle', 'Teres major muscle'], c: [156, 4, 2.9, .02, 1.2, 0] },
+  biceps: { p: ['Long head of biceps brachii', 'Short head of biceps brachii', 'Brachialis muscle'], c: [24, 4, 2, .2, 1.2, 0] },
+  triceps: { p: ['Long head of triceps brachii', 'Lateral head of triceps brachii', 'Medial head of triceps brachii'], c: [146, 4, 2, .2, 1.2, 0] },
+  forearm: { p: ['Flexor carpi radialis', 'Palmaris longus muscle', 'Humeral head of flexor carpi ulnaris', 'Ulnar head of flexor carpi ulnaris', 'Humero-ulnar head of flexor digitorum superficialis', 'Superficial head of pronator teres', 'Brachioradialis muscle', 'Extensor carpi radialis longus', 'Extensor carpi radialis brevis', 'Extensor digitorum', 'Extensor digiti minimi', 'Humeral head of extensor carpi ulnaris', 'Ulnar head of extensor carpi ulnaris'], c: [40, 6, 1.9, .25, .95, .03] },
+  hand: { p: ['Abductor pollicis brevis', 'Superficial head of flexor pollicis brevis', 'Opponens pollicis muscle', 'Oblique head of adductor pollicis', 'Transverse head of adductor pollicis', 'Abductor digiti minimi of hand', 'Flexor digiti minimi of hand', 'Lumbrical muscles of hand', 'Dorsal interossei muscles of hand'], c: [16, 0, 1.2, .27, .75, .06] },
+  abs: { p: ['Rectus abdominis muscle'], c: [18, 4, 2.6, 0, 1.1, 0], bare: 1 },
+  obliques: { p: ['External abdominal oblique muscle', 'Internal abdominal oblique muscle'], c: [72, 4, 2.5, .02, 1.08, 0] },
+  deep_belly_diaphragm: { p: ['Transversus abdominis muscle', 'Diaphragm'], c: [26, 6, 2.6, 0, 1.1, 0], bare: 1 },
+  serratus_anterior: { p: ['Serratus anterior muscle'], c: [66, 6, 2.2, .06, 1.24, 0] },
+  low_back: { p: ['Iliocostalis lumborum muscle', 'Longissimus thoracis muscle', 'Spinalis thoracis muscle', 'Multifidus lumborum muscle'], c: [165, 4, 2.6, 0, 1.08, 0], bare: 1 },
+  side_low_back: { p: ['Quadratus lumborum muscle'], c: [160, 4, 2.2, .02, 1.02, 0], bare: 1 },
+  glute_max: { p: ['Gluteus maximus muscle'], c: [150, 4, 2.3, .04, .86, 0] },
+  side_glutes: { p: ['Gluteus medius muscle', 'Gluteus minimus muscle'], c: [125, 6, 2, .06, .9, 0], bare: 1 },
+  deep_rotators: { p: ['Piriformis muscle', 'Quadratus femoris muscle', 'Superior gemellus muscle', 'Inferior gemellus muscle', 'Obturator internus', 'Obturator externus'], c: [158, 2, 1.9, .05, .85, 0], bare: 1 },
+  inner_thigh: { p: ['Adductor magnus', 'Adductor longus', 'Adductor brevis', 'Gracilis muscle', 'Pectineus muscle'], c: [-14, 2, 2.6, .05, .68, 0] },
+  front_thigh: { p: ['Rectus femoris muscle', 'Vastus lateralis muscle', 'Vastus medialis muscle', 'Vastus intermedius muscle'], c: [20, 4, 2.6, .06, .66, 0] },
+  hip_flexors: { p: ['Psoas major', 'Iliacus muscle'], c: [20, 6, 2.4, .02, .97, 0], bare: 1 },
+  inner_quad: { p: ['Vastus medialis muscle'], c: [-8, 4, 1.9, .07, .56, 0] },
+  outer_thigh: { p: ['Vastus lateralis muscle', 'Tensor fasciae latae', 'Iliotibial tract'], c: [70, 4, 2.8, .07, .7, 0] },
+  hamstrings: { p: ['Long head of biceps femoris', 'Short head of biceps femoris', 'Semitendinosus muscle', 'Semimembranosus muscle'], c: [168, 4, 2.6, .05, .64, 0] },
+  calf_big: { p: ['Lateral head of gastrocnemius', 'Medial head of gastrocnemius'], c: [165, 4, 2.3, .06, .3, 0] },
+  calf_deep: { p: ['Soleus muscle', 'Calcaneal tendon'], c: [126, 4, 2.3, .06, .27, 0] },
+  shin_muscle: { p: ['Tibialis anterior muscle'], c: [30, 6, 2.3, .06, .27, 0] },
+  side_shin: { p: ['Fibularis longus muscle', 'Fibularis brevis muscle'], c: [90, 6, 2.2, .06, .26, 0] },
+  inner_ankle: { p: ['Tibialis posterior muscle'], c: [186, 4, 2.2, .06, .24, 0], bare: 1 },
+  foot_arch: { p: ['Abductor hallucis', 'Flexor digitorum brevis', 'Quadratus plantae muscle', 'Plantar aponeurosis'], c: [-62, -26, 1.2, .08, .04, .03] },
+  big_toe: { p: ['Flexor hallucis longus', 'Medial head of flexor hallucis brevis', 'Lateral head of flexor hallucis brevis', 'Extensor hallucis longus', 'Extensor hallucis brevis'], c: [-24, 14, 2, .06, .18, .02], bare: 1 }
+};
+
+// ---------- the quick tests and the hands-on checks ----------
+// Same way of writing as above, plus: lit: pages of BOOK3D (or part names) that light up, act: the colour (press, work, move), spots: a glow on the resting body where to press, touch or look,
+// key: a line about the picture when the usual one does not fit, and arrows that stay (stay: 1) and turn with the body part they belong to (own: 1). t_...: a quick test. The person's sore side is the left one here.
+{
+const M = window.MOVES3D, C = '#8fa3e6', W = '#ffffff', copy = x => JSON.parse(JSON.stringify(x)), base = (id, i = 0) => copy(M[id].k[i]), things = id => copy(M[id].props || []);
+// A pose with changes: B, L and R are added to, everything else is replaced.
+const P = (a, b = {}) => { const o = { ...copy(a), ...copy(b) }; for (const s of 'BLR') if (a[s] || b[s]) o[s] = { ...copy(a[s] || {}), ...copy(b[s] || {}) }; return o; };
+const mix = (...l) => l.reduce((a, b) => P(a, b)), box = (p, k, x = {}) => ({ s: 'box', p, k, c: C, ...x });
+// Turns a place or a direction about the upright line, for poses where the trunk turns with the arms folded.
+const spin = (v, d) => { const a = d * Math.PI / 180; return [v[0] * Math.cos(a) + v[2] * Math.sin(a), v[1], v[2] * Math.cos(a) - v[0] * Math.sin(a)]; };
+// Presses on this spot of the resting body: on = the bone it moves with, n = the way out of the skin there. Gives the arrow; the glow goes into spots.
+const press = (on, p, n, x = {}) => { const l = x.l || .07, u = Math.hypot(...n), d = n.map(v => v / u), g = l + .055; return { push: d.map(v => -v), own: 1, stay: 1, from: { on, at: p.map((v, i) => +(v + d[i] * g).toFixed(4)) }, l, r: .009, ...x }; }, glow = (...l) => l.map(p => ({ p, r: .03 }));
+const push = (from, d, x = {}) => ({ push: d, from, l: .11, r: .012, stay: 1, ...x });
+
+const DOWN = { arm: [.14, -1, -.05], fore: [.08, -1, .05], palm: [-1, 0, 0], grip: .2 }, STAND = { at: [0, .86, 0], B: { ft: [.1, .08], ...DOWN } };
+const LAP = base('head_turns'), CHAIR = things('head_turns'), FEET = { at: [0, .535, 0], B: { ft: [.11, .5] } };
+const BACK = base('glute_bridge'), FLAT = P(BACK, { B: { ft: null, thigh: [.03, .01, 1], shin: [.02, -.03, 1], knee: [.12, 1, 0], ank: -28 } }), BENT = { ft: [.12, .46], thigh: null, shin: null, knee: [.05, 1, .3], ank: null }, BENTR = { ...BENT, ft: [-.12, .46], knee: [-.05, 1, .3] };
+// On the right side, head to the person's right, so the left side is up.
+const SIDE = { rest: ['trunk', 0], at: [0, .17, 0], roll: 90, neck: [0, -8, 0], L: { arm: [.75, .12, .5], fore: [.4, -.55, .75], palm: [0, -1, 0], grip: .1 }, R: { arm: [-.5, 0, 1], fore: [-1, .05, -.35], palm: [0, 1, 0], grip: .1, thigh: [.72, 0, .7], shin: [.72, .02, -.7], knee: [.7, 0, .72], ank: -10 } };
+const LONGSIT = { at: [0, .125, 0], lean: -8, back: [6, 0, 0], neck: [8, 0, 0], B: { arm: [.3, -1, -.5], fore: [.12, -1, -.15], palm: [0, -1, 0], hand: [.4, -.1, .6], grip: .05, thigh: [.05, .02, 1], shin: [.02, -.03, 1], knee: [.05, 1, 0], ank: -8 } };
+const HIGH = { rest: ['seat', .74], at: [0, .84, 0], B: { hat: [.27, .78, -.02], elb: [1, .2, -.6], palm: [0, -1, 0], hand: [.2, -.1, 1], thigh: [.08, 0, 1], shin: [.02, -1, .03], knee: [.05, .3, 1], ank: -14 } }, TABLE = [box([0, .37, -.07], [.9, .74, .56], { soft: [0, 1, 0] })];
+const PRONE = { rest: ['trunk', 0], at: [0, .1, 0], lean: 90, B: { thigh: [.05, .01, -1], shin: [.02, -.02, -1], knee: [0, -1, 0], toe: [.05, -.35, -1], sole: [0, 1, -.35] } };
+const DESK = { at: [0, .535, 0], lean: 44, back: [14, 0, 0], chest: [8, 0, 0], neck: [6, 0, 0], B: { ft: [.12, .4] }, L: { hat: [-.09, .765, .6], elb: [1, .1, -.1], palm: [0, -1, 0], hand: [-1, 0, .15], grip: .05 }, R: { hat: [.09, .8, .52], elb: [-1, .1, -.1], palm: [0, -1, 0], hand: [1, 0, .15], grip: .05 } }, DESKS = [box([0, .39, .0], [.46, .06, .42], { soft: [0, 1, 0] }), box([0, .18, 0], [.36, .36, .32]), box([0, .72, .72], [1.1, .035, .62]), box([-.48, .35, .72], [.04, .7, .5]), box([.48, .35, .72], [.04, .7, .5])];
+const FOOTUP = P(base('sole_stretch'), { L: { hat: [.12, .75, .2] }, R: { hat: [-.14, .7, .2], elb: [-1, -.2, -.6], palm: [0, -1, 0], hand: [.2, -.1, 1], grip: .1 } }), STOOL = things('sole_stretch');
+const CROSS = (d = 0) => ({ L: { hat: spin([-.1, .93, .19], d), elb: spin([1, -.7, .5], d), palm: spin([0, 0, -1], d), hand: spin([-1, .25, -.1], d), grip: .08 }, R: { hat: spin([.1, .9, .215], d), elb: spin([-1, -.7, .5], d), palm: spin([0, 0, -1], d), hand: spin([1, .25, -.1], d), grip: .08 } });
+const HIPS = { hat: [.19, .95, -.13], elb: [1, .1, -1], palm: [0, 0, 1], hand: [-.6, -.7, .05], grip: .05 };
+const ELBOWS = { arm: [.1, -1, .03], palm: [-1, 0, 0], grip: .15 }, COUNTER = [box([0, .46, .62], [.9, .92, .3])];
+const WORK = things('wrist_hold').slice(0, 6), REST = P(base('wrist_hold'), { R: { hat: [-.12, .57, .24], elb: [-.6, -.3, -1], palm: [0, -1, 0], hand: [.1, -.12, 1] } }), HANDCAM = { yaw: 42, pitch: 18, at: 'hand.l', zoom: 2.3 };
+const HUG = P(base('knee_hug', 2), { L: { hat: [.21, .44, -.12], palm: [-.3, 1, -.1], hand: [-1, .2, .2] } }), HUGR = x => ({ thigh: [-x[0], x[1], x[2]], shin: [0, -.15, 1], knee: [-.03, 1, .3], ank: -15 });
+
+window.CHECKS3D = {
+  // ----- quick tests
+  t_arm_raise: { act: 'move', lit: ['side_deltoid', 'rotator_cuff'], cam: { yaw: 14, pitch: 6, zoom: 1.05 }, t: [2.2, 2], hold: [.5, .1, .8], back: [2, 2.2], k: [STAND, P(STAND, { B: { arm: [1, 0, .22], fore: [1, .02, .24], palm: [0, 0, 1], grip: .5 } }), P(STAND, { B: { arm: [.2, 1, .06], fore: [.06, 1, .05], palm: [-1, 0, .1], grip: .5 } })] },
+  t_arm_turnout: { act: 'move', lit: ['infraspinatus', 'front_deltoid'], cam: { yaw: 16, pitch: 16, at: [0, 1.2, .05], zoom: 1.55 }, t: [2], hold: [.6, 1.2], back: [2], k: [P(STAND, { B: { ...ELBOWS, fore: [-.05, .02, 1] } }), P(STAND, { B: { ...ELBOWS, fore: [.75, .02, .68], palm: [-.68, 0, .75] } })] },
+  t_neck_turn: { ...copy(M.head_turns), act: 'move', lit: ['neck'] },
+  t_one_leg: { ...copy(M.balance), act: 'work', lit: ['side_glutes'], cam: { yaw: 62, pitch: 8 } },
+  t_chair_stand: { ...copy(M.sit_to_stand), act: 'work', lit: ['front_thigh', 'glute_max'], t: [.8, 1.1], hold: [.3, .05, .4], back: [.9, 1.3], k: [P(base('sit_to_stand', 0), { L: { hat: [-.09, .97, -.17], elb: [1, -.7, .5], palm: [0, 0, -1], hand: [-1, .25, -.1], grip: .08 }, R: { hat: [.09, .94, -.145], elb: [-1, -.7, .5], palm: [0, 0, -1], hand: [1, .25, -.1], grip: .08 } }), P(base('sit_to_stand', 1), { L: { hat: [-.08, .97, .2], elb: [1, -.8, .3], palm: [0, .4, -1], hand: [-1, .2, 0], grip: .08 }, R: { hat: [.08, .94, .22], elb: [-1, -.8, .3], palm: [0, .4, -1], hand: [1, .2, 0], grip: .08 } }), P(base('sit_to_stand', 2), { L: { hat: [-.1, 1.255, .16], elb: [1, -.7, .5], palm: [0, 0, -1], hand: [-1, .25, -.1], grip: .08 }, R: { hat: [.1, 1.225, .185], elb: [-1, -.7, .5], palm: [0, 0, -1], hand: [1, .25, -.1], grip: .08 } })] },
+  t_heel_raise: { side: 'l', act: 'work', lit: ['calf_big', 'calf_deep'], cam: { yaw: 108, pitch: 6 }, t: [1.6], hold: [.4, .8], back: [2.4], k: [[.86, 0, 0], [.915, .03, 40]].map(([y, z, heel]) => ({ at: [.07, y, z], B: { hat: [.17, 1.24, .295], elb: [.75, -1, -.2], palm: [0, -.45, 1], hand: [-.1, .75, .65], grip: .12 }, L: { ft: [.095, .02], heel }, R: { thigh: [-.04, -1, .12], shin: [-.02, -.55, -1], ank: -30 } })), props: things('calf_raise') },
+  t_balance: { ...copy(M.balance), act: 'work', lit: ['side_shin', 'inner_ankle', 'side_glutes'], cam: { yaw: 36, pitch: 8 }, k: [0, 1].map(i => P(base('balance', i), { B: { arm: null, fore: null, hat: [.22, .93, .02], elb: [1, 0, -.6], palm: [-1, 0, 0], hand: [-.3, -.6, .5], grip: .1 } })) },
+  t_knee_to_wall: { ...copy(M.knee_to_wall), act: 'move', lit: ['calf_deep'] },
+
+  // ----- shoulder
+  move_partner_turnout: { key: 'The arrow is your hand, turning the forearm out.', side: 'l', act: 'move', lit: ['rotator_cuff'], cam: { yaw: 52, pitch: 34, at: [.12, .12, -.42], zoom: 1.9 }, wide: 1, t: [2.4], hold: [.6, 1.6], back: [2], k: [[-.05, 1, .04], [.86, .5, .04]].map((f, i) => P(BACK, { L: { hat: null, arm: [.12, .03, 1], fore: f, palm: i ? [-.5, .86, 0] : [-1, 0, 0], elb: [.2, -1, .2], grip: .2 } })), props: [press('hand.l', [.265, .78, .075], [0, 0, 1], { l: .09, stay: 0, pose: 1 }), box([.2, .015, -.3], [.13, .03, .13], { c: W })] },
+  move_shrug_lift: { act: 'work', lit: ['side_deltoid', 'upper_trap'], cam: { yaw: 180, pitch: 5, at: [0, 1.32, 0], zoom: 1.55 }, t: [2.4], hold: [.5, .8], back: [2.4], k: [STAND, P(STAND, { B: { arm: [1, -.02, .16], fore: [1, 0, .18], palm: [0, -1, 0], grip: .15, scap: [4, 0] } })] },
+  strong_turnout_push: { act: 'work', lit: ['infraspinatus', 'rear_deltoid'], cam: { yaw: 22, pitch: 16, at: [0, .92, .12], zoom: 1.6 }, k: [P(FEET, { B: { ...ELBOWS, fore: [.02, .02, 1] } })], props: [...CHAIR, push([.4, .79, .25], [-1, 0, 0]), push([-.4, .79, .25], [1, 0, 0])] },
+  strong_thumbs_up_press: { act: 'work', lit: ['side_deltoid', 'front_deltoid'], cam: { yaw: 34, pitch: 10, at: [0, 1.28, .15], zoom: 1.35 }, k: [P(STAND, { B: { arm: [.5, -.1, .87], fore: [.47, -.06, .88], palm: [-.87, 0, .5], grip: .75 } })], props: [push([.4, 1.54, .4], [0, -1, 0]), push([-.4, 1.54, .4], [0, -1, 0])] },
+  strong_slow_lower: { side: 'l', act: 'work', lit: ['side_deltoid', 'rotator_cuff'], cam: { yaw: 12, pitch: 6, at: [.18, 1.2, 0], zoom: 1.2 }, t: [2], hold: [.4, .8], back: [5], k: [STAND, P(STAND, { L: { arm: [1, .02, .2], fore: [1, .04, .24], palm: [0, -.6, .8], grip: .3 } })] },
+  press_arm_squeeze: { side: 'l', act: 'press', lit: ['biceps', 'triceps'], cam: { yaw: 82, pitch: 6, at: [.14, .92, 0], zoom: 2 }, k: [P(LAP, { L: { hat: null, arm: [.18, -1, 0], elb: [.1, 0, -1], fore: [.06, -1, .06], palm: [-1, 0, 0], grip: .15 } })], props: [...CHAIR, press('uarm.l', [.205, 1.23, .042], [0, 0, 1]), press('uarm.l', [.215, 1.23, -.05], [0, 0, -1])], spots: glow([.205, 1.23, .042], [.215, 1.23, -.05]) },
+  move_hand_up_back: { side: 'l', act: 'move', lit: ['front_deltoid', 'infraspinatus'], cam: { yaw: 158, pitch: 8, at: [.03, 1.16, 0], zoom: 1.5 }, t: [2.4], hold: [.6, 1.4], back: [2.2], k: [P(STAND, { L: { hat: [.06, .97, -.17], elb: [1, -.2, -.7], palm: [0, 0, -1], hand: [-.8, .4, 0], grip: .3 } }), P(STAND, { L: { hat: [.03, 1.13, -.175], elb: [1, -.5, -.6], palm: [0, 0, -1], hand: [-.5, .9, 0], grip: .3 } })] },
+  press_shoulder_spots: { side: 'l', act: 'press', lit: ['side_deltoid', 'front_deltoid', 'rear_deltoid'], cam: { yaw: 40, pitch: 20, at: [.13, 1, 0], zoom: 2.1 }, k: [LAP], props: [...CHAIR, press('uarm.l', [.236, 1.33, 0], [1, .15, 0]), press('uarm.l', [.2, 1.33, .055], [.35, .1, 1]), press('uarm.l', [.19, 1.33, -.065], [.4, .1, -1])], spots: glow([.236, 1.33, 0], [.2, 1.33, .055], [.19, 1.33, -.065]) },
+
+  // ----- neck
+  move_neck_look_up_lean: { side: 'l', act: 'move', lit: ['neck', 'upper_trap'], cam: { yaw: 44, pitch: 6, at: 'nk1', zoom: 2.1 }, t: [2, 1.8], hold: [.4, .3, 3], back: [1.6, 1.6], k: [LAP, P(LAP, { neck: [-34, 0, 0] }), P(LAP, { neck: [-30, 24, 0] })], props: CHAIR },
+  move_hand_on_head: { side: 'l', act: 'move', lit: ['neck', 'upper_trap'], cam: { yaw: 18, pitch: 6, at: [.04, 1.12, 0], zoom: 1.6 }, t: [2.4], hold: [.5, 4], back: [2.4], k: [LAP, P(LAP, { L: { hat: [.1, 1.445, .02], elb: [1, .1, .25], palm: [-.15, -1, 0], hand: [-1, .06, 0], grip: .1 } })], props: CHAIR },
+  move_arm_nerve_reach: { side: 'l', act: 'move', lit: ['neck', 'biceps', 'forearm'], cam: { yaw: 10, pitch: 6, at: [.2, 1.36, 0], zoom: 1.28 }, t: [2.4, 2], hold: [.6, .8, 1.6], back: [2, 2.2], k: [P(STAND, { L: { arm: [1, -.14, .05], fore: [.15, .5, 1], palm: [-.2, 1, -.4], grip: .1 } }), P(STAND, { L: { arm: [1, -.14, .05], fore: [1, -.02, .12], palm: [0, 1, .1], wr: 40, grip: .02 } }), P(STAND, { neck: [0, -28, 0], L: { arm: [1, -.14, .05], fore: [1, -.02, .12], palm: [0, 1, .1], wr: 40, grip: .02 } })] },
+  look_fist_ten: { side: 'l', act: 'move', lit: ['forearm', 'hand'], cam: HANDCAM, t: [.45], hold: [.08, .08], back: [.45], k: [P(REST, { L: { grip: 0, wr: 2 } }), P(REST, { L: { grip: 1, wr: 6 } })], props: WORK },
+  press_neck_side: { side: 'l', act: 'press', lit: ['neck', 'upper_trap'], cam: { yaw: 116, pitch: 24, at: [.02, .92, .5], zoom: 2.2 }, k: [DESK], props: [...DESKS, press('nk1', [.035, 1.49, -.055], [.3, 0, -1], { l: .06 }), press('sp5', [.075, 1.44, -.06], [.2, 1, -.6], { l: .06 })], spots: glow([.035, 1.49, -.055], [.075, 1.44, -.06]) },
+
+  // ----- upper back
+  press_upback: { side: 'l', act: 'press', lit: ['middle_trap', 'lower_trap'], cam: { yaw: 122, pitch: 24, at: [0, .85, .36], zoom: 1.7 }, k: [DESK], props: [...DESKS, press('sp5', [.045, 1.36, -.115], [.1, .1, -1]), press('sp4', [.045, 1.24, -.115], [.1, 0, -1])], spots: glow([.045, 1.36, -.115], [.045, 1.3, -.12], [.045, 1.24, -.115]) },
+  move_sit_turn: { act: 'move', lit: ['middle_trap', 'low_back', 'lats'], cam: { yaw: 24, pitch: 12, zoom: 1.12 }, loop: 'round', t: [2.6, 2.6, 2.6], hold: [.3, .8, .1, .8], back: [2.6], k: [0, 46, 0, -46].map(d => mix(FEET, CROSS(d), { back: [0, 0, d * .26], chest: [0, 0, d * .66], neck: [0, 0, d * .5] })), props: [...CHAIR, box([0, .56, .36], [.13, .13, .22], { c: W })] },
+  move_arms_held: { key: 'The arrows are your forearms, lifting both elbows.', act: 'move', lit: ['upper_trap', 'neck'], cam: { yaw: 26, pitch: 8, at: [0, 1.02, .02], zoom: 1.55 }, loop: 'round', t: [2.4, 2.4, 2.4], hold: [.2, .7, .1, .7], back: [2.4], k: [0, 46, 0, -46].map(d => P(FEET, { neck: [0, 0, d], B: { arm: [.24, -1, .12], fore: [-.45, .12, 1], palm: [-.2, -1, 0], grip: .15, scap: [9, 0] } })), props: [...CHAIR, push([.27, .55, .05], [0, 1, 0], { l: .12 }), push([-.27, .55, .05], [0, 1, 0], { l: .12 })] },
+  move_lie_flat: { wide: 1, act: 'move', lit: ['middle_trap', 'lower_trap'], deep: .3, cam: { yaw: 66, pitch: 16 }, k: [P(FLAT, { neck: [12, 0, 0] })], props: [box([0, .012, -.66], [.44, .024, .3], { c: W }), box([0, -.05, .05], [.86, .09, 1.95], { c: '#b9c6f5' })] },
+
+  // ----- arm and hand
+  press_elbow_bumps: { side: 'l', act: 'press', lit: ['forearm'], cam: { yaw: 22, pitch: 34, at: 'farm.l', zoom: 2.4 }, k: [REST], props: [...WORK, press('farm.l', [.268, 1.062, -.015], [1, 0, .5], { l: .06 }), press('farm.l', [.192, 1.062, .01], [-.8, 0, .8], { l: .06 })], spots: glow([.262, 1.062, -.02], [.2, 1.062, .005]) },
+  strong_grip_two_ways: { side: 'l', act: 'work', lit: ['forearm', 'hand'], cam: { yaw: 58, pitch: 10, at: [.12, 1.22, .16], zoom: 1.5 }, t: [2], hold: [1.6, 1.6], back: [2], k: [P(STAND, { L: { arm: [.12, -1, .02], fore: [.02, .02, 1], palm: [-1, 0, 0], grip: .8 } }), P(STAND, { L: { arm: [.14, -.12, 1], fore: [.08, -.04, 1], palm: [0, -1, 0], grip: .8 } })], props: [{ s: 'cyl', on: 'hand.l', rot: [0, 0, 99], k: [.045, .17, .045], c: '#ff7a45' }] },
+  strong_wrist_push: { side: 'l', act: 'work', lit: ['forearm'], cam: HANDCAM, k: [P(REST, { L: { grip: .85, wr: 6 } })], props: [...WORK, push([.2, .93, .36], [0, -1, 0], { l: .1 })] },
+  touch_arm_compare: { act: 'press', lit: [], cam: { yaw: 14, pitch: 20, at: [0, .85, .12], zoom: 1.45 }, k: [P(FEET, { B: { hat: [.17, .62, .3], elb: [.8, -.3, -1], palm: [0, 1, 0], hand: [.05, -.05, 1], grip: .05 } })], props: CHAIR, spots: ['', 1].flatMap(r => [[.205, 1.32, .02], [.272, 1.0, .01], [.235, .98, .03], [.33, .775, .066], [.286, .705, .088], [.23, .728, .076]].map(p => ({ p: r ? [-p[0], p[1], p[2]] : p, r: .034 }))) },
+  strong_thumb_lift: { side: 'l', act: 'work', lit: ['hand'], cam: { yaw: 40, pitch: 26, at: 'hand.l', zoom: 3 }, k: [P(REST, { L: { palm: [0, 1, 0], grip: .12, wr: 0 } })], props: [...WORK, push([.41, .9, .41], [-1, -1.1, 0], { l: .1, r: .009 })] },
+  strong_elbow_bend_straighten: { side: 'l', act: 'work', lit: ['biceps', 'triceps'], cam: { yaw: 50, pitch: 10, at: [.1, .92, .1], zoom: 1.7 }, t: [1], hold: [2.4, 2.4], back: [1], k: [P(FEET, { B: { ...ELBOWS, fore: [.02, .02, 1], palm: [0, 1, 0] } }), P(FEET, { B: { ...ELBOWS, fore: [.02, .03, 1], palm: [0, 1, 0] } })], props: [...CHAIR, push([.2, 1.0, .24], [0, -1, 0], { stay: 0, pose: 0 }), push([.2, .58, .24], [0, 1, 0], { stay: 0, pose: 1 })] },
+  look_biceps_shape: { act: 'work', lit: ['biceps'], cam: { yaw: 6, pitch: 8, at: [0, .9, .1], zoom: 1.6 }, k: [P(FEET, { B: { ...ELBOWS, arm: [.18, -1, .1], fore: [.05, .1, 1], palm: [0, 1, 0], grip: .8 } })], props: CHAIR },
+
+  // ----- chest
+  look_chest_warning: { act: 'move', lit: ['chest'], cam: { yaw: 14, pitch: 8, at: [0, .98, 0], zoom: 1.55 }, k: [LAP], props: CHAIR },
+  press_chest_wall: { side: 'l', act: 'press', lit: ['chest'], cam: { yaw: 40, pitch: 12, at: [.02, .98, .02], zoom: 1.9 }, k: [LAP], props: [...CHAIR, press('sp5', [.035, 1.29, .122], [.1, .1, 1])], spots: glow([.035, 1.33, .11], [.035, 1.29, .122], [.035, 1.25, .125]) },
+  strong_palms_together: { act: 'work', lit: ['chest', 'front_deltoid'], cam: { yaw: 22, pitch: 10, at: [0, .98, .08], zoom: 1.55 }, t: [1.6], hold: [.6, 4], back: [1.6], k: [.045, .038].map(x => P(FEET, { B: { hat: [x, .93, .27], elb: [1, -.12, .1], palm: [-1, 0, 0], hand: [0, 1, .12], grip: .02 } })), props: [...CHAIR, push([.26, 1.0, .29], [-1, 0, 0], { stay: 0, pose: 1 }), push([-.26, 1.0, .29], [1, 0, 0], { stay: 0, pose: 1 })] },
+
+  // ----- hip
+  press_side_hip: { wide: 1, side: 'l', act: 'press', lit: ['side_glutes'], cam: { yaw: 6, pitch: 24, at: [.12, .2, .05], zoom: 1.35 }, k: [P(SIDE, { L: { thigh: [.72, .06, .7], shin: [.72, 0, -.7], knee: [.7, 0, .72], ank: -10 } })], props: [box([.34, .2, .25], [.3, .12, .16], { c: W }), press('pelvis', [.168, .86, -.02], [1, 0, 0], { l: .12, r: .013 })], spots: glow([.165, .84, -.01], [.155, .87, -.05]) },
+  move_hip_turn_partner: { key: 'The arrow is your hand, swinging the foot out.', wide: 1, side: 'l', act: 'move', lit: ['deep_rotators', 'side_glutes', 'inner_thigh'], cam: { yaw: 44, pitch: 22 }, t: [2.6], hold: [.7, 1.4], back: [2.4], k: [P(FLAT, { L: { thigh: [.02, 1, .06], shin: [0, .02, 1], knee: [0, .2, -1], ank: -10 } }), P(FLAT, { L: { thigh: [.02, 1, .06], shin: [.52, .02, .86], knee: [-.5, .2, -.86], ank: -10 } })], props: [push([.2, .6, .46], [1, 0, -.35], { stay: 0, pose: 1, l: .13 })] },
+  move_figure_four: { wide: 1, side: 'l', act: 'move', lit: ['inner_thigh', 'side_glutes'], cam: { yaw: 52, pitch: 34, at: [.03, .1, .16], zoom: 1.3 }, t: [2.4], hold: [.7, 3], back: [2.4], k: [P(FLAT, { L: { thigh: [.12, .62, .6], shin: [-.42, -.32, .1], knee: [.2, .7, .6], ank: 0 } }), P(FLAT, { L: { thigh: [.76, .2, .62], shin: [-1, .03, .16], knee: [.7, .55, .45], ank: 0 } })] },
+  move_sit_back_squat: { act: 'work', lit: ['glute_max', 'inner_thigh', 'side_glutes'], cam: { yaw: 112, pitch: 9 }, t: [2.4], hold: [.5, 2], back: [2], k: [{ at: [0, .853, -.02], lean: 3, B: { ft: [.13, .08], hat: [.17, .965, .44], elb: [.8, -1, -.6], palm: [0, -1, 0], hand: [0, -.1, 1], grip: .3 } }, { at: [0, .6, -.27], lean: 38, back: [2, 0, 0], neck: [-14, 0, 0], B: { ft: [.13, .08], hat: [.17, .965, .44], elb: [.8, -1, -.6], palm: [0, -1, 0], hand: [0, -.1, 1], grip: .3 } }], props: [...COUNTER, box([0, .41, -.55], [.44, .05, .4]), box([.19, .195, -.38], [.035, .39, .035]), box([-.19, .195, -.38], [.035, .39, .035]), box([.19, .43, -.74], [.035, .86, .035]), box([-.19, .43, -.74], [.035, .86, .035]), box([0, .7, -.74], [.44, .3, .03])] },
+  strong_knee_squeeze: { ...copy(M.pillow_squeeze), act: 'work', lit: ['inner_thigh'] },
+  strong_side_leg: { wide: 1, side: 'l', act: 'work', lit: ['side_glutes'], cam: { yaw: 14, pitch: 22 }, k: [P(SIDE, { L: { thigh: [1, .24, -.02], shin: [1, .24, -.04], knee: [0, .05, 1], ank: 0 } })], props: [push([.4, .62, 0], [0, -1, 0], { l: .14, r: .013 })] },
+  move_leg_off_bed: { wide: 1, side: 'l', act: 'work', lit: ['hip_flexors', 'front_thigh'], cam: { yaw: 68, pitch: 14 }, t: [2], hold: [.6, 2], back: [2], k: [P(FLAT, { R: BENTR }), P(FLAT, { R: BENTR, L: { thigh: [.03, .3, 1], shin: [.02, .28, 1], ank: -10 } })] },
+
+  // ----- thigh
+  press_sit_bone: { wide: 1, side: 'l', act: 'press', lit: ['hamstrings'], cam: { yaw: 150, pitch: 20, at: [.02, .2, 0], zoom: 1.5 }, k: [P(SIDE, { L: { thigh: [.12, .04, 1], shin: [1, .02, .1], knee: [-.6, 0, 1], ank: -10 }, R: { thigh: [1, 0, .12], shin: [1, .02, -.2], knee: [0, 0, 1] } })], props: [press('thigh.l', [.085, .775, -.1], [.1, -.5, -1], { l: .11, r: .012 }), press('thigh.l', [.09, .6, -.095], [0, 0, -1], { l: .09 })], spots: glow([.085, .775, -.1], [.09, .69, -.1], [.09, .6, -.095]) },
+  move_hug_and_straighten: { ...copy(M.hamstring_stretch), act: 'move', lit: ['hamstrings'], k: [0, 1].map(i => P(base('hamstring_stretch', i), { R: { ft: null, toe: null, thigh: [-.03, .01, 1], shin: [-.02, -.03, 1], knee: [-.12, 1, 0], ank: -28 } })) },
+  strong_shoe_off: { key: 'The arrow shows which way to pull.', side: 'l', act: 'work', lit: ['hamstrings'], cam: { yaw: 118, pitch: 10 }, k: [{ at: [-.02, .85, 0], B: DOWN, L: { ft: [.13, .075], toe: [.72, 0, .7], knee: [.6, 0, .8] }, R: { ft: [-.05, .1], arm: null, fore: null, hat: [-.5, 1.2, .16], elb: [-.4, -1, -.3], palm: [-1, -.35, 0], hand: [-.42, 1, .15], grip: .1 } }], props: [box([-.62, .85, .1], [.06, 1.7, .8]), push([.2, .06, .1], [-.3, .05, -1], { l: .12 })] },
+  strong_front_thigh: { side: 'l', act: 'work', lit: ['front_thigh'], cam: { yaw: 62, pitch: 10 }, k: [P(HIGH, { L: { shin: [.04, -.2, 1], ank: 0 } })], props: [...TABLE, push([.12, .99, .74], [0, -1, .12], { l: .13, r: .013 })] },
+  touch_thigh: { wide: 1, act: 'press', lit: [], cam: { yaw: 40, pitch: 40, at: [0, .1, .16], zoom: 1.35 }, k: [FLAT], spots: [1, -1].flatMap(s => [[.15 * s, .66, .0], [.1 * s, .66, .08], [.035 * s, .66, .02]].map(p => ({ p, r: .042 }))) },
+  look_thigh_bruise: { act: 'move', lit: ['hamstrings', 'front_thigh'], cam: { yaw: 128, pitch: 4, at: [0, .62, 0], zoom: 1.7 }, k: [STAND] },
+
+  // ----- knee
+  move_hip_or_knee: { wide: 1, side: 'l', act: 'move', lit: ['front_thigh', 'deep_rotators'], cam: { yaw: 48, pitch: 20 }, t: [1.6, 2.4, 2.2], hold: [.5, .8, .5, 1.2], back: [1.6, 2.2, 2], k: [P(FLAT, { L: { thigh: [.03, .19, 1], shin: [.02, -.24, 1], ank: -14 } }), P(FLAT, { L: { thigh: [.03, .19, 1], shin: [.02, .02, 1], ank: -14 } }), P(FLAT, { L: { thigh: [.02, 1, .06], shin: [0, .02, 1], knee: [0, .2, -1], ank: -10 } }), P(FLAT, { L: { thigh: [.02, 1, .06], shin: [.5, .02, .87], knee: [-.5, .2, -.86], ank: -10 } })], props: [{ s: 'cyl', p: [.11, .055, .41], k: [.11, .26, .11], rot: [0, 0, 90], c: W }] },
+  move_slow_squat_point: { act: 'work', lit: ['front_thigh'], cam: { yaw: 52, pitch: 8 }, t: [2.4], hold: [.5, 2], back: [2], k: [{ at: [0, .853, -.01], B: { ft: [.11, .08], ...DOWN }, R: { arm: null, fore: null, hat: [-.42, .97, .16], elb: [-.4, -.6, -1], palm: [0, -1, 0], hand: [-.2, -.1, 1], grip: .1 } }, { at: [0, .68, -.12], lean: 16, neck: [6, 0, 0], B: { ft: [.11, .08], ...DOWN }, L: { arm: null, fore: null, hat: [.12, .66, .21], elb: [1, .1, -.4], palm: [0, -.4, -1], hand: [-.05, -1, .35], grip: .3 }, R: { arm: null, fore: null, hat: [-.42, .97, .16], elb: [-.4, -.6, -1], palm: [0, -1, 0], hand: [-.2, -.1, 1], grip: .1 } }], props: [box([-.56, .465, .16], [.36, .93, .5]), box([0, .85, -.52], [1, 1.7, .05])] },
+  press_below_kneecap: { side: 'l', act: 'press', lit: ['Patella', 'Rectus femoris muscle'], cam: { yaw: 52, pitch: 24, at: 'shin.l', zoom: 2.3 }, k: [LONGSIT], props: [press('shin.l', [.085, .405, .036], [0, 0, 1])], spots: glow([.085, .41, .02], [.085, .385, .02]) },
+  press_outer_knee: { side: 'l', act: 'press', lit: ['Iliotibial tract'], cam: { yaw: 82, pitch: 10, at: 'shin.l', zoom: 1.7 }, t: [2.6], hold: [.6, .8], back: [2.6], k: [P(LAP, { L: { ft: [.11, .42] } }), P(LAP, { L: { ft: [.11, .8], heel: -6 } })], props: [box([0, .3, -.12], [1, .3, .66], { soft: [0, 1, 0] }), press('thigh.l', [.138, .468, -.022], [1, 0, .1])], spots: glow([.13, .468, -.022]) },
+  look_knee_flat: { wide: 1, act: 'move', lit: ['Patella'], cam: { yaw: 84, pitch: 7, at: [0, .12, .45], zoom: 1.7 }, k: [P(FLAT, { B: { thigh: [.03, .035, 1], shin: [.02, .035, 1], ank: -20 } })], props: [{ s: 'cyl', p: [0, .045, .82], k: [.09, .46, .09], rot: [0, 0, 90], c: W }] },
+  look_knee_heat: { act: 'press', lit: ['Patella'], cam: { yaw: 18, pitch: 42, at: [0, .1, .4], zoom: 1.8 }, k: [LONGSIT], spots: [1, -1].flatMap(s => [[.05 * s, .447, .01], [.117 * s, .447, .01]].map(p => ({ p, r: .024 }))) },
+  move_one_leg_step: { side: 'l', act: 'work', lit: ['front_thigh', 'side_glutes'], cam: { yaw: 26, pitch: 8 }, t: [2.8], hold: [.5, .5], back: [2.2], k: [{ at: [.05, 1.015, 0], B: DOWN, L: { ft: [.09, .16, .06] }, R: { ft: [-.1, .17, .07], arm: null, fore: null, hat: [-.4, 1.13, .16], elb: [-.4, -1, -.4], palm: [0, -1, 0], hand: [-.1, -.1, 1], grip: .6 } }, { at: [.045, .875, -.05], lean: 8, neck: [-4, 0, 0], B: DOWN, L: { ft: [.09, .16, .06] }, R: { ft: [-.1, .05, .36], heel: -14, arm: null, fore: null, hat: [-.4, 1.13, .16], elb: [-.4, -1, -.4], palm: [0, -1, 0], hand: [-.1, -.1, 1], grip: .6 } }], props: [box([0, .08, -.02], [.7, .16, .32]), box([0, .16, -.32], [.7, .32, .3]), { s: 'cyl', p: [-.4, 1.1, .1], k: [.035, .9, .035], rot: [84, 0, 0], c: C }, { s: 'cyl', p: [-.4, .54, .44], k: [.035, 1.08, .035], c: C }] },
+
+  // ----- lower leg and foot
+  press_achilles_pinch: { side: 'l', act: 'press', lit: ['calf_deep'], cam: { yaw: -40, pitch: 22, at: 'foot.l', zoom: 2.1 }, k: [FOOTUP], props: [...STOOL, press('shin.l', [.1, .11, -.08], [1, 0, -.1], { l: .06 }), press('shin.l', [.066, .11, -.08], [-1, 0, -.1], { l: .06 })], spots: glow([.083, .11, -.085], [.083, .16, -.085]) },
+  press_shin_edge: { side: 'l', act: 'press', lit: ['shin_muscle'], cam: { yaw: -30, pitch: 26, at: 'shin.l', zoom: 1.9 }, k: [FOOTUP], props: [...STOOL, press('shin.l', [.056, .2, -.002], [-1, 0, .25])], spots: glow([.056, .16, -.004], [.056, .2, -.002], [.054, .25, 0]) },
+  press_heel_spot: { side: 'l', act: 'press', lit: ['Plantar aponeurosis'], cam: { yaw: -72, pitch: 8, at: 'foot.l', zoom: 2.3 }, k: [FOOTUP], props: [...STOOL, press('foot.l', [.074, .002, -.045], [0, -1, 0])], spots: glow([.074, .012, -.045]) },
+  touch_toes: { act: 'press', lit: [], cam: { yaw: 14, pitch: 34, at: [0, .13, .84], zoom: 2.9 }, wide: 1, k: [P(FLAT, { B: { ank: -14 } })], spots: [1, -1].flatMap(s => [[.08 * s, .015, .128], [.12 * s, .012, .124], [.143 * s, .012, .092], [.085 * s, .06, .03], [.135 * s, .014, .03]].map(p => ({ p, r: .02 }))) },
+  look_calf_size: { key: 'The orange rings show where the tape goes.', act: 'move', lit: ['calf_big', 'calf_deep'], cam: { yaw: 66, pitch: 10, at: [0, .32, .32], zoom: 1.9 }, k: [LAP], props: [...CHAIR, { s: 'cyl', on: 'shin.l', at: [.092, .315, -.052], k: [.122, .014, .132], c: '#ff7a45' }, { s: 'cyl', on: 'shin.r', at: [-.092, .315, -.052], k: [.122, .014, .132], c: '#ff7a45' }] },
+  move_foot_reach: { side: 'l', act: 'work', lit: ['side_shin', 'inner_ankle', 'side_glutes'], cam: { yaw: 6, pitch: 12 }, t: [2.2], hold: [.5, .8], back: [2], k: [{ at: [.05, .85, 0], B: { hat: [.22, .93, .02], elb: [1, 0, -.6], palm: [-1, 0, 0], hand: [-.3, -.6, .5], grip: .1 }, L: { ft: [.09, .08] }, R: { ft: [-.1, .02, -.02], heel: 18 } }, { at: [.06, .765, -.02], lean: 20, neck: [-8, 0, 0], B: { hat: [.24, .83, .03], elb: [1, 0, -.6], palm: [-1, 0, 0], hand: [-.3, -.6, .5], grip: .1 }, L: { ft: [.09, .08] }, R: { ft: [-.46, .01, -.42], heel: 34 } }], props: [box([.62, .46, .05], [.4, .92, .7]), box([.09, .002, -.05], [.2, .004, .03], { c: '#ff7a45' })] },
+  strong_ankle_out: { side: 'l', act: 'work', lit: ['side_shin'], cam: { yaw: 44, pitch: 18, at: 'foot.l', zoom: 2 }, wide: 1, k: [P(FLAT, { B: { ank: -8 } })], props: [press('foot.l', [.142, .02, .08], [1, .1, 0], { l: .09, r: .01 })] },
+
+  // ----- back and belly
+  move_back_pressups: { wide: 1, act: 'move', lit: ['low_back'], cam: { yaw: 72, pitch: 16 }, t: [2.2], hold: [.6, .8], back: [2.2], k: [P(PRONE, { neck: [-6, 0, 0], B: { hat: [.23, .035, .5], elb: [.6, 1, -.6], palm: [0, -1, 0], hand: [0, 0, 1], grip: .04 } }), P(PRONE, { rest: null, at: [0, .105, 0], lean: 78, back: [-34, 0, 0], chest: [-14, 0, 0], neck: [-8, 0, 0], B: { hat: [.23, .035, .5], elb: [.5, .3, -1], palm: [0, -1, 0], hand: [0, 0, 1], grip: .04 } })] },
+  move_back_knee_hugs: { wide: 1, act: 'move', lit: ['low_back', 'glute_max'], cam: { yaw: 70, pitch: 14 }, t: [2, 2], hold: [.6, .1, .8], back: [1.8, 1.8], k: [BACK, P(BACK, { B: { ft: null, thigh: [.12, .95, -.1], shin: [0, -.25, 1], knee: [.05, 1, .3], ank: -10, hat: [.25, .33, -.03], elb: [1, .1, -.6], palm: [-1, .4, 0], hand: [-.5, .5, .8], grip: .3 } }), P(BACK, { lean: -96, back: [6, 0, 0], B: { ft: null, thigh: [.16, .74, -.66], shin: [0, -.2, 1], knee: [.05, 1, .3], ank: -15, hat: [.25, .37, -.16], elb: [1, .1, -.6], palm: [-1, .4, 0], hand: [-.6, .4, .8], grip: .3 } })] },
+  move_back_which_way: { act: 'move', lit: ['low_back'], cam: { yaw: 122, pitch: 8 }, loop: 'round', t: [2.4, 2.4, 2, 2, 2.2], hold: [.3, .6, .2, .6, .2, .6], back: [2.2], k: [STAND, { at: [0, .845, -.09], lean: 40, back: [34, 0, 0], chest: [12, 0, 0], neck: [6, 0, 0], B: { ft: [.1, .08], arm: [.06, -1, .06], fore: [.03, -1, .1], palm: [0, 0, -1], grip: .05 } }, STAND, { at: [0, .855, .03], lean: -8, back: [-16, 0, 0], chest: [-8, 0, 0], neck: [-6, 0, 0], B: { ft: [.1, .08], ...HIPS, hat: [.17, .97, -.16] } }, STAND, { at: [-.03, .858, 0], back: [0, 24, 0], chest: [0, 10, 0], neck: [0, 4, 0], B: { ft: [.1, .08], ...DOWN }, L: { arm: [.12, -1, .04], fore: [-.02, -1, .06] } }] },
+  move_back_walk_then_sit: { act: 'move', lit: ['low_back'], cam: { yaw: 58, pitch: 8 }, t: [1.2, 1.6], hold: [2, .1, 3], back: [1, 1.4], k: [P(base('sit_to_stand', 2), { B: { hat: null, ...DOWN } }), P(base('sit_to_stand', 1), { B: { hat: null, arm: [.1, -1, .35], fore: [0, -.7, 1], palm: [-1, 0, 0], grip: .2 } }), { at: [0, .563, -.36], lean: 30, back: [16, 0, 0], chest: [6, 0, 0], neck: [-6, 0, 0], B: { ft: [.12, .02], hat: [.03, .64, .16], elb: [1, -.9, -.3], palm: [-.3, -1, 0], hand: [-.4, -.5, .7], grip: .2 } }], props: things('sit_to_stand') },
+  strong_heel_toe_walk: { act: 'work', lit: ['shin_muscle', 'calf_big', 'calf_deep'], cam: { yaw: 66, pitch: 6, at: [0, .24, .02], zoom: 2.5 }, t: [1.6], hold: [1.4, 1.4], back: [1.6], k: [{ at: [0, .868, -.05], lean: 6, B: { ft: [.1, .075, .1], heel: -30, ...DOWN } }, { at: [0, .915, .04], B: { ft: [.1, .03], heel: 38, ...DOWN } }], props: [box([-.55, .85, .05], [.05, 1.7, 1])] },
+  touch_legs_light: { wide: 1, act: 'press', lit: [], cam: { yaw: 34, pitch: 36, at: [0, .1, .42], zoom: 1.35 }, k: [FLAT], spots: [1, -1].flatMap(s => [[.1 * s, .68, .06], [.045 * s, .44, .0], [.055 * s, .08, -.02], [.085 * s, .06, .03], [.135 * s, .014, .04]].map(p => ({ p, r: .026 }))) },
+  strong_big_toe: { act: 'work', lit: ['shin_muscle', 'big_toe'], cam: { yaw: 30, pitch: 26, at: [0, .13, .82], zoom: 2.6 }, wide: 1, k: [P(FLAT, { B: { ank: 0, curl: 26 } })], props: [1, -1].map(s => press(s > 0 ? 'toe.l' : 'toe.r', [.08 * s, .03, .12], [0, 1, .2], { l: .07 })) },
+  move_leg_raise_alone: { wide: 1, side: 'l', act: 'move', lit: ['hamstrings', 'low_back'], cam: { yaw: 70, pitch: 12 }, t: [3], hold: [.6, 1.4], back: [3], k: [P(FLAT, { R: BENTR }), P(FLAT, { R: BENTR, L: { thigh: [.03, 1, .9], shin: [.02, 1, .92], knee: [0, .7, -.9], ank: -6 } })] },
+  press_back_beside_spine: { wide: 1, side: 'l', act: 'press', lit: ['low_back'], cam: { yaw: 60, pitch: 36, at: [0, .12, .1], zoom: 1.4 }, k: [P(PRONE, { lean: 88, back: [3, 0, 0], B: { arm: [.7, -.05, .7], fore: [-.35, 0, 1], palm: [0, -1, 0], grip: .05 } })], props: [box([0, .02, .16], [.42, .05, .24], { c: W }), press('sp2', [.045, 1.06, -.105], [.1, 0, -1], { l: .09, r: .011 })], spots: glow([.045, 1.1, -.105], [.045, 1.06, -.105], [.045, 1.02, -.11]) },
+  press_belly_tense: { wide: 1, act: 'press', lit: ['abs'], cam: { yaw: 64, pitch: 22, at: [0, .16, -.22], zoom: 1.35 }, t: [1.8], hold: [.7, 3], back: [1.8], k: [BACK, P(BACK, { back: [8, 0, 0], chest: [22, 0, 0], neck: [16, 0, 0] })], props: [press('sp1', [.045, 1.03, .112], [0, 0, 1], { l: .1, r: .011 })], spots: glow([.045, 1.03, .112]) },
+  look_belly_lump: { act: 'move', lit: ['abs', 'obliques'], cam: { yaw: 12, pitch: 5, at: [0, 1.0, 0], zoom: 1.75 }, k: [STAND], spots: [[.075, .905, .1], [-.075, .905, .1], [0, 1.05, .115]].map(p => ({ p, r: .06 })) },
+};
+// The same position asked for another part of the body.
+const K = window.CHECKS3D;
+K.move_hand_on_head_arm = { ...K.move_hand_on_head, lit: ['forearm', 'biceps', 'triceps'] };
+K.move_back_then_hip = { act: 'move', lit: ['glute_max', 'side_glutes'], cam: { yaw: 108, pitch: 8 }, t: [2.2], hold: [.6, .8], back: [2], k: [P(STAND, { B: { arm: null, fore: null, ...HIPS } }), copy(K.move_back_which_way.k[3])], props: [box([-.62, .4, .1], [.4, .8, .8])] };
+K.move_slump_thigh = { side: 'l', act: 'move', lit: ['hamstrings'], cam: { yaw: 74, pitch: 8 }, t: [1.8, 1.4], hold: [.5, 1, 1.4], back: [1.6, 1.4], k: [[8, 0], [8, 1], [40, 1]].map(([n, up]) => P(LAP, { lean: -10, back: [18, 0, 0], chest: [16, 0, 0], neck: [n, 0, 0], B: { hat: [.12, .62, .17] }, L: up ? { ft: null, thigh: [.05, .02, 1], shin: [.02, -.22, 1], knee: [.05, 1, 0], ank: -4 } : {} })), props: CHAIR.slice(0, 1).concat(CHAIR.slice(2, 4)) };
+K.move_back_then_shin = { act: 'move', lit: ['calf_big', 'shin_muscle'], cam: { yaw: 70, pitch: 8 }, t: [2.2], hold: [.6, .8], back: [2.2], k: [P(LAP, { lean: -12, back: [18, 0, 0], chest: [16, 0, 0], neck: [2, 0, 0], B: { hat: [.12, .62, .17] } }), P(LAP, { lean: 6, back: [-10, 0, 0], chest: [-6, 0, 0] })], props: CHAIR };
+K.move_hip_turn_for_knee = { act: 'move', lit: ['deep_rotators', 'side_glutes', 'Patella'], cam: { yaw: 0, pitch: 6 }, t: [1.8], hold: [.6, 3], back: [1.8], k: [P(HIGH, { B: { thigh: [-.05, 0, 1], knee: [0, .3, 1] } }), P(HIGH, { B: { thigh: [-.05, 0, 1], shin: [.62, -.8, .03], knee: [0, .3, 1] } })], props: TABLE };
+}
