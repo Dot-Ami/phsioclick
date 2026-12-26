@@ -1,6 +1,6 @@
 // The closest matches among all problems, their pages, and what an open question about a danger sign holds back.
 // SITE=<copy> node urgent9.cjs [data now hold yes keep change both pages pain]. Exit code 1 when something is wrong. On rev3 every part must fail.
-process.env.WAIT=process.env.WAIT||'7000';const h=require('./h.cjs'),fs=require('fs'),path=require('path'),{run,seed,st,day,rec,knee}=h,SITE=process.env.SITE,SHOT=process.env.SHOTS;let n=0,bad=0;
+process.env.WAIT=process.env.WAIT||'7000';const h=require('./h.cjs'),fs=require('fs'),path=require('path'),{run,seed,st,day,rec,knee}=h,SITE=(process.env.SITE||__dirname+'/../site'),SHOT=process.env.SHOTS;let n=0,bad=0;
 const ok=(t,v,x='')=>{n++;if(!v){bad++;console.log('BAD',t,'::',(typeof x==='string'?x:JSON.stringify(x)||'').slice(0,600))}},W=(p,t=220)=>p.waitForTimeout(t),one=t=>t.replace(/\s*\n+\s*/g,' | ');
 const A=(o={})=>({onset:'gradual',since:'long',worse:['overhead'],where:['area'],settle:'hours',rest:'some',morning:'short',age:'mid',limit:'x',tried:['none'],...o});
 const sh=(o={})=>knee({id:'w1',title:'Right shoulder, aches',region:'shoulder',side:'right',zones:['deltoid-lateral|right'],feel:['aches','stiff'],a:A({helped:'stuck'}),limit:'x',...o});

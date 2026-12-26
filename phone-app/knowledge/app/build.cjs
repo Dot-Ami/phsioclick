@@ -5,7 +5,7 @@
 const fs = require('fs'), path = require('path'), N = path.join(__dirname, '..') + '/', OUT = path.resolve(process.argv[2]) + '/', J = f => JSON.parse(fs.readFileSync(N + f)); global.window = globalThis;
 const S = x => JSON.stringify(x), put = (f, t) => { fs.mkdirSync(path.dirname(OUT + f), { recursive: true }); fs.writeFileSync(OUT + f, t); console.log(f, (t.length / 1024).toFixed(0) + ' KB'); };
 const caps = {}, goals = []; for (const f of fs.readdirSync(N + 'goals').sort((a, b) => a.localeCompare(b, 'en', { numeric: true }))) f.startsWith('caps') ? Object.assign(caps, J('goals/' + f)) : goals.push(...J('goals/' + f));
-const moves = {}; for (const f of fs.readdirSync(N + 'mv').filter(f => /^new_.*\.js$/.test(f)).sort()) { window.NEWMOVES = {}; require(N + 'mv/' + f); Object.assign(moves, window.NEWMOVES); } require(N + 'mv/old_tags.js');
+const moves = {}; for (const f of fs.readdirSync(N + 'exercises').filter(f => /^new_.*\.js$/.test(f)).sort()) { window.NEWMOVES = {}; require(N + 'exercises/' + f); Object.assign(moves, window.NEWMOVES); } require(N + 'exercises/old_tags.js');
 const HEAD = '// Made by knowledge/app/build.cjs from the lists in knowledge/. Do not change it here.\n', strip = (o, ...k) => Object.fromEntries(Object.entries(o).filter(([q]) => !k.includes(q)));
 put('goaldata.js', HEAD + 'window.GOALDATA = ' + S({ caps, goals, parts: Object.fromEntries(Object.entries(J('muscles_ids.json')).map(([k, v]) => [k, v.p])), tags: { ...window.OLDTAGS, ...Object.fromEntries(Object.entries(moves).map(([id, m]) => [id, strip(m, 'pose', 'info', 'how', 'works', 'easier', 'name')])) } }) + ';\n');
 put('moves2.js', HEAD + 'window.MOVES2 = {\n' + Object.entries(moves).map(([id, m]) => `${S(id)}: ${S({ name: m.name, how: m.how, works: m.works, easier: m.easier, ...(m.each ? { side: 'each' } : {}), ...(m.dose.hold ? { hold: 1 } : {}), ...(m.dose.min ? { mins: 1 } : {}) })}`).join(',\n') + '\n};\n'
@@ -19,5 +19,5 @@ const vocab = Object.fromEntries(Object.entries(big.v).map(([k, v]) => [k, CARE.
 put('data/issues.json', S({ v: vocab, places: big.places, list: lite, pat: J('arena/patterns.json') })); for (const a in text) put(`data/more_${a}.json`, S(text[a]));
 put('data/look.json', S(CARE.looks(J('links/look_for.json'))));
 const L = J('arena/links.json');
-put('data/system.json', S({ links: L.links, condmap: L.names, groups: J('arena/groups.json'), ways, phys: J('phys/phys.json'), names: { jaw: 'chewing muscles', pelvic_floor: 'pelvic floor muscles' }, weights: fs.existsSync(N + 'arena/weights.json') ? J('arena/weights.json') : null }));
+put('data/system.json', S({ links: L.links, condmap: L.names, groups: J('arena/groups.json'), ways, phys: J('physics/phys.json'), names: { jaw: 'chewing muscles', pelvic_floor: 'pelvic floor muscles' }, weights: fs.existsSync(N + 'arena/weights.json') ? J('arena/weights.json') : null }));
 console.log(`care: ${Object.keys(care).length} problems have a record. Of ${all.filter(c => c.urgent >= 2).length} that need a doctor soon, ${all.filter(c => c.urgent >= 2 && !c.ok).length} have none`);

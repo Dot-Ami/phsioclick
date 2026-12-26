@@ -4,6 +4,12 @@
 
 ---
 
+## Active work: the new phone app
+
+The work since December 2026 is **Dot Body** in `phone-app/`. Start with [`phone-app/HANDOFF.md`](./phone-app/HANDOFF.md), then [`phone-app/TASKS.md`](./phone-app/TASKS.md). Everything below is about the older web app, which nobody is changing now.
+
+---
+
 ## Project at a glance
 
 **Dot Body Map** — interactive anatomical atlas for workout planning, tight/weak awareness, and body balance. React + Vite + Tailwind, localStorage persistence (`dot-body-map-v3`, schema v3 as of Stage 02-B / F1).

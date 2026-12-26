@@ -5,6 +5,10 @@
 
 ---
 
+> **New work happens in [`phone-app/`](./phone-app/HANDOFF.md), not in the web app below.** Since December 2026 the owner is building a new phone app, "Dot Body", from scratch. If the request is about the phone app, the coach, issues, goals or the 3D body, read `phone-app/HANDOFF.md` and `phone-app/TASKS.md` and skip the stages. The rest of this file is about the older web app in `bodymap-app/`, which stays as it is.
+
+---
+
 ## You are working on: Dot Body Map
 
 A React + Vite + Tailwind web app built around a high-resolution anatomical atlas.

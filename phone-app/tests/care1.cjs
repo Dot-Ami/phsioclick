@@ -1,6 +1,6 @@
 // How fast each problem needs care, what its page says before care, its look-alikes, the words for places and signs, and "how does this affect that?" for every risk.
 // SITE=<copy> node care1.cjs. Exit code 1 when something is wrong. Without cond_care records in the data most of the first part must fail.
-const { chromium } = require('playwright'), http = require('http'), fs = require('fs'), path = require('path'), SITE = process.env.SITE, SHOT = process.env.SHOTS; let n = 0, bad = 0; const ok = (t, v, x = '') => { n++; if (!v) { bad++; console.log('BAD', t, typeof x === 'string' ? x.slice(0, 700) : JSON.stringify(x).slice(0, 700)); } };
+const { chromium } = require('playwright'), http = require('http'), fs = require('fs'), path = require('path'), SITE = (process.env.SITE||__dirname+'/../site'), SHOT = process.env.SHOTS; let n = 0, bad = 0; const ok = (t, v, x = '') => { n++; if (!v) { bad++; console.log('BAD', t, typeof x === 'string' ? x.slice(0, 700) : JSON.stringify(x).slice(0, 700)); } };
 const J = f => JSON.parse(fs.readFileSync(path.join(SITE, 'data', f + '.json'))), I = J('issues'), by = Object.fromEntries(I.list.map(c => [c.id, c])), M = {}; for (const f of fs.readdirSync(SITE + '/data')) if (/^more_/.test(f)) Object.assign(M, J(f.slice(0, -5)));
 const speed = c => c.urgent === 3 ? 4 : c.urgent === 2 ? c.today ? 3 : 2 : c.urgent === 1 ? 1 : 0, some = l => `${l.length}: ${l.slice(0, 6).join(' | ')}`;
 (async () => {

@@ -39,7 +39,7 @@ function twoSpeeds(r, s) {
 }
 return twoSpeeds;
 })();
-const path = require('path'), CARE = require('./care.cjs'), { J, N } = CARE, fs = require('fs'), args = process.argv.slice(2), SITE = path.resolve(args.find(a => a !== 'all') || process.env.SITE || N + '../fx/w3'), { speed, when } = require(SITE + '/system.js');
+const path = require('path'), CARE = require('./care.cjs'), { J, N } = CARE, fs = require('fs'), args = process.argv.slice(2), SITE = path.resolve(args.find(a => a !== 'all') || process.env.SITE || N + '../site'), { speed, when } = require(SITE + '/system.js');
 if (!when) { console.error(`STOP: ${SITE}/system.js does not know the four speeds yet.`); process.exit(1); }
 const big = J('arena/big_full.json'), ways = Object.fromEntries(fs.readFileSync(N + 'ways.txt', 'utf8').split('\n').filter(l => l && l[0] !== '#').map(l => l.split('|'))), { care, bad } = CARE.read(big.list, ways, big.v), all = big.list.map(c => CARE.lay(c, care[c.id], big.v)), by = Object.fromEntries(all.map(c => [c.id, c]));
 const err = bad.slice(), hint = [], NAME = { 4: 'now', 3: 'today', 2: 'within days', 1: 'coming weeks', 0: 'no hurry' }, say = (c, t) => err.push(`${c.area}.json > ${c.id} (${NAME[speed(c)]}): ${t}`), note = (c, t) => hint.push(`${c.area}.json > ${c.id} (${NAME[speed(c)]}): ${t}`);
