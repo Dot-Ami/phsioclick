@@ -68,7 +68,7 @@ function unpick(cur, prev, next) {
 
 // A record can come back with a hole in it, from an older version or a save that was cut off. Nothing on screen may fall over because of that.
 function mend(rec) {
-  for (const k of ['complaints', 'notes', 'tests', 'sessions', 'tries', 'hands', 'bets']) if (rec[k] != null || ['complaints', 'notes', 'tests', 'sessions'].includes(k)) rec[k] = (Array.isArray(rec[k]) ? rec[k] : []).filter(x => x && typeof x === 'object');
+  for (const k of ['complaints', 'notes', 'tests', 'sessions', 'tries', 'hands', 'bets', 'goals', 'marks']) if (rec[k] != null || ['complaints', 'notes', 'tests', 'sessions'].includes(k)) rec[k] = (Array.isArray(rec[k]) ? rec[k] : []).filter(x => x && typeof x === 'object');
   rec.notes = rec.notes.filter(n => typeof n.text === 'string' && n.text); for (const n of rec.notes) { n.at ||= day(); n.kind ||= 'other'; } for (const c of rec.complaints) { c.scores = (Array.isArray(c.scores) ? c.scores : []).filter(s => s && s.pain != null && s.at); c.a ||= {}; c.feel ||= []; c.at ||= day(); c.title ||= 'A sore spot'; c.status ||= 'active'; }
   if (rec.days) for (const [k, v] of Object.entries(rec.days)) { if (!v || typeof v !== 'object') delete rec.days[k]; else { v.p ||= {}; v.tg ||= []; } } for (const k of ['days', 'links', 'hands', 'bets', 'tries', 'asked', 'saidPast', 'read']) if (rec[k] === null) delete rec[k]; cuts(rec); return rec;
 }
@@ -142,6 +142,7 @@ function diff(a, b, by = 'tapped') {
       if (c.status !== o.status) put('body', `${c.title}: ${{ gone: 'marked as gone', better: 'getting better', active: o.status === 'gone' ? 'it is back' : 'active again' }[c.status] || c.status}.`, at);
       const f = (c.feel || []).filter(x => !(o.feel || []).includes(x)); if (f.length) put('body', `${c.title}: feels ${f.join(', ')}.`, at);
       for (const x of (c.more || []).filter(x => !(o.more || []).some(y => y.t === x.t))) put('body', `${c.title}: ${x.t}.`, at);
+      const V = window.KB?.engine?.vocab; if (V) for (const [k, v] of Object.entries(c.found || {})) if (V[k] && (o.found || {})[k] !== v) put('body', `${c.title}: ${v ? 'yes' : 'no'} to “${V[k].t}”.`, { ...at, ref: c.id + 'q' + k });
       const n0 = o.scores?.length || 0; for (let i = n0; i < (c.scores || []).length; i++) { const was = c.scores[i - 1]?.pain, n = c.scores[i].pain; put('pain', was == null ? `${c.title}: ${PAINW(n)}.` : was === n ? `${c.title}: still ${PAINW(n)}.` : `${c.title}: ${was} to ${PAINW(n)}.`, at); }
     }
     for (const [k, v] of Object.entries(c.a || {})) { if (!HEAD[k] || same(v, o?.a?.[k]) || v === 'skip' && o?.a?.[k] == null) continue; const was = o?.a?.[k]; put('body', `${c.title}. ${HEAD[k]}: ${sayClue(c, k, v)}${was != null && was !== 'skip' ? ` (before: ${sayClue(c, k, was)})` : ''}.`, at); }
@@ -150,7 +151,9 @@ function diff(a, b, by = 'tapped') {
   for (const x of b.hands || []) if (!had(A.hands, x.id)) put('hands', `${x.name}: ${x.t}.`, { cid: x.cid, ref: x.id, area: x.area, side: x.side, by: x.who === 'partner' ? 'partner' : 'self' });
   for (const t of b.tries || []) { const o = had(A.tries, t.id); if (same(o, t)) continue; const s = W() ? W().tryLine(t) : t.way; if (o && W() && W().tryLine(o) === s) continue; put('plan', `Tried: ${s}.`, { cid: t.cid, ref: t.id, once: t.id, by: t.by === 'app' ? 'app' : by }); }
   for (const s of b.sessions || []) if (!(A.sessions || []).some(x => keyOf('sessions', x) === keyOf('sessions', s))) put('plan', `Did a routine session${doneOnce(s, b)}${s.next ? `, and felt ${{ fine: 'fine', better: 'better', sore: 'sore', worse: 'worse' }[s.next] || s.next} after` : ''}.`, { cid: s.cid, ref: s.rid });
-  for (const r of K().routines(b)) if (!K().routines(A).some(x => x.id === r.id)) put('plan', `Took on the routine “${r.title}”: ${(r.items || []).map(x => K().MOVES[x.id]?.name).filter(Boolean).join(', ')}.`, { cid: r.cid, ref: r.id });
+  for (const g of b.goals || []) { const o = had(A.goals, g.id); if (!o) put('plan', `New goal: ${g.n}.`, { ref: g.id }); else if (g.st !== o.st) put('plan', g.st === 'done' ? `Goal reached: ${g.n}.` : `Working again on the goal “${g.n}”.`, { ref: g.id }); }
+  for (const x of b.marks || []) if (!had(A.marks, x.id)) { const c = window.KB?.goals.caps[x.cap]; if (c) put('hands', `Measured. ${c.n}: ${x.v} ${c.test?.unit || ''}.`.replace(/ \.$/, '.'), { ref: x.id, by: 'test' }); }
+  for (const r of K().routines(b)) if (!K().routines(A).some(x => x.id === r.id)) put('plan', `Took on the ${r.goal ? 'plan' : 'routine'} “${r.title}”: ${(r.items || []).map(x => K().MOVES[x.id]?.name).filter(Boolean).join(', ')}.`, { cid: r.cid, ref: r.id });
   for (const n of b.notes || []) { const o = had(A.notes, n.id); const at = { ref: n.id, area: n.area, side: n.side, by: n.by === 'said' ? 'said' : by, q: n.words, kind: n.kind };
     if (!o) put('life', `${KINDS[n.kind]?.n || 'Note'}: ${n.text}`, at); else if (!o.until && n.until) { if (n.wrong) put('life', `Taken back, it was never right: ${n.text}`, at); else if (!n.next) put('life', `No longer true: ${n.text}`, at); } }
   for (const [d, v] of Object.entries(b.days || {})) if (!same(v, A.days?.[d])) { const s = dayLine(b, d, v); if (s) { if (!A.days?.[d] || dayLine(b, d, A.days[d]) !== s) put('pain', s, { once: 'day' + d, d, ref: 'day' + d, day: 1, ps: Object.keys(v.p || {}) }); } else if (A.days?.[d]) out.push({ off: 'day' + d }); }

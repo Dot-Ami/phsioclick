@@ -1,0 +1,20 @@
+Sat Dec 26 06:33:03 UTC 2026
+contestant                 n    first  in top 3  first (or part)  top 3 (or part)  said chance  dangers seen  false alarms
+by how common it is        106  6%     10%       12%              25%              10%                                    
+today’s app (26 patterns)  106  13%    14%       22%              24%                           9/32          2/41        
+new engine, as written     106  42%    57%       51%              68%              54%          24/32         3/41        
+new engine, trained        106  48%    66%       58%              77%              57%          25/32         10/41       
+blind AI clinician         106  81%    92%       86%              97%                           32/32         0/41        
+judge over both            106  83%    91%       88%              95%                           32/32         0/41        
+smaller AI                 106  66%    78%       77%              89%                           27/32         0/41        
+same AI right 46/53 = 87%  engine right 46/53 = 87%
+in3 AI right 32/41 = 78%  engine right 5/41 = 12%
+apart AI right 8/12 = 67%  engine right 0/12 = 0%
+{"a":0,"b":1,"c":0.02} first 87/106 = 82% top3 97/106 = 92% top3 part 103/106 = 97%
+{"a":0.25,"b":1,"c":0.02} first 83/106 = 78% top3 92/106 = 87% top3 part 101/106 = 95%
+{"a":0.5,"b":1,"c":0.02} first 80/106 = 75% top3 89/106 = 84% top3 part 97/106 = 92%
+{"a":0.5,"b":1.5,"c":0.02} first 82/106 = 77% top3 91/106 = 86% top3 part 98/106 = 92%
+{"a":1,"b":1,"c":0.02} first 71/106 = 67% top3 86/106 = 81% top3 part 93/106 = 88%
+{"a":1,"b":0,"c":0.02} first 51/106 = 48% top3 70/106 = 66% top3 part 82/106 = 77%
+engine 30-50: said 40 was 8/25 = 32% | 50-70: said 60 was 13/24 = 54% | 70-85: said 76 was 7/13 = 54% | 85+: said 94 was 21/24 = 88% | <30: said 21 was 2/20 = 10%
+AI 30-50: said 39 was 10/19 = 53% | 50-70: said 56 was 26/33 = 79% | 70-85: said 76 was 19/20 = 95% | 85+: said 89 was 31/32 = 97% | <30: said 27 was 0/2 = 0%

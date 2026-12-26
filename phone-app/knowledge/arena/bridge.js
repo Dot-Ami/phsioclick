@@ -11,12 +11,13 @@ const NOPE = { 'puffy.no': ['si.swell', 'fe.catch'], 'short.same': ['si.short'],
 const say = (c, k) => ONE[k] || (BY[k] ? R(c, BY[k]) : []);
 // opts(c, key): every choice the app offered for that question, so the ones left out count as a soft no
 function read(c, clues, o = {}) {
-  const yes = new Set(), no = new Set(), where = {}, who = new Set(o.who || []); for (const z of c.zones?.length ? c.zones : c.parts || []) where[c.spots?.[z] || z] = 1; for (const s of c.spot ? [].concat(c.spot) : []) where[s] = 1;
+  const yes = new Set(), no = new Set(), soft = new Set(), where = {}, who = new Set(o.who || []); for (const z of c.zones?.length ? c.zones : c.parts || []) where[z.split('|')[0]] = 1; // a tapped place is written as place|side
+  const spot = o.spot || c.spot; if (spot) { delete where[o.base]; where[spot] = 1; } // the finer spot stands in for the wide place around it
   for (const k of clues) { for (const x of say(c, k)) yes.add(x); if (SPOT[k]) where[SPOT[k]] = 1; for (const x of NOPE[k] || []) no.add(x); }
   for (const f of c.feel || []) for (const x of FEEL[f] || []) yes.add(x);
-  if (c.side === 'both') yes.add('sp.both'); for (const q of ['worse']) if ((c.a?.[q] || []).length && o.opts) for (const v of o.opts(c, q)) if (!clues.has(q + '.' + v)) for (const x of say(c, q + '.' + v)) if (!yes.has(x)) no.add(x);
-  for (const [k, v] of Object.entries(c.found || {})) { (v ? yes : no).add(k); (v ? no : yes).delete(k); }
-  return { where, yes: [...yes].filter(k => !k.startsWith('wh.')), no: [...no].filter(k => !yes.has(k)), who: [...who, ...[...yes].filter(k => k.startsWith('wh.'))], age: o.age, ageKey: o.ageKey, sex: o.sex, asked: c.asked2 || [] };
+  if (c.side === 'both') yes.add('sp.both'); for (const q of ['worse']) if ((c.a?.[q] || []).length && o.opts) for (const v of o.opts(c, q)) if (!clues.has(q + '.' + v)) for (const x of say(c, q + '.' + v)) if (!yes.has(x) && !no.has(x)) soft.add(x);
+  for (const [k, v] of Object.entries(c.found || {})) { (v ? yes : no).add(k); (v ? no : yes).delete(k); soft.delete(k); }
+  return { where, yes: [...yes].filter(k => !k.startsWith('wh.')), no: [...no].filter(k => !yes.has(k)), soft: [...soft].filter(k => !yes.has(k) && !no.has(k)), who: [...who, ...[...yes].filter(k => k.startsWith('wh.'))], age: o.age, ageKey: o.ageKey, sex: o.sex, asked: c.asked2 || [] };
 }
 const api = { read, ONE, BY, FEEL, SPOT, say }; if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.BRIDGE = api;
 })(typeof window !== 'undefined' ? window : globalThis);

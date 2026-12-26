@@ -2,7 +2,7 @@
 const {run,seed,st,nav,rec,knee,ses,rt,say,day}=require('./h.cjs');const fails=[];const ok=(c,t)=>{if(!c)fails.push(t);console.log((c?'ok ':'BAD ')+t)};
 (async()=>{const e=await run(async p=>{
  await seed(p,{rec:rec(knee())});
- ok(await p.locator('nav button:not(.t)').count()===5,'five tabs');
+ ok(await p.locator('nav button:not(.t)').count()===6,'six tabs');
  await p.click('nav [data-go=body]');ok(await p.locator('#dayb').isVisible(),'quick update button on the body screen');
  await p.click('#dayb');await p.waitForTimeout(200);ok(await p.locator('.page h1').innerText()==='How is today?','quick update opens');
  await p.locator('.scale.eleven button').nth(4).click();ok(!await p.locator('.page button:has-text("Badly")').isVisible(),'sleep and stress wait in a fold');await p.locator('.page .habits summary').click();await p.locator('.page button:has-text("Badly")').click();await p.locator('.page button:has-text("Hard")').click();await p.locator('.pfoot button').click();await p.waitForTimeout(250);

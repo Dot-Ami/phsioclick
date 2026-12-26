@@ -1,0 +1,3511 @@
+[
+ {
+  "id": "wr_hypothenar_hammer",
+  "n": "Damaged artery in the little-finger palm",
+  "med": "Hypothenar hammer syndrome (ulnar artery thrombosis or aneurysm)",
+  "area": "wrist",
+  "st": [
+   "ves:ulnar",
+   "ves:digital_hand",
+   "nrv:ulnar"
+  ],
+  "kind": "vessel",
+  "freq": 0.3,
+  "who": {
+   "child": 0.02,
+   "teen": 0.1,
+   "young": 0.58,
+   "mid": 1.45,
+   "fifty": 1.55,
+   "old": 0.58,
+   "f": 0.15
+  },
+  "risk": {
+   "wh.manual": 6,
+   "wh.vibrate": 3,
+   "ge.smoke": 3,
+   "wh.hands": 1.8,
+   "wh.contact": 1.5,
+   "wh.racket": 1.3,
+   "wh.cyclist": 1.3
+  },
+  "where": {
+   "fingers": 0.65,
+   "palm": 0.5,
+   "wristlittle": 0.3,
+   "hands": 0.25
+  },
+  "f": {
+   "fe.cold": 0.6,
+   "fe.numb": 0.5,
+   "fe.tingle": 0.45,
+   "fe.ache": 0.55,
+   "fe.sharp": 0.3,
+   "fe.throb": 0.25,
+   "fe.burn": 0.25,
+   "fe.severe": 0.2,
+   "sp.littleside": 0.65,
+   "sp.middle": 0.35,
+   "sp.thumbside": 0.08,
+   "sp.wholehand": 0.08,
+   "sp.both": 0.08,
+   "sp.stock": 0.02,
+   "on.repeat": 0.6,
+   "on.gradual": 0.5,
+   "on.sudden": 0.3,
+   "on.fall": 0.15,
+   "ti.new": 0.2,
+   "ti.weeks": 0.35,
+   "ti.long": 0.45,
+   "ti.comesgoes": 0.55,
+   "ti.weather": 0.55,
+   "wo.cold": 0.7,
+   "wo.grip": 0.4,
+   "wo.press": 0.45,
+   "wo.turnneck": 0.03,
+   "be.heat": 0.4,
+   "be.shake": 0.08,
+   "si.pale": 0.7,
+   "si.lump": 0.15,
+   "si.skin": 0.15,
+   "si.wkgrip": 0.3,
+   "si.fullfree": 0.75,
+   "si.swell": 0.12
+  },
+  "tests": [],
+  "urgent": 2,
+  "why": "Using the heel of the hand as a hammer can damage the artery that lies over a small hook of bone in the palm. Less blood then reaches the ring and little finger, so they turn pale, cold and sore.",
+  "time": [
+   6,
+   52
+  ],
+  "helps": [
+   [
+    "doctor",
+    0.9,
+    "expert"
+   ],
+   [
+    "load_less",
+    0.6,
+    "expert"
+   ],
+   [
+    "smoke_stop",
+    0.5,
+    "expert"
+   ],
+   [
+    "medicine",
+    0.45,
+    "weak"
+   ],
+   [
+    "heat",
+    0.35,
+    "expert"
+   ],
+   [
+    "setup",
+    0.4,
+    "expert"
+   ],
+   [
+    "surgery",
+    0.5,
+    "weak"
+   ],
+   [
+    "press",
+    -0.4,
+    "expert"
+   ],
+   [
+    "cold",
+    -0.5,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Hitting or pushing tools with the heel of the hand",
+   "Waiting when a finger stays white or blue, or gets a sore: that needs help the same day"
+  ],
+  "knock": [
+   [
+    "nrv:ulnar",
+    "numb",
+    0.25,
+    "weak"
+   ],
+   [
+    "org:hand_skin",
+    "sore",
+    0.2,
+    "weak"
+   ],
+   [
+    "mus:abductor_digiti_minimi_hand",
+    "lessuse",
+    0.15,
+    "expert"
+   ]
+  ],
+  "alike": [
+   "gb_raynaud",
+   "nv_guyon",
+   "nv_havs",
+   "wr_hamate"
+  ],
+  "src": [
+   [
+    "Long-term follow-up of hypothenar hammer syndrome: a series of 47 patients, 2007",
+    "https://pubmed.ncbi.nlm.nih.gov/18004178/"
+   ],
+   [
+    "Hypothenar hammer syndrome: a systematic review and meta-analysis of patency rates and patient-reported outcome measures, 2026",
+    "https://pubmed.ncbi.nlm.nih.gov/41400067/"
+   ]
+  ],
+  "late": 1
+ },
+ {
+  "id": "ft_web_bursa",
+  "n": "Swollen cushion between the toe bones",
+  "med": "Intermetatarsal bursitis",
+  "area": "foot",
+  "st": [
+   "bur:intermetatarsal",
+   "lig:deep_transverse_metatarsal",
+   "nrv:interdigital_foot"
+  ],
+  "kind": "bursa",
+  "freq": 9,
+  "who": {
+   "child": 0.05,
+   "teen": 0.19,
+   "young": 0.58,
+   "mid": 1.26,
+   "fifty": 1.45,
+   "old": 0.97,
+   "f": 1.5
+  },
+  "risk": {
+   "wh.stander": 1.3,
+   "wh.runner": 1.3,
+   "wh.dancer": 1.5,
+   "ge.family": 1.5
+  },
+  "where": {
+   "ballfoot": 0.85,
+   "toes": 0.35,
+   "foottop": 0.12,
+   "sole": 0.12
+  },
+  "f": {
+   "sp.none": 0.62,
+   "sp.finger": 0.45,
+   "sp.both": 0.18,
+   "sp.many": 0.18,
+   "fe.ache": 0.6,
+   "fe.pressure": 0.45,
+   "fe.burn": 0.38,
+   "fe.sharp": 0.4,
+   "fe.throb": 0.2,
+   "fe.tingle": 0.2,
+   "fe.numb": 0.17,
+   "fe.electric": 0.15,
+   "fe.click": 0.1,
+   "on.gradual": 0.65,
+   "on.load": 0.35,
+   "on.newgear": 0.15,
+   "on.fall": 0.03,
+   "ti.new": 0.12,
+   "ti.weeks": 0.45,
+   "ti.long": 0.43,
+   "ti.mornshort": 0.3,
+   "ti.mornlong": 0.12,
+   "ti.comesgoes": 0.4,
+   "wo.tightshoes": 0.6,
+   "wo.walk": 0.65,
+   "wo.walkfar": 0.6,
+   "wo.stand": 0.45,
+   "wo.tiptoe": 0.4,
+   "wo.press": 0.72,
+   "wo.run": 0.35,
+   "be.shoesoff": 0.6,
+   "be.rest": 0.65,
+   "si.swell": 0.28,
+   "si.shape": 0.12,
+   "si.bony": 0.1
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "A small fluid cushion between two of the long foot bones is swollen and gets squeezed when you walk. It feels a lot like a pinched toe nerve, and sometimes both are there.",
+  "time": [
+   4,
+   26
+  ],
+  "helps": [
+   [
+    "shoes",
+    0.5,
+    "expert"
+   ],
+   [
+    "load_less",
+    0.4,
+    "expert"
+   ],
+   [
+    "insole",
+    0.3,
+    "expert"
+   ],
+   [
+    "injection",
+    0.45,
+    "weak"
+   ],
+   [
+    "antiinf",
+    0.25,
+    "expert"
+   ],
+   [
+    "cold",
+    0.15,
+    "expert"
+   ],
+   [
+    "doctor",
+    0.3,
+    "expert"
+   ],
+   [
+    "strong_light",
+    0.15,
+    "expert"
+   ],
+   [
+    "press",
+    -0.1,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Narrow or high shoes",
+   "Ignoring it when several joints swell or mornings are stiff for an hour: have joint disease checked"
+  ],
+  "knock": [
+   [
+    "nv_morton",
+    "raises",
+    0.25,
+    "weak"
+   ],
+   [
+    "jnt:mtp",
+    "overload",
+    0.15,
+    "expert"
+   ]
+  ],
+  "alike": [
+   "nv_morton",
+   "ft_metatarsalgia",
+   "ft_plantar_plate",
+   "ft_ra_fore"
+  ],
+  "src": [
+   [
+    "Diagnostic considerations of intermetatarsal bursitis: a systematic review, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/36673020/"
+   ],
+   [
+    "Morton's neuroma or intermetatarsal bursitis: a prospective diagnostic study of intermetatarsal pain, 2025",
+    "https://pubmed.ncbi.nlm.nih.gov/40506910/"
+   ]
+  ],
+  "late": 1
+ },
+ {
+  "id": "th_acs",
+  "n": "Dangerous pressure in the thigh",
+  "med": "Acute compartment syndrome of the thigh",
+  "area": "thigh",
+  "st": [
+   "mus:vastus_intermedius",
+   "mus:vastus_lateralis",
+   "mus:rectus_femoris",
+   "nrv:femoral",
+   "ves:femoral"
+  ],
+  "kind": "vessel",
+  "freq": 0.06,
+  "who": {
+   "child": 0.19,
+   "teen": 1.4,
+   "young": 1.86,
+   "mid": 1.02,
+   "fifty": 0.56,
+   "old": 0.37,
+   "f": 0.2
+  },
+  "risk": {
+   "ge.thinner": 5,
+   "wh.contact": 3,
+   "wh.kicker": 2,
+   "on.surgery": 3
+  },
+  "where": {
+   "quad-rectus-femoris": 0.75,
+   "quad-vastus-lateralis": 0.45,
+   "hamstring-semitendinosus": 0.15,
+   "adductors": 0.1
+  },
+  "f": {
+   "on.fall": 0.85,
+   "on.load": 0.05,
+   "on.gradual": 0.03,
+   "on.sudden": 0.08,
+   "ti.new": 0.97,
+   "ti.weeks": 0.03,
+   "ti.long": 0.002,
+   "ti.worsening": 0.8,
+   "ti.constant": 0.85,
+   "ti.improving": 0.02,
+   "ti.night": 0.7,
+   "fe.severe": 0.92,
+   "fe.tight": 0.8,
+   "fe.pressure": 0.75,
+   "fe.throb": 0.4,
+   "fe.numb": 0.42,
+   "fe.tingle": 0.4,
+   "fe.weak": 0.6,
+   "sp.wide": 0.8,
+   "sp.finger": 0.03,
+   "sp.belowknee": 0.2,
+   "wo.bendknee": 0.92,
+   "wo.everything": 0.7,
+   "wo.press": 0.92,
+   "be.nothing": 0.72,
+   "be.rest": 0.08,
+   "si.swell": 0.95,
+   "si.swellfast": 0.65,
+   "si.bruise": 0.5,
+   "si.stretchhurt": 0.92,
+   "si.noload": 0.7,
+   "si.wkquad": 0.6,
+   "si.muscle": 0.88,
+   "si.numbpatch": 0.35,
+   "si.pale": 0.08
+  },
+  "tests": [],
+  "urgent": 3,
+  "why": "Bleeding or swelling inside the thigh pushes the pressure so high that blood cannot reach the muscle. After a hard blow, pain that keeps climbing in a rock-hard thigh is an emergency that is counted in hours.",
+  "time": [
+   12,
+   52
+  ],
+  "helps": [
+   [
+    "emergency",
+    1,
+    "strong"
+   ],
+   [
+    "surgery",
+    0.95,
+    "strong"
+   ],
+   [
+    "cold",
+    -0.2,
+    "expert"
+   ],
+   [
+    "brace",
+    -0.6,
+    "expert"
+   ],
+   [
+    "press",
+    -0.8,
+    "expert"
+   ],
+   [
+    "stretch",
+    -0.6,
+    "expert"
+   ],
+   [
+    "watch",
+    -1,
+    "strong"
+   ]
+  ],
+  "avoid": [
+   "Waiting until morning when pain climbs in a hard thigh",
+   "Tight bandages, massage and stretching"
+  ],
+  "knock": [
+   [
+    "mus:vastus_intermedius",
+    "weak",
+    0.7,
+    "moderate"
+   ],
+   [
+    "nrv:femoral",
+    "numb",
+    0.4,
+    "moderate"
+   ],
+   [
+    "th_bone_in_muscle",
+    "raises",
+    0.2,
+    "weak"
+   ],
+   [
+    "jnt:knee",
+    "stiff",
+    0.5,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "th_dead_leg_bad",
+   "th_dvt",
+   "th_fem_break",
+   "th_quad_strain2"
+  ],
+  "src": [
+   [
+    "Epidemiology, treatment and outcome after compartment syndrome of the thigh in 69 cases: experiences from a level I trauma centre, 2019",
+    "https://pubmed.ncbi.nlm.nih.gov/30982538/"
+   ],
+   [
+    "Compartment syndrome of the thigh: a systematic review, 2010",
+    "https://pubmed.ncbi.nlm.nih.gov/19555950/"
+   ]
+  ],
+  "late": 1
+ },
+ {
+  "id": "ft_bone_cancer",
+  "n": "Cancer in a heel or foot bone",
+  "med": "Malignant bone tumour of the foot (chondrosarcoma, Ewing sarcoma, osteosarcoma or spread)",
+  "area": "foot",
+  "st": [
+   "bon:calcaneus",
+   "bon:metatarsal",
+   "bon:talus",
+   "sys:immune"
+  ],
+  "kind": "tumour",
+  "freq": 0.03,
+  "who": {
+   "child": 1.16,
+   "teen": 2.13,
+   "young": 0.77,
+   "mid": 0.58,
+   "fifty": 0.97,
+   "old": 1.64,
+   "f": 0.85
+  },
+  "risk": {
+   "ge.cancer": 8
+  },
+  "where": {
+   "heel": 0.45,
+   "foottop": 0.3,
+   "footside": 0.2,
+   "toes": 0.15,
+   "ankles": 0.15
+  },
+  "f": {
+   "on.gradual": 0.85,
+   "on.load": 0.08,
+   "on.twist": 0.05,
+   "on.fall": 0.08,
+   "on.newgear": 0.02,
+   "ti.new": 0.02,
+   "ti.weeks": 0.18,
+   "ti.long": 0.8,
+   "ti.worsening": 0.72,
+   "ti.improving": 0.02,
+   "ti.night": 0.55,
+   "ti.constant": 0.42,
+   "ti.warmsup": 0.06,
+   "ti.comesgoes": 0.12,
+   "sp.deep": 0.65,
+   "sp.none": 0.8,
+   "sp.both": 0.01,
+   "fe.ache": 0.8,
+   "fe.throb": 0.3,
+   "fe.pressure": 0.3,
+   "fe.nopain": 0.12,
+   "wo.firststeps": 0.15,
+   "wo.press": 0.6,
+   "wo.walk": 0.55,
+   "be.rest": 0.22,
+   "be.nothing": 0.3,
+   "be.shoesoff": 0.06,
+   "si.swell": 0.7,
+   "si.lump": 0.62,
+   "si.bony": 0.65,
+   "si.shape": 0.3,
+   "si.warm": 0.2,
+   "si.limp": 0.4,
+   "ge.weightloss": 0.08,
+   "ge.tired": 0.2
+  },
+  "tests": [],
+  "urgent": 2,
+  "why": "Very rarely a deep, growing ache or lump in a foot bone is a tumour. People often wait a year because it is taken for heel pain or a sprain, and finding it early gives more ways to treat it.",
+  "time": [
+   26,
+   104
+  ],
+  "helps": [
+   [
+    "doctor",
+    1,
+    "expert"
+   ],
+   [
+    "surgery",
+    0.8,
+    "moderate"
+   ],
+   [
+    "medicine",
+    0.45,
+    "moderate"
+   ],
+   [
+    "watch",
+    -0.9,
+    "expert"
+   ],
+   [
+    "shockwave",
+    -0.4,
+    "expert"
+   ],
+   [
+    "injection",
+    -0.4,
+    "expert"
+   ],
+   [
+    "press",
+    -0.2,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Shockwave, injections or having a lump cut out before a scan",
+   "Waiting when bone pain wakes you at night or a lump grows"
+  ],
+  "knock": [
+   [
+    "bon:calcaneus",
+    "weak",
+    0.6,
+    "moderate"
+   ],
+   [
+    "mus:soleus",
+    "lessuse",
+    0.3,
+    "expert"
+   ]
+  ],
+  "alike": [
+   "ft_plantar_fasc",
+   "ft_calc_stress",
+   "an_sprain_mild",
+   "ft_gout"
+  ],
+  "src": [
+   [
+    "Malignant bone tumours of the foot, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/28853588/"
+   ],
+   [
+    "Analysis of foot-originating malignant bone tumors: epidemiology, characteristics, and survival outcomes, 2024",
+    "https://pubmed.ncbi.nlm.nih.gov/38849215/"
+   ]
+  ],
+  "late": 1
+ },
+ {
+  "id": "ft_splinter",
+  "n": "Splinter or glass in the sole",
+  "med": "Retained foreign body or puncture wound of the plantar foot",
+  "area": "foot",
+  "st": [
+   "org:skin_sole",
+   "fas:plantar"
+  ],
+  "kind": "skin",
+  "freq": 4,
+  "who": {
+   "child": 3.89,
+   "teen": 1.75,
+   "young": 1.07,
+   "mid": 0.87,
+   "fifty": 0.78,
+   "old": 0.68,
+   "f": 0.9
+  },
+  "risk": {
+   "ge.diabetes": 2,
+   "wh.manual": 1.2,
+   "wh.swimmer": 1.3
+  },
+  "where": {
+   "sole": 0.55,
+   "heel": 0.35,
+   "ballfoot": 0.35,
+   "arch": 0.12
+  },
+  "f": {
+   "sp.finger": 0.92,
+   "sp.none": 0.93,
+   "sp.deep": 0.15,
+   "sp.wide": 0.03,
+   "sp.both": 0.01,
+   "fe.sharp": 0.85,
+   "fe.ache": 0.25,
+   "fe.throb": 0.2,
+   "fe.tight": 0.03,
+   "fe.stiff": 0.03,
+   "on.fall": 0.42,
+   "on.sudden": 0.45,
+   "on.gradual": 0.12,
+   "on.load": 0.03,
+   "ti.new": 0.65,
+   "ti.weeks": 0.22,
+   "ti.long": 0.13,
+   "ti.constant": 0.12,
+   "ti.warmsup": 0.03,
+   "ti.comesgoes": 0.1,
+   "ti.mornshort": 0.03,
+   "wo.press": 0.96,
+   "wo.stand": 0.7,
+   "wo.walk": 0.85,
+   "wo.firststeps": 0.25,
+   "be.rest": 0.7,
+   "be.stretch": 0.02,
+   "si.skin": 0.42,
+   "si.swell": 0.35,
+   "si.red": 0.4,
+   "si.warm": 0.2,
+   "si.lump": 0.15,
+   "si.limp": 0.45,
+   "si.noload": 0.12,
+   "ge.fever": 0.03
+  },
+  "tests": [],
+  "urgent": 2,
+  "why": "A thorn, bit of glass or metal can stay hidden in the thick skin of the sole and stab with every step. It can also bring germs in, and wood or plastic often does not show on an X-ray.",
+  "time": [
+   1,
+   6
+  ],
+  "helps": [
+   [
+    "doctor",
+    0.9,
+    "expert"
+   ],
+   [
+    "surgery",
+    0.8,
+    "weak"
+   ],
+   [
+    "medicine",
+    0.35,
+    "expert"
+   ],
+   [
+    "shoes",
+    0.1,
+    "expert"
+   ],
+   [
+    "press",
+    -0.4,
+    "expert"
+   ],
+   [
+    "load_less",
+    0.2,
+    "expert"
+   ],
+   [
+    "stretch",
+    0,
+    "expert"
+   ],
+   [
+    "watch",
+    -0.3,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Digging deep for it yourself",
+   "Waiting when it gets red, hot, wet or more painful after a day or two, or when you have diabetes",
+   "Forgetting to ask if your tetanus shot is up to date"
+  ],
+  "knock": [
+   [
+    "gb_bone_infect",
+    "raises",
+    0.08,
+    "weak"
+   ],
+   [
+    "jnt:ankle",
+    "overload",
+    0.1,
+    "expert"
+   ]
+  ],
+  "alike": [
+   "ft_wart",
+   "ft_corn",
+   "ft_plantar_fasc",
+   "ft_dia_ulcer"
+  ],
+  "src": [
+   [
+    "Plantar puncture wounds in children: analysis of 80 hospitalized patients and late sequelae, 2003",
+    "https://pubmed.ncbi.nlm.nih.gov/14509132/"
+   ],
+   [
+    "Diagnosis of foot foreign bodies with ultrasound: a case series from the pediatric emergency department, 2025",
+    "https://pubmed.ncbi.nlm.nih.gov/42707737/"
+   ]
+  ],
+  "late": 1
+ },
+ {
+  "id": "ft_cuboid_stress",
+  "n": "Stress crack in the outer midfoot bone",
+  "med": "Cuboid stress fracture",
+  "area": "foot",
+  "st": [
+   "bon:cuboid",
+   "jnt:calcaneocuboid"
+  ],
+  "kind": "bone",
+  "freq": 0.4,
+  "who": {
+   "child": 2.89,
+   "teen": 1.35,
+   "young": 1.45,
+   "mid": 0.87,
+   "fifty": 0.68,
+   "old": 0.58,
+   "f": 1.2
+  },
+  "risk": {
+   "wh.runner": 4,
+   "wh.dancer": 2.5,
+   "ge.missedperiods": 4,
+   "ge.badeating": 3,
+   "ge.thinbones": 3,
+   "ge.steroid": 2,
+   "wh.jumper": 1.6
+  },
+  "where": {
+   "footside": 0.75,
+   "foottop": 0.25,
+   "sole": 0.2,
+   "ankleout": 0.2
+  },
+  "f": {
+   "sp.finger": 0.5,
+   "sp.none": 0.75,
+   "sp.deep": 0.45,
+   "fe.ache": 0.8,
+   "fe.sharp": 0.35,
+   "fe.tingle": 0.02,
+   "fe.click": 0.04,
+   "on.gradual": 0.7,
+   "on.load": 0.65,
+   "on.twist": 0.15,
+   "on.pop": 0.02,
+   "on.newgear": 0.08,
+   "ti.new": 0.25,
+   "ti.weeks": 0.6,
+   "ti.long": 0.15,
+   "ti.worsening": 0.5,
+   "ti.worsewith": 0.75,
+   "ti.warmsup": 0.06,
+   "ti.night": 0.15,
+   "wo.run": 0.92,
+   "wo.jump": 0.8,
+   "wo.walk": 0.68,
+   "wo.walkfar": 0.75,
+   "wo.tiptoe": 0.55,
+   "wo.stand": 0.45,
+   "wo.press": 0.85,
+   "wo.uneven": 0.45,
+   "be.rest": 0.85,
+   "si.bony": 0.85,
+   "si.swell": 0.35,
+   "si.bruise": 0.04,
+   "si.limp": 0.55,
+   "si.noload": 0.12,
+   "si.resist": 0.12,
+   "si.tendon": 0.1
+  },
+  "tests": [],
+  "urgent": 2,
+  "why": "The bone on the outer side of the midfoot got more load than it could repair, so a fine crack formed. The first X-ray is often normal, and it usually heals well once the load comes off.",
+  "time": [
+   6,
+   14
+  ],
+  "helps": [
+   [
+    "doctor",
+    0.7,
+    "expert"
+   ],
+   [
+    "protect",
+    0.7,
+    "weak"
+   ],
+   [
+    "load_less",
+    0.7,
+    "expert"
+   ],
+   [
+    "load_plan",
+    0.6,
+    "expert"
+   ],
+   [
+    "fuel",
+    0.4,
+    "moderate"
+   ],
+   [
+    "insole",
+    0.25,
+    "weak"
+   ],
+   [
+    "strong_light",
+    0.3,
+    "expert"
+   ],
+   [
+    "aerobic",
+    0.2,
+    "expert"
+   ],
+   [
+    "antiinf",
+    -0.1,
+    "weak"
+   ],
+   [
+    "surgery",
+    0.05,
+    "expert"
+   ],
+   [
+    "manip",
+    -0.4,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Running through a sharper ache on the outer foot",
+   "Having the bone thrust back in place before a break is ruled out"
+  ],
+  "knock": [
+   [
+    "bon:cuboid",
+    "weak",
+    0.5,
+    "moderate"
+   ],
+   [
+    "mus:fibularis_longus",
+    "weak",
+    0.25,
+    "expert"
+   ],
+   [
+    "mus:soleus",
+    "weak",
+    0.25,
+    "expert"
+   ]
+  ],
+  "alike": [
+   "ft_cuboid",
+   "an_peroneal",
+   "ft_fifth_jones",
+   "an_sprain_mild"
+  ],
+  "src": [
+   [
+    "Cuboid stress fracture as an uncommon cause of lateral foot pain: correlation between magnetic resonance imaging and photon-counting computed tomography, a case report, 2026",
+    "https://pubmed.ncbi.nlm.nih.gov/42960128/"
+   ],
+   [
+    "Stress fracture of tarsal cuboid bone in early childhood, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/25249481/"
+   ]
+  ],
+  "late": 1
+ },
+ {
+  "id": "up_itchy_nerve",
+  "n": "Itchy patch beside the shoulder blade",
+  "med": "Notalgia paresthetica",
+  "area": "upperback",
+  "st": [
+   "nrv:t2_t12",
+   "org:skin_back"
+  ],
+  "kind": "nerve",
+  "freq": 3,
+  "who": {
+   "child": 0.02,
+   "teen": 0.1,
+   "young": 0.44,
+   "mid": 1.17,
+   "fifty": 1.57,
+   "old": 1.17,
+   "f": 1.6
+  },
+  "risk": {
+   "ge.diabetes": 1.3
+  },
+  "where": {
+   "trap-middle": 0.65,
+   "back-infraspinatus": 0.45,
+   "trap-lower": 0.3
+  },
+  "f": {
+   "fe.itch": 0.93,
+   "fe.burn": 0.35,
+   "fe.tingle": 0.35,
+   "fe.numb": 0.2,
+   "fe.ache": 0.12,
+   "fe.sharp": 0.12,
+   "fe.stiff": 0.12,
+   "fe.weak": 0.01,
+   "fe.nopain": 0.6,
+   "sp.none": 0.8,
+   "sp.finger": 0.35,
+   "sp.both": 0.12,
+   "sp.ribs": 0.04,
+   "sp.deep": 0.05,
+   "on.gradual": 0.75,
+   "on.fall": 0.01,
+   "on.lift": 0.02,
+   "on.load": 0.03,
+   "ti.long": 0.85,
+   "ti.weeks": 0.12,
+   "ti.new": 0.03,
+   "ti.comesgoes": 0.65,
+   "ti.stress": 0.3,
+   "wo.touch": 0.2,
+   "wo.press": 0.12,
+   "wo.nothing": 0.35,
+   "wo.breath": 0.01,
+   "wo.twisttrunk": 0.06,
+   "be.cold": 0.3,
+   "be.press": 0.4,
+   "si.skin": 0.55,
+   "si.numbpatch": 0.35,
+   "si.fullfree": 0.85,
+   "si.muscle": 0.1,
+   "ge.rash": 0.05
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "A small skin nerve beside the spine sends itch signals from one patch near the shoulder blade. The skin itself is healthy, but years of scratching can turn it darker.",
+  "time": [
+   12,
+   104
+  ],
+  "helps": [
+   [
+    "teach",
+    0.35,
+    "expert"
+   ],
+   [
+    "cold",
+    0.25,
+    "expert"
+   ],
+   [
+    "medicine",
+    0.45,
+    "moderate"
+   ],
+   [
+    "injection",
+    0.25,
+    "weak"
+   ],
+   [
+    "strong_light",
+    0.15,
+    "weak"
+   ],
+   [
+    "stretch",
+    0.15,
+    "weak"
+   ],
+   [
+    "range",
+    0.15,
+    "expert"
+   ],
+   [
+    "needle",
+    0.1,
+    "weak"
+   ],
+   [
+    "watch",
+    0.1,
+    "expert"
+   ],
+   [
+    "doctor",
+    0.35,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Scratching with hard tools until the skin breaks",
+   "Skipping a skin check when the patch is a raised, bleeding or changing mole"
+  ],
+  "knock": [
+   [
+    "org:skin_back",
+    "sore",
+    0.3,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "nv_shingles_early",
+   "nv_tx_root",
+   "up_trig",
+   "Eczema or another skin problem"
+  ],
+  "src": [
+   [
+    "Phase 2 trial of difelikefalin in notalgia paresthetica, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/36780675/"
+   ],
+   [
+    "The etiology of notalgia paresthetica: a descriptive study of 117 patients, 2020",
+    "https://pubmed.ncbi.nlm.nih.gov/32086681/"
+   ]
+  ],
+  "late": 1
+ },
+ {
+  "id": "hp_obt_ext_tear",
+  "n": "Torn small muscle deep in the groin",
+  "med": "Obturator externus muscle strain or tear",
+  "area": "hip",
+  "st": [
+   "mus:obturator_externus",
+   "jnt:hip"
+  ],
+  "kind": "muscle",
+  "freq": 0.3,
+  "who": {
+   "child": 0.1,
+   "teen": 1.63,
+   "young": 2.44,
+   "mid": 0.81,
+   "fifty": 0.31,
+   "old": 0.15,
+   "f": 0.3
+  },
+  "risk": {
+   "wh.kicker": 7,
+   "wh.contact": 2.5,
+   "wh.dancer": 2,
+   "wh.racket": 1.3
+  },
+  "where": {
+   "groin": 0.7,
+   "hipfront": 0.4,
+   "adductors": 0.35,
+   "gluteal-maximus": 0.2
+  },
+  "f": {
+   "sp.deep": 0.8,
+   "sp.finger": 0.15,
+   "sp.wide": 0.4,
+   "sp.buttock": 0.22,
+   "sp.innerthigh": 0.3,
+   "sp.belowknee": 0.01,
+   "fe.sharp": 0.55,
+   "fe.tight": 0.4,
+   "fe.click": 0.04,
+   "fe.tingle": 0.02,
+   "on.sprint": 0.42,
+   "on.twist": 0.4,
+   "on.load": 0.2,
+   "on.pop": 0.08,
+   "on.gradual": 0.1,
+   "on.fall": 0.06,
+   "ti.new": 0.65,
+   "ti.weeks": 0.3,
+   "ti.long": 0.05,
+   "ti.improving": 0.5,
+   "wo.kick": 0.75,
+   "wo.sprint": 0.75,
+   "wo.pivot": 0.75,
+   "wo.run": 0.65,
+   "wo.squeezelegs": 0.35,
+   "wo.openlegs": 0.3,
+   "wo.car": 0.35,
+   "wo.walk": 0.35,
+   "be.rest": 0.7,
+   "si.resist": 0.6,
+   "si.stretchhurt": 0.65,
+   "si.short": 0.4,
+   "si.bruise": 0.05,
+   "si.muscle": 0.55,
+   "si.limp": 0.35
+  },
+  "tests": [],
+  "urgent": 1,
+  "why": "A small muscle deep under the groin that turns the thigh outward was overstretched, mostly in football. It lies too deep to feel, so only a scan can prove it, and it usually heals within weeks.",
+  "time": [
+   3,
+   8
+  ],
+  "helps": [
+   [
+    "load_plan",
+    0.65,
+    "expert"
+   ],
+   [
+    "strong_slow",
+    0.5,
+    "expert"
+   ],
+   [
+    "rest_short",
+    0.35,
+    "expert"
+   ],
+   [
+    "control",
+    0.4,
+    "expert"
+   ],
+   [
+    "hold",
+    0.3,
+    "expert"
+   ],
+   [
+    "range",
+    0.3,
+    "expert"
+   ],
+   [
+    "stretch",
+    -0.1,
+    "expert"
+   ],
+   [
+    "injection",
+    0.05,
+    "expert"
+   ],
+   [
+    "doctor",
+    0.35,
+    "expert"
+   ],
+   [
+    "antiinf",
+    0.05,
+    "weak"
+   ],
+   [
+    "massage_hands",
+    0.1,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Hard kicks and sharp turns in the first two weeks",
+   "Playing on when you cannot hop without groin pain: a stress crack in the hip must be ruled out first"
+  ],
+  "knock": [
+   [
+    "mus:obturator_externus",
+    "weak",
+    0.4,
+    "weak"
+   ],
+   [
+    "mus:adductor_longus",
+    "overload",
+    0.25,
+    "expert"
+   ],
+   [
+    "jnt:hip",
+    "stiff",
+    0.15,
+    "expert"
+   ]
+  ],
+  "alike": [
+   "hp_adductor_strain",
+   "hp_flexor_strain",
+   "hp_labrum",
+   "hp_neck_stress"
+  ],
+  "src": [
+   [
+    "What is the functional role of obturator externus muscle? The case of a moderate tear in a professional soccer player: a case report, 2026",
+    "https://pubmed.ncbi.nlm.nih.gov/42078988/"
+   ],
+   [
+    "An unlikely cause of groin pain: obturator externus tear in a professional soccer player, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/37795064/"
+   ]
+  ],
+  "late": 1
+ },
+ {
+  "id": "hp_obt_int",
+  "n": "Sore muscle deep inside the buttock",
+  "med": "Obturator internus strain, tendinopathy or bursitis",
+  "area": "hip",
+  "st": [
+   "mus:obturator_internus",
+   "bur:obturator_internus",
+   "mus:superior_gemellus",
+   "mus:inferior_gemellus"
+  ],
+  "kind": "muscle",
+  "freq": 0.6,
+  "who": {
+   "child": 0.1,
+   "teen": 1.1,
+   "young": 1.5,
+   "mid": 1.2,
+   "fifty": 0.8,
+   "old": 0.4,
+   "f": 1.1
+  },
+  "risk": {
+   "wh.kicker": 2,
+   "wh.dancer": 2,
+   "wh.contact": 1.5,
+   "on.birth": 2,
+   "wh.cyclist": 1.3,
+   "wh.runner": 1.2
+  },
+  "where": {
+   "gluteal-maximus": 0.65,
+   "sitbone": 0.35,
+   "groin": 0.25,
+   "pelvicfloor": 0.2
+  },
+  "f": {
+   "sp.deep": 0.78,
+   "sp.finger": 0.25,
+   "sp.groin": 0.3,
+   "sp.backthigh": 0.22,
+   "sp.belowknee": 0.03,
+   "sp.both": 0.05,
+   "fe.ache": 0.75,
+   "fe.sharp": 0.38,
+   "fe.tight": 0.4,
+   "fe.tingle": 0.06,
+   "fe.electric": 0.04,
+   "on.twist": 0.25,
+   "on.sprint": 0.25,
+   "on.fall": 0.12,
+   "on.gradual": 0.42,
+   "on.load": 0.3,
+   "ti.new": 0.3,
+   "ti.weeks": 0.42,
+   "ti.long": 0.28,
+   "ti.improving": 0.3,
+   "wo.sit": 0.6,
+   "wo.pivot": 0.5,
+   "wo.sprint": 0.45,
+   "wo.kick": 0.35,
+   "wo.run": 0.42,
+   "wo.crosslegs": 0.35,
+   "wo.car": 0.35,
+   "wo.arch": 0.05,
+   "wo.press": 0.6,
+   "be.standwalk": 0.3,
+   "si.resist": 0.55,
+   "si.stretchhurt": 0.5,
+   "si.muscle": 0.6,
+   "si.legraise": 0.05,
+   "si.numbpatch": 0.02
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "A flat muscle that runs from inside the pelvis to the hip, or the small cushion under it, is sore. It turns the hip outward and works with the pelvic floor, so the ache sits deep in the buttock and can reach the groin.",
+  "time": [
+   3,
+   16
+  ],
+  "helps": [
+   [
+    "load_plan",
+    0.5,
+    "expert"
+   ],
+   [
+    "strong_slow",
+    0.45,
+    "expert"
+   ],
+   [
+    "load_less",
+    0.4,
+    "expert"
+   ],
+   [
+    "hold",
+    0.25,
+    "expert"
+   ],
+   [
+    "stretch",
+    0.15,
+    "expert"
+   ],
+   [
+    "injection",
+    0.35,
+    "weak"
+   ],
+   [
+    "pelvicfloor",
+    0.25,
+    "expert"
+   ],
+   [
+    "habit",
+    0.3,
+    "expert"
+   ],
+   [
+    "teach",
+    0.3,
+    "expert"
+   ],
+   [
+    "press",
+    0.1,
+    "expert"
+   ],
+   [
+    "antiinf",
+    0.1,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Long sitting on a hard seat while it is sore",
+   "Waiting when deep hip pain comes with fever"
+  ],
+  "knock": [
+   [
+    "org:pelvic_floor",
+    "tight",
+    0.25,
+    "weak"
+   ],
+   [
+    "mus:obturator_internus",
+    "weak",
+    0.3,
+    "weak"
+   ],
+   [
+    "nrv:pudendal",
+    "sore",
+    0.1,
+    "expert"
+   ]
+  ],
+  "alike": [
+   "hp_deep_buttock",
+   "hp_hamstring_top",
+   "hp_sitbone_bursa",
+   "hp_floor_tight"
+  ],
+  "src": [
+   [
+    "Obturator internus bursitis mimicking groin pain in a football player: a case report, 2022",
+    "https://pubmed.ncbi.nlm.nih.gov/36199721/"
+   ],
+   [
+    "Obturator internus and obturator externus strain in a high school quarterback, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/26448844/"
+   ]
+  ],
+  "late": 1
+ },
+ {
+  "id": "lb_extra_joint",
+  "n": "Extra joint at the lowest spine bone",
+  "med": "Bertolotti syndrome (painful lumbosacral transitional vertebra)",
+  "area": "lowback",
+  "st": [
+   "jnt:lumbosacral_transitional",
+   "bon:lumbar_vertebra",
+   "bon:sacrum",
+   "jnt:sacroiliac"
+  ],
+  "kind": "joint",
+  "freq": 4,
+  "who": {
+   "child": 0.15,
+   "teen": 1.01,
+   "young": 1.41,
+   "mid": 1.21,
+   "fifty": 0.81,
+   "old": 0.51,
+   "f": 1.15
+  },
+  "risk": {
+   "wh.manual": 1.2
+  },
+  "where": {
+   "lower-back": 0.75,
+   "sacrum": 0.55,
+   "spinelow": 0.25,
+   "gluteal-maximus": 0.2
+  },
+  "f": {
+   "on.gradual": 0.75,
+   "on.child": 0.06,
+   "on.lift": 0.1,
+   "on.sudden": 0.08,
+   "on.fall": 0.06,
+   "ti.long": 0.85,
+   "ti.weeks": 0.12,
+   "ti.new": 0.03,
+   "ti.comesgoes": 0.45,
+   "ti.before": 0.55,
+   "ti.improving": 0.06,
+   "ti.night": 0.1,
+   "ti.mornlong": 0.05,
+   "sp.finger": 0.4,
+   "sp.both": 0.1,
+   "sp.buttock": 0.42,
+   "sp.backthigh": 0.18,
+   "sp.belowknee": 0.17,
+   "fe.ache": 0.75,
+   "fe.sharp": 0.38,
+   "fe.stiff": 0.42,
+   "fe.tingle": 0.1,
+   "wo.arch": 0.52,
+   "wo.stand": 0.5,
+   "wo.twisttrunk": 0.45,
+   "wo.bend": 0.32,
+   "wo.press": 0.62,
+   "wo.lift": 0.4,
+   "wo.cough": 0.08,
+   "be.lie": 0.45,
+   "be.sitbend": 0.2,
+   "be.move": 0.25,
+   "si.legraise": 0.08,
+   "si.bony": 0.32,
+   "si.short": 0.32
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "Some people are born with the lowest back bone partly joined to the sacrum. Many never feel it, but in some the extra joint, or the disc just above it, gets sore. A scan alone does not prove it is the cause.",
+  "time": [
+   6,
+   52
+  ],
+  "helps": [
+   [
+    "strong_slow",
+    0.4,
+    "weak"
+   ],
+   [
+    "control",
+    0.3,
+    "weak"
+   ],
+   [
+    "load_plan",
+    0.4,
+    "expert"
+   ],
+   [
+    "aerobic",
+    0.3,
+    "weak"
+   ],
+   [
+    "teach",
+    0.4,
+    "expert"
+   ],
+   [
+    "injection",
+    0.35,
+    "weak"
+   ],
+   [
+    "mobil_hands",
+    0.15,
+    "weak"
+   ],
+   [
+    "stretch",
+    0.1,
+    "weak"
+   ],
+   [
+    "heat",
+    0.15,
+    "expert"
+   ],
+   [
+    "surgery",
+    0.3,
+    "weak"
+   ],
+   [
+    "habit",
+    0.2,
+    "expert"
+   ],
+   [
+    "antiinf",
+    0.2,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Rushing to surgery because a scan shows the extra joint",
+   "Repeated hard leaning back while it is sore"
+  ],
+  "knock": [
+   [
+    "dsc:l4l5",
+    "overload",
+    0.25,
+    "weak"
+   ],
+   [
+    "mus:multifidus_lumborum",
+    "weak",
+    0.25,
+    "weak"
+   ],
+   [
+    "jnt:sacroiliac",
+    "sore",
+    0.2,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "lb_facet",
+   "lb_si",
+   "lb_long",
+   "nv_l5_root"
+  ],
+  "src": [
+   [
+    "Physiotherapy management strategies for chronic pain control in patients with lumbosacral transitional vertebrae and low back pain: a review of the literature, 2025",
+    "https://pubmed.ncbi.nlm.nih.gov/41064384/"
+   ],
+   [
+    "Distribution of lumbosacral transitional vertebrae subtypes and functional disability in patients with low back pain: a single-center retrospective study, 2026",
+    "https://pubmed.ncbi.nlm.nih.gov/42847479/"
+   ]
+  ],
+  "late": 1
+ },
+ {
+  "id": "lb_upper_referred",
+  "n": "Low back pain from higher up",
+  "med": "Thoracolumbar junction (Maigne) syndrome",
+  "area": "lowback",
+  "st": [
+   "jnt:thoracolumbar_facet",
+   "nrv:t2_t12",
+   "nrv:l1",
+   "nrv:cluneal"
+  ],
+  "kind": "joint",
+  "freq": 4,
+  "who": {
+   "child": 0.05,
+   "teen": 0.3,
+   "young": 0.79,
+   "mid": 1.19,
+   "fifty": 1.29,
+   "old": 0.99,
+   "f": 1.2
+  },
+  "risk": {
+   "wh.racket": 1.2,
+   "wh.manual": 1.2
+  },
+  "where": {
+   "lower-back": 0.6,
+   "gluteal-medius": 0.3,
+   "gluteal-maximus": 0.25,
+   "flank": 0.25,
+   "spinemid": 0.15
+  },
+  "f": {
+   "sp.buttock": 0.5,
+   "sp.groin": 0.35,
+   "sp.outerthigh": 0.25,
+   "sp.belly": 0.12,
+   "sp.belowknee": 0.03,
+   "sp.both": 0.08,
+   "sp.wide": 0.42,
+   "sp.finger": 0.35,
+   "fe.ache": 0.75,
+   "fe.sharp": 0.35,
+   "fe.burn": 0.15,
+   "fe.tingle": 0.08,
+   "fe.stiff": 0.4,
+   "on.gradual": 0.5,
+   "on.twist": 0.2,
+   "on.lift": 0.15,
+   "on.sudden": 0.18,
+   "ti.long": 0.55,
+   "ti.weeks": 0.3,
+   "ti.new": 0.15,
+   "ti.comesgoes": 0.4,
+   "ti.night": 0.1,
+   "wo.twisttrunk": 0.65,
+   "wo.arch": 0.45,
+   "wo.bend": 0.35,
+   "wo.stand": 0.35,
+   "wo.sit": 0.32,
+   "wo.press": 0.75,
+   "wo.cough": 0.1,
+   "be.lie": 0.45,
+   "be.move": 0.35,
+   "si.bony": 0.4,
+   "si.numbpatch": 0.12,
+   "si.legraise": 0.03,
+   "si.short": 0.32
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "Joints and small nerves where the ribs end and the low back begins can send pain down to the rim of the pelvis, the groin or the side of the hip. The sore spot is then lower than where it starts. Doctors do not fully agree on how often this happens.",
+  "time": [
+   3,
+   20
+  ],
+  "helps": [
+   [
+    "mobil_hands",
+    0.3,
+    "weak"
+   ],
+   [
+    "manip",
+    0.3,
+    "weak"
+   ],
+   [
+    "strong_slow",
+    0.3,
+    "expert"
+   ],
+   [
+    "range",
+    0.3,
+    "expert"
+   ],
+   [
+    "mobil_self",
+    0.25,
+    "expert"
+   ],
+   [
+    "injection",
+    0.35,
+    "weak"
+   ],
+   [
+    "teach",
+    0.3,
+    "expert"
+   ],
+   [
+    "load_plan",
+    0.3,
+    "expert"
+   ],
+   [
+    "heat",
+    0.2,
+    "weak"
+   ],
+   [
+    "habit",
+    0.2,
+    "expert"
+   ],
+   [
+    "surgery",
+    0.05,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "A quick thrust to the spine if you have thin bones or cancer",
+   "Taking new flank pain with fever or blood in the urine for a back problem"
+  ],
+  "knock": [
+   [
+    "nv_cluneal",
+    "raises",
+    0.2,
+    "weak"
+   ],
+   [
+    "mus:quadratus_lumborum",
+    "sore",
+    0.25,
+    "weak"
+   ],
+   [
+    "jnt:thoracolumbar_facet",
+    "stiff",
+    0.3,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "nv_cluneal",
+   "lb_facet",
+   "lb_si",
+   "hp_gtps"
+  ],
+  "src": [
+   [
+    "Maigne syndrome: a potentially treatable yet underdiagnosed cause of low back pain: a review, 2022",
+    "https://pubmed.ncbi.nlm.nih.gov/34151827/"
+   ],
+   [
+    "Global physiotherapy approach to thoracolumbar junction syndrome: a case report, 2021",
+    "https://pubmed.ncbi.nlm.nih.gov/33714512/"
+   ]
+  ],
+  "late": 1
+ },
+ {
+  "id": "hp_osteoid",
+  "n": "Small harmless bone growth, night pain",
+  "med": "Osteoid osteoma of the hip region (femoral neck or acetabulum)",
+  "area": "hip",
+  "st": [
+   "bon:femur_neck",
+   "bon:acetabulum",
+   "jnt:hip"
+  ],
+  "kind": "tumour",
+  "freq": 0.2,
+  "who": {
+   "child": 3.88,
+   "teen": 6.78,
+   "young": 1.65,
+   "mid": 0.39,
+   "fifty": 0.12,
+   "old": 0.04,
+   "f": 0.6
+  },
+  "risk": {},
+  "where": {
+   "groin": 0.6,
+   "hipfront": 0.35,
+   "quad-rectus-femoris": 0.35,
+   "knees": 0.12
+  },
+  "f": {
+   "ti.night": 0.83,
+   "be.antiinf": 0.75,
+   "on.gradual": 0.88,
+   "on.fall": 0.05,
+   "on.load": 0.08,
+   "on.sudden": 0.05,
+   "on.twist": 0.03,
+   "ti.long": 0.8,
+   "ti.weeks": 0.18,
+   "ti.new": 0.02,
+   "ti.worsening": 0.42,
+   "ti.constant": 0.35,
+   "ti.improving": 0.04,
+   "ti.warmsup": 0.08,
+   "ti.minutes": 0.12,
+   "sp.deep": 0.75,
+   "sp.finger": 0.2,
+   "sp.groin": 0.4,
+   "sp.frontthigh": 0.4,
+   "sp.knee": 0.28,
+   "sp.both": 0.01,
+   "fe.ache": 0.88,
+   "fe.throb": 0.3,
+   "fe.severe": 0.35,
+   "fe.stiff": 0.3,
+   "fe.click": 0.05,
+   "wo.nothing": 0.25,
+   "wo.press": 0.2,
+   "be.rest": 0.2,
+   "si.limp": 0.6,
+   "si.short": 0.42,
+   "si.hipturnin": 0.35,
+   "si.wasted": 0.33,
+   "ge.sleepbad": 0.55,
+   "ge.fever": 0.01
+  },
+  "tests": [],
+  "urgent": 2,
+  "why": "A tiny harmless growth in the bone near the hip makes a deep ache that is worst at night and often fades with an anti-inflammatory tablet. Normal X-rays often miss it, and it can be treated well once found.",
+  "time": [
+   4,
+   60
+  ],
+  "helps": [
+   [
+    "doctor",
+    0.95,
+    "expert"
+   ],
+   [
+    "surgery",
+    0.85,
+    "moderate"
+   ],
+   [
+    "antiinf",
+    0.55,
+    "moderate"
+   ],
+   [
+    "stretch",
+    -0.1,
+    "expert"
+   ],
+   [
+    "strong_slow",
+    0.05,
+    "expert"
+   ],
+   [
+    "injection",
+    0.05,
+    "expert"
+   ],
+   [
+    "massage_hands",
+    0,
+    "expert"
+   ],
+   [
+    "load_plan",
+    0.25,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Months of exercises for hip pain that wakes a young person every night, without a scan"
+  ],
+  "knock": [
+   [
+    "mus:rectus_femoris",
+    "weak",
+    0.35,
+    "moderate"
+   ],
+   [
+    "mus:gluteus_medius",
+    "weak",
+    0.3,
+    "weak"
+   ],
+   [
+    "jnt:hip",
+    "stiff",
+    0.3,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "hp_fai",
+   "hp_neck_stress",
+   "hp_inflamed_joint",
+   "hp_perthes"
+  ],
+  "src": [
+   [
+    "Evaluation of delayed diagnosis of osteoid osteoma in adolescents and young patients with hip pain, 2025",
+    "https://pubmed.ncbi.nlm.nih.gov/40783996/"
+   ],
+   [
+    "Intra-articular osteoid osteoma of the femoral neck mimicking inflammatory hip disease: a case report and review of the literature, 2026",
+    "https://pubmed.ncbi.nlm.nih.gov/42774726/"
+   ]
+  ],
+  "late": 1
+ },
+ {
+  "id": "nv_cord_stroke",
+  "n": "Stroke in the spinal cord",
+  "med": "Spinal cord infarction (anterior spinal artery syndrome)",
+  "area": "upperback",
+  "st": [
+   "nrv:spinal_cord",
+   "ves:anterior_spinal"
+  ],
+  "kind": "vessel",
+  "freq": 0.15,
+  "who": {
+   "child": 0.1,
+   "teen": 0.24,
+   "young": 0.29,
+   "mid": 0.68,
+   "fifty": 1.56,
+   "old": 2.05
+  },
+  "risk": {
+   "ge.smoke": 1.8,
+   "ge.diabetes": 1.7,
+   "on.surgery": 5,
+   "ge.clot": 1.5
+  },
+  "where": {
+   "spinemid": 0.4,
+   "trap-lower": 0.3,
+   "neck:back": 0.22,
+   "spinelow": 0.25,
+   "trap-middle": 0.15
+  },
+  "f": {
+   "on.sudden": 0.85,
+   "on.gradual": 0.02,
+   "on.woke": 0.12,
+   "on.fall": 0.02,
+   "on.load": 0.04,
+   "on.lift": 0.05,
+   "ti.new": 0.92,
+   "ti.weeks": 0.06,
+   "ti.long": 0.02,
+   "ti.improving": 0.1,
+   "ti.worsening": 0.3,
+   "ti.constant": 0.75,
+   "ti.comesgoes": 0.04,
+   "ge.bothlegs": 0.82,
+   "ge.bladder": 0.65,
+   "ge.saddle": 0.4,
+   "ge.unsteady": 0.7,
+   "ge.clumsy": 0.15,
+   "ge.fever": 0.02,
+   "fe.weak": 0.9,
+   "fe.numb": 0.85,
+   "fe.heavy": 0.5,
+   "fe.tingle": 0.4,
+   "fe.severe": 0.5,
+   "fe.sharp": 0.45,
+   "fe.nopain": 0.25,
+   "sp.both": 0.7,
+   "sp.ribs": 0.22,
+   "sp.none": 0.08,
+   "be.rest": 0.05,
+   "be.nothing": 0.55,
+   "si.noload": 0.6,
+   "wo.press": 0.08
+  },
+  "tests": [],
+  "urgent": 3,
+  "why": "The blood supply of the spinal cord is suddenly blocked, a bit like a stroke in the brain. Often sharp back or neck pain comes first, and within minutes to hours the legs or arms go weak and numb.",
+  "time": [
+   12,
+   104
+  ],
+  "helps": [
+   [
+    "emergency",
+    1,
+    "strong"
+   ],
+   [
+    "medicine",
+    0.35,
+    "weak"
+   ],
+   [
+    "strong_light",
+    0.4,
+    "expert"
+   ],
+   [
+    "control",
+    0.4,
+    "expert"
+   ],
+   [
+    "manip",
+    -1,
+    "expert"
+   ],
+   [
+    "watch",
+    -1,
+    "strong"
+   ],
+   [
+    "massage_hands",
+    -0.5,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Waiting to see if the legs come back",
+   "Any hands-on spine treatment"
+  ],
+  "knock": [
+   [
+    "mus:iliacus",
+    "weak",
+    0.6,
+    "strong"
+   ],
+   [
+    "mus:rectus_femoris",
+    "weak",
+    0.6,
+    "strong"
+   ],
+   [
+    "org:bladder",
+    "weak",
+    0.5,
+    "strong"
+   ],
+   [
+    "nrv:spinal_cord",
+    "numb",
+    0.7,
+    "strong"
+   ]
+  ],
+  "alike": [
+   "nv_cord_fast",
+   "up_dissect",
+   "nv_gbs",
+   "nv_cauda"
+  ],
+  "src": [
+   [
+    "Characteristics of spontaneous spinal cord infarction and proposed diagnostic criteria, 2019",
+    "https://pubmed.ncbi.nlm.nih.gov/30264146/"
+   ],
+   [
+    "Spontaneous spinal cord infarction: a systematic review, 2024",
+    "https://pubmed.ncbi.nlm.nih.gov/38818241/"
+   ],
+   [
+    "A population-based study of the incidence of acute spinal cord infarction, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/28702119/"
+   ]
+  ],
+  "late": 1
+ },
+ {
+  "id": "ft_kohler",
+  "n": "Young child with a sore inner foot",
+  "med": "Koehler disease (osteochondrosis of the navicular bone)",
+  "area": "foot",
+  "st": [
+   "bon:navicular"
+  ],
+  "kind": "growth",
+  "freq": 0.15,
+  "who": {
+   "child": 20,
+   "teen": 0.3,
+   "young": 0,
+   "mid": 0,
+   "fifty": 0,
+   "old": 0,
+   "f": 0.45
+  },
+  "risk": {},
+  "where": {
+   "arch": 0.55,
+   "foottop": 0.55,
+   "anklein": 0.2,
+   "feet": 0.2
+  },
+  "f": {
+   "on.gradual": 0.72,
+   "on.load": 0.1,
+   "on.twist": 0.1,
+   "on.fall": 0.12,
+   "on.sudden": 0.15,
+   "ti.new": 0.2,
+   "ti.weeks": 0.6,
+   "ti.long": 0.2,
+   "ti.comesgoes": 0.3,
+   "ti.night": 0.05,
+   "ti.worsewith": 0.55,
+   "sp.none": 0.85,
+   "sp.finger": 0.55,
+   "sp.both": 0.2,
+   "fe.ache": 0.8,
+   "fe.sharp": 0.2,
+   "fe.tingle": 0.01,
+   "fe.severe": 0.05,
+   "wo.walk": 0.72,
+   "wo.run": 0.8,
+   "wo.jump": 0.65,
+   "wo.press": 0.85,
+   "be.rest": 0.78,
+   "be.support": 0.35,
+   "si.limp": 0.78,
+   "si.bony": 0.8,
+   "si.swell": 0.4,
+   "si.red": 0.15,
+   "si.warm": 0.15,
+   "si.bruise": 0.02,
+   "si.noload": 0.06,
+   "si.jointline": 0.12,
+   "ge.fever": 0.01,
+   "ge.tired": 0.04
+  },
+  "tests": [],
+  "urgent": 1,
+  "why": "In some children of about 3 to 8 years, a small bone in the inner foot gets too little blood for a while and becomes sore. It grows back by itself, usually without lasting harm.",
+  "time": [
+   6,
+   52
+  ],
+  "helps": [
+   [
+    "doctor",
+    0.6,
+    "expert"
+   ],
+   [
+    "protect",
+    0.6,
+    "weak"
+   ],
+   [
+    "load_less",
+    0.5,
+    "expert"
+   ],
+   [
+    "insole",
+    0.3,
+    "expert"
+   ],
+   [
+    "watch",
+    0.5,
+    "weak"
+   ],
+   [
+    "shoes",
+    0.2,
+    "expert"
+   ],
+   [
+    "load_plan",
+    0.3,
+    "expert"
+   ],
+   [
+    "painkill",
+    0.2,
+    "expert"
+   ],
+   [
+    "strong_light",
+    0.05,
+    "expert"
+   ],
+   [
+    "surgery",
+    0,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Making a limping child play on",
+   "Waiting when the child has a fever or will not stand on the leg: that needs a doctor the same day"
+  ],
+  "knock": [
+   [
+    "bon:navicular",
+    "weak",
+    0.3,
+    "weak"
+   ],
+   [
+    "mus:tibialis_posterior",
+    "lessuse",
+    0.15,
+    "expert"
+   ]
+  ],
+  "alike": [
+   "ft_accessory_nav",
+   "an_sever",
+   "ft_nav_stress",
+   "Bone infection"
+  ],
+  "src": [
+   [
+    "Multimodal imaging in the comprehensive evaluation of Kohler disease: a case report and literature review, 2026",
+    "https://pubmed.ncbi.nlm.nih.gov/41674022/"
+   ],
+   [
+    "Kohler Disease, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/29939608/"
+   ]
+  ],
+  "late": 1
+ },
+ {
+  "id": "lb_gout",
+  "n": "Gout in the spine",
+  "med": "Spinal (axial) gout",
+  "area": "lowback",
+  "st": [
+   "jnt:lumbar_facet",
+   "bon:lumbar_vertebra",
+   "sys:immune"
+  ],
+  "kind": "metabolic",
+  "freq": 0.2,
+  "who": {
+   "child": 0.0,
+   "teen": 0.05,
+   "young": 0.5,
+   "mid": 1.1,
+   "fifty": 1.5,
+   "old": 1.3,
+   "f": 0.22
+  },
+  "risk": {
+   "ge.gout": 25,
+   "ge.heavy": 1.5,
+   "ge.diabetes": 1.5,
+   "ge.family": 1.5
+  },
+  "where": {
+   "spinelow": 0.55,
+   "lower-back": 0.6,
+   "neck:back": 0.15,
+   "spinemid": 0.15
+  },
+  "f": {
+   "fe.severe": 0.45,
+   "fe.ache": 0.7,
+   "fe.stiff": 0.45,
+   "fe.throb": 0.25,
+   "fe.weak": 0.38,
+   "fe.numb": 0.3,
+   "fe.tingle": 0.25,
+   "on.sudden": 0.35,
+   "on.gradual": 0.42,
+   "on.lift": 0.04,
+   "on.fall": 0.02,
+   "ti.new": 0.35,
+   "ti.weeks": 0.35,
+   "ti.long": 0.3,
+   "ti.comesgoes": 0.42,
+   "ti.before": 0.45,
+   "ti.worsening": 0.45,
+   "ti.night": 0.42,
+   "ti.constant": 0.4,
+   "sp.many": 0.35,
+   "sp.belowknee": 0.3,
+   "sp.buttock": 0.25,
+   "wo.everything": 0.35,
+   "wo.press": 0.55,
+   "be.antiinf": 0.5,
+   "be.rest": 0.25,
+   "ge.fever": 0.2,
+   "ge.bothlegs": 0.15,
+   "ge.bladder": 0.06,
+   "ge.unsteady": 0.12,
+   "si.lump": 0.15,
+   "si.warm": 0.1,
+   "si.legraise": 0.2,
+   "si.bony": 0.45
+  },
+  "tests": [],
+  "urgent": 2,
+  "why": "Gout crystals can also build up in the small joints of the spine and set off strong back pain. It looks a lot like an infection, and sometimes it presses on nerves, so a doctor has to sort it out.",
+  "time": [
+   2,
+   30
+  ],
+  "helps": [
+   [
+    "doctor",
+    0.95,
+    "expert"
+   ],
+   [
+    "medicine",
+    0.8,
+    "moderate"
+   ],
+   [
+    "antiinf",
+    0.5,
+    "moderate"
+   ],
+   [
+    "surgery",
+    0.4,
+    "weak"
+   ],
+   [
+    "weight",
+    0.25,
+    "weak"
+   ],
+   [
+    "rest_short",
+    0.2,
+    "expert"
+   ],
+   [
+    "manip",
+    -0.4,
+    "expert"
+   ],
+   [
+    "strong_slow",
+    0.15,
+    "expert"
+   ],
+   [
+    "cold",
+    0.1,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Stopping your gout medicine by yourself",
+   "Waiting when a leg gets weak, bladder control changes or you have a fever: go to emergency care"
+  ],
+  "knock": [
+   [
+    "jnt:lumbar_facet",
+    "stiff",
+    0.4,
+    "moderate"
+   ],
+   [
+    "nv_cauda",
+    "raises",
+    0.1,
+    "weak"
+   ],
+   [
+    "gb_gout_many",
+    "raises",
+    0.3,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "lb_infect",
+   "lb_facet",
+   "lb_stenosis",
+   "lb_tumour"
+  ],
+  "src": [
+   [
+    "Understanding spinal gout: a comprehensive study of 88 cases and their clinical implications, 2024",
+    "https://pubmed.ncbi.nlm.nih.gov/38957764/"
+   ],
+   [
+    "Diagnostic challenges of spinal gout: patient series, 2025",
+    "https://pubmed.ncbi.nlm.nih.gov/41343803/"
+   ]
+  ],
+  "late": 1
+ },
+ {
+  "id": "hp_psoas_bleed",
+  "n": "Bleeding into the deep hip muscle",
+  "med": "Iliopsoas haematoma",
+  "area": "hip",
+  "st": [
+   "mus:psoas_major",
+   "mus:iliacus",
+   "nrv:femoral",
+   "ves:lumbar"
+  ],
+  "kind": "vessel",
+  "freq": 0.12,
+  "who": {
+   "child": 0.21,
+   "teen": 0.43,
+   "young": 0.21,
+   "mid": 0.43,
+   "fifty": 1.07,
+   "old": 3.21,
+   "f": 0.85
+  },
+  "risk": {
+   "ge.thinner": 25,
+   "on.surgery": 4,
+   "on.injection": 3
+  },
+  "where": {
+   "groin": 0.6,
+   "hipfront": 0.4,
+   "lowbelly": 0.3,
+   "flank": 0.3,
+   "lower-back": 0.25
+  },
+  "f": {
+   "on.sudden": 0.5,
+   "on.fall": 0.22,
+   "on.gradual": 0.12,
+   "on.load": 0.06,
+   "ti.new": 0.94,
+   "ti.weeks": 0.05,
+   "ti.long": 0.01,
+   "ti.worsening": 0.72,
+   "ti.constant": 0.65,
+   "ti.improving": 0.05,
+   "ti.night": 0.5,
+   "sp.deep": 0.8,
+   "sp.groin": 0.55,
+   "sp.frontthigh": 0.5,
+   "sp.belly": 0.35,
+   "sp.finger": 0.04,
+   "fe.severe": 0.68,
+   "fe.numb": 0.4,
+   "fe.weak": 0.5,
+   "fe.pressure": 0.35,
+   "wo.straightknee": 0.2,
+   "wo.walk": 0.8,
+   "wo.everything": 0.45,
+   "be.sitbend": 0.35,
+   "si.wkhipflex": 0.68,
+   "si.wkquad": 0.42,
+   "si.numbpatch": 0.35,
+   "si.limp": 0.6,
+   "si.noload": 0.42,
+   "si.short": 0.65,
+   "si.bruise": 0.22,
+   "si.stretchhurt": 0.65,
+   "ge.bellypain": 0.4,
+   "ge.dizzy": 0.3,
+   "ge.fever": 0.04
+  },
+  "tests": [],
+  "urgent": 3,
+  "why": "Blood is leaking into the big muscle at the front of the hip, mostly in people on blood thinners. A lot of blood can hide there, and it can press on the nerve that straightens the knee.",
+  "time": [
+   6,
+   40
+  ],
+  "helps": [
+   [
+    "emergency",
+    1,
+    "strong"
+   ],
+   [
+    "medicine",
+    0.7,
+    "moderate"
+   ],
+   [
+    "surgery",
+    0.4,
+    "weak"
+   ],
+   [
+    "strong_light",
+    0.3,
+    "expert"
+   ],
+   [
+    "stretch",
+    -0.6,
+    "expert"
+   ],
+   [
+    "massage_hands",
+    -0.7,
+    "expert"
+   ],
+   [
+    "antiinf",
+    -0.8,
+    "expert"
+   ],
+   [
+    "heat",
+    -0.3,
+    "expert"
+   ],
+   [
+    "watch",
+    -0.9,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Anti-inflammatory tablets",
+   "Stretching or massaging the front of the hip",
+   "Stopping or changing a blood thinner by yourself: call emergency care instead"
+  ],
+  "knock": [
+   [
+    "nrv:femoral",
+    "numb",
+    0.5,
+    "moderate"
+   ],
+   [
+    "mus:rectus_femoris",
+    "weak",
+    0.5,
+    "moderate"
+   ],
+   [
+    "mus:psoas_major",
+    "weak",
+    0.6,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "hp_flexor_strain",
+   "nv_femoral",
+   "hp_crack_hidden",
+   "lb_kidstone"
+  ],
+  "src": [
+   [
+    "Evaluating the impact of embolization on outcomes in iliopsoas hematomas: a multicenter retrospective propensity-matched study, 2026",
+    "https://pubmed.ncbi.nlm.nih.gov/42386455/"
+   ],
+   [
+    "Does IV contrast extravasation on CT in anticoagulant-related rectus sheath and iliopsoas hematoma predict hematoma expansion and patient outcomes? 2016",
+    "https://pubmed.ncbi.nlm.nih.gov/27405643/"
+   ],
+   [
+    "Bilateral iliopsoas hematoma: case report and literature review, 2013",
+    "https://pubmed.ncbi.nlm.nih.gov/24232386/"
+   ]
+  ],
+  "late": 1
+ },
+ {
+  "id": "hp_psoas_abscess",
+  "n": "Infection in the deep hip muscle",
+  "med": "Iliopsoas (psoas) abscess",
+  "area": "hip",
+  "st": [
+   "mus:psoas_major",
+   "mus:iliacus",
+   "sys:immune"
+  ],
+  "kind": "infection",
+  "freq": 0.08,
+  "who": {
+   "child": 0.71,
+   "teen": 0.61,
+   "young": 0.61,
+   "mid": 0.81,
+   "fifty": 1.21,
+   "old": 1.72,
+   "f": 0.65
+  },
+  "risk": {
+   "ge.diabetes": 3,
+   "on.surgery": 5,
+   "ge.steroid": 4,
+   "on.injection": 5,
+   "ge.bowel": 5,
+   "ge.cancer": 2
+  },
+  "where": {
+   "groin": 0.45,
+   "hipfront": 0.35,
+   "lower-back": 0.55,
+   "flank": 0.35,
+   "lowbelly": 0.25
+  },
+  "f": {
+   "ge.fever": 0.62,
+   "ge.tired": 0.6,
+   "ge.nightsweat": 0.35,
+   "ge.weightloss": 0.25,
+   "ge.bellypain": 0.35,
+   "on.gradual": 0.5,
+   "on.ill": 0.3,
+   "on.sudden": 0.15,
+   "on.load": 0.03,
+   "on.lift": 0.03,
+   "ti.new": 0.48,
+   "ti.weeks": 0.45,
+   "ti.long": 0.07,
+   "ti.worsening": 0.78,
+   "ti.constant": 0.65,
+   "ti.night": 0.55,
+   "ti.improving": 0.02,
+   "ti.warmsup": 0.02,
+   "sp.deep": 0.8,
+   "sp.finger": 0.05,
+   "sp.frontthigh": 0.35,
+   "sp.groin": 0.45,
+   "fe.severe": 0.5,
+   "fe.throb": 0.3,
+   "fe.ache": 0.75,
+   "wo.walk": 0.75,
+   "wo.stairsup": 0.55,
+   "be.sitbend": 0.35,
+   "be.nothing": 0.4,
+   "si.limp": 0.62,
+   "si.wkhipflex": 0.5,
+   "si.stretchhurt": 0.65,
+   "si.short": 0.62,
+   "si.lump": 0.08,
+   "si.fullfree": 0.08
+  },
+  "tests": [],
+  "urgent": 3,
+  "why": "Pus has collected in the big muscle that runs from the low back to the front of the hip, often spread from the spine or the bowel. Back or hip pain with a fever, and a hip that will not straighten, needs hospital care now.",
+  "time": [
+   6,
+   26
+  ],
+  "helps": [
+   [
+    "emergency",
+    1,
+    "strong"
+   ],
+   [
+    "medicine",
+    0.9,
+    "strong"
+   ],
+   [
+    "surgery",
+    0.75,
+    "moderate"
+   ],
+   [
+    "stretch",
+    -0.5,
+    "expert"
+   ],
+   [
+    "massage_hands",
+    -0.6,
+    "expert"
+   ],
+   [
+    "injection",
+    -0.8,
+    "expert"
+   ],
+   [
+    "watch",
+    -1,
+    "expert"
+   ],
+   [
+    "strong_light",
+    0.2,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Taking only fever tablets and waiting",
+   "Stretching the hip straight by force"
+  ],
+  "knock": [
+   [
+    "mus:psoas_major",
+    "weak",
+    0.6,
+    "moderate"
+   ],
+   [
+    "lb_infect",
+    "raises",
+    0.3,
+    "moderate"
+   ],
+   [
+    "jnt:hip",
+    "stiff",
+    0.4,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "hp_septic",
+   "lb_infect",
+   "lb_kidinf",
+   "hp_flexor_strain"
+  ],
+  "src": [
+   [
+    "Clinical characteristics and in-hospital outcomes in patients with iliopsoas abscess: a multicenter study, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/37109097/"
+   ],
+   [
+    "Pyogenic psoas abscess: clinical profiles, imaging features, and outcomes in a retrospective single-center study of 32 cases, 2026",
+    "https://pubmed.ncbi.nlm.nih.gov/41735915/"
+   ]
+  ],
+  "late": 1
+ },
+ {
+  "id": "ft_vesalianum",
+  "n": "Sore extra bone, outer foot",
+  "med": "Symptomatic os vesalianum pedis",
+  "area": "foot",
+  "st": [
+   "bon:os_vesalianum",
+   "ten:fibularis_brevis",
+   "bon:metatarsal5"
+  ],
+  "kind": "bone",
+  "freq": 0.12,
+  "who": {
+   "child": 0.79,
+   "teen": 1.98,
+   "young": 1.39,
+   "mid": 1.09,
+   "fifty": 0.69,
+   "old": 0.5,
+   "f": 1.2
+  },
+  "risk": {
+   "wh.runner": 1.8,
+   "wh.dancer": 2,
+   "wh.jumper": 1.5,
+   "wh.kicker": 1.4
+  },
+  "where": {
+   "footside": 0.95,
+   "ankleout": 0.12
+  },
+  "f": {
+   "sp.finger": 0.88,
+   "sp.none": 0.88,
+   "sp.both": 0.08,
+   "sp.deep": 0.1,
+   "fe.ache": 0.65,
+   "fe.sharp": 0.45,
+   "fe.tingle": 0.03,
+   "on.twist": 0.42,
+   "on.gradual": 0.42,
+   "on.load": 0.25,
+   "on.fall": 0.08,
+   "on.newgear": 0.1,
+   "on.pop": 0.03,
+   "ti.new": 0.2,
+   "ti.weeks": 0.35,
+   "ti.long": 0.45,
+   "ti.before": 0.35,
+   "ti.improving": 0.12,
+   "ti.night": 0.05,
+   "ti.worsewith": 0.45,
+   "wo.press": 0.95,
+   "wo.walk": 0.55,
+   "wo.run": 0.72,
+   "wo.uneven": 0.5,
+   "wo.tightshoes": 0.45,
+   "wo.tiptoe": 0.45,
+   "be.rest": 0.7,
+   "be.shoesoff": 0.3,
+   "si.bony": 0.92,
+   "si.lump": 0.35,
+   "si.resist": 0.5,
+   "si.swell": 0.3,
+   "si.bruise": 0.08,
+   "si.limp": 0.3
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "About 1 in 170 feet has a small extra bone at the outer edge, inside the tendon that lifts that side. It is harmless, but a twist, tight shoes or much running can make it sore. On an X-ray it is easily mistaken for a break.",
+  "time": [
+   3,
+   26
+  ],
+  "helps": [
+   [
+    "load_less",
+    0.5,
+    "weak"
+   ],
+   [
+    "shoes",
+    0.4,
+    "expert"
+   ],
+   [
+    "protect",
+    0.35,
+    "weak"
+   ],
+   [
+    "strong_slow",
+    0.3,
+    "expert"
+   ],
+   [
+    "load_plan",
+    0.4,
+    "expert"
+   ],
+   [
+    "antiinf",
+    0.2,
+    "weak"
+   ],
+   [
+    "insole",
+    0.2,
+    "expert"
+   ],
+   [
+    "tape",
+    0.15,
+    "expert"
+   ],
+   [
+    "injection",
+    0.15,
+    "expert"
+   ],
+   [
+    "surgery",
+    0.45,
+    "weak"
+   ],
+   [
+    "doctor",
+    0.4,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Shoes that press on the bump",
+   "Months in a cast for a break that is not there"
+  ],
+  "knock": [
+   [
+    "ten:fibularis_brevis",
+    "sore",
+    0.35,
+    "weak"
+   ],
+   [
+    "mus:fibularis_brevis",
+    "weak",
+    0.2,
+    "expert"
+   ]
+  ],
+  "alike": [
+   "ft_fifth_base",
+   "ft_fifth_jones",
+   "an_peroneal",
+   "ft_iselin"
+  ],
+  "src": [
+   [
+    "The prevalence and clinical considerations of os vesalianum pedis: a meta-analysis, 2025",
+    "https://pubmed.ncbi.nlm.nih.gov/40268623/"
+   ],
+   [
+    "A fifth metatarsal fracture or a rare anatomical variant?: a report of two cases of symptomatic os vesalianum pedis and a review of the literature, 2025",
+    "https://pubmed.ncbi.nlm.nih.gov/41659137/"
+   ]
+  ],
+  "late": 1
+ },
+ {
+  "id": "an_talus_stress",
+  "n": "Stress crack in the ankle bone",
+  "med": "Talus stress fracture",
+  "area": "ankle",
+  "st": [
+   "bon:talus",
+   "jnt:ankle",
+   "jnt:talonavicular"
+  ],
+  "kind": "bone",
+  "freq": 0.5,
+  "who": {
+   "child": 0.1,
+   "teen": 1.94,
+   "young": 2.23,
+   "mid": 0.77,
+   "fifty": 0.34,
+   "old": 0.39,
+   "f": 0.9
+  },
+  "risk": {
+   "wh.runner": 5,
+   "wh.jumper": 2.5,
+   "wh.dancer": 3,
+   "ge.missedperiods": 4,
+   "ge.badeating": 3,
+   "ge.thinbones": 3,
+   "ge.steroid": 2,
+   "ge.pregnant": 2
+  },
+  "where": {
+   "anklefront": 0.55,
+   "ankles": 0.45,
+   "anklein": 0.3,
+   "ankleout": 0.25,
+   "foottop": 0.2
+  },
+  "f": {
+   "sp.deep": 0.75,
+   "sp.finger": 0.2,
+   "sp.none": 0.75,
+   "sp.both": 0.12,
+   "fe.ache": 0.85,
+   "fe.sharp": 0.3,
+   "fe.click": 0.04,
+   "fe.giveway": 0.05,
+   "fe.stiff": 0.25,
+   "fe.tingle": 0.02,
+   "on.gradual": 0.82,
+   "on.load": 0.62,
+   "on.twist": 0.07,
+   "on.fall": 0.02,
+   "on.pop": 0.01,
+   "ti.new": 0.12,
+   "ti.weeks": 0.55,
+   "ti.long": 0.33,
+   "ti.worsening": 0.5,
+   "ti.worsewith": 0.75,
+   "ti.warmsup": 0.06,
+   "ti.night": 0.18,
+   "ti.improving": 0.05,
+   "wo.run": 0.92,
+   "wo.jump": 0.88,
+   "wo.walk": 0.6,
+   "wo.stairsdown": 0.45,
+   "wo.press": 0.55,
+   "be.rest": 0.85,
+   "si.bony": 0.6,
+   "si.swell": 0.3,
+   "si.bruise": 0.02,
+   "si.limp": 0.42,
+   "si.fullfree": 0.65,
+   "si.resist": 0.06
+  },
+  "tests": [],
+  "urgent": 2,
+  "why": "The bone between the shin and the heel took more running or marching than it could repair, and a fine crack started. X-rays often look normal, so it is easily taken for a slow sprain.",
+  "time": [
+   8,
+   26
+  ],
+  "helps": [
+   [
+    "doctor",
+    0.95,
+    "expert"
+   ],
+   [
+    "protect",
+    0.75,
+    "weak"
+   ],
+   [
+    "load_less",
+    0.6,
+    "expert"
+   ],
+   [
+    "load_plan",
+    0.55,
+    "expert"
+   ],
+   [
+    "fuel",
+    0.4,
+    "moderate"
+   ],
+   [
+    "aerobic",
+    0.2,
+    "expert"
+   ],
+   [
+    "strong_light",
+    0.3,
+    "expert"
+   ],
+   [
+    "antiinf",
+    -0.1,
+    "weak"
+   ],
+   [
+    "surgery",
+    0.1,
+    "weak"
+   ],
+   [
+    "manip",
+    -0.4,
+    "expert"
+   ],
+   [
+    "walk",
+    -0.3,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Running through a deep ankle ache that grows week by week"
+  ],
+  "knock": [
+   [
+    "bon:talus",
+    "weak",
+    0.5,
+    "moderate"
+   ],
+   [
+    "car:talus",
+    "weak",
+    0.3,
+    "weak"
+   ],
+   [
+    "mus:soleus",
+    "weak",
+    0.3,
+    "expert"
+   ]
+  ],
+  "alike": [
+   "an_ocd",
+   "an_sprain_mild",
+   "an_medmal_stress",
+   "ft_nav_stress"
+  ],
+  "src": [
+   [
+    "Bone stress injuries of the talus in military recruits, 2006",
+    "https://pubmed.ncbi.nlm.nih.gov/16466974/"
+   ],
+   [
+    "Outcomes of stress fractures of the talus, 2006",
+    "https://pubmed.ncbi.nlm.nih.gov/16902232/"
+   ]
+  ],
+  "late": 1
+ },
+ {
+  "id": "ft_iselin",
+  "n": "Growing pain at the outer foot",
+  "med": "Iselin disease (apophysitis of the fifth metatarsal base)",
+  "area": "foot",
+  "st": [
+   "bon:metatarsal5",
+   "ten:fibularis_brevis"
+  ],
+  "kind": "growth",
+  "freq": 0.6,
+  "who": {
+   "child": 12,
+   "teen": 12,
+   "young": 0.05,
+   "mid": 0,
+   "fifty": 0,
+   "old": 0,
+   "f": 1.0
+  },
+  "risk": {
+   "wh.kicker": 2.5,
+   "wh.jumper": 2.2,
+   "wh.dancer": 2.5,
+   "wh.runner": 1.8,
+   "wh.contact": 1.5
+  },
+  "where": {
+   "footside": 0.95,
+   "ankleout": 0.1
+  },
+  "f": {
+   "sp.finger": 0.85,
+   "sp.none": 0.9,
+   "sp.both": 0.18,
+   "sp.deep": 0.05,
+   "fe.ache": 0.8,
+   "fe.sharp": 0.28,
+   "fe.severe": 0.03,
+   "fe.tingle": 0.01,
+   "on.gradual": 0.78,
+   "on.load": 0.6,
+   "on.twist": 0.15,
+   "on.pop": 0.01,
+   "on.fall": 0.03,
+   "on.newgear": 0.12,
+   "ti.new": 0.15,
+   "ti.weeks": 0.6,
+   "ti.long": 0.25,
+   "ti.comesgoes": 0.4,
+   "ti.worsewith": 0.5,
+   "ti.minutes": 0.4,
+   "ti.night": 0.02,
+   "wo.run": 0.85,
+   "wo.jump": 0.78,
+   "wo.pivot": 0.55,
+   "wo.press": 0.92,
+   "wo.tightshoes": 0.38,
+   "wo.uneven": 0.4,
+   "be.rest": 0.85,
+   "si.bony": 0.92,
+   "si.lump": 0.25,
+   "si.swell": 0.35,
+   "si.bruise": 0.01,
+   "si.resist": 0.55,
+   "si.limp": 0.35,
+   "si.noload": 0.01
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "In children of about 8 to 15 years, a tendon pulls on a spot at the outer foot that is still growing. Running, jumping and turning make it sore, and it calms down when the load drops and the bone finishes growing.",
+  "time": [
+   3,
+   20
+  ],
+  "helps": [
+   [
+    "load_less",
+    0.65,
+    "expert"
+   ],
+   [
+    "load_plan",
+    0.5,
+    "expert"
+   ],
+   [
+    "shoes",
+    0.3,
+    "expert"
+   ],
+   [
+    "insole",
+    0.25,
+    "expert"
+   ],
+   [
+    "teach",
+    0.4,
+    "expert"
+   ],
+   [
+    "strong_light",
+    0.3,
+    "expert"
+   ],
+   [
+    "protect",
+    0.3,
+    "weak"
+   ],
+   [
+    "cold",
+    0.15,
+    "expert"
+   ],
+   [
+    "stretch",
+    0.15,
+    "expert"
+   ],
+   [
+    "watch",
+    0.45,
+    "expert"
+   ],
+   [
+    "injection",
+    -0.4,
+    "expert"
+   ],
+   [
+    "surgery",
+    0.02,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Playing through a limp",
+   "A cast because the normal growth line looks like a break on an X-ray, without a second look"
+  ],
+  "knock": [
+   [
+    "mus:fibularis_brevis",
+    "weak",
+    0.2,
+    "expert"
+   ],
+   [
+    "ft_fifth_base",
+    "raises",
+    0.1,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "ft_fifth_base",
+   "an_sever",
+   "ft_vesalianum",
+   "an_peroneal"
+  ],
+  "src": [
+   [
+    "Traction apophysitis of the fifth metatarsal base in a child: Iselin's disease, 2014",
+    "https://pubmed.ncbi.nlm.nih.gov/24832713/"
+   ],
+   [
+    "Kickboxing power hour: case report of fifth metatarsal apophysitis (Iselin disease) and its magnetic resonance imaging features, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/28503415/"
+   ]
+  ],
+  "late": 1
+ },
+ {
+  "id": "kn_men_cyst",
+  "n": "Firm lump on the knee joint line",
+  "med": "Parameniscal (meniscal) cyst",
+  "area": "knee",
+  "st": [
+   "car:meniscus_lateral",
+   "car:meniscus_medial",
+   "jnt:tibiofemoral"
+  ],
+  "kind": "cartilage",
+  "freq": 3,
+  "who": {
+   "child": 0.14,
+   "teen": 0.66,
+   "young": 1.42,
+   "mid": 1.32,
+   "fifty": 0.85,
+   "old": 0.38,
+   "f": 0.7
+  },
+  "risk": {
+   "wh.kicker": 1.8,
+   "wh.contact": 1.4,
+   "wh.kneeler": 1.4,
+   "wh.manual": 1.3
+  },
+  "where": {
+   "kneeout": 0.6,
+   "kneein": 0.5,
+   "knees": 0.15
+  },
+  "f": {
+   "si.lump": 0.78,
+   "si.jointline": 0.85,
+   "si.swell": 0.3,
+   "si.bony": 0.12,
+   "si.short": 0.15,
+   "si.fullfree": 0.65,
+   "si.warm": 0.03,
+   "si.red": 0.01,
+   "si.bruise": 0.01,
+   "si.kneeloose": 0.03,
+   "sp.finger": 0.75,
+   "sp.none": 0.8,
+   "sp.both": 0.03,
+   "sp.wide": 0.08,
+   "fe.ache": 0.68,
+   "fe.sharp": 0.35,
+   "fe.pressure": 0.38,
+   "fe.click": 0.28,
+   "fe.catch": 0.18,
+   "fe.nopain": 0.15,
+   "on.gradual": 0.68,
+   "on.twist": 0.22,
+   "on.fall": 0.05,
+   "ti.long": 0.72,
+   "ti.weeks": 0.24,
+   "ti.new": 0.04,
+   "ti.comesgoes": 0.48,
+   "ti.night": 0.12,
+   "wo.squat": 0.58,
+   "wo.bendknee": 0.5,
+   "wo.pivot": 0.48,
+   "wo.press": 0.75,
+   "wo.run": 0.42,
+   "wo.stairsdown": 0.3,
+   "be.rest": 0.55
+  },
+  "tests": [
+   {
+    "t": "Ultrasound scan of the lump at the knee",
+    "x": "imaging",
+    "sens": 0.97,
+    "spec": 0.86,
+    "src": 1
+   }
+  ],
+  "urgent": 1,
+  "why": "Joint fluid seeps through a small flat tear in the knee cushion and forms a firm lump right on the joint line. It is harmless, but it can be sore, and the tear behind it is usually the real reason.",
+  "time": [
+   6,
+   40
+  ],
+  "helps": [
+   [
+    "strong_slow",
+    0.4,
+    "weak"
+   ],
+   [
+    "load_plan",
+    0.35,
+    "expert"
+   ],
+   [
+    "load_less",
+    0.3,
+    "expert"
+   ],
+   [
+    "watch",
+    0.35,
+    "expert"
+   ],
+   [
+    "injection",
+    0.35,
+    "weak"
+   ],
+   [
+    "surgery",
+    0.55,
+    "weak"
+   ],
+   [
+    "doctor",
+    0.45,
+    "expert"
+   ],
+   [
+    "antiinf",
+    0.15,
+    "weak"
+   ],
+   [
+    "aerobic",
+    0.2,
+    "expert"
+   ],
+   [
+    "press",
+    -0.2,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Pressing hard on the lump to pop it",
+   "Ignoring a lump that keeps growing, is not on the joint line or hurts at night"
+  ],
+  "knock": [
+   [
+    "mus:vastus_medialis",
+    "weak",
+    0.2,
+    "expert"
+   ],
+   [
+    "car:meniscus_lateral",
+    "weak",
+    0.35,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "kn_men_lat_wear",
+   "kn_men_med_wear",
+   "kn_itb",
+   "kn_tumour"
+  ],
+  "src": [
+   [
+    "Arthroscopic management of meniscal cysts: a systematic review, 2021",
+    "https://pubmed.ncbi.nlm.nih.gov/34557043/"
+   ],
+   [
+    "Meniscal cysts: detection with high-resolution sonography, 1998",
+    "https://pubmed.ncbi.nlm.nih.gov/9694482/"
+   ],
+   [
+    "MR imaging of meniscal cysts: incidence, location, and clinical significance, 2001",
+    "https://pubmed.ncbi.nlm.nih.gov/11461872/"
+   ]
+  ],
+  "late": 1
+ }
+]

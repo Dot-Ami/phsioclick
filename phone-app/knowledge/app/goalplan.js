@@ -28,17 +28,17 @@ function make(D) {
   }
   const HOME = ['chair', 'wall', 'towel', 'mat', 'stick'], has = (m, kit) => (m.kit || []).every(k => kit.has(k) || HOME.includes(k)); // what every home has
   const fits = (m, have, kit) => (m.level || 1) <= (have < 1.2 ? 1 : have < 2.3 ? 2 : 3) && !(m.top && have >= 2.2) && has(m, kit);
-  // opt: { base, who, kit: [], issues: [], step (which part of the path), max (how many exercises), extra: other goals that may share }
+  // opt: { base, who, kit: [], issues: [], step (which part of the path), max (how many exercises), no: a rule about the person that says no to an exercise }
   function plan(goal, opt = {}) {
     const st = stand(goal, opt.base, opt.who), kit = new Set(opt.kit || []), step = goal.path?.[opt.step || 0], left = [], picks = [], need = {}; for (const x of st.needs) need[x.cap] = x.w * (x.gap + .3);
     const have = c => st.needs.find(x => x.cap === c)?.have ?? FLOOR, max = opt.max || 6, all = Object.keys(MV).filter(id => MV[id].caps && MV[id].kind !== 'press');
     const val = id => { const m = MV[id]; let s = 0, best = null, bv = 0; for (const c in m.caps) if (need[c]) { const h = have(c), v = need[c] * m.caps[c] * (m.level === 3 && h < 2.3 ? 0 : 1); s += v; if (v > bv) { bv = v; best = c; } } return { s: s * (step?.ex?.includes(id) ? 1.5 : 1), best }; };
     // First what this part of the path names, in its order; then whatever closes the widest gaps that are left.
     const tried = new Set(), take = x => { picks.push({ id: x.id, cap: x.best, also: Object.keys(MV[x.id].caps).filter(c => c !== x.best && need[c] && MV[x.id].caps[c] >= .3), s: x.s, ...(x.path ? { path: 1 } : {}) }); for (const c in MV[x.id].caps) if (need[c]) need[c] *= 1 - .55 * Math.min(1, MV[x.id].caps[c]); };
-    for (const id of step?.ex || []) { const m = MV[id]; if (!m?.caps || tried.has(id) || picks.length >= max) continue; tried.add(id); const v = val(id), best = v.best || Object.keys(m.caps)[0], no = clash(id, opt.issues); if (no) { left.push({ id, cap: best, ...no }); continue; }
+    for (const id of step?.ex || []) { const m = MV[id]; if (!m?.caps || tried.has(id) || picks.length >= max) continue; tried.add(id); const v = val(id), best = v.best || Object.keys(m.caps)[0], no = opt.no?.(id) || clash(id, opt.issues); if (no) { left.push({ id, cap: best, ...no }); continue; }
       if (!has(m, kit)) { left.push({ id, cap: best, k: 'kit' }); continue; } if (m.top && have(best) >= 2.2) continue; if ((m.level || 1) > (have(best) < 1.2 ? 2 : 3)) { left.push({ id, cap: best, k: 'later' }); continue; } take({ id, s: v.s, best, path: 1 }); }
     let guard = 0; while (picks.length < max && guard++ < 60) {
-      const l = all.filter(id => !tried.has(id)).map(id => ({ id, ...val(id) })).filter(x => x.s > .08).sort((a, b) => b.s - a.s); if (!l.length) break; const x = l[0], m = MV[x.id]; tried.add(x.id); const no = clash(x.id, opt.issues);
+      const l = all.filter(id => !tried.has(id)).map(id => ({ id, ...val(id) })).filter(x => x.s > .08).sort((a, b) => b.s - a.s); if (!l.length) break; const x = l[0], m = MV[x.id]; tried.add(x.id); const no = opt.no?.(x.id) || clash(x.id, opt.issues);
       if (no) { left.push({ id: x.id, cap: x.best, ...no }); continue; } if (!fits(m, have(x.best), kit)) continue;
       const line = picks.find(p => MV[p.id].next === x.id || MV[p.id].before === x.id || p.cap === x.best && MV[p.id].region === m.region && picks.filter(q => q.cap === x.best).length > 1); if (line) continue; take(x);
     }

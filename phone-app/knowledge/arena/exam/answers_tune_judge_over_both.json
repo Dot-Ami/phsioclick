@@ -1,0 +1,1419 @@
+{
+ "PMC12313312": {
+  "top": [
+   "el_biceps_tear",
+   "el_brachialis",
+   "el_biceps_tendon",
+   "el_ucl_tear",
+   "sh_biceps_rupture"
+  ],
+  "p": 0.86,
+  "urgent": 2,
+  "pick": 12,
+  "ask": "Hook test: can a finger hook under the biceps cord at the front of the elbow?"
+ },
+ "PMC8978669": {
+  "top": [
+   "el_triceps_tendon",
+   "el_back_pinch",
+   "el_stress",
+   "el_snap_triceps",
+   "el_triceps_tear"
+  ],
+  "p": 0.87,
+  "urgent": 0,
+  "pick": 12,
+  "ask": "Is the sore spot on the tendon just above the point, or on the bone itself, with pain at rest?"
+ },
+ "PMC12385937": {
+  "top": [
+   "hd_neck",
+   "nv_occipital",
+   "nk_facet",
+   "nk_worn",
+   "hd_migraine"
+  ],
+  "p": 0.84,
+  "urgent": 1,
+  "pick": 12,
+  "ask": "Flexion-rotation test: less turn to one side that brings on the usual headache; or sharp electric shocks over the scalp?"
+ },
+ "PMC11060885": {
+  "top": [
+   "nk_trapezius",
+   "hd_neck",
+   "hd_tension_some",
+   "nk_desk",
+   "nk_levator"
+  ],
+  "p": 0.38,
+  "urgent": 0,
+  "pick": 1,
+  "ask": "Does turning or bending the neck itself start the headache, or only pressing the shoulder muscle?"
+ },
+ "PMC12225772": {
+  "top": [
+   "hd_jaw_lock",
+   "hd_jaw_click",
+   "hd_jaw_muscle",
+   "hd_jaw_worn",
+   "hd_jaw_out"
+  ],
+  "p": 0.93,
+  "urgent": 1,
+  "pick": 2,
+  "ask": "Did the old click disappear when the opening became small, with a hard stop at the end?"
+ },
+ "PMC13552032": {
+  "top": [
+   "sh_sc_back",
+   "sh_fx_clav_child",
+   "sh_sc_sprain",
+   "nk_child_lock",
+   "sh_fx_clav_adult"
+  ],
+  "p": 0.6,
+  "urgent": 3,
+  "pick": 12,
+  "ask": "CT of the inner end of the collarbone and the upper neck"
+ },
+ "PMC10755800": {
+  "top": [
+   "el_tennis_new",
+   "el_forearm_over",
+   "nv_radial_tunnel",
+   "el_tennis_long",
+   "el_fold"
+  ],
+  "p": 0.92,
+  "urgent": 0,
+  "pick": 12,
+  "ask": "Is the sorest spot on the bony bump or a hand-width lower in the forearm muscle?"
+ },
+ "PMC12567523": {
+  "top": [
+   "nv_pronator",
+   "nv_cts_severe",
+   "nv_ain",
+   "nv_c6_root",
+   "nv_c7_root"
+  ],
+  "p": 0.83,
+  "urgent": 1,
+  "pick": 1,
+  "ask": "Nerve conduction and ultrasound of the median nerve at the elbow and the wrist"
+ },
+ "PMC11297479": {
+  "top": [
+   "el_ucl_tear",
+   "el_sprain",
+   "el_dislocation",
+   "el_golfer",
+   "el_child_break"
+  ],
+  "p": 0.76,
+  "urgent": 2,
+  "pick": 12,
+  "ask": "Sideways (valgus) stress test at slight bend, with x-ray for a pulled-off bone piece and MRI"
+ },
+ "PMC12126252": {
+  "top": [
+   "nv_c6_root",
+   "nv_c7_root",
+   "nv_tos",
+   "nk_facet",
+   "nv_c5_root"
+  ],
+  "p": 0.62,
+  "urgent": 1,
+  "pick": 12,
+  "ask": "Does lifting the arm overhead ease it (neck root) or bring it on (collarbone area)? Neck MRI"
+ },
+ "PMC10515476": {
+  "top": [
+   "nv_c6_root",
+   "nv_c5_root",
+   "nv_c7_root",
+   "nk_disc",
+   "nv_neuritis"
+  ],
+  "p": 0.58,
+  "urgent": 2,
+  "pick": 12,
+  "ask": "Reflexes and strength of deltoid, biceps and wrist lifting; neck MRI"
+ },
+ "PMC11345812": {
+  "top": [
+   "nv_c6_root",
+   "nk_cord_slow",
+   "nv_c8_root",
+   "nv_c7_root",
+   "nv_cts_severe"
+  ],
+  "p": 0.5,
+  "urgent": 2,
+  "pick": 2,
+  "ask": "Hoffmann sign, brisk leg reflexes and tandem walk; neck MRI soon"
+ },
+ "PMC13499984": {
+  "top": [
+   "hd_neck",
+   "nk_ordinary_long",
+   "nk_desk",
+   "hd_tension_daily",
+   "nk_trapezius"
+  ],
+  "p": 0.33,
+  "urgent": 0,
+  "pick": 1,
+  "ask": "Which bothers more, head or neck, and do neck movements bring on the headache?"
+ },
+ "PMC13046216": {
+  "top": [
+   "nv_tos",
+   "nv_c8_root",
+   "nv_t1_root",
+   "nk_scalene",
+   "nv_c7_root"
+  ],
+  "p": 0.6,
+  "urgent": 1,
+  "pick": 1,
+  "ask": "Arms up open-and-close test for a full minute against neck compression and arm-resting-on-head relief"
+ },
+ "PMC10025577": {
+  "top": [
+   "hd_jaw_click",
+   "hd_jaw_muscle",
+   "hd_jaw_worn",
+   "hd_jaw_headache",
+   "hd_jaw_lock"
+  ],
+  "p": 0.34,
+  "urgent": 1,
+  "pick": 1,
+  "ask": "Is there a click on opening and closing that goes away when the jaw is held forward, or only a gritty crunch?"
+ },
+ "PMC12588101": {
+  "top": [
+   "hd_jaw_out",
+   "hd_jaw_lock",
+   "hd_jaw_muscle",
+   "hd_tooth",
+   "hd_jaw_click"
+  ],
+  "p": 0.95,
+  "urgent": 3,
+  "pick": 12,
+  "ask": "X-ray or CT of the left jaw joint: head of the jaw in front of its socket, no break?"
+ },
+ "PMC7717826": {
+  "top": [
+   "sh_cuff_tendon",
+   "sh_bursitis",
+   "sh_cuff_partial",
+   "sh_calcific_rest",
+   "sh_frozen_early"
+  ],
+  "p": 0.42,
+  "urgent": 0,
+  "pick": 2,
+  "ask": "Can someone else lift and turn the arm out fully? Ultrasound for a tear or chalk"
+ },
+ "PMC11262752": {
+  "top": [
+   "sh_biceps_tendon",
+   "sh_slap",
+   "sh_cuff_tendon",
+   "sh_thrower",
+   "sh_little_league"
+  ],
+  "p": 0.85,
+  "urgent": 0,
+  "pick": 2,
+  "ask": "Ultrasound of the biceps groove; press the outer upper arm bone for growth plate soreness"
+ },
+ "PMC12605610": {
+  "top": [
+   "sh_thrower",
+   "sh_slap",
+   "sh_infraspinatus_tendon",
+   "sh_cuff_partial",
+   "sh_blade_control"
+  ],
+  "p": 0.8,
+  "urgent": 1,
+  "pick": 12,
+  "ask": "Inward turn at 90 degrees lying down against the other side, and does pressing the upper arm backward take the pain away?"
+ },
+ "PMC12758932": {
+  "top": [
+   "sh_cuff_tendon",
+   "sh_blade_control",
+   "sh_thrower",
+   "sh_biceps_tendon",
+   "sh_slap"
+  ],
+  "p": 0.36,
+  "urgent": 0,
+  "pick": 1,
+  "ask": "Does the pain drop when someone guides the shoulder blade while he lifts the arm?"
+ },
+ "PMC11364463": {
+  "top": [
+   "el_bursa",
+   "el_gout",
+   "gb_gout_many",
+   "el_inflamed",
+   "el_bursa_infect"
+  ],
+  "p": 0.8,
+  "urgent": 1,
+  "pick": 12,
+  "ask": "Draw off fluid and look for crystals; soft and fluid-filled or hard like chalk?"
+ },
+ "PMC12317662": {
+  "top": [
+   "el_septic",
+   "el_gout",
+   "el_inflamed",
+   "el_loose_body",
+   "el_back_pinch"
+  ],
+  "p": 0.3,
+  "urgent": 3,
+  "pick": 1,
+  "ask": "Joint fluid sample today for germs and crystals, with blood inflammation tests"
+ },
+ "PMC6559090": {
+  "top": [
+   "wr_dequervain",
+   "wr_phone_thumb",
+   "wr_intersection",
+   "wr_thumb_oa",
+   "wr_desk_ache"
+  ],
+  "p": 0.62,
+  "urgent": 0,
+  "pick": 12,
+  "ask": "Fist over the thumb and tilt to the little finger: sharp pain right at the bony tip of the wrist?"
+ },
+ "PMC13561812": {
+  "top": [
+   "nv_cts",
+   "nv_cts_severe",
+   "nv_diabetic",
+   "nv_c6_root",
+   "nv_sleepy_hand"
+  ],
+  "p": 0.75,
+  "urgent": 1,
+  "pick": 12,
+  "ask": "Nerve conduction test of the median nerve: slow only, or signal lost?"
+ },
+ "PMC12455697": {
+  "top": [
+   "wr_tfcc_tear",
+   "wr_ulnar_wear",
+   "wr_ecu",
+   "wr_ecu_slip",
+   "wr_wrist_oa"
+  ],
+  "p": 0.42,
+  "urgent": 1,
+  "pick": 1,
+  "ask": "X-ray for a long ulna and wrist MRI: torn disc, worn bone or inflamed tendon?"
+ },
+ "PMC13839588": {
+  "top": [
+   "wr_ganglion_back",
+   "wr_ganglion_palm",
+   "wr_extensor_sheath",
+   "wr_finger_lump",
+   "wr_boss"
+  ],
+  "p": 0.88,
+  "urgent": 0,
+  "pick": 12,
+  "ask": "Shine a light through the lump, or ultrasound"
+ },
+ "PMC6822555": {
+  "top": [
+   "wr_pulley",
+   "wr_flexor_off",
+   "wr_volar_plate",
+   "wr_trigger",
+   "wr_finger_sprain"
+  ],
+  "p": 0.88,
+  "urgent": 1,
+  "pick": 1,
+  "ask": "Ultrasound while he bends against resistance: does the tendon lift off the bone?"
+ },
+ "PMC12301749": {
+  "top": [
+   "nv_havs",
+   "gb_raynaud",
+   "nv_guyon",
+   "nv_tos_artery",
+   "wr_hamate"
+  ],
+  "p": 0.45,
+  "urgent": 2,
+  "pick": 12,
+  "ask": "Ultrasound of the artery at the little finger side of the palm for a clot or bulge"
+ },
+ "PMC11867299": {
+  "top": [
+   "wr_skier_full",
+   "wr_thumb_jam",
+   "wr_thumb_break",
+   "wr_finger_out",
+   "wr_volar_plate"
+  ],
+  "p": 0.92,
+  "urgent": 2,
+  "pick": 12,
+  "ask": "X-ray first, then stress test: no firm stop means a full tear"
+ },
+ "PMC11180490": {
+  "top": [
+   "lb_long",
+   "lb_strain_es",
+   "lb_disc",
+   "lb_flex",
+   "lb_trig"
+  ],
+  "p": 0.3,
+  "urgent": 0,
+  "pick": 2,
+  "ask": "Do repeated backward bends ease it and does coughing hurt (disc), or is only the muscle sore?"
+ },
+ "PMC13142766": {
+  "top": [
+   "lb_tail_fall",
+   "lb_tail_slow",
+   "hp_floor_tight",
+   "lb_pilonidal",
+   "nv_sacral_low"
+  ],
+  "p": 0.63,
+  "urgent": 0,
+  "pick": 1,
+  "ask": "Sitting against standing side x-ray of the tailbone for a break or slip"
+ },
+ "PMC12947956": {
+  "top": [
+   "nv_deep_gluteal",
+   "hp_deep_buttock",
+   "hp_ischiofemoral",
+   "hp_hamstring_top",
+   "nv_s1_root"
+  ],
+  "p": 0.8,
+  "urgent": 1,
+  "pick": 12,
+  "ask": "Does a guided numbing injection into the piriformis take the pain away?"
+ },
+ "PMC10701787": {
+  "top": [
+   "nv_l3_root",
+   "nv_l4_root",
+   "nv_l2_root",
+   "lb_disc_new",
+   "hp_from_back"
+  ],
+  "p": 0.52,
+  "urgent": 1,
+  "pick": 12,
+  "ask": "Knee reflex, feeling at the inner knee and shin, and hip rotation; back MRI if it stays"
+ },
+ "PMC11327842": {
+  "top": [
+   "kn_pfp",
+   "kn_runner",
+   "kn_tilt",
+   "kn_plica",
+   "kn_fatpad"
+  ],
+  "p": 0.92,
+  "urgent": 0,
+  "pick": 12,
+  "ask": "Does a slow single-leg squat give the same pain behind the kneecap, with no swelling?"
+ },
+ "PMC13829995": {
+  "top": [
+   "kn_itb",
+   "kn_ptfj",
+   "kn_runner",
+   "kn_ham_out",
+   "kn_popliteus"
+  ],
+  "p": 0.82,
+  "urgent": 0,
+  "pick": 12,
+  "ask": "Is the sore spot the band's anchor on the shin or the joint of the small shin bone behind it?"
+ },
+ "PMC11417438": {
+  "top": [
+   "sn_mtss",
+   "sn_tib_stress",
+   "sn_cecs_post",
+   "sn_soleus_strain",
+   "sn_tib_ant"
+  ],
+  "p": 0.75,
+  "urgent": 1,
+  "pick": 12,
+  "ask": "Sore over a hand-width or on one point? One-leg hop, then MRI"
+ },
+ "PMC13005906": {
+  "top": [
+   "nv_morton",
+   "ft_plantar_plate",
+   "ft_metatarsalgia",
+   "ft_mt_stress",
+   "nv_lat_plantar"
+  ],
+  "p": 0.9,
+  "urgent": 0,
+  "pick": 12,
+  "ask": "Squeeze the forefoot with a thumb between the bones for a click; ultrasound"
+ },
+ "PMC12268303": {
+  "top": [
+   "nv_morton",
+   "ft_plantar_plate",
+   "ft_metatarsalgia",
+   "ft_mt_stress",
+   "nv_chemo"
+  ],
+  "p": 0.83,
+  "urgent": 1,
+  "pick": 2,
+  "ask": "Ultrasound between the toe bones; does a toe lift up too easily when pulled (torn plate)?"
+ },
+ "PMC12121967": {
+  "top": [
+   "ft_calc_stress",
+   "ft_fatpad",
+   "ft_plantar_fasc",
+   "an_retrocalc",
+   "nv_baxter"
+  ],
+  "p": 0.78,
+  "urgent": 2,
+  "pick": 12,
+  "ask": "Squeeze the heel bone from both sides; x-ray and MRI"
+ },
+ "PMC10239071": {
+  "top": [
+   "ft_fascia_tear",
+   "ft_calc_stress",
+   "ft_plantar_fasc",
+   "ft_lisfranc",
+   "ft_fifth_base"
+  ],
+  "p": 0.9,
+  "urgent": 2,
+  "pick": 12,
+  "ask": "Feel for a gap in the band under the heel; x-ray for a break, then ultrasound or MRI"
+ },
+ "PMC8916200": {
+  "top": [
+   "kn_burs_infra",
+   "kn_burs_pre",
+   "kn_fatpad",
+   "kn_burs_sept",
+   "nv_infrapatellar"
+  ],
+  "p": 0.42,
+  "urgent": 1,
+  "pick": 1,
+  "ask": "Ultrasound: fluid pouch under the skin over the tendon, in front of the kneecap, or something left in the scar?"
+ },
+ "PMC11550630": {
+  "top": [
+   "kn_men_med_tear",
+   "kn_pvns",
+   "kn_tumour",
+   "kn_men_med_wear",
+   "kn_pes"
+  ],
+  "p": 0.42,
+  "urgent": 1,
+  "pick": 1,
+  "ask": "MRI: a cyst joined to a torn cartilage, or a solid lump?"
+ },
+ "PMC12974987": {
+  "top": [
+   "kn_fatpad",
+   "kn_pat_ten",
+   "kn_pvns",
+   "kn_pat_ten_new",
+   "kn_loose"
+  ],
+  "p": 0.5,
+  "urgent": 1,
+  "pick": 2,
+  "ask": "Press beside the tendon while the knee is straightened; MRI for a lump in the fat pad"
+ },
+ "PMC9975902": {
+  "top": [
+   "kn_sifk",
+   "kn_oa_med_late",
+   "kn_men_root",
+   "kn_men_med_wear",
+   "kn_oa_med"
+  ],
+  "p": 0.5,
+  "urgent": 1,
+  "pick": 2,
+  "ask": "Standing x-ray and MRI: cracked or collapsed bone, torn cartilage root, or bone on bone?"
+ },
+ "PMC13835446": {
+  "top": [
+   "hp_avulsion_sitbone",
+   "th_ham_avulsion",
+   "th_ham_strain3",
+   "th_ham_strain2",
+   "hp_growth_pull"
+  ],
+  "p": 0.73,
+  "urgent": 2,
+  "pick": 12,
+  "ask": "X-ray of the pelvis: piece of bone pulled off the sit bone?"
+ },
+ "PMC13062347": {
+  "top": [
+   "sn_calf_tear",
+   "sn_calf_strain",
+   "sn_dvt",
+   "sn_cramp_night",
+   "sn_plantaris"
+  ],
+  "p": 0.7,
+  "urgent": 2,
+  "pick": 1,
+  "ask": "Leg ultrasound: muscle tear with bleeding, and no clot"
+ },
+ "PMC8500391": {
+  "top": [
+   "an_tibant_tendon",
+   "an_imp_ant",
+   "ft_ext_tendon",
+   "an_tibant_rupture",
+   "an_tibpost"
+  ],
+  "p": 0.88,
+  "urgent": 1,
+  "pick": 12,
+  "ask": "Ultrasound or MRI of the knot: thickened tendon or partly torn?"
+ },
+ "PMC13750469": {
+  "top": [
+   "an_tibpost_flat",
+   "an_sprain_medial",
+   "an_tibpost",
+   "ft_flat_adult",
+   "ft_coalition"
+  ],
+  "p": 0.76,
+  "urgent": 1,
+  "pick": 2,
+  "ask": "Can he pull the foot inward with the toes down at all? MRI of the inner ankle tendon"
+ },
+ "PMC13366247": {
+  "top": [
+   "an_imp_post",
+   "an_fhl",
+   "an_retrocalc",
+   "an_subtalar_oa",
+   "an_ocd"
+  ],
+  "p": 0.75,
+  "urgent": 1,
+  "pick": 2,
+  "ask": "Does bending the big toe against a hand hurt there? Side x-ray for an extra bone, then MRI"
+ },
+ "PMC13412154": {
+  "top": [
+   "an_peroneal_tear",
+   "an_peroneal",
+   "an_sprain_mild",
+   "ft_fifth_base",
+   "ft_cuboid"
+  ],
+  "p": 0.62,
+  "urgent": 2,
+  "pick": 2,
+  "ask": "X-ray of ankle and foot edge, then ultrasound or MRI of the two outer tendons"
+ },
+ "PMC10536627": {
+  "top": [
+   "ft_accessory_nav",
+   "an_tibpost",
+   "ft_nav_stress",
+   "ft_coalition",
+   "an_sprain_medial"
+  ],
+  "p": 0.93,
+  "urgent": 1,
+  "pick": 12,
+  "ask": "Foot x-ray, slanted view, for an extra bone at the inner edge"
+ },
+ "PMC11044192": {
+  "top": [
+   "an_sprain_mild",
+   "an_sprain_severe",
+   "an_cai",
+   "an_ocd",
+   "an_peroneal_tear"
+  ],
+  "p": 0.43,
+  "urgent": 1,
+  "pick": 2,
+  "ask": "Pull the heel forward against the other side: firm stop or none? MRI for joint surface damage"
+ },
+ "PMC12352482": {
+  "top": [
+   "nv_sup_fibular",
+   "nv_deep_fibular",
+   "sn_tumour",
+   "nv_sural",
+   "an_tibant_tendon"
+  ],
+  "p": 0.55,
+  "urgent": 1,
+  "pick": 2,
+  "ask": "Do the shocks spread over the whole top of the foot or only between the first two toes? Ultrasound of the lump"
+ },
+ "PMC6154829": {
+  "top": [
+   "kn_baker_burst",
+   "sn_baker_burst",
+   "sn_dvt",
+   "sn_cellulitis",
+   "kn_inflam"
+  ],
+  "p": 0.75,
+  "urgent": 3,
+  "pick": 12,
+  "ask": "Same-day leg ultrasound: burst cyst or clot; fever?"
+ },
+ "PMC526763": {
+  "top": [
+   "sn_dvt",
+   "kn_baker_burst",
+   "sn_calf_tear",
+   "sn_contusion",
+   "sn_acs"
+  ],
+  "p": 0.45,
+  "urgent": 3,
+  "pick": 1,
+  "ask": "Same-day leg vein ultrasound, with a look at the lump behind the knee"
+ },
+ "PMC12579355": {
+  "top": [
+   "gb_bone_infect",
+   "gb_bone_mets",
+   "sn_tumour",
+   "ft_calc_stress",
+   "sn_cellulitis"
+  ],
+  "p": 0.35,
+  "urgent": 2,
+  "pick": 1,
+  "ask": "MRI of the heel with blood inflammation values, then biopsy: infection or tumour?"
+ },
+ "PMC12596947": {
+  "top": [
+   "ft_wart",
+   "ft_corn",
+   "ft_metatarsalgia",
+   "nv_morton",
+   "ft_mt_stress"
+  ],
+  "p": 0.5,
+  "urgent": 1,
+  "pick": 12,
+  "ask": "Look with a magnifier after paring the skin: pinpoint vessels of a wart, a corn, or a stone splinter left inside?"
+ },
+ "PMC12399844": {
+  "top": [
+   "kn_men_med_tear",
+   "kn_men_locked",
+   "kn_mcl_1",
+   "kn_mcl_2",
+   "kn_sprain"
+  ],
+  "p": 0.7,
+  "urgent": 2,
+  "pick": 1,
+  "ask": "Can the knee be fully straightened, and does pushing it inward open or hurt the inner ligament?"
+ },
+ "PMC13792323": {
+  "top": [
+   "kn_oa_med_late",
+   "kn_oa_med",
+   "gb_oa_many",
+   "kn_sifk",
+   "kn_men_med_wear"
+  ],
+  "p": 0.8,
+  "urgent": 1,
+  "pick": 12,
+  "ask": "Standing X-ray: is the inner joint space gone?"
+ },
+ "PMC13542709": {
+  "top": [
+   "kn_acl_new",
+   "kn_acl_part",
+   "kn_men_lat_tear",
+   "kn_men_med_tear",
+   "kn_bone_bruise"
+  ],
+  "p": 0.78,
+  "urgent": 1,
+  "pick": 12,
+  "ask": "Lachman and pivot shift against the other knee, then MRI: full or partial tear?"
+ },
+ "PMC13718293": {
+  "top": [
+   "ft_mt_stress",
+   "ft_fifth_jones",
+   "ft_cuboid",
+   "ft_nav_stress",
+   "ft_runner"
+  ],
+  "p": 0.45,
+  "urgent": 2,
+  "pick": 12,
+  "ask": "MRI of the outer midfoot: fourth or fifth toe-bone base, or the cuboid?"
+ },
+ "PMC10035271": {
+  "top": [
+   "nv_s1_root",
+   "nv_deep_gluteal",
+   "nv_l5_root",
+   "sn_calf_tight",
+   "nv_sacral_low"
+  ],
+  "p": 0.55,
+  "urgent": 1,
+  "pick": 12,
+  "ask": "Does slumping with chin to chest bring the calf pain and lifting the head ease it, and what does a low back MRI show?"
+ },
+ "PMC10210293": {
+  "top": [
+   "nv_deep_gluteal",
+   "hp_crack_hidden",
+   "lb_si",
+   "hp_fracture",
+   "nv_l5_root"
+  ],
+  "p": 0.36,
+  "urgent": 2,
+  "pick": 2,
+  "ask": "Does turning the hip in and out in lying hurt in the groin? MRI of pelvis and hip for a missed break"
+ },
+ "PMC11981373": {
+  "top": [
+   "kn_ham_out",
+   "kn_ptfj",
+   "kn_popliteus",
+   "kn_lcl",
+   "kn_itb"
+  ],
+  "p": 0.8,
+  "urgent": 1,
+  "pick": 12,
+  "ask": "Ultrasound of the tendon at the fibula head, and does gliding the fibula head hurt?"
+ },
+ "PMC12051653": {
+  "top": [
+   "nv_saphenous",
+   "nv_infrapatellar",
+   "kn_pes",
+   "nv_l4_root",
+   "kn_mcl_1"
+  ],
+  "p": 0.87,
+  "urgent": 1,
+  "pick": 12,
+  "ask": "Does a numbing injection at the mid inner thigh take the pain away?"
+ },
+ "PMC12422666": {
+  "top": [
+   "sn_tib_stress_ant",
+   "sn_tib_stress",
+   "sn_mtss",
+   "sn_tumour",
+   "sn_cecs_ant"
+  ],
+  "p": 0.5,
+  "urgent": 2,
+  "pick": 12,
+  "ask": "X-ray and MRI of the shin: crack line in the front bone edge, or another bone lesion?"
+ },
+ "PMC9125947": {
+  "top": [
+   "ft_lisfranc",
+   "ft_nav_stress",
+   "an_sprain_medial",
+   "an_fracture",
+   "ft_accessory_nav"
+  ],
+  "p": 0.52,
+  "urgent": 2,
+  "pick": 12,
+  "ask": "X-ray or CT of both midfeet: navicular break or a widened first and second toe-bone base?"
+ },
+ "PMC12522052": {
+  "top": [
+   "th_bone_in_muscle",
+   "th_dead_leg_bad",
+   "th_quad_strain2",
+   "th_quad_tight",
+   "th_dead_leg"
+  ],
+  "p": 0.6,
+  "urgent": 1,
+  "pick": 1,
+  "ask": "Is there a hard lump, and does X-ray or ultrasound show bone in the muscle?"
+ },
+ "PMC10031377": {
+  "top": [
+   "gb_gout_many",
+   "kn_gout",
+   "ft_gout",
+   "kn_septic",
+   "kn_cppd"
+  ],
+  "p": 0.52,
+  "urgent": 2,
+  "pick": 1,
+  "ask": "Fluid from the knee: urate crystals, and no germs?"
+ },
+ "PMC13745603": {
+  "top": [
+   "nv_med_heel",
+   "nv_tarsal",
+   "nv_crps_foot",
+   "an_sever",
+   "nv_baxter"
+  ],
+  "p": 0.55,
+  "urgent": 1,
+  "pick": 2,
+  "ask": "Does a numbing injection at the inner heel nerve take the pain away, and are colour, heat or sweating ever different?"
+ },
+ "PMC13581938": {
+  "top": [
+   "gb_necro",
+   "sn_acs",
+   "gb_sepsis",
+   "sn_dvt",
+   "gb_rhabdo"
+  ],
+  "p": 0.5,
+  "urgent": 3,
+  "pick": 2,
+  "ask": "Emergency: calf pressure, blood tests and imaging or surgical look for deep streptococcal infection"
+ },
+ "PMC13348602": {
+  "top": [
+   "gb_lyme",
+   "kn_swollen",
+   "kn_inflam",
+   "kn_septic",
+   "kn_pvns"
+  ],
+  "p": 0.4,
+  "urgent": 2,
+  "pick": 2,
+  "ask": "Joint fluid with cell count, crystals and germs, plus tick exposure and Lyme blood test"
+ },
+ "PMC9403697": {
+  "top": [
+   "hp_neck_stress",
+   "gb_reds",
+   "hp_labrum",
+   "hp_fai",
+   "hp_pubic_stress"
+  ],
+  "p": 0.82,
+  "urgent": 2,
+  "pick": 2,
+  "ask": "Does hopping or standing on that leg hurt in the groin? Hip MRI now, no running until then"
+ },
+ "PMC13078661": {
+  "top": [
+   "nv_l4_root",
+   "nv_l3_root",
+   "nv_femoral",
+   "nv_l2_root",
+   "nv_amyotrophy"
+  ],
+  "p": 0.47,
+  "urgent": 2,
+  "pick": 1,
+  "ask": "Knee reflex and inner-thigh strength (weak in a root problem, spared in a femoral nerve one), then low back MRI"
+ },
+ "PMC13644300": {
+  "top": [
+   "lb_stenosis",
+   "lb_slip_wear",
+   "nv_l3_root",
+   "lb_facet",
+   "nv_l4_root"
+  ],
+  "p": 0.42,
+  "urgent": 1,
+  "pick": 2,
+  "ask": "Do the leg feelings ease on sitting or bending forward, and is saddle feeling and bladder control normal?"
+ },
+ "PMC10868490": {
+  "top": [
+   "up_ribstress",
+   "up_sternum",
+   "gb_reds",
+   "up_costo",
+   "up_pec"
+  ],
+  "p": 0.65,
+  "urgent": 1,
+  "pick": 12,
+  "ask": "MRI of the front chest wall: rib or breastbone? Also periods, eating and bone density"
+ },
+ "PMC10907986": {
+  "top": [
+   "nv_tx_root",
+   "nv_dorsal_scap",
+   "up_neck_ref",
+   "up_trig",
+   "nv_ms"
+  ],
+  "p": 0.5,
+  "urgent": 1,
+  "pick": 1,
+  "ask": "Is the itchy patch duller or oversensitive to a pin, and do neck or upper back movements change it?"
+ },
+ "PMC6884954": {
+  "top": [
+   "hp_oa_late",
+   "hp_fai",
+   "hp_avn_late",
+   "hp_adductor_tendon",
+   "hp_oa_mild"
+  ],
+  "p": 0.33,
+  "urgent": 1,
+  "pick": 2,
+  "ask": "Hip X-ray: lost joint space, bony bump or collapsed ball? Does a numbing injection into the hip stop the pain?"
+ },
+ "PMC9793256": {
+  "top": [
+   "hp_groin_mix",
+   "hp_inguinal",
+   "hp_pubic",
+   "hp_adductor_tendon",
+   "hp_fai"
+  ],
+  "p": 0.4,
+  "urgent": 1,
+  "pick": 1,
+  "ask": "Which hurts most: squeezing the legs, a resisted sit-up, or a finger in the groin canal with a cough?"
+ },
+ "PMC13318187": {
+  "top": [
+   "hp_pubic",
+   "hp_adductor_tendon",
+   "hp_pubic_stress",
+   "hp_groin_mix",
+   "hp_inguinal"
+  ],
+  "p": 0.75,
+  "urgent": 1,
+  "pick": 12,
+  "ask": "MRI of the pubic bone: marrow swelling at the joint or a crack line?"
+ },
+ "PMC10707014": {
+  "top": [
+   "hp_fai",
+   "hp_labrum",
+   "hp_flexor_tendon",
+   "hp_neck_stress",
+   "hp_groin_mix"
+  ],
+  "p": 0.7,
+  "urgent": 1,
+  "pick": 1,
+  "ask": "Hip X-ray with side view for a bony bump, MRI for the socket rim"
+ },
+ "PMC13268618": {
+  "top": [
+   "lb_sacral_frail",
+   "hp_crack_hidden",
+   "lb_compress",
+   "hp_ramus_break",
+   "nv_l5_root"
+  ],
+  "p": 0.65,
+  "urgent": 2,
+  "pick": 12,
+  "ask": "MRI or CT of pelvis and low spine: cracked sacrum, hip or vertebra?"
+ },
+ "PMC9979938": {
+  "top": [
+   "hp_avulsion_front",
+   "hp_growth_pull",
+   "hp_flexor_strain",
+   "hp_slip",
+   "hp_slip_sudden"
+  ],
+  "p": 0.93,
+  "urgent": 2,
+  "pick": 12,
+  "ask": "Pelvis X-ray with side view of the hip: bone corner pulled off, growth plate in place?"
+ },
+ "PMC12294765": {
+  "top": [
+   "lb_si",
+   "nv_cluneal",
+   "lb_facet",
+   "lb_sacral_stress",
+   "hp_from_back"
+  ],
+  "p": 0.5,
+  "urgent": 1,
+  "pick": 2,
+  "ask": "Do three or more pelvic joint stress tests bring on the pain, and does tapping the pelvic rim send a tingle?"
+ },
+ "PMC7056333": {
+  "top": [
+   "nv_cluneal",
+   "nv_tx_root",
+   "up_facet",
+   "nv_intercostal",
+   "lb_kidstone"
+  ],
+  "p": 0.3,
+  "urgent": 2,
+  "pick": 0,
+  "ask": "Does a numbing injection at the lowest chest joints or at the pelvic rim take the flank pain away? Watch for a rash"
+ },
+ "PMC11302394": {
+  "top": [
+   "gb_lung_clot",
+   "gb_heart_attack",
+   "up_dissect",
+   "gb_pericarditis",
+   "gb_pleurisy"
+  ],
+  "p": 0.58,
+  "urgent": 3,
+  "pick": 2,
+  "ask": "Emergency: chest CT with contrast, heart tracing and heart blood test"
+ },
+ "PMC11902969": {
+  "top": [
+   "hp_slip_sudden",
+   "hp_slip",
+   "hp_neck_stress",
+   "hp_perthes",
+   "hp_synovitis_child"
+  ],
+  "p": 0.65,
+  "urgent": 3,
+  "pick": 12,
+  "ask": "Hip X-ray front and frog or side view today, no weight on the leg"
+ },
+ "PMC12609735": {
+  "top": [
+   "up_dissect",
+   "gb_heart_attack",
+   "lb_aorta",
+   "gb_lung_clot",
+   "up_disc"
+  ],
+  "p": 0.7,
+  "urgent": 3,
+  "pick": 12,
+  "ask": "Emergency: blood pressure in both arms and chest CT with contrast"
+ },
+ "PMC12557585": {
+  "top": [
+   "kn_osgood",
+   "kn_sinding",
+   "kn_pat_ten_new",
+   "kn_fx_tubercle",
+   "kn_burs_infra"
+  ],
+  "p": 0.93,
+  "urgent": 1,
+  "pick": 12,
+  "ask": "Is the sorest point the shin bump itself and not the kneecap tip, with a full strong straight-leg lift?"
+ },
+ "PMC12410119": {
+  "top": [
+   "ft_nav_stress",
+   "ft_accessory_nav",
+   "ft_coalition",
+   "gb_bone_infect",
+   "gb_jia"
+  ],
+  "p": 0.33,
+  "urgent": 1,
+  "pick": 0,
+  "ask": "Foot X-ray: is the inner midfoot bone thin and dense (Koehler disease), an extra bone, or two bones joined?"
+ },
+ "PMC11604349": {
+  "top": [
+   "el_pulled",
+   "el_child_break",
+   "el_sprain",
+   "sh_fx_clav_child",
+   "el_septic"
+  ],
+  "p": 0.92,
+  "urgent": 3,
+  "pick": 12,
+  "ask": "Does she use the arm again minutes after a gentle palm-down turn of the forearm? If not, X-ray"
+ },
+ "PMC13816512": {
+  "top": [
+   "kn_men_locked",
+   "kn_men_lat_tear",
+   "kn_ocd",
+   "kn_loose",
+   "kn_pvns"
+  ],
+  "p": 0.5,
+  "urgent": 2,
+  "pick": 12,
+  "ask": "Knee MRI: torn thick (discoid) outer meniscus, loose bone patch, or a lump in the joint?"
+ },
+ "PMC10972649": {
+  "top": [
+   "ft_coalition",
+   "ft_flat_adult",
+   "ft_midfoot_oa",
+   "ft_accessory_nav",
+   "an_subtalar_oa"
+  ],
+  "p": 0.88,
+  "urgent": 1,
+  "pick": 12,
+  "ask": "Does the arch form on tiptoe? Oblique foot X-ray or CT for a bone bridge"
+ },
+ "PMC13265683": {
+  "top": [
+   "el_fold",
+   "el_ocd",
+   "el_loose_body",
+   "el_panner",
+   "el_back_pinch"
+  ],
+  "p": 0.45,
+  "urgent": 1,
+  "pick": 2,
+  "ask": "Elbow X-ray and MRI: damaged bone and cartilage of the outer elbow, or only a thick fold?"
+ },
+ "PMC12885782": {
+  "top": [
+   "hp_symphysis_split",
+   "hp_symphysis_preg",
+   "lb_preg_girdle",
+   "lb_postbirth",
+   "hp_floor_birth"
+  ],
+  "p": 0.8,
+  "urgent": 2,
+  "pick": 12,
+  "ask": "Standing pelvis X-ray or ultrasound: is the pubic gap wider than 10 mm?"
+ },
+ "PMC11320678": {
+  "top": [
+   "gb_gout_many",
+   "lb_infect",
+   "lb_epidural",
+   "gb_reactive",
+   "gb_gonococcal"
+  ],
+  "p": 0.5,
+  "urgent": 3,
+  "pick": 1,
+  "ask": "Urgent back MRI and blood cultures, and fluid from the puffy knee: urate crystals or germs?"
+ },
+ "PMC7667614": {
+  "top": [
+   "sh_fx_scapula",
+   "sh_replacement",
+   "nv_suprascap_top",
+   "sh_cuff_retear",
+   "sh_stiff_after_op"
+  ],
+  "p": 0.78,
+  "urgent": 1,
+  "pick": 2,
+  "ask": "Is the bony ridge of the shoulder blade sore to press, and does CT show a crack there?"
+ },
+ "PMC13450194": {
+  "top": [
+   "sh_wing_trap",
+   "nv_accessory",
+   "sh_wing_serratus",
+   "nv_long_thoracic",
+   "nv_neuritis"
+  ],
+  "p": 0.52,
+  "urgent": 1,
+  "pick": 12,
+  "ask": "Shrug against a hand versus wall push-up: which one fails or makes the blade stick out? Then nerve test"
+ },
+ "PMC10279937": {
+  "top": [
+   "lb_si",
+   "lb_sacral_frail",
+   "hp_from_back",
+   "lb_facet",
+   "lb_acute"
+  ],
+  "p": 0.58,
+  "urgent": 1,
+  "pick": 2,
+  "ask": "Do pelvic joint stress tests bring on the pain? If he still limps after days, X-ray of hips and pelvis"
+ },
+ "PMC13654623": {
+  "top": [
+   "nv_shingles",
+   "nv_neuritis",
+   "nv_c5_root",
+   "nv_shingles_early",
+   "hd_meningitis"
+  ],
+  "p": 0.87,
+  "urgent": 3,
+  "pick": 2,
+  "ask": "Swab of a blister for the shingles virus and a same-day check of the headache"
+ },
+ "PMC13179641": {
+  "top": [
+   "lb_myeloma",
+   "gb_bone_mets",
+   "gb_highcalcium",
+   "gb_lymphoma",
+   "gb_bone_infect"
+  ],
+  "p": 0.4,
+  "urgent": 2,
+  "pick": 1,
+  "ask": "Blood count, calcium, kidney values and blood protein test, plus imaging of the collarbone lump and hip"
+ },
+ "PMC6366376": {
+  "top": [
+   "gb_septic_joint",
+   "lb_axspa",
+   "lb_si",
+   "nv_s1_root",
+   "lb_infect"
+  ],
+  "p": 0.48,
+  "urgent": 3,
+  "pick": 1,
+  "ask": "Inflammation values, blood cultures and MRI of the pelvic joints today"
+ },
+ "PMC13662665": {
+  "top": [
+   "gb_bleeding_joint",
+   "hp_crack_hidden",
+   "hp_septic",
+   "nv_femoral",
+   "gb_leukaemia"
+  ],
+  "p": 0.85,
+  "urgent": 3,
+  "pick": 2,
+  "ask": "Emergency: clotting blood test (aPTT) and scan of the hip and groin muscle for a bleed"
+ },
+ "PMC13222672": {
+  "top": [
+   "gb_heart_attack",
+   "gb_angina",
+   "up_dissect",
+   "nv_shingles_early",
+   "nv_c8_root"
+  ],
+  "p": 0.8,
+  "urgent": 3,
+  "pick": 1,
+  "ask": "Heart tracing and heart blood test now"
+ },
+ "PMC9536398": {
+  "top": [
+   "nv_suprascap_low",
+   "sh_cuff_full_injury",
+   "nv_suprascap_top",
+   "sh_infraspinatus_tendon",
+   "sh_cuff_full_wear"
+  ],
+  "p": 0.42,
+  "urgent": 1,
+  "pick": 2,
+  "ask": "MRI or ultrasound: torn tendon at the back of the shoulder, or whole tendon with a cyst on the nerve? Nerve test"
+ },
+ "PMC13248610": {
+  "top": [
+   "ft_fifth_base",
+   "ft_fifth_jones",
+   "ft_cuboid",
+   "an_peroneal",
+   "ft_toe_break"
+  ],
+  "p": 0.52,
+  "urgent": 1,
+  "pick": 12,
+  "ask": "Oblique X-ray against the other foot: real crack, normal growth plate line or an extra little bone?"
+ },
+ "PMC13166508": {
+  "top": [
+   "an_medmal_stress",
+   "ft_nav_stress",
+   "an_tibant_tendon",
+   "an_ocd",
+   "an_imp_ant"
+  ],
+  "p": 0.48,
+  "urgent": 2,
+  "pick": 12,
+  "ask": "Is the sorest spot on the inner ankle bone, the midfoot bone or the tendon? Then ankle MRI"
+ },
+ "PMC12208792": {
+  "top": [
+   "nv_s1_root",
+   "nv_l5_root",
+   "lb_preg_girdle",
+   "lb_preg",
+   "nv_l4_root"
+  ],
+  "p": 0.4,
+  "urgent": 1,
+  "pick": 1,
+  "ask": "Where in the foot is it numb, and which is weak: tiptoe or lifting the big toe? Also bladder and saddle feeling"
+ },
+ "PMC13496515": {
+  "top": [
+   "an_ach_drug",
+   "an_ach_rupture",
+   "an_ach_partial",
+   "gb_reactive",
+   "an_enthesitis"
+  ],
+  "p": 0.95,
+  "urgent": 2,
+  "pick": 12,
+  "ask": "Was the new antibiotic a quinolone (name ends in -floxacin)? Stop it today with the doctor; calf squeeze test for a tear"
+ }
+}

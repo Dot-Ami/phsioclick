@@ -1,6 +1,6 @@
 # Dot Body: the phone app
 
-A phone-first coach for sore spots, movement and training. You tell it what you feel, it keeps a full record, asks questions that fit, guides hands-on checks, looks for patterns, and says why it recommends what it does.
+A phone-first coach for sore spots, movement and training. You tell it what you feel, it keeps a full record, asks questions that fit, guides hands-on checks, looks for patterns, and says why it recommends what it does. It is as much about getting better at things (a first pull-up, a first 5 km, better sleep) as about fixing what hurts.
 
 **Educational only. Not a medical device and not a diagnosis.** No physiotherapist has checked the rules yet. Do not train from it until one has.
 
@@ -12,6 +12,7 @@ This folder stands on its own. It does not touch the older web app in `bodymap-a
 |---|---|
 | `site/` | The app itself. Plain JavaScript, no build step. |
 | `brain/` | What the app knows, as data: the hands-on checks, the muscle book, the study strengths, the invented test cases, and the scripts that build and measure them. |
+| `knowledge/` | The big lists and how they were made: 929 body problems, 233 goals, 83 abilities with home tests, 141 exercises, the links between them, the scoring engine, the physics of how muscles lean on each other, and the exam on published patients. Start with `knowledge/PLAN.md`. |
 | `tests/` | The checks. They open the real app in a browser, or run its rules on invented people. |
 | `body3d-build/` | The scripts that made the 3D body, the moving exercises and the data of the overlap engine. Its own README says how. |
 | `research/` | Notes with links: keeping an AI honest, how good home checks are, what a real diagnosis needs. |
@@ -19,6 +20,10 @@ This folder stands on its own. It does not touch the older web app in `bodymap-a
 ### How issues stay apart
 
 Every issue has its own space with four tabs: Overview, Chat, Routine and Progress. Its chat, best guess, checks, pain numbers and routine belong to it alone. When you mention another issue in the wrong chat, the app stores it where it belongs and shows a button to that chat. What concerns the whole person (allergies, a doctor's limit, a danger sign) counts everywhere. Two issues only meet on the Links screen. One more thing joins them: two routines that load the same muscle are put on different days, and the card says so.
+
+### Goals
+
+A goal has its own space too: Overview, Chat, Plan and Progress. You measure yourself with home tests, the plan starts where you are, grows after good sessions and eases after bad ones. It leaves out what a sore spot, a warning or a doctor's limit rules out, and says so. The 89 newer exercises are used for goals only; plans for sore spots keep to the 52 older ones and their stricter rules.
 
 ### Inside `site/`
 
@@ -28,7 +33,13 @@ Every issue has its own space with four tabs: Overview, Chat, Routine and Progre
 | `web.js`, `webdata.js` | The overlap engine: what two issues share (muscles, nerves, joints, tissue lines, load, pain felt elsewhere), what they don't, whether their numbers move together, what studies found, and a safe way to test it. It says "could be linked", never "this causes that". |
 | `human.js`, `rig.js`, `unpack.js`, `body3d/` | Draws the 3D body: skin, muscles, bones, nerves, organs, blood vessels and connective tissue. |
 | `atlas.js`, `partinfo.js` | The Body screen: views, mixing layers, peeling muscles away, tapping a part, plain names. |
-| `stage.js`, `moves3d.js`, `moveinfo.js`, `moveui.js` | The moving body for all 52 exercises: which muscles work, set-up, steps, breathing, common slips, when to stop. |
+| `stage.js`, `moves3d.js`, `moveinfo.js`, `moveui.js` | The moving body for all 141 exercises: which muscles work, set-up, steps, breathing, common slips, when to stop. |
+| `goals.js`, `goalplan.js`, `goaldata.js`, `moves2.js` | Goals: 233 of them, the home tests with typical values, the planner, and the 89 newer exercises. |
+| `kb.js`, `data/` | The big lists. `data/` is built by `knowledge/app/build.cjs` and fetched when a screen needs it. |
+| `engine.js`, `bridge.js` | The scoring engine: weighs what you said against all 929 problems and picks the question that would tell most. |
+| `wider.js` | "The closest matches" on the page of an issue: the engine and an AI that sees only your words name the problem apart from each other. It says when they agree, asks one question when they don't, and warns when it may be something for a doctor. |
+| `biglist.js`, `bigparts.js` | The searchable list of problems in Learn, and what therapists look for. |
+| `system.js`, `sysview.js` | The whole body as one system: what pushes what, how strongly, and how well that is proven. The second tab of Links. |
 | `memory.js` | The record: facts with where they came from, how sure, and what they replaced. The story, day by day. Merging two devices. |
 | `patterns.js` | Looks for links across the record and says how strong each one is. Most "patterns" are luck, so it is strict. |
 | `think.js` | Ranks causes, questions its own best guess, and picks the next check. |
@@ -58,6 +69,26 @@ Measured on invented people, with answers written by someone who had not seen th
 - Home checks help little with naming a cause. They are worth doing for danger signs, for learning, and for seeing change over time.
 - How well untrained people do each check is itself an estimate, made from studies by someone who had not seen the rules.
 - Nobody real has been tested.
+
+### The exam on published patients
+
+The list has 929 problems. 216 patients from published case reports were turned into plain first-person descriptions, and several models sat the same exam. Half of the patients were used to set the numbers. The table is the other half: 106 people, scored once.
+
+| | Right problem first | In the top three | Dangers seen (of 32) | False alarms (of 41) |
+|---|---|---|---|---|
+| Only by how common it is | 6% | 10% | | |
+| The older rules of this app (26 patterns) | 13% | 14% | 9 | 2 |
+| Scoring engine, as written | 42% | 57% | 24 | 3 |
+| Scoring engine, trained on the other half | 48% | 66% | 25 | 10 |
+| An AI that reads only the patient's words | 81% | 92% | 32 | 0 |
+| A second AI that sees both answers | 83% | 91% | 32 | 0 |
+| A smaller AI model | 66% | 78% | 27 | 0 |
+
+- When the engine and the AI named the same problem (53 people), it was right in 87%. When they were close: 78%. Far apart: 67%, and the engine was never right then.
+- With only the buttons of the app to go by, the engine named the right one first in about a third of the practice patients, and had it in its top three in 58%. Its own questions raise that.
+- Case reports are mostly about rare and striking problems, so this is not how it would do in a normal clinic. They were written up by people who already knew the answer. The AI may have met some of them before.
+- 21 problems were added after the exam, because the exam showed that they were missing. They have not been tested.
+- Nearly all percentages behind the list are estimates written by an AI from clinical knowledge, with studies where they were found. About 50 problems have no source at all. Some of the exercises have weak or no studies behind them.
 
 ### The second reader
 
@@ -92,6 +123,7 @@ READ=1 UNDO=1 node fuzz_rooms.cjs 3 400 7   # random taps over many issues at on
 GL=1 node pick3.cjs            # taps all over the 3D body: right part, right side
 GL=1 bash all.sh gl_b new_a3    # the moving exercises, the finer spots and the views in 3D
 bash all.sh rooms new_a new_b new_c new_d fix_safe fix_weeks fix_screens fix_engine words5   # one script per group of repairs
+bash all.sh goal1 sync_goals wide1 kb1 lib1 sys1   # goals, the closest matches, the big lists, the whole-body system
 node taps_d.cjs                 # random taps through whole sessions: put off, carried on, reloaded
 GL=1 node walk_d.cjs 3 390 844 light out/walk   # a picture of every screen, for a look by eye
 node ../brain/reader/risk_unseen.cjs   # pregnancy, weak bones, operations and more, by the fixed words alone
@@ -106,7 +138,7 @@ The app expects to live in a Claude artifact, which gives it storage, the AI and
 
 ## Credits
 
-The 3D body is made from [Z-Anatomy](https://www.z-anatomy.com/) (CC BY-SA 4.0), which builds on BodyParts3D, © The Database Center for Life Science (CC BY-SA 2.1 Japan). The changed models in `site/body3d/` are shared under CC BY-SA 4.0. The decoder in `site/unpack.js` is from meshoptimizer, © Arseny Kapoulkine, MIT licence.
+The 3D body is made from [Z-Anatomy](https://www.z-anatomy.com/) (CC BY-SA 4.0), which builds on BodyParts3D, © The Database Center for Life Science (CC BY-SA 2.1 Japan). The changed models in `site/body3d/` are shared under CC BY-SA 4.0. The decoder in `site/unpack.js` is from meshoptimizer, © Arseny Kapoulkine, MIT licence. How muscles lean on each other was worked out with the MyoSim models (Apache 2.0) in the MuJoCo physics engine; the scripts are in `knowledge/physics/`.
 
 ## Before anyone relies on it
 
