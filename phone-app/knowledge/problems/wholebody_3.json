@@ -1,0 +1,1989 @@
+[
+{
+"id": "gb_myositis",
+"n": "Muscles inflamed by the defence system",
+"med": "Idiopathic inflammatory myopathy",
+"area": "whole",
+"st": [
+"mus:vastus_lateralis",
+"mus:gluteus_medius",
+"mus:acromial_part_of_deltoid",
+"mus:longus_colli",
+"sys:immune"
+],
+"kind": "immune",
+"freq": 0.7,
+"who": {
+"child": 0.4,
+"teen": 0.4,
+"young": 0.6,
+"mid": 1.2,
+"fifty": 1.7,
+"old": 1.3,
+"f": 1.3
+},
+"risk": {
+"ge.cancer": 3.0,
+"ge.family": 2.0,
+"ge.statin": 1.8
+},
+"where": {
+"quad-rectus-femoris": 0.5,
+"deltoid-lateral": 0.42,
+"gluteal-maximus": 0.3,
+"trapezius": 0.2,
+"neck:front": 0.12
+},
+"f": {
+"sp.none": 0.04,
+"sp.both": 0.95,
+"sp.many": 0.7,
+"sp.wide": 0.75,
+"fe.weak": 0.93,
+"fe.nopain": 0.32,
+"fe.heavy": 0.5,
+"fe.stiff": 0.25,
+"fe.sharp": 0.03,
+"on.gradual": 0.85,
+"on.sudden": 0.1,
+"on.load": 0.02,
+"on.fall": 0.005,
+"ti.new": 0.05,
+"ti.weeks": 0.55,
+"ti.worsening": 0.78,
+"ti.improving": 0.01,
+"ti.mornlong": 0.15,
+"wo.stairsup": 0.78,
+"wo.risechair": 0.82,
+"wo.overhead": 0.72,
+"wo.exert": 0.3,
+"be.antiinf": 0.06,
+"si.wkshoulder": 0.55,
+"si.wkhipflex": 0.65,
+"si.wkquad": 0.4,
+"si.wasted": 0.22,
+"si.skin": 0.35,
+"si.swell": 0.15,
+"si.fullfree": 0.8,
+"ge.tired": 0.72,
+"ge.fever": 0.15,
+"ge.weightloss": 0.25,
+"ge.rash": 0.35,
+"ge.breathless": 0.2
+},
+"tests": [],
+"urgent": 2,
+"why": "The defence system attacks the muscles, so shoulders and thighs get weaker week by week. Early medicine saves strength, so see a doctor within days.",
+"time": [
+12,
+104
+],
+"helps": [
+[
+"doctor",
+0.95,
+"strong"
+],
+[
+"medicine",
+0.85,
+"strong"
+],
+[
+"strong_light",
+0.4,
+"moderate"
+],
+[
+"aerobic",
+0.35,
+"moderate"
+],
+[
+"strong_slow",
+0.3,
+"moderate"
+],
+[
+"teach",
+0.2,
+"expert"
+],
+[
+"painkill",
+0.05,
+"weak"
+]
+],
+"avoid": [
+"Heavy training while the weakness is still getting worse",
+"Ignoring trouble swallowing or breathing"
+],
+"knock": [
+[
+"gb_sarcopenia",
+"raises",
+0.4,
+"moderate"
+],
+[
+"gb_falls",
+"raises",
+0.35,
+"moderate"
+],
+[
+"mus:diaphragm",
+"weak",
+0.2,
+"moderate"
+]
+],
+"alike": [
+"gb_pmr",
+"gb_statin",
+"gb_steroid_muscle",
+"gb_rhabdo"
+],
+"src": [
+[
+"British Society for Rheumatology guideline on management of paediatric, adolescent and adult patients with idiopathic inflammatory myopathy, 2022",
+"https://pubmed.ncbi.nlm.nih.gov/35355064/"
+]
+]
+},
+{
+"id": "gb_ibm",
+"n": "Slowly thinning thighs and weak finger grip",
+"med": "Inclusion body myositis",
+"area": "whole",
+"st": [
+"mus:vastus_lateralis",
+"mus:flexor_digitorum_profundus",
+"mus:rectus_femoris"
+],
+"kind": "muscle",
+"freq": 0.2,
+"who": {
+"child": 0.0,
+"teen": 0.0,
+"young": 0.0,
+"mid": 0.1,
+"fifty": 1.4,
+"old": 4.2,
+"f": 0.7
+},
+"risk": {},
+"where": {
+"quad-rectus-femoris": 0.5,
+"forearm": 0.35,
+"knees": 0.2,
+"hands": 0.25
+},
+"f": {
+"sp.none": 0.1,
+"sp.both": 0.8,
+"sp.many": 0.5,
+"fe.nopain": 0.72,
+"fe.weak": 0.97,
+"fe.ache": 0.15,
+"fe.giveway": 0.55,
+"fe.stiff": 0.1,
+"on.gradual": 0.97,
+"on.fall": 0.01,
+"on.load": 0.01,
+"ti.new": 0.003,
+"ti.long": 0.97,
+"ti.worsening": 0.5,
+"ti.improving": 0.005,
+"ti.comesgoes": 0.03,
+"wo.stairsup": 0.7,
+"wo.risechair": 0.75,
+"wo.grip": 0.55,
+"wo.stairsdown": 0.5,
+"wo.press": 0.04,
+"si.wkgrip": 0.75,
+"si.wkquad": 0.85,
+"si.wkpinch": 0.45,
+"si.wasted": 0.65,
+"si.wkfootup": 0.25,
+"si.fullfree": 0.85,
+"si.jumpy": 0.04,
+"si.swell": 0.02,
+"ge.clumsy": 0.4,
+"ge.unsteady": 0.35,
+"ge.tired": 0.25
+},
+"tests": [],
+"urgent": 1,
+"why": "Some muscles, mostly the front thighs and finger benders, slowly get thinner over years. No tablet stops it yet, but training, aids and fall prevention keep you going.",
+"time": [
+260,
+1000
+],
+"helps": [
+[
+"doctor",
+0.7,
+"expert"
+],
+[
+"strong_light",
+0.3,
+"weak"
+],
+[
+"aerobic",
+0.25,
+"weak"
+],
+[
+"control",
+0.3,
+"weak"
+],
+[
+"brace",
+0.3,
+"expert"
+],
+[
+"medicine",
+0.0,
+"against"
+],
+[
+"teach",
+0.3,
+"expert"
+]
+],
+"avoid": [
+"Training to exhaustion",
+"Stairs without a rail"
+],
+"knock": [
+[
+"gb_falls",
+"raises",
+0.6,
+"moderate"
+],
+[
+"gb_sarcopenia",
+"raises",
+0.3,
+"weak"
+]
+],
+"alike": [
+"gb_myositis",
+"gb_sarcopenia",
+"nv_mnd",
+"kn_weak"
+],
+"src": [
+[
+"What are the effects of strength training and aerobic exercise training for muscle disease? - A Cochrane Review summary with commentary, 2021",
+"https://pubmed.ncbi.nlm.nih.gov/34559242/"
+]
+]
+},
+{
+"id": "gb_dystrophy",
+"n": "Muscle weakness that runs in the family",
+"med": "Inherited myopathy or muscular dystrophy",
+"area": "whole",
+"st": [
+"mus:gluteus_maximus",
+"mus:vastus_lateralis",
+"mus:serratus_anterior",
+"mus:tibialis_anterior"
+],
+"kind": "muscle",
+"freq": 0.4,
+"who": {
+"child": 2.0,
+"teen": 2.2,
+"young": 1.4,
+"mid": 1.0,
+"fifty": 0.7,
+"old": 0.4,
+"f": 0.75
+},
+"risk": {
+"ge.family": 19.2
+},
+"where": {
+"quad-rectus-femoris": 0.35,
+"gluteal-maximus": 0.28,
+"trap-middle": 0.22,
+"deltoid-lateral": 0.28,
+"tibialis": 0.2,
+"calves": 0.25,
+"lower-back": 0.2
+},
+"f": {
+"sp.none": 0.08,
+"sp.both": 0.88,
+"sp.many": 0.55,
+"fe.nopain": 0.5,
+"fe.weak": 0.92,
+"fe.ache": 0.35,
+"fe.cramp": 0.25,
+"fe.heavy": 0.45,
+"fe.stiff": 0.25,
+"on.child": 0.4,
+"on.gradual": 0.85,
+"on.load": 0.02,
+"on.fall": 0.01,
+"ti.new": 0.004,
+"ti.long": 0.97,
+"ti.worsening": 0.25,
+"ti.comesgoes": 0.08,
+"wo.stairsup": 0.6,
+"wo.risechair": 0.5,
+"wo.run": 0.5,
+"wo.overhead": 0.4,
+"si.wingblade": 0.32,
+"si.wkshoulder": 0.4,
+"si.wkfootup": 0.3,
+"si.wkhipside": 0.45,
+"si.wkquad": 0.4,
+"si.wasted": 0.55,
+"si.fullfree": 0.75,
+"si.hump": 0.2,
+"si.jumpy": 0.04,
+"si.swell": 0.01,
+"ge.tired": 0.5
+},
+"tests": [],
+"urgent": 1,
+"why": "A gene change makes some muscles weaker over many years, often in several people of one family. Gentle, regular training is safe for most and helps stamina.",
+"time": [
+260,
+1000
+],
+"helps": [
+[
+"doctor",
+0.7,
+"expert"
+],
+[
+"aerobic",
+0.3,
+"moderate"
+],
+[
+"strong_light",
+0.2,
+"moderate"
+],
+[
+"range",
+0.2,
+"expert"
+],
+[
+"brace",
+0.3,
+"expert"
+],
+[
+"teach",
+0.3,
+"expert"
+],
+[
+"stretch",
+0.1,
+"weak"
+]
+],
+"avoid": [
+"Training to complete exhaustion",
+"Very heavy lowering exercises"
+],
+"knock": [
+[
+"gb_falls",
+"raises",
+0.35,
+"moderate"
+],
+[
+"lb_repeat",
+"raises",
+0.3,
+"moderate"
+],
+[
+"mus:diaphragm",
+"weak",
+0.2,
+"moderate"
+]
+],
+"alike": [
+"gb_ibm",
+"gb_myositis",
+"nv_long_thoracic",
+"gb_hypermobile"
+],
+"src": [
+[
+"What are the effects of strength training and aerobic exercise training for muscle disease? - A Cochrane Review summary with commentary, 2021",
+"https://pubmed.ncbi.nlm.nih.gov/34559242/"
+]
+]
+},
+{
+"id": "gb_myasthenia",
+"n": "Muscles that fade with use, drooping eyelid",
+"med": "Myasthenia gravis",
+"area": "whole",
+"st": [
+"nrv:facial",
+"mus:longissimus_capitis",
+"mus:acromial_part_of_deltoid",
+"sys:immune"
+],
+"kind": "nerve",
+"freq": 0.25,
+"who": {
+"child": 0.1,
+"teen": 0.4,
+"young": 1.0,
+"mid": 0.8,
+"fifty": 1.1,
+"old": 2.0,
+"f": 1.05
+},
+"risk": {
+"ge.family": 2.0,
+"ge.thyroid": 3.0
+},
+"where": {
+"neck:back": 0.32,
+"deltoid-lateral": 0.3,
+"jaw": 0.25,
+"head": 0.3,
+"quad-rectus-femoris": 0.28
+},
+"f": {
+"sp.none": 0.15,
+"sp.both": 0.7,
+"sp.many": 0.55,
+"fe.nopain": 0.82,
+"fe.weak": 0.96,
+"fe.heavy": 0.6,
+"fe.ache": 0.1,
+"fe.numb": 0.01,
+"fe.tingle": 0.01,
+"on.gradual": 0.5,
+"on.sudden": 0.28,
+"on.load": 0.01,
+"ti.new": 0.12,
+"ti.weeks": 0.42,
+"ti.long": 0.45,
+"ti.comesgoes": 0.65,
+"ti.endday": 0.8,
+"ti.worsewith": 0.85,
+"ti.minutes": 0.5,
+"ti.mornshort": 0.02,
+"ti.warmsup": 0.01,
+"wo.chew": 0.42,
+"wo.overhead": 0.55,
+"wo.stairsup": 0.4,
+"be.rest": 0.82,
+"si.wkshoulder": 0.45,
+"si.fullfree": 0.92,
+"si.wasted": 0.03,
+"ge.vision": 0.65,
+"ge.breathless": 0.15,
+"ge.tired": 0.55,
+"ge.unsteady": 0.06,
+"si.swell": 0.01
+},
+"tests": [],
+"urgent": 2,
+"why": "The signal from nerve to muscle runs out with use, so the eyelids, chewing or arms fade and come back after rest. Medicine works well; trouble breathing or swallowing is an emergency.",
+"time": [
+4,
+52
+],
+"helps": [
+[
+"doctor",
+0.95,
+"strong"
+],
+[
+"medicine",
+0.85,
+"strong"
+],
+[
+"strong_light",
+0.2,
+"weak"
+],
+[
+"aerobic",
+0.2,
+"weak"
+],
+[
+"habit",
+0.3,
+"expert"
+],
+[
+"rest_short",
+0.3,
+"expert"
+]
+],
+"avoid": [
+"Waiting at home when breathing or swallowing gets hard",
+"New medicines without checking them"
+],
+"knock": [
+[
+"mus:diaphragm",
+"weak",
+0.3,
+"strong"
+],
+[
+"nk_deep_weak",
+"raises",
+0.3,
+"weak"
+]
+],
+"alike": [
+"gb_mecfs",
+"nv_facial",
+"nv_mnd",
+"gb_myositis"
+],
+"src": [
+[
+"Physical Exercise in Myasthenia Gravis: A Systematic Review, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/42072999/"
+]
+]
+},
+{
+"id": "gb_rhabdo",
+"n": "Muscle breakdown with dark urine",
+"med": "Rhabdomyolysis",
+"area": "whole",
+"st": [
+"mus:vastus_lateralis",
+"mus:long_head_of_biceps_brachii",
+"mus:latissimus_dorsi",
+"org:kidney"
+],
+"kind": "muscle",
+"freq": 0.4,
+"who": {
+"child": 0.2,
+"teen": 1.2,
+"young": 2.2,
+"mid": 1.1,
+"fifty": 0.6,
+"old": 0.7,
+"f": 0.6
+},
+"risk": {
+"ge.statin": 2.0,
+"wh.lifter": 1.8,
+"wh.inactive": 1.5
+},
+"where": {
+"quad-rectus-femoris": 0.45,
+"quad-vastus-lateralis": 0.4,
+"biceps": 0.28,
+"triceps": 0.25,
+"calves": 0.15,
+"back-lats": 0.15
+},
+"f": {
+"sp.none": 0.15,
+"sp.both": 0.75,
+"sp.wide": 0.72,
+"sp.finger": 0.02,
+"fe.ache": 0.75,
+"fe.severe": 0.72,
+"fe.weak": 0.82,
+"fe.tight": 0.55,
+"fe.pressure": 0.3,
+"fe.stiff": 0.55,
+"on.load": 0.8,
+"on.gradual": 0.04,
+"on.ill": 0.1,
+"on.fall": 0.08,
+"on.stopped": 0.15,
+"ti.new": 0.98,
+"ti.long": 0.003,
+"ti.worsening": 0.5,
+"ti.improving": 0.04,
+"ti.constant": 0.6,
+"ti.night": 0.4,
+"ti.warmsup": 0.03,
+"wo.press": 0.8,
+"wo.everything": 0.6,
+"be.nothing": 0.3,
+"be.move": 0.03,
+"si.swell": 0.7,
+"si.short": 0.7,
+"si.muscle": 0.92,
+"si.fullfree": 0.12,
+"si.red": 0.06,
+"ge.urine": 0.52,
+"ge.fever": 0.15,
+"ge.tired": 0.3
+},
+"tests": [],
+"urgent": 3,
+"why": "So many muscle cells broke at once that their contents can block the kidneys. Very sore, swollen, weak muscles with cola-coloured urine need a hospital today.",
+"time": [
+1,
+8
+],
+"helps": [
+[
+"emergency",
+1.0,
+"strong"
+],
+[
+"medicine",
+0.8,
+"strong"
+],
+[
+"load_plan",
+0.5,
+"expert"
+],
+[
+"rest_short",
+0.6,
+"expert"
+],
+[
+"antiinf",
+-0.5,
+"expert"
+],
+[
+"massage_hands",
+-0.4,
+"expert"
+],
+[
+"stretch",
+-0.2,
+"expert"
+]
+],
+"avoid": [
+"Anti-inflammatory tablets, they strain the kidneys",
+"Another workout to loosen it"
+],
+"knock": [
+[
+"org:kidney",
+"overload",
+0.4,
+"strong"
+],
+[
+"mus:vastus_lateralis",
+"weak",
+0.5,
+"moderate"
+]
+],
+"alike": [
+"gb_doms",
+"sn_acs",
+"gb_heat_stroke",
+"gb_myositis"
+],
+"src": [
+[
+"From the Field to the Emergency Room: A Systematic Case-Level Review of Exertional Rhabdomyolysis and Acute Kidney Injury in Athletes, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/42524330/"
+]
+]
+},
+{
+"id": "gb_lowiron",
+"n": "Tired, heavy muscles from low iron",
+"med": "Iron deficiency, with or without anaemia",
+"area": "whole",
+"st": [
+"sys:blood",
+"sys:energy"
+],
+"kind": "metabolic",
+"freq": 9.0,
+"who": {
+"child": 0.7,
+"teen": 1.4,
+"young": 1.5,
+"mid": 1.4,
+"fifty": 0.7,
+"old": 0.7,
+"f": 1.7
+},
+"risk": {
+"ge.pregnant": 3.0,
+"ge.postbirth": 2.5,
+"ge.badeating": 2.5,
+"ge.bowel": 3.0,
+"wh.runner": 1.6
+},
+"where": {
+"quad-rectus-femoris": 0.35,
+"calves": 0.35,
+"lower-back": 0.15,
+"head": 0.25
+},
+"f": {
+"sp.none": 0.12,
+"sp.both": 0.9,
+"sp.wide": 0.7,
+"fe.heavy": 0.82,
+"fe.weak": 0.5,
+"fe.nopain": 0.4,
+"fe.ache": 0.35,
+"fe.cold": 0.28,
+"fe.sharp": 0.03,
+"fe.cramp": 0.12,
+"on.gradual": 0.92,
+"on.load": 0.06,
+"on.fall": 0.003,
+"ti.new": 0.02,
+"ti.long": 0.75,
+"ti.worsewith": 0.5,
+"ti.night": 0.1,
+"ti.mornshort": 0.08,
+"wo.exert": 0.6,
+"wo.stairsup": 0.6,
+"wo.run": 0.35,
+"wo.press": 0.04,
+"be.rest": 0.6,
+"be.antiinf": 0.02,
+"si.swell": 0.02,
+"si.fullfree": 0.93,
+"si.nail": 0.1,
+"ge.tired": 0.92,
+"ge.breathless": 0.42,
+"ge.dizzy": 0.35,
+"ge.headnew": 0.1,
+"ge.sleepbad": 0.35
+},
+"tests": [],
+"urgent": 1,
+"why": "Without enough iron your blood and muscles get less oxygen, so legs feel heavy and you tire early. A blood test shows it; the cause of the loss needs a look too.",
+"time": [
+6,
+16
+],
+"helps": [
+[
+"doctor",
+0.9,
+"strong"
+],
+[
+"medicine",
+0.7,
+"strong"
+],
+[
+"fuel",
+0.45,
+"moderate"
+],
+[
+"aerobic",
+0.1,
+"weak"
+],
+[
+"rest_short",
+0.1,
+"expert"
+]
+],
+"avoid": [
+"Iron tablets for months without a blood test",
+"Ignoring black or bloody stools"
+],
+"knock": [
+[
+"nv_rls",
+"raises",
+0.35,
+"strong"
+],
+[
+"gb_decond",
+"raises",
+0.3,
+"moderate"
+]
+],
+"alike": [
+"gb_decond",
+"gb_lowthyroid",
+"gb_mecfs",
+"gb_reds"
+],
+"src": [
+[
+"Effect of iron therapy on fatigue symptoms in non-anaemic iron deficient women of reproductive age- A Randomized Controlled Trial, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/41736325/"
+]
+]
+},
+{
+"id": "gb_salts",
+"n": "Cramps and weakness from upset body salts",
+"med": "Low potassium, magnesium or calcium",
+"area": "whole",
+"st": [
+"sys:metabolism",
+"org:kidney",
+"mus:medial_head_of_gastrocnemius"
+],
+"kind": "metabolic",
+"freq": 1.2,
+"who": {
+"child": 0.4,
+"teen": 0.5,
+"young": 0.8,
+"mid": 0.9,
+"fifty": 1.1,
+"old": 1.8,
+"f": 1.15
+},
+"risk": {
+"ge.badeating": 3.0,
+"ge.bowel": 2.5,
+"ge.steroid": 1.5,
+"ge.diabetes": 1.4
+},
+"where": {
+"calves": 0.55,
+"quad-rectus-femoris": 0.3,
+"feet": 0.3,
+"hands": 0.28
+},
+"f": {
+"sp.none": 0.06,
+"sp.both": 0.82,
+"sp.many": 0.7,
+"sp.moves": 0.35,
+"sp.stock": 0.15,
+"fe.cramp": 0.82,
+"fe.weak": 0.6,
+"fe.tingle": 0.45,
+"fe.heavy": 0.4,
+"fe.numb": 0.18,
+"fe.ache": 0.3,
+"on.ill": 0.3,
+"on.gradual": 0.4,
+"on.sudden": 0.3,
+"on.load": 0.05,
+"ti.new": 0.5,
+"ti.long": 0.15,
+"ti.comesgoes": 0.55,
+"ti.night": 0.4,
+"be.stretch": 0.35,
+"be.antiinf": 0.02,
+"si.jumpy": 0.4,
+"si.fullfree": 0.9,
+"si.swell": 0.03,
+"wo.press": 0.06,
+"ge.tired": 0.55,
+"ge.dizzy": 0.3,
+"ge.breathless": 0.08
+},
+"tests": [],
+"urgent": 2,
+"why": "Vomiting, diarrhoea, water tablets or kidney trouble can drain the salts muscles run on. A quick blood test shows it, and it can matter for the heart.",
+"time": [
+0.3,
+4
+],
+"helps": [
+[
+"doctor",
+0.95,
+"strong"
+],
+[
+"medicine",
+0.9,
+"strong"
+],
+[
+"fuel",
+0.3,
+"expert"
+],
+[
+"stretch",
+0.2,
+"moderate"
+],
+[
+"watch",
+-0.2,
+"expert"
+]
+],
+"avoid": [
+"Large amounts of magnesium or potassium on your own",
+"Hard sport until it is checked"
+],
+"knock": [
+[
+"sys:heart_rhythm",
+"overload",
+0.4,
+"strong"
+],
+[
+"gb_falls",
+"raises",
+0.2,
+"weak"
+]
+],
+"alike": [
+"sn_cramp_night",
+"nv_twitch",
+"gb_lowthyroid"
+],
+"src": [
+[
+"Magnesium for skeletal muscle cramps, 2020",
+"https://pubmed.ncbi.nlm.nih.gov/32956536/"
+]
+]
+},
+{
+"id": "gb_highcalcium",
+"n": "Aches from too much blood calcium",
+"med": "Primary hyperparathyroidism",
+"area": "whole",
+"st": [
+"org:parathyroid",
+"bon:vertebra",
+"sys:metabolism"
+],
+"kind": "metabolic",
+"freq": 1.0,
+"who": {
+"child": 0.02,
+"teen": 0.05,
+"young": 0.2,
+"mid": 0.7,
+"fifty": 1.6,
+"old": 2.2,
+"f": 1.5
+},
+"risk": {
+"ge.thinbones": 3.0,
+"ge.family": 1.8
+},
+"where": {
+"lower-back": 0.35,
+"quad-rectus-femoris": 0.3,
+"knees": 0.25,
+"flank": 0.15,
+"hands": 0.2
+},
+"f": {
+"sp.none": 0.12,
+"sp.both": 0.7,
+"sp.many": 0.6,
+"sp.wide": 0.6,
+"fe.ache": 0.7,
+"fe.weak": 0.5,
+"fe.heavy": 0.5,
+"on.gradual": 0.95,
+"on.sudden": 0.01,
+"on.load": 0.02,
+"ti.new": 0.01,
+"ti.long": 0.92,
+"ti.mornlong": 0.04,
+"ti.warmsup": 0.1,
+"ti.night": 0.2,
+"be.antiinf": 0.1,
+"wo.risechair": 0.35,
+"si.swell": 0.03,
+"si.bony": 0.3,
+"si.fullfree": 0.85,
+"ge.tired": 0.72,
+"ge.stress": 0.5,
+"ge.bellypain": 0.3,
+"ge.urine": 0.15,
+"ge.sleepbad": 0.45,
+"ge.weightloss": 0.06
+},
+"tests": [],
+"urgent": 1,
+"why": "A small gland in the neck sends too much calcium out of the bones into the blood. Tiredness, thirst, aches and kidney stones can follow; one blood test finds it.",
+"time": [
+8,
+26
+],
+"helps": [
+[
+"doctor",
+0.95,
+"strong"
+],
+[
+"surgery",
+0.8,
+"strong"
+],
+[
+"medicine",
+0.4,
+"moderate"
+],
+[
+"walk",
+0.2,
+"weak"
+],
+[
+"strong_slow",
+0.2,
+"weak"
+]
+],
+"avoid": [
+"Calcium tablets without asking a doctor"
+],
+"knock": [
+[
+"gb_osteoporosis",
+"raises",
+0.5,
+"strong"
+],
+[
+"lb_kidstone",
+"raises",
+0.3,
+"strong"
+]
+],
+"alike": [
+"gb_depress",
+"gb_lowthyroid",
+"gb_fibro",
+"gb_widespread"
+],
+"src": [
+[
+"Primary Hyperparathyroidism and Skeletal Involvement: Bridging the Gap Between Guidelines and Real-World Practice, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/43144298/"
+]
+]
+},
+{
+"id": "gb_hypermobile",
+"n": "Bendy joints that ache and slip",
+"med": "Hypermobility spectrum disorder or hypermobile EDS",
+"area": "whole",
+"st": [
+"lig:capsules",
+"jnt:shoulder",
+"jnt:kneecap",
+"jnt:ankle",
+"sys:pain"
+],
+"kind": "ligament",
+"freq": 10.0,
+"who": {
+"child": 1.2,
+"teen": 2.0,
+"young": 1.7,
+"mid": 0.9,
+"fifty": 0.4,
+"old": 0.15,
+"f": 1.6
+},
+"risk": {
+"ge.family": 3.0,
+"wh.dancer": 2.5
+},
+"where": {
+"knees": 0.42,
+"deltoid-lateral": 0.32,
+"lower-back": 0.42,
+"ankles": 0.28,
+"fingers": 0.2,
+"hipfront": 0.2,
+"neck:back": 0.3
+},
+"f": {
+"sp.none": 0.08,
+"sp.many": 0.82,
+"sp.both": 0.6,
+"sp.moves": 0.55,
+"fe.ache": 0.8,
+"fe.click": 0.6,
+"fe.loose": 0.55,
+"fe.giveway": 0.4,
+"fe.sharp": 0.3,
+"fe.stiff": 0.35,
+"fe.grind": 0.06,
+"on.child": 0.5,
+"on.gradual": 0.6,
+"on.load": 0.22,
+"on.fall": 0.06,
+"ti.new": 0.02,
+"ti.long": 0.92,
+"ti.comesgoes": 0.6,
+"ti.before": 0.75,
+"ti.endday": 0.4,
+"ti.nextday": 0.5,
+"ti.mornlong": 0.05,
+"wo.stand": 0.4,
+"wo.grip": 0.3,
+"be.support": 0.25,
+"si.hyper": 0.95,
+"si.fullfree": 0.85,
+"si.short": 0.03,
+"si.swell": 0.08,
+"si.bruise": 0.2,
+"ge.tired": 0.55,
+"ge.dizzy": 0.28,
+"ge.stress": 0.35,
+"ge.sleepbad": 0.5
+},
+"tests": [],
+"urgent": 0,
+"why": "Your ligaments are stretchier than most, so muscles must do more of the steadying work. Strong muscles and good control make bendy joints feel safer.",
+"time": [
+16,
+104
+],
+"helps": [
+[
+"strong_slow",
+0.4,
+"moderate"
+],
+[
+"control",
+0.4,
+"moderate"
+],
+[
+"teach",
+0.35,
+"expert"
+],
+[
+"aerobic",
+0.3,
+"weak"
+],
+[
+"load_plan",
+0.35,
+"expert"
+],
+[
+"tape",
+0.15,
+"weak"
+],
+[
+"brace",
+0.2,
+"weak"
+],
+[
+"stretch",
+-0.2,
+"expert"
+],
+[
+"talk",
+0.2,
+"weak"
+],
+[
+"mobil_hands",
+0.05,
+"weak"
+]
+],
+"avoid": [
+"Stretching to the very end of your range",
+"Party tricks with joints that slip"
+],
+"knock": [
+[
+"sh_instab_multi",
+"raises",
+0.4,
+"moderate"
+],
+[
+"kn_pat_unstable",
+"raises",
+0.35,
+"moderate"
+],
+[
+"an_cai",
+"raises",
+0.3,
+"moderate"
+],
+[
+"gb_widespread",
+"raises",
+0.3,
+"moderate"
+]
+],
+"alike": [
+"gb_fibro",
+"gb_bendy_fine",
+"gb_widespread",
+"gb_jia"
+],
+"src": [
+[
+"The effectiveness of therapeutic exercise for joint hypermobility syndrome: a systematic review, 2014",
+"https://pubmed.ncbi.nlm.nih.gov/24238699/"
+]
+]
+},
+{
+"id": "gb_raynaud",
+"n": "Fingers turn white in the cold",
+"med": "Raynaud phenomenon",
+"area": "wrist",
+"st": [
+"ves:finger_arteries",
+"nrv:autonomic"
+],
+"kind": "vessel",
+"freq": 9.0,
+"who": {
+"child": 0.3,
+"teen": 1.5,
+"young": 1.6,
+"mid": 1.1,
+"fifty": 0.8,
+"old": 0.5,
+"f": 1.6
+},
+"risk": {
+"ge.family": 3.0,
+"ge.smoke": 1.3,
+"wh.vibrate": 3.0
+},
+"where": {
+"fingers": 0.92,
+"toes": 0.35,
+"hands": 0.25,
+"thumb": 0.1
+},
+"f": {
+"sp.both": 0.85,
+"sp.none": 0.3,
+"sp.stock": 0.15,
+"fe.numb": 0.7,
+"fe.cold": 0.85,
+"fe.tingle": 0.6,
+"fe.throb": 0.4,
+"fe.ache": 0.3,
+"fe.nopain": 0.25,
+"fe.stiff": 0.12,
+"on.gradual": 0.5,
+"on.sudden": 0.3,
+"on.load": 0.02,
+"on.child": 0.06,
+"ti.new": 0.05,
+"ti.long": 0.85,
+"ti.comesgoes": 0.95,
+"ti.before": 0.9,
+"ti.weather": 0.92,
+"ti.stress": 0.4,
+"ti.minutes": 0.4,
+"ti.night": 0.02,
+"wo.cold": 0.96,
+"wo.grip": 0.06,
+"wo.press": 0.03,
+"be.heat": 0.92,
+"be.antiinf": 0.01,
+"si.pale": 0.97,
+"si.swell": 0.05,
+"si.red": 0.3,
+"si.fullfree": 0.9,
+"si.wkgrip": 0.06,
+"ge.tired": 0.12
+},
+"tests": [],
+"urgent": 0,
+"why": "The small arteries of the fingers close too strongly in cold or stress, so fingers go white, then blue or red. It is mostly harmless; a late start, sores or swollen fingers need a check.",
+"time": [
+4,
+52
+],
+"helps": [
+[
+"heat",
+0.6,
+"moderate"
+],
+[
+"smoke_stop",
+0.3,
+"weak"
+],
+[
+"teach",
+0.3,
+"expert"
+],
+[
+"medicine",
+0.4,
+"moderate"
+],
+[
+"aerobic",
+0.15,
+"weak"
+],
+[
+"relax",
+0.0,
+"weak"
+],
+[
+"doctor",
+0.4,
+"expert"
+]
+],
+"avoid": [
+"Cold hands without gloves",
+"Smoking"
+],
+"knock": [
+[
+"mus:dorsal_interossei_hand",
+"stiff",
+0.1,
+"weak"
+]
+],
+"alike": [
+"nv_havs",
+"nv_cts",
+"nv_tos_artery",
+"gb_scleroderma"
+],
+"src": [
+[
+"Effectiveness of calcium channel blockers for Raynaud phenomenon, 2014",
+"https://pubmed.ncbi.nlm.nih.gov/25077719/"
+]
+]
+},
+{
+"id": "gb_scleroderma",
+"n": "Tight, thick finger skin and white fingers",
+"med": "Systemic sclerosis",
+"area": "whole",
+"st": [
+"org:skin",
+"ves:finger_arteries",
+"org:lung",
+"sys:immune"
+],
+"kind": "immune",
+"freq": 0.15,
+"who": {
+"child": 0.05,
+"teen": 0.2,
+"young": 0.6,
+"mid": 1.4,
+"fifty": 1.7,
+"old": 1.0,
+"f": 1.75
+},
+"risk": {
+"ge.family": 4.0
+},
+"where": {
+"fingers": 0.75,
+"hands": 0.5,
+"wrist": 0.25,
+"toes": 0.1
+},
+"f": {
+"sp.both": 0.92,
+"sp.many": 0.5,
+"fe.tight": 0.75,
+"fe.stiff": 0.8,
+"fe.cold": 0.65,
+"fe.ache": 0.55,
+"fe.numb": 0.35,
+"on.gradual": 0.92,
+"on.load": 0.01,
+"on.fall": 0.002,
+"ti.new": 0.01,
+"ti.long": 0.9,
+"ti.weather": 0.85,
+"ti.worsening": 0.4,
+"ti.mornlong": 0.3,
+"wo.cold": 0.92,
+"wo.grip": 0.5,
+"wo.fingerbend": 0.5,
+"be.heat": 0.7,
+"si.pale": 0.93,
+"si.swell": 0.55,
+"si.skin": 0.85,
+"si.stuck": 0.5,
+"si.short": 0.6,
+"si.nail": 0.2,
+"si.lump": 0.2,
+"ge.tired": 0.72,
+"ge.breathless": 0.35,
+"ge.weightloss": 0.15,
+"ge.rash": 0.3
+},
+"tests": [],
+"urgent": 2,
+"why": "The defence system makes skin and small blood vessels thick and stiff, first in the fingers. Lungs and kidneys need regular checks, so see a doctor soon.",
+"time": [
+26,
+520
+],
+"helps": [
+[
+"doctor",
+0.95,
+"strong"
+],
+[
+"medicine",
+0.6,
+"moderate"
+],
+[
+"range",
+0.35,
+"moderate"
+],
+[
+"stretch",
+0.3,
+"moderate"
+],
+[
+"heat",
+0.4,
+"moderate"
+],
+[
+"strong_light",
+0.3,
+"moderate"
+],
+[
+"aerobic",
+0.3,
+"moderate"
+],
+[
+"smoke_stop",
+0.4,
+"moderate"
+]
+],
+"avoid": [
+"Letting the fingers get cold",
+"Ignoring new breathlessness"
+],
+"knock": [
+[
+"jnt:finger_middle",
+"stiff",
+0.6,
+"strong"
+],
+[
+"org:lung",
+"stiff",
+0.35,
+"strong"
+]
+],
+"alike": [
+"gb_raynaud",
+"gb_ra",
+"gb_lupus"
+],
+"src": [
+[
+"EULAR recommendations for the non-pharmacological management of systemic lupus erythematosus and systemic sclerosis, 2024",
+"https://pubmed.ncbi.nlm.nih.gov/37433575/"
+]
+]
+},
+{
+"id": "gb_crps",
+"n": "Burning, swollen hand after an injury",
+"med": "Complex regional pain syndrome of the hand",
+"area": "wrist",
+"st": [
+"nrv:autonomic",
+"sys:pain",
+"bon:hand"
+],
+"kind": "pain-system",
+"freq": 4.0,
+"who": {
+"child": 0.1,
+"teen": 0.6,
+"young": 0.7,
+"mid": 1.1,
+"fifty": 1.6,
+"old": 1.1,
+"f": 1.5
+},
+"risk": {
+"on.surgery": 2.5
+},
+"where": {
+"hands": 0.7,
+"wrist": 0.55,
+"fingers": 0.4
+},
+"f": {
+"sp.none": 0.25,
+"sp.both": 0.03,
+"sp.wide": 0.75,
+"sp.finger": 0.04,
+"sp.wholehand": 0.7,
+"sp.many": 0.04,
+"fe.burn": 0.75,
+"fe.severe": 0.7,
+"fe.throb": 0.45,
+"fe.stiff": 0.75,
+"fe.tingle": 0.45,
+"fe.numb": 0.35,
+"fe.weak": 0.65,
+"fe.cold": 0.4,
+"on.fall": 0.62,
+"on.stopped": 0.4,
+"on.gradual": 0.15,
+"ti.new": 0.05,
+"ti.constant": 0.7,
+"ti.night": 0.5,
+"ti.weather": 0.4,
+"ti.improving": 0.06,
+"wo.touch": 0.75,
+"wo.cold": 0.5,
+"wo.everything": 0.7,
+"be.nothing": 0.3,
+"be.antiinf": 0.05,
+"si.swell": 0.8,
+"si.warm": 0.4,
+"si.red": 0.5,
+"si.skin": 0.5,
+"si.nail": 0.4,
+"si.short": 0.85,
+"si.fullfree": 0.05,
+"ge.sleepbad": 0.65
+},
+"tests": [
+{
+"t": "Budapest signs and symptoms counted by a clinician",
+"x": "clinic",
+"sens": 0.99,
+"spec": 0.68,
+"src": 1
+}
+],
+"urgent": 2,
+"why": "After a break or operation the nerves of the hand can stay in alarm, with burning pain, colour change and swelling far beyond the injury. Early gentle use gives the best chance.",
+"time": [
+12,
+104
+],
+"helps": [
+[
+"doctor",
+0.8,
+"expert"
+],
+[
+"range",
+0.4,
+"weak"
+],
+[
+"strong_light",
+0.35,
+"weak"
+],
+[
+"teach",
+0.35,
+"weak"
+],
+[
+"medicine",
+0.4,
+"moderate"
+],
+[
+"talk",
+0.25,
+"weak"
+],
+[
+"control",
+0.3,
+"weak"
+],
+[
+"protect",
+-0.5,
+"expert"
+],
+[
+"press",
+0.1,
+"weak"
+]
+],
+"avoid": [
+"Keeping the limb still in a splint for weeks",
+"Forcing it through severe pain"
+],
+"knock": [
+[
+"jnt:wrist",
+"stiff",
+0.6,
+"moderate"
+],
+[
+"sh_frozen_early",
+"raises",
+0.2,
+"weak"
+],
+[
+"gb_badsleep",
+"raises",
+0.3,
+"moderate"
+]
+],
+"alike": [
+"wr_radius_after",
+"gb_septic_joint",
+"wr_ra"
+],
+"src": [
+[
+"Complex Regional Pain Syndrome: Practical Diagnostic and Treatment Guidelines, 5th Edition, 2022",
+"https://pubmed.ncbi.nlm.nih.gov/35687369/"
+],
+[
+"Validation of proposed diagnostic criteria (the \"Budapest Criteria\") for Complex Regional Pain Syndrome, 2010",
+"https://pubmed.ncbi.nlm.nih.gov/20493633/"
+]
+]
+},
+{
+"id": "gb_ironload",
+"n": "Sore knuckles from too much iron",
+"med": "Haemochromatosis arthropathy",
+"area": "wrist",
+"st": [
+"jnt:knuckle",
+"jnt:ankle",
+"org:liver",
+"sys:metabolism"
+],
+"kind": "metabolic",
+"freq": 1.0,
+"who": {
+"child": 0.0,
+"teen": 0.0,
+"young": 0.2,
+"mid": 1.0,
+"fifty": 1.9,
+"old": 1.4,
+"f": 0.6
+},
+"risk": {
+"ge.family": 6.0,
+"ge.diabetes": 1.8
+},
+"where": {
+"knuckles": 0.75,
+"fingers": 0.3,
+"ankles": 0.3,
+"hands": 0.3,
+"wrist": 0.2,
+"knees": 0.15
+},
+"f": {
+"sp.none": 0.15,
+"sp.both": 0.82,
+"sp.many": 0.55,
+"fe.ache": 0.85,
+"fe.stiff": 0.7,
+"fe.throb": 0.08,
+"fe.grind": 0.15,
+"on.gradual": 0.95,
+"on.sudden": 0.02,
+"on.load": 0.04,
+"ti.new": 0.01,
+"ti.long": 0.95,
+"ti.mornshort": 0.6,
+"ti.mornlong": 0.12,
+"ti.worsening": 0.15,
+"wo.grip": 0.6,
+"wo.press": 0.5,
+"be.antiinf": 0.35,
+"si.swell": 0.35,
+"si.warm": 0.06,
+"si.shape": 0.35,
+"si.bony": 0.3,
+"si.short": 0.45,
+"si.skin": 0.15,
+"si.wkgrip": 0.45,
+"ge.tired": 0.58,
+"ge.bellypain": 0.15,
+"ge.weightloss": 0.06
+},
+"tests": [],
+"urgent": 1,
+"why": "A gene makes the body store too much iron, and the first two big knuckles often get sore. A blood test finds it, and giving blood regularly protects the liver and heart.",
+"time": [
+26,
+260
+],
+"helps": [
+[
+"doctor",
+0.95,
+"strong"
+],
+[
+"medicine",
+0.8,
+"strong"
+],
+[
+"antiinf",
+0.3,
+"weak"
+],
+[
+"strong_light",
+0.2,
+"weak"
+],
+[
+"range",
+0.2,
+"weak"
+],
+[
+"heat",
+0.15,
+"weak"
+]
+],
+"avoid": [
+"Iron or vitamin C tablets without need"
+],
+"knock": [
+[
+"gb_cppd_many",
+"raises",
+0.3,
+"moderate"
+],
+[
+"an_oa",
+"raises",
+0.3,
+"moderate"
+]
+],
+"alike": [
+"wr_finger_oa",
+"gb_ra",
+"gb_cppd_many"
+],
+"src": [
+[
+"The impact of HFE genotypes and iron loading on joint disease: evidence for HFE-associated arthropathy without genetic haemochromatosis, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/42971884/"
+]
+]
+},
+{
+"id": "gb_sarcoid",
+"n": "Swollen ankles with tender red shin bumps",
+"med": "Acute sarcoidosis, Löfgren syndrome",
+"area": "ankle",
+"st": [
+"jnt:ankle",
+"org:skin",
+"org:lung",
+"sys:immune"
+],
+"kind": "immune",
+"freq": 0.5,
+"who": {
+"child": 0.05,
+"teen": 0.3,
+"young": 1.8,
+"mid": 1.7,
+"fifty": 0.7,
+"old": 0.3,
+"f": 1.4
+},
+"risk": {
+"ge.family": 3.0
+},
+"where": {
+"ankles": 0.85,
+"tibialis": 0.55,
+"knees": 0.22,
+"feet": 0.15
+},
+"f": {
+"sp.both": 0.92,
+"sp.none": 0.15,
+"sp.many": 0.45,
+"fe.ache": 0.75,
+"fe.stiff": 0.7,
+"fe.throb": 0.25,
+"fe.click": 0.02,
+"on.sudden": 0.55,
+"on.gradual": 0.15,
+"on.ill": 0.2,
+"on.twist": 0.01,
+"on.load": 0.02,
+"ti.new": 0.4,
+"ti.weeks": 0.55,
+"ti.long": 0.06,
+"ti.mornlong": 0.42,
+"ti.night": 0.3,
+"wo.walk": 0.7,
+"wo.press": 0.75,
+"wo.uneven": 0.1,
+"be.antiinf": 0.5,
+"si.swell": 0.92,
+"si.warm": 0.5,
+"si.red": 0.6,
+"si.lump": 0.62,
+"si.skin": 0.72,
+"si.limp": 0.4,
+"ge.rash": 0.55,
+"ge.fever": 0.5,
+"ge.tired": 0.6,
+"ge.eye": 0.12,
+"ge.breathless": 0.2,
+"ge.nightsweat": 0.2,
+"ge.weightloss": 0.15
+},
+"tests": [],
+"urgent": 2,
+"why": "The defence system forms small clumps in the lung glands, and ankles and shins flare up with it. This sudden form mostly clears by itself within months, but a chest check is needed.",
+"time": [
+6,
+26
+],
+"helps": [
+[
+"doctor",
+0.95,
+"strong"
+],
+[
+"antiinf",
+0.5,
+"moderate"
+],
+[
+"watch",
+0.6,
+"moderate"
+],
+[
+"medicine",
+0.4,
+"moderate"
+],
+[
+"rest_short",
+0.2,
+"expert"
+],
+[
+"walk",
+0.1,
+"expert"
+]
+],
+"avoid": [
+"Treating it as a sprain in both ankles"
+],
+"knock": [
+[
+"mus:soleus",
+"weak",
+0.2,
+"weak"
+]
+],
+"alike": [
+"gb_reactive",
+"an_inflam",
+"sn_cellulitis",
+"gb_spa_periph"
+],
+"src": [
+[
+"Lofgren Syndrome, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/29493940/"
+]
+]
+}
+]

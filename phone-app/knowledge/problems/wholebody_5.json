@@ -1,0 +1,1888 @@
+[
+{
+"id": "gb_septic_joint",
+"n": "Infected joint, any place in the body",
+"med": "Septic arthritis",
+"area": "whole",
+"st": [
+"jnt:knee",
+"jnt:wrist",
+"jnt:sternoclavicular",
+"jnt:shoulder",
+"sys:immune"
+],
+"kind": "infection",
+"freq": 0.8,
+"who": {
+"child": 1.4,
+"teen": 0.6,
+"young": 0.6,
+"mid": 0.7,
+"fifty": 1.1,
+"old": 2.2,
+"f": 0.85
+},
+"risk": {
+"ge.diabetes": 3.0,
+"ge.steroid": 3.0,
+"on.injection": 6.0,
+"on.surgery": 3.0,
+"ge.cancer": 2.0,
+"ge.gout": 2.0
+},
+"where": {
+"knees": 0.5,
+"wrist": 0.16,
+"ankles": 0.16,
+"deltoid-lateral": 0.14,
+"elbow": 0.1,
+"hipfront": 0.14,
+"fingers": 0.08
+},
+"f": {
+"sp.none": 0.72,
+"sp.many": 0.12,
+"sp.both": 0.05,
+"sp.deep": 0.55,
+"fe.throb": 0.55,
+"fe.severe": 0.7,
+"fe.ache": 0.6,
+"fe.stiff": 0.4,
+"on.sudden": 0.55,
+"on.gradual": 0.2,
+"on.ill": 0.15,
+"on.load": 0.02,
+"ti.new": 0.85,
+"ti.long": 0.03,
+"ti.constant": 0.7,
+"ti.night": 0.65,
+"ti.worsening": 0.72,
+"ti.improving": 0.02,
+"ti.warmsup": 0.02,
+"ti.before": 0.08,
+"wo.everything": 0.75,
+"wo.press": 0.7,
+"be.rest": 0.3,
+"be.antiinf": 0.15,
+"si.swell": 0.85,
+"si.warm": 0.72,
+"si.red": 0.42,
+"si.short": 0.8,
+"si.noload": 0.45,
+"si.jointline": 0.6,
+"ge.fever": 0.57,
+"ge.tired": 0.3,
+"ge.nightsweat": 0.27
+},
+"tests": [],
+"urgent": 3,
+"why": "Germs have got into a joint and can destroy it within days. One hot, swollen joint that hurts in every direction needs a hospital the same day, even without fever.",
+"time": [
+2,
+12
+],
+"helps": [
+[
+"emergency",
+1.0,
+"strong"
+],
+[
+"medicine",
+0.95,
+"strong"
+],
+[
+"surgery",
+0.8,
+"strong"
+],
+[
+"range",
+0.2,
+"expert"
+],
+[
+"watch",
+-1.0,
+"strong"
+],
+[
+"injection",
+-0.8,
+"expert"
+]
+],
+"avoid": [
+"Waiting for the fever to come",
+"Steroid injection into a hot joint before germs are ruled out"
+],
+"knock": [
+[
+"gb_sepsis",
+"raises",
+0.2,
+"strong"
+],
+[
+"mus:vastus_medialis",
+"weak",
+0.4,
+"moderate"
+]
+],
+"alike": [
+"gb_gout_many",
+"gb_cppd_many",
+"gb_reactive",
+"kn_septic"
+],
+"src": [
+[
+"Does this adult patient have septic arthritis?, 2007",
+"https://pubmed.ncbi.nlm.nih.gov/17405973/"
+]
+]
+},
+{
+"id": "gb_gonococcal",
+"n": "Joint infection that travels, from sex",
+"med": "Disseminated gonococcal infection",
+"area": "whole",
+"st": [
+"jnt:wrist",
+"jnt:knee",
+"ten:extensor_digitorum",
+"sys:immune"
+],
+"kind": "infection",
+"freq": 0.3,
+"who": {
+"child": 0.01,
+"teen": 1.8,
+"young": 2.8,
+"mid": 0.9,
+"fifty": 0.3,
+"old": 0.05,
+"f": 1.2
+},
+"risk": {},
+"where": {
+"wrist": 0.45,
+"knees": 0.45,
+"ankles": 0.35,
+"fingers": 0.3,
+"hands": 0.25
+},
+"f": {
+"sp.none": 0.2,
+"sp.many": 0.72,
+"sp.moves": 0.7,
+"sp.both": 0.2,
+"fe.ache": 0.7,
+"fe.sharp": 0.35,
+"fe.throb": 0.4,
+"fe.severe": 0.4,
+"fe.stiff": 0.4,
+"on.sudden": 0.6,
+"on.gradual": 0.1,
+"on.ill": 0.2,
+"on.load": 0.02,
+"ti.new": 0.88,
+"ti.long": 0.01,
+"ti.constant": 0.4,
+"ti.night": 0.4,
+"ti.before": 0.03,
+"ti.improving": 0.1,
+"wo.press": 0.55,
+"wo.bendwrist": 0.4,
+"be.antiinf": 0.3,
+"si.swell": 0.7,
+"si.warm": 0.5,
+"si.red": 0.3,
+"si.tendon": 0.5,
+"si.skin": 0.55,
+"ge.fever": 0.6,
+"ge.urine": 0.22,
+"ge.rash": 0.3,
+"ge.eye": 0.04,
+"ge.tired": 0.3
+},
+"tests": [],
+"urgent": 3,
+"why": "A sexually transmitted germ has reached the blood and moves from joint to joint, often with a few small skin spots. Hospital treatment cures it quickly.",
+"time": [
+1,
+4
+],
+"helps": [
+[
+"emergency",
+0.95,
+"strong"
+],
+[
+"medicine",
+0.95,
+"strong"
+],
+[
+"rest_short",
+0.3,
+"expert"
+],
+[
+"range",
+0.2,
+"expert"
+]
+],
+"avoid": [
+"Keeping recent new partners from the doctor"
+],
+"knock": [
+[
+"gb_septic_joint",
+"raises",
+0.4,
+"moderate"
+]
+],
+"alike": [
+"gb_reactive",
+"gb_septic_joint",
+"gb_viral_arthritis",
+"wr_extensor_sheath"
+],
+"src": [
+[
+"Gonococcal Arthritis, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/29261865/"
+]
+]
+},
+{
+"id": "gb_bone_infect",
+"n": "Infection inside a bone",
+"med": "Osteomyelitis",
+"area": "whole",
+"st": [
+"bon:tibia",
+"bon:foot",
+"bon:femur",
+"sys:immune"
+],
+"kind": "infection",
+"freq": 0.6,
+"who": {
+"child": 2.0,
+"teen": 1.2,
+"young": 0.6,
+"mid": 0.8,
+"fifty": 1.2,
+"old": 1.5,
+"f": 0.7
+},
+"risk": {
+"ge.diabetes": 6.0,
+"on.surgery": 5.0,
+"ge.steroid": 2.0,
+"ge.cancer": 1.5
+},
+"where": {
+"feet": 0.3,
+"toes": 0.25,
+"tibialis": 0.25,
+"quad-vastus-lateralis": 0.15,
+"heel": 0.12
+},
+"f": {
+"sp.none": 0.78,
+"sp.finger": 0.5,
+"sp.deep": 0.82,
+"sp.both": 0.02,
+"sp.many": 0.03,
+"fe.ache": 0.7,
+"fe.throb": 0.6,
+"fe.severe": 0.4,
+"fe.stiff": 0.12,
+"on.gradual": 0.55,
+"on.sudden": 0.2,
+"on.fall": 0.22,
+"on.load": 0.03,
+"ti.new": 0.3,
+"ti.weeks": 0.5,
+"ti.constant": 0.62,
+"ti.night": 0.65,
+"ti.worsening": 0.68,
+"ti.improving": 0.02,
+"ti.warmsup": 0.02,
+"wo.press": 0.72,
+"wo.nothing": 0.25,
+"be.rest": 0.2,
+"be.nothing": 0.25,
+"si.swell": 0.52,
+"si.warm": 0.55,
+"si.red": 0.42,
+"si.bony": 0.8,
+"si.skin": 0.35,
+"si.limp": 0.4,
+"si.muscle": 0.06,
+"ge.fever": 0.45,
+"ge.tired": 0.4,
+"ge.nightsweat": 0.2,
+"ge.weightloss": 0.15
+},
+"tests": [],
+"urgent": 2,
+"why": "Germs live inside a bone, often under a foot wound, after an operation, or in a child after a fever. Deep constant pain on one bone with warmth or fever needs a doctor within days.",
+"time": [
+6,
+26
+],
+"helps": [
+[
+"doctor",
+1.0,
+"strong"
+],
+[
+"medicine",
+0.85,
+"strong"
+],
+[
+"surgery",
+0.6,
+"moderate"
+],
+[
+"protect",
+0.5,
+"expert"
+],
+[
+"watch",
+-0.8,
+"expert"
+]
+],
+"avoid": [
+"Loading the sore bone",
+"Covering a wound that does not heal without showing it"
+],
+"knock": [
+[
+"gb_septic_joint",
+"raises",
+0.2,
+"moderate"
+],
+[
+"gb_decond",
+"raises",
+0.3,
+"moderate"
+]
+],
+"alike": [
+"sn_tib_stress",
+"gb_bone_mets",
+"gb_septic_joint",
+"ft_charcot"
+],
+"src": [
+[
+"Does this patient with diabetes have osteomyelitis of the lower extremity?, 2008",
+"https://pubmed.ncbi.nlm.nih.gov/18285592/"
+]
+]
+},
+{
+"id": "gb_necro",
+"n": "Skin and muscle infection that races",
+"med": "Necrotising soft tissue infection",
+"area": "whole",
+"st": [
+"fas:deep",
+"org:skin",
+"sys:immune"
+],
+"kind": "infection",
+"freq": 0.03,
+"who": {
+"child": 0.3,
+"teen": 0.3,
+"young": 0.5,
+"mid": 1.0,
+"fifty": 1.6,
+"old": 1.8,
+"f": 0.75
+},
+"risk": {
+"ge.diabetes": 5.0,
+"on.surgery": 3.0,
+"ge.cancer": 2.0,
+"ge.steroid": 2.0,
+"on.birth": 1.5
+},
+"where": {
+"calves": 0.3,
+"quad-vastus-lateralis": 0.25,
+"forearm": 0.15,
+"abs": 0.12,
+"gluteal-maximus": 0.12
+},
+"f": {
+"sp.none": 0.35,
+"sp.wide": 0.7,
+"sp.both": 0.02,
+"fe.severe": 0.93,
+"fe.burn": 0.35,
+"fe.throb": 0.4,
+"fe.numb": 0.25,
+"on.sudden": 0.5,
+"on.ill": 0.15,
+"on.fall": 0.3,
+"on.gradual": 0.06,
+"on.load": 0.02,
+"ti.new": 0.98,
+"ti.constant": 0.85,
+"ti.night": 0.7,
+"ti.worsening": 0.92,
+"ti.improving": 0.005,
+"wo.press": 0.85,
+"wo.touch": 0.5,
+"wo.everything": 0.6,
+"be.nothing": 0.72,
+"be.rest": 0.03,
+"si.swell": 0.85,
+"si.warm": 0.7,
+"si.red": 0.78,
+"si.skin": 0.62,
+"si.bruise": 0.3,
+"si.limp": 0.4,
+"ge.fever": 0.6,
+"ge.dizzy": 0.45,
+"ge.tired": 0.4
+},
+"tests": [],
+"urgent": 3,
+"why": "Germs spread under the skin within hours. Pain far worse than the skin looks, with fever, faintness or skin turning dark, is a race against time: call an ambulance.",
+"time": [
+4,
+26
+],
+"helps": [
+[
+"emergency",
+1.0,
+"strong"
+],
+[
+"surgery",
+1.0,
+"strong"
+],
+[
+"medicine",
+0.9,
+"strong"
+],
+[
+"watch",
+-1.0,
+"strong"
+]
+],
+"avoid": [
+"Any waiting",
+"Anti-inflammatory tablets to hide the pain"
+],
+"knock": [
+[
+"gb_sepsis",
+"raises",
+0.8,
+"strong"
+],
+[
+"gb_icu_weak",
+"raises",
+0.5,
+"strong"
+]
+],
+"alike": [
+"sn_cellulitis",
+"sn_acs",
+"sn_dvt",
+"gb_rhabdo"
+],
+"src": [
+[
+"Necrotizing Soft Tissue Infection: Diagnostic Accuracy of Physical Examination, Imaging, and LRINEC Score: A Systematic Review and Meta-Analysis, 2019",
+"https://pubmed.ncbi.nlm.nih.gov/29672405/"
+]
+]
+},
+{
+"id": "gb_sepsis",
+"n": "Blood poisoning with aches and chills",
+"med": "Sepsis",
+"area": "whole",
+"st": [
+"sys:immune",
+"sys:blood",
+"org:kidney"
+],
+"kind": "infection",
+"freq": 0.5,
+"who": {
+"child": 1.2,
+"teen": 0.4,
+"young": 0.4,
+"mid": 0.6,
+"fifty": 1.1,
+"old": 3.0,
+"f": 0.95
+},
+"risk": {
+"ge.diabetes": 2.0,
+"ge.cancer": 3.0,
+"ge.steroid": 2.5,
+"on.surgery": 3.0,
+"on.birth": 2.0,
+"ge.postbirth": 1.5
+},
+"where": {
+"quad-rectus-femoris": 0.25,
+"lower-back": 0.35,
+"abs": 0.25,
+"calves": 0.25,
+"chest-lower": 0.15,
+"feet": 0.15
+},
+"f": {
+"sp.none": 0.1,
+"sp.wide": 0.75,
+"sp.many": 0.55,
+"sp.both": 0.65,
+"fe.severe": 0.52,
+"fe.ache": 0.7,
+"fe.weak": 0.72,
+"fe.heavy": 0.5,
+"fe.cold": 0.35,
+"on.ill": 0.72,
+"on.sudden": 0.5,
+"on.gradual": 0.15,
+"on.load": 0.005,
+"ti.new": 0.97,
+"ti.long": 0.003,
+"ti.worsening": 0.85,
+"ti.improving": 0.01,
+"ti.constant": 0.65,
+"wo.nothing": 0.4,
+"be.nothing": 0.45,
+"be.rest": 0.1,
+"si.skin": 0.28,
+"si.pale": 0.3,
+"si.muscle": 0.4,
+"ge.fever": 0.8,
+"ge.dizzy": 0.55,
+"ge.breathless": 0.55,
+"ge.tired": 0.6,
+"ge.unsteady": 0.3,
+"ge.urine": 0.3,
+"ge.headnew": 0.15
+},
+"tests": [],
+"urgent": 3,
+"why": "The body's reaction to an infection has got out of hand and starts to harm organs. Fever or chills with confusion, fast breath, faintness or mottled skin needs an ambulance now.",
+"time": [
+2,
+52
+],
+"helps": [
+[
+"emergency",
+1.0,
+"strong"
+],
+[
+"medicine",
+0.95,
+"strong"
+],
+[
+"rest_short",
+0.3,
+"expert"
+],
+[
+"watch",
+-1.0,
+"strong"
+]
+],
+"avoid": [
+"Sleeping it off",
+"Waiting for the doctor's office to open"
+],
+"knock": [
+[
+"gb_icu_weak",
+"raises",
+0.5,
+"strong"
+],
+[
+"gb_decond",
+"raises",
+0.5,
+"strong"
+],
+[
+"gb_postviral",
+"raises",
+0.3,
+"moderate"
+]
+],
+"alike": [
+"gb_viral_ache",
+"hd_meningitis",
+"gb_heat_stroke",
+"lb_kidinf"
+],
+"src": [
+[
+"How to improve the care of septic patients following \"Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021\"?, 2023",
+"https://pubmed.ncbi.nlm.nih.gov/37188122/"
+]
+]
+},
+{
+"id": "gb_heart_infect",
+"n": "Heart valve infection with aching back",
+"med": "Infective endocarditis",
+"area": "whole",
+"st": [
+"org:heart",
+"dsc:lumbar",
+"sys:immune"
+],
+"kind": "infection",
+"freq": 0.1,
+"who": {
+"child": 0.1,
+"teen": 0.3,
+"young": 0.6,
+"mid": 0.8,
+"fifty": 1.3,
+"old": 2.3,
+"f": 0.6
+},
+"risk": {
+"on.surgery": 3.0,
+"ge.diabetes": 2.0
+},
+"where": {
+"lower-back": 0.45,
+"quad-rectus-femoris": 0.2,
+"knees": 0.15,
+"trapezius": 0.15,
+"chest-lower": 0.1
+},
+"f": {
+"sp.none": 0.15,
+"sp.many": 0.5,
+"sp.wide": 0.55,
+"sp.moves": 0.3,
+"sp.both": 0.5,
+"fe.ache": 0.85,
+"fe.heavy": 0.5,
+"fe.weak": 0.4,
+"on.gradual": 0.6,
+"on.sudden": 0.2,
+"on.load": 0.01,
+"on.ill": 0.3,
+"ti.weeks": 0.62,
+"ti.new": 0.28,
+"ti.constant": 0.4,
+"ti.night": 0.4,
+"ti.worsening": 0.6,
+"ti.improving": 0.03,
+"wo.nothing": 0.35,
+"wo.exert": 0.3,
+"wo.press": 0.2,
+"si.skin": 0.15,
+"si.nail": 0.15,
+"si.swell": 0.15,
+"si.muscle": 0.3,
+"si.fullfree": 0.7,
+"ge.fever": 0.88,
+"ge.nightsweat": 0.55,
+"ge.weightloss": 0.35,
+"ge.tired": 0.85,
+"ge.breathless": 0.4,
+"ge.dizzy": 0.15
+},
+"tests": [],
+"urgent": 3,
+"why": "Germs sit on a heart valve and send small clots around the body. Weeks of fever with aches, above all with a heart valve problem or needle use, needs a hospital.",
+"time": [
+6,
+26
+],
+"helps": [
+[
+"emergency",
+1.0,
+"strong"
+],
+[
+"medicine",
+0.9,
+"strong"
+],
+[
+"surgery",
+0.6,
+"strong"
+],
+[
+"watch",
+-1.0,
+"strong"
+]
+],
+"avoid": [
+"Leftover antibiotics before a blood test",
+"Hard effort"
+],
+"knock": [
+[
+"lb_infect",
+"raises",
+0.2,
+"strong"
+],
+[
+"gb_decond",
+"raises",
+0.5,
+"moderate"
+]
+],
+"alike": [
+"gb_pmr",
+"lb_infect",
+"gb_lymphoma",
+"gb_sepsis"
+],
+"src": [
+[
+"A Rare Musculoskeletal Presentation of Infective Endocarditis - Role of Imaging Modalities, 2022",
+"https://pubmed.ncbi.nlm.nih.gov/35062814/"
+]
+]
+},
+{
+"id": "gb_lyme",
+"n": "Aches and swollen knee after a tick",
+"med": "Lyme disease",
+"area": "whole",
+"st": [
+"jnt:knee",
+"org:skin",
+"nrv:facial",
+"sys:immune"
+],
+"kind": "infection",
+"freq": 1.2,
+"who": {
+"child": 1.6,
+"teen": 1.2,
+"young": 0.8,
+"mid": 1.0,
+"fifty": 1.3,
+"old": 1.0
+},
+"risk": {
+"wh.manual": 1.3
+},
+"where": {
+"knees": 0.5,
+"neck:back": 0.25,
+"deltoid-lateral": 0.12,
+"quad-rectus-femoris": 0.15,
+"trapezius": 0.15
+},
+"f": {
+"sp.none": 0.32,
+"sp.many": 0.4,
+"sp.both": 0.25,
+"sp.moves": 0.4,
+"sp.head": 0.2,
+"fe.ache": 0.75,
+"fe.stiff": 0.45,
+"fe.tingle": 0.15,
+"fe.burn": 0.12,
+"fe.severe": 0.1,
+"on.gradual": 0.4,
+"on.sudden": 0.35,
+"on.ill": 0.25,
+"on.load": 0.02,
+"on.fall": 0.01,
+"ti.new": 0.35,
+"ti.weeks": 0.45,
+"ti.long": 0.2,
+"ti.comesgoes": 0.5,
+"ti.mornlong": 0.12,
+"ti.before": 0.1,
+"wo.press": 0.25,
+"be.antiinf": 0.3,
+"si.swell": 0.52,
+"si.warm": 0.22,
+"si.red": 0.3,
+"si.skin": 0.6,
+"si.fullfree": 0.5,
+"ge.fever": 0.4,
+"ge.tired": 0.55,
+"ge.headnew": 0.25,
+"ge.rash": 0.55,
+"ge.nightsweat": 0.12
+},
+"tests": [],
+"urgent": 2,
+"why": "A tick bite passed on a germ that shows first as a growing red ring and later as aches or one big swollen knee. A course of antibiotics cures most people.",
+"time": [
+3,
+26
+],
+"helps": [
+[
+"doctor",
+0.95,
+"strong"
+],
+[
+"medicine",
+0.9,
+"strong"
+],
+[
+"antiinf",
+0.25,
+"weak"
+],
+[
+"strong_light",
+0.25,
+"expert"
+],
+[
+"watch",
+0.1,
+"expert"
+]
+],
+"avoid": [
+"Long repeated antibiotic courses that studies do not support",
+"Missing a tick in the knee fold or groin"
+],
+"knock": [
+[
+"mus:vastus_medialis",
+"weak",
+0.3,
+"moderate"
+],
+[
+"nv_facial",
+"raises",
+0.15,
+"strong"
+]
+],
+"alike": [
+"gb_viral_ache",
+"gb_reactive",
+"gb_fibro",
+"gb_jia"
+],
+"src": [
+[
+"Management of Pediatric Lyme Disease: Updates From 2020 Lyme Guidelines, 2022",
+"https://pubmed.ncbi.nlm.nih.gov/35229121/"
+]
+]
+},
+{
+"id": "gb_bone_mets",
+"n": "Cancer that has spread to a bone",
+"med": "Bone metastases",
+"area": "whole",
+"st": [
+"bon:femur",
+"bon:rib",
+"bon:pelvis",
+"bon:humerus"
+],
+"kind": "tumour",
+"freq": 1.2,
+"who": {
+"child": 0.05,
+"teen": 0.05,
+"young": 0.1,
+"mid": 0.6,
+"fifty": 1.7,
+"old": 2.4,
+"f": 1.05
+},
+"risk": {
+"ge.cancer": 32.0,
+"ge.smoke": 1.5
+},
+"where": {
+"lower-back": 0.32,
+"gluteal-medius": 0.2,
+"ribs": 0.22,
+"quad-vastus-lateralis": 0.2,
+"hipfront": 0.2,
+"deltoid-lateral": 0.14,
+"spinemid": 0.18
+},
+"f": {
+"sp.none": 0.5,
+"sp.deep": 0.8,
+"sp.many": 0.3,
+"sp.both": 0.15,
+"sp.finger": 0.3,
+"fe.ache": 0.85,
+"fe.severe": 0.4,
+"fe.throb": 0.15,
+"fe.stiff": 0.12,
+"on.gradual": 0.82,
+"on.sudden": 0.12,
+"on.load": 0.04,
+"on.fall": 0.04,
+"ti.new": 0.1,
+"ti.weeks": 0.55,
+"ti.constant": 0.58,
+"ti.night": 0.68,
+"ti.worsening": 0.78,
+"ti.improving": 0.02,
+"ti.mornshort": 0.08,
+"ti.warmsup": 0.06,
+"ti.comesgoes": 0.1,
+"wo.nothing": 0.3,
+"wo.press": 0.4,
+"be.nothing": 0.22,
+"be.rest": 0.25,
+"be.move": 0.08,
+"si.bony": 0.65,
+"si.swell": 0.1,
+"si.muscle": 0.1,
+"ge.weightloss": 0.32,
+"ge.tired": 0.6,
+"ge.nightsweat": 0.12,
+"ge.fever": 0.05
+},
+"tests": [],
+"urgent": 2,
+"why": "Cancer cells have settled in a bone, which aches deeply at night and can break. New bone pain after a cancer needs a scan within days; treatment often eases the pain well.",
+"time": [
+4,
+104
+],
+"helps": [
+[
+"doctor",
+1.0,
+"strong"
+],
+[
+"medicine",
+0.7,
+"strong"
+],
+[
+"surgery",
+0.5,
+"moderate"
+],
+[
+"strong_light",
+0.3,
+"moderate"
+],
+[
+"aerobic",
+0.3,
+"moderate"
+],
+[
+"manip",
+-0.8,
+"expert"
+],
+[
+"teach",
+0.3,
+"expert"
+]
+],
+"avoid": [
+"Hard pressing or thrusts on the sore bone",
+"Jumping and heavy lifting until the bone is judged safe"
+],
+"knock": [
+[
+"lb_tumour",
+"raises",
+0.5,
+"strong"
+],
+[
+"gb_decond",
+"raises",
+0.5,
+"moderate"
+],
+[
+"gb_sarcopenia",
+"raises",
+0.4,
+"moderate"
+]
+],
+"alike": [
+"gb_osteomalacia",
+"lb_myeloma",
+"gb_widespread",
+"gb_bone_infect"
+],
+"src": [
+[
+"Advancing exercise recommendations for people with bone metastases: a collaborative approach to knowledge mobilization using experience-based co-design, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/42980822/"
+]
+]
+},
+{
+"id": "gb_leukaemia",
+"n": "Blood cancer with bone pain and bruises",
+"med": "Leukaemia",
+"area": "whole",
+"st": [
+"sys:blood",
+"bon:femur",
+"bon:tibia"
+],
+"kind": "tumour",
+"freq": 0.15,
+"who": {
+"child": 3.5,
+"teen": 1.8,
+"young": 0.6,
+"mid": 0.6,
+"fifty": 1.0,
+"old": 2.0,
+"f": 0.8
+},
+"risk": {
+"ge.cancer": 2.0
+},
+"where": {
+"quad-rectus-femoris": 0.35,
+"tibialis": 0.3,
+"knees": 0.28,
+"lower-back": 0.28,
+"gluteal-medius": 0.18
+},
+"f": {
+"sp.none": 0.15,
+"sp.many": 0.6,
+"sp.both": 0.55,
+"sp.moves": 0.4,
+"sp.deep": 0.7,
+"fe.ache": 0.85,
+"fe.severe": 0.35,
+"fe.heavy": 0.4,
+"on.gradual": 0.6,
+"on.sudden": 0.25,
+"on.ill": 0.25,
+"on.load": 0.02,
+"ti.new": 0.2,
+"ti.weeks": 0.7,
+"ti.long": 0.06,
+"ti.night": 0.62,
+"ti.constant": 0.35,
+"ti.worsening": 0.75,
+"ti.improving": 0.02,
+"wo.nothing": 0.35,
+"wo.press": 0.3,
+"be.nothing": 0.15,
+"be.antiinf": 0.2,
+"si.bruise": 0.5,
+"si.limp": 0.4,
+"si.lump": 0.32,
+"si.skin": 0.35,
+"si.swell": 0.2,
+"si.pale": 0.25,
+"si.bony": 0.45,
+"ge.fever": 0.53,
+"ge.tired": 0.72,
+"ge.weightloss": 0.28,
+"ge.nightsweat": 0.25,
+"ge.breathless": 0.2
+},
+"tests": [],
+"urgent": 3,
+"why": "The bone marrow makes too many sick white cells, so bones ache and bruises, fever and paleness appear. Bone pain that wakes a child, with bruises or fever, needs a blood test the same day.",
+"time": [
+26,
+156
+],
+"helps": [
+[
+"emergency",
+0.9,
+"strong"
+],
+[
+"medicine",
+0.9,
+"strong"
+],
+[
+"aerobic",
+0.2,
+"moderate"
+],
+[
+"watch",
+-1.0,
+"strong"
+]
+],
+"avoid": [
+"Calling it growing pains when a child is pale, limping or feverish"
+],
+"knock": [
+[
+"gb_decond",
+"raises",
+0.5,
+"strong"
+],
+[
+"gb_cancer_after",
+"raises",
+0.8,
+"strong"
+]
+],
+"alike": [
+"sn_growing",
+"gb_jia",
+"gb_bone_infect",
+"gb_viral_ache"
+],
+"src": [
+[
+"Clinical presentation of childhood leukaemia: a systematic review and meta-analysis, 2016",
+"https://pubmed.ncbi.nlm.nih.gov/27647842/"
+]
+]
+},
+{
+"id": "gb_lymphoma",
+"n": "Swollen glands, night sweats and weight loss",
+"med": "Lymphoma",
+"area": "neck",
+"st": [
+"org:lymph_node",
+"sys:blood"
+],
+"kind": "tumour",
+"freq": 0.4,
+"who": {
+"child": 0.3,
+"teen": 1.0,
+"young": 1.0,
+"mid": 0.8,
+"fifty": 1.1,
+"old": 1.9,
+"f": 0.85
+},
+"risk": {
+"ge.family": 2.0,
+"ge.cancer": 2.0
+},
+"where": {
+"neck:front": 0.6,
+"armpit": 0.2,
+"groin": 0.2,
+"collarbone": 0.2,
+"lower-back": 0.12
+},
+"f": {
+"sp.none": 0.5,
+"sp.many": 0.3,
+"sp.both": 0.25,
+"fe.nopain": 0.7,
+"fe.ache": 0.2,
+"fe.itch": 0.22,
+"fe.pressure": 0.25,
+"fe.sharp": 0.03,
+"on.gradual": 0.85,
+"on.ill": 0.06,
+"on.sudden": 0.06,
+"on.load": 0.003,
+"ti.new": 0.05,
+"ti.weeks": 0.5,
+"ti.long": 0.42,
+"ti.worsening": 0.55,
+"ti.improving": 0.02,
+"ti.comesgoes": 0.08,
+"wo.press": 0.1,
+"wo.turnneck": 0.05,
+"wo.nothing": 0.45,
+"be.antiinf": 0.03,
+"si.lump": 0.88,
+"si.swell": 0.4,
+"si.red": 0.02,
+"si.warm": 0.02,
+"si.fullfree": 0.9,
+"si.muscle": 0.04,
+"ge.nightsweat": 0.35,
+"ge.weightloss": 0.3,
+"ge.fever": 0.2,
+"ge.tired": 0.5,
+"ge.breathless": 0.12
+},
+"tests": [],
+"urgent": 2,
+"why": "Glands grow because blood cells multiply out of control, usually without pain. A firm lump that stays longer than three weeks, or drenching night sweats, needs a doctor within days.",
+"time": [
+26,
+104
+],
+"helps": [
+[
+"doctor",
+1.0,
+"strong"
+],
+[
+"medicine",
+0.9,
+"strong"
+],
+[
+"aerobic",
+0.3,
+"moderate"
+],
+[
+"watch",
+-0.8,
+"strong"
+]
+],
+"avoid": [
+"Massaging the lump",
+"Waiting because it does not hurt"
+],
+"knock": [
+[
+"gb_cancer_after",
+"raises",
+0.7,
+"strong"
+]
+],
+"alike": [
+"nk_gland",
+"nk_lump",
+"gb_viral_ache"
+],
+"src": [
+[
+"Role of the primary care physician in Hodgkin lymphoma, 2008",
+"https://pubmed.ncbi.nlm.nih.gov/18788239/"
+]
+]
+},
+{
+"id": "gb_paget",
+"n": "Thick, warm, aching bone in older age",
+"med": "Paget's disease of bone",
+"area": "whole",
+"st": [
+"bon:pelvis",
+"bon:femur",
+"bon:tibia",
+"bon:skull"
+],
+"kind": "bone",
+"freq": 0.5,
+"who": {
+"child": 0.0,
+"teen": 0.0,
+"young": 0.005,
+"mid": 0.1,
+"fifty": 1.1,
+"old": 4.3,
+"f": 0.8
+},
+"risk": {
+"ge.family": 7.0
+},
+"where": {
+"gluteal-medius": 0.35,
+"lower-back": 0.32,
+"quad-vastus-lateralis": 0.22,
+"tibialis": 0.25,
+"head": 0.15,
+"hipfront": 0.2
+},
+"f": {
+"sp.none": 0.5,
+"sp.deep": 0.8,
+"sp.many": 0.3,
+"sp.both": 0.15,
+"fe.ache": 0.75,
+"fe.nopain": 0.2,
+"fe.stiff": 0.3,
+"fe.sharp": 0.08,
+"on.gradual": 0.95,
+"on.sudden": 0.02,
+"on.load": 0.02,
+"ti.new": 0.01,
+"ti.long": 0.93,
+"ti.constant": 0.4,
+"ti.night": 0.45,
+"ti.worsening": 0.2,
+"ti.mornshort": 0.2,
+"wo.press": 0.2,
+"wo.nothing": 0.28,
+"be.rest": 0.2,
+"be.antiinf": 0.3,
+"si.warm": 0.32,
+"si.shape": 0.35,
+"si.bony": 0.55,
+"si.legshort": 0.12,
+"si.muscle": 0.05,
+"si.swell": 0.05,
+"ge.fever": 0.003,
+"ge.weightloss": 0.01,
+"ge.tired": 0.12
+},
+"tests": [],
+"urgent": 1,
+"why": "One or a few bones rebuild themselves too fast and become thick, warm and weak. A blood test and X-ray find it, and medicine usually eases the pain.",
+"time": [
+12,
+52
+],
+"helps": [
+[
+"doctor",
+0.9,
+"strong"
+],
+[
+"medicine",
+0.75,
+"strong"
+],
+[
+"walk",
+0.2,
+"expert"
+],
+[
+"strong_light",
+0.2,
+"expert"
+],
+[
+"painkill",
+0.3,
+"weak"
+]
+],
+"avoid": [
+"Heavy impact on a bent or thickened bone"
+],
+"knock": [
+[
+"hp_oa_late",
+"raises",
+0.3,
+"moderate"
+],
+[
+"kn_oa_med",
+"raises",
+0.2,
+"moderate"
+]
+],
+"alike": [
+"gb_bone_mets",
+"hp_oa_late",
+"gb_osteomalacia"
+],
+"src": [
+[
+"A Clinical Guideline on Paget's Disease of bone-A Guideline or a Review?, 2019",
+"https://pubmed.ncbi.nlm.nih.gov/31018029/"
+]
+]
+},
+{
+"id": "gb_jia",
+"n": "Child with swollen, stiff joints",
+"med": "Juvenile idiopathic arthritis",
+"area": "whole",
+"st": [
+"jnt:knee",
+"jnt:ankle",
+"jnt:wrist",
+"sys:immune",
+"org:eye"
+],
+"kind": "immune",
+"freq": 1.2,
+"who": {
+"child": 14.0,
+"teen": 7.0,
+"young": 0.1,
+"mid": 0.0,
+"fifty": 0.0,
+"old": 0.0,
+"f": 1.35
+},
+"risk": {
+"ge.family": 3.0
+},
+"where": {
+"knees": 0.65,
+"ankles": 0.42,
+"wrist": 0.28,
+"fingers": 0.25,
+"jaw": 0.1,
+"hipfront": 0.12
+},
+"f": {
+"sp.none": 0.3,
+"sp.many": 0.55,
+"sp.both": 0.4,
+"fe.ache": 0.5,
+"fe.stiff": 0.85,
+"fe.nopain": 0.22,
+"fe.severe": 0.05,
+"on.gradual": 0.7,
+"on.sudden": 0.15,
+"on.ill": 0.12,
+"on.fall": 0.05,
+"on.load": 0.03,
+"ti.new": 0.04,
+"ti.weeks": 0.4,
+"ti.long": 0.55,
+"ti.mornlong": 0.58,
+"ti.warmsup": 0.7,
+"ti.night": 0.1,
+"ti.comesgoes": 0.35,
+"wo.firststeps": 0.55,
+"wo.press": 0.3,
+"be.move": 0.6,
+"be.antiinf": 0.5,
+"si.swell": 0.92,
+"si.warm": 0.5,
+"si.limp": 0.55,
+"si.short": 0.5,
+"si.red": 0.03,
+"si.jointline": 0.6,
+"si.bruise": 0.03,
+"ge.tired": 0.3,
+"ge.fever": 0.15,
+"ge.eye": 0.12,
+"ge.rash": 0.12,
+"ge.weightloss": 0.06
+},
+"tests": [],
+"urgent": 2,
+"why": "The child's defence system inflames the joints, so mornings are stiff and a joint stays swollen for weeks. Early treatment and eye checks protect growth and sight.",
+"time": [
+12,
+260
+],
+"helps": [
+[
+"doctor",
+1.0,
+"strong"
+],
+[
+"medicine",
+0.85,
+"strong"
+],
+[
+"aerobic",
+0.35,
+"moderate"
+],
+[
+"strong_light",
+0.35,
+"moderate"
+],
+[
+"range",
+0.3,
+"expert"
+],
+[
+"injection",
+0.6,
+"moderate"
+],
+[
+"antiinf",
+0.4,
+"moderate"
+]
+],
+"avoid": [
+"Keeping the child out of all sport",
+"Skipping the eye checks because the eyes do not hurt"
+],
+"knock": [
+[
+"mus:vastus_medialis",
+"weak",
+0.4,
+"moderate"
+],
+[
+"hd_jaw_worn",
+"raises",
+0.15,
+"moderate"
+]
+],
+"alike": [
+"gb_leukaemia",
+"sn_growing",
+"gb_lyme",
+"hp_synovitis_child"
+],
+"src": [
+[
+"Holistic management of juvenile idiopathic arthritis across all ages: British Society for Rheumatology Guideline scope, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/42256795/"
+]
+]
+},
+{
+"id": "gb_bleeding_joint",
+"n": "Bleeding into a joint without real injury",
+"med": "Haemophilia or blood thinner bleed",
+"area": "whole",
+"st": [
+"jnt:knee",
+"jnt:elbow",
+"jnt:ankle",
+"sys:blood"
+],
+"kind": "vessel",
+"freq": 0.4,
+"who": {
+"child": 1.8,
+"teen": 1.6,
+"young": 1.1,
+"mid": 0.6,
+"fifty": 0.7,
+"old": 1.5,
+"f": 0.3
+},
+"risk": {
+"ge.thinner": 25.0,
+"ge.family": 8.0
+},
+"where": {
+"knees": 0.5,
+"elbow": 0.28,
+"ankles": 0.35,
+"deltoid-lateral": 0.1,
+"hipfront": 0.1
+},
+"f": {
+"sp.none": 0.82,
+"sp.many": 0.06,
+"sp.both": 0.03,
+"fe.tight": 0.55,
+"fe.pressure": 0.5,
+"fe.throb": 0.4,
+"fe.tingle": 0.2,
+"fe.severe": 0.45,
+"fe.stiff": 0.6,
+"on.sudden": 0.6,
+"on.fall": 0.2,
+"on.gradual": 0.05,
+"on.load": 0.12,
+"ti.new": 0.95,
+"ti.long": 0.02,
+"ti.before": 0.62,
+"ti.worsening": 0.55,
+"ti.constant": 0.55,
+"ti.improving": 0.1,
+"wo.everything": 0.6,
+"wo.press": 0.55,
+"be.cold": 0.3,
+"be.rest": 0.4,
+"be.antiinf": 0.06,
+"si.swell": 0.92,
+"si.swellfast": 0.4,
+"si.warm": 0.5,
+"si.red": 0.06,
+"si.bruise": 0.28,
+"si.short": 0.82,
+"si.noload": 0.3,
+"ge.fever": 0.02,
+"ge.dizzy": 0.04
+},
+"tests": [],
+"urgent": 3,
+"why": "Blood that clots badly has filled a joint after little or no injury. The clotting treatment is needed within hours, before the blood harms the joint.",
+"time": [
+1,
+6
+],
+"helps": [
+[
+"emergency",
+0.95,
+"strong"
+],
+[
+"medicine",
+0.95,
+"strong"
+],
+[
+"cold",
+0.25,
+"weak"
+],
+[
+"rest_short",
+0.4,
+"expert"
+],
+[
+"range",
+0.3,
+"expert"
+],
+[
+"strong_slow",
+0.35,
+"moderate"
+],
+[
+"antiinf",
+-0.8,
+"strong"
+]
+],
+"avoid": [
+"Aspirin and anti-inflammatory tablets",
+"Massage of the swollen joint"
+],
+"knock": [
+[
+"mus:vastus_medialis",
+"weak",
+0.4,
+"moderate"
+],
+[
+"gb_oa_many",
+"raises",
+0.3,
+"strong"
+]
+],
+"alike": [
+"gb_septic_joint",
+"kn_swollen",
+"gb_gout_many"
+],
+"src": [
+[
+"Accelerating recovery from acute hemarthrosis in patients with hemophilia: the role of joint aspiration, 2019",
+"https://pubmed.ncbi.nlm.nih.gov/30958454/"
+]
+]
+},
+{
+"id": "gb_sickle",
+"n": "Sickle cell pain attack",
+"med": "Vaso-occlusive crisis",
+"area": "whole",
+"st": [
+"sys:blood",
+"bon:femur",
+"bon:vertebra",
+"bon:rib"
+],
+"kind": "vessel",
+"freq": 0.7,
+"who": {
+"child": 1.6,
+"teen": 2.0,
+"young": 2.0,
+"mid": 1.0,
+"fifty": 0.4,
+"old": 0.1
+},
+"risk": {
+"ge.family": 15.0,
+"ge.pregnant": 1.5
+},
+"where": {
+"lower-back": 0.5,
+"quad-rectus-femoris": 0.4,
+"breastbone": 0.25,
+"biceps": 0.22,
+"tibialis": 0.25,
+"knees": 0.25
+},
+"f": {
+"sp.none": 0.1,
+"sp.many": 0.75,
+"sp.both": 0.62,
+"sp.deep": 0.75,
+"sp.moves": 0.3,
+"fe.severe": 0.82,
+"fe.throb": 0.55,
+"fe.ache": 0.6,
+"fe.sharp": 0.4,
+"fe.stiff": 0.1,
+"on.sudden": 0.75,
+"on.ill": 0.2,
+"on.gradual": 0.15,
+"on.load": 0.1,
+"ti.new": 0.92,
+"ti.before": 0.95,
+"ti.comesgoes": 0.85,
+"ti.constant": 0.7,
+"ti.night": 0.5,
+"ti.weather": 0.5,
+"ti.stress": 0.4,
+"wo.cold": 0.4,
+"wo.nothing": 0.35,
+"wo.press": 0.4,
+"be.heat": 0.45,
+"be.antiinf": 0.3,
+"be.nothing": 0.3,
+"si.swell": 0.15,
+"si.fullfree": 0.5,
+"ge.fever": 0.22,
+"ge.tired": 0.55,
+"ge.breathless": 0.15
+},
+"tests": [],
+"urgent": 3,
+"why": "Stiff red blood cells block small vessels in the bones and starve them of oxygen. Fever, chest pain or short breath with an attack is an emergency.",
+"time": [
+0.7,
+2
+],
+"helps": [
+[
+"emergency",
+0.8,
+"strong"
+],
+[
+"medicine",
+0.8,
+"strong"
+],
+[
+"antiinf",
+0.4,
+"moderate"
+],
+[
+"heat",
+0.3,
+"weak"
+],
+[
+"fuel",
+0.2,
+"expert"
+],
+[
+"walk",
+0.1,
+"weak"
+],
+[
+"cold",
+-0.4,
+"expert"
+],
+[
+"talk",
+0.2,
+"weak"
+]
+],
+"avoid": [
+"Cold water, dehydration and all-out effort",
+"Ice on the sore spot"
+],
+"knock": [
+[
+"hp_avn_early",
+"raises",
+0.35,
+"strong"
+],
+[
+"gb_lowiron",
+"raises",
+0.05,
+"weak"
+],
+[
+"gb_widespread",
+"raises",
+0.3,
+"moderate"
+]
+],
+"alike": [
+"gb_bone_infect",
+"gb_leukaemia",
+"lb_acute"
+],
+"src": [
+[
+"American Society of Hematology 2020 guidelines for sickle cell disease: management of acute and chronic pain, 2020",
+"https://pubmed.ncbi.nlm.nih.gov/32559294/"
+]
+]
+}
+]

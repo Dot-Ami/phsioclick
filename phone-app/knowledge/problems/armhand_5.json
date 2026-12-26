@@ -1,15 +1,1991 @@
 [
-{"id": "wr_extensor_sheath", "n": "Sore tendons on the back wrist", "med": "Extensor tenosynovitis or tendinopathy, wrist", "area": "wrist", "st": ["ten:extensor_digitorum", "ten:extensor_carpi_radialis_longus", "ten:extensor_carpi_radialis_brevis", "ten:extensor_indicis"], "kind": "tendon", "freq": 15, "who": {"child": 0.05, "teen": 0.7, "young": 1.3, "mid": 1.3, "fifty": 1.0, "old": 0.5, "f": 1.2}, "risk": {"wh.hands": 2.3, "wh.manual": 1.5, "wh.racket": 1.5, "wh.climber": 1.5, "wh.desk": 1.2, "wh.vibrate": 1.8}, "where": {"wrist": 0.82, "forearm": 0.22, "hands": 0.22}, "f": {"sp.none": 0.65, "sp.finger": 0.22, "sp.wide": 0.4, "sp.belowelbow": 0.05, "fe.ache": 0.72, "fe.sharp": 0.2, "fe.burn": 0.2, "fe.stiff": 0.35, "fe.grind": 0.12, "on.load": 0.58, "on.repeat": 0.65, "on.gradual": 0.5, "on.fall": 0.03, "ti.new": 0.42, "ti.weeks": 0.43, "ti.long": 0.15, "ti.nextday": 0.5, "ti.mornshort": 0.35, "ti.worsewith": 0.5, "wo.type": 0.5, "wo.grip": 0.5, "wo.bendwrist": 0.65, "wo.fingerbend": 0.25, "wo.push": 0.18, "wo.lift": 0.42, "wo.pinch": 0.15, "si.tendon": 0.72, "si.swell": 0.4, "si.lump": 0.06, "si.creak": 0.15, "si.resist": 0.7, "si.stretchhurt": 0.55, "si.fullfree": 0.82, "si.jointline": 0.1, "si.wkgrip": 0.15}, "urgent": 0, "why": "The tendons that lift the wrist and fingers have been rubbed sore by more work than usual. They settle with less load for a while and then a stepwise return.", "time": [3, 14], "helps": [["load_less", 0.5, "expert"], ["load_plan", 0.5, "expert"], ["strong_light", 0.35, "expert"], ["brace", 0.25, "weak"], ["setup", 0.3, "weak"], ["antiinf", 0.25, "weak"], ["rest_short", 0.3, "expert"], ["injection", 0.2, "weak"], ["cold", 0.1, "expert"]], "avoid": ["A full day of the same task while it still swells", "Weeks in a splint without moving"], "knock": [["mus:extensor_digitorum", "weak", 0.25, "expert"], ["mus:extensor_carpi_radialis_longus", "weak", 0.2, "expert"], ["wr_desk_ache", "raises", 0.15, "weak"]], "alike": ["wr_ganglion_back", "wr_intersection", "wr_ra", "wr_desk_ache"], "src": [["Conservative interventions for work-related complaints of the arm, neck or shoulder, Cochrane review, 2013", "https://pubmed.ncbi.nlm.nih.gov/24338903/"], ["Middorsal wrist pain in the high-level athlete, review, 2022", "https://pubmed.ncbi.nlm.nih.gov/35480067/"]]},
-{"id": "wr_intersection", "n": "Creaking tendons above the wrist", "med": "Intersection syndrome", "area": "wrist", "st": ["ten:abductor_pollicis_longus", "ten:extensor_pollicis_brevis", "ten:extensor_carpi_radialis_longus", "ten:extensor_carpi_radialis_brevis"], "kind": "tendon", "freq": 6, "who": {"child": 0.02, "teen": 1.0, "young": 1.6, "mid": 1.3, "fifty": 0.8, "old": 0.25, "f": 0.75}, "risk": {"wh.rower": 14.0, "wh.lifter": 1.8, "wh.racket": 1.6, "wh.manual": 2.0, "wh.hands": 1.5}, "where": {"forearm": 0.68, "wristthumb": 0.42, "wrist": 0.15}, "f": {"sp.none": 0.82, "sp.finger": 0.3, "fe.ache": 0.6, "fe.grind": 0.55, "fe.sharp": 0.35, "fe.burn": 0.15, "on.load": 0.82, "on.repeat": 0.62, "on.gradual": 0.25, "on.sudden": 0.1, "on.fall": 0.01, "ti.new": 0.7, "ti.weeks": 0.28, "ti.long": 0.02, "ti.nextday": 0.5, "ti.worsewith": 0.6, "ti.night": 0.05, "wo.grip": 0.62, "wo.bendwrist": 0.82, "wo.lift": 0.5, "wo.pinch": 0.22, "wo.twistlid": 0.4, "wo.type": 0.2, "wo.press": 0.8, "si.creak": 0.62, "si.swell": 0.6, "si.warm": 0.15, "si.red": 0.08, "si.tendon": 0.5, "si.muscle": 0.42, "si.jointline": 0.02, "si.stretchhurt": 0.45, "si.resist": 0.65, "si.fullfree": 0.85, "si.wkgrip": 0.15}, "urgent": 0, "why": "A hand's width above the wrist, two sets of tendons cross and rub after a burst of rowing, lifting or shovelling. It creaks under your fingers and usually settles in a few weeks of less load.", "time": [2, 8], "helps": [["load_less", 0.65, "expert"], ["rest_short", 0.5, "expert"], ["brace", 0.35, "expert"], ["load_plan", 0.5, "expert"], ["setup", 0.35, "expert"], ["antiinf", 0.25, "weak"], ["injection", 0.35, "weak"], ["strong_light", 0.25, "expert"]], "avoid": ["Rowing or curling on through the creaking"], "knock": [["mus:extensor_carpi_radialis_longus", "weak", 0.15, "expert"], ["wr_dequervain", "raises", 0.1, "weak"]], "alike": ["wr_dequervain", "wr_extensor_sheath", "wr_rower"], "src": [["Examining the forearm intersection through palpation and ultrasonography, 2024", "https://pubmed.ncbi.nlm.nih.gov/38201426/"]]},
-{"id": "wr_ecu", "n": "Sore tendon at the little-finger wrist", "med": "Extensor carpi ulnaris tendinopathy", "area": "wrist", "st": ["ten:ulnar_head_of_extensor_carpi_ulnaris", "mus:ulnar_head_of_extensor_carpi_ulnaris"], "kind": "tendon", "freq": 12, "who": {"child": 0.05, "teen": 1.0, "young": 1.6, "mid": 1.3, "fifty": 0.9, "old": 0.3, "f": 1.15}, "risk": {"wh.racket": 4.0, "wh.lifter": 1.4, "wh.rower": 2.5, "wh.hands": 1.6, "wh.climber": 1.6}, "where": {"wristlittle": 0.9, "wrist": 0.12, "forearm": 0.1}, "f": {"sp.none": 0.72, "sp.finger": 0.5, "sp.littleside": 0.08, "fe.ache": 0.65, "fe.sharp": 0.4, "fe.burn": 0.12, "fe.click": 0.08, "fe.weak": 0.15, "on.load": 0.55, "on.repeat": 0.52, "on.gradual": 0.62, "on.fall": 0.05, "on.twist": 0.06, "ti.new": 0.22, "ti.weeks": 0.48, "ti.long": 0.3, "ti.nextday": 0.42, "ti.mornshort": 0.25, "ti.warmsup": 0.3, "wo.grip": 0.62, "wo.bendwrist": 0.7, "wo.twistlid": 0.45, "wo.lift": 0.52, "wo.push": 0.2, "wo.type": 0.28, "wo.press": 0.82, "si.tendon": 0.85, "si.jointline": 0.12, "si.resist": 0.85, "si.stretchhurt": 0.5, "si.swell": 0.35, "si.fullfree": 0.85, "si.short": 0.08, "si.wkgrip": 0.2, "si.creak": 0.06}, "urgent": 0, "why": "The tendon along the little-finger side of the back wrist is overworked, often by backhands or tilting the wrist outward. It mostly calms with less load and then strength work.", "time": [4, 24], "helps": [["load_plan", 0.55, "expert"], ["load_less", 0.45, "expert"], ["strong_slow", 0.4, "expert"], ["brace", 0.3, "weak"], ["hold", 0.25, "expert"], ["setup", 0.3, "expert"], ["injection", 0.15, "weak"], ["antiinf", 0.2, "weak"], ["tape", 0.1, "expert"]], "avoid": ["Playing with a new heavier racket or grip while sore", "Repeated steroid injections into the tendon"], "knock": [["mus:ulnar_head_of_extensor_carpi_ulnaris", "weak", 0.3, "expert"], ["wr_ecu_slip", "raises", 0.1, "weak"]], "alike": ["wr_tfcc_tear", "wr_ulnar_wear", "wr_fcu", "wr_ecu_slip"], "src": [["Middorsal wrist pain in the high-level athlete, review, 2022", "https://pubmed.ncbi.nlm.nih.gov/35480067/"], ["Triangular fibrocartilage complex injuries in racquet sport players, 2027", "https://pubmed.ncbi.nlm.nih.gov/41693172/"]]},
-{"id": "wr_ecu_slip", "n": "Tendon that snaps over the wrist bone", "med": "Extensor carpi ulnaris subluxation", "area": "wrist", "st": ["ten:ulnar_head_of_extensor_carpi_ulnaris", "lig:ecu_subsheath"], "kind": "tendon", "freq": 2, "who": {"child": 0.05, "teen": 1.4, "young": 2.2, "mid": 1.0, "fifty": 0.3, "old": 0.1, "f": 0.7}, "risk": {"wh.racket": 7.0, "wh.contact": 2.0, "wh.rower": 2.0, "wh.lifter": 1.4}, "where": {"wristlittle": 0.95}, "f": {"sp.none": 0.82, "sp.finger": 0.5, "fe.click": 0.9, "fe.loose": 0.55, "fe.sharp": 0.52, "fe.ache": 0.45, "fe.weak": 0.15, "on.twist": 0.42, "on.pop": 0.42, "on.sudden": 0.3, "on.load": 0.2, "on.gradual": 0.28, "on.fall": 0.1, "ti.new": 0.18, "ti.weeks": 0.37, "ti.long": 0.45, "ti.night": 0.03, "ti.comesgoes": 0.4, "wo.twistlid": 0.82, "wo.grip": 0.42, "wo.bendwrist": 0.62, "wo.lift": 0.35, "wo.push": 0.15, "wo.press": 0.6, "si.tendon": 0.82, "si.jointline": 0.08, "si.resist": 0.6, "si.stretchhurt": 0.35, "si.swell": 0.25, "si.fullfree": 0.92, "si.short": 0.03, "si.wkgrip": 0.15}, "urgent": 1, "why": "The sheath that holds this tendon in its groove tore or stretched, so it jumps when you turn the palm up. A fresh one can heal in a cast, an old painful one may need repair.", "time": [6, 26], "helps": [["doctor", 0.8, "expert"], ["protect", 0.5, "weak"], ["brace", 0.3, "weak"], ["load_plan", 0.35, "expert"], ["strong_light", 0.25, "expert"], ["surgery", 0.65, "weak"], ["teach", 0.3, "expert"]], "avoid": ["Making it snap on purpose", "Playing on with a fresh painful snap"], "knock": [["mus:ulnar_head_of_extensor_carpi_ulnaris", "sore", 0.4, "expert"], ["wr_ecu", "raises", 0.4, "weak"], ["wr_tfcc_tear", "raises", 0.1, "weak"]], "alike": ["wr_tfcc_tear", "wr_ecu", "wr_ulnar_wear"], "src": [["Middorsal wrist pain in the high-level athlete, review, 2022", "https://pubmed.ncbi.nlm.nih.gov/35480067/"]]},
-{"id": "wr_fcr", "n": "Sore tendon at the front wrist", "med": "Flexor carpi radialis tendinopathy", "area": "wrist", "st": ["ten:flexor_carpi_radialis", "mus:flexor_carpi_radialis"], "kind": "tendon", "freq": 7, "who": {"child": 0.0, "teen": 0.4, "young": 0.8, "mid": 1.3, "fifty": 1.5, "old": 0.7, "f": 1.35}, "risk": {"wh.hands": 1.9, "wh.racket": 1.6, "wh.climber": 2.0, "wh.manual": 1.5}, "where": {"wristthumb": 0.55, "wrist": 0.5, "forearm": 0.1}, "f": {"sp.none": 0.7, "sp.finger": 0.5, "sp.thumbside": 0.12, "fe.ache": 0.68, "fe.sharp": 0.35, "fe.burn": 0.15, "fe.tingle": 0.08, "on.gradual": 0.62, "on.repeat": 0.5, "on.load": 0.42, "on.fall": 0.05, "ti.new": 0.18, "ti.weeks": 0.47, "ti.long": 0.35, "ti.nextday": 0.35, "ti.night": 0.08, "ti.mornshort": 0.25, "wo.bendwrist": 0.85, "wo.grip": 0.52, "wo.lift": 0.42, "wo.twistlid": 0.32, "wo.pinch": 0.25, "wo.push": 0.3, "wo.type": 0.18, "wo.press": 0.85, "si.tendon": 0.88, "si.jointline": 0.08, "si.resist": 0.85, "si.stretchhurt": 0.7, "si.swell": 0.3, "si.lump": 0.06, "si.fullfree": 0.8, "si.short": 0.12, "si.wkgrip": 0.15}, "urgent": 0, "why": "The cord you can see at the thumb side of the front wrist is sore where it runs through a narrow tunnel. Less wrist bending under load, then building strength, is the usual way.", "time": [4, 26], "helps": [["load_less", 0.45, "expert"], ["load_plan", 0.5, "expert"], ["strong_slow", 0.35, "expert"], ["brace", 0.3, "weak"], ["antiinf", 0.2, "weak"], ["setup", 0.25, "expert"], ["injection", 0.25, "weak"], ["surgery", 0.3, "weak"]], "avoid": ["Loaded wrist curls while it still aches the next day"], "knock": [["mus:flexor_carpi_radialis", "weak", 0.3, "expert"], ["wr_stt", "raises", 0.1, "weak"]], "alike": ["wr_thumb_oa", "wr_stt", "wr_dequervain", "wr_ganglion_palm"], "src": [["Anatomy and imaging of flexor carpi radialis tendon pathology, review, 2026", "https://pubmed.ncbi.nlm.nih.gov/42696839/"]]},
-{"id": "wr_fcu", "n": "Sore tendon at the inner front wrist", "med": "Flexor carpi ulnaris tendinopathy", "area": "wrist", "st": ["ten:humeral_head_of_flexor_carpi_ulnaris", "bon:pisiform"], "kind": "tendon", "freq": 6, "who": {"child": 0.05, "teen": 0.7, "young": 1.2, "mid": 1.4, "fifty": 1.1, "old": 0.4, "f": 1.1}, "risk": {"wh.racket": 3.0, "wh.hands": 1.7, "wh.climber": 2.0, "wh.manual": 1.5}, "where": {"wristlittle": 0.82, "wrist": 0.2, "forearm": 0.12, "palm": 0.12}, "f": {"sp.none": 0.7, "sp.finger": 0.5, "sp.littleside": 0.13, "fe.ache": 0.68, "fe.sharp": 0.35, "fe.tingle": 0.12, "fe.burn": 0.1, "fe.click": 0.04, "on.gradual": 0.55, "on.load": 0.52, "on.repeat": 0.52, "on.fall": 0.04, "ti.new": 0.25, "ti.weeks": 0.48, "ti.long": 0.27, "ti.nextday": 0.42, "ti.night": 0.06, "ti.mornshort": 0.25, "wo.bendwrist": 0.82, "wo.grip": 0.62, "wo.lift": 0.42, "wo.twistlid": 0.25, "wo.push": 0.35, "wo.type": 0.15, "wo.press": 0.85, "si.tendon": 0.85, "si.bony": 0.3, "si.jointline": 0.05, "si.resist": 0.88, "si.stretchhurt": 0.62, "si.swell": 0.22, "si.warm": 0.04, "si.fullfree": 0.86, "si.short": 0.06, "si.wkgrip": 0.15}, "urgent": 0, "why": "The tendon at the little-finger side of the front wrist, near the small pea-shaped bone, is irritated by gripping and bending. It settles with less load and a steady build-up.", "time": [4, 24], "helps": [["load_less", 0.45, "expert"], ["load_plan", 0.5, "expert"], ["strong_slow", 0.4, "expert"], ["brace", 0.25, "expert"], ["antiinf", 0.2, "weak"], ["setup", 0.25, "expert"], ["injection", 0.15, "weak"]], "avoid": ["Resting the heel of the hand hard on tools or handlebars"], "knock": [["mus:humeral_head_of_flexor_carpi_ulnaris", "weak", 0.3, "expert"], ["nrv:ulnar", "sore", 0.1, "weak"]], "alike": ["wr_ecu", "wr_hamate", "wr_calcific", "wr_tfcc_tear"], "src": [["Conservative interventions for work-related complaints of the arm, neck or shoulder, Cochrane review, 2013", "https://pubmed.ncbi.nlm.nih.gov/24338903/"]]},
-{"id": "wr_tfcc_tear", "n": "Torn cushion at the little-finger wrist", "med": "Triangular fibrocartilage complex injury", "area": "wrist", "st": ["car:tfcc", "lig:radioulnar_distal", "jnt:radioulnar_distal"], "kind": "cartilage", "freq": 14, "who": {"child": 0.2, "teen": 1.5, "young": 1.7, "mid": 1.1, "fifty": 0.7, "old": 0.3, "f": 0.85}, "risk": {"wh.racket": 3.0, "wh.dancer": 3.5, "wh.contact": 2.0, "wh.lifter": 1.4, "wh.climber": 1.8}, "where": {"wristlittle": 0.92, "wrist": 0.15}, "f": {"sp.none": 0.82, "sp.finger": 0.4, "sp.deep": 0.35, "fe.sharp": 0.6, "fe.ache": 0.5, "fe.click": 0.5, "fe.catch": 0.22, "fe.weak": 0.32, "fe.loose": 0.15, "on.fall": 0.52, "on.twist": 0.3, "on.stretchhard": 0.15, "on.pop": 0.2, "on.gradual": 0.15, "on.repeat": 0.1, "ti.new": 0.2, "ti.weeks": 0.4, "ti.long": 0.4, "ti.night": 0.05, "wo.twistlid": 0.8, "wo.push": 0.72, "wo.risechair": 0.4, "wo.grip": 0.55, "wo.lift": 0.5, "wo.bendwrist": 0.52, "wo.type": 0.1, "wo.press": 0.75, "si.jointline": 0.72, "si.tendon": 0.1, "si.resist": 0.18, "si.swell": 0.2, "si.fullfree": 0.72, "si.short": 0.16, "si.wkgrip": 0.42}, "tests": [{"t": "Pressing the soft hollow between the ulna bone and the small bones hurts (ulnar fovea sign)", "x": "partner", "sens": 0.952, "spec": 0.865, "src": 0}], "urgent": 1, "why": "The cushion between the forearm bone and the small bones on the little-finger side tore in a fall or twist. Most calm down with a splint and guided strength work, some need a repair.", "time": [8, 40], "helps": [["brace", 0.45, "weak"], ["load_less", 0.4, "expert"], ["strong_light", 0.45, "weak"], ["control", 0.35, "weak"], ["load_plan", 0.45, "expert"], ["doctor", 0.5, "expert"], ["injection", 0.15, "weak"], ["surgery", 0.45, "weak"], ["tape", 0.2, "expert"], ["teach", 0.3, "expert"]], "avoid": ["Push-ups and racket play with a wrist that clunks", "Twisting under load in the first weeks"], "knock": [["mus:ulnar_head_of_extensor_carpi_ulnaris", "overload", 0.25, "weak"], ["mus:pronator_quadratus", "weak", 0.25, "weak"], ["wr_ulnar_wear", "raises", 0.15, "weak"]], "alike": ["wr_ulnar_wear", "wr_ecu", "wr_ecu_slip", "wr_sprain"], "src": [["The ulnar fovea sign for defining ulnar wrist pain, 2007", "https://pubmed.ncbi.nlm.nih.gov/17398352/"], ["Is the ulnar fovea sign positive only in foveal tears?, 2025", "https://pubmed.ncbi.nlm.nih.gov/39315552/"], ["Positive ulnar fovea sign: outcomes of nonsurgical and surgical management, 2019", "https://pubmed.ncbi.nlm.nih.gov/31690200/"], ["Triangular fibrocartilage complex injuries in racquet sport players, 2027", "https://pubmed.ncbi.nlm.nih.gov/41693172/"]]},
-{"id": "wr_ulnar_wear", "n": "Slow wear at the little-finger wrist", "med": "Ulnar impaction syndrome, degenerative TFCC", "area": "wrist", "st": ["car:tfcc", "bon:ulna", "bon:lunate"], "kind": "cartilage", "freq": 12, "who": {"child": 0.0, "teen": 0.15, "young": 0.7, "mid": 1.4, "fifty": 1.7, "old": 0.9, "f": 1.2}, "risk": {"wh.manual": 1.6, "wh.hands": 1.5, "wh.racket": 1.5, "ge.thinbones": 1.3}, "where": {"wristlittle": 0.9, "wrist": 0.2}, "f": {"sp.none": 0.8, "sp.deep": 0.45, "sp.finger": 0.3, "fe.ache": 0.75, "fe.sharp": 0.3, "fe.click": 0.3, "fe.weak": 0.2, "fe.stiff": 0.22, "on.gradual": 0.85, "on.repeat": 0.28, "on.fall": 0.06, "on.twist": 0.03, "on.load": 0.22, "on.pop": 0.01, "ti.new": 0.03, "ti.weeks": 0.19, "ti.long": 0.78, "ti.comesgoes": 0.5, "ti.nextday": 0.4, "ti.night": 0.1, "wo.twistlid": 0.62, "wo.grip": 0.62, "wo.push": 0.5, "wo.lift": 0.5, "wo.bendwrist": 0.55, "wo.type": 0.15, "wo.press": 0.62, "si.jointline": 0.65, "si.tendon": 0.1, "si.bony": 0.22, "si.resist": 0.12, "si.swell": 0.22, "si.fullfree": 0.68, "si.short": 0.2, "si.wkgrip": 0.3}, "urgent": 0, "why": "The forearm bone on the little-finger side sits a little long and slowly wears the cushion next to it. Gripping with the wrist tilted loads it most, so changing how you grip often helps.", "time": [10, 60], "helps": [["load_less", 0.45, "expert"], ["brace", 0.35, "weak"], ["setup", 0.4, "expert"], ["strong_light", 0.3, "expert"], ["antiinf", 0.2, "weak"], ["injection", 0.2, "weak"], ["surgery", 0.65, "weak"], ["teach", 0.3, "expert"]], "avoid": ["Long gripping with the wrist bent to the little-finger side"], "knock": [["mus:ulnar_head_of_extensor_carpi_ulnaris", "overload", 0.2, "expert"], ["wr_wrist_oa", "raises", 0.1, "weak"]], "alike": ["wr_tfcc_tear", "wr_ecu", "wr_kienbock", "wr_wrist_oa"], "src": [["The ulnar fovea sign for defining ulnar wrist pain, 2007", "https://pubmed.ncbi.nlm.nih.gov/17398352/"], ["Ulnar shortening osteotomy for ulnar impaction syndrome in patients aged 65 or older, 2026", "https://pubmed.ncbi.nlm.nih.gov/43160101/"]]},
-{"id": "wr_pushup", "n": "Pinch at the back of the wrist", "med": "Dorsal wrist impingement", "area": "wrist", "st": ["jnt:wrist", "lig:wrist_dorsal_capsule"], "kind": "joint", "freq": 13, "who": {"child": 0.4, "teen": 2.0, "young": 2.1, "mid": 0.9, "fifty": 0.4, "old": 0.1, "f": 1.15}, "risk": {"wh.dancer": 6.0, "wh.lifter": 3.0, "wh.contact": 1.8, "wh.climber": 1.4}, "where": {"wrist": 0.95, "hands": 0.06}, "f": {"sp.none": 0.92, "sp.finger": 0.42, "fe.sharp": 0.55, "fe.ache": 0.5, "fe.stiff": 0.3, "fe.nopain": 0.01, "fe.click": 0.1, "on.gradual": 0.62, "on.load": 0.5, "on.repeat": 0.3, "on.fall": 0.12, "ti.new": 0.15, "ti.weeks": 0.4, "ti.long": 0.45, "ti.minutes": 0.6, "ti.night": 0.01, "ti.mornshort": 0.1, "wo.push": 0.92, "wo.hang": 0.35, "wo.bendwrist": 0.72, "wo.grip": 0.08, "wo.lift": 0.16, "wo.twistlid": 0.06, "wo.type": 0.08, "wo.press": 0.42, "si.jointline": 0.55, "si.tendon": 0.06, "si.resist": 0.08, "si.lump": 0.05, "si.swell": 0.1, "si.fullfree": 0.6, "si.short": 0.32, "si.stuck": 0.16, "si.wkgrip": 0.05, "si.hyper": 0.2}, "urgent": 0, "why": "Leaning on a bent-back wrist pinches the joint lining at the back of it, as in push-ups, yoga or handstands. Straight-wrist variants keep you training while it settles.", "time": [4, 20], "helps": [["setup", 0.5, "expert"], ["load_less", 0.4, "expert"], ["load_plan", 0.45, "expert"], ["strong_light", 0.35, "expert"], ["mobil_self", 0.25, "expert"], ["tape", 0.15, "expert"], ["injection", 0.25, "weak"], ["surgery", 0.4, "weak"], ["mobil_hands", 0.15, "expert"]], "avoid": ["Forcing the wrist back under full body weight", "Stopping all training, use fists or handles instead"], "knock": [["mus:extensor_carpi_radialis_longus", "weak", 0.1, "expert"], ["jnt:elbow", "overload", 0.05, "expert"]], "alike": ["wr_ganglion_back", "wr_scapholunate", "wr_gymnast", "wr_boss"], "src": [["Middorsal wrist pain in the high-level athlete, review, 2022", "https://pubmed.ncbi.nlm.nih.gov/35480067/"]]},
-{"id": "wr_boss", "n": "Hard bump on the back of the hand", "med": "Carpal boss", "area": "wrist", "st": ["bon:metacarpal_base", "jnt:carpometacarpal"], "kind": "bone", "freq": 4, "who": {"child": 0.05, "teen": 0.7, "young": 1.5, "mid": 1.4, "fifty": 0.8, "old": 0.4, "f": 1.0}, "risk": {"wh.racket": 1.8, "wh.contact": 1.6, "wh.manual": 1.3}, "where": {"hands": 0.62, "wrist": 0.52}, "f": {"sp.none": 0.92, "sp.finger": 0.6, "fe.nopain": 0.42, "fe.ache": 0.42, "fe.sharp": 0.15, "fe.click": 0.2, "on.gradual": 0.75, "on.fall": 0.15, "on.sudden": 0.06, "on.load": 0.15, "ti.new": 0.03, "ti.weeks": 0.12, "ti.long": 0.85, "ti.night": 0.01, "ti.comesgoes": 0.2, "wo.bendwrist": 0.35, "wo.push": 0.25, "wo.grip": 0.25, "wo.lift": 0.15, "wo.press": 0.62, "si.lump": 0.95, "si.bony": 0.85, "si.swell": 0.1, "si.shape": 0.32, "si.tendon": 0.06, "si.jointline": 0.3, "si.resist": 0.15, "si.fullfree": 0.92, "si.short": 0.03, "si.red": 0.02}, "urgent": 0, "why": "An extra ridge of bone has grown where the hand bones meet the wrist. It feels rock hard, does not come and go like a jelly lump, and mostly needs nothing.", "time": [8, 52], "helps": [["watch", 0.6, "expert"], ["teach", 0.5, "expert"], ["load_less", 0.25, "expert"], ["brace", 0.2, "expert"], ["antiinf", 0.15, "weak"], ["injection", 0.2, "weak"], ["surgery", 0.4, "weak"]], "avoid": ["An operation for the look alone, it can come back"], "knock": [["ten:extensor_carpi_radialis_longus", "sore", 0.15, "weak"]], "alike": ["wr_ganglion_back", "wr_extensor_sheath"], "src": [["Middorsal wrist pain in the high-level athlete, review, 2022", "https://pubmed.ncbi.nlm.nih.gov/35480067/"]]},
-{"id": "wr_loose", "n": "Loose wrist that clunks and tires", "med": "Midcarpal instability with joint hypermobility", "area": "wrist", "st": ["jnt:wrist", "lig:midcarpal"], "kind": "ligament", "freq": 7, "who": {"child": 0.3, "teen": 2.6, "young": 2.0, "mid": 0.8, "fifty": 0.25, "old": 0.1, "f": 1.55}, "risk": {"wh.dancer": 3.0, "wh.climber": 1.3, "ge.family": 1.5}, "where": {"wrist": 0.82, "hands": 0.2, "wristlittle": 0.22}, "f": {"sp.none": 0.5, "sp.wide": 0.52, "sp.both": 0.55, "sp.many": 0.3, "fe.ache": 0.72, "fe.click": 0.72, "fe.loose": 0.55, "fe.weak": 0.5, "fe.giveway": 0.25, "fe.heavy": 0.3, "on.gradual": 0.72, "on.child": 0.12, "on.fall": 0.15, "on.load": 0.3, "ti.new": 0.05, "ti.weeks": 0.2, "ti.long": 0.75, "ti.worsewith": 0.55, "ti.endday": 0.45, "ti.comesgoes": 0.5, "ti.night": 0.06, "wo.grip": 0.5, "wo.lift": 0.62, "wo.push": 0.62, "wo.type": 0.35, "wo.twistlid": 0.42, "wo.bendwrist": 0.42, "wo.press": 0.2, "be.support": 0.5, "si.hyper": 0.72, "si.fullfree": 0.96, "si.short": 0.01, "si.swell": 0.05, "si.tendon": 0.06, "si.wkgrip": 0.4}, "urgent": 0, "why": "The ligaments let the small wrist bones shift more than average, so the muscles work overtime and tire. Building forearm strength and wrist control is the main help.", "time": [8, 40], "helps": [["strong_light", 0.5, "weak"], ["control", 0.5, "weak"], ["strong_slow", 0.4, "weak"], ["brace", 0.3, "weak"], ["tape", 0.25, "weak"], ["teach", 0.4, "expert"], ["load_plan", 0.4, "expert"], ["surgery", 0.15, "weak"]], "avoid": ["Stretching the wrist further", "Showing off how far it bends"], "knock": [["mus:ulnar_head_of_extensor_carpi_ulnaris", "weak", 0.3, "weak"], ["mus:flexor_carpi_radialis", "overload", 0.3, "weak"], ["wr_ganglion_back", "raises", 0.25, "moderate"], ["el_forearm_over", "raises", 0.2, "weak"]], "alike": ["wr_scapholunate", "wr_tfcc_tear", "wr_desk_ache"], "src": [["Wrist flexor and extensor muscle recruitment in chronic wrist hypermobility, 2026", "https://pubmed.ncbi.nlm.nih.gov/42049574/"], ["Provocative wrist tests and MRI for suspected wrist ligament injuries, 2011", "https://pubmed.ncbi.nlm.nih.gov/22093123/"], ["Is generalized joint hypermobility a risk factor for wrist ganglion cysts?, 2026", "https://pubmed.ncbi.nlm.nih.gov/42307500/"]]},
-{"id": "wr_phone_thumb", "n": "Sore thumb from phone or controller", "med": "Thumb overuse, texting or gamer's thumb", "area": "wrist", "st": ["mus:opponens_pollicis", "mus:abductor_pollicis_brevis", "mus:oblique_head_of_adductor_pollicis", "ten:abductor_pollicis_longus"], "kind": "muscle", "freq": 11, "who": {"child": 0.7, "teen": 3.0, "young": 1.9, "mid": 0.8, "fifty": 0.3, "old": 0.1, "f": 1.05}, "risk": {"wh.desk": 1.2, "wh.inactive": 1.3, "wh.hands": 1.2}, "where": {"thumb": 0.85, "wristthumb": 0.3, "palm": 0.22}, "f": {"sp.none": 0.7, "sp.finger": 0.2, "sp.both": 0.3, "fe.ache": 0.75, "fe.tight": 0.4, "fe.cramp": 0.3, "fe.heavy": 0.35, "fe.sharp": 0.08, "fe.grind": 0.02, "on.repeat": 0.75, "on.load": 0.45, "on.posture": 0.35, "on.newgear": 0.2, "on.gradual": 0.55, "on.fall": 0.01, "ti.new": 0.35, "ti.weeks": 0.42, "ti.long": 0.23, "ti.minutes": 0.4, "ti.worsewith": 0.65, "ti.endday": 0.5, "ti.mornshort": 0.06, "wo.type": 0.9, "wo.pinch": 0.4, "wo.grip": 0.28, "wo.twistlid": 0.15, "wo.lift": 0.08, "be.rest": 0.7, "si.muscle": 0.62, "si.tendon": 0.22, "si.jointline": 0.08, "si.swell": 0.06, "si.fullfree": 0.95, "si.shape": 0.01, "si.wkpinch": 0.1}, "urgent": 0, "why": "Hours of fast thumb movements tire the small thumb muscles and tendons. It fades when you break up the time, change hands and use other fingers.", "time": [1, 10], "helps": [["habit", 0.6, "expert"], ["load_less", 0.5, "expert"], ["setup", 0.4, "expert"], ["strong_light", 0.3, "expert"], ["rest_short", 0.35, "expert"], ["heat", 0.1, "expert"], ["massage_hands", 0.1, "expert"], ["teach", 0.3, "expert"]], "avoid": ["Playing on through cramp", "A thumb splint all day for weeks"], "knock": [["wr_dequervain", "raises", 0.2, "weak"], ["mus:abductor_pollicis_brevis", "overload", 0.3, "expert"], ["mus:descending_part_of_trapezius", "sore", 0.15, "weak"]], "alike": ["wr_dequervain", "wr_thumb_oa", "wr_desk_ache"], "src": [["Smartphone use and hand pain among university students, systematic review, 2026", "https://pubmed.ncbi.nlm.nih.gov/42087099/"], ["Musculoskeletal disorders in eSports athletes, systematic review, 2026", "https://pubmed.ncbi.nlm.nih.gov/42255400/"]]},
-{"id": "wr_stt", "n": "Worn joint deep at the thumb-side wrist", "med": "Scaphotrapeziotrapezoid osteoarthritis", "area": "wrist", "st": ["jnt:stt", "ten:flexor_carpi_radialis"], "kind": "joint", "freq": 7, "who": {"child": 0.0, "teen": 0.0, "young": 0.05, "mid": 0.45, "fifty": 1.8, "old": 2.5, "f": 1.4}, "risk": {"wh.hands": 1.3, "ge.menopause": 1.5, "ge.gout": 1.8}, "where": {"wristthumb": 0.8, "wrist": 0.3, "thumb": 0.3}, "f": {"sp.none": 0.68, "sp.deep": 0.5, "sp.finger": 0.3, "fe.ache": 0.75, "fe.stiff": 0.45, "fe.sharp": 0.3, "fe.grind": 0.22, "fe.weak": 0.32, "on.gradual": 0.88, "on.repeat": 0.15, "on.load": 0.12, "on.fall": 0.04, "ti.new": 0.03, "ti.weeks": 0.15, "ti.long": 0.82, "ti.comesgoes": 0.42, "ti.mornshort": 0.45, "ti.weather": 0.3, "wo.bendwrist": 0.65, "wo.twistlid": 0.62, "wo.pinch": 0.55, "wo.grip": 0.6, "wo.lift": 0.5, "wo.push": 0.42, "wo.press": 0.7, "si.jointline": 0.7, "si.tendon": 0.13, "si.swell": 0.22, "si.short": 0.5, "si.stretchhurt": 0.15, "si.shape": 0.08, "si.wkgrip": 0.35, "si.wkpinch": 0.28, "si.fullfree": 0.32, "si.lump": 0.1}, "urgent": 0, "why": "A small joint between the thumb and the wrist has worn. It behaves like wear at the thumb base, but bending the wrist sideways hurts more.", "time": [10, 80], "helps": [["brace", 0.4, "expert"], ["strong_light", 0.3, "expert"], ["antiinf", 0.3, "moderate"], ["teach", 0.35, "expert"], ["setup", 0.3, "expert"], ["heat", 0.15, "weak"], ["injection", 0.2, "weak"], ["surgery", 0.45, "weak"], ["load_less", 0.3, "expert"]], "avoid": ["Heavy lifting with the wrist tilted to the thumb side"], "knock": [["ten:flexor_carpi_radialis", "sore", 0.3, "weak"], ["wr_thumb_oa", "raises", 0.35, "moderate"], ["mus:abductor_pollicis_brevis", "weak", 0.2, "weak"]], "alike": ["wr_thumb_oa", "wr_fcr", "wr_dequervain", "wr_wrist_oa"], "src": [["2018 update of the EULAR recommendations for the management of hand osteoarthritis", "https://pubmed.ncbi.nlm.nih.gov/30154087/"]]}
+ {
+  "id": "wr_extensor_sheath",
+  "n": "Sore tendons on the back wrist",
+  "med": "Extensor tenosynovitis or tendinopathy, wrist",
+  "area": "wrist",
+  "st": [
+   "ten:extensor_digitorum",
+   "ten:extensor_carpi_radialis_longus",
+   "ten:extensor_carpi_radialis_brevis",
+   "ten:extensor_indicis"
+  ],
+  "kind": "tendon",
+  "freq": 15,
+  "who": {
+   "child": 0.05,
+   "teen": 0.7,
+   "young": 1.3,
+   "mid": 1.3,
+   "fifty": 1.0,
+   "old": 0.5,
+   "f": 1.2
+  },
+  "risk": {
+   "wh.hands": 2.3,
+   "wh.manual": 1.5,
+   "wh.racket": 1.5,
+   "wh.climber": 1.5,
+   "wh.desk": 1.2,
+   "wh.vibrate": 1.8
+  },
+  "where": {
+   "wrist": 0.82,
+   "forearm": 0.22,
+   "hands": 0.22
+  },
+  "f": {
+   "sp.none": 0.65,
+   "sp.finger": 0.22,
+   "sp.wide": 0.4,
+   "sp.belowelbow": 0.05,
+   "fe.ache": 0.72,
+   "fe.sharp": 0.2,
+   "fe.burn": 0.2,
+   "fe.stiff": 0.35,
+   "fe.grind": 0.12,
+   "on.load": 0.58,
+   "on.repeat": 0.65,
+   "on.gradual": 0.5,
+   "on.fall": 0.03,
+   "ti.new": 0.42,
+   "ti.weeks": 0.43,
+   "ti.long": 0.15,
+   "ti.nextday": 0.5,
+   "ti.mornshort": 0.35,
+   "ti.worsewith": 0.5,
+   "wo.type": 0.5,
+   "wo.grip": 0.5,
+   "wo.bendwrist": 0.65,
+   "wo.fingerbend": 0.25,
+   "wo.push": 0.18,
+   "wo.lift": 0.42,
+   "wo.pinch": 0.15,
+   "si.tendon": 0.72,
+   "si.swell": 0.4,
+   "si.lump": 0.06,
+   "si.creak": 0.15,
+   "si.resist": 0.7,
+   "si.stretchhurt": 0.55,
+   "si.fullfree": 0.82,
+   "si.jointline": 0.1,
+   "si.wkgrip": 0.15
+  },
+  "urgent": 0,
+  "why": "The tendons that lift the wrist and fingers have been rubbed sore by more work than usual. They settle with less load for a while and then a stepwise return.",
+  "time": [
+   3,
+   14
+  ],
+  "helps": [
+   [
+    "load_less",
+    0.5,
+    "expert"
+   ],
+   [
+    "load_plan",
+    0.5,
+    "expert"
+   ],
+   [
+    "strong_light",
+    0.35,
+    "expert"
+   ],
+   [
+    "brace",
+    0.25,
+    "weak"
+   ],
+   [
+    "setup",
+    0.3,
+    "weak"
+   ],
+   [
+    "antiinf",
+    0.25,
+    "weak"
+   ],
+   [
+    "rest_short",
+    0.3,
+    "expert"
+   ],
+   [
+    "injection",
+    0.2,
+    "weak"
+   ],
+   [
+    "cold",
+    0.1,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "A full day of the same task while it still swells",
+   "Weeks in a splint without moving"
+  ],
+  "knock": [
+   [
+    "mus:extensor_digitorum",
+    "weak",
+    0.25,
+    "expert"
+   ],
+   [
+    "mus:extensor_carpi_radialis_longus",
+    "weak",
+    0.2,
+    "expert"
+   ],
+   [
+    "wr_desk_ache",
+    "raises",
+    0.15,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "wr_ganglion_back",
+   "wr_intersection",
+   "wr_ra",
+   "wr_desk_ache"
+  ],
+  "src": [
+   [
+    "Conservative interventions for work-related complaints of the arm, neck or shoulder, Cochrane review, 2013",
+    "https://pubmed.ncbi.nlm.nih.gov/24338903/"
+   ],
+   [
+    "Middorsal wrist pain in the high-level athlete, review, 2022",
+    "https://pubmed.ncbi.nlm.nih.gov/35480067/"
+   ]
+  ]
+ },
+ {
+  "id": "wr_intersection",
+  "n": "Creaking tendons above the wrist",
+  "med": "Intersection syndrome",
+  "area": "wrist",
+  "st": [
+   "ten:abductor_pollicis_longus",
+   "ten:extensor_pollicis_brevis",
+   "ten:extensor_carpi_radialis_longus",
+   "ten:extensor_carpi_radialis_brevis"
+  ],
+  "kind": "tendon",
+  "freq": 6,
+  "who": {
+   "child": 0.02,
+   "teen": 1.0,
+   "young": 1.6,
+   "mid": 1.3,
+   "fifty": 0.8,
+   "old": 0.25,
+   "f": 0.75
+  },
+  "risk": {
+   "wh.rower": 14.0,
+   "wh.lifter": 1.8,
+   "wh.racket": 1.6,
+   "wh.manual": 2.0,
+   "wh.hands": 1.5
+  },
+  "where": {
+   "forearm": 0.68,
+   "wristthumb": 0.42,
+   "wrist": 0.15
+  },
+  "f": {
+   "sp.none": 0.82,
+   "sp.finger": 0.3,
+   "fe.ache": 0.6,
+   "fe.grind": 0.55,
+   "fe.sharp": 0.35,
+   "fe.burn": 0.15,
+   "on.load": 0.82,
+   "on.repeat": 0.62,
+   "on.gradual": 0.25,
+   "on.sudden": 0.1,
+   "on.fall": 0.01,
+   "ti.new": 0.7,
+   "ti.weeks": 0.28,
+   "ti.long": 0.02,
+   "ti.nextday": 0.5,
+   "ti.worsewith": 0.6,
+   "ti.night": 0.05,
+   "wo.grip": 0.62,
+   "wo.bendwrist": 0.82,
+   "wo.lift": 0.5,
+   "wo.pinch": 0.22,
+   "wo.twistlid": 0.4,
+   "wo.type": 0.2,
+   "wo.press": 0.8,
+   "si.creak": 0.62,
+   "si.swell": 0.6,
+   "si.warm": 0.15,
+   "si.red": 0.08,
+   "si.tendon": 0.5,
+   "si.muscle": 0.42,
+   "si.jointline": 0.02,
+   "si.stretchhurt": 0.45,
+   "si.resist": 0.65,
+   "si.fullfree": 0.85,
+   "si.wkgrip": 0.15
+  },
+  "urgent": 0,
+  "why": "A hand's width above the wrist, two sets of tendons cross and rub after a burst of rowing, lifting or shovelling. It creaks under your fingers and usually settles in a few weeks of less load.",
+  "time": [
+   2,
+   8
+  ],
+  "helps": [
+   [
+    "load_less",
+    0.65,
+    "expert"
+   ],
+   [
+    "rest_short",
+    0.5,
+    "expert"
+   ],
+   [
+    "brace",
+    0.35,
+    "expert"
+   ],
+   [
+    "load_plan",
+    0.5,
+    "expert"
+   ],
+   [
+    "setup",
+    0.35,
+    "expert"
+   ],
+   [
+    "antiinf",
+    0.25,
+    "weak"
+   ],
+   [
+    "injection",
+    0.35,
+    "weak"
+   ],
+   [
+    "strong_light",
+    0.25,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Rowing or curling on through the creaking"
+  ],
+  "knock": [
+   [
+    "mus:extensor_carpi_radialis_longus",
+    "weak",
+    0.15,
+    "expert"
+   ],
+   [
+    "wr_dequervain",
+    "raises",
+    0.1,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "wr_dequervain",
+   "wr_extensor_sheath",
+   "wr_rower"
+  ],
+  "src": [
+   [
+    "Examining the forearm intersection through palpation and ultrasonography, 2024",
+    "https://pubmed.ncbi.nlm.nih.gov/38201426/"
+   ]
+  ]
+ },
+ {
+  "id": "wr_ecu",
+  "n": "Sore tendon at the little-finger wrist",
+  "med": "Extensor carpi ulnaris tendinopathy",
+  "area": "wrist",
+  "st": [
+   "ten:ulnar_head_of_extensor_carpi_ulnaris",
+   "mus:ulnar_head_of_extensor_carpi_ulnaris"
+  ],
+  "kind": "tendon",
+  "freq": 12,
+  "who": {
+   "child": 0.05,
+   "teen": 1.0,
+   "young": 1.6,
+   "mid": 1.3,
+   "fifty": 0.9,
+   "old": 0.3,
+   "f": 1.15
+  },
+  "risk": {
+   "wh.racket": 4.0,
+   "wh.lifter": 1.4,
+   "wh.rower": 2.5,
+   "wh.hands": 1.6,
+   "wh.climber": 1.6
+  },
+  "where": {
+   "wristlittle": 0.9,
+   "wrist": 0.12,
+   "forearm": 0.1
+  },
+  "f": {
+   "sp.none": 0.72,
+   "sp.finger": 0.5,
+   "sp.littleside": 0.08,
+   "fe.ache": 0.65,
+   "fe.sharp": 0.4,
+   "fe.burn": 0.12,
+   "fe.click": 0.08,
+   "fe.weak": 0.15,
+   "on.load": 0.55,
+   "on.repeat": 0.52,
+   "on.gradual": 0.62,
+   "on.fall": 0.05,
+   "on.twist": 0.06,
+   "ti.new": 0.22,
+   "ti.weeks": 0.48,
+   "ti.long": 0.3,
+   "ti.nextday": 0.42,
+   "ti.mornshort": 0.25,
+   "ti.warmsup": 0.3,
+   "wo.grip": 0.62,
+   "wo.bendwrist": 0.7,
+   "wo.twistlid": 0.45,
+   "wo.lift": 0.52,
+   "wo.push": 0.2,
+   "wo.type": 0.28,
+   "wo.press": 0.82,
+   "si.tendon": 0.85,
+   "si.jointline": 0.12,
+   "si.resist": 0.85,
+   "si.stretchhurt": 0.5,
+   "si.swell": 0.35,
+   "si.fullfree": 0.85,
+   "si.short": 0.08,
+   "si.wkgrip": 0.2,
+   "si.creak": 0.06
+  },
+  "urgent": 0,
+  "why": "The tendon along the little-finger side of the back wrist is overworked, often by backhands or tilting the wrist outward. It mostly calms with less load and then strength work.",
+  "time": [
+   4,
+   24
+  ],
+  "helps": [
+   [
+    "load_plan",
+    0.55,
+    "expert"
+   ],
+   [
+    "load_less",
+    0.45,
+    "expert"
+   ],
+   [
+    "strong_slow",
+    0.4,
+    "expert"
+   ],
+   [
+    "brace",
+    0.3,
+    "weak"
+   ],
+   [
+    "hold",
+    0.25,
+    "expert"
+   ],
+   [
+    "setup",
+    0.3,
+    "expert"
+   ],
+   [
+    "injection",
+    0.15,
+    "weak"
+   ],
+   [
+    "antiinf",
+    0.2,
+    "weak"
+   ],
+   [
+    "tape",
+    0.1,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Playing with a new heavier racket or grip while sore",
+   "Repeated steroid injections into the tendon"
+  ],
+  "knock": [
+   [
+    "mus:ulnar_head_of_extensor_carpi_ulnaris",
+    "weak",
+    0.3,
+    "expert"
+   ],
+   [
+    "wr_ecu_slip",
+    "raises",
+    0.1,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "wr_tfcc_tear",
+   "wr_ulnar_wear",
+   "wr_fcu",
+   "wr_ecu_slip"
+  ],
+  "src": [
+   [
+    "Middorsal wrist pain in the high-level athlete, review, 2022",
+    "https://pubmed.ncbi.nlm.nih.gov/35480067/"
+   ],
+   [
+    "Triangular fibrocartilage complex injuries in racquet sport players, 2027",
+    "https://pubmed.ncbi.nlm.nih.gov/41693172/"
+   ]
+  ]
+ },
+ {
+  "id": "wr_ecu_slip",
+  "n": "Tendon that snaps over the wrist bone",
+  "med": "Extensor carpi ulnaris subluxation",
+  "area": "wrist",
+  "st": [
+   "ten:ulnar_head_of_extensor_carpi_ulnaris",
+   "lig:ecu_subsheath"
+  ],
+  "kind": "tendon",
+  "freq": 2,
+  "who": {
+   "child": 0.05,
+   "teen": 1.4,
+   "young": 2.2,
+   "mid": 1.0,
+   "fifty": 0.3,
+   "old": 0.1,
+   "f": 0.7
+  },
+  "risk": {
+   "wh.racket": 7.0,
+   "wh.contact": 2.0,
+   "wh.rower": 2.0,
+   "wh.lifter": 1.4
+  },
+  "where": {
+   "wristlittle": 0.95
+  },
+  "f": {
+   "sp.none": 0.82,
+   "sp.finger": 0.5,
+   "fe.click": 0.9,
+   "fe.loose": 0.55,
+   "fe.sharp": 0.52,
+   "fe.ache": 0.45,
+   "fe.weak": 0.15,
+   "on.twist": 0.42,
+   "on.pop": 0.42,
+   "on.sudden": 0.3,
+   "on.load": 0.2,
+   "on.gradual": 0.28,
+   "on.fall": 0.1,
+   "ti.new": 0.18,
+   "ti.weeks": 0.37,
+   "ti.long": 0.45,
+   "ti.night": 0.03,
+   "ti.comesgoes": 0.4,
+   "wo.twistlid": 0.82,
+   "wo.grip": 0.42,
+   "wo.bendwrist": 0.62,
+   "wo.lift": 0.35,
+   "wo.push": 0.15,
+   "wo.press": 0.6,
+   "si.tendon": 0.82,
+   "si.jointline": 0.08,
+   "si.resist": 0.6,
+   "si.stretchhurt": 0.35,
+   "si.swell": 0.25,
+   "si.fullfree": 0.92,
+   "si.short": 0.03,
+   "si.wkgrip": 0.15
+  },
+  "urgent": 1,
+  "why": "The sheath that holds this tendon in its groove tore or stretched, so it jumps when you turn the palm up. A fresh one can heal in a cast, an old painful one may need repair.",
+  "time": [
+   6,
+   26
+  ],
+  "helps": [
+   [
+    "doctor",
+    0.8,
+    "expert"
+   ],
+   [
+    "protect",
+    0.5,
+    "weak"
+   ],
+   [
+    "brace",
+    0.3,
+    "weak"
+   ],
+   [
+    "load_plan",
+    0.35,
+    "expert"
+   ],
+   [
+    "strong_light",
+    0.25,
+    "expert"
+   ],
+   [
+    "surgery",
+    0.65,
+    "weak"
+   ],
+   [
+    "teach",
+    0.3,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Making it snap on purpose",
+   "Playing on with a fresh painful snap"
+  ],
+  "knock": [
+   [
+    "mus:ulnar_head_of_extensor_carpi_ulnaris",
+    "sore",
+    0.4,
+    "expert"
+   ],
+   [
+    "wr_ecu",
+    "raises",
+    0.4,
+    "weak"
+   ],
+   [
+    "wr_tfcc_tear",
+    "raises",
+    0.1,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "wr_tfcc_tear",
+   "wr_ecu",
+   "wr_ulnar_wear"
+  ],
+  "src": [
+   [
+    "Middorsal wrist pain in the high-level athlete, review, 2022",
+    "https://pubmed.ncbi.nlm.nih.gov/35480067/"
+   ]
+  ]
+ },
+ {
+  "id": "wr_fcr",
+  "n": "Sore tendon at the front wrist",
+  "med": "Flexor carpi radialis tendinopathy",
+  "area": "wrist",
+  "st": [
+   "ten:flexor_carpi_radialis",
+   "mus:flexor_carpi_radialis"
+  ],
+  "kind": "tendon",
+  "freq": 7,
+  "who": {
+   "child": 0.0,
+   "teen": 0.4,
+   "young": 0.8,
+   "mid": 1.3,
+   "fifty": 1.5,
+   "old": 0.7,
+   "f": 1.35
+  },
+  "risk": {
+   "wh.hands": 1.9,
+   "wh.racket": 1.6,
+   "wh.climber": 2.0,
+   "wh.manual": 1.5
+  },
+  "where": {
+   "wristthumb": 0.55,
+   "wrist": 0.5,
+   "forearm": 0.1
+  },
+  "f": {
+   "sp.none": 0.7,
+   "sp.finger": 0.5,
+   "sp.thumbside": 0.12,
+   "fe.ache": 0.68,
+   "fe.sharp": 0.35,
+   "fe.burn": 0.15,
+   "fe.tingle": 0.08,
+   "on.gradual": 0.62,
+   "on.repeat": 0.5,
+   "on.load": 0.42,
+   "on.fall": 0.05,
+   "ti.new": 0.18,
+   "ti.weeks": 0.47,
+   "ti.long": 0.35,
+   "ti.nextday": 0.35,
+   "ti.night": 0.08,
+   "ti.mornshort": 0.25,
+   "wo.bendwrist": 0.85,
+   "wo.grip": 0.52,
+   "wo.lift": 0.42,
+   "wo.twistlid": 0.32,
+   "wo.pinch": 0.25,
+   "wo.push": 0.3,
+   "wo.type": 0.18,
+   "wo.press": 0.85,
+   "si.tendon": 0.88,
+   "si.jointline": 0.08,
+   "si.resist": 0.85,
+   "si.stretchhurt": 0.7,
+   "si.swell": 0.3,
+   "si.lump": 0.06,
+   "si.fullfree": 0.8,
+   "si.short": 0.12,
+   "si.wkgrip": 0.15
+  },
+  "urgent": 0,
+  "why": "The cord you can see at the thumb side of the front wrist is sore where it runs through a narrow tunnel. Less wrist bending under load, then building strength, is the usual way.",
+  "time": [
+   4,
+   26
+  ],
+  "helps": [
+   [
+    "load_less",
+    0.45,
+    "expert"
+   ],
+   [
+    "load_plan",
+    0.5,
+    "expert"
+   ],
+   [
+    "strong_slow",
+    0.35,
+    "expert"
+   ],
+   [
+    "brace",
+    0.3,
+    "weak"
+   ],
+   [
+    "antiinf",
+    0.2,
+    "weak"
+   ],
+   [
+    "setup",
+    0.25,
+    "expert"
+   ],
+   [
+    "injection",
+    0.25,
+    "weak"
+   ],
+   [
+    "surgery",
+    0.3,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Loaded wrist curls while it still aches the next day"
+  ],
+  "knock": [
+   [
+    "mus:flexor_carpi_radialis",
+    "weak",
+    0.3,
+    "expert"
+   ],
+   [
+    "wr_stt",
+    "raises",
+    0.1,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "wr_thumb_oa",
+   "wr_stt",
+   "wr_dequervain",
+   "wr_ganglion_palm"
+  ],
+  "src": [
+   [
+    "Anatomy and imaging of flexor carpi radialis tendon pathology, review, 2026",
+    "https://pubmed.ncbi.nlm.nih.gov/42696839/"
+   ]
+  ]
+ },
+ {
+  "id": "wr_fcu",
+  "n": "Sore tendon at the inner front wrist",
+  "med": "Flexor carpi ulnaris tendinopathy",
+  "area": "wrist",
+  "st": [
+   "ten:humeral_head_of_flexor_carpi_ulnaris",
+   "bon:pisiform"
+  ],
+  "kind": "tendon",
+  "freq": 6,
+  "who": {
+   "child": 0.05,
+   "teen": 0.7,
+   "young": 1.2,
+   "mid": 1.4,
+   "fifty": 1.1,
+   "old": 0.4,
+   "f": 1.1
+  },
+  "risk": {
+   "wh.racket": 3.0,
+   "wh.hands": 1.7,
+   "wh.climber": 2.0,
+   "wh.manual": 1.5
+  },
+  "where": {
+   "wristlittle": 0.82,
+   "wrist": 0.2,
+   "forearm": 0.12,
+   "palm": 0.12
+  },
+  "f": {
+   "sp.none": 0.7,
+   "sp.finger": 0.5,
+   "sp.littleside": 0.13,
+   "fe.ache": 0.68,
+   "fe.sharp": 0.35,
+   "fe.tingle": 0.12,
+   "fe.burn": 0.1,
+   "fe.click": 0.04,
+   "on.gradual": 0.55,
+   "on.load": 0.52,
+   "on.repeat": 0.52,
+   "on.fall": 0.04,
+   "ti.new": 0.25,
+   "ti.weeks": 0.48,
+   "ti.long": 0.27,
+   "ti.nextday": 0.42,
+   "ti.night": 0.06,
+   "ti.mornshort": 0.25,
+   "wo.bendwrist": 0.82,
+   "wo.grip": 0.62,
+   "wo.lift": 0.42,
+   "wo.twistlid": 0.25,
+   "wo.push": 0.35,
+   "wo.type": 0.15,
+   "wo.press": 0.85,
+   "si.tendon": 0.85,
+   "si.bony": 0.3,
+   "si.jointline": 0.05,
+   "si.resist": 0.88,
+   "si.stretchhurt": 0.62,
+   "si.swell": 0.22,
+   "si.warm": 0.04,
+   "si.fullfree": 0.86,
+   "si.short": 0.06,
+   "si.wkgrip": 0.15
+  },
+  "urgent": 0,
+  "why": "The tendon at the little-finger side of the front wrist, near the small pea-shaped bone, is irritated by gripping and bending. It settles with less load and a steady build-up.",
+  "time": [
+   4,
+   24
+  ],
+  "helps": [
+   [
+    "load_less",
+    0.45,
+    "expert"
+   ],
+   [
+    "load_plan",
+    0.5,
+    "expert"
+   ],
+   [
+    "strong_slow",
+    0.4,
+    "expert"
+   ],
+   [
+    "brace",
+    0.25,
+    "expert"
+   ],
+   [
+    "antiinf",
+    0.2,
+    "weak"
+   ],
+   [
+    "setup",
+    0.25,
+    "expert"
+   ],
+   [
+    "injection",
+    0.15,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Resting the heel of the hand hard on tools or handlebars"
+  ],
+  "knock": [
+   [
+    "mus:humeral_head_of_flexor_carpi_ulnaris",
+    "weak",
+    0.3,
+    "expert"
+   ],
+   [
+    "nrv:ulnar",
+    "sore",
+    0.1,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "wr_ecu",
+   "wr_hamate",
+   "wr_calcific",
+   "wr_tfcc_tear"
+  ],
+  "src": [
+   [
+    "Conservative interventions for work-related complaints of the arm, neck or shoulder, Cochrane review, 2013",
+    "https://pubmed.ncbi.nlm.nih.gov/24338903/"
+   ]
+  ]
+ },
+ {
+  "id": "wr_tfcc_tear",
+  "n": "Torn cushion at the little-finger wrist",
+  "med": "Triangular fibrocartilage complex injury",
+  "area": "wrist",
+  "st": [
+   "car:tfcc",
+   "lig:radioulnar_distal",
+   "jnt:radioulnar_distal"
+  ],
+  "kind": "cartilage",
+  "freq": 14,
+  "who": {
+   "child": 0.2,
+   "teen": 1.5,
+   "young": 1.7,
+   "mid": 1.1,
+   "fifty": 0.7,
+   "old": 0.3,
+   "f": 0.85
+  },
+  "risk": {
+   "wh.racket": 3.0,
+   "wh.dancer": 3.5,
+   "wh.contact": 2.0,
+   "wh.lifter": 1.4,
+   "wh.climber": 1.8
+  },
+  "where": {
+   "wristlittle": 0.92,
+   "wrist": 0.15
+  },
+  "f": {
+   "sp.none": 0.82,
+   "sp.finger": 0.4,
+   "sp.deep": 0.35,
+   "fe.sharp": 0.6,
+   "fe.ache": 0.5,
+   "fe.click": 0.5,
+   "fe.catch": 0.22,
+   "fe.weak": 0.32,
+   "fe.loose": 0.15,
+   "on.fall": 0.52,
+   "on.twist": 0.3,
+   "on.stretchhard": 0.15,
+   "on.pop": 0.2,
+   "on.gradual": 0.15,
+   "on.repeat": 0.1,
+   "ti.new": 0.2,
+   "ti.weeks": 0.4,
+   "ti.long": 0.4,
+   "ti.night": 0.05,
+   "wo.twistlid": 0.8,
+   "wo.push": 0.72,
+   "wo.risechair": 0.4,
+   "wo.grip": 0.55,
+   "wo.lift": 0.5,
+   "wo.bendwrist": 0.52,
+   "wo.type": 0.1,
+   "wo.press": 0.75,
+   "si.jointline": 0.72,
+   "si.tendon": 0.1,
+   "si.resist": 0.18,
+   "si.swell": 0.2,
+   "si.fullfree": 0.72,
+   "si.short": 0.16,
+   "si.wkgrip": 0.42
+  },
+  "tests": [
+   {
+    "t": "Pressing the soft hollow between the ulna bone and the small bones hurts (ulnar fovea sign)",
+    "x": "partner",
+    "sens": 0.952,
+    "spec": 0.865,
+    "src": 0
+   }
+  ],
+  "urgent": 1,
+  "why": "The cushion between the forearm bone and the small bones on the little-finger side tore in a fall or twist. Most calm down with a splint and guided strength work, some need a repair.",
+  "time": [
+   8,
+   40
+  ],
+  "helps": [
+   [
+    "brace",
+    0.45,
+    "weak"
+   ],
+   [
+    "load_less",
+    0.4,
+    "expert"
+   ],
+   [
+    "strong_light",
+    0.45,
+    "weak"
+   ],
+   [
+    "control",
+    0.35,
+    "weak"
+   ],
+   [
+    "load_plan",
+    0.45,
+    "expert"
+   ],
+   [
+    "doctor",
+    0.5,
+    "expert"
+   ],
+   [
+    "injection",
+    0.15,
+    "weak"
+   ],
+   [
+    "surgery",
+    0.45,
+    "weak"
+   ],
+   [
+    "tape",
+    0.2,
+    "expert"
+   ],
+   [
+    "teach",
+    0.3,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Push-ups and racket play with a wrist that clunks",
+   "Twisting under load in the first weeks"
+  ],
+  "knock": [
+   [
+    "mus:ulnar_head_of_extensor_carpi_ulnaris",
+    "overload",
+    0.25,
+    "weak"
+   ],
+   [
+    "mus:pronator_quadratus",
+    "weak",
+    0.25,
+    "weak"
+   ],
+   [
+    "wr_ulnar_wear",
+    "raises",
+    0.15,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "wr_ulnar_wear",
+   "wr_ecu",
+   "wr_ecu_slip",
+   "wr_sprain"
+  ],
+  "src": [
+   [
+    "The ulnar fovea sign for defining ulnar wrist pain, 2007",
+    "https://pubmed.ncbi.nlm.nih.gov/17398352/"
+   ],
+   [
+    "Is the ulnar fovea sign positive only in foveal tears?, 2025",
+    "https://pubmed.ncbi.nlm.nih.gov/39315552/"
+   ],
+   [
+    "Positive ulnar fovea sign: outcomes of nonsurgical and surgical management, 2019",
+    "https://pubmed.ncbi.nlm.nih.gov/31690200/"
+   ],
+   [
+    "Triangular fibrocartilage complex injuries in racquet sport players, 2027",
+    "https://pubmed.ncbi.nlm.nih.gov/41693172/"
+   ]
+  ]
+ },
+ {
+  "id": "wr_ulnar_wear",
+  "n": "Slow wear at the little-finger wrist",
+  "med": "Ulnar impaction syndrome, degenerative TFCC",
+  "area": "wrist",
+  "st": [
+   "car:tfcc",
+   "bon:ulna",
+   "bon:lunate"
+  ],
+  "kind": "cartilage",
+  "freq": 12,
+  "who": {
+   "child": 0.0,
+   "teen": 0.15,
+   "young": 0.7,
+   "mid": 1.4,
+   "fifty": 1.7,
+   "old": 0.9,
+   "f": 1.2
+  },
+  "risk": {
+   "wh.manual": 1.6,
+   "wh.hands": 1.5,
+   "wh.racket": 1.5,
+   "ge.thinbones": 1.3
+  },
+  "where": {
+   "wristlittle": 0.9,
+   "wrist": 0.2
+  },
+  "f": {
+   "sp.none": 0.8,
+   "sp.deep": 0.45,
+   "sp.finger": 0.3,
+   "fe.ache": 0.75,
+   "fe.sharp": 0.3,
+   "fe.click": 0.3,
+   "fe.weak": 0.2,
+   "fe.stiff": 0.22,
+   "on.gradual": 0.85,
+   "on.repeat": 0.28,
+   "on.fall": 0.06,
+   "on.twist": 0.03,
+   "on.load": 0.22,
+   "on.pop": 0.01,
+   "ti.new": 0.03,
+   "ti.weeks": 0.19,
+   "ti.long": 0.78,
+   "ti.comesgoes": 0.5,
+   "ti.nextday": 0.4,
+   "ti.night": 0.1,
+   "wo.twistlid": 0.62,
+   "wo.grip": 0.62,
+   "wo.push": 0.5,
+   "wo.lift": 0.5,
+   "wo.bendwrist": 0.55,
+   "wo.type": 0.15,
+   "wo.press": 0.62,
+   "si.jointline": 0.65,
+   "si.tendon": 0.1,
+   "si.bony": 0.22,
+   "si.resist": 0.12,
+   "si.swell": 0.22,
+   "si.fullfree": 0.68,
+   "si.short": 0.2,
+   "si.wkgrip": 0.3
+  },
+  "urgent": 0,
+  "why": "The forearm bone on the little-finger side sits a little long and slowly wears the cushion next to it. Gripping with the wrist tilted loads it most, so changing how you grip often helps.",
+  "time": [
+   10,
+   60
+  ],
+  "helps": [
+   [
+    "load_less",
+    0.45,
+    "expert"
+   ],
+   [
+    "brace",
+    0.35,
+    "weak"
+   ],
+   [
+    "setup",
+    0.4,
+    "expert"
+   ],
+   [
+    "strong_light",
+    0.3,
+    "expert"
+   ],
+   [
+    "antiinf",
+    0.2,
+    "weak"
+   ],
+   [
+    "injection",
+    0.2,
+    "weak"
+   ],
+   [
+    "surgery",
+    0.65,
+    "weak"
+   ],
+   [
+    "teach",
+    0.3,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Long gripping with the wrist bent to the little-finger side"
+  ],
+  "knock": [
+   [
+    "mus:ulnar_head_of_extensor_carpi_ulnaris",
+    "overload",
+    0.2,
+    "expert"
+   ],
+   [
+    "wr_wrist_oa",
+    "raises",
+    0.1,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "wr_tfcc_tear",
+   "wr_ecu",
+   "wr_kienbock",
+   "wr_wrist_oa"
+  ],
+  "src": [
+   [
+    "The ulnar fovea sign for defining ulnar wrist pain, 2007",
+    "https://pubmed.ncbi.nlm.nih.gov/17398352/"
+   ],
+   [
+    "Ulnar shortening osteotomy for ulnar impaction syndrome in patients aged 65 or older, 2026",
+    "https://pubmed.ncbi.nlm.nih.gov/43160101/"
+   ]
+  ]
+ },
+ {
+  "id": "wr_pushup",
+  "n": "Pinch at the back of the wrist",
+  "med": "Dorsal wrist impingement",
+  "area": "wrist",
+  "st": [
+   "jnt:wrist",
+   "lig:wrist_dorsal_capsule"
+  ],
+  "kind": "joint",
+  "freq": 13,
+  "who": {
+   "child": 0.4,
+   "teen": 2.0,
+   "young": 2.1,
+   "mid": 0.9,
+   "fifty": 0.4,
+   "old": 0.1,
+   "f": 1.15
+  },
+  "risk": {
+   "wh.dancer": 6.0,
+   "wh.lifter": 3.0,
+   "wh.contact": 1.8,
+   "wh.climber": 1.4
+  },
+  "where": {
+   "wrist": 0.95,
+   "hands": 0.06
+  },
+  "f": {
+   "sp.none": 0.92,
+   "sp.finger": 0.42,
+   "fe.sharp": 0.55,
+   "fe.ache": 0.5,
+   "fe.stiff": 0.3,
+   "fe.nopain": 0.01,
+   "fe.click": 0.1,
+   "on.gradual": 0.62,
+   "on.load": 0.5,
+   "on.repeat": 0.3,
+   "on.fall": 0.12,
+   "ti.new": 0.15,
+   "ti.weeks": 0.4,
+   "ti.long": 0.45,
+   "ti.minutes": 0.6,
+   "ti.night": 0.01,
+   "ti.mornshort": 0.1,
+   "wo.push": 0.92,
+   "wo.hang": 0.35,
+   "wo.bendwrist": 0.72,
+   "wo.grip": 0.08,
+   "wo.lift": 0.16,
+   "wo.twistlid": 0.06,
+   "wo.type": 0.08,
+   "wo.press": 0.42,
+   "si.jointline": 0.55,
+   "si.tendon": 0.06,
+   "si.resist": 0.08,
+   "si.lump": 0.05,
+   "si.swell": 0.1,
+   "si.fullfree": 0.6,
+   "si.short": 0.32,
+   "si.stuck": 0.16,
+   "si.wkgrip": 0.05,
+   "si.hyper": 0.2
+  },
+  "urgent": 0,
+  "why": "Leaning on a bent-back wrist pinches the joint lining at the back of it, as in push-ups, yoga or handstands. Straight-wrist variants keep you training while it settles.",
+  "time": [
+   4,
+   20
+  ],
+  "helps": [
+   [
+    "setup",
+    0.5,
+    "expert"
+   ],
+   [
+    "load_less",
+    0.4,
+    "expert"
+   ],
+   [
+    "load_plan",
+    0.45,
+    "expert"
+   ],
+   [
+    "strong_light",
+    0.35,
+    "expert"
+   ],
+   [
+    "mobil_self",
+    0.25,
+    "expert"
+   ],
+   [
+    "tape",
+    0.15,
+    "expert"
+   ],
+   [
+    "injection",
+    0.25,
+    "weak"
+   ],
+   [
+    "surgery",
+    0.4,
+    "weak"
+   ],
+   [
+    "mobil_hands",
+    0.15,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Forcing the wrist back under full body weight",
+   "Stopping all training, use fists or handles instead"
+  ],
+  "knock": [
+   [
+    "mus:extensor_carpi_radialis_longus",
+    "weak",
+    0.1,
+    "expert"
+   ],
+   [
+    "jnt:elbow",
+    "overload",
+    0.05,
+    "expert"
+   ]
+  ],
+  "alike": [
+   "wr_ganglion_back",
+   "wr_scapholunate",
+   "wr_gymnast",
+   "wr_boss"
+  ],
+  "src": [
+   [
+    "Middorsal wrist pain in the high-level athlete, review, 2022",
+    "https://pubmed.ncbi.nlm.nih.gov/35480067/"
+   ]
+  ]
+ },
+ {
+  "id": "wr_boss",
+  "n": "Hard bump on the hand back",
+  "med": "Carpal boss",
+  "area": "wrist",
+  "st": [
+   "bon:metacarpal_base",
+   "jnt:carpometacarpal"
+  ],
+  "kind": "bone",
+  "freq": 4,
+  "who": {
+   "child": 0.05,
+   "teen": 0.7,
+   "young": 1.5,
+   "mid": 1.4,
+   "fifty": 0.8,
+   "old": 0.4,
+   "f": 1.0
+  },
+  "risk": {
+   "wh.racket": 1.8,
+   "wh.contact": 1.6,
+   "wh.manual": 1.3
+  },
+  "where": {
+   "hands": 0.62,
+   "wrist": 0.52
+  },
+  "f": {
+   "sp.none": 0.92,
+   "sp.finger": 0.6,
+   "fe.nopain": 0.42,
+   "fe.ache": 0.42,
+   "fe.sharp": 0.15,
+   "fe.click": 0.2,
+   "on.gradual": 0.75,
+   "on.fall": 0.15,
+   "on.sudden": 0.06,
+   "on.load": 0.15,
+   "ti.new": 0.03,
+   "ti.weeks": 0.12,
+   "ti.long": 0.85,
+   "ti.night": 0.01,
+   "ti.comesgoes": 0.2,
+   "wo.bendwrist": 0.35,
+   "wo.push": 0.25,
+   "wo.grip": 0.25,
+   "wo.lift": 0.15,
+   "wo.press": 0.62,
+   "si.lump": 0.95,
+   "si.bony": 0.85,
+   "si.swell": 0.1,
+   "si.shape": 0.32,
+   "si.tendon": 0.06,
+   "si.jointline": 0.3,
+   "si.resist": 0.15,
+   "si.fullfree": 0.92,
+   "si.short": 0.03,
+   "si.red": 0.02
+  },
+  "urgent": 0,
+  "why": "An extra ridge of bone has grown where the hand bones meet the wrist. It feels rock hard, does not come and go like a jelly lump, and mostly needs nothing.",
+  "time": [
+   8,
+   52
+  ],
+  "helps": [
+   [
+    "watch",
+    0.6,
+    "expert"
+   ],
+   [
+    "teach",
+    0.5,
+    "expert"
+   ],
+   [
+    "load_less",
+    0.25,
+    "expert"
+   ],
+   [
+    "brace",
+    0.2,
+    "expert"
+   ],
+   [
+    "antiinf",
+    0.15,
+    "weak"
+   ],
+   [
+    "injection",
+    0.2,
+    "weak"
+   ],
+   [
+    "surgery",
+    0.4,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "An operation for the look alone, it can come back"
+  ],
+  "knock": [
+   [
+    "ten:extensor_carpi_radialis_longus",
+    "sore",
+    0.15,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "wr_ganglion_back",
+   "wr_extensor_sheath"
+  ],
+  "src": [
+   [
+    "Middorsal wrist pain in the high-level athlete, review, 2022",
+    "https://pubmed.ncbi.nlm.nih.gov/35480067/"
+   ]
+  ]
+ },
+ {
+  "id": "wr_loose",
+  "n": "Loose wrist that clunks and tires",
+  "med": "Midcarpal instability with joint hypermobility",
+  "area": "wrist",
+  "st": [
+   "jnt:wrist",
+   "lig:midcarpal"
+  ],
+  "kind": "ligament",
+  "freq": 7,
+  "who": {
+   "child": 0.3,
+   "teen": 2.6,
+   "young": 2.0,
+   "mid": 0.8,
+   "fifty": 0.25,
+   "old": 0.1,
+   "f": 1.55
+  },
+  "risk": {
+   "wh.dancer": 3.0,
+   "wh.climber": 1.3,
+   "ge.family": 1.5
+  },
+  "where": {
+   "wrist": 0.82,
+   "hands": 0.2,
+   "wristlittle": 0.22
+  },
+  "f": {
+   "sp.none": 0.5,
+   "sp.wide": 0.52,
+   "sp.both": 0.55,
+   "sp.many": 0.3,
+   "fe.ache": 0.72,
+   "fe.click": 0.72,
+   "fe.loose": 0.55,
+   "fe.weak": 0.5,
+   "fe.giveway": 0.25,
+   "fe.heavy": 0.3,
+   "on.gradual": 0.72,
+   "on.child": 0.12,
+   "on.fall": 0.15,
+   "on.load": 0.3,
+   "ti.new": 0.05,
+   "ti.weeks": 0.2,
+   "ti.long": 0.75,
+   "ti.worsewith": 0.55,
+   "ti.endday": 0.45,
+   "ti.comesgoes": 0.5,
+   "ti.night": 0.06,
+   "wo.grip": 0.5,
+   "wo.lift": 0.62,
+   "wo.push": 0.62,
+   "wo.type": 0.35,
+   "wo.twistlid": 0.42,
+   "wo.bendwrist": 0.42,
+   "wo.press": 0.2,
+   "be.support": 0.5,
+   "si.hyper": 0.72,
+   "si.fullfree": 0.96,
+   "si.short": 0.01,
+   "si.swell": 0.05,
+   "si.tendon": 0.06,
+   "si.wkgrip": 0.4
+  },
+  "urgent": 0,
+  "why": "The ligaments let the small wrist bones shift more than average, so the muscles work overtime and tire. Building forearm strength and wrist control is the main help.",
+  "time": [
+   8,
+   40
+  ],
+  "helps": [
+   [
+    "strong_light",
+    0.5,
+    "weak"
+   ],
+   [
+    "control",
+    0.5,
+    "weak"
+   ],
+   [
+    "strong_slow",
+    0.4,
+    "weak"
+   ],
+   [
+    "brace",
+    0.3,
+    "weak"
+   ],
+   [
+    "tape",
+    0.25,
+    "weak"
+   ],
+   [
+    "teach",
+    0.4,
+    "expert"
+   ],
+   [
+    "load_plan",
+    0.4,
+    "expert"
+   ],
+   [
+    "surgery",
+    0.15,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Stretching the wrist further",
+   "Showing off how far it bends"
+  ],
+  "knock": [
+   [
+    "mus:ulnar_head_of_extensor_carpi_ulnaris",
+    "weak",
+    0.3,
+    "weak"
+   ],
+   [
+    "mus:flexor_carpi_radialis",
+    "overload",
+    0.3,
+    "weak"
+   ],
+   [
+    "wr_ganglion_back",
+    "raises",
+    0.25,
+    "moderate"
+   ],
+   [
+    "el_forearm_over",
+    "raises",
+    0.2,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "wr_scapholunate",
+   "wr_tfcc_tear",
+   "wr_desk_ache"
+  ],
+  "src": [
+   [
+    "Wrist flexor and extensor muscle recruitment in chronic wrist hypermobility, 2026",
+    "https://pubmed.ncbi.nlm.nih.gov/42049574/"
+   ],
+   [
+    "Provocative wrist tests and MRI for suspected wrist ligament injuries, 2011",
+    "https://pubmed.ncbi.nlm.nih.gov/22093123/"
+   ],
+   [
+    "Is generalized joint hypermobility a risk factor for wrist ganglion cysts?, 2026",
+    "https://pubmed.ncbi.nlm.nih.gov/42307500/"
+   ]
+  ]
+ },
+ {
+  "id": "wr_phone_thumb",
+  "n": "Sore thumb from phone or controller",
+  "med": "Thumb overuse, texting or gamer's thumb",
+  "area": "wrist",
+  "st": [
+   "mus:opponens_pollicis",
+   "mus:abductor_pollicis_brevis",
+   "mus:oblique_head_of_adductor_pollicis",
+   "ten:abductor_pollicis_longus"
+  ],
+  "kind": "muscle",
+  "freq": 11,
+  "who": {
+   "child": 0.7,
+   "teen": 3.0,
+   "young": 1.9,
+   "mid": 0.8,
+   "fifty": 0.3,
+   "old": 0.1,
+   "f": 1.05
+  },
+  "risk": {
+   "wh.desk": 1.2,
+   "wh.inactive": 1.3,
+   "wh.hands": 1.2
+  },
+  "where": {
+   "thumb": 0.85,
+   "wristthumb": 0.3,
+   "palm": 0.22
+  },
+  "f": {
+   "sp.none": 0.7,
+   "sp.finger": 0.2,
+   "sp.both": 0.3,
+   "fe.ache": 0.75,
+   "fe.tight": 0.4,
+   "fe.cramp": 0.3,
+   "fe.heavy": 0.35,
+   "fe.sharp": 0.08,
+   "fe.grind": 0.02,
+   "on.repeat": 0.75,
+   "on.load": 0.45,
+   "on.posture": 0.35,
+   "on.newgear": 0.2,
+   "on.gradual": 0.55,
+   "on.fall": 0.01,
+   "ti.new": 0.35,
+   "ti.weeks": 0.42,
+   "ti.long": 0.23,
+   "ti.minutes": 0.4,
+   "ti.worsewith": 0.65,
+   "ti.endday": 0.5,
+   "ti.mornshort": 0.06,
+   "wo.type": 0.9,
+   "wo.pinch": 0.4,
+   "wo.grip": 0.28,
+   "wo.twistlid": 0.15,
+   "wo.lift": 0.08,
+   "be.rest": 0.7,
+   "si.muscle": 0.62,
+   "si.tendon": 0.22,
+   "si.jointline": 0.08,
+   "si.swell": 0.06,
+   "si.fullfree": 0.95,
+   "si.shape": 0.01,
+   "si.wkpinch": 0.1
+  },
+  "urgent": 0,
+  "why": "Hours of fast thumb movements tire the small thumb muscles and tendons. It fades when you break up the time, change hands and use other fingers.",
+  "time": [
+   1,
+   10
+  ],
+  "helps": [
+   [
+    "habit",
+    0.6,
+    "expert"
+   ],
+   [
+    "load_less",
+    0.5,
+    "expert"
+   ],
+   [
+    "setup",
+    0.4,
+    "expert"
+   ],
+   [
+    "strong_light",
+    0.3,
+    "expert"
+   ],
+   [
+    "rest_short",
+    0.35,
+    "expert"
+   ],
+   [
+    "heat",
+    0.1,
+    "expert"
+   ],
+   [
+    "massage_hands",
+    0.1,
+    "expert"
+   ],
+   [
+    "teach",
+    0.3,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Playing on through cramp",
+   "A thumb splint all day for weeks"
+  ],
+  "knock": [
+   [
+    "wr_dequervain",
+    "raises",
+    0.2,
+    "weak"
+   ],
+   [
+    "mus:abductor_pollicis_brevis",
+    "overload",
+    0.3,
+    "expert"
+   ],
+   [
+    "mus:descending_part_of_trapezius",
+    "sore",
+    0.15,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "wr_dequervain",
+   "wr_thumb_oa",
+   "wr_desk_ache"
+  ],
+  "src": [
+   [
+    "Smartphone use and hand pain among university students, systematic review, 2026",
+    "https://pubmed.ncbi.nlm.nih.gov/42087099/"
+   ],
+   [
+    "Musculoskeletal disorders in eSports athletes, systematic review, 2026",
+    "https://pubmed.ncbi.nlm.nih.gov/42255400/"
+   ]
+  ]
+ },
+ {
+  "id": "wr_stt",
+  "n": "Worn joint deep at the thumb-side wrist",
+  "med": "Scaphotrapeziotrapezoid osteoarthritis",
+  "area": "wrist",
+  "st": [
+   "jnt:stt",
+   "ten:flexor_carpi_radialis"
+  ],
+  "kind": "joint",
+  "freq": 7,
+  "who": {
+   "child": 0.0,
+   "teen": 0.0,
+   "young": 0.05,
+   "mid": 0.45,
+   "fifty": 1.8,
+   "old": 2.5,
+   "f": 1.4
+  },
+  "risk": {
+   "wh.hands": 1.3,
+   "ge.menopause": 1.5,
+   "ge.gout": 1.8
+  },
+  "where": {
+   "wristthumb": 0.8,
+   "wrist": 0.3,
+   "thumb": 0.3
+  },
+  "f": {
+   "sp.none": 0.68,
+   "sp.deep": 0.5,
+   "sp.finger": 0.3,
+   "fe.ache": 0.75,
+   "fe.stiff": 0.45,
+   "fe.sharp": 0.3,
+   "fe.grind": 0.22,
+   "fe.weak": 0.32,
+   "on.gradual": 0.88,
+   "on.repeat": 0.15,
+   "on.load": 0.12,
+   "on.fall": 0.04,
+   "ti.new": 0.03,
+   "ti.weeks": 0.15,
+   "ti.long": 0.82,
+   "ti.comesgoes": 0.42,
+   "ti.mornshort": 0.45,
+   "ti.weather": 0.3,
+   "wo.bendwrist": 0.65,
+   "wo.twistlid": 0.62,
+   "wo.pinch": 0.55,
+   "wo.grip": 0.6,
+   "wo.lift": 0.5,
+   "wo.push": 0.42,
+   "wo.press": 0.7,
+   "si.jointline": 0.7,
+   "si.tendon": 0.13,
+   "si.swell": 0.22,
+   "si.short": 0.5,
+   "si.stretchhurt": 0.15,
+   "si.shape": 0.08,
+   "si.wkgrip": 0.35,
+   "si.wkpinch": 0.28,
+   "si.fullfree": 0.32,
+   "si.lump": 0.1
+  },
+  "urgent": 0,
+  "why": "A small joint between the thumb and the wrist has worn. It behaves like wear at the thumb base, but bending the wrist sideways hurts more.",
+  "time": [
+   10,
+   80
+  ],
+  "helps": [
+   [
+    "brace",
+    0.4,
+    "expert"
+   ],
+   [
+    "strong_light",
+    0.3,
+    "expert"
+   ],
+   [
+    "antiinf",
+    0.3,
+    "moderate"
+   ],
+   [
+    "teach",
+    0.35,
+    "expert"
+   ],
+   [
+    "setup",
+    0.3,
+    "expert"
+   ],
+   [
+    "heat",
+    0.15,
+    "weak"
+   ],
+   [
+    "injection",
+    0.2,
+    "weak"
+   ],
+   [
+    "surgery",
+    0.45,
+    "weak"
+   ],
+   [
+    "load_less",
+    0.3,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Heavy lifting with the wrist tilted to the thumb side"
+  ],
+  "knock": [
+   [
+    "ten:flexor_carpi_radialis",
+    "sore",
+    0.3,
+    "weak"
+   ],
+   [
+    "wr_thumb_oa",
+    "raises",
+    0.35,
+    "moderate"
+   ],
+   [
+    "mus:abductor_pollicis_brevis",
+    "weak",
+    0.2,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "wr_thumb_oa",
+   "wr_fcr",
+   "wr_dequervain",
+   "wr_wrist_oa"
+  ],
+  "src": [
+   [
+    "2018 update of the EULAR recommendations for the management of hand osteoarthritis",
+    "https://pubmed.ncbi.nlm.nih.gov/30154087/"
+   ]
+  ]
+ }
 ]

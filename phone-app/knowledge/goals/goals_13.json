@@ -1,0 +1,2004 @@
+[
+ {
+  "id": "g_back_ankle",
+  "n": "Get my ankle back after a sprain",
+  "group": "comeback",
+  "scope": [
+   "mus:tibialis_anterior",
+   "mus:tibialis_posterior",
+   "mus:fibularis_longus",
+   "mus:fibularis_brevis",
+   "mus:soleus",
+   "mus:medial_head_of_gastrocnemius",
+   "mus:lateral_head_of_gastrocnemius",
+   "jnt:ankle",
+   "mus:gluteus_medius",
+   "mus:gluteus_minimus"
+  ],
+  "for": "people who can put weight on the foot. Cannot take 4 steps, or bone pain? Get it checked first",
+  "needs": [
+   [
+    "s.ankleside",
+    2,
+    0.8
+   ],
+   [
+    "b.single",
+    3,
+    1.0
+   ],
+   [
+    "m.ankle",
+    2,
+    0.7
+   ],
+   [
+    "s.calf",
+    2,
+    0.7
+   ],
+   [
+    "t.impact",
+    2,
+    0.6
+   ],
+   [
+    "p.agility",
+    2,
+    0.4
+   ]
+  ],
+  "sign": "Hop, turn and stop on the sore side as well as on the good one",
+  "weeks": [
+   3,
+   16
+  ],
+  "path": [
+   {
+    "n": "Move and stand",
+    "aim": "Circles, heel raises, one-leg stand, daily",
+    "weeks": 2,
+    "ex": [
+     "heel_slide",
+     "knee_to_wall",
+     "calf_raise",
+     "balance"
+    ]
+   },
+   {
+    "n": "Strong and steady",
+    "aim": "3 sets of 12, balance with head turns",
+    "weeks": 4,
+    "ex": [
+     "single_leg_calf_raise",
+     "band_walk",
+     "single_leg_deadlift",
+     "balance"
+    ]
+   },
+   {
+    "n": "Hop and turn",
+    "aim": "Small hops first, then side hops and sharp turns",
+    "weeks": 4,
+    "ex": [
+     "pogo_hops",
+     "skater_hop",
+     "jump_squat",
+     "run"
+    ]
+   }
+  ],
+  "dose": "Daily balance, strength 3 times a week. Brace or tape in sport for the first months",
+  "mistakes": [
+   "Stopping when the pain stops",
+   "Weeks of full rest"
+  ],
+  "stirs": [
+   [
+    "cond:lateral ankle sprain",
+    2
+   ],
+   [
+    "cond:peroneal tendinopathy",
+    1.3
+   ],
+   [
+    "cond:anterior ankle impingement",
+    1.2
+   ]
+  ],
+  "helps": [
+   "fewer new sprains"
+  ],
+  "ev": "strong",
+  "src": [
+   [
+    "Ankle Stability and Movement Coordination Impairments: Lateral Ankle Ligament Sprains Revision 2021, 2021",
+    "https://pubmed.ncbi.nlm.nih.gov/33789434/"
+   ],
+   [
+    "Return to sport decisions after an acute lateral ankle sprain injury: introducing the PAASS framework-an international multidisciplinary consensus, 2021",
+    "https://pubmed.ncbi.nlm.nih.gov/34158354/"
+   ],
+   [
+    "Diagnosis, treatment and prevention of ankle sprains: update of an evidence-based clinical guideline, 2018",
+    "https://pubmed.ncbi.nlm.nih.gov/29514819/"
+   ]
+  ]
+ },
+ {
+  "id": "g_back_acl",
+  "n": "Come back after a cruciate ligament tear",
+  "group": "comeback",
+  "scope": [
+   "mus:vastus_lateralis",
+   "mus:vastus_medialis",
+   "mus:vastus_intermedius",
+   "mus:rectus_femoris",
+   "mus:long_head_of_biceps_femoris",
+   "mus:short_head_of_biceps_femoris",
+   "mus:semitendinosus",
+   "mus:semimembranosus",
+   "mus:gluteus_maximus",
+   "mus:soleus",
+   "mus:medial_head_of_gastrocnemius",
+   "mus:lateral_head_of_gastrocnemius",
+   "jnt:knee",
+   "lig:acl"
+  ],
+  "for": "people with or without surgery, with a physio on board",
+  "needs": [
+   [
+    "s.kneeext",
+    3,
+    1.0
+   ],
+   [
+    "s.kneeflex",
+    3,
+    0.8
+   ],
+   [
+    "k.land",
+    3,
+    0.8
+   ],
+   [
+    "p.jump",
+    2,
+    0.6
+   ],
+   [
+    "b.single",
+    3,
+    0.5
+   ],
+   [
+    "p.agility",
+    2,
+    0.6
+   ],
+   [
+    "t.impact",
+    2,
+    0.5
+   ]
+  ],
+  "sign": "Front thigh and hop tests at 90% or more of the other side, and at least 9 months since surgery",
+  "weeks": [
+   26,
+   60
+  ],
+  "path": [
+   {
+    "n": "Calm knee",
+    "aim": "Full straightening, little swelling, front thigh awake",
+    "weeks": 6,
+    "ex": [
+     "heel_dig",
+     "thigh_squeeze",
+     "heel_slide",
+     "chair_extension",
+     "balance"
+    ]
+   },
+   {
+    "n": "Build strength",
+    "aim": "2 to 3 days, 3 to 4 sets of 6 to 10",
+    "weeks": 14,
+    "ex": [
+     "squat",
+     "split_squat",
+     "band_knee_extension",
+     "single_leg_bridge",
+     "single_leg_calf_raise"
+    ]
+   },
+   {
+    "n": "Run, jump, cut",
+    "aim": "Running, then jumps, then turns, only with a dry knee",
+    "weeks": 14,
+    "ex": [
+     "run",
+     "box_jump",
+     "skater_hop",
+     "nordic_curl",
+     "step_down"
+    ]
+   },
+   {
+    "n": "Back to sport",
+    "aim": "Training first, then play, prevention warm-up for good",
+    "weeks": 8,
+    "ex": [
+     "jump_squat",
+     "nordic_curl",
+     "copenhagen",
+     "single_leg_deadlift"
+    ]
+   }
+  ],
+  "dose": "3 to 4 days a week. Tests decide, not the calendar alone",
+  "mistakes": [
+   "Back to sport before 9 months",
+   "A weak front thigh",
+   "Ignoring fear of the knee"
+  ],
+  "stirs": [
+   [
+    "cond:anterior cruciate ligament tear",
+    3
+   ],
+   [
+    "cond:patellofemoral pain",
+    1.8
+   ],
+   [
+    "cond:patellar tendinopathy",
+    1.6
+   ],
+   [
+    "cond:meniscus tear",
+    1.5
+   ]
+  ],
+  "helps": [
+   "long-term knee health"
+  ],
+  "ev": "strong",
+  "src": [
+   [
+    "Simple decision rules can reduce reinjury risk by 84% after ACL reconstruction: the Delaware-Oslo ACL cohort study, 2016",
+    "https://pubmed.ncbi.nlm.nih.gov/27162233/"
+   ],
+   [
+    "Aspetar clinical practice guideline on rehabilitation after anterior cruciate ligament reconstruction, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/36731908/"
+   ]
+  ]
+ },
+ {
+  "id": "g_back_backpain",
+  "n": "Trust my back again after back pain",
+  "group": "comeback",
+  "scope": [
+   "mus:iliocostalis_lumborum",
+   "mus:longissimus_thoracis",
+   "mus:multifidus_lumborum",
+   "mus:quadratus_lumborum",
+   "mus:gluteus_maximus",
+   "mus:rectus_abdominis",
+   "mus:external_abdominal_oblique",
+   "mus:internal_abdominal_oblique",
+   "mus:transversus_abdominis",
+   "jnt:lumbar"
+  ],
+  "for": "people past the worst. New leg weakness, numb saddle area or bladder trouble needs help at once",
+  "needs": [
+   [
+    "s.trunkext",
+    2,
+    0.6
+   ],
+   [
+    "k.hinge",
+    2,
+    0.7
+   ],
+   [
+    "t.spine",
+    2,
+    0.9
+   ],
+   [
+    "a.base",
+    2,
+    0.7
+   ],
+   [
+    "r.stress",
+    2,
+    0.5
+   ],
+   [
+    "r.sleep",
+    2,
+    0.4
+   ]
+  ],
+  "sign": "You bend, lift 20 kg and sit through a film without planning around your back",
+  "weeks": [
+   6,
+   26
+  ],
+  "path": [
+   {
+    "n": "Move often",
+    "aim": "Short walks, easy bends, 3 times a day",
+    "weeks": 2,
+    "ex": [
+     "walk",
+     "cat_camel",
+     "knee_hug",
+     "glute_bridge"
+    ]
+   },
+   {
+    "n": "Walk and lift light",
+    "aim": "Walk 30 minutes, 5 days, strength 2 days",
+    "weeks": 8,
+    "ex": [
+     "walk",
+     "hip_hinge",
+     "bird_dog",
+     "goblet_squat",
+     "one_arm_row"
+    ]
+   },
+   {
+    "n": "Lift for real",
+    "aim": "3 sets of 6 to 8, add weight slowly",
+    "weeks": 8,
+    "ex": [
+     "deadlift",
+     "split_squat",
+     "back_extension",
+     "suitcase_carry"
+    ]
+   }
+  ],
+  "dose": "Walking on most days, strength twice a week, a flare plan on paper",
+  "mistakes": [
+   "Lying down for days",
+   "Taking every ache as damage"
+  ],
+  "stirs": [
+   [
+    "cond:low back pain",
+    1.3
+   ]
+  ],
+  "helps": [
+   "fewer new episodes",
+   "mood and sleep"
+  ],
+  "ev": "strong",
+  "src": [
+   [
+    "Effectiveness and cost-effectiveness of an individualised, progressive walking and education intervention for the prevention of low back pain recurrence in Australia (WalkBack): a randomised controlled trial, 2024",
+    "https://pubmed.ncbi.nlm.nih.gov/38908392/"
+   ],
+   [
+    "Interventions for the Management of Acute and Chronic Low Back Pain: Revision 2021, 2021",
+    "https://pubmed.ncbi.nlm.nih.gov/34719942/"
+   ],
+   [
+    "WHO guideline for non-surgical management of chronic primary low back pain in adults in primary and community care settings, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/38198579/"
+   ]
+  ]
+ },
+ {
+  "id": "g_back_achilles",
+  "n": "Run again after Achilles pain",
+  "group": "comeback",
+  "scope": [
+   "mus:soleus",
+   "mus:medial_head_of_gastrocnemius",
+   "mus:lateral_head_of_gastrocnemius",
+   "ten:achilles"
+  ],
+  "for": "people with a sore, stiff Achilles tendon. A sudden snap and no push-off needs a doctor today",
+  "needs": [
+   [
+    "t.achilles",
+    3,
+    1.0
+   ],
+   [
+    "s.calf",
+    3,
+    0.9
+   ],
+   [
+    "t.impact",
+    2,
+    0.6
+   ],
+   [
+    "k.run",
+    2,
+    0.3
+   ]
+  ],
+  "sign": "30 minutes of running, morning stiffness no worse the next day",
+  "weeks": [
+   12,
+   30
+  ],
+  "path": [
+   {
+    "n": "Calm and load",
+    "aim": "Slow heel raises, 3 sets of 15, sport cut to what the tendon likes",
+    "weeks": 4,
+    "ex": [
+     "calf_raise",
+     "seated_calf_raise",
+     "walk"
+    ]
+   },
+   {
+    "n": "Heavy and slow",
+    "aim": "3 to 4 sets of 6 to 8, 3 seconds up, 3 down, 3 days a week",
+    "weeks": 8,
+    "ex": [
+     "single_leg_calf_raise",
+     "seated_calf_raise",
+     "single_leg_bridge"
+    ]
+   },
+   {
+    "n": "Spring and run",
+    "aim": "Hops, then run and walk in turns, every second day",
+    "weeks": 6,
+    "ex": [
+     "pogo_hops",
+     "rope_skip",
+     "run",
+     "single_leg_calf_raise"
+    ]
+   }
+  ],
+  "dose": "Strength 3 days a week for 12 weeks or more. Pain up to 5 of 10 is fine if it settles by morning",
+  "mistakes": [
+   "Full rest, then full training",
+   "Only stretching",
+   "Hills and speed too soon"
+  ],
+  "stirs": [
+   [
+    "cond:achilles tendinopathy",
+    2.2
+   ],
+   [
+    "cond:calf strain",
+    1.6
+   ],
+   [
+    "cond:plantar heel pain",
+    1.2
+   ]
+  ],
+  "helps": [
+   "calf strength for life"
+  ],
+  "ev": "strong",
+  "src": [
+   [
+    "Achilles Pain, Stiffness, and Muscle Power Deficits: Midportion Achilles Tendinopathy Revision - 2024, 2024",
+    "https://pubmed.ncbi.nlm.nih.gov/39611662/"
+   ],
+   [
+    "Heavy Slow Resistance Versus Eccentric Training as Treatment for Achilles Tendinopathy: A Randomized Controlled Trial, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/26018970/"
+   ]
+  ]
+ },
+ {
+  "id": "g_back_kneecap_tendon",
+  "n": "Jump again after kneecap tendon pain",
+  "group": "comeback",
+  "scope": [
+   "mus:vastus_lateralis",
+   "mus:vastus_medialis",
+   "mus:vastus_intermedius",
+   "mus:rectus_femoris",
+   "ten:patellar",
+   "mus:gluteus_maximus"
+  ],
+  "for": "jumping athletes with pain just under the kneecap",
+  "needs": [
+   [
+    "t.patellar",
+    3,
+    1.0
+   ],
+   [
+    "s.kneeext",
+    3,
+    0.9
+   ],
+   [
+    "p.jump",
+    2,
+    0.6
+   ],
+   [
+    "k.land",
+    3,
+    0.5
+   ]
+  ],
+  "sign": "A full jump session, and a one-leg squat next morning no worse than usual",
+  "weeks": [
+   12,
+   34
+  ],
+  "path": [
+   {
+    "n": "Hold",
+    "aim": "5 times 45 seconds in a half squat or knee machine, daily",
+    "weeks": 3,
+    "ex": [
+     "wall_sit",
+     "band_knee_extension",
+     "glute_bridge"
+    ]
+   },
+   {
+    "n": "Heavy and slow",
+    "aim": "4 sets of 6 to 12, every second day",
+    "weeks": 8,
+    "ex": [
+     "squat",
+     "split_squat",
+     "band_knee_extension",
+     "single_leg_calf_raise"
+    ]
+   },
+   {
+    "n": "Store and jump",
+    "aim": "Jumps every third day, more height and speed over time",
+    "weeks": 7,
+    "ex": [
+     "jump_squat",
+     "box_jump",
+     "skater_hop",
+     "squat"
+    ]
+   }
+  ],
+  "dose": "Every second day. Pain of 3 of 10 or less is fine",
+  "mistakes": [
+   "Jumping through the season without a plan",
+   "Stopping strength once sport is back"
+  ],
+  "stirs": [
+   [
+    "cond:patellar tendinopathy",
+    2.5
+   ],
+   [
+    "cond:patellofemoral pain",
+    1.4
+   ]
+  ],
+  "helps": [
+   "leaping power"
+  ],
+  "ev": "strong",
+  "src": [
+   [
+    "Effectiveness of progressive tendon-loading exercise therapy in patients with patellar tendinopathy: a randomised clinical trial, 2021",
+    "https://pubmed.ncbi.nlm.nih.gov/33219115/"
+   ],
+   [
+    "Human tendon adaptation in response to mechanical loading: a systematic review and meta-analysis of exercise intervention studies on healthy adults, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/27747846/"
+   ]
+  ]
+ },
+ {
+  "id": "g_back_hamstring",
+  "n": "Sprint again after a pulled hamstring",
+  "group": "comeback",
+  "scope": [
+   "mus:long_head_of_biceps_femoris",
+   "mus:short_head_of_biceps_femoris",
+   "mus:semitendinosus",
+   "mus:semimembranosus",
+   "mus:gluteus_maximus"
+  ],
+  "for": "people with a pull in the back of the thigh. A big bruise and no strength needs a scan",
+  "needs": [
+   [
+    "s.kneeflex",
+    3,
+    1.0
+   ],
+   [
+    "p.sprint",
+    3,
+    0.8
+   ],
+   [
+    "t.hamtendon",
+    2,
+    0.6
+   ],
+   [
+    "s.hipext",
+    3,
+    0.6
+   ],
+   [
+    "m.hamstring",
+    2,
+    0.5
+   ]
+  ],
+  "sign": "Three sessions at full speed without fear or pain",
+  "weeks": [
+   3,
+   14
+  ],
+  "path": [
+   {
+    "n": "Easy length",
+    "aim": "Slow long-muscle moves, twice a day, pain free",
+    "weeks": 2,
+    "ex": [
+     "single_leg_bridge",
+     "hip_hinge",
+     "hamstring_slide",
+     "walk"
+    ]
+   },
+   {
+    "n": "Load it long",
+    "aim": "3 sets of 6 to 8, every second day",
+    "weeks": 3,
+    "ex": [
+     "romanian_deadlift",
+     "single_leg_deadlift",
+     "nordic_curl",
+     "split_squat"
+    ]
+   },
+   {
+    "n": "Speed ladder",
+    "aim": "From 60% to 100% over 5 to 8 runs, 2 to 3 days a week",
+    "weeks": 3,
+    "ex": [
+     "run",
+     "high_knees",
+     "nordic_curl",
+     "kettlebell_swing"
+    ]
+   }
+  ],
+  "dose": "Every second day, then keep the Nordic lower once a week for good",
+  "mistakes": [
+   "Hard stretching in the first days",
+   "Full sprint at the first pain-free day"
+  ],
+  "stirs": [
+   [
+    "cond:hamstring strain",
+    3
+   ],
+   [
+    "cond:proximal hamstring tendinopathy",
+    1.4
+   ]
+  ],
+  "helps": [
+   "speed"
+  ],
+  "ev": "strong",
+  "src": [
+   [
+    "Acute hamstring injuries in Swedish elite sprinters and jumpers: a prospective randomised controlled clinical trial comparing two rehabilitation protocols, 2014",
+    "https://pubmed.ncbi.nlm.nih.gov/24620041/"
+   ],
+   [
+    "Hamstring Strain Injury in Athletes, 2022",
+    "https://pubmed.ncbi.nlm.nih.gov/35164536/"
+   ],
+   [
+    "Including the Nordic hamstring exercise in injury prevention programmes halves the rate of hamstring injuries: a systematic review and meta-analysis of 8459 athletes, 2019",
+    "https://pubmed.ncbi.nlm.nih.gov/30808663/"
+   ]
+  ]
+ },
+ {
+  "id": "g_back_stressbone",
+  "n": "Run again after a stress fracture",
+  "group": "comeback",
+  "scope": [
+   "sys:bone",
+   "mus:soleus",
+   "mus:medial_head_of_gastrocnemius",
+   "mus:lateral_head_of_gastrocnemius",
+   "mus:gluteus_maximus"
+  ],
+  "for": "runners cleared to walk without pain. Hip neck, front shin and navicular bones need a specialist first",
+  "needs": [
+   [
+    "t.bone",
+    2,
+    1.0
+   ],
+   [
+    "r.fuel",
+    3,
+    0.9
+   ],
+   [
+    "s.calf",
+    3,
+    0.7
+   ],
+   [
+    "t.impact",
+    2,
+    0.7
+   ],
+   [
+    "r.sleep",
+    2,
+    0.5
+   ],
+   [
+    "k.run",
+    2,
+    0.4
+   ]
+  ],
+  "sign": "30 minutes of running, 3 days a week, no bone pain when you press or hop",
+  "weeks": [
+   8,
+   30
+  ],
+  "path": [
+   {
+    "n": "Pain-free days",
+    "aim": "Walk 30 minutes without pain, bike or swim for fitness",
+    "weeks": 4,
+    "ex": [
+     "walk",
+     "calf_raise",
+     "glute_bridge",
+     "side_leg_raise"
+    ]
+   },
+   {
+    "n": "Run and walk",
+    "aim": "1 minute run, 1 walk, 15 to 20 times, every second day",
+    "weeks": 4,
+    "ex": [
+     "run",
+     "single_leg_calf_raise",
+     "step_down",
+     "single_leg_deadlift"
+    ]
+   },
+   {
+    "n": "Build",
+    "aim": "Add about 10% running time a week, speed last",
+    "weeks": 8,
+    "ex": [
+     "run",
+     "squat",
+     "pogo_hops",
+     "single_leg_calf_raise"
+    ]
+   }
+  ],
+  "dose": "Never on two days in a row in the first 6 weeks. Any bone pain: back one step",
+  "mistakes": [
+   "Running on with a bone that hurts at one spot",
+   "Eating too little",
+   "Low vitamin D not checked"
+  ],
+  "stirs": [
+   [
+    "cond:bone stress injury",
+    4
+   ],
+   [
+    "cond:relative energy deficiency in sport",
+    1.4
+   ],
+   [
+    "cond:achilles tendinopathy",
+    1.3
+   ]
+  ],
+  "helps": [
+   "bones and food habits"
+  ],
+  "ev": "moderate",
+  "src": [
+   [
+    "Criteria and Guidelines for Returning to Running Following a Tibial Bone Stress Injury: A Scoping Review, 2024",
+    "https://pubmed.ncbi.nlm.nih.gov/39141251/"
+   ],
+   [
+    "2023 International Olympic Committee's (IOC) consensus statement on Relative Energy Deficiency in Sport (REDs), 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/37752011/"
+   ]
+  ]
+ },
+ {
+  "id": "g_back_birth",
+  "n": "Get strong again after birth",
+  "group": "comeback",
+  "scope": [
+   "mus:pubococcygeus",
+   "mus:iliococcygeus",
+   "mus:coccygeus",
+   "mus:rectus_abdominis",
+   "mus:external_abdominal_oblique",
+   "mus:internal_abdominal_oblique",
+   "mus:transversus_abdominis",
+   "mus:gluteus_maximus",
+   "mus:iliocostalis_lumborum",
+   "mus:longissimus_thoracis",
+   "mus:multifidus_lumborum",
+   "mus:quadratus_lumborum"
+  ],
+  "for": "from the first days after birth, with a check at about 6 weeks. After a caesarean or a tear go slower",
+  "needs": [
+   [
+    "s.pelvicfloor",
+    2,
+    1.0
+   ],
+   [
+    "k.breathbrace",
+    2,
+    0.8
+   ],
+   [
+    "s.trunkflex",
+    1,
+    0.5
+   ],
+   [
+    "s.hipext",
+    2,
+    0.6
+   ],
+   [
+    "a.base",
+    2,
+    0.5
+   ],
+   [
+    "r.sleep",
+    1,
+    0.4
+   ]
+  ],
+  "sign": "You lift, cough and walk 30 minutes without leaks, bulge or pain",
+  "weeks": [
+   8,
+   26
+  ],
+  "path": [
+   {
+    "n": "First weeks",
+    "aim": "Breathing, gentle pelvic floor squeezes, short walks",
+    "weeks": 4,
+    "ex": [
+     "walk",
+     "heel_slide",
+     "pillow_squeeze",
+     "cat_camel"
+    ]
+   },
+   {
+    "n": "Build",
+    "aim": "2 to 3 days, light, no belly bulge",
+    "weeks": 6,
+    "ex": [
+     "glute_bridge",
+     "bird_dog",
+     "sit_to_stand",
+     "band_row",
+     "dead_bug"
+    ]
+   },
+   {
+    "n": "Load",
+    "aim": "Weights near your child's weight, then above",
+    "weeks": 8,
+    "ex": [
+     "goblet_squat",
+     "deadlift",
+     "side_plank",
+     "one_arm_row",
+     "split_squat"
+    ]
+   }
+  ],
+  "dose": "Pelvic floor daily, strength 2 to 3 times a week, naps count too",
+  "mistakes": [
+   "Racing back to the old body",
+   "Hiding leaks. A pelvic floor physio helps"
+  ],
+  "stirs": [
+   [
+    "cond:pelvic organ prolapse",
+    1.3
+   ],
+   [
+    "cond:low back pain",
+    1.2
+   ],
+   [
+    "cond:de quervain tenosynovitis",
+    1.2
+   ]
+  ],
+  "helps": [
+   "mood",
+   "leaks",
+   "lifting the baby"
+  ],
+  "ev": "strong",
+  "src": [
+   [
+    "2025 Canadian guideline for physical activity, sedentary behaviour and sleep throughout the first year post partum, 2025",
+    "https://pubmed.ncbi.nlm.nih.gov/40139673/"
+   ],
+   [
+    "Impact of postpartum exercise on pelvic floor disorders and diastasis recti abdominis: a systematic review and meta-analysis, 2025",
+    "https://pubmed.ncbi.nlm.nih.gov/39694630/"
+   ],
+   [
+    "Pelvic floor muscle training versus no treatment, or inactive control treatments, for urinary incontinence in women, 2018",
+    "https://pubmed.ncbi.nlm.nih.gov/30288727/"
+   ],
+   [
+    "What is the evidence for abdominal and pelvic floor muscle training to treat diastasis recti abdominis postpartum? A systematic review with meta-analysis, 2021",
+    "https://pubmed.ncbi.nlm.nih.gov/34391661/"
+   ]
+  ]
+ },
+ {
+  "id": "g_back_birth_run",
+  "n": "Run again after having a baby",
+  "group": "comeback",
+  "scope": [
+   "mus:pubococcygeus",
+   "mus:iliococcygeus",
+   "mus:coccygeus",
+   "mus:soleus",
+   "mus:medial_head_of_gastrocnemius",
+   "mus:lateral_head_of_gastrocnemius",
+   "mus:gluteus_maximus",
+   "mus:vastus_lateralis",
+   "mus:vastus_medialis",
+   "mus:vastus_intermedius",
+   "mus:rectus_femoris",
+   "mus:rectus_abdominis",
+   "mus:external_abdominal_oblique",
+   "mus:internal_abdominal_oblique",
+   "mus:transversus_abdominis"
+  ],
+  "for": "from about 12 weeks after birth, when daily life is free of leaks and heaviness",
+  "needs": [
+   [
+    "s.pelvicfloor",
+    2,
+    1.0
+   ],
+   [
+    "t.impact",
+    2,
+    0.8
+   ],
+   [
+    "s.calf",
+    2,
+    0.7
+   ],
+   [
+    "s.hipabd",
+    2,
+    0.6
+   ],
+   [
+    "k.breathbrace",
+    2,
+    0.4
+   ],
+   [
+    "r.sleep",
+    1,
+    0.4
+   ]
+  ],
+  "sign": "20 minutes of easy running with no leak, heaviness or pain",
+  "weeks": [
+   6,
+   20
+  ],
+  "path": [
+   {
+    "n": "Ready check",
+    "aim": "30 minutes brisk walk, 20 one-leg heel raises, 10 hops a side",
+    "weeks": 3,
+    "ex": [
+     "walk",
+     "single_leg_calf_raise",
+     "glute_bridge",
+     "side_leg_raise"
+    ]
+   },
+   {
+    "n": "Run and walk",
+    "aim": "1 minute run, 2 walk, 8 times, 3 days",
+    "weeks": 4,
+    "ex": [
+     "run",
+     "step_down",
+     "single_leg_deadlift",
+     "side_plank"
+    ]
+   },
+   {
+    "n": "Join it up",
+    "aim": "Longer run bits each week, buggy later",
+    "weeks": 5,
+    "ex": [
+     "run",
+     "pogo_hops",
+     "split_squat",
+     "plank"
+    ]
+   }
+  ],
+  "dose": "3 days a week, 2 short strength days",
+  "mistakes": [
+   "Starting at week 6 because the check was fine",
+   "Running through leaks"
+  ],
+  "stirs": [
+   [
+    "cond:pelvic organ prolapse",
+    1.4
+   ],
+   [
+    "cond:bone stress injury",
+    1.4
+   ],
+   [
+    "cond:plantar heel pain",
+    1.3
+   ]
+  ],
+  "helps": [
+   "mood and heart"
+  ],
+  "ev": "moderate",
+  "src": [
+   [
+    "Clinical and exercise professional opinion on designing a postpartum return-to-running training programme: an international Delphi study and consensus statement, 2024",
+    "https://pubmed.ncbi.nlm.nih.gov/38191239/"
+   ],
+   [
+    "Clinical and exercise professional opinion of return-to-running readiness after childbirth: an international Delphi study and consensus statement, 2024",
+    "https://pubmed.ncbi.nlm.nih.gov/38148108/"
+   ],
+   [
+    "2025 Canadian guideline for physical activity, sedentary behaviour and sleep throughout the first year post partum, 2025",
+    "https://pubmed.ncbi.nlm.nih.gov/40139673/"
+   ]
+  ]
+ },
+ {
+  "id": "g_back_belly_op",
+  "n": "Get strong again after belly surgery",
+  "group": "comeback",
+  "scope": [
+   "mus:rectus_abdominis",
+   "mus:external_abdominal_oblique",
+   "mus:internal_abdominal_oblique",
+   "mus:transversus_abdominis",
+   "mus:iliocostalis_lumborum",
+   "mus:longissimus_thoracis",
+   "mus:multifidus_lumborum",
+   "mus:quadratus_lumborum",
+   "mus:gluteus_maximus"
+  ],
+  "for": "people after a hernia, caesarean or other belly operation. Your surgeon's limits come first",
+  "needs": [
+   [
+    "k.breathbrace",
+    2,
+    0.9
+   ],
+   [
+    "s.trunkflex",
+    2,
+    0.7
+   ],
+   [
+    "a.base",
+    1,
+    0.8
+   ],
+   [
+    "s.hipext",
+    2,
+    0.5
+   ],
+   [
+    "t.spine",
+    2,
+    0.5
+   ]
+  ],
+  "sign": "You lift a full laundry basket and sit up from bed without pain or bulge",
+  "weeks": [
+   6,
+   20
+  ],
+  "path": [
+   {
+    "n": "First weeks",
+    "aim": "Many short walks, roll to the side to get up",
+    "weeks": 3,
+    "ex": [
+     "walk",
+     "heel_slide",
+     "heel_dig"
+    ]
+   },
+   {
+    "n": "Wake the belly",
+    "aim": "Light trunk work, no bulge, no pain",
+    "weeks": 4,
+    "ex": [
+     "dead_bug",
+     "bird_dog",
+     "glute_bridge",
+     "side_plank"
+    ]
+   },
+   {
+    "n": "Lift again",
+    "aim": "Start at 5 kg, add a little each week",
+    "weeks": 6,
+    "ex": [
+     "hip_hinge",
+     "goblet_squat",
+     "one_arm_row",
+     "pallof_press",
+     "deadlift"
+    ]
+   }
+  ],
+  "dose": "Walk daily, strength 2 to 3 days a week once cleared",
+  "mistakes": [
+   "Lying in bed",
+   "Lifting furniture in week two",
+   "A red, hot or open scar ignored"
+  ],
+  "stirs": [
+   [
+    "cond:inguinal hernia",
+    1.4
+   ],
+   [
+    "cond:low back pain",
+    1.2
+   ]
+  ],
+  "helps": [
+   "posture and trust in your body"
+  ],
+  "ev": "weak",
+  "src": [
+   [
+    "Recommendations on Postoperative Activities After Abdominal Operations and Incisional Hernia Repair-A National and International Survey, 2021",
+    "https://pubmed.ncbi.nlm.nih.gov/34660675/"
+   ],
+   [
+    "[Convalescence after groin hernia surgery], 2022",
+    "https://pubmed.ncbi.nlm.nih.gov/35703863/"
+   ]
+  ]
+ },
+ {
+  "id": "g_back_hip_new",
+  "n": "Walk well again with a new hip",
+  "group": "comeback",
+  "scope": [
+   "mus:gluteus_medius",
+   "mus:gluteus_minimus",
+   "mus:gluteus_maximus",
+   "mus:vastus_lateralis",
+   "mus:vastus_medialis",
+   "mus:vastus_intermedius",
+   "mus:rectus_femoris",
+   "jnt:hip"
+  ],
+  "for": "people after hip replacement. Follow your team's rules about movements to avoid",
+  "needs": [
+   [
+    "s.hipabd",
+    2,
+    1.0
+   ],
+   [
+    "s.hipext",
+    2,
+    0.8
+   ],
+   [
+    "s.kneeext",
+    2,
+    0.7
+   ],
+   [
+    "b.single",
+    2,
+    0.6
+   ],
+   [
+    "a.base",
+    2,
+    0.5
+   ]
+  ],
+  "sign": "30 minutes without a limp or a stick, stairs foot over foot",
+  "weeks": [
+   8,
+   26
+  ],
+  "path": [
+   {
+    "n": "First weeks",
+    "aim": "Short walks each hour, 2 sets of 10, daily",
+    "weeks": 4,
+    "ex": [
+     "walk",
+     "glute_bridge",
+     "heel_slide",
+     "calf_raise"
+    ]
+   },
+   {
+    "n": "Strength",
+    "aim": "3 sets of 8 to 12, 2 to 3 days",
+    "weeks": 8,
+    "ex": [
+     "sit_to_stand",
+     "side_leg_raise",
+     "step_up",
+     "band_walk"
+    ]
+   },
+   {
+    "n": "Heavier",
+    "aim": "3 sets of 6 to 10, one leg at a time",
+    "weeks": 8,
+    "ex": [
+     "hip_thrust",
+     "split_squat",
+     "single_leg_calf_raise",
+     "suitcase_carry",
+     "balance"
+    ]
+   }
+  ],
+  "dose": "Daily walks, strength 2 to 3 days a week for 6 months",
+  "mistakes": [
+   "Leaving the stick at home while you still limp",
+   "Stopping once walking is fine"
+  ],
+  "stirs": [
+   [
+    "cond:gluteal tendinopathy",
+    1.3
+   ],
+   [
+    "cond:low back pain",
+    1.1
+   ]
+  ],
+  "helps": [
+   "the other hip",
+   "falls"
+  ],
+  "ev": "moderate",
+  "src": [
+   [
+    "Evaluation of Exercise Interventions and Outcomes After Hip Arthroplasty: A Systematic Review and Meta-analysis, 2021",
+    "https://pubmed.ncbi.nlm.nih.gov/33635329/"
+   ],
+   [
+    "Effects of progressive resistance training for early postoperative fast-track total hip or knee arthroplasty: A systematic review and meta-analysis, 2021",
+    "https://pubmed.ncbi.nlm.nih.gov/33715964/"
+   ]
+  ]
+ },
+ {
+  "id": "g_back_knee_new",
+  "n": "Get going again with a new knee",
+  "group": "comeback",
+  "scope": [
+   "mus:vastus_lateralis",
+   "mus:vastus_medialis",
+   "mus:vastus_intermedius",
+   "mus:rectus_femoris",
+   "mus:long_head_of_biceps_femoris",
+   "mus:short_head_of_biceps_femoris",
+   "mus:semitendinosus",
+   "mus:semimembranosus",
+   "mus:soleus",
+   "mus:medial_head_of_gastrocnemius",
+   "mus:lateral_head_of_gastrocnemius",
+   "mus:gluteus_maximus",
+   "jnt:knee"
+  ],
+  "for": "people after knee replacement",
+  "needs": [
+   [
+    "s.kneeext",
+    2,
+    1.0
+   ],
+   [
+    "m.kneebend",
+    2,
+    0.8
+   ],
+   [
+    "s.calf",
+    2,
+    0.4
+   ],
+   [
+    "a.base",
+    2,
+    0.5
+   ],
+   [
+    "b.single",
+    2,
+    0.5
+   ]
+  ],
+  "sign": "Knee straight, bend past 110 degrees, stairs foot over foot",
+  "weeks": [
+   10,
+   36
+  ],
+  "path": [
+   {
+    "n": "First weeks",
+    "aim": "Straighten and bend, 4 times a day, ice and short walks",
+    "weeks": 4,
+    "ex": [
+     "heel_slide",
+     "heel_dig",
+     "thigh_squeeze",
+     "walk"
+    ]
+   },
+   {
+    "n": "Strength",
+    "aim": "3 sets of 8 to 12, 3 days",
+    "weeks": 8,
+    "ex": [
+     "sit_to_stand",
+     "chair_extension",
+     "step_up",
+     "calf_raise",
+     "hamstring_slide"
+    ]
+   },
+   {
+    "n": "Heavier",
+    "aim": "3 sets of 6 to 10",
+    "weeks": 10,
+    "ex": [
+     "goblet_squat",
+     "split_squat",
+     "step_down",
+     "band_knee_extension",
+     "balance"
+    ]
+   }
+  ],
+  "dose": "Movement daily, strength 3 days a week, front thigh above all",
+  "mistakes": [
+   "A pillow under the knee all day",
+   "Too gentle for too long",
+   "Hot, red knee with fever ignored"
+  ],
+  "stirs": [
+   [
+    "cond:patellofemoral pain",
+    1.3
+   ],
+   [
+    "cond:iliotibial band syndrome",
+    1.2
+   ]
+  ],
+  "helps": [
+   "stairs",
+   "the other knee"
+  ],
+  "ev": "strong",
+  "src": [
+   [
+    "Physical Therapist Management of Total Knee Arthroplasty, 2020",
+    "https://pubmed.ncbi.nlm.nih.gov/32542403/"
+   ],
+   [
+    "Effects of progressive resistance training for early postoperative fast-track total hip or knee arthroplasty: A systematic review and meta-analysis, 2021",
+    "https://pubmed.ncbi.nlm.nih.gov/33715964/"
+   ]
+  ]
+ },
+ {
+  "id": "g_back_cuff_op",
+  "n": "Use my arm again after shoulder surgery",
+  "group": "comeback",
+  "scope": [
+   "mus:supraspinatus",
+   "mus:infraspinatus",
+   "mus:teres_minor",
+   "mus:subscapularis",
+   "mus:clavicular_part_of_deltoid",
+   "mus:acromial_part_of_deltoid",
+   "mus:scapular_spinal_part_of_deltoid",
+   "mus:serratus_anterior",
+   "mus:descending_part_of_trapezius",
+   "mus:transverse_part_of_trapezius",
+   "mus:ascending_part_of_trapezius",
+   "mus:rhomboid_major",
+   "mus:rhomboid_minor",
+   "jnt:glenohumeral"
+  ],
+  "for": "people after a cuff repair, on their surgeon's timetable",
+  "needs": [
+   [
+    "m.overhead",
+    2,
+    0.9
+   ],
+   [
+    "s.cuffout",
+    2,
+    0.9
+   ],
+   [
+    "s.scap",
+    2,
+    0.6
+   ],
+   [
+    "t.cufftendon",
+    2,
+    0.8
+   ],
+   [
+    "s.press",
+    1,
+    0.4
+   ]
+  ],
+  "sign": "Hand to the top shelf with 2 kg, and you sleep on that side",
+  "weeks": [
+   20,
+   52
+  ],
+  "path": [
+   {
+    "n": "Protect",
+    "aim": "Sling as told, hand, elbow and blade moves, helped arm lifts when allowed",
+    "weeks": 6,
+    "ex": [
+     "light_raise",
+     "wall_slide"
+    ]
+   },
+   {
+    "n": "Own power",
+    "aim": "Lift without help, light, from about week 6 to 12",
+    "weeks": 6,
+    "ex": [
+     "wall_slide",
+     "band_turnout",
+     "wall_press"
+    ]
+   },
+   {
+    "n": "Strength",
+    "aim": "Bands, then weights, from about week 12",
+    "weeks": 14,
+    "ex": [
+     "band_turnout",
+     "one_arm_row",
+     "push_up_incline",
+     "prone_y",
+     "overhead_press"
+    ]
+   }
+  ],
+  "dose": "Short sessions daily at first, strength 3 days a week later",
+  "mistakes": [
+   "Lifting the shopping in week 5",
+   "Pain at night after each session, ignored"
+  ],
+  "stirs": [
+   [
+    "cond:adhesive capsulitis",
+    1.6
+   ],
+   [
+    "cond:biceps tendinopathy",
+    1.3
+   ]
+  ],
+  "helps": [
+   "work and sport overhead"
+  ],
+  "ev": "moderate",
+  "src": [
+   [
+    "Effectiveness of early versus delayed rehabilitation following rotator cuff repair: Systematic review and meta-analyses, 2021",
+    "https://pubmed.ncbi.nlm.nih.gov/34048450/"
+   ],
+   [
+    "Rotator Cuff Tendinopathy Diagnosis, Nonsurgical Medical Care, and Rehabilitation: A Clinical Practice Guideline, 2025",
+    "https://pubmed.ncbi.nlm.nih.gov/40165544/"
+   ]
+  ]
+ },
+ {
+  "id": "g_back_heart",
+  "n": "Get fit again after a heart event",
+  "group": "comeback",
+  "scope": [
+   "org:heart",
+   "sys:circulation",
+   "mus:vastus_lateralis",
+   "mus:vastus_medialis",
+   "mus:vastus_intermedius",
+   "mus:rectus_femoris",
+   "mus:gluteus_maximus"
+  ],
+  "for": "people after a heart attack, stent or bypass, cleared and in a heart rehab program",
+  "needs": [
+   [
+    "a.base",
+    2,
+    1.0
+   ],
+   [
+    "s.kneeext",
+    2,
+    0.5
+   ],
+   [
+    "r.stress",
+    2,
+    0.5
+   ],
+   [
+    "c.fat",
+    2,
+    0.4
+   ],
+   [
+    "r.sleep",
+    2,
+    0.4
+   ]
+  ],
+  "sign": "30 minutes brisk on 5 days, without chest pain and without fear",
+  "weeks": [
+   8,
+   30
+  ],
+  "path": [
+   {
+    "n": "With a team",
+    "aim": "Watched sessions, 2 to 3 a week, plus easy walks",
+    "weeks": 6,
+    "ex": [
+     "walk",
+     "sit_to_stand",
+     "wall_press"
+    ]
+   },
+   {
+    "n": "On your own too",
+    "aim": "20 to 30 minutes, 4 days, light strength twice",
+    "weeks": 8,
+    "ex": [
+     "walk",
+     "step_up",
+     "band_row",
+     "push_up_incline"
+    ]
+   },
+   {
+    "n": "Keep it for life",
+    "aim": "150 minutes a week, 2 strength days",
+    "weeks": 12,
+    "ex": [
+     "walk",
+     "goblet_squat",
+     "one_arm_row",
+     "calf_raise"
+    ]
+   }
+  ],
+  "dose": "Most days, at the effort your team set. Chest pain, faintness or a racing heart: stop and call",
+  "mistakes": [
+   "Skipping rehab",
+   "Heavy lifts with held breath"
+  ],
+  "stirs": [
+   [
+    "cond:low back pain",
+    1.1
+   ]
+  ],
+  "helps": [
+   "longer, freer life",
+   "mood"
+  ],
+  "ev": "strong",
+  "src": [
+   [
+    "Exercise-based cardiac rehabilitation for coronary heart disease, 2021",
+    "https://pubmed.ncbi.nlm.nih.gov/34741536/"
+   ],
+   [
+    "World Health Organization 2020 guidelines on physical activity and sedentary behaviour, 2020",
+    "https://pubmed.ncbi.nlm.nih.gov/33239350/"
+   ]
+  ]
+ },
+ {
+  "id": "g_back_long_illness",
+  "n": "Get my strength back after a long illness",
+  "group": "comeback",
+  "scope": [
+   "mus:vastus_lateralis",
+   "mus:vastus_medialis",
+   "mus:vastus_intermedius",
+   "mus:rectus_femoris",
+   "mus:gluteus_maximus",
+   "mus:latissimus_dorsi",
+   "mus:teres_major",
+   "org:heart"
+  ],
+  "for": "people after flu, pneumonia, intensive care or COVID. If effort makes you crash for days, use the pacing path and see a doctor",
+  "needs": [
+   [
+    "a.base",
+    1,
+    1.0
+   ],
+   [
+    "s.kneeext",
+    1,
+    0.9
+   ],
+   [
+    "r.fuel",
+    2,
+    0.7
+   ],
+   [
+    "r.sleep",
+    2,
+    0.6
+   ],
+   [
+    "c.muscle",
+    1,
+    0.5
+   ]
+  ],
+  "sign": "A normal day at work or home with something left in the evening",
+  "weeks": [
+   6,
+   40
+  ],
+  "path": [
+   {
+    "n": "Small bits",
+    "aim": "2 to 5 minutes, several times a day, rest before you must",
+    "weeks": 3,
+    "ex": [
+     "sit_to_stand",
+     "walk",
+     "heel_slide"
+    ]
+   },
+   {
+    "n": "Add with care",
+    "aim": "One thing at a time, only if the last 3 days were fine",
+    "weeks": 6,
+    "ex": [
+     "walk",
+     "band_row",
+     "glute_bridge",
+     "calf_raise"
+    ]
+   },
+   {
+    "n": "Build",
+    "aim": "2 strength days, 20 to 30 minutes of easy walks",
+    "weeks": 10,
+    "ex": [
+     "goblet_squat",
+     "one_arm_row",
+     "push_up_incline",
+     "step_up"
+    ]
+   }
+  ],
+  "dose": "By symptoms, not by plan. A crash the day after means halve it",
+  "mistakes": [
+   "Pushing through crashes",
+   "No protein, no appetite plan"
+  ],
+  "stirs": [
+   [
+    "cond:delayed onset muscle soreness",
+    1.4
+   ]
+  ],
+  "helps": [
+   "mood",
+   "independence"
+  ],
+  "ev": "moderate",
+  "src": [
+   [
+    "Effect of pulmonary rehabilitation for patients with long COVID-19: a systematic review and meta-analysis of randomized controlled trials, 2025",
+    "https://pubmed.ncbi.nlm.nih.gov/40083165/"
+   ],
+   [
+    "Standard of care for rehabilitation in critical illness, 2026",
+    "https://pubmed.ncbi.nlm.nih.gov/42059920/"
+   ],
+   [
+    "Myalgic encephalomyelitis (or encephalopathy)/chronic fatigue syndrome: diagnosis and management, NICE guideline NG206, 2021",
+    "https://www.nice.org.uk/guidance/ng206"
+   ]
+  ]
+ },
+ {
+  "id": "g_back_cancer",
+  "n": "Feel strong again after cancer treatment",
+  "group": "comeback",
+  "scope": [
+   "sys:whole",
+   "mus:vastus_lateralis",
+   "mus:vastus_medialis",
+   "mus:vastus_intermedius",
+   "mus:rectus_femoris",
+   "mus:latissimus_dorsi",
+   "mus:teres_major",
+   "org:heart"
+  ],
+  "for": "people during or after treatment, with an okay from their team",
+  "needs": [
+   [
+    "a.base",
+    2,
+    1.0
+   ],
+   [
+    "c.muscle",
+    2,
+    0.7
+   ],
+   [
+    "r.sleep",
+    2,
+    0.5
+   ],
+   [
+    "r.stress",
+    2,
+    0.5
+   ],
+   [
+    "s.kneeext",
+    2,
+    0.5
+   ]
+  ],
+  "sign": "Three sessions of 30 minutes a week and less tiredness than 3 months ago",
+  "weeks": [
+   8,
+   26
+  ],
+  "path": [
+   {
+    "n": "Gentle start",
+    "aim": "10 minutes of walking, 3 to 5 days",
+    "weeks": 3,
+    "ex": [
+     "walk",
+     "sit_to_stand",
+     "wall_press"
+    ]
+   },
+   {
+    "n": "Both kinds",
+    "aim": "30 minutes easy cardio 3 days, strength 2 days",
+    "weeks": 8,
+    "ex": [
+     "walk",
+     "goblet_squat",
+     "band_row",
+     "push_up_incline"
+    ]
+   },
+   {
+    "n": "Build",
+    "aim": "2 to 3 sets of 8 to 15, slow steps up",
+    "weeks": 10,
+    "ex": [
+     "romanian_deadlift",
+     "one_arm_row",
+     "overhead_press",
+     "step_up"
+    ]
+   }
+  ],
+  "dose": "3 days a week, less on treatment days",
+  "mistakes": [
+   "All rest because of tiredness",
+   "Heavy lifts with bone spread without advice"
+  ],
+  "stirs": [
+   [
+    "cond:delayed onset muscle soreness",
+    1.2
+   ]
+  ],
+  "helps": [
+   "tiredness, sleep, mood"
+  ],
+  "ev": "strong",
+  "src": [
+   [
+    "Exercise Guidelines for Cancer Survivors: Consensus Statement from International Multidisciplinary Roundtable, 2019",
+    "https://pubmed.ncbi.nlm.nih.gov/31626055/"
+   ]
+  ]
+ },
+ {
+  "id": "g_back_wrist",
+  "n": "Get my wrist back after a break",
+  "group": "comeback",
+  "scope": [
+   "mus:extensor_carpi_radialis_brevis",
+   "mus:extensor_carpi_radialis_longus",
+   "mus:flexor_carpi_radialis",
+   "mus:flexor_digitorum_profundus",
+   "mus:humero_ulnar_head_of_flexor_digitorum_superficialis",
+   "mus:flexor_pollicis_longus",
+   "jnt:wrist"
+  ],
+  "for": "people out of the cast or splint and cleared to move",
+  "needs": [
+   [
+    "m.wrist",
+    2,
+    1.0
+   ],
+   [
+    "s.grip",
+    2,
+    0.9
+   ],
+   [
+    "s.wrist",
+    2,
+    0.7
+   ],
+   [
+    "t.bone",
+    2,
+    0.4
+   ]
+  ],
+  "sign": "Push up from a chair and carry a full bag without pain",
+  "weeks": [
+   6,
+   24
+  ],
+  "path": [
+   {
+    "n": "Move",
+    "aim": "Wrist, fingers and palm turns, 5 times a day",
+    "weeks": 3,
+    "ex": [
+     "wrist_flexor_stretch",
+     "wrist_extensor_stretch",
+     "wrist_hold"
+    ]
+   },
+   {
+    "n": "Light load",
+    "aim": "3 sets of 12, 0.5 to 2 kg",
+    "weeks": 4,
+    "ex": [
+     "wrist_curl_up",
+     "wrist_lower",
+     "hammer_curl",
+     "wall_press"
+    ]
+   },
+   {
+    "n": "Weight on hands",
+    "aim": "Wall, table, then floor",
+    "weeks": 6,
+    "ex": [
+     "push_up_incline",
+     "farmer_carry",
+     "push_up",
+     "plank"
+    ]
+   }
+  ],
+  "dose": "Movement daily, strength every second day",
+  "mistakes": [
+   "Guarding the hand for months",
+   "A swollen, shiny, burning hand ignored"
+  ],
+  "stirs": [
+   [
+    "cond:wrist sprain or overload",
+    1.4
+   ],
+   [
+    "cond:carpal tunnel syndrome",
+    1.5
+   ]
+  ],
+  "helps": [
+   "bone check after a small fall"
+  ],
+  "ev": "moderate",
+  "src": [
+   [
+    "Rehabilitation for distal radial fractures in adults, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/26403335/"
+   ],
+   [
+    "Comparing Supervised Physical Therapy to Home Exercise Programs in Patients With Distal Radius Fractures: A Systematic Review With Meta-Analysis of Randomized Clinical Trials, 2026",
+    "https://pubmed.ncbi.nlm.nih.gov/41764173/"
+   ]
+  ]
+ }
+]

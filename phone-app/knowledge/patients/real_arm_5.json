@@ -1,0 +1,728 @@
+[
+ {
+  "id": "PMC13839588",
+  "title": "\"Double Trouble\": Bilateral Wrist Ganglion Cysts Managed with Sequential Surgical Excision - A Rare Case Report and Literature Review",
+  "year": 2026,
+  "lic": "CC BY-NC",
+  "area": "wrist",
+  "age": 39,
+  "sex": "f",
+  "who": [
+   "wh.hands"
+  ],
+  "where": {
+   "wrist": 1
+  },
+  "side": "both",
+  "yes": [
+   "on.gradual",
+   "ti.long",
+   "fe.ache",
+   "sp.both",
+   "si.lump",
+   "wo.bendwrist",
+   "wo.press",
+   "si.short"
+  ],
+  "no": [
+   "on.fall",
+   "ge.fever",
+   "be.antiinf",
+   "si.skin"
+  ],
+  "text": "A 39-year-old woman whose job means repeated work with both wrists has had sore wrists for six months, about 6 out of 10. First a lump came up on the back of the right wrist, towards the thumb, and slowly grew. Some weeks later a smaller one appeared on the palm side of the left wrist. Both are soft and springy, a bit sore to press, and the skin slides freely over them. The right one hurts now and then, mostly when she bends the wrist back, which it does a little less far than the other, and her grip there is slightly weaker. She had no blow, no fever and no other illness. Anti-inflammatory tablets hardly helped.",
+  "dx": "Ganglion cysts of both wrists",
+  "accept": [
+   "wrist ganglion",
+   "dorsal wrist ganglion",
+   "synovial cyst of the wrist"
+  ],
+  "group": "harmless lump at the wrist",
+  "how": "Scans, surgery and the tissue under the microscope",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "The cysts were cut out, one side after the other. No pain, normal use and no return on ultrasound.",
+  "weeks": 26
+ },
+ {
+  "id": "PMC7535877",
+  "title": "Cheiralgia Paresthetica or Superficial Radial Sensory Mononeuropathy: A Simple Diagnosis, A Simple Solution, and a Side Note on the Pathophysiology of the Tinel Sign",
+  "year": 2020,
+  "lic": "CC BY",
+  "area": "wrist",
+  "age": 47,
+  "sex": "m",
+  "who": [
+   "wh.hands",
+   "wh.racket",
+   "ge.diabetes"
+  ],
+  "where": {
+   "wristthumb": 1,
+   "thumb": 0.8,
+   "forearm": 0.4
+  },
+  "side": "left",
+  "yes": [
+   "on.fall",
+   "on.repeat",
+   "ti.weeks",
+   "fe.electric",
+   "fe.tingle",
+   "sp.finger",
+   "sp.thumbside",
+   "wo.bendwrist",
+   "wo.touch",
+   "wo.press",
+   "si.tapnerve"
+  ],
+  "no": [
+   "fe.weak",
+   "si.wasted",
+   "si.wkgrip",
+   "be.antiinf",
+   "si.wktriceps"
+  ],
+  "text": "A 47-year-old stone carver has held granite blocks with his bare left hand and hit them with a chisel in the right for thirty years. More than once the chisel slipped and struck his left forearm just above the wrist on the thumb side. For a month he has had painful tingling when he bends that wrist to either side at work, and when he rolls the forearm over in a golf swing. Electric jolts run over the thumb side of the wrist, the back of the thumb and the web next to it. The skin there feels unpleasant to touch. There is one sore spot three centimetres above the wrist; tapping it shoots into the thumb and index finger. His hand is fully strong. Two kinds of anti-inflammatory tablets did nothing.",
+  "dx": "Irritated skin nerve on the thumb side of the wrist (superficial radial nerve, Wartenberg syndrome)",
+  "accept": [
+   "cheiralgia paresthetica",
+   "wartenberg syndrome",
+   "superficial radial neuropathy",
+   "radial sensory nerve entrapment"
+  ],
+  "group": "nerve pinched or irritated at the wrist",
+  "how": "Tapping sign, feeling changed only in that nerve's skin area, pain gone after numbing the nerve",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "One numbing injection next to the nerve. No pain at one month.",
+  "weeks": 4
+ },
+ {
+  "id": "PMC11440070",
+  "title": "Physiotherapy Rehabilitation of Scapholunate Ligament Instability Following Ganglion Cyst in a Recreational Basketball Player: A Case Report",
+  "year": 2024,
+  "lic": "CC BY",
+  "area": "wrist",
+  "age": 25,
+  "sex": "m",
+  "who": [
+   "wh.jumper",
+   "wh.lifter"
+  ],
+  "where": {
+   "wrist": 1
+  },
+  "side": "left",
+  "yes": [
+   "on.twist",
+   "ti.long",
+   "ti.worsening",
+   "sp.wide",
+   "wo.grip",
+   "wo.lift",
+   "wo.press",
+   "si.lump",
+   "si.short",
+   "si.wkgrip",
+   "be.rest"
+  ],
+  "no": [
+   "si.swell",
+   "ti.constant"
+  ],
+  "text": "A 25-year-old man who plays basketball for fun twisted his left wrist at a gym machine about five months ago. It was mildly sore for two months and he took painkillers. Then he missed a step on the stairs, grabbed a bar to stop the fall and twisted the same wrist again, and since then it is clearly worse. When he went back to the gym he could hardly grip or lift weights. The whole wrist aches with use and is quiet at rest. The sorest place is in the middle of the back of the wrist, and he can feel a small lump there. The wrist bends less far than the other one and his grip is weaker. It is not puffy. Ice did not solve it.",
+  "dx": "Loose or sprained scapholunate ligament of the wrist, with a ganglion cyst",
+  "accept": [
+   "scapholunate ligament injury",
+   "scapholunate instability",
+   "wrist sprain",
+   "carpal instability"
+  ],
+  "group": "wrist ligament or cartilage injury",
+  "how": "MRI",
+  "urgent": 1,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "A physiotherapy program with gentle joint movement, grip and forearm strength work improved pain and use.",
+  "weeks": 8
+ },
+ {
+  "id": "PMC8405909",
+  "title": "Non-union in a hook of hamate fracture of a skeletally immature baseball player",
+  "year": 2021,
+  "lic": "CC BY-NC-ND",
+  "area": "wrist",
+  "age": 12,
+  "sex": "m",
+  "who": [
+   "wh.child",
+   "wh.thrower"
+  ],
+  "where": {
+   "wristlittle": 1,
+   "palm": 0.6
+  },
+  "side": "left",
+  "yes": [
+   "on.fall",
+   "ti.weeks",
+   "ti.comesgoes",
+   "wo.grip",
+   "wo.press",
+   "si.swellslow",
+   "si.wkgrip",
+   "si.bony",
+   "si.fullfree"
+  ],
+  "no": [
+   "fe.tingle",
+   "fe.numb",
+   "si.red",
+   "si.wasted",
+   "si.tapnerve",
+   "si.wristflex"
+  ],
+  "text": "Three months ago a 12-year-old boy hit a ball hard at baseball practice and at once had pain in his left wrist. The little finger side swelled up and he could not move it well. At the hospital he was told it was a sprain. He wore a brace for five weeks and did exercises, but the pain on that side keeps coming back. When he grips the bat his hand feels weak and it hurts. The base of the palm on the little finger side is sore to press, and pulling with the ring and little finger bent hurts there. The wrist now moves all the way, looks normal, and nothing tingles or is numb.",
+  "dx": "Broken hook of the hamate bone that has not healed",
+  "accept": [
+   "hook of hamate fracture",
+   "hamate fracture",
+   "hamate nonunion"
+  ],
+  "group": "broken bone in the wrist or hand",
+  "how": "MRI after two normal X-rays, then surgery",
+  "urgent": 1,
+  "ordinary": false,
+  "first_wrong": "wrist sprain",
+  "fix": "The loose piece of bone was taken out. No pain and full grip at six weeks, back to baseball, still fine at two years.",
+  "weeks": 6
+ },
+ {
+  "id": "PMC12857580",
+  "title": "Ultrasound-Guided Percutaneous Tenotomy for Trigger Finger: A Minimally Invasive Office-Based Case",
+  "year": 2025,
+  "lic": "CC BY",
+  "area": "hand",
+  "age": 70,
+  "sex": "m",
+  "who": [],
+  "where": {
+   "fingers": 1,
+   "palm": 0.7
+  },
+  "side": "left",
+  "yes": [
+   "ti.long",
+   "fe.catch",
+   "wo.fingerbend",
+   "wo.press",
+   "si.tendon",
+   "si.activeonly"
+  ],
+  "no": [
+   "on.fall",
+   "fe.numb",
+   "fe.tingle",
+   "ti.mornshort",
+   "ti.mornlong"
+  ],
+  "text": "For several months the index and middle finger of a 70-year-old man's left hand have been catching when he bends them, and it hurts, 7 out of 10. The middle finger is the worse one: at times it stays bent and he has to pull it straight with the other hand. In the palm, at the base of both fingers, there is a sore spot. He did not injure the hand. The fingers are not numb, nothing tingles, and they are not stiff in the morning. A cortisone shot made the pain less but the catching stayed.",
+  "dx": "Trigger finger of the index and middle finger (stenosing tenosynovitis)",
+  "accept": [
+   "trigger finger",
+   "stenosing flexor tenosynovitis",
+   "A1 pulley thickening"
+  ],
+  "group": "tendon problem of the hand",
+  "how": "Examination and ultrasound",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "The tight band was loosened with a needle under ultrasound in the office. No pain or catching at two weeks.",
+  "weeks": 2
+ },
+ {
+  "id": "PMC6822555",
+  "title": "A Potentially Inexpensive Diagnostic Method for A2 Pulley Ruptures",
+  "year": 2019,
+  "lic": "CC BY",
+  "area": "hand",
+  "age": 50,
+  "sex": "m",
+  "who": [
+   "wh.contact"
+  ],
+  "where": {
+   "fingers": 1,
+   "palm": 0.3
+  },
+  "side": "left",
+  "yes": [
+   "on.pop",
+   "on.stretchhard",
+   "ti.weeks",
+   "wo.fingerbend",
+   "si.short",
+   "be.press"
+  ],
+  "no": [
+   "wo.press",
+   "si.fullfree",
+   "on.gradual"
+  ],
+  "text": "Two months ago a 50-year-old man was doing jiu-jitsu when his left middle finger got caught in the other man's sleeve during a throw. He felt and heard a pop on the palm side of the finger. Since then bending the finger hurts and he cannot make a full fist: the tip of that finger stops about a centimetre short of the palm. It is not sore to press any more, and each joint of the finger can still be bent by itself. The odd thing is that when a snug ring is pushed onto the base of the finger, he can bend it all the way.",
+  "dx": "Torn A2 pulley of the middle finger (the band that holds the tendon to the bone)",
+  "accept": [
+   "finger pulley rupture",
+   "flexor tendon pulley injury",
+   "A2 pulley rupture",
+   "climber's finger"
+  ],
+  "group": "finger ligament or tendon injury",
+  "how": "Ring test and MRI",
+  "urgent": 1,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "He wore a silicone ring over the spot for three to four months. Full movement after about three months, still fine at one year.",
+  "weeks": 12
+ },
+ {
+  "id": "PMC11937632",
+  "title": "Persistent finger discomfort: Glomus tumor-a case report",
+  "year": 2025,
+  "lic": "CC BY-NC-ND",
+  "area": "hand",
+  "age": 45,
+  "sex": "m",
+  "who": [],
+  "where": {
+   "fingers": 1
+  },
+  "side": "left",
+  "yes": [
+   "ti.long",
+   "on.gradual",
+   "ti.worsening",
+   "sp.finger",
+   "fe.sharp",
+   "fe.severe",
+   "wo.cold",
+   "wo.press",
+   "si.swell"
+  ],
+  "no": [
+   "on.fall",
+   "si.red",
+   "ge.family",
+   "si.skin",
+   "be.antiinf",
+   "ge.fever"
+  ],
+  "text": "A 45-year-old man has had pain in the tip of his left ring finger for five years. It began mild, but it gets worse year by year. He can point to the exact spot, under the middle of the nail. Cold makes it much worse; cold water sets it off. Pressing that one spot with something as small as a pinhead gives a sharp, violent pain. When the blood flow to the finger is cut off with a tight band for a moment, the pain gets less. The tip is a little puffy but not red, and the skin colour is normal. He never hurt it and nobody in the family has it. He was treated for gout, without any effect, and has even thought of having the fingertip removed.",
+  "dx": "Glomus tumour under the nail of the ring finger",
+  "accept": [
+   "glomus tumor",
+   "subungual glomus tumor",
+   "small benign growth under the nail"
+  ],
+  "group": "growth in the finger",
+  "how": "Pin, cold and tight-band tests, surgery and the tissue under the microscope",
+  "urgent": 0,
+  "ordinary": false,
+  "first_wrong": "gout",
+  "fix": "The small growth was removed. The pain was gone at two weeks and did not come back in two years.",
+  "weeks": 2
+ },
+ {
+  "id": "PMC12301749",
+  "title": "Hypothenar Hammer syndrome in a young Australian male: A case report",
+  "year": 2025,
+  "lic": "CC BY-NC-ND",
+  "area": "hand",
+  "age": 20,
+  "sex": "m",
+  "who": [
+   "wh.manual",
+   "wh.vibrate",
+   "wh.hands"
+  ],
+  "where": {
+   "fingers": 1,
+   "palm": 0.6,
+   "wristlittle": 0.6
+  },
+  "side": "right",
+  "yes": [
+   "fe.numb",
+   "fe.cold",
+   "fe.ache",
+   "si.pale",
+   "si.lump",
+   "on.repeat",
+   "wo.press"
+  ],
+  "no": [
+   "ge.smoke",
+   "ge.clot",
+   "si.skin",
+   "sp.wholehand"
+  ],
+  "text": "A 20-year-old car mechanic has a right ring finger that is numb, sore and cold. It gets worse when he uses an electric drill. The tip of that finger is paler and feels colder than the others. At the base of the palm, on the little finger side, there is a swelling of about two by two centimetres that is slightly sore when pressed. When he makes a fist, presses on the thumb side of the wrist and the little finger side together and then lets go only on the little finger side, the hand stays pale for a long time. There is no sore or black spot on the finger. He does not smoke and has never had trouble with his blood.",
+  "dx": "Hypothenar hammer syndrome (blocked ulnar artery at the base of the palm)",
+  "accept": [
+   "ulnar artery thrombosis",
+   "hypothenar hammer",
+   "blocked artery in the hand"
+  ],
+  "group": "blood vessel problem of the hand",
+  "how": "Ultrasound and CT of the arteries",
+  "urgent": 2,
+  "ordinary": false,
+  "first_wrong": "a harmless cyst with a pinched nerve",
+  "fix": "As the trouble was mild he chose medicines. He did not come back for the six-month check.",
+  "weeks": 26
+ },
+ {
+  "id": "PMC11954652",
+  "title": "A Case Report on a Challenging Infection: Pyogenic Flexor Tenosynovitis",
+  "year": 2025,
+  "lic": "CC BY",
+  "area": "hand",
+  "age": 64,
+  "sex": "f",
+  "who": [],
+  "where": {
+   "fingers": 1,
+   "palm": 0.8,
+   "thumb": 0.6
+  },
+  "side": "left",
+  "yes": [
+   "on.sudden",
+   "ti.new",
+   "ti.worsening",
+   "fe.severe",
+   "fe.tingle",
+   "sp.thumbside",
+   "sp.middle",
+   "si.swell",
+   "si.short",
+   "si.stretchhurt"
+  ],
+  "no": [
+   "on.fall",
+   "ge.diabetes",
+   "ti.improving"
+  ],
+  "text": "A healthy 64-year-old woman has had pain and swelling in all the fingers of her left hand for two days. She did not cut, prick or bump it. In the last six hours the pain has shot up to 10 out of 10. The fingers are thick like sausages along their whole length and rest half bent. Trying to straighten them, even a little, is unbearable. The thumb, index and middle finger also tingle.",
+  "dx": "Pus in the tendon sheaths of the fingers (pyogenic flexor tenosynovitis)",
+  "accept": [
+   "infectious flexor tenosynovitis",
+   "septic tenosynovitis",
+   "tendon sheath infection",
+   "deep hand infection"
+  ],
+  "group": "infection of the hand",
+  "how": "High blood markers, pus at surgery, Staphylococcus aureus grew from it",
+  "urgent": 3,
+  "ordinary": false,
+  "first_wrong": null,
+  "fix": "Urgent surgery to open and rinse the sheaths, then antibiotics for over a month and hand therapy. Normal movement and feeling at one year.",
+  "weeks": 52
+ },
+ {
+  "id": "PMC11867299",
+  "title": "Acute bilateral the thumb ulnar collateral ligament rupture: A case report",
+  "year": 2025,
+  "lic": "CC BY-NC-ND",
+  "area": "hand",
+  "age": 29,
+  "sex": "f",
+  "who": [
+   "wh.contact"
+  ],
+  "where": {
+   "thumb": 1
+  },
+  "side": "both",
+  "yes": [
+   "on.fall",
+   "on.stretchhard",
+   "ti.new",
+   "sp.both",
+   "si.swell",
+   "si.jointline",
+   "wo.pinch",
+   "wo.grip",
+   "wo.press",
+   "si.wkpinch",
+   "fe.loose"
+  ],
+  "no": [
+   "si.short",
+   "si.pale",
+   "si.numbpatch"
+  ],
+  "text": "A week ago a 29-year-old woman was fighting in a taekwondo match and put a hand in front of a kick. The foot bent her thumb hard away from the hand. She fought on, and in the next round the same thing happened to the other thumb. Since then both thumbs are swollen and sore at the big knuckle, on the side facing the index finger, and holding or gripping things is difficult. Bringing the thumb against the fingers has little strength. When someone gently pushes the thumb outward, it wobbles away further than it should. She can still bend and straighten both thumbs, and the skin feels normal.",
+  "dx": "Torn inner side band of both thumbs (ulnar collateral ligament rupture, skier's thumb)",
+  "accept": [
+   "skier's thumb",
+   "gamekeeper's thumb",
+   "ulnar collateral ligament tear of the thumb",
+   "thumb sprain"
+  ],
+  "group": "sprained or torn thumb ligament",
+  "how": "Wobble test, X-ray under stress and MRI",
+  "urgent": 2,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "Both ligaments were sewn in one operation, six weeks in casts, then exercises. Full movement and normal grip at six months.",
+  "weeks": 26
+ },
+ {
+  "id": "PMC11180490",
+  "title": "Comprehensive Physiotherapy Rehabilitation in a 25-Year-Old Female With Nonspecific Low Back Pain: A Case Report",
+  "year": 2024,
+  "lic": "CC BY",
+  "area": "lowback",
+  "age": 25,
+  "sex": "f",
+  "who": [],
+  "where": {
+   "lower-back": 1
+  },
+  "side": "both",
+  "yes": [
+   "on.lift",
+   "ti.weeks",
+   "ti.worsening",
+   "sp.both",
+   "wo.sit",
+   "wo.stand",
+   "wo.bend",
+   "wo.lift",
+   "wo.press",
+   "be.rest",
+   "si.muscle",
+   "si.short"
+  ],
+  "no": [
+   "sp.backthigh",
+   "sp.belowknee",
+   "si.slump"
+  ],
+  "text": "A 25-year-old nursing student has had pain across her lower back for three months, since she lifted something heavy. It has slowly got worse: 4 out of 10 at rest and 7 when she is active. Sitting or standing for long, bending forward and lifting bring it on, and rest eases it. She cannot stay in one position for long. The thick cords on both sides of the spine are tight and sore, and her back bends much less than it used to. Nothing goes down the legs, and slumping with a leg stretched out does not cause leg pain. A week of tablets did not help.",
+  "dx": "Non-specific low back pain with tight back muscles",
+  "accept": [
+   "mechanical low back pain",
+   "lumbar strain",
+   "muscular low back pain",
+   "simple back pain"
+  ],
+  "group": "ordinary low back pain",
+  "how": "Normal X-ray, no nerve signs, and improvement with exercises",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "Four weeks of heat, stretching, trunk strength work and home exercises: less pain and more movement.",
+  "weeks": 4
+ },
+ {
+  "id": "PMC13142766",
+  "title": "Conservative Treatment of Anteriorly Angulated Post-traumatic Coccydynia: A Case Report",
+  "year": 2026,
+  "lic": "CC BY",
+  "area": "lowback",
+  "age": 34,
+  "sex": "f",
+  "who": [],
+  "where": {
+   "tailbone": 1
+  },
+  "side": "both",
+  "yes": [
+   "on.fall",
+   "sp.none",
+   "sp.finger",
+   "wo.sit",
+   "wo.risechair",
+   "wo.press",
+   "si.bony"
+  ],
+  "no": [
+   "be.antiinf",
+   "fe.numb",
+   "fe.weak",
+   "sp.belowknee",
+   "si.jointline"
+  ],
+  "text": "A 34-year-old teacher fell on her bottom. About a month later a pain set in right at the lowest tip of her spine, between the buttocks, and it has not gone away. It stays in that one spot, 7 out of 10. Sitting for long is the worst, and so is changing position, such as getting up from a chair. Pressing on the tip gives exactly her pain. The low back and the joints at the back of the pelvis are not sore. Her legs are strong and feel normal. A week of anti-inflammatory tablets twice a day did not help. She has had two children, both by caesarean.",
+  "dx": "Tailbone pain after a fall (post-traumatic coccydynia) with a bent tailbone",
+  "accept": [
+   "coccydynia",
+   "coccygodynia",
+   "coccyx pain",
+   "bruised or bent coccyx"
+  ],
+  "group": "tailbone pain",
+  "how": "Pain on pressing the tip, and a side X-ray showing the bend",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "A U-shaped cushion, less sitting, pain-easing physiotherapy and exercises. Pain went from 7 to 2 at three months.",
+  "weeks": 12
+ },
+ {
+  "id": "PMC8827249",
+  "title": "Change in Pelvic Incidence Associated With Sacroiliac Joint Dysfunction: A Case Report",
+  "year": 2022,
+  "lic": "CC BY-NC",
+  "area": "lowback",
+  "age": 47,
+  "sex": "f",
+  "who": [
+   "wh.desk",
+   "wh.runner"
+  ],
+  "where": {
+   "gluteal-maximus": 1,
+   "sacrum": 0.7,
+   "lower-back": 0.6
+  },
+  "side": "right",
+  "yes": [
+   "on.posture",
+   "ti.weeks",
+   "ti.worsening",
+   "fe.ache",
+   "fe.severe",
+   "sp.backthigh",
+   "wo.sit",
+   "wo.stand",
+   "wo.oneleg",
+   "wo.arch",
+   "wo.press",
+   "be.move",
+   "be.stretch",
+   "be.standwalk",
+   "si.limp"
+  ],
+  "no": [
+   "be.antiinf",
+   "fe.weak",
+   "si.numbpatch"
+  ],
+  "text": "A 47-year-old bank worker who used to run marathons has had pain in her right buttock and low back for about two months. It crept up while she worked from home and sat a lot. At first a walk or gentle stretching took it away. Now it is up to 8 or 9 out of 10, shoots down the back of the right thigh, and she limps and uses a stick. Sitting at the laptop is very hard. Standing on the right leg, leaning to that side or bending back brings it on. The sorest spot is beside the dimple at the back of the pelvis on the right. Her legs are strong and nothing is numb. Painkillers and a month of physiotherapy did not help. Half a year ago she pulled a muscle in that buttock, which was gone in two days.",
+  "dx": "Irritated sacroiliac joint on the right (sacroiliac joint dysfunction)",
+  "accept": [
+   "sacroiliac joint pain",
+   "SI joint dysfunction",
+   "sacroiliitis from overload"
+  ],
+  "group": "ordinary low back or pelvic joint pain",
+  "how": "Three positive pelvic joint tests, X-ray change at that joint, normal lumbar MRI",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "Joint adjustments, soft tissue work and exercises. Pain was 2 out of 10 after a month and later gone.",
+  "weeks": 26
+ },
+ {
+  "id": "PMC12947956",
+  "title": "A Case Report of Deep Gluteal Syndrome Secondary to Piriformis Enthesopathy Successfully Treated With Ultrasound-Guided Dextrose Prolotherapy",
+  "year": 2026,
+  "lic": "CC BY",
+  "area": "hip",
+  "age": 45,
+  "sex": "m",
+  "who": [
+   "wh.manual"
+  ],
+  "where": {
+   "gluteal-maximus": 1,
+   "hamstring-biceps-femoris": 0.5
+  },
+  "side": "left",
+  "yes": [
+   "ti.long",
+   "sp.backthigh",
+   "fe.tingle",
+   "wo.sit",
+   "wo.stand",
+   "si.stretchhurt",
+   "si.resist"
+  ],
+  "no": [
+   "si.legraise",
+   "fe.weak"
+  ],
+  "text": "A 45-year-old man who worked as a trainer and labourer has had pain deep in his left buttock for more than five years, with tingling that runs down the back of the thigh. After ten minutes of sitting or standing it is so strong that he has to change position, and he has not been able to keep a job for years. Pulling the bent knee across the body towards the other shoulder brings the pain on, and so does pushing the knee outward against resistance. Lifting the straight leg while lying on his back does not. The legs are strong. He was treated for a worn disc with injections in the back, exercises and needles, without any change.",
+  "dx": "Deep gluteal syndrome (sciatic nerve irritated by the piriformis at its attachment)",
+  "accept": [
+   "piriformis syndrome",
+   "sciatic nerve entrapment",
+   "piriformis tendinopathy"
+  ],
+  "group": "nerve pinched in the buttock",
+  "how": "Four positive buttock tests, negative leg raise, imaging of the tendon attachment, and relief after treating it",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": "lumbar disc disease",
+  "fix": "Six sugar-water injections at the tendon, two weeks apart. Over 80 percent better, and he could work again; still so three months later.",
+  "weeks": 22
+ },
+ {
+  "id": "PMC10701787",
+  "title": "Immune-mediated resolution of a herniated lumbar disc prolapse aided by motor control exercises-a case report",
+  "year": 2023,
+  "lic": "CC BY",
+  "area": "lowback",
+  "age": 64,
+  "sex": "f",
+  "who": [
+   "wh.desk"
+  ],
+  "where": {
+   "lower-back": 1,
+   "quad-rectus-femoris": 0.9
+  },
+  "side": "left",
+  "yes": [
+   "ti.weeks",
+   "fe.severe",
+   "sp.frontthigh",
+   "sp.buttock",
+   "wo.bend",
+   "wo.press",
+   "si.short",
+   "si.stretchhurt"
+  ],
+  "no": [
+   "ge.bladder",
+   "ge.saddle",
+   "ge.weightloss",
+   "si.numbpatch",
+   "si.wkquad",
+   "fe.weak",
+   "si.legraise"
+  ],
+  "text": "A 64-year-old secretary was cleaning her house six weeks ago when she got a strong pain in her low back that also runs down the front of her left thigh. She cannot bend forward as far as usual, and the left buttock and hip are a bit sore to press. Lying on her belly and having the left knee bent up pulls on the painful front of the thigh. Lifting the straight leg while lying on her back does not bring it on. Her legs are as strong as before and nothing is numb. She passes water and stool normally, feels normal between the legs, eats well and has not lost weight.",
+  "dx": "Slipped disc at L3/L4 irritating the left L4 nerve root",
+  "accept": [
+   "lumbar disc herniation",
+   "L4 radiculopathy",
+   "femoral nerve root pain from the lumbar spine",
+   "lumbar radiculopathy"
+  ],
+  "group": "nerve pinched in the low back",
+  "how": "MRI, and a second MRI showing the disc had shrunk",
+  "urgent": 1,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "Reassurance, simple painkillers and deep trunk muscle exercises. Much less pain at three months, she could reach her toes, and the disc piece had shrunk away.",
+  "weeks": 12
+ }
+]

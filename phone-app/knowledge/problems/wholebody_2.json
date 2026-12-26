@@ -1,0 +1,1948 @@
+[
+{
+"id": "gb_doms",
+"n": "Sore all over after new exercise",
+"med": "Delayed onset muscle soreness, several muscles",
+"area": "whole",
+"st": [
+"mus:vastus_lateralis",
+"mus:gluteus_maximus",
+"mus:latissimus_dorsi",
+"mus:sternocostal_head_of_pectoralis_major"
+],
+"kind": "muscle",
+"freq": 30.0,
+"who": {
+"child": 0.4,
+"teen": 1.3,
+"young": 1.9,
+"mid": 1.2,
+"fifty": 0.7,
+"old": 0.35,
+"f": 0.95
+},
+"risk": {
+"wh.lifter": 1.6,
+"wh.inactive": 1.3
+},
+"where": {
+"quad-vastus-lateralis": 0.4,
+"gluteal-maximus": 0.35,
+"chest-lower": 0.25,
+"hamstring-biceps-femoris": 0.3,
+"calves": 0.22,
+"back-lats": 0.2,
+"triceps": 0.2,
+"biceps": 0.2
+},
+"f": {
+"sp.none": 0.1,
+"sp.both": 0.9,
+"sp.many": 0.72,
+"sp.wide": 0.7,
+"sp.finger": 0.04,
+"sp.moves": 0.03,
+"fe.ache": 0.85,
+"fe.tight": 0.55,
+"fe.stiff": 0.62,
+"fe.weak": 0.35,
+"fe.numb": 0.01,
+"fe.click": 0.02,
+"on.load": 0.93,
+"on.gradual": 0.06,
+"on.lift": 0.05,
+"on.pop": 0.01,
+"on.woke": 0.25,
+"on.stopped": 0.15,
+"ti.new": 0.98,
+"ti.long": 0.005,
+"ti.improving": 0.6,
+"ti.before": 0.7,
+"ti.warmsup": 0.65,
+"ti.night": 0.08,
+"ti.constant": 0.05,
+"wo.stairsdown": 0.5,
+"wo.squat": 0.5,
+"wo.press": 0.75,
+"be.move": 0.55,
+"si.muscle": 0.93,
+"si.stretchhurt": 0.7,
+"si.resist": 0.6,
+"si.swell": 0.08,
+"si.fullfree": 0.6,
+"ge.tired": 0.08
+},
+"tests": [],
+"urgent": 0,
+"why": "Muscles that did something new are sore for one to four days while they adapt. It is not damage you need to fear and it is not a measure of a good workout.",
+"time": [
+0.4,
+1
+],
+"helps": [
+[
+"watch",
+0.8,
+"strong"
+],
+[
+"teach",
+0.3,
+"moderate"
+],
+[
+"walk",
+0.25,
+"weak"
+],
+[
+"strong_light",
+0.25,
+"weak"
+],
+[
+"aerobic",
+0.2,
+"weak"
+],
+[
+"massage_hands",
+0.25,
+"moderate"
+],
+[
+"press",
+0.2,
+"moderate"
+],
+[
+"cold",
+0.15,
+"moderate"
+],
+[
+"heat",
+0.15,
+"weak"
+],
+[
+"stretch",
+0.0,
+"against"
+],
+[
+"load_plan",
+0.5,
+"moderate"
+],
+[
+"antiinf",
+0.1,
+"weak"
+],
+[
+"sleep",
+0.1,
+"expert"
+]
+],
+"avoid": [
+"The same hard session again while strength is clearly down",
+"Ignoring dark urine or swollen, very weak muscles"
+],
+"knock": [
+[
+"mus:vastus_lateralis",
+"weak",
+0.3,
+"strong"
+],
+[
+"gb_rhabdo",
+"raises",
+0.01,
+"weak"
+]
+],
+"alike": [
+"gb_rhabdo",
+"gb_viral_ache",
+"gb_overreach",
+"gb_statin"
+],
+"src": [
+[
+"Stretching to prevent or reduce muscle soreness after exercise, 2011",
+"https://pubmed.ncbi.nlm.nih.gov/21735398/"
+],
+[
+"Effects of different recovery and regeneration modalities on delayed-onset muscle soreness and post-exercise muscle damage markers: a systematic review and network meta-analysis, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/43005223/"
+]
+]
+},
+{
+"id": "gb_viral_ache",
+"n": "Aching all over with a virus",
+"med": "Viral myalgia",
+"area": "whole",
+"st": [
+"sys:immune",
+"mus:longissimus_thoracis",
+"mus:medial_head_of_gastrocnemius"
+],
+"kind": "infection",
+"freq": 35.0,
+"who": {
+"child": 1.2,
+"teen": 1.0,
+"young": 1.2,
+"mid": 1.1,
+"fifty": 0.9,
+"old": 0.7
+},
+"risk": {
+"wh.parent": 1.8
+},
+"where": {
+"lower-back": 0.45,
+"quad-rectus-femoris": 0.28,
+"calves": 0.25,
+"trapezius": 0.25,
+"neck:back": 0.3,
+"head": 0.35
+},
+"f": {
+"sp.none": 0.03,
+"sp.wide": 0.85,
+"sp.both": 0.85,
+"sp.many": 0.72,
+"sp.moves": 0.3,
+"sp.head": 0.4,
+"fe.ache": 0.95,
+"fe.heavy": 0.6,
+"fe.weak": 0.4,
+"fe.sharp": 0.05,
+"on.ill": 0.8,
+"on.sudden": 0.5,
+"on.load": 0.03,
+"on.gradual": 0.06,
+"on.fall": 0.005,
+"ti.new": 0.95,
+"ti.long": 0.01,
+"ti.improving": 0.5,
+"ti.constant": 0.5,
+"ti.night": 0.35,
+"ti.worsewith": 0.1,
+"wo.nothing": 0.35,
+"wo.press": 0.35,
+"be.rest": 0.5,
+"be.lie": 0.4,
+"si.swell": 0.02,
+"si.muscle": 0.7,
+"si.fullfree": 0.85,
+"ge.fever": 0.72,
+"ge.tired": 0.4,
+"ge.nightsweat": 0.25,
+"ge.headnew": 0.25,
+"ge.breathless": 0.06,
+"ge.sleepbad": 0.45
+},
+"tests": [],
+"urgent": 0,
+"why": "The defence system fights a virus and its messengers make muscles ache everywhere. It fades with the illness, usually within a week or two.",
+"time": [
+0.5,
+2
+],
+"helps": [
+[
+"watch",
+0.8,
+"moderate"
+],
+[
+"rest_short",
+0.5,
+"expert"
+],
+[
+"painkill",
+0.45,
+"moderate"
+],
+[
+"antiinf",
+0.4,
+"moderate"
+],
+[
+"sleep",
+0.3,
+"weak"
+],
+[
+"heat",
+0.15,
+"weak"
+],
+[
+"aerobic",
+-0.2,
+"expert"
+]
+],
+"avoid": [
+"Hard training while you have fever",
+"Training through chest pain or new breathlessness after a virus"
+],
+"knock": [
+[
+"gb_decond",
+"raises",
+0.15,
+"moderate"
+],
+[
+"gb_postviral",
+"raises",
+0.08,
+"moderate"
+]
+],
+"alike": [
+"gb_viral_arthritis",
+"gb_doms",
+"gb_sepsis",
+"gb_vaccine_ache"
+],
+"src": [
+[
+"Does this patient have influenza?, 2005",
+"https://pubmed.ncbi.nlm.nih.gov/15728170/"
+]
+]
+},
+{
+"id": "gb_vaccine_ache",
+"n": "Aches for a day after a vaccine",
+"med": "Post-vaccination myalgia",
+"area": "whole",
+"st": [
+"sys:immune",
+"mus:acromial_part_of_deltoid"
+],
+"kind": "immune",
+"freq": 5.0,
+"who": {
+"child": 0.8,
+"teen": 1.3,
+"young": 1.4,
+"mid": 1.2,
+"fifty": 0.9,
+"old": 0.6,
+"f": 1.25
+},
+"risk": {},
+"where": {
+"deltoid-lateral": 0.8,
+"head": 0.25,
+"lower-back": 0.2,
+"trapezius": 0.15
+},
+"f": {
+"sp.none": 0.35,
+"sp.wide": 0.5,
+"sp.many": 0.5,
+"sp.both": 0.45,
+"fe.ache": 0.92,
+"fe.heavy": 0.4,
+"fe.sharp": 0.06,
+"on.injection": 0.97,
+"on.gradual": 0.02,
+"on.load": 0.02,
+"on.ill": 0.02,
+"on.fall": 0.003,
+"ti.new": 0.99,
+"ti.long": 0.001,
+"ti.improving": 0.8,
+"ti.before": 0.4,
+"wo.press": 0.7,
+"wo.armout": 0.4,
+"wo.lieonit": 0.4,
+"si.swell": 0.25,
+"si.warm": 0.22,
+"si.red": 0.15,
+"si.muscle": 0.8,
+"si.fullfree": 0.75,
+"si.stuck": 0.01,
+"ge.fever": 0.4,
+"ge.tired": 0.15,
+"ge.headnew": 0.2,
+"be.rest": 0.4
+},
+"tests": [],
+"urgent": 0,
+"why": "The body is practising its defence, so the arm is sore and you may ache all over for a day or two. That is expected and passes by itself.",
+"time": [
+0.1,
+0.6
+],
+"helps": [
+[
+"watch",
+0.9,
+"strong"
+],
+[
+"painkill",
+0.4,
+"moderate"
+],
+[
+"range",
+0.15,
+"weak"
+],
+[
+"cold",
+0.2,
+"weak"
+],
+[
+"rest_short",
+0.2,
+"expert"
+]
+],
+"avoid": [
+"A very hard session on the day of the vaccine if you feel ill"
+],
+"knock": [
+[
+"sh_vaccine",
+"raises",
+0.01,
+"weak"
+]
+],
+"alike": [
+"gb_viral_ache",
+"sh_vaccine",
+"gb_doms"
+],
+"src": [
+[
+"Local and systemic reactogenicity of COVID-19 vaccine BNT162b2 in patients with systemic lupus erythematosus and rheumatoid arthritis, 2021",
+"https://pubmed.ncbi.nlm.nih.gov/34476603/"
+]
+]
+},
+{
+"id": "gb_postviral",
+"n": "Long-lasting tiredness after a virus",
+"med": "Long COVID or post-viral syndrome",
+"area": "whole",
+"st": [
+"sys:immune",
+"sys:energy",
+"nrv:autonomic"
+],
+"kind": "immune",
+"freq": 9.0,
+"who": {
+"child": 0.2,
+"teen": 0.6,
+"young": 0.9,
+"mid": 1.4,
+"fifty": 1.2,
+"old": 0.7,
+"f": 1.3
+},
+"risk": {
+"ge.heavy": 1.4,
+"ge.smoke": 1.2
+},
+"where": {
+"quad-rectus-femoris": 0.3,
+"lower-back": 0.3,
+"trapezius": 0.25,
+"chest-lower": 0.22,
+"calves": 0.22,
+"knees": 0.18,
+"head": 0.28
+},
+"f": {
+"sp.none": 0.06,
+"sp.wide": 0.7,
+"sp.many": 0.7,
+"sp.both": 0.7,
+"sp.moves": 0.35,
+"fe.ache": 0.75,
+"fe.heavy": 0.65,
+"fe.weak": 0.55,
+"fe.tingle": 0.22,
+"fe.stiff": 0.3,
+"on.ill": 0.92,
+"on.gradual": 0.15,
+"on.load": 0.02,
+"ti.new": 0.02,
+"ti.long": 0.8,
+"ti.comesgoes": 0.5,
+"ti.nextday": 0.62,
+"ti.warmsup": 0.06,
+"ti.back": 0.35,
+"ti.mornlong": 0.1,
+"wo.exert": 0.5,
+"wo.stairsup": 0.4,
+"wo.press": 0.3,
+"be.rest": 0.5,
+"be.antiinf": 0.1,
+"si.swell": 0.04,
+"si.fullfree": 0.85,
+"ge.tired": 0.95,
+"ge.sleepbad": 0.65,
+"ge.breathless": 0.45,
+"ge.dizzy": 0.35,
+"ge.fever": 0.06,
+"ge.headnew": 0.2,
+"ge.chestpress": 0.15,
+"ge.stress": 0.4
+},
+"tests": [],
+"urgent": 1,
+"why": "After some infections the body's energy system and nerves take months to settle. Doing a little too much can bring a setback a day or two later, so pacing comes first.",
+"time": [
+12,
+104
+],
+"helps": [
+[
+"load_plan",
+0.4,
+"moderate"
+],
+[
+"breathing",
+0.3,
+"moderate"
+],
+[
+"teach",
+0.35,
+"moderate"
+],
+[
+"aerobic",
+0.25,
+"moderate"
+],
+[
+"strong_light",
+0.25,
+"moderate"
+],
+[
+"talk",
+0.25,
+"moderate"
+],
+[
+"doctor",
+0.5,
+"expert"
+],
+[
+"sleep",
+0.2,
+"weak"
+],
+[
+"rest_short",
+0.2,
+"expert"
+],
+[
+"interval",
+-0.4,
+"moderate"
+]
+],
+"avoid": [
+"Pushing through when tiredness gets worse the day after",
+"Hard training with chest pain or a racing heart"
+],
+"knock": [
+[
+"gb_decond",
+"raises",
+0.5,
+"moderate"
+],
+[
+"gb_mecfs",
+"raises",
+0.15,
+"moderate"
+],
+[
+"gb_depress",
+"raises",
+0.25,
+"moderate"
+],
+[
+"mus:diaphragm",
+"weak",
+0.25,
+"moderate"
+]
+],
+"alike": [
+"gb_mecfs",
+"gb_fibro",
+"gb_decond",
+"gb_depress"
+],
+"src": [
+[
+"Rehabilitation in long COVID: a systematic review and meta-analysis, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/42549045/"
+],
+[
+"Effects of Exercise-Based Pulmonary Rehabilitation in Patients with Long COVID: A Systematic Review and Meta-Analysis, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/42041273/"
+]
+]
+},
+{
+"id": "gb_mecfs",
+"n": "Exhaustion that crashes after small efforts",
+"med": "Myalgic encephalomyelitis, chronic fatigue syndrome",
+"area": "whole",
+"st": [
+"sys:energy",
+"sys:immune",
+"sys:sleep"
+],
+"kind": "pain-system",
+"freq": 3.0,
+"who": {
+"child": 0.15,
+"teen": 1.0,
+"young": 1.3,
+"mid": 1.5,
+"fifty": 1.0,
+"old": 0.4,
+"f": 1.5
+},
+"risk": {
+"ge.family": 2.0
+},
+"where": {
+"quad-rectus-femoris": 0.3,
+"neck:back": 0.3,
+"trapezius": 0.28,
+"calves": 0.25,
+"head": 0.35,
+"lower-back": 0.25
+},
+"f": {
+"sp.none": 0.03,
+"sp.wide": 0.75,
+"sp.many": 0.75,
+"sp.both": 0.8,
+"sp.moves": 0.4,
+"fe.ache": 0.75,
+"fe.heavy": 0.88,
+"fe.weak": 0.65,
+"fe.stiff": 0.3,
+"on.ill": 0.62,
+"on.gradual": 0.4,
+"on.load": 0.02,
+"ti.new": 0.01,
+"ti.long": 0.98,
+"ti.nextday": 0.92,
+"ti.worsening": 0.15,
+"ti.improving": 0.05,
+"ti.back": 0.55,
+"ti.warmsup": 0.03,
+"wo.exert": 0.6,
+"wo.stand": 0.5,
+"be.rest": 0.45,
+"be.lie": 0.5,
+"be.move": 0.06,
+"si.swell": 0.03,
+"si.fullfree": 0.85,
+"ge.tired": 0.99,
+"ge.sleepbad": 0.88,
+"ge.dizzy": 0.5,
+"ge.headnew": 0.1,
+"ge.stress": 0.3,
+"ge.breathless": 0.2
+},
+"tests": [],
+"urgent": 1,
+"why": "The body cannot refill its energy after effort, so even small tasks can cause a crash a day or two later. The plan is to stay inside your energy limit, not to train through it.",
+"time": [
+52,
+260
+],
+"helps": [
+[
+"habit",
+0.3,
+"expert"
+],
+[
+"teach",
+0.4,
+"expert"
+],
+[
+"rest_short",
+0.3,
+"expert"
+],
+[
+"sleep",
+0.25,
+"weak"
+],
+[
+"talk",
+0.2,
+"weak"
+],
+[
+"doctor",
+0.6,
+"expert"
+],
+[
+"aerobic",
+-0.1,
+"weak"
+],
+[
+"interval",
+-0.6,
+"expert"
+],
+[
+"load_plan",
+-0.1,
+"weak"
+],
+[
+"relax",
+0.15,
+"weak"
+]
+],
+"avoid": [
+"A fixed plan that adds exercise every week",
+"Using good days to catch up on everything"
+],
+"knock": [
+[
+"gb_decond",
+"raises",
+0.6,
+"moderate"
+],
+[
+"gb_depress",
+"raises",
+0.25,
+"moderate"
+]
+],
+"alike": [
+"gb_postviral",
+"gb_fibro",
+"gb_depress",
+"gb_lowthyroid"
+],
+"src": [
+[
+"Myalgic encephalomyelitis/chronic fatigue syndrome (ME/CFS): diagnosis and management, 2025",
+"https://pubmed.ncbi.nlm.nih.gov/41366804/"
+]
+]
+},
+{
+"id": "gb_statin",
+"n": "Sore muscles from cholesterol tablets",
+"med": "Statin-associated muscle symptoms",
+"area": "whole",
+"st": [
+"mus:vastus_lateralis",
+"mus:gluteus_maximus",
+"mus:medial_head_of_gastrocnemius",
+"mus:acromial_part_of_deltoid"
+],
+"kind": "muscle",
+"freq": 3.5,
+"who": {
+"child": 0.0,
+"teen": 0.0,
+"young": 0.05,
+"mid": 0.5,
+"fifty": 1.6,
+"old": 2.2,
+"f": 1.1
+},
+"risk": {
+"ge.statin": 12.0,
+"ge.thyroid": 1.6,
+"ge.heavy": 0.9
+},
+"where": {
+"quad-vastus-lateralis": 0.5,
+"calves": 0.38,
+"gluteal-maximus": 0.28,
+"deltoid-lateral": 0.25,
+"lower-back": 0.2,
+"hamstring-biceps-femoris": 0.25
+},
+"f": {
+"sp.none": 0.08,
+"sp.both": 0.88,
+"sp.many": 0.5,
+"sp.wide": 0.7,
+"sp.finger": 0.04,
+"fe.ache": 0.85,
+"fe.weak": 0.4,
+"fe.heavy": 0.4,
+"fe.cramp": 0.35,
+"fe.stiff": 0.3,
+"fe.sharp": 0.06,
+"on.gradual": 0.7,
+"on.load": 0.1,
+"on.fall": 0.005,
+"ti.new": 0.12,
+"ti.weeks": 0.6,
+"ti.long": 0.3,
+"ti.night": 0.18,
+"ti.mornlong": 0.06,
+"ti.improving": 0.05,
+"wo.stairsup": 0.35,
+"wo.risechair": 0.32,
+"wo.press": 0.4,
+"be.antiinf": 0.06,
+"be.rest": 0.3,
+"si.swell": 0.02,
+"si.muscle": 0.85,
+"si.jointline": 0.04,
+"si.fullfree": 0.88,
+"ge.fever": 0.005,
+"ge.tired": 0.25
+},
+"tests": [],
+"urgent": 1,
+"why": "Cholesterol tablets sometimes make muscles ache, but in big blind studies only about one in fifteen of the aches in people who take them came from the tablet. A doctor can test this by pausing or changing it.",
+"time": [
+2,
+10
+],
+"helps": [
+[
+"doctor",
+0.8,
+"strong"
+],
+[
+"medicine",
+0.6,
+"moderate"
+],
+[
+"aerobic",
+0.15,
+"weak"
+],
+[
+"strong_light",
+0.15,
+"weak"
+],
+[
+"watch",
+0.3,
+"moderate"
+],
+[
+"teach",
+0.3,
+"moderate"
+]
+],
+"avoid": [
+"Stopping the tablet without asking, it protects heart and brain",
+"Ignoring dark urine or real weakness"
+],
+"knock": [
+[
+"gb_decond",
+"raises",
+0.15,
+"weak"
+],
+[
+"gb_rhabdo",
+"raises",
+0.02,
+"moderate"
+]
+],
+"alike": [
+"gb_pmr",
+"gb_widespread",
+"gb_lowthyroid",
+"gb_myositis"
+],
+"src": [
+[
+"Effect of statin therapy on muscle symptoms: an individual participant data meta-analysis of large-scale, randomised, double-blind trials, 2022",
+"https://pubmed.ncbi.nlm.nih.gov/36049498/"
+],
+[
+"Statin-associated muscle symptoms: impact on statin therapy-European Atherosclerosis Society Consensus Panel Statement on Assessment, Aetiology and Management, 2015",
+"https://pubmed.ncbi.nlm.nih.gov/25694464/"
+]
+]
+},
+{
+"id": "gb_aromatase",
+"n": "Stiff joints from breast cancer tablets",
+"med": "Aromatase inhibitor arthralgia",
+"area": "whole",
+"st": [
+"jnt:wrist",
+"jnt:finger_middle",
+"jnt:knee",
+"ten:flexor_digitorum_profundus",
+"sys:hormones"
+],
+"kind": "joint",
+"freq": 2.0,
+"who": {
+"child": 0.0,
+"teen": 0.0,
+"young": 0.1,
+"mid": 0.9,
+"fifty": 2.0,
+"old": 1.6,
+"f": 1.98
+},
+"risk": {
+"ge.cancer": 32.0,
+"ge.menopause": 2.0
+},
+"where": {
+"fingers": 0.45,
+"hands": 0.4,
+"wrist": 0.35,
+"knees": 0.42,
+"feet": 0.2,
+"lower-back": 0.2
+},
+"f": {
+"sp.none": 0.05,
+"sp.both": 0.9,
+"sp.many": 0.85,
+"fe.ache": 0.85,
+"fe.stiff": 0.9,
+"fe.tingle": 0.22,
+"fe.weak": 0.25,
+"fe.catch": 0.15,
+"on.gradual": 0.82,
+"on.load": 0.03,
+"on.fall": 0.005,
+"ti.new": 0.06,
+"ti.weeks": 0.4,
+"ti.long": 0.55,
+"ti.mornlong": 0.2,
+"ti.mornshort": 0.65,
+"ti.warmsup": 0.62,
+"ti.night": 0.3,
+"wo.grip": 0.5,
+"wo.risechair": 0.5,
+"wo.firststeps": 0.4,
+"be.move": 0.6,
+"be.antiinf": 0.3,
+"be.heat": 0.35,
+"si.swell": 0.1,
+"si.warm": 0.02,
+"si.wkgrip": 0.4,
+"si.fullfree": 0.7,
+"ge.tired": 0.45,
+"ge.sleepbad": 0.5,
+"ge.weightloss": 0.02
+},
+"tests": [],
+"urgent": 1,
+"why": "Hormone-blocking tablets lower oestrogen to almost nothing, and many people feel this in hands and knees. Regular exercise eases it, and a doctor can switch the tablet if needed.",
+"time": [
+8,
+52
+],
+"helps": [
+[
+"aerobic",
+0.45,
+"moderate"
+],
+[
+"strong_slow",
+0.45,
+"moderate"
+],
+[
+"walk",
+0.35,
+"moderate"
+],
+[
+"doctor",
+0.6,
+"expert"
+],
+[
+"medicine",
+0.35,
+"moderate"
+],
+[
+"needle",
+0.25,
+"moderate"
+],
+[
+"teach",
+0.3,
+"expert"
+],
+[
+"antiinf",
+0.2,
+"weak"
+],
+[
+"heat",
+0.15,
+"weak"
+]
+],
+"avoid": [
+"Stopping the tablet without your cancer team",
+"Resting because of the stiffness"
+],
+"knock": [
+[
+"gb_osteoporosis",
+"raises",
+0.4,
+"strong"
+],
+[
+"nv_cts",
+"raises",
+0.2,
+"moderate"
+],
+[
+"gb_decond",
+"raises",
+0.3,
+"moderate"
+]
+],
+"alike": [
+"gb_ra",
+"gb_menopause",
+"gb_oa_many",
+"gb_bone_mets"
+],
+"src": [
+[
+"Randomized exercise trial of aromatase inhibitor-induced arthralgia in breast cancer survivors, 2015",
+"https://pubmed.ncbi.nlm.nih.gov/25452437/"
+]
+]
+},
+{
+"id": "gb_steroid_muscle",
+"n": "Weak thighs from steroid tablets",
+"med": "Glucocorticoid-induced myopathy",
+"area": "whole",
+"st": [
+"mus:vastus_lateralis",
+"mus:gluteus_medius",
+"mus:gluteus_maximus",
+"mus:acromial_part_of_deltoid"
+],
+"kind": "muscle",
+"freq": 1.0,
+"who": {
+"child": 0.3,
+"teen": 0.4,
+"young": 0.5,
+"mid": 0.9,
+"fifty": 1.3,
+"old": 1.7,
+"f": 1.15
+},
+"risk": {
+"ge.steroid": 48.0,
+"wh.inactive": 1.4
+},
+"where": {
+"quad-rectus-femoris": 0.6,
+"gluteal-maximus": 0.35,
+"quad-vastus-lateralis": 0.35,
+"deltoid-lateral": 0.2
+},
+"f": {
+"sp.none": 0.15,
+"sp.both": 0.95,
+"sp.wide": 0.7,
+"fe.nopain": 0.55,
+"fe.ache": 0.25,
+"fe.weak": 0.92,
+"fe.heavy": 0.55,
+"fe.sharp": 0.02,
+"fe.stiff": 0.12,
+"on.gradual": 0.92,
+"on.load": 0.02,
+"on.fall": 0.01,
+"ti.new": 0.02,
+"ti.weeks": 0.45,
+"ti.long": 0.55,
+"ti.worsening": 0.5,
+"ti.mornlong": 0.05,
+"ti.warmsup": 0.06,
+"wo.stairsup": 0.75,
+"wo.risechair": 0.8,
+"wo.squat": 0.65,
+"wo.overhead": 0.3,
+"wo.press": 0.06,
+"si.wkquad": 0.55,
+"si.wkhipside": 0.4,
+"si.wkhipflex": 0.5,
+"si.wasted": 0.35,
+"si.fullfree": 0.9,
+"si.muscle": 0.3,
+"si.swell": 0.05,
+"ge.tired": 0.4,
+"ge.thinbones": 0.25
+},
+"tests": [],
+"urgent": 1,
+"why": "Steroid tablets for weeks or months can thin and weaken the big muscles near hips and shoulders. Strength usually returns as the dose comes down, and training helps.",
+"time": [
+8,
+40
+],
+"helps": [
+[
+"doctor",
+0.8,
+"strong"
+],
+[
+"medicine",
+0.6,
+"moderate"
+],
+[
+"strong_slow",
+0.5,
+"moderate"
+],
+[
+"aerobic",
+0.3,
+"weak"
+],
+[
+"fuel",
+0.3,
+"weak"
+],
+[
+"walk",
+0.2,
+"weak"
+],
+[
+"control",
+0.25,
+"expert"
+]
+],
+"avoid": [
+"Stopping steroid tablets suddenly, that can be dangerous"
+],
+"knock": [
+[
+"gb_osteoporosis",
+"raises",
+0.5,
+"strong"
+],
+[
+"gb_falls",
+"raises",
+0.4,
+"moderate"
+],
+[
+"gb_sarcopenia",
+"raises",
+0.4,
+"moderate"
+]
+],
+"alike": [
+"gb_myositis",
+"gb_pmr",
+"gb_sarcopenia",
+"gb_osteomalacia"
+],
+"src": [
+[
+"Glucocorticoid-induced myopathy: a comprehensive review, 2025",
+"https://pubmed.ncbi.nlm.nih.gov/41148376/"
+]
+]
+},
+{
+"id": "gb_lowthyroid",
+"n": "Aches from a slow thyroid",
+"med": "Hypothyroid myopathy and arthralgia",
+"area": "whole",
+"st": [
+"org:thyroid",
+"mus:vastus_lateralis",
+"mus:medial_head_of_gastrocnemius"
+],
+"kind": "metabolic",
+"freq": 5.0,
+"who": {
+"child": 0.1,
+"teen": 0.3,
+"young": 0.6,
+"mid": 1.2,
+"fifty": 1.5,
+"old": 1.3,
+"f": 1.7
+},
+"risk": {
+"ge.thyroid": 9.0,
+"ge.family": 2.0,
+"ge.postbirth": 2.0
+},
+"where": {
+"quad-rectus-femoris": 0.35,
+"calves": 0.32,
+"deltoid-lateral": 0.28,
+"hands": 0.22,
+"lower-back": 0.25,
+"trapezius": 0.25
+},
+"f": {
+"sp.none": 0.06,
+"sp.both": 0.85,
+"sp.many": 0.6,
+"sp.wide": 0.7,
+"sp.stock": 0.06,
+"fe.ache": 0.75,
+"fe.stiff": 0.55,
+"fe.cramp": 0.42,
+"fe.heavy": 0.6,
+"fe.weak": 0.5,
+"fe.tingle": 0.28,
+"fe.cold": 0.25,
+"on.gradual": 0.92,
+"on.load": 0.02,
+"on.sudden": 0.02,
+"on.fall": 0.005,
+"ti.new": 0.02,
+"ti.long": 0.8,
+"ti.worsening": 0.3,
+"ti.mornlong": 0.1,
+"wo.cold": 0.25,
+"wo.stairsup": 0.35,
+"be.antiinf": 0.06,
+"be.move": 0.3,
+"si.swell": 0.12,
+"si.skin": 0.2,
+"si.fullfree": 0.8,
+"si.warm": 0.01,
+"ge.tired": 0.88,
+"ge.sleepbad": 0.3,
+"ge.weightloss": 0.01,
+"ge.missedperiods": 0.05,
+"ge.stress": 0.4
+},
+"tests": [],
+"urgent": 1,
+"why": "The thyroid gland runs too slowly, so muscles work and recover slowly too. A simple blood test finds it and a daily tablet usually fixes it over months.",
+"time": [
+6,
+26
+],
+"helps": [
+[
+"doctor",
+0.95,
+"strong"
+],
+[
+"medicine",
+0.85,
+"strong"
+],
+[
+"aerobic",
+0.25,
+"weak"
+],
+[
+"strong_light",
+0.25,
+"weak"
+],
+[
+"fuel",
+0.05,
+"weak"
+]
+],
+"avoid": [
+"Treating it only with exercise or massage"
+],
+"knock": [
+[
+"nv_cts",
+"raises",
+0.3,
+"strong"
+],
+[
+"sh_frozen_early",
+"raises",
+0.25,
+"moderate"
+],
+[
+"gb_statin",
+"raises",
+0.2,
+"moderate"
+],
+[
+"gb_depress",
+"raises",
+0.25,
+"moderate"
+]
+],
+"alike": [
+"gb_fibro",
+"gb_depress",
+"gb_menopause",
+"gb_statin"
+],
+"src": [
+[
+"Neuromuscular findings in thyroid dysfunction: a prospective clinical and electrodiagnostic study, 2000",
+"https://pubmed.ncbi.nlm.nih.gov/10811699/"
+]
+]
+},
+{
+"id": "gb_highthyroid",
+"n": "Weak, shaky muscles from a fast thyroid",
+"med": "Thyrotoxic myopathy",
+"area": "whole",
+"st": [
+"org:thyroid",
+"mus:vastus_lateralis",
+"mus:gluteus_medius"
+],
+"kind": "metabolic",
+"freq": 0.8,
+"who": {
+"child": 0.1,
+"teen": 0.5,
+"young": 1.2,
+"mid": 1.4,
+"fifty": 1.1,
+"old": 0.8,
+"f": 1.65
+},
+"risk": {
+"ge.thyroid": 9.0,
+"ge.family": 2.5,
+"ge.smoke": 1.5,
+"ge.postbirth": 2.0
+},
+"where": {
+"quad-rectus-femoris": 0.5,
+"deltoid-lateral": 0.28,
+"gluteal-medius": 0.2,
+"hands": 0.25
+},
+"f": {
+"sp.none": 0.1,
+"sp.both": 0.92,
+"sp.many": 0.4,
+"sp.wide": 0.7,
+"fe.weak": 0.85,
+"fe.nopain": 0.4,
+"fe.ache": 0.3,
+"fe.heavy": 0.4,
+"fe.stiff": 0.06,
+"on.gradual": 0.85,
+"on.load": 0.02,
+"on.fall": 0.005,
+"ti.new": 0.04,
+"ti.weeks": 0.5,
+"ti.long": 0.45,
+"ti.worsening": 0.5,
+"wo.stairsup": 0.7,
+"wo.risechair": 0.6,
+"wo.exert": 0.45,
+"wo.overhead": 0.3,
+"si.jumpy": 0.15,
+"si.wkquad": 0.4,
+"si.wkhipflex": 0.4,
+"si.wasted": 0.2,
+"si.fullfree": 0.92,
+"ge.weightloss": 0.65,
+"ge.nightsweat": 0.4,
+"ge.tired": 0.7,
+"ge.sleepbad": 0.6,
+"ge.stress": 0.5,
+"ge.breathless": 0.35,
+"ge.eye": 0.12,
+"ge.missedperiods": 0.08,
+"be.nothing": 0.2
+},
+"tests": [],
+"urgent": 2,
+"why": "The thyroid runs too fast and burns muscle, with a racing heart, sweating and weight loss. Treating the gland brings the strength back.",
+"time": [
+6,
+26
+],
+"helps": [
+[
+"doctor",
+0.95,
+"strong"
+],
+[
+"medicine",
+0.9,
+"strong"
+],
+[
+"fuel",
+0.25,
+"weak"
+],
+[
+"strong_light",
+0.25,
+"weak"
+],
+[
+"rest_short",
+0.2,
+"expert"
+],
+[
+"interval",
+-0.4,
+"expert"
+]
+],
+"avoid": [
+"Hard training before the thyroid is treated"
+],
+"knock": [
+[
+"gb_osteoporosis",
+"raises",
+0.3,
+"strong"
+],
+[
+"gb_sarcopenia",
+"raises",
+0.3,
+"moderate"
+]
+],
+"alike": [
+"gb_myositis",
+"gb_anxiety_body",
+"gb_steroid_muscle"
+],
+"src": [
+[
+"Neuromuscular findings in thyroid dysfunction: a prospective clinical and electrodiagnostic study, 2000",
+"https://pubmed.ncbi.nlm.nih.gov/10811699/"
+]
+]
+},
+{
+"id": "gb_osteomalacia",
+"n": "Soft, aching bones, too little vitamin D",
+"med": "Osteomalacia",
+"area": "whole",
+"st": [
+"bon:pelvis",
+"bon:rib",
+"bon:femur",
+"bon:tibia",
+"sys:metabolism"
+],
+"kind": "bone",
+"freq": 2.0,
+"who": {
+"child": 0.6,
+"teen": 0.9,
+"young": 0.9,
+"mid": 1.0,
+"fifty": 1.0,
+"old": 1.3,
+"f": 1.4
+},
+"risk": {
+"wh.inactive": 1.5,
+"ge.bowel": 3.0,
+"ge.badeating": 2.5,
+"ge.pregnant": 1.8,
+"ge.thinbones": 2.0
+},
+"where": {
+"lower-back": 0.4,
+"gluteal-medius": 0.35,
+"ribs": 0.28,
+"quad-rectus-femoris": 0.35,
+"tibialis": 0.28,
+"feet": 0.2,
+"hipfront": 0.25
+},
+"f": {
+"sp.none": 0.06,
+"sp.both": 0.85,
+"sp.many": 0.7,
+"sp.wide": 0.65,
+"sp.deep": 0.65,
+"sp.groin": 0.2,
+"fe.ache": 0.9,
+"fe.weak": 0.55,
+"fe.heavy": 0.35,
+"fe.stiff": 0.25,
+"on.gradual": 0.92,
+"on.sudden": 0.02,
+"on.load": 0.05,
+"on.fall": 0.02,
+"ti.new": 0.01,
+"ti.long": 0.88,
+"ti.constant": 0.3,
+"ti.worsening": 0.35,
+"ti.mornlong": 0.06,
+"ti.night": 0.3,
+"wo.walk": 0.45,
+"wo.risechair": 0.55,
+"wo.stairsup": 0.55,
+"wo.press": 0.6,
+"be.rest": 0.5,
+"be.antiinf": 0.08,
+"si.bony": 0.72,
+"si.heelsqueeze": 0.4,
+"si.jointline": 0.06,
+"si.swell": 0.03,
+"si.limp": 0.25,
+"si.wkquad": 0.3,
+"si.wkhipside": 0.35,
+"ge.tired": 0.55
+},
+"tests": [],
+"urgent": 1,
+"why": "Without enough vitamin D the bone does not harden, so bones ache when loaded or pressed and thighs feel weak. A blood test shows it and treatment usually works within months.",
+"time": [
+8,
+52
+],
+"helps": [
+[
+"doctor",
+0.95,
+"strong"
+],
+[
+"medicine",
+0.9,
+"strong"
+],
+[
+"fuel",
+0.4,
+"moderate"
+],
+[
+"walk",
+0.2,
+"weak"
+],
+[
+"strong_light",
+0.25,
+"weak"
+],
+[
+"antiinf",
+0.05,
+"weak"
+]
+],
+"avoid": [
+"Taking very high vitamin D doses on your own",
+"Jumping and heavy loading before treatment has started"
+],
+"knock": [
+[
+"hp_pubic_stress",
+"raises",
+0.25,
+"moderate"
+],
+[
+"gb_falls",
+"raises",
+0.3,
+"moderate"
+],
+[
+"mus:gluteus_medius",
+"weak",
+0.4,
+"moderate"
+]
+],
+"alike": [
+"gb_fibro",
+"gb_widespread",
+"gb_bone_mets",
+"gb_steroid_muscle"
+],
+"src": [
+[
+"Osteomalacia and Vitamin D Status: A Clinical Update 2020, 2021",
+"https://pubmed.ncbi.nlm.nih.gov/33553992/"
+]
+]
+},
+{
+"id": "gb_lowvitd",
+"n": "Low vitamin D in a blood test",
+"med": "Vitamin D insufficiency without soft bone",
+"area": "whole",
+"st": [
+"sys:metabolism"
+],
+"kind": "metabolic",
+"freq": 6.0,
+"who": {
+"child": 0.8,
+"teen": 1.1,
+"young": 1.1,
+"mid": 1.0,
+"fifty": 1.0,
+"old": 1.0,
+"f": 1.1
+},
+"risk": {
+"wh.inactive": 1.5,
+"ge.heavy": 1.5,
+"ge.badeating": 1.3,
+"wh.desk": 1.2
+},
+"where": {
+"lower-back": 0.35,
+"knees": 0.25,
+"trapezius": 0.28,
+"calves": 0.2,
+"neck:back": 0.2
+},
+"f": {
+"sp.none": 0.2,
+"sp.both": 0.55,
+"sp.many": 0.5,
+"sp.wide": 0.5,
+"fe.ache": 0.65,
+"fe.heavy": 0.32,
+"fe.weak": 0.25,
+"fe.cramp": 0.15,
+"on.gradual": 0.75,
+"on.sudden": 0.04,
+"on.load": 0.1,
+"on.fall": 0.02,
+"ti.new": 0.04,
+"ti.long": 0.75,
+"ti.comesgoes": 0.4,
+"ti.night": 0.12,
+"ti.worsening": 0.08,
+"be.move": 0.35,
+"be.antiinf": 0.15,
+"si.swell": 0.03,
+"si.bony": 0.08,
+"si.muscle": 0.5,
+"si.fullfree": 0.7,
+"ge.tired": 0.55,
+"ge.sleepbad": 0.35,
+"ge.stress": 0.32,
+"ge.weightloss": 0.005,
+"wo.press": 0.35
+},
+"tests": [],
+"urgent": 0,
+"why": "Low values are very common, also in people without pain. Filling up is sensible for bone, but studies show it seldom takes ordinary muscle and joint pain away.",
+"time": [
+8,
+26
+],
+"helps": [
+[
+"fuel",
+0.15,
+"moderate"
+],
+[
+"medicine",
+0.1,
+"moderate"
+],
+[
+"walk",
+0.3,
+"moderate"
+],
+[
+"strong_slow",
+0.3,
+"moderate"
+],
+[
+"aerobic",
+0.3,
+"moderate"
+],
+[
+"teach",
+0.3,
+"expert"
+]
+],
+"avoid": [
+"Expecting a pill to replace movement",
+"Very high doses without a doctor"
+],
+"knock": [
+[
+"gb_osteoporosis",
+"raises",
+0.15,
+"moderate"
+]
+],
+"alike": [
+"gb_widespread",
+"gb_osteomalacia",
+"gb_lowiron",
+"gb_decond"
+],
+"src": [
+[
+"Vitamin D for the treatment of chronic painful conditions in adults, 2015",
+"https://pubmed.ncbi.nlm.nih.gov/25946084/"
+]
+]
+},
+{
+"id": "gb_osteoporosis",
+"n": "Thin bones that do not hurt yet",
+"med": "Osteoporosis without a fracture",
+"area": "whole",
+"st": [
+"bon:vertebra",
+"bon:femur_neck",
+"bon:radius"
+],
+"kind": "bone",
+"freq": 8.0,
+"who": {
+"child": 0.005,
+"teen": 0.01,
+"young": 0.03,
+"mid": 0.2,
+"fifty": 1.3,
+"old": 3.6,
+"f": 1.55
+},
+"risk": {
+"ge.steroid": 5.0,
+"ge.family": 2.0,
+"ge.smoke": 1.5,
+"ge.menopause": 2.5,
+"ge.badeating": 2.0,
+"ge.missedperiods": 4.0,
+"ge.heavy": 0.6,
+"wh.inactive": 1.5
+},
+"where": {
+"lower-back": 0.4,
+"spinemid": 0.3,
+"hipfront": 0.15,
+"wrist": 0.12
+},
+"f": {
+"sp.none": 0.5,
+"sp.many": 0.15,
+"sp.both": 0.3,
+"fe.nopain": 0.7,
+"fe.ache": 0.2,
+"fe.sharp": 0.05,
+"fe.stiff": 0.2,
+"on.gradual": 0.4,
+"on.fall": 0.12,
+"on.load": 0.04,
+"on.sudden": 0.04,
+"ti.new": 0.03,
+"ti.long": 0.6,
+"ti.night": 0.05,
+"ti.worsening": 0.06,
+"ti.mornlong": 0.02,
+"wo.press": 0.06,
+"wo.nothing": 0.4,
+"wo.lift": 0.1,
+"si.swell": 0.01,
+"si.hump": 0.25,
+"si.fullfree": 0.7,
+"si.muscle": 0.12,
+"si.jointline": 0.05,
+"ge.thinbones": 0.72,
+"ge.fever": 0.003,
+"ge.tired": 0.08,
+"ge.unsteady": 0.08,
+"ge.sleepbad": 0.2
+},
+"tests": [],
+"urgent": 1,
+"why": "Bone has become thinner with age and hormones. It does not hurt by itself; the aim is stronger bones, stronger legs and fewer falls. Shrinking or sudden back pain needs a check.",
+"time": [
+26,
+104
+],
+"helps": [
+[
+"doctor",
+0.8,
+"strong"
+],
+[
+"medicine",
+0.8,
+"strong"
+],
+[
+"strong_slow",
+0.45,
+"strong"
+],
+[
+"power",
+0.3,
+"moderate"
+],
+[
+"control",
+0.45,
+"strong"
+],
+[
+"walk",
+0.15,
+"moderate"
+],
+[
+"fuel",
+0.3,
+"moderate"
+],
+[
+"smoke_stop",
+0.3,
+"moderate"
+],
+[
+"teach",
+0.3,
+"expert"
+]
+],
+"avoid": [
+"Fast, loaded forward bending and twisting if your spine has broken before",
+"Giving up exercise from fear"
+],
+"knock": [
+[
+"lb_compress",
+"raises",
+0.45,
+"strong"
+],
+[
+"hp_fracture",
+"raises",
+0.4,
+"strong"
+],
+[
+"wr_radius_break",
+"raises",
+0.4,
+"strong"
+],
+[
+"up_bent",
+"raises",
+0.3,
+"moderate"
+]
+],
+"alike": [
+"gb_osteomalacia",
+"lb_compress",
+"gb_ageing_stiff"
+],
+"src": [
+[
+"Strong, steady and straight: UK consensus statement on physical activity and exercise for osteoporosis, 2022",
+"https://pubmed.ncbi.nlm.nih.gov/35577538/"
+],
+[
+"Exercise for preventing and treating osteoporosis in postmenopausal women, 2011",
+"https://pubmed.ncbi.nlm.nih.gov/21735380/"
+]
+]
+}
+]

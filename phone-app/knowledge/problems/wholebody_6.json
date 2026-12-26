@@ -1,0 +1,1843 @@
+[
+{
+"id": "gb_decond",
+"n": "Out of shape after too little movement",
+"med": "Deconditioning",
+"area": "whole",
+"st": [
+"mus:vastus_lateralis",
+"mus:gluteus_maximus",
+"mus:multifidus_lumborum",
+"org:heart",
+"sys:energy"
+],
+"kind": "muscle",
+"freq": 38.0,
+"who": {
+"child": 0.2,
+"teen": 0.5,
+"young": 0.8,
+"mid": 1.1,
+"fifty": 1.2,
+"old": 1.3
+},
+"risk": {
+"wh.inactive": 3.8,
+"ge.heavy": 1.8,
+"wh.desk": 1.3,
+"ge.smoke": 1.3
+},
+"where": {
+"lower-back": 0.5,
+"quad-rectus-femoris": 0.3,
+"calves": 0.25,
+"knees": 0.25,
+"trapezius": 0.25,
+"gluteal-maximus": 0.15
+},
+"f": {
+"sp.none": 0.25,
+"sp.both": 0.65,
+"sp.many": 0.45,
+"sp.wide": 0.55,
+"sp.finger": 0.1,
+"fe.ache": 0.6,
+"fe.heavy": 0.55,
+"fe.weak": 0.5,
+"fe.stiff": 0.5,
+"fe.sharp": 0.1,
+"fe.nopain": 0.2,
+"on.gradual": 0.7,
+"on.stopped": 0.35,
+"on.load": 0.35,
+"on.fall": 0.03,
+"ti.new": 0.12,
+"ti.long": 0.6,
+"ti.worsewith": 0.6,
+"ti.minutes": 0.5,
+"ti.improving": 0.1,
+"ti.mornlong": 0.02,
+"ti.nextday": 0.45,
+"wo.stairsup": 0.5,
+"wo.exert": 0.3,
+"wo.walkfar": 0.45,
+"wo.press": 0.2,
+"be.rest": 0.6,
+"be.move": 0.4,
+"si.swell": 0.02,
+"si.fullfree": 0.8,
+"si.muscle": 0.4,
+"si.wkhipside": 0.2,
+"ge.tired": 0.4,
+"ge.breathless": 0.22,
+"ge.sleepbad": 0.35
+},
+"tests": [],
+"urgent": 0,
+"why": "Muscles, heart and joints lose their reserve when they are used little, so normal days feel heavy. The good news is that the body answers to training at every age.",
+"time": [
+4,
+16
+],
+"helps": [
+[
+"aerobic",
+0.7,
+"strong"
+],
+[
+"strong_slow",
+0.65,
+"strong"
+],
+[
+"walk",
+0.5,
+"strong"
+],
+[
+"load_plan",
+0.6,
+"moderate"
+],
+[
+"interval",
+0.4,
+"moderate"
+],
+[
+"habit",
+0.3,
+"moderate"
+],
+[
+"teach",
+0.3,
+"moderate"
+],
+[
+"fuel",
+0.2,
+"moderate"
+]
+],
+"avoid": [
+"Doing everything at once in the first week",
+"Waiting for motivation, start with ten minutes"
+],
+"knock": [
+[
+"lb_repeat",
+"raises",
+0.25,
+"moderate"
+],
+[
+"gb_widespread",
+"raises",
+0.2,
+"moderate"
+],
+[
+"gb_sarcopenia",
+"raises",
+0.4,
+"strong"
+],
+[
+"mus:gluteus_maximus",
+"weak",
+0.4,
+"moderate"
+]
+],
+"alike": [
+"gb_lowiron",
+"gb_postviral",
+"gb_widespread",
+"gb_sarcopenia"
+],
+"src": [
+[
+"World Health Organization 2020 guidelines on physical activity and sedentary behaviour, 2020",
+"https://pubmed.ncbi.nlm.nih.gov/33239350/"
+]
+]
+},
+{
+"id": "gb_overreach",
+"n": "Too much training in a short time",
+"med": "Functional overreaching",
+"area": "whole",
+"st": [
+"mus:vastus_lateralis",
+"mus:soleus",
+"sys:energy"
+],
+"kind": "muscle",
+"freq": 9.0,
+"who": {
+"child": 0.3,
+"teen": 1.7,
+"young": 1.9,
+"mid": 1.2,
+"fifty": 0.5,
+"old": 0.15,
+"f": 0.85
+},
+"risk": {
+"wh.runner": 3.0,
+"wh.lifter": 2.5,
+"wh.cyclist": 2.5,
+"wh.swimmer": 3.0,
+"wh.rower": 3.0,
+"wh.climber": 2.0,
+"wh.kicker": 1.7,
+"wh.inactive": 0.1
+},
+"where": {
+"quad-rectus-femoris": 0.42,
+"calves": 0.38,
+"lower-back": 0.25,
+"hamstring-biceps-femoris": 0.28,
+"deltoid-lateral": 0.15
+},
+"f": {
+"sp.none": 0.15,
+"sp.both": 0.82,
+"sp.many": 0.6,
+"sp.wide": 0.6,
+"fe.heavy": 0.85,
+"fe.ache": 0.7,
+"fe.tight": 0.55,
+"fe.weak": 0.4,
+"fe.sharp": 0.06,
+"on.load": 0.88,
+"on.gradual": 0.4,
+"on.ill": 0.02,
+"on.fall": 0.003,
+"ti.new": 0.6,
+"ti.weeks": 0.35,
+"ti.long": 0.03,
+"ti.nextday": 0.75,
+"ti.worsening": 0.35,
+"ti.improving": 0.25,
+"ti.warmsup": 0.35,
+"wo.run": 0.5,
+"wo.exert": 0.25,
+"wo.press": 0.4,
+"be.rest": 0.85,
+"be.antiinf": 0.08,
+"si.swell": 0.02,
+"si.muscle": 0.8,
+"si.fullfree": 0.88,
+"ge.tired": 0.4,
+"ge.sleepbad": 0.42,
+"ge.stress": 0.35,
+"ge.weightloss": 0.02,
+"ge.fever": 0.003
+},
+"tests": [],
+"urgent": 0,
+"why": "You trained more than you could recover from for a week or two. A few easier days bring you back, often stronger than before.",
+"time": [
+1,
+4
+],
+"helps": [
+[
+"rest_short",
+0.7,
+"moderate"
+],
+[
+"load_plan",
+0.65,
+"moderate"
+],
+[
+"sleep",
+0.4,
+"moderate"
+],
+[
+"fuel",
+0.4,
+"moderate"
+],
+[
+"load_less",
+0.7,
+"moderate"
+],
+[
+"walk",
+0.2,
+"weak"
+],
+[
+"massage_hands",
+0.1,
+"weak"
+],
+[
+"stretch",
+0.0,
+"weak"
+],
+[
+"interval",
+-0.6,
+"expert"
+]
+],
+"avoid": [
+"Adding training because you feel slow"
+],
+"knock": [
+[
+"gb_overtrain",
+"raises",
+0.15,
+"weak"
+],
+[
+"gb_doms",
+"raises",
+0.3,
+"moderate"
+]
+],
+"alike": [
+"gb_overtrain",
+"gb_doms",
+"gb_reds",
+"gb_viral_ache"
+],
+"src": [
+[
+"Prevention, diagnosis, and treatment of the overtraining syndrome: joint consensus statement of the European College of Sport Science and the American College of Sports Medicine, 2013",
+"https://pubmed.ncbi.nlm.nih.gov/23247672/"
+]
+]
+},
+{
+"id": "gb_overtrain",
+"n": "Months of tiredness from too much training",
+"med": "Overtraining syndrome",
+"area": "whole",
+"st": [
+"sys:energy",
+"sys:hormones",
+"sys:sleep"
+],
+"kind": "metabolic",
+"freq": 1.5,
+"who": {
+"child": 0.1,
+"teen": 1.7,
+"young": 2.2,
+"mid": 1.1,
+"fifty": 0.3,
+"old": 0.05,
+"f": 0.9
+},
+"risk": {
+"wh.runner": 4.0,
+"wh.cyclist": 4.0,
+"wh.swimmer": 4.0,
+"wh.rower": 5.0,
+"wh.lifter": 1.5,
+"wh.climber": 2.0,
+"ge.badeating": 2.0,
+"wh.inactive": 0.03
+},
+"where": {
+"quad-rectus-femoris": 0.4,
+"calves": 0.35,
+"lower-back": 0.22,
+"hamstring-biceps-femoris": 0.22,
+"trapezius": 0.15
+},
+"f": {
+"sp.none": 0.1,
+"sp.both": 0.85,
+"sp.many": 0.65,
+"sp.wide": 0.7,
+"fe.heavy": 0.92,
+"fe.ache": 0.55,
+"fe.weak": 0.6,
+"fe.sharp": 0.03,
+"on.gradual": 0.8,
+"on.load": 0.72,
+"on.ill": 0.1,
+"ti.new": 0.02,
+"ti.weeks": 0.35,
+"ti.long": 0.65,
+"ti.worsening": 0.45,
+"ti.improving": 0.05,
+"ti.nextday": 0.85,
+"ti.stress": 0.6,
+"wo.exert": 0.55,
+"wo.run": 0.6,
+"wo.press": 0.25,
+"be.rest": 0.35,
+"si.swell": 0.01,
+"si.muscle": 0.55,
+"si.fullfree": 0.9,
+"ge.tired": 0.97,
+"ge.sleepbad": 0.75,
+"ge.stress": 0.75,
+"ge.weightloss": 0.12,
+"ge.fever": 0.02,
+"ge.missedperiods": 0.06,
+"ge.breathless": 0.1
+},
+"tests": [],
+"urgent": 1,
+"why": "The body has been asked for more than it could repair for too long, and rest of a week no longer fixes it. Sleep, food, stress and illness need a look together with training.",
+"time": [
+8,
+52
+],
+"helps": [
+[
+"load_less",
+0.8,
+"moderate"
+],
+[
+"rest_short",
+0.5,
+"moderate"
+],
+[
+"fuel",
+0.5,
+"moderate"
+],
+[
+"sleep",
+0.5,
+"moderate"
+],
+[
+"doctor",
+0.7,
+"expert"
+],
+[
+"talk",
+0.3,
+"weak"
+],
+[
+"load_plan",
+0.5,
+"expert"
+],
+[
+"interval",
+-0.9,
+"expert"
+],
+[
+"relax",
+0.2,
+"weak"
+]
+],
+"avoid": [
+"Testing yourself every few days",
+"Racing until sleep and mood are normal"
+],
+"knock": [
+[
+"gb_viral_ache",
+"raises",
+0.3,
+"moderate"
+],
+[
+"gb_depress",
+"raises",
+0.35,
+"moderate"
+],
+[
+"sn_tib_stress",
+"raises",
+0.2,
+"weak"
+]
+],
+"alike": [
+"gb_overreach",
+"gb_reds",
+"gb_lowiron",
+"gb_postviral"
+],
+"src": [
+[
+"Prevention, diagnosis, and treatment of the overtraining syndrome: joint consensus statement of the European College of Sport Science and the American College of Sports Medicine, 2013",
+"https://pubmed.ncbi.nlm.nih.gov/23247672/"
+]
+]
+},
+{
+"id": "gb_reds",
+"n": "Eating too little for the training",
+"med": "Relative energy deficiency in sport",
+"area": "whole",
+"st": [
+"sys:energy",
+"sys:hormones",
+"bon:tibia",
+"bon:metatarsal"
+],
+"kind": "metabolic",
+"freq": 3.0,
+"who": {
+"child": 0.4,
+"teen": 3.0,
+"young": 2.4,
+"mid": 0.7,
+"fifty": 0.15,
+"old": 0.02,
+"f": 1.55
+},
+"risk": {
+"ge.badeating": 30.0,
+"wh.runner": 5.0,
+"wh.dancer": 6.0,
+"wh.climber": 3.0,
+"wh.cyclist": 3.0,
+"wh.rower": 3.0,
+"wh.swimmer": 2.0,
+"ge.missedperiods": 40.0,
+"wh.inactive": 0.03
+},
+"where": {
+"tibialis": 0.35,
+"feet": 0.25,
+"quad-rectus-femoris": 0.25,
+"hipfront": 0.12,
+"lower-back": 0.15
+},
+"f": {
+"sp.none": 0.3,
+"sp.both": 0.55,
+"sp.many": 0.45,
+"fe.heavy": 0.7,
+"fe.ache": 0.55,
+"fe.weak": 0.5,
+"fe.cold": 0.22,
+"fe.sharp": 0.12,
+"on.gradual": 0.85,
+"on.load": 0.5,
+"on.ill": 0.03,
+"on.fall": 0.01,
+"ti.new": 0.03,
+"ti.long": 0.75,
+"ti.before": 0.65,
+"ti.nextday": 0.6,
+"ti.improving": 0.05,
+"ti.worsening": 0.3,
+"wo.run": 0.55,
+"wo.jump": 0.3,
+"wo.exert": 0.3,
+"be.rest": 0.45,
+"si.bony": 0.4,
+"si.fullfree": 0.85,
+"si.swell": 0.06,
+"ge.tired": 0.82,
+"ge.sleepbad": 0.5,
+"ge.stress": 0.6,
+"ge.weightloss": 0.4,
+"ge.dizzy": 0.3,
+"ge.thinbones": 0.3,
+"ge.fever": 0.005,
+"ge.bellypain": 0.15
+},
+"tests": [],
+"urgent": 2,
+"why": "The body gets less food than daily life and training cost, so it saves on hormones, bones and repair. Eating enough again is the treatment, best with a doctor and dietitian.",
+"time": [
+12,
+104
+],
+"helps": [
+[
+"fuel",
+0.9,
+"strong"
+],
+[
+"doctor",
+0.9,
+"strong"
+],
+[
+"load_less",
+0.6,
+"moderate"
+],
+[
+"talk",
+0.5,
+"moderate"
+],
+[
+"strong_slow",
+0.3,
+"moderate"
+],
+[
+"sleep",
+0.2,
+"weak"
+],
+[
+"medicine",
+0.1,
+"weak"
+],
+[
+"interval",
+-0.6,
+"expert"
+]
+],
+"avoid": [
+"Weight goals for now",
+"Taking the pill only to bring periods back"
+],
+"knock": [
+[
+"sn_tib_stress",
+"raises",
+0.5,
+"strong"
+],
+[
+"ft_mt_stress",
+"raises",
+0.4,
+"strong"
+],
+[
+"gb_osteoporosis",
+"raises",
+0.4,
+"strong"
+],
+[
+"gb_overtrain",
+"raises",
+0.3,
+"moderate"
+]
+],
+"alike": [
+"gb_overtrain",
+"gb_lowiron",
+"sn_tib_stress",
+"gb_depress"
+],
+"src": [
+[
+"2023 International Olympic Committee's (IOC) consensus statement on Relative Energy Deficiency in Sport (REDs), 2023",
+"https://pubmed.ncbi.nlm.nih.gov/37752011/"
+]
+]
+},
+{
+"id": "gb_heat_exhaust",
+"n": "Drained by the heat",
+"med": "Exertional heat exhaustion",
+"area": "whole",
+"st": [
+"sys:heat",
+"org:heart",
+"mus:medial_head_of_gastrocnemius"
+],
+"kind": "metabolic",
+"freq": 2.0,
+"who": {
+"child": 1.0,
+"teen": 1.7,
+"young": 1.5,
+"mid": 1.0,
+"fifty": 0.8,
+"old": 1.1,
+"f": 0.9
+},
+"risk": {
+"wh.runner": 2.5,
+"wh.manual": 2.5,
+"wh.kicker": 2.0,
+"ge.heavy": 1.4,
+"wh.contact": 1.5
+},
+"where": {
+"calves": 0.4,
+"quad-rectus-femoris": 0.3,
+"head": 0.35,
+"abs": 0.2
+},
+"f": {
+"sp.none": 0.1,
+"sp.both": 0.8,
+"sp.many": 0.6,
+"sp.wide": 0.6,
+"fe.cramp": 0.55,
+"fe.weak": 0.75,
+"fe.heavy": 0.72,
+"fe.ache": 0.4,
+"on.load": 0.65,
+"on.sudden": 0.45,
+"on.gradual": 0.25,
+"ti.new": 0.99,
+"ti.long": 0.001,
+"ti.improving": 0.55,
+"ti.constant": 0.3,
+"ti.night": 0.02,
+"wo.exert": 0.7,
+"wo.stand": 0.5,
+"wo.run": 0.5,
+"wo.cold": 0.01,
+"be.cold": 0.8,
+"be.rest": 0.82,
+"be.lie": 0.72,
+"si.pale": 0.3,
+"si.skin": 0.06,
+"si.swell": 0.02,
+"si.fullfree": 0.9,
+"ge.dizzy": 0.82,
+"ge.tired": 0.15,
+"ge.headnew": 0.45,
+"ge.fever": 0.3,
+"ge.breathless": 0.3,
+"ge.unsteady": 0.15,
+"ge.urine": 0.03
+},
+"tests": [],
+"urgent": 2,
+"why": "Hard work in the heat has used up fluid and strained the circulation. Shade, cool water on the skin, legs up and a drink usually help within half an hour; confusion means an ambulance.",
+"time": [
+0.1,
+1
+],
+"helps": [
+[
+"rest_short",
+0.85,
+"strong"
+],
+[
+"cold",
+0.8,
+"strong"
+],
+[
+"fuel",
+0.5,
+"moderate"
+],
+[
+"emergency",
+0.5,
+"expert"
+],
+[
+"watch",
+0.3,
+"expert"
+],
+[
+"teach",
+0.3,
+"expert"
+],
+[
+"aerobic",
+-0.8,
+"strong"
+]
+],
+"avoid": [
+"Going back out the same day",
+"Staying in the sun to finish"
+],
+"knock": [
+[
+"gb_heat_stroke",
+"raises",
+0.2,
+"moderate"
+]
+],
+"alike": [
+"gb_heat_stroke",
+"gb_lowsodium",
+"gb_viral_ache",
+"sn_cramp_ex"
+],
+"src": [
+[
+"National Athletic Trainers' Association Position Statement: Exertional Heat Illnesses, 2015",
+"https://pubmed.ncbi.nlm.nih.gov/26381473/"
+]
+]
+},
+{
+"id": "gb_heat_stroke",
+"n": "Heat stroke",
+"med": "Exertional or classic heat stroke",
+"area": "whole",
+"st": [
+"sys:heat",
+"org:brain",
+"org:liver",
+"mus:vastus_lateralis"
+],
+"kind": "metabolic",
+"freq": 0.12,
+"who": {
+"child": 1.0,
+"teen": 1.4,
+"young": 1.3,
+"mid": 0.8,
+"fifty": 0.7,
+"old": 1.6,
+"f": 0.75
+},
+"risk": {
+"wh.runner": 2.5,
+"wh.manual": 2.5,
+"wh.contact": 2.0,
+"ge.heavy": 1.6
+},
+"where": {
+"head": 0.55,
+"calves": 0.22,
+"quad-rectus-femoris": 0.22,
+"abs": 0.15
+},
+"f": {
+"sp.none": 0.1,
+"sp.both": 0.7,
+"sp.many": 0.6,
+"sp.wide": 0.7,
+"fe.weak": 0.85,
+"fe.cramp": 0.3,
+"fe.severe": 0.4,
+"fe.heavy": 0.6,
+"fe.ache": 0.3,
+"on.load": 0.6,
+"on.sudden": 0.65,
+"on.gradual": 0.1,
+"ti.new": 0.998,
+"ti.worsening": 0.75,
+"ti.improving": 0.05,
+"ti.constant": 0.65,
+"wo.exert": 0.6,
+"wo.everything": 0.3,
+"be.rest": 0.12,
+"be.cold": 0.4,
+"be.nothing": 0.4,
+"si.warm": 0.75,
+"si.red": 0.5,
+"si.skin": 0.2,
+"si.fullfree": 0.7,
+"ge.fever": 0.9,
+"ge.unsteady": 0.85,
+"ge.dizzy": 0.85,
+"ge.headnew": 0.6,
+"ge.vision": 0.2,
+"ge.breathless": 0.55,
+"ge.clumsy": 0.6,
+"ge.tired": 0.3
+},
+"tests": [],
+"urgent": 3,
+"why": "The body can no longer cool itself and the brain overheats: confusion, odd behaviour or collapse. Call an ambulance and cool with ice water at once, before transport.",
+"time": [
+1,
+12
+],
+"helps": [
+[
+"emergency",
+1.0,
+"strong"
+],
+[
+"cold",
+1.0,
+"strong"
+],
+[
+"medicine",
+0.4,
+"moderate"
+],
+[
+"watch",
+-1.0,
+"strong"
+],
+[
+"painkill",
+-0.5,
+"expert"
+]
+],
+"avoid": [
+"Waiting for the ambulance without cooling",
+"Fever tablets"
+],
+"knock": [
+[
+"gb_rhabdo",
+"raises",
+0.4,
+"strong"
+],
+[
+"org:kidney",
+"overload",
+0.4,
+"strong"
+],
+[
+"gb_decond",
+"raises",
+0.4,
+"moderate"
+]
+],
+"alike": [
+"gb_heat_exhaust",
+"gb_lowsodium",
+"gb_sepsis",
+"nv_stroke"
+],
+"src": [
+[
+"Faculty of Pre-Hospital Care: consensus statement on the prehospital management of exertional heat illness, 2025",
+"https://pubmed.ncbi.nlm.nih.gov/40139736/"
+]
+]
+},
+{
+"id": "gb_lowsodium",
+"n": "Too much water during long exercise",
+"med": "Exercise-associated hyponatraemia",
+"area": "whole",
+"st": [
+"sys:blood",
+"org:brain"
+],
+"kind": "metabolic",
+"freq": 0.1,
+"who": {
+"child": 0.1,
+"teen": 0.7,
+"young": 1.5,
+"mid": 1.4,
+"fifty": 0.8,
+"old": 0.4,
+"f": 1.3
+},
+"risk": {
+"wh.runner": 6.0,
+"wh.cyclist": 3.0,
+"wh.rower": 1.5
+},
+"where": {
+"head": 0.75,
+"abs": 0.25,
+"hands": 0.3,
+"calves": 0.15
+},
+"f": {
+"sp.none": 0.3,
+"sp.both": 0.7,
+"sp.stock": 0.25,
+"fe.pressure": 0.4,
+"fe.ache": 0.5,
+"fe.weak": 0.5,
+"fe.heavy": 0.5,
+"fe.cramp": 0.2,
+"fe.severe": 0.3,
+"on.load": 0.85,
+"on.sudden": 0.3,
+"on.gradual": 0.4,
+"ti.new": 0.998,
+"ti.worsening": 0.75,
+"ti.improving": 0.1,
+"ti.constant": 0.55,
+"wo.exert": 0.3,
+"be.rest": 0.1,
+"be.cold": 0.1,
+"be.nothing": 0.4,
+"si.swell": 0.5,
+"si.warm": 0.06,
+"si.red": 0.03,
+"si.fullfree": 0.92,
+"ge.headnew": 0.72,
+"ge.unsteady": 0.6,
+"ge.dizzy": 0.6,
+"ge.fever": 0.05,
+"ge.bellypain": 0.45,
+"ge.vision": 0.1,
+"ge.clumsy": 0.45,
+"ge.breathless": 0.2,
+"ge.tired": 0.3
+},
+"tests": [],
+"urgent": 3,
+"why": "Hours of drinking more than you sweat thins the salt in the blood and the brain swells. Headache, vomiting and confusion after a long event with much drinking need an ambulance.",
+"time": [
+0.3,
+1
+],
+"helps": [
+[
+"emergency",
+1.0,
+"strong"
+],
+[
+"medicine",
+0.95,
+"strong"
+],
+[
+"fuel",
+-0.5,
+"strong"
+],
+[
+"watch",
+-0.6,
+"expert"
+]
+],
+"avoid": [
+"More water when you feel puffy or sick",
+"Drinking by the clock instead of by thirst"
+],
+"knock": [
+[
+"gb_decond",
+"raises",
+0.05,
+"weak"
+]
+],
+"alike": [
+"gb_heat_exhaust",
+"gb_heat_stroke",
+"hd_exertion"
+],
+"src": [
+[
+"Preventing Deaths Due to Exercise-Associated Hyponatremia: The 2015 Consensus Guidelines, 2015",
+"https://pubmed.ncbi.nlm.nih.gov/26102444/"
+]
+]
+},
+{
+"id": "gb_stitch",
+"n": "Side stitch while running",
+"med": "Exercise-related transient abdominal pain",
+"area": "belly",
+"st": [
+"mus:diaphragm",
+"org:peritoneum",
+"mus:external_abdominal_oblique"
+],
+"kind": "muscle",
+"freq": 10.0,
+"who": {
+"child": 2.2,
+"teen": 2.4,
+"young": 1.7,
+"mid": 0.8,
+"fifty": 0.3,
+"old": 0.1
+},
+"risk": {
+"wh.runner": 3.0,
+"wh.swimmer": 2.0,
+"wh.inactive": 0.4
+},
+"where": {
+"obliques": 0.7,
+"ribs": 0.5,
+"abs": 0.25,
+"flank": 0.1
+},
+"f": {
+"sp.none": 0.75,
+"sp.both": 0.1,
+"sp.finger": 0.35,
+"fe.sharp": 0.65,
+"fe.cramp": 0.5,
+"fe.ache": 0.3,
+"fe.tight": 0.3,
+"fe.severe": 0.1,
+"on.load": 0.4,
+"on.sudden": 0.5,
+"on.gradual": 0.06,
+"ti.comesgoes": 0.92,
+"ti.before": 0.92,
+"ti.minutes": 0.95,
+"ti.new": 0.35,
+"ti.constant": 0.005,
+"ti.night": 0.002,
+"ti.nextday": 0.05,
+"wo.run": 0.93,
+"wo.exert": 0.45,
+"wo.meals": 0.45,
+"wo.breath": 0.5,
+"wo.press": 0.1,
+"wo.situp": 0.1,
+"wo.lift": 0.02,
+"wo.sit": 0.01,
+"be.rest": 0.93,
+"be.press": 0.55,
+"be.stretch": 0.45,
+"be.sitbend": 0.4,
+"si.muscle": 0.3,
+"si.swell": 0.003,
+"ge.fever": 0.003,
+"ge.bellypain": 0.35,
+"ge.stress": 0.25
+},
+"tests": [],
+"urgent": 0,
+"why": "The lining of the belly gets irritated by shaking, mostly on a full stomach. It is harmless and goes when you slow down.",
+"time": [
+0.1,
+4
+],
+"helps": [
+[
+"rest_short",
+0.8,
+"expert"
+],
+[
+"breathing",
+0.3,
+"weak"
+],
+[
+"setup",
+0.3,
+"weak"
+],
+[
+"load_plan",
+0.3,
+"weak"
+],
+[
+"press",
+0.3,
+"weak"
+],
+[
+"stretch",
+0.2,
+"weak"
+],
+[
+"teach",
+0.3,
+"expert"
+]
+],
+"avoid": [
+"Big meals or sweet drinks in the two hours before a run"
+],
+"knock": [
+[
+"mus:diaphragm",
+"sore",
+0.1,
+"weak"
+]
+],
+"alike": [
+"be_side",
+"be_unclear",
+"gb_asthma_ex"
+],
+"src": [
+[
+"Thorn in Your Side or Thorn in Your Head? Anxiety and Stress as Correlates of Exercise-Related Transient Abdominal Pain, 2022",
+"https://pubmed.ncbi.nlm.nih.gov/36083326/"
+]
+]
+},
+{
+"id": "gb_sarcopenia",
+"n": "Muscle loss with age",
+"med": "Sarcopenia",
+"area": "whole",
+"st": [
+"mus:vastus_lateralis",
+"mus:gluteus_maximus",
+"mus:gluteus_medius",
+"mus:flexor_digitorum_profundus"
+],
+"kind": "muscle",
+"freq": 14.0,
+"who": {
+"child": 0.0,
+"teen": 0.0,
+"young": 0.01,
+"mid": 0.08,
+"fifty": 0.7,
+"old": 4.6,
+"f": 1.05
+},
+"risk": {
+"wh.inactive": 2.5,
+"ge.badeating": 3.0,
+"ge.cancer": 2.0,
+"ge.steroid": 2.0,
+"ge.diabetes": 1.5,
+"ge.smoke": 1.3
+},
+"where": {
+"quad-rectus-femoris": 0.42,
+"knees": 0.25,
+"lower-back": 0.3,
+"gluteal-maximus": 0.22,
+"calves": 0.15
+},
+"f": {
+"sp.none": 0.15,
+"sp.both": 0.9,
+"sp.many": 0.5,
+"sp.wide": 0.5,
+"fe.weak": 0.9,
+"fe.nopain": 0.42,
+"fe.heavy": 0.5,
+"fe.ache": 0.35,
+"fe.sharp": 0.03,
+"fe.stiff": 0.3,
+"on.gradual": 0.92,
+"on.stopped": 0.2,
+"on.fall": 0.05,
+"on.load": 0.05,
+"ti.new": 0.01,
+"ti.long": 0.93,
+"ti.worsening": 0.12,
+"ti.improving": 0.02,
+"ti.mornlong": 0.03,
+"wo.risechair": 0.8,
+"wo.stairsup": 0.72,
+"wo.walkfar": 0.55,
+"wo.lift": 0.5,
+"wo.press": 0.06,
+"si.wasted": 0.3,
+"si.wkquad": 0.4,
+"si.wkgrip": 0.42,
+"si.fullfree": 0.75,
+"si.wkhipside": 0.35,
+"si.swell": 0.04,
+"ge.unsteady": 0.35,
+"ge.tired": 0.35,
+"ge.weightloss": 0.12,
+"ge.thinbones": 0.3
+},
+"tests": [],
+"urgent": 1,
+"why": "Muscle shrinks with the years, faster when it is used little. Strength training brings back strength even at ninety.",
+"time": [
+12,
+52
+],
+"helps": [
+[
+"strong_slow",
+0.7,
+"strong"
+],
+[
+"power",
+0.45,
+"moderate"
+],
+[
+"fuel",
+0.4,
+"moderate"
+],
+[
+"control",
+0.35,
+"strong"
+],
+[
+"walk",
+0.2,
+"moderate"
+],
+[
+"aerobic",
+0.25,
+"moderate"
+],
+[
+"doctor",
+0.4,
+"expert"
+],
+[
+"medicine",
+0.05,
+"weak"
+]
+],
+"avoid": [
+"Losing weight without strength training",
+"Only very light exercise for months"
+],
+"knock": [
+[
+"gb_falls",
+"raises",
+0.5,
+"strong"
+],
+[
+"gb_frail",
+"raises",
+0.5,
+"strong"
+],
+[
+"gb_osteoporosis",
+"raises",
+0.3,
+"moderate"
+],
+[
+"kn_oa_med",
+"raises",
+0.2,
+"moderate"
+]
+],
+"alike": [
+"gb_decond",
+"gb_frail",
+"gb_ibm",
+"gb_steroid_muscle"
+],
+"src": [
+[
+"Sarcopenia: revised European consensus on definition and diagnosis, 2019",
+"https://pubmed.ncbi.nlm.nih.gov/31081853/"
+],
+[
+"Exercise and Nutritional Interventions for Muscle Strength, Physical Performance, and Body Composition Among Older Adults With Sarcopenia or Pre-Sarcopenia: A Network Meta-Analysis, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/42980314/"
+]
+]
+},
+{
+"id": "gb_frail",
+"n": "Slow, tired and thinner in old age",
+"med": "Frailty",
+"area": "whole",
+"st": [
+"sys:energy",
+"mus:vastus_lateralis",
+"org:heart"
+],
+"kind": "muscle",
+"freq": 8.0,
+"who": {
+"child": 0.0,
+"teen": 0.0,
+"young": 0.003,
+"mid": 0.03,
+"fifty": 0.35,
+"old": 5.2,
+"f": 1.2
+},
+"risk": {
+"wh.inactive": 3.0,
+"ge.badeating": 3.0,
+"ge.cancer": 1.8,
+"ge.diabetes": 1.5,
+"ge.smoke": 1.3
+},
+"where": {
+"quad-rectus-femoris": 0.35,
+"lower-back": 0.35,
+"knees": 0.3,
+"trapezius": 0.12
+},
+"f": {
+"sp.none": 0.1,
+"sp.both": 0.8,
+"sp.many": 0.6,
+"sp.wide": 0.6,
+"fe.weak": 0.85,
+"fe.heavy": 0.72,
+"fe.nopain": 0.3,
+"fe.ache": 0.5,
+"on.gradual": 0.85,
+"on.ill": 0.15,
+"on.stopped": 0.3,
+"on.load": 0.02,
+"ti.new": 0.01,
+"ti.long": 0.92,
+"ti.worsening": 0.35,
+"ti.improving": 0.02,
+"ti.worsewith": 0.5,
+"wo.exert": 0.5,
+"wo.risechair": 0.82,
+"wo.walkfar": 0.85,
+"wo.walk": 0.5,
+"wo.stairsup": 0.85,
+"be.rest": 0.5,
+"si.wasted": 0.45,
+"si.wkgrip": 0.65,
+"si.wkquad": 0.5,
+"si.fullfree": 0.5,
+"ge.weightloss": 0.5,
+"ge.tired": 0.85,
+"ge.unsteady": 0.6,
+"ge.stress": 0.4,
+"ge.dizzy": 0.25,
+"ge.breathless": 0.3,
+"ge.sleepbad": 0.45,
+"ge.thinbones": 0.4
+},
+"tests": [],
+"urgent": 1,
+"why": "Several reserves have become small at once, so a cold or a short stay in bed hits harder. Strength, balance, food and company can turn part of it back.",
+"time": [
+12,
+52
+],
+"helps": [
+[
+"strong_slow",
+0.55,
+"strong"
+],
+[
+"control",
+0.45,
+"strong"
+],
+[
+"fuel",
+0.4,
+"moderate"
+],
+[
+"walk",
+0.3,
+"moderate"
+],
+[
+"doctor",
+0.6,
+"moderate"
+],
+[
+"aerobic",
+0.3,
+"moderate"
+],
+[
+"power",
+0.25,
+"weak"
+],
+[
+"talk",
+0.2,
+"weak"
+]
+],
+"avoid": [
+"Days in bed for small complaints",
+"Living on tea and toast"
+],
+"knock": [
+[
+"gb_falls",
+"raises",
+0.55,
+"strong"
+],
+[
+"gb_bedrest",
+"raises",
+0.4,
+"strong"
+],
+[
+"hp_fracture",
+"raises",
+0.4,
+"strong"
+]
+],
+"alike": [
+"gb_sarcopenia",
+"gb_depress",
+"nv_parkinson",
+"gb_decond"
+],
+"src": [
+[
+"Exercise and Nutritional Interventions for Muscle Strength, Physical Performance, and Body Composition Among Older Adults With Sarcopenia or Pre-Sarcopenia: A Network Meta-Analysis, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/42980314/"
+]
+]
+},
+{
+"id": "gb_falls",
+"n": "Falling or nearly falling again and again",
+"med": "Recurrent falls, balance trouble in later life",
+"area": "whole",
+"st": [
+"mus:gluteus_medius",
+"mus:tibialis_anterior",
+"mus:vastus_lateralis",
+"org:inner_ear"
+],
+"kind": "muscle",
+"freq": 10.0,
+"who": {
+"child": 0.0,
+"teen": 0.005,
+"young": 0.03,
+"mid": 0.1,
+"fifty": 0.7,
+"old": 4.5,
+"f": 1.2
+},
+"risk": {
+"ge.diabetes": 1.6,
+"wh.inactive": 1.8,
+"ge.steroid": 1.4
+},
+"where": {
+"knees": 0.3,
+"lower-back": 0.25,
+"gluteal-medius": 0.3,
+"feet": 0.15,
+"wrist": 0.1
+},
+"f": {
+"sp.none": 0.3,
+"sp.both": 0.55,
+"sp.many": 0.3,
+"fe.weak": 0.68,
+"fe.giveway": 0.5,
+"fe.nopain": 0.5,
+"fe.ache": 0.35,
+"fe.numb": 0.15,
+"on.fall": 0.55,
+"on.gradual": 0.62,
+"on.load": 0.02,
+"ti.new": 0.06,
+"ti.long": 0.75,
+"ti.before": 0.85,
+"ti.comesgoes": 0.5,
+"ti.worsening": 0.25,
+"wo.uneven": 0.7,
+"wo.oneleg": 0.8,
+"wo.pivot": 0.4,
+"wo.stairsdown": 0.55,
+"wo.press": 0.1,
+"be.support": 0.4,
+"si.bruise": 0.3,
+"si.wkhipside": 0.5,
+"si.wkquad": 0.38,
+"si.wkfootup": 0.1,
+"si.fullfree": 0.65,
+"ge.unsteady": 0.88,
+"ge.dizzy": 0.4,
+"ge.thinbones": 0.32,
+"ge.tired": 0.25,
+"ge.vision": 0.03,
+"ge.clumsy": 0.15,
+"ge.stress": 0.3
+},
+"tests": [],
+"urgent": 1,
+"why": "Balance needs strong legs, good eyes, feeling in the feet and a clear head, and often two or three of these have slipped. Balance and strength training cuts falls by about a quarter.",
+"time": [
+12,
+52
+],
+"helps": [
+[
+"control",
+0.75,
+"strong"
+],
+[
+"strong_slow",
+0.4,
+"strong"
+],
+[
+"power",
+0.3,
+"moderate"
+],
+[
+"doctor",
+0.6,
+"strong"
+],
+[
+"setup",
+0.35,
+"moderate"
+],
+[
+"vestibular",
+0.25,
+"weak"
+],
+[
+"walk",
+0.05,
+"moderate"
+],
+[
+"shoes",
+0.2,
+"weak"
+],
+[
+"teach",
+0.2,
+"weak"
+]
+],
+"avoid": [
+"Holding still from fear of falling",
+"Loose rugs and night walks without light",
+"Walking as your only training"
+],
+"knock": [
+[
+"hp_fracture",
+"raises",
+0.5,
+"strong"
+],
+[
+"wr_radius_break",
+"raises",
+0.4,
+"strong"
+],
+[
+"gb_decond",
+"raises",
+0.4,
+"moderate"
+],
+[
+"gb_anxiety_body",
+"raises",
+0.2,
+"moderate"
+]
+],
+"alike": [
+"nv_parkinson",
+"nv_cord_fast",
+"hd_balance_loss",
+"gb_sarcopenia"
+],
+"src": [
+[
+"Exercise for preventing falls in older people living in the community, 2019",
+"https://pubmed.ncbi.nlm.nih.gov/30703272/"
+]
+]
+},
+{
+"id": "gb_bedrest",
+"n": "Weak after days or weeks in bed",
+"med": "Disuse atrophy after bed rest or hospital stay",
+"area": "whole",
+"st": [
+"mus:vastus_lateralis",
+"mus:soleus",
+"mus:gluteus_maximus",
+"mus:multifidus_lumborum"
+],
+"kind": "muscle",
+"freq": 5.0,
+"who": {
+"child": 0.3,
+"teen": 0.4,
+"young": 0.5,
+"mid": 0.7,
+"fifty": 1.1,
+"old": 3.0
+},
+"risk": {
+"on.surgery": 3.0,
+"ge.cancer": 2.0,
+"ge.steroid": 1.5,
+"ge.badeating": 1.5
+},
+"where": {
+"quad-rectus-femoris": 0.5,
+"calves": 0.4,
+"lower-back": 0.42,
+"gluteal-maximus": 0.25
+},
+"f": {
+"sp.none": 0.1,
+"sp.both": 0.92,
+"sp.many": 0.55,
+"fe.weak": 0.92,
+"fe.heavy": 0.62,
+"fe.stiff": 0.55,
+"fe.ache": 0.5,
+"fe.nopain": 0.25,
+"fe.sharp": 0.04,
+"on.stopped": 0.95,
+"on.ill": 0.5,
+"on.gradual": 0.2,
+"on.load": 0.05,
+"ti.new": 0.35,
+"ti.weeks": 0.5,
+"ti.long": 0.15,
+"ti.improving": 0.55,
+"ti.nextday": 0.4,
+"ti.mornlong": 0.02,
+"wo.risechair": 0.7,
+"wo.stairsup": 0.8,
+"wo.walkfar": 0.8,
+"wo.stand": 0.5,
+"wo.exert": 0.45,
+"be.rest": 0.55,
+"si.wasted": 0.55,
+"si.wkquad": 0.5,
+"si.wkheelraise": 0.45,
+"si.short": 0.3,
+"si.fullfree": 0.65,
+"si.swell": 0.1,
+"ge.tired": 0.6,
+"ge.dizzy": 0.32,
+"ge.unsteady": 0.45,
+"ge.weightloss": 0.2
+},
+"tests": [],
+"urgent": 0,
+"why": "Muscle fades fast in bed, the thighs first, and faster in older people. It comes back with steady strength work, but slower than it left.",
+"time": [
+4,
+26
+],
+"helps": [
+[
+"strong_slow",
+0.7,
+"strong"
+],
+[
+"walk",
+0.5,
+"strong"
+],
+[
+"load_plan",
+0.5,
+"moderate"
+],
+[
+"fuel",
+0.4,
+"moderate"
+],
+[
+"control",
+0.3,
+"moderate"
+],
+[
+"aerobic",
+0.4,
+"moderate"
+],
+[
+"range",
+0.2,
+"expert"
+],
+[
+"teach",
+0.2,
+"expert"
+]
+],
+"avoid": [
+"Staying in bed longer than the illness needs",
+"Racing back to old weights in week one"
+],
+"knock": [
+[
+"gb_falls",
+"raises",
+0.4,
+"strong"
+],
+[
+"gb_sarcopenia",
+"raises",
+0.35,
+"strong"
+],
+[
+"sn_dvt",
+"raises",
+0.25,
+"strong"
+],
+[
+"lb_repeat",
+"raises",
+0.15,
+"weak"
+]
+],
+"alike": [
+"gb_decond",
+"gb_sarcopenia",
+"gb_icu_weak",
+"gb_postop"
+],
+"src": [
+[
+"A multimodal exercise countermeasure prevents the negative impact of head-down tilt bed rest on muscle volume and mitochondrial health in older adults, 2025",
+"https://pubmed.ncbi.nlm.nih.gov/38878232/"
+]
+]
+}
+]

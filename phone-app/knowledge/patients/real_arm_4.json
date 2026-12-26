@@ -1,0 +1,735 @@
+[
+ {
+  "id": "PMC13271187",
+  "title": "Type 1 Collagen/Poly-L-Lactic Acid Biocomposite Augmentation of a Nontraumatic Symptomatic Complete Rotator Cuff Tear",
+  "year": 2026,
+  "lic": "CC BY",
+  "area": "shoulder",
+  "age": 69,
+  "sex": "m",
+  "who": [],
+  "where": {
+   "deltoid-lateral": 1,
+   "deltoid-anterior": 0.6
+  },
+  "side": "left",
+  "yes": [
+   "ti.long",
+   "ti.worsening",
+   "fe.weak",
+   "si.wkshoulder",
+   "si.wasted",
+   "si.resist",
+   "wo.armout",
+   "wo.overhead",
+   "wo.across"
+  ],
+  "no": [
+   "on.fall",
+   "on.lift"
+  ],
+  "text": "A 69-year-old man has had a sore and weak left shoulder for a year, and lately it has got clearly worse. He never fell on it or tore it that he knows of. Lifting the arm out to the side hurts, most of all when someone pushes down on it, and he has little strength in it. Lifting it overhead and pulling the arm across his chest hurt too. The muscles around the left shoulder look thinner than those on the right. He rates what he can do with the shoulder at 25 out of 100. The right shoulder is fine.",
+  "dx": "Complete tear of the supraspinatus and infraspinatus tendons (rotator cuff tear)",
+  "accept": [
+   "full-thickness rotator cuff tear",
+   "rotator cuff tear",
+   "torn supraspinatus"
+  ],
+  "group": "rotator cuff problem",
+  "how": "MRI and keyhole surgery",
+  "urgent": 1,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "The tendons were sewn back and strengthened with a patch. Much less pain and better use at one year, and the MRI showed a healed tendon.",
+  "weeks": 52
+ },
+ {
+  "id": "PMC12018078",
+  "title": "Teres major isolated complete tear during routine gym workout: Case report and literature review",
+  "year": 2025,
+  "lic": "CC BY-NC-ND",
+  "area": "shoulder",
+  "age": 40,
+  "sex": "m",
+  "who": [
+   "wh.lifter"
+  ],
+  "where": {
+   "back-teres-major": 1,
+   "deltoid-posterior": 0.5
+  },
+  "side": "left",
+  "yes": [
+   "on.lift",
+   "on.pop",
+   "ti.new",
+   "wo.overhead",
+   "wo.press",
+   "si.lump",
+   "si.muscle",
+   "fe.giveway"
+  ],
+  "no": [
+   "on.gradual",
+   "on.fall",
+   "si.stuck"
+  ],
+  "text": "A 40-year-old man was doing his usual gym session, pushing a weight up from behind his head to train the back of the arms, when he heard a pop and felt a sudden pain around the left shoulder. He could not hold the weight any more. Now there is a bulge beside the lower tip of the left shoulder blade, towards the armpit, and that spot is tender. Moving the shoulder hurts right there, but he can still move it almost all the way.",
+  "dx": "Complete tear of the teres major muscle",
+  "accept": [
+   "teres major rupture",
+   "teres major strain",
+   "latissimus dorsi or teres major tear"
+  ],
+  "group": "torn muscle at the back of the shoulder",
+  "how": "MRI",
+  "urgent": 1,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "Sling, ice, rest, painkillers for a month and physiotherapy. Back to his full gym routine without pain within three months.",
+  "weeks": 12
+ },
+ {
+  "id": "PMC10386640",
+  "title": "Shoulder Injury Related to Vaccine Administration (SIRVA) Is Real: A Case Report",
+  "year": 2023,
+  "lic": "CC BY",
+  "area": "shoulder",
+  "age": 50,
+  "sex": "f",
+  "who": [],
+  "where": {
+   "deltoid-lateral": 1,
+   "deltoid-anterior": 0.5,
+   "forearm": 0.3
+  },
+  "side": "left",
+  "yes": [
+   "on.injection",
+   "ti.weeks",
+   "ti.worsening",
+   "fe.severe",
+   "sp.upperarm",
+   "sp.belowelbow",
+   "wo.overhead",
+   "wo.armout",
+   "wo.lift",
+   "si.short",
+   "si.stuck",
+   "ge.sleepbad",
+   "ge.stress"
+  ],
+  "no": [
+   "on.fall",
+   "fe.numb",
+   "fe.tingle",
+   "si.numbpatch",
+   "ge.diabetes",
+   "ge.thyroid"
+  ],
+  "text": "A 50-year-old nurse got her yearly flu jab in the left arm two months ago. It went in higher than usual, only two or three centimetres below the bony tip, and hurt at once. After a week with a red, sore lump the pain spread down to the forearm, and then it got worse and worse. Now lifting the arm forward, out to the side or turning it outward hurts 8 out of 10, and the arm goes only part of the way, even when someone else moves it. She sleeps badly, cannot dress herself and avoids lifting at work. Her left shoulder was fine before. The skin is not numb. A cortisone shot changed nothing. Eight years ago the other shoulder was stiff for a year and a half.",
+  "dx": "Frozen shoulder after an injection placed too high in the arm (SIRVA)",
+  "accept": [
+   "shoulder injury related to vaccine administration",
+   "adhesive capsulitis",
+   "bursitis after vaccination"
+  ],
+  "group": "frozen shoulder or bursitis",
+  "how": "Time link with the injection, loss of passive movement, and the typical course over 20 months",
+  "urgent": 1,
+  "ordinary": false,
+  "first_wrong": "simple soreness after the jab, then bursitis",
+  "fix": "Tablets for a year, then hands-on stretching and strength work from month 20. Much better but still some trouble at the end.",
+  "weeks": 87
+ },
+ {
+  "id": "PMC11130563",
+  "title": "Colchicine Therapy for Glenohumeral Osteoarthritis: A Case Report",
+  "year": 2024,
+  "lic": "CC BY",
+  "area": "shoulder",
+  "age": 68,
+  "sex": "f",
+  "who": [
+   "ge.diabetes"
+  ],
+  "where": {
+   "deltoid-anterior": 0.8,
+   "deltoid-lateral": 0.8,
+   "deltoid-posterior": 0.5
+  },
+  "side": "right",
+  "yes": [
+   "ti.long",
+   "ti.before",
+   "ti.worsening",
+   "sp.many",
+   "wo.overhead",
+   "wo.lift",
+   "wo.press",
+   "si.jointline",
+   "si.short",
+   "fe.weak"
+  ],
+  "no": [
+   "be.antiinf",
+   "ti.improving"
+  ],
+  "text": "A 68-year-old woman with diabetes has had joint trouble for five years: first the right knee, then a hip, and now the right shoulder. The shoulder has been sore on and off for two years and very much so for the last month, 7 out of 10. It is tender all around the joint. She cannot get the arm well above shoulder height, so brushing her hair, reaching a shelf and lifting something heavy are hard, and the arm is a bit weak. Tablets and a rub-on gel only help for a short while. An injection every half year did help, but it sent her blood sugar up and she no longer wants it.",
+  "dx": "Worn shoulder joint (glenohumeral osteoarthritis)",
+  "accept": [
+   "shoulder osteoarthritis",
+   "shoulder arthritis",
+   "degenerative shoulder joint"
+  ],
+  "group": "worn joint",
+  "how": "Examination, known wear in other joints, MRI",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "A low daily dose of colchicine was tried. Pain went from 7 to 2 and she could lift the arm above the shoulder and dress herself again.",
+  "weeks": 12
+ },
+ {
+  "id": "PMC13525781",
+  "title": "Rare Presentation of Parsonage-Turner Syndrome Post Tdap Vaccination: A Case Report",
+  "year": 2026,
+  "lic": "CC BY",
+  "area": "shoulder",
+  "age": 22,
+  "sex": "m",
+  "who": [],
+  "where": {
+   "deltoid-lateral": 1,
+   "neck:front": 0.4,
+   "forearm": 0.6,
+   "thumb": 0.6
+  },
+  "side": "left",
+  "yes": [
+   "on.injection",
+   "ti.new",
+   "fe.tingle",
+   "fe.numb",
+   "fe.sharp",
+   "fe.weak",
+   "sp.belowelbow",
+   "sp.thumbside",
+   "on.woke",
+   "si.wkgrip",
+   "si.wkpinch",
+   "si.wkshoulder",
+   "si.wkbiceps",
+   "si.numbpatch",
+   "be.antiinf",
+   "ti.improving"
+  ],
+  "no": [
+   "on.fall",
+   "ge.diabetes"
+  ],
+  "text": "Eleven days ago a healthy 22-year-old student had a tetanus booster in the left shoulder. The same day his left thumb began to tingle, then the forearm went numb, all the fingers tingled and his grip got weak. He could hardly hold a pencil or bring thumb and first finger together. Two or three days later he woke up with a sharp pain in the left shoulder, which later shot up the side of the neck. Ibuprofen takes off some of it. The fingers feel normal again apart from the thumb, but the left arm is still a little weak when he lifts it to the side or bends the elbow, and the skin of the forearm feels dull.",
+  "dx": "Parsonage-Turner syndrome (inflamed nerve bundle to the arm)",
+  "accept": [
+   "neuralgic amyotrophy",
+   "brachial neuritis",
+   "brachial plexitis",
+   "inflammatory brachial plexopathy"
+  ],
+  "group": "nerve problem of the shoulder and arm",
+  "how": "Nerve tests and MRI of the nerve bundle; neck MRI normal",
+  "urgent": 2,
+  "ordinary": false,
+  "first_wrong": null,
+  "fix": "Physiotherapy and time. The nerve tests were normal after almost four months and he was much better at four and a half.",
+  "weeks": 18
+ },
+ {
+  "id": "PMC12758932",
+  "title": "Rehabilitation Incorporating a Stroke Efficiency Analysis in a Male Tennis Player with Scapular Dyskinesis: A Case Report",
+  "year": 2026,
+  "lic": "CC BY-NC",
+  "area": "shoulder",
+  "age": 23,
+  "sex": "m",
+  "who": [
+   "wh.racket",
+   "wh.thrower"
+  ],
+  "where": {
+   "deltoid-anterior": 1,
+   "deltoid-lateral": 0.5,
+   "biceps": 0.4
+  },
+  "side": "right",
+  "yes": [
+   "ti.long",
+   "ti.before",
+   "ti.comesgoes",
+   "ti.worsening",
+   "on.load",
+   "fe.sharp",
+   "fe.ache",
+   "fe.severe",
+   "fe.weak",
+   "wo.throw",
+   "wo.overhead",
+   "wo.press",
+   "si.tendon"
+  ],
+  "no": [
+   "on.fall",
+   "fe.numb",
+   "fe.tingle"
+  ],
+  "text": "A 23-year-old tennis player and coach has had pain in his right shoulder on and off since he was about fifteen. It sits at the front and top of the shoulder and comes with every serve and after playing, sharp and aching, up to 8 out of 10. Since he began coaching regularly it comes more often and is stronger, and now there is a mild ache every day. The arm feels weak. Reaching high with the arm hurts, and the cords at the front and on top are tender. His shoulders are rounded forward, and in the mirror the right shoulder blade moves unevenly when he raises the arm. He never fell on it and has no tingling. Ice and tablets help only for a while.",
+  "dx": "Shoulder impingement with irritated rotator cuff and biceps tendons and poor shoulder blade control (scapular dyskinesis)",
+  "accept": [
+   "subacromial impingement syndrome",
+   "subacromial pain syndrome",
+   "rotator cuff tendinopathy",
+   "rotator cuff strain",
+   "scapular dyskinesis"
+  ],
+  "group": "rotator cuff problem",
+  "how": "Physical therapist and sports physician examination, and full recovery with exercises and a changed serve",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "Shoulder blade and cuff strength work plus correction of his serve. He served and coached without pain at the last call.",
+  "weeks": 12
+ },
+ {
+  "id": "PMC12312258",
+  "title": "Combining the Effects of Mobilization With Movement and Cyriax Physiotherapy in Lateral Epicondylitis: A Case Report",
+  "year": 2025,
+  "lic": "CC BY",
+  "area": "elbow",
+  "age": 48,
+  "sex": "f",
+  "who": [],
+  "where": {
+   "elbowout": 1,
+   "forearm": 0.5
+  },
+  "side": "right",
+  "yes": [
+   "ti.long",
+   "ti.comesgoes",
+   "wo.grip",
+   "wo.lift",
+   "wo.press",
+   "si.swell",
+   "si.tendon",
+   "si.resist",
+   "si.stretchhurt",
+   "fe.severe",
+   "fe.knot",
+   "si.fullfree"
+  ],
+  "no": [
+   "si.short"
+  ],
+  "text": "A 48-year-old woman who runs a household has had pain in her right elbow for five months. It eases with painkillers and ice but always comes back, mostly after lifting something heavy or gripping, and then washing up and cleaning are hard, 8 out of 10. At rest it is only 2. The sore spot is on the outer side, just below the bony bump, and it is a little swollen there, with tight knots in the muscle below it. Lifting the wrist against pressure hurts right there, and so does stretching the wrist down with a straight arm. The elbow still moves all the way. Cortisone and a strap round the forearm did not solve it.",
+  "dx": "Tennis elbow (lateral epicondylitis)",
+  "accept": [
+   "lateral epicondylitis",
+   "lateral elbow tendinopathy",
+   "lateral epicondylalgia",
+   "common extensor tendinopathy"
+  ],
+  "group": "tendon problem at the elbow",
+  "how": "Pain on pressing and two positive tendon tests",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "Deep friction massage, joint movements with exercise and strength work brought less pain and better use.",
+  "weeks": 4
+ },
+ {
+  "id": "PMC11364463",
+  "title": "Chronic Bilateral Olecranon Bursitis: A Case Report",
+  "year": 2024,
+  "lic": "CC BY",
+  "area": "elbow",
+  "age": 73,
+  "sex": "m",
+  "who": [
+   "wh.driver"
+  ],
+  "where": {
+   "elbowtip": 1
+  },
+  "side": "both",
+  "yes": [
+   "ti.long",
+   "ti.worsening",
+   "on.repeat",
+   "sp.both",
+   "fe.nopain",
+   "si.swell",
+   "si.lump",
+   "ti.endday"
+  ],
+  "no": [
+   "wo.press",
+   "ge.fever",
+   "ge.weightloss",
+   "fe.itch",
+   "si.skin"
+  ],
+  "text": "A 73-year-old truck driver has had swellings on the tips of both elbows for several years, and they keep growing. They are round, firm, about the size of a small orange, and do not hurt, not even when pressed. The skin does not itch. He leans on his elbows for hours while driving, and after a long day they are bigger. Rest, ice and painkillers changed nothing, and by now they get in the way at work. He has asthma and a liver disease, but no fever and no weight loss.",
+  "dx": "Long-standing olecranon bursitis on both sides (swollen bursa at the tip of the elbow)",
+  "accept": [
+   "olecranon bursitis",
+   "elbow bursitis",
+   "student's elbow"
+  ],
+  "group": "bursitis",
+  "how": "CT scan, normal blood tests and surgery",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "Both bursae were cut out. Blood pooled there once and was drained. Full movement and no return at six months.",
+  "weeks": 26
+ },
+ {
+  "id": "PMC12317662",
+  "title": "A Different Type of Tennis Elbow: Spontaneous Septic Arthritis of the Elbow in a Previously Healthy 40-Year-Old Male",
+  "year": 2025,
+  "lic": "CC BY",
+  "area": "elbow",
+  "age": 40,
+  "sex": "m",
+  "who": [
+   "wh.racket"
+  ],
+  "where": {
+   "elbowout": 0.8,
+   "elbowfront": 0.8,
+   "elbowtip": 0.7
+  },
+  "side": "right",
+  "yes": [
+   "ti.new",
+   "ti.worsening",
+   "on.load",
+   "si.swell",
+   "si.warm",
+   "si.short",
+   "si.stuck",
+   "wo.straightelbow",
+   "wo.press",
+   "si.jointline"
+  ],
+  "no": [
+   "ge.fever",
+   "on.fall",
+   "si.red",
+   "ge.diabetes",
+   "ti.before"
+  ],
+  "text": "A healthy 40-year-old man started to play tennis for at least two hours every day. After one week his right elbow began to hurt and swell, and in the week since then it has become worse every day. His trainer said it was the usual tennis player's problem and gave him strength exercises, which did not help. He now holds the arm half bent. He cannot straighten it, and it also stops when someone else tries. The whole elbow is sore, at the front, at the back and on the outside, and it feels warm, but it is not red. He has no fever, did not fall, and has no other illness.",
+  "dx": "Bacterial infection inside the elbow joint (septic arthritis)",
+  "accept": [
+   "septic arthritis of the elbow",
+   "infected elbow joint",
+   "joint infection"
+  ],
+  "group": "hot swollen joint",
+  "how": "Joint fluid full of white cells, Staphylococcus grew from it",
+  "urgent": 3,
+  "ordinary": false,
+  "first_wrong": "tennis elbow",
+  "fix": "The joint was washed out in surgery and he had 42 days of antibiotics. Full recovery at six months.",
+  "weeks": 26
+ },
+ {
+  "id": "PMC13229876",
+  "title": "Case Report: Ultrasound-guided nerve mobilization and rehabilitation for non-traumatic posterior interosseous nerve palsy associated with a ganglion cyst",
+  "year": 2026,
+  "lic": "CC BY",
+  "area": "elbow",
+  "age": 45,
+  "sex": "f",
+  "who": [
+   "wh.hands"
+  ],
+  "where": {
+   "forearm": 1,
+   "hands": 0.4
+  },
+  "side": "right",
+  "yes": [
+   "ti.weeks",
+   "ti.worsening",
+   "fe.weak",
+   "si.wkwrist",
+   "wo.grip",
+   "fe.ache"
+  ],
+  "no": [
+   "on.fall",
+   "fe.numb",
+   "fe.tingle",
+   "si.swell",
+   "si.numbpatch",
+   "si.tapnerve",
+   "si.shape"
+  ],
+  "text": "A cook in her forties has had a growing pain on the back of her right forearm for two weeks, now 4 out of 10. She did not hurt it. What bothers her more is that she can no longer straighten her fingers and thumb fully, so taking hold of things in the kitchen is hard. She can still cock the wrist back, though it pulls to the thumb side. Nothing is numb or tingling, the skin of the hand and forearm feels normal, and there is no lump or swelling to be seen at the elbow. Tapping along the outer forearm does nothing.",
+  "dx": "Palsy of the posterior interosseous nerve, pressed by a ganglion cyst near the elbow",
+  "accept": [
+   "posterior interosseous nerve syndrome",
+   "radial nerve compression at the elbow",
+   "PIN palsy",
+   "supinator syndrome"
+  ],
+  "group": "nerve pinched in the arm",
+  "how": "Ultrasound showed the cyst flattening the nerve",
+  "urgent": 2,
+  "ordinary": false,
+  "first_wrong": null,
+  "fix": "The nerve was freed with ultrasound-guided fluid and movement, followed by hand therapy. The nerve got its round shape back and the fingers recovered.",
+  "weeks": 12
+ },
+ {
+  "id": "PMC12924659",
+  "title": "Simultaneous Open Surgical Release for Coexistent Lateral and Medial Epicondylitis in the Same Elbow: A Case Report",
+  "year": 2026,
+  "lic": "CC BY",
+  "area": "elbow",
+  "age": 49,
+  "sex": "m",
+  "who": [],
+  "where": {
+   "elbowin": 1,
+   "elbowout": 1
+  },
+  "side": "right",
+  "yes": [
+   "ti.long",
+   "wo.lift",
+   "wo.grip",
+   "wo.bendwrist",
+   "wo.press",
+   "si.tendon",
+   "si.resist",
+   "si.fullfree"
+  ],
+  "no": [
+   "on.fall",
+   "si.swell",
+   "si.short",
+   "fe.numb",
+   "fe.tingle"
+  ],
+  "text": "A 49-year-old man has had pain in his right elbow for three years, on the outer side and on the inner side. He had no accident. Lifting, gripping and bending the wrist up or down bring it on, and it gets in the way at work and in his hobbies. Both bony bumps of the elbow are sore to press. Pushing the wrist up against resistance hurts on the outside; pushing it down and turning the palm down hurts on the inside. The elbow bends and straightens all the way, is not swollen, and the hand is not numb. Rest, tablets, exercises, a brace and four cortisone shots helped little.",
+  "dx": "Golfer's elbow and tennis elbow in the same arm (medial and lateral epicondylitis)",
+  "accept": [
+   "medial epicondylitis",
+   "lateral epicondylitis",
+   "elbow tendinopathy on both sides",
+   "common flexor and extensor tendinopathy"
+  ],
+  "group": "tendon problem at the elbow",
+  "how": "Resisted wrist tests, ultrasound with tendon damage on both sides, surgery",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "Both tendons were cleaned up in one operation. No elbow pain in daily life at one year.",
+  "weeks": 52
+ },
+ {
+  "id": "PMC6559090",
+  "title": "Smartphone-induced tendinitis: A case report",
+  "year": 2019,
+  "lic": "CC BY-NC-SA",
+  "area": "wrist",
+  "age": 48,
+  "sex": "m",
+  "who": [],
+  "where": {
+   "wristthumb": 1,
+   "thumb": 0.5
+  },
+  "side": "right",
+  "yes": [
+   "on.gradual",
+   "on.repeat",
+   "on.newgear",
+   "ti.worsening",
+   "wo.type",
+   "wo.lift",
+   "wo.press",
+   "si.tendon"
+  ],
+  "no": [
+   "si.swell",
+   "si.red",
+   "ti.constant",
+   "on.fall"
+  ],
+  "text": "A man in his late forties slowly got pain on the thumb side of his right wrist. It comes when he stretches the thumb back, spreads it out or pulls it in; when he keeps the hand still there is no pain at all. The cords that run to the thumb are sore to press. It is not swollen or red, and the palm side is fine. He can no longer hold heavy things because of it. About two months before it began he bought a much bigger phone, which he holds in the right hand while typing with the thumb of that same hand, and typing makes it worse.",
+  "dx": "De Quervain tenosynovitis (irritated thumb tendons at the wrist)",
+  "accept": [
+   "de quervain disease",
+   "de quervain tendinopathy",
+   "thumb tendon tenosynovitis"
+  ],
+  "group": "tendon problem at the wrist",
+  "how": "Examination, and it went away after he changed how he holds the phone",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "He held the phone in the left hand and typed with the right index finger. The pain faded over a few weeks and went away.",
+  "weeks": 4
+ },
+ {
+  "id": "PMC13561812",
+  "title": "Case Report: Ultrasound-guided hydrodissection targeting the subsynovial connective tissue with dynamic ultrasound assessment in refractory carpal tunnel syndrome: a report of two cases",
+  "year": 2026,
+  "lic": "CC BY",
+  "area": "hand",
+  "age": 56,
+  "sex": "f",
+  "who": [
+   "ge.diabetes"
+  ],
+  "where": {
+   "thumb": 1,
+   "fingers": 1,
+   "palm": 0.4
+  },
+  "side": "right",
+  "yes": [
+   "ti.long",
+   "ti.night",
+   "fe.numb",
+   "fe.tingle",
+   "fe.burn",
+   "fe.stiff",
+   "sp.thumbside",
+   "sp.middle",
+   "on.repeat",
+   "si.wristflex",
+   "si.tapnerve"
+  ],
+  "no": [
+   "fe.weak",
+   "si.wasted",
+   "ge.family",
+   "wo.turnneck"
+  ],
+  "text": "For two years a 56-year-old woman has had numbness in the thumb, index, middle and ring finger of her right hand. At night it tingles and feels hot, and that is when it is worst. In the morning the hand feels puffy and stiff. She has diabetes. She used to have jobs with a lot of repeated hand work and now runs her home. Bending the wrist for a minute brings on the tingling, and so does tapping the palm side of the wrist. Her neck does not hurt, the hand has not become weak and the ball of the thumb looks normal. Physiotherapy and tablets did not help, and surgery was suggested.",
+  "dx": "Carpal tunnel syndrome",
+  "accept": [
+   "median nerve compression at the wrist",
+   "median neuropathy at the wrist"
+  ],
+  "group": "nerve pinched at the wrist",
+  "how": "Positive wrist tests and ultrasound of the nerve",
+  "urgent": 1,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "Fluid was injected around the nerve and the tendon tissue under ultrasound. Less heat and numbness at night and better sleep.",
+  "weeks": 12
+ },
+ {
+  "id": "PMC12455697",
+  "title": "Occupational triangular fibrocartilage complex injury in a sewing machine operator",
+  "year": 2025,
+  "lic": "CC BY",
+  "area": "wrist",
+  "age": 45,
+  "sex": "f",
+  "who": [
+   "wh.hands"
+  ],
+  "where": {
+   "wristlittle": 1
+  },
+  "side": "left",
+  "yes": [
+   "on.gradual",
+   "on.repeat",
+   "ti.long",
+   "ti.worsening",
+   "ti.night",
+   "si.swell",
+   "si.warm",
+   "wo.twistlid",
+   "wo.press",
+   "wo.bendwrist",
+   "si.jointline",
+   "be.rest"
+  ],
+  "no": [
+   "on.fall",
+   "fe.tingle",
+   "fe.numb",
+   "si.tapnerve",
+   "si.wristflex"
+  ],
+  "text": "A 45-year-old woman has worked at a sewing machine for nine years. In the jeans factory she turns her left wrist over and back again for each of more than a hundred pairs an hour. For two years the little finger side of that wrist has hurt, slowly more, and it is a bit swollen and warm. The pain wakes her, and wringing out clothes, opening jars and shaking out laundry are hard. Bending the hand towards the little finger or turning the forearm hurts, and there is a sore dip next to the bone at that side. She never fell on it. Nothing tingles. Creams, painkillers and a splint did little, but it eased when she was moved to other work.",
+  "dx": "Injury of the cartilage disc on the little finger side of the wrist (TFCC injury)",
+  "accept": [
+   "triangular fibrocartilage complex tear",
+   "TFCC tear",
+   "ulnar-sided wrist pain from TFCC damage"
+  ],
+  "group": "wrist ligament or cartilage injury",
+  "how": "Positive disc tests and MRI",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "She was taken off sewing for good. No more night pain, fewer tablets and normal daily use of the hand.",
+  "weeks": 26
+ },
+ {
+  "id": "PMC7233779",
+  "title": "Management of intersection syndrome in professional motorcycle rider: a case report",
+  "year": 2019,
+  "lic": "CC BY-NC-SA",
+  "area": "wrist",
+  "age": 22,
+  "sex": "m",
+  "who": [],
+  "where": {
+   "forearm": 1,
+   "wristthumb": 0.7
+  },
+  "side": "left",
+  "yes": [
+   "on.load",
+   "ti.new",
+   "fe.sharp",
+   "fe.severe",
+   "wo.grip",
+   "wo.bendwrist",
+   "wo.press",
+   "si.swell",
+   "si.creak",
+   "si.tendon",
+   "be.rest"
+  ],
+  "no": [
+   "ti.before",
+   "on.fall"
+  ],
+  "text": "A 22-year-old professional motorbike racer trained on a hard dirt track where he had to hold on with all his strength. That day his left forearm began to hurt, worst in the evening. After two days of rest it was gone, but as soon as he rode again it came back as a stinging pain, and the forearm swelled. The next day he managed only five laps. The sore, swollen strip is on the thumb side of the back of the forearm, about four centimetres above the wrist. Moving the thumb or cocking the wrist hurts, and he can feel it creak there. He never had this before.",
+  "dx": "Intersection syndrome (tendons rubbing where they cross above the wrist)",
+  "accept": [
+   "intersection syndrome",
+   "peritendinitis crepitans",
+   "tenosynovitis of the wrist extensors"
+  ],
+  "group": "tendon problem at the wrist",
+  "how": "Examination and ultrasound",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "Hands-on and physical therapy with a gradual return to riding. All pain, swelling and creaking gone after eight weeks, still fine at five months.",
+  "weeks": 8
+ }
+]

@@ -1,0 +1,908 @@
+an_sprain_mild|ankle|Ankle sprain, mild to moderate|Lateral ankle sprain, anterior talofibular ligament, grade 1 to 2
+an_ach_mid|ankle|Long-standing sore Achilles, middle part|Midportion Achilles tendinopathy
+an_cai|ankle|Ankle that keeps giving way|Chronic ankle instability
+an_ach_insert|ankle|Sore Achilles where it meets the heel|Insertional Achilles tendinopathy
+an_sprain_severe|ankle|Ankle sprain with torn outer ligaments|Lateral ankle sprain, grade 3, talofibular and calcaneofibular ligaments
+an_ach_early|ankle|Freshly irritated Achilles tendon|Reactive Achilles tendinopathy
+an_oa|ankle|Worn ankle joint|Ankle osteoarthritis
+an_tibpost|ankle|Sore tendon at the inner ankle|Tibialis posterior tendinopathy, stage 1
+an_peroneal|ankle|Sore tendons at the outer ankle|Peroneal tendinopathy
+an_fracture|ankle|Broken ankle|Malleolar fracture of the ankle
+an_imp_ant|ankle|Pinching at the front of the ankle|Anterior ankle impingement, bony
+an_tibpost_flat|ankle|Arch that is dropping in an adult|Progressive collapsing foot, tibialis posterior dysfunction stage 2 or later
+an_stiff|ankle|Stiff ankle after a cast or break|Post-immobilisation ankle stiffness
+an_retrocalc|ankle|Inflamed bursa behind the heel|Retrocalcaneal bursitis
+an_sprain_high|ankle|High ankle sprain|Syndesmosis injury
+an_sprain_medial|ankle|Sprain of the inner ankle|Deltoid ligament sprain
+an_ocd|ankle|Damaged cartilage inside the ankle|Osteochondral lesion of the talus
+an_ach_rupture|ankle|Torn Achilles tendon|Acute Achilles tendon rupture
+an_imp_soft|ankle|Pinched soft tissue after a sprain|Anterolateral ankle impingement
+an_haglund|ankle|Bony bump at the heel back|Haglund deformity
+an_imp_post|ankle|Pinching at the back of the ankle|Posterior ankle impingement, os trigonum
+an_sinus_tarsi|ankle|Pain in the outer ankle hollow|Sinus tarsi syndrome
+an_ach_paratenon|ankle|Irritated sheath around the Achilles|Achilles paratendinopathy
+an_subtalar_oa|ankle|Worn joint under the ankle|Subtalar osteoarthritis
+nv_tarsal|ankle|Burning sole from inner ankle nerve|Tarsal tunnel syndrome, tibial nerve
+an_sever|ankle|Heel pain in a growing child|Calcaneal apophysitis (Sever disease)
+an_enthesitis|ankle|Heel pain from an inflammatory disease|Achilles or heel enthesitis in spondyloarthritis
+an_gout|ankle|Gout or crystal attack in the ankle|Acute gout or pseudogout of the ankle
+an_inflam|ankle|Ankle swollen from joint inflammation|Inflammatory arthritis of the ankle
+an_skin_bursa|ankle|Sore swelling under the heel skin|Superficial calcaneal bursitis (pump bump)
+an_peroneal_tear|ankle|Split tendon at the outer ankle|Peroneal tendon tear, fibularis brevis
+an_tibant_tendon|ankle|Sore tendon in front of ankle|Tibialis anterior tendinopathy
+an_ach_partial|ankle|Partly torn Achilles tendon|Partial Achilles tendon tear
+an_fhl|ankle|Sore big toe tendon behind the ankle|Flexor hallucis longus tendinopathy
+an_peroneal_slip|ankle|Tendon that snaps over the outer ankle|Peroneal tendon subluxation
+nv_sural|ankle|Burning outer ankle and foot edge|Sural neuropathy or entrapment
+an_ach_old_rupture|ankle|Old Achilles tear that was missed|Chronic Achilles tendon rupture
+an_growthplate|ankle|Injured growth plate of the ankle|Distal fibula or tibia physeal injury (Salter-Harris)
+an_talus_process|ankle|Hidden break below the outer ankle|Lateral talar process fracture
+an_medmal_stress|ankle|Stress fracture of the inner ankle bone|Medial malleolus stress fracture, high risk
+an_ach_drug|ankle|Achilles pain after a quinolone antibiotic|Fluoroquinolone-associated tendinopathy
+an_tibant_rupture|ankle|Torn tendon that lifts the foot|Tibialis anterior tendon rupture
+an_septic|ankle|Infected ankle joint|Septic arthritis of the ankle
+gb_sarcoid|ankle|Swollen ankles with tender red shin bumps|Acute sarcoidosis, Löfgren syndrome
+be_groinhernia|belly|Groin hernia|Inguinal hernia
+be_ibs|belly|Touchy gut with cramps|Irritable bowel syndrome
+be_unclear|belly|Belly pain without a clear cause|Non-specific abdominal pain
+be_dyspepsia|belly|Burning or full upper belly|Functional dyspepsia
+be_constip|belly|Belly pain from hard, slow stools|Constipation
+be_stomachbug|belly|Stomach bug|Acute gastroenteritis
+be_bladder|belly|Bladder infection|Acute lower urinary tract infection
+be_strain|belly|Strained front belly muscle|Rectus abdominis strain
+be_navel|belly|Navel hernia|Umbilical hernia
+be_period|belly|Period cramps in the low belly|Primary dysmenorrhoea
+be_side|belly|Side strain|Internal or external oblique strain at the lower ribs
+be_gall|belly|Gallstone attacks|Biliary colic or cholecystitis
+be_wall_nerve|belly|Trapped skin nerve in the belly wall|Anterior cutaneous nerve entrapment syndrome
+be_divert|belly|Inflamed pouch in the bowel|Acute diverticulitis
+be_rectus_gap|belly|Gap between the belly muscles|Diastasis recti abdominis
+be_scarhernia|belly|Bulge at an old belly scar|Incisional hernia
+be_doms|belly|Belly muscles sore after training|Delayed onset muscle soreness of the abdominals
+be_ulcer|belly|Sore in the stomach wall|Peptic ulcer
+be_appendix|belly|Inflamed appendix|Acute appendicitis
+be_ovary_cyst|belly|Cyst or egg release pain, one side|Ovarian cyst or ovulation pain
+gb_stitch|belly|Side stitch while running|Exercise-related transient abdominal pain
+be_epigastric|belly|Small hernia above the navel|Epigastric hernia
+be_fibroid|belly|Growths in the womb wall|Uterine fibroids
+be_ibd|belly|Inflamed bowel, long-term|Crohn disease or ulcerative colitis
+be_femoral|belly|Hernia just below the groin crease|Femoral hernia
+be_pid|belly|Infection of womb and tubes|Pelvic inflammatory disease
+nv_iliohypogastric|belly|Burning strip above the groin or hip|Iliohypogastric neuralgia
+be_tumour|belly|Cancer in the bowel or belly|Colorectal or other abdominal cancer
+be_stuck|belly|A hernia that is stuck|Incarcerated or strangulated hernia
+be_pancreas|belly|Inflamed pancreas|Acute pancreatitis
+be_block|belly|Blocked bowel|Bowel obstruction
+gb_ectopic|belly|Pregnancy in the wrong place|Ectopic pregnancy
+gb_preeclampsia|belly|Dangerous blood pressure in pregnancy|Pre-eclampsia
+gb_spleen|belly|Burst or swollen spleen|Splenic rupture or enlargement
+be_ovary_twist|belly|Twisted ovary|Ovarian torsion
+el_tennis_new|elbow|Tennis elbow, first months|Lateral elbow tendinopathy, under 3 months
+el_tennis_long|elbow|Tennis elbow that will not leave|Persistent lateral elbow tendinopathy, over 3 months
+el_golfer|elbow|Golfer's elbow|Medial elbow tendinopathy
+nv_cubital|elbow|Squeezed funny-bone nerve at the elbow|Cubital tunnel syndrome, mild to moderate
+el_bursa|elbow|Swollen cushion on the elbow tip|Olecranon bursitis, not infected
+el_forearm_over|elbow|Overworked forearm muscles|Forearm muscle overuse, work-related upper limb pain
+el_sprain|elbow|Strained elbow after a jolt|Elbow sprain, no fracture or dislocation
+el_bruise|elbow|Bruised elbow|Elbow contusion
+el_radial_head|elbow|Small break near the outer elbow|Radial head or neck fracture
+el_stiff_after|elbow|Stiff elbow after an injury|Post-traumatic elbow stiffness
+el_oa|elbow|Worn elbow joint|Elbow osteoarthritis
+el_triceps_tendon|elbow|Sore tendon behind the elbow|Distal triceps tendinopathy
+el_bursa_infect|elbow|Infected cushion on the elbow tip|Septic olecranon bursitis
+el_biceps_tendon|elbow|Sore biceps tendon at the elbow|Distal biceps tendinopathy or partial tear
+el_forearm_knots|elbow|Sore knots in the forearm|Myofascial trigger point pain, forearm
+el_inflamed|elbow|Inflamed elbow from joint disease|Elbow synovitis in rheumatoid or psoriatic arthritis
+el_ucl_wear|elbow|Worn inner elbow ligament of throwers|Chronic ulnar collateral ligament insufficiency
+nv_cubital_severe|elbow|Funny-bone nerve damage with hand weakness|Cubital tunnel syndrome, severe
+nv_radial_tunnel|elbow|Deep forearm ache below the outer elbow|Radial tunnel syndrome
+el_biceps_tear|elbow|Torn biceps tendon at the elbow|Distal biceps tendon rupture
+el_gout|elbow|Gout at the elbow|Gouty arthritis or bursitis of the elbow
+el_loose_body|elbow|Loose piece in the elbow|Loose bodies in the elbow joint
+el_brachialis|elbow|Climber's elbow, front|Brachialis strain or tendinopathy
+el_olecranon_break|elbow|Broken tip of the elbow|Olecranon fracture
+el_back_pinch|elbow|Pinching at the back of the elbow|Posterior elbow impingement, valgus extension overload
+el_forearm_break|elbow|Broken forearm bone|Radius or ulna shaft fracture
+el_dislocation|elbow|Dislocated elbow|Elbow dislocation
+el_pulled|elbow|Pulled elbow in a small child|Radial head subluxation, nursemaid's elbow
+el_fold|elbow|Snapping fold in the outer elbow|Radiocapitellar plica syndrome
+el_ucl_tear|elbow|Torn inner elbow ligament|Acute ulnar collateral ligament tear
+nv_pronator|elbow|Forearm ache with numb thumb side, daytime|Pronator syndrome (median nerve in the forearm)
+el_slips|elbow|Elbow that slips when pushing up|Posterolateral rotatory instability
+el_child_break|elbow|Broken elbow in a child|Supracondylar or lateral condyle fracture of the humerus
+el_thrower_growth|elbow|Young thrower's inner elbow pain|Medial epicondyle apophysitis, little league elbow
+el_armpump|elbow|Arm pump that forces you to stop|Chronic exertional compartment syndrome of the forearm
+el_ocd|elbow|Cartilage damage in a young elbow|Osteochondritis dissecans of the capitellum
+el_snap_triceps|elbow|Snapping at the inner back elbow|Snapping triceps syndrome
+el_extra_bone|elbow|Extra bone growing around the elbow|Heterotopic ossification of the elbow
+nv_pin|elbow|Fingers do not lift, no numb skin|Posterior interosseous nerve palsy
+el_triceps_tear|elbow|Torn triceps tendon|Distal triceps tendon rupture
+nv_lat_forearm|elbow|Burning outer forearm after elbow strain|Lateral antebrachial cutaneous nerve irritation
+el_stress|elbow|Stress crack at the elbow tip|Olecranon stress fracture
+el_septic|elbow|Infected elbow joint|Septic arthritis of the elbow
+nv_med_forearm|elbow|Numb or sore skin inside the elbow|Medial antebrachial cutaneous nerve irritation
+nv_ain|elbow|Cannot make an OK sign|Anterior interosseous nerve syndrome
+el_panner|elbow|Outer elbow growth pain in a child|Panner disease
+el_compartment|elbow|Forearm swelling that cuts off blood|Acute compartment syndrome of the forearm
+ft_plantar_fasc|foot|Plantar heel pain|Plantar fasciitis, plantar fasciopathy
+ft_bunion|foot|Bunion|Hallux valgus
+ft_hallux_rigidus|foot|Stiff big toe|Hallux rigidus, osteoarthritis of the big toe joint
+ft_metatarsalgia|foot|Sore, overloaded ball of the foot|Mechanical metatarsalgia
+ft_midfoot_oa|foot|Worn joints of the middle foot|Midfoot osteoarthritis
+ft_corn|foot|Corns and hard skin|Corn, callus
+nv_morton|foot|Pinched nerve between the toes|Interdigital neuroma (Morton)
+ft_gout|foot|Gout attack in the big toe|Acute gout of the first metatarsophalangeal joint
+ft_hammer|foot|Bent, clawed smaller toes|Hammer toe, claw toe, mallet toe
+ft_fatpad|foot|Thin or bruised heel cushion|Heel fat pad syndrome
+ft_ingrown|foot|Ingrown toenail|Onychocryptosis
+nv_diabetic|foot|Diabetes nerve pain in the feet|Painful diabetic peripheral neuropathy
+ft_flat_adult|foot|Tired, sore flat feet|Symptomatic flexible flat foot
+ft_toe_break|foot|Broken or badly stubbed toe|Phalangeal fracture of the foot
+ft_mt_stress|foot|Stress fracture in the front foot|Metatarsal stress fracture, second to fourth
+ft_plantar_plate|foot|Torn cushion plate under the second toe|Plantar plate tear, second toe joint instability
+nv_idiopathic_np|foot|Numb feet with age, no cause found|Chronic idiopathic axonal polyneuropathy
+ft_sesamoid|foot|Sore little bones under the big toe|Sesamoiditis
+ft_ext_tendon|foot|Sore tendons on top of the foot|Extensor tendinopathy of the foot
+ft_runner|foot|Sore feet after running too much|Running-related foot overload
+nv_baxter|foot|Heel pain from a pinched small nerve|Baxter neuropathy, first branch of the lateral plantar nerve
+ft_wart|foot|Wart under the foot|Plantar wart
+ft_fifth_base|foot|Chipped bone at the outer foot|Avulsion fracture of the fifth metatarsal base
+ft_nail_fungus|foot|Thick, yellow toenail|Onychomycosis
+ft_ra_fore|foot|Swollen balls of both feet|Forefoot synovitis from inflammatory arthritis
+ft_weak|foot|Weak small foot muscles|Intrinsic foot muscle weakness
+ft_high_arch|foot|High, stiff arch that gets sore|Symptomatic pes cavus
+ft_tailor|foot|Bump at the little toe|Bunionette
+nv_alcohol|foot|Burning feet after years of drinking|Alcohol-related peripheral neuropathy
+nv_small_fibre|foot|Burning feet, normal strength and nerve test|Small fibre neuropathy
+ft_black_nail|foot|Black or bruised toenail|Subungual haematoma
+ft_cuboid|foot|Sore outer midfoot after a twist|Cuboid syndrome
+nv_chemo|foot|Numb hands and feet after cancer medicine|Chemotherapy-induced peripheral neuropathy
+ft_accessory_nav|foot|Sore extra bone, inner foot|Symptomatic accessory navicular
+ft_calc_stress|foot|Stress crack in the heel bone|Calcaneal stress fracture
+ft_turf_toe|foot|Big toe bent back too far|Turf toe, plantar plate sprain of the big toe
+ft_dia_ulcer|foot|Open sore on a numb foot|Diabetic foot ulcer
+nv_deep_fibular|foot|Pinched nerve on top of the foot|Deep fibular (peroneal) nerve entrapment, anterior tarsal tunnel
+nv_med_heel|foot|Burning skin on the inner heel|Medial calcaneal neuritis
+ft_lisfranc|foot|Hidden midfoot sprain or break|Lisfranc injury
+ft_fibroma|foot|Firm lump in the arch|Plantar fibroma
+ft_fascia_tear|foot|Torn band under the foot|Plantar fascia rupture
+nv_crps_foot|foot|Swollen, burning foot that will not calm|Complex regional pain syndrome of the foot and leg
+ft_rest_pain|foot|Foot pain from too little blood|Chronic limb-threatening ischaemia, rest pain
+ft_dactylitis|foot|One whole toe swollen like a sausage|Dactylitis
+ft_charcot|foot|Hot, swollen foot with numb nerves|Charcot foot, neuro-osteoarthropathy
+ft_fifth_jones|foot|Slow-healing crack, outer foot bone|Jones or proximal shaft stress fracture, fifth metatarsal
+nv_medial_plantar|foot|Arch nerve pain when running|Medial plantar nerve entrapment, jogger's foot
+nv_cmt|foot|Inherited weak ankles and high arches|Charcot-Marie-Tooth disease, hereditary neuropathy
+ft_freiberg|foot|Flattened toe bone head|Freiberg disease
+ft_nav_stress|foot|Stress crack in the midfoot bone|Navicular stress fracture
+ft_sesamoid_fx|foot|Cracked little bone under big toe|Sesamoid fracture or stress fracture
+ft_dancer|foot|Dancer foot, sore from pointe work|Dance-related forefoot and midfoot overload
+ft_coalition|foot|Two foot bones grown together|Tarsal coalition
+nv_lat_plantar|foot|Tingling outer sole and small toes|Lateral plantar nerve entrapment
+hd_migraine|head|Migraine|Episodic migraine without aura
+hd_tension_some|head|Tension headache now and then|Episodic tension-type headache
+hd_jaw_muscle|head|Sore, tight jaw muscles|Temporomandibular disorder, muscle type (masticatory myalgia)
+hd_bppv|head|Spinning when you turn in bed|Benign paroxysmal positional vertigo (loose ear crystals)
+hd_neck|head|Headache that comes from the neck|Cervicogenic headache
+hd_tension_daily|head|Tension headache on most days|Chronic tension-type headache
+hd_migraine_aura|head|Migraine with warning signs before it|Migraine with aura
+hd_migraine_daily|head|Migraine on most days|Chronic migraine
+hd_overuse|head|Headache from too many painkillers|Medication overuse headache
+hd_jaw_click|head|Clicking jaw joint|Temporomandibular disc displacement with reduction
+hd_jaw_headache|head|Headache from sore chewing muscles|Headache attributed to temporomandibular disorder
+hd_eye_strain|head|Tired eyes and forehead ache|Asthenopia (eye strain, also from screens)
+hd_sinus|head|Face pain from blocked, inflamed sinuses|Acute rhinosinusitis
+hd_concussion_new|head|Headache after a knock, first weeks|Concussion with acute post-traumatic headache
+hd_grind|head|Teeth grinding and clenching|Sleep or awake bruxism
+hd_stand_dizzy|head|Dizzy when you stand up|Orthostatic hypotension
+hd_vest_migraine|head|Migraine that makes you dizzy|Vestibular migraine
+hd_viral|head|Headache with a cold or flu|Headache attributed to systemic viral infection
+hd_jaw_worn|head|Worn jaw joint|Temporomandibular joint osteoarthritis
+hd_pppd|head|Swaying dizziness that stays for months|Persistent postural-perceptual dizziness
+hd_neck_dizzy|head|Dizziness together with a stiff neck|Cervicogenic dizziness
+hd_ear|head|Ear infection felt near the jaw|Acute otitis media or externa
+hd_jaw_lock|head|Jaw that will not open fully|Temporomandibular disc displacement without reduction (closed lock)
+hd_tooth|head|Toothache felt in jaw or head|Odontogenic pain (pulpitis, tooth abscess)
+hd_vest_neuritis|head|Days of spinning after a virus|Vestibular neuritis or labyrinthitis
+hd_balance_loss|head|Weak balance organ, unsteady for months|Chronic vestibular hypofunction
+nv_occipital|head|Shooting pain from neck over the skull|Occipital neuralgia
+hd_concussion_long|head|Head knock complaints that stay|Persistent post-concussion symptoms, persistent post-traumatic headache
+hd_apnoea|head|Morning headache from pauses in breathing|Sleep apnoea headache
+hd_coffee_alcohol|head|Headache from missed coffee or alcohol|Caffeine withdrawal, hangover or fluid loss headache
+nv_trigeminal|head|Electric face pain set off by touch|Trigeminal neuralgia
+nv_facial|head|One side of the face droops|Facial nerve palsy (Bell palsy)
+hd_meniere|head|Spinning attacks with a full ear|Meniere's disease
+hd_cluster|head|Cluster headache around one eye|Cluster headache
+hd_face_lasting|head|Dull face pain that never stops|Persistent idiopathic facial pain
+hd_exertion|head|Headache during hard effort|Primary exercise headache
+hd_gca|head|Inflamed temple artery|Giant cell arteritis
+nv_lesser_occipital|head|Shooting pain behind the ear|Lesser occipital neuralgia
+hd_pressure_high|head|High pressure around the brain|Idiopathic intracranial hypertension
+nv_great_auricular|head|Numb or burning ear lobe|Great auricular neuralgia or nerve injury
+hd_brain_tumour|head|A growth in the brain|Intracranial tumour, primary or spread
+hd_csf_leak|head|Headache that starts when you stand|Low pressure headache from a spinal fluid leak
+hd_sah|head|Bleed around the brain|Aneurysmal subarachnoid haemorrhage
+hd_subdural|head|Slow bleed after a head knock|Chronic subdural haematoma
+hd_jaw_out|head|Jaw stuck wide open|Temporomandibular joint dislocation (open lock)
+hd_meningitis|head|Infection around the brain|Bacterial or viral meningitis
+hd_glaucoma|head|Sudden high pressure in the eye|Acute angle-closure glaucoma
+hd_vein_clot|head|Clot in a brain vein|Cerebral venous sinus thrombosis
+hp_gtps|hip|Sore side-of-hip tendons|Gluteal tendinopathy (greater trochanteric pain syndrome)
+hp_oa_mild|hip|Early wear in the hip joint|Hip osteoarthritis, early or mild
+hp_oa_late|hip|Worn hip joint, advanced|Hip osteoarthritis, advanced
+hp_from_back|hip|Buttock or hip pain from the back|Referred buttock and hip pain from the lumbar spine
+hp_glute_knots|hip|Sore tight spots in the buttock muscles|Myofascial (trigger point) pain of the gluteal muscles
+hp_fai|hip|Hip bones pinch when you bend|Femoroacetabular impingement syndrome
+hp_unclear|hip|Hip or groin pain, no clear cause|Non-specific hip-related pain
+hp_adductor_tendon|hip|Long-lasting inner groin tendon pain|Adductor-related groin pain (adductor longus tendinopathy)
+hp_adductor_strain|hip|Pulled inner thigh muscle|Acute adductor strain, grade 1 to 2
+hp_flexor_tendon|hip|Sore tendon, front of the hip|Iliopsoas-related groin pain (iliopsoas tendinopathy)
+hp_hamstring_top|hip|Sore hamstring tendon at the sit bone|Proximal hamstring tendinopathy
+hp_deep_buttock|hip|Nerve squeezed deep in the buttock|Deep gluteal syndrome, including piriformis syndrome
+hp_flexor_tight|hip|Tight front of the hip|Hip flexor tightness (iliopsoas, rectus femoris)
+hp_girdle_preg|hip|Pelvic pain in pregnancy, back part|Pregnancy-related pelvic girdle pain
+hp_labrum|hip|Torn rim of the hip socket|Acetabular labral tear
+nv_deep_gluteal|hip|Sciatic nerve irritated in the buttock|Deep gluteal syndrome (includes piriformis syndrome)
+hp_sit_sore|hip|Buttock sore from long sitting|Pressure-related buttock and sit bone soreness
+hp_bursitis|hip|Swollen cushion on the outer hip|Trochanteric bursitis (bursa clearly inflamed)
+hp_glute_tear|hip|Torn side-of-hip tendon|Gluteus medius or minimus tendon tear
+hp_glute_weak|hip|Weak side hip muscles|Hip abductor weakness without tendon pain
+hp_flexor_strain|hip|Pulled front-of-hip muscle|Acute hip flexor strain (iliopsoas or upper rectus femoris)
+hp_floor_tight|hip|Pelvic floor that won't let go|Overactive pelvic floor with pain (pelvic floor myalgia)
+hp_floor_leak|hip|Leaking with a cough or jump|Stress urinary incontinence (weak pelvic floor)
+hp_new_early|hip|Normal weeks after a new hip|Expected recovery after total hip replacement
+hp_stiff_joint|hip|Stiff hip without much pain|Reduced hip joint range without clear arthritis
+hp_runner_side|hip|Runner's side-of-hip soreness|Early (reactive) gluteal tendon overload in a runner
+hp_glute_doms|hip|Buttock sore after new training|Delayed onset muscle soreness of the gluteal muscles
+hp_node|hip|Swollen gland in the groin|Inguinal lymph node enlargement
+hp_inguinal|hip|Groin pain without a bulge|Inguinal-related groin pain (sports hernia)
+hp_snap_outer|hip|Snapping on the outside of the hip|External snapping hip (iliotibial band over the trochanter)
+hp_adductor_tight|hip|Tight inner thighs|Hip adductor tightness
+hp_symphysis_preg|hip|Pubic bone pain in pregnancy|Symphysis pubis dysfunction
+gb_pelvis_artery|hip|Buttock and thigh cramp from narrowed arteries|Aorto-iliac artery disease
+hp_pubic|hip|Sore joint at the pubic bone|Pubic-related groin pain (osteitis pubis)
+hp_snap_inner|hip|Snapping at the front of the hip|Internal snapping hip (iliopsoas tendon)
+hp_dysplasia|hip|Shallow hip socket|Acetabular dysplasia in a teen or adult
+hp_tfl|hip|Sore outer front hip muscle|Tensor fasciae latae overload or strain
+hp_floor_prolapse|hip|Heaviness or bulge between the legs|Pelvic organ prolapse
+hp_fracture|hip|Broken hip after a fall|Hip fracture (femoral neck or trochanteric)
+hp_bruise_buttock|hip|Bruised buttock after a fall|Gluteal contusion
+hp_bruise_side|hip|Bruised hip after a fall|Contusion over the greater trochanter
+hp_flexor_weak|hip|Weak hip lifting muscles|Hip flexor weakness without nerve damage
+hp_glute_max_weak|hip|Weak buttock muscle|Gluteus maximus weakness
+hp_adductor_weak|hip|Weak inner thigh muscles|Hip adductor weakness
+hp_floor_urge|hip|Sudden need to rush to toilet|Urgency and overactive bladder
+hp_floor_men|hip|Pelvic pain in men|Chronic prostatitis or chronic pelvic pain syndrome in men
+gb_legdiff|hip|One leg a little longer|Mild leg length difference
+hp_vulva|hip|Pain at the vaginal entrance|Provoked vulvodynia or genito-pelvic pain
+nv_ilioinguinal|hip|Burning groin after a hernia repair|Ilioinguinal neuralgia
+hp_groin_mix|hip|Groin pain with several sore parts|Long-standing athletic groin pain, multiple entities
+hp_after_scope|hip|Getting going after hip keyhole surgery|Recovery after hip arthroscopy
+hp_testis|hip|Sore, swollen testicle|Epididymitis or epididymo-orchitis
+hp_unstable|hip|Hip that feels loose|Hip microinstability
+hp_ramus_break|hip|Cracked pelvis after a small fall|Fragility fracture of the pubic rami
+hp_inflamed_joint|hip|Inflamed hip joint, not wear|Inflammatory arthritis of the hip
+hp_sitbone_bursa|hip|Swollen cushion under the sit bone|Ischial (ischiogluteal) bursitis
+hp_glute_strain|hip|Pulled buttock muscle|Acute gluteal muscle strain
+hp_floor_birth|hip|Pelvic floor hurt by giving birth|Postpartum pelvic floor injury (perineal tear or levator injury)
+hp_after_fracture|hip|Weak leg after a broken hip|Deconditioning after hip fracture surgery
+nv_pudendal|hip|Burning saddle pain from sitting|Pudendal neuralgia
+hp_dancer|hip|Dancer's front-of-hip overload|Hip flexor and joint overload in dancers (turnout and high leg work)
+hp_crest_bruise|hip|Bruised rim of the pelvis|Iliac crest contusion (hip pointer)
+hp_new_loose|hip|New hip coming loose|Aseptic loosening after hip replacement
+hp_new_weak|hip|Limp long after a new hip|Abductor weakness or tendon failure after hip replacement
+hp_psoas_bursa|hip|Swollen cushion in front of the hip|Iliopsoas bursitis
+hp_synovitis_child|hip|Irritable hip in a child|Transient synovitis of the hip
+hp_snap_joint|hip|Loose bit inside the hip joint|Intra-articular loose body or cartilage flap of the hip
+hp_skater|hip|Skater's or goalie's hip|Hip joint and adductor overload in hockey players
+hp_avn_early|hip|Hip bone losing its blood supply|Avascular necrosis of the femoral head, before collapse
+hp_ischiofemoral|hip|Pinch between sit bone and thigh|Ischiofemoral impingement (quadratus femoris)
+hp_growth_pull|hip|Sore growth plate at the hip|Apophysitis of the iliac crest, ASIS, AIIS or ischium
+hp_neck_stress|hip|Stress crack in the hip bone|Femoral neck stress fracture
+hp_avn_late|hip|Collapsed ball of the hip|Avascular necrosis of the femoral head with collapse
+nv_genitofemoral|hip|Burning groin and front top thigh|Genitofemoral neuralgia
+hp_crack_hidden|hip|Hidden hip crack in thin bones|Occult or insufficiency fracture of the femoral neck
+hp_new_tendon|hip|Tendon rubbing on a new hip|Iliopsoas impingement after hip replacement
+hp_avulsion_front|hip|Teen's front hip bone pulled off|Avulsion of the anterior iliac spine (ASIS or AIIS)
+hp_subspine|hip|Bone spur pinches at the front|Subspine (AIIS) impingement
+hp_adductor_rupture|hip|Inner thigh tendon torn off|Complete adductor longus tear or avulsion
+hp_bone_spread|hip|Hip bone weakened by cancer|Bone metastasis or myeloma in the pelvis or upper thigh bone
+hp_troch_break|hip|Cracked bump on the outer hip|Isolated greater trochanter fracture
+hp_pubic_stress|hip|Stress crack in the pubic bone|Pubic ramus stress fracture
+nv_sup_gluteal|hip|Hip drops when walking, nerve hurt|Superior gluteal nerve injury
+hp_marrow_swelling|hip|Hip bone suddenly swollen inside|Transient osteoporosis or bone marrow edema of the hip
+hp_new_infected|hip|Infection around a new hip|Periprosthetic joint infection of the hip
+hp_new_out|hip|New hip popped out|Dislocation of a hip replacement
+hp_slip|hip|Slipped growth plate of the hip|Slipped capital femoral epiphysis, still able to walk
+hp_avulsion_sitbone|hip|Teen's sit bone pulled off|Ischial tuberosity avulsion (apophyseal)
+hp_perthes|hip|Child's hip ball softens|Legg-Calve-Perthes disease
+hp_testis_twist|hip|Twisted testicle|Testicular torsion
+hp_symphysis_split|hip|Pubic joint pulled apart at birth|Postpartum symphyseal diastasis
+nv_inf_gluteal|hip|Buttock muscle asleep after injury or surgery|Inferior gluteal nerve injury
+hp_septic|hip|Infected hip joint in an adult|Septic arthritis of the native hip
+hp_dislocation|hip|Hip knocked out of its socket|Traumatic dislocation of a natural hip
+hp_septic_child|hip|Infected hip joint in a child|Septic arthritis of the hip in a child
+hp_slip_sudden|hip|Teen who suddenly cannot stand|Unstable slipped capital femoral epiphysis
+kn_pfp|knee|Pain around or behind the kneecap|Patellofemoral pain
+kn_oa_med|knee|Early wear of the inner knee|Medial tibiofemoral osteoarthritis, mild to moderate
+kn_men_med_wear|knee|Worn inner meniscus|Degenerative medial meniscal tear
+kn_oa_pf|knee|Wear behind the kneecap|Patellofemoral osteoarthritis
+kn_oa_med_late|knee|Strong wear of the inner knee|Medial tibiofemoral osteoarthritis, severe
+kn_oa_flare|knee|Worn knee that suddenly flares up|Flare of knee osteoarthritis with effusion
+kn_itb|knee|Pain on the outer knee when running|Iliotibial band syndrome
+kn_men_med_tear|knee|Fresh tear of the inner meniscus|Acute traumatic medial meniscal tear
+kn_pes|knee|Sore spot below the inner knee|Pes anserine bursitis or tendinopathy
+kn_sprain|knee|Twisted knee without big damage|Minor knee sprain
+kn_oa_lat|knee|Wear of the outer knee|Lateral tibiofemoral osteoarthritis
+kn_contusion|knee|Bruised knee after a knock|Knee contusion
+kn_after_tkr|knee|Recovering with a new knee joint|Rehabilitation after total or partial knee replacement
+kn_baker|knee|Fluid lump behind the knee|Popliteal (Baker) cyst
+kn_pat_ten|knee|Jumper's knee|Patellar tendinopathy, long-standing
+kn_mcl_1|knee|Slightly stretched inner knee ligament|Medial collateral ligament sprain, grade 1
+kn_tilt|knee|Kneecap pulling to the outside|Lateral patellar compression syndrome, patellar maltracking
+kn_fatpad|knee|Pinched fat pad below the kneecap|Infrapatellar fat pad (Hoffa) syndrome
+kn_burs_pre|knee|Swollen cushion in front of the kneecap|Prepatellar bursitis, not infected
+kn_runner|knee|Sore knee after running too much|Running-related knee overload without structural damage
+kn_men_lat_wear|knee|Worn outer meniscus|Degenerative lateral meniscal tear
+kn_men_lat_tear|knee|Fresh tear of the outer meniscus|Acute traumatic lateral meniscal tear
+kn_weak|knee|Weak thigh that lets the knee down|Quadriceps weakness and inhibition
+kn_pfp_teen|knee|Kneecap pain in growing teenagers|Adolescent patellofemoral pain
+kn_acl_new|knee|Fresh tear of the front cross ligament|Acute anterior cruciate ligament rupture
+kn_noisy|knee|Noisy knee that does not hurt|Painless knee crepitus
+kn_after_acl|knee|First months after cross ligament surgery|Early rehabilitation after anterior cruciate ligament reconstruction
+nv_infrapatellar|knee|Numb patch beside the kneecap after surgery|Infrapatellar branch neuropathy
+kn_pat_unstable|knee|Kneecap that keeps slipping|Recurrent patellar instability
+kn_pat_ten_new|knee|Freshly overloaded kneecap tendon|Reactive patellar tendinopathy
+kn_osgood|knee|Sore bump below the knee in teens|Osgood-Schlatter disease
+kn_plica|knee|Pinched fold on the inner kneecap|Medial plica syndrome
+kn_mcl_2|knee|Partly torn inner knee ligament|Medial collateral ligament injury, grade 2
+kn_inflam|knee|Swollen knee from joint inflammation disease|Inflammatory arthritis of the knee (rheumatoid, psoriatic, reactive)
+kn_swollen|knee|Swollen knee without a clear cause|Atraumatic knee effusion, cause not yet clear
+kn_men_root|knee|Meniscus torn off at the back|Medial meniscus posterior root tear
+kn_quad_ten|knee|Sore tendon above the kneecap|Quadriceps tendinopathy
+kn_cartilage|knee|Worn or chipped spot in the cartilage|Focal chondral lesion of the knee
+kn_bone_bruise|knee|Deep bone bruise in the knee|Traumatic bone marrow lesion of the knee
+kn_sifk|knee|Tired bone that cracked under the joint|Subchondral insufficiency fracture of the knee (SIFK, SONK)
+kn_ham_in|knee|Sore cord at the inner back knee|Distal semimembranosus or semitendinosus tendinopathy
+kn_gout|knee|Gout attack in the knee|Gout flare of the knee
+kn_after_men|knee|Recovering after meniscus surgery|After partial meniscectomy or meniscal repair
+kn_hyper|knee|Bendy knee that goes too far back|Symptomatic knee hypermobility, genu recurvatum
+kn_kneeler|knee|Sore knee from kneeling work|Occupational knee pain from kneeling and squatting
+kn_acl_old|knee|Knee gives way after an old tear|Chronic anterior cruciate ligament deficiency
+kn_gastroc|knee|Sore calf muscle top behind the knee|Proximal gastrocnemius strain or tendinopathy
+kn_cppd|knee|Calcium crystal attack in the knee|Acute CPP crystal arthritis (pseudogout)
+kn_after_tkr_pain|knee|New knee that still hurts|Persistent pain after total knee replacement
+kn_cyclist|knee|Sore knee from cycling|Cycling-related anterior knee pain
+kn_pat_disloc|knee|Kneecap popped out for the first time|Acute first-time lateral patellar dislocation
+kn_ham_out|knee|Sore cord at the outer back knee|Distal biceps femoris tendinopathy
+kn_after_acl_late|knee|Knee not ready long after ACL surgery|Persistent strength deficit after anterior cruciate ligament reconstruction
+kn_stiff|knee|Knee stiff after a cast or injury|Post-traumatic or post-immobilisation knee stiffness
+kn_men_locked|knee|Knee stuck after a twist|Locked knee, bucket-handle meniscal tear
+kn_burs_infra|knee|Swollen cushion below the kneecap|Infrapatellar bursitis, superficial or deep
+nv_saphenous|knee|Inner knee and shin skin nerve pain|Saphenous neuralgia, entrapment at the adductor canal
+kn_loose|knee|Loose piece floating in the knee|Intra-articular loose body
+kn_popliteus|knee|Pain at the outer back knee corner|Popliteus tendinopathy
+kn_osgood_adult|knee|Old bump below the knee that hurts|Unresolved Osgood-Schlatter disease with ossicle
+kn_acl_part|knee|Partly torn front cross ligament|Partial anterior cruciate ligament tear
+kn_lcl|knee|Strained outer knee ligament|Lateral collateral ligament sprain
+kn_tkr_stiff|knee|New knee that will not bend|Stiffness (arthrofibrosis) after total knee replacement
+kn_sinding|knee|Sore kneecap tip in growing kids|Sinding-Larsen-Johansson syndrome
+kn_fx_patella|knee|Broken kneecap|Patellar fracture
+kn_stress|knee|Stress crack near the knee|Stress fracture of the proximal tibia or femoral condyle
+kn_baker_burst|knee|Burst fluid lump behind the knee|Ruptured popliteal cyst
+kn_mcl_3|knee|Fully torn inner knee ligament|Medial collateral ligament rupture, grade 3
+kn_pcl_new|knee|Fresh injury of the back cross ligament|Acute posterior cruciate ligament injury
+kn_ptfj|knee|Sore joint at the outer shin top|Proximal tibiofibular joint sprain or instability
+kn_fx_plateau|knee|Broken top of the shin bone|Tibial plateau fracture
+kn_burs_sept|knee|Infected cushion in front of the kneecap|Septic prepatellar bursitis
+kn_pcl_old|knee|Old injury of the back cross ligament|Chronic posterior cruciate ligament deficiency
+kn_ocd|knee|Loose bone patch in a young knee|Osteochondritis dissecans of the knee
+kn_cyclops|knee|Can't straighten knee after ACL surgery|Cyclops lesion, extension loss after anterior cruciate ligament reconstruction
+kn_quad_ten_tear|knee|Torn tendon above the kneecap|Quadriceps tendon rupture
+kn_septic|knee|Infected knee joint|Septic arthritis of the knee
+kn_plc|knee|Torn outer back corner of the knee|Posterolateral corner injury
+kn_tkr_infect|knee|Infection in a new knee|Periprosthetic joint infection of the knee
+kn_pat_ten_tear|knee|Torn tendon below the kneecap|Patellar tendon rupture
+kn_pvns|knee|Slowly swelling knee in a younger adult|Tenosynovial giant cell tumour (PVNS) of the knee
+kn_fx_tubercle|knee|Bone torn off below the kneecap|Tibial tubercle avulsion fracture
+kn_dislocation|knee|Whole knee out of joint|Knee dislocation, multiligament injury
+kn_tumour|knee|Growing lump or bone pain in youth|Bone tumour near the knee (osteosarcoma, Ewing sarcoma)
+lb_acute|lowback|Sudden ordinary back pain|Acute non-specific low back pain
+lb_repeat|lowback|Back pain that keeps coming back|Recurrent non-specific low back pain
+lb_long|lowback|Long-standing back pain|Chronic primary low back pain
+lb_flex|lowback|Back pain from bending and sitting|Non-specific low back pain, flexion pattern
+lb_morning|lowback|Worn, stiff morning back|Lumbar spondylosis
+lb_facet|lowback|Sore small joints of the low back|Lumbar facet joint pain
+lb_disc|lowback|A sore disc without leg pain|Discogenic low back pain
+lb_ext|lowback|Back pain from standing and leaning back|Non-specific low back pain, extension pattern
+nv_l5_root|lowback|Sciatica to the top of the foot|Lumbar radiculopathy L5
+nv_s1_root|lowback|Sciatica to the sole and outer foot|Lumbar radiculopathy S1
+lb_si|lowback|Sore joint at the pelvis back|Sacroiliac joint pain
+lb_stenosis|lowback|Narrowed canal for the leg nerves|Lumbar spinal stenosis with neurogenic claudication
+lb_sens|lowback|Back pain with an overactive alarm system|Chronic low back pain with nociplastic features
+lb_strain_es|lowback|Strained long back muscle|Lumbar erector spinae strain
+lb_trig|lowback|Sore knots in the low back|Myofascial trigger point pain, low back
+lb_disc_new|lowback|Sudden disc strain in the low back|Acute annular tear, lumbar disc
+lb_lock|lowback|Locked back, stuck and crooked|Acute locked back, lumbago with protective shift
+lb_slip_wear|lowback|Back bone slid forward from wear|Degenerative spondylolisthesis
+lb_preg_girdle|lowback|Sore pelvis joints in pregnancy|Pregnancy-related pelvic girdle pain
+nv_l4_root|lowback|Pinched back nerve to knee and shin|Lumbar radiculopathy L4
+lb_axspa|lowback|Back pain from an overactive immune system|Axial spondyloarthritis
+nv_cluneal|lowback|Nerve pain at the back pelvis rim|Superior or middle cluneal nerve entrapment
+lb_preg|lowback|Low back pain in pregnancy|Pregnancy-related lumbar pain
+lb_period|lowback|Period pain felt in the back|Primary dysmenorrhoea with back pain
+lb_compress|lowback|Crushed low back bone from thin bones|Lumbar or thoracolumbar osteoporotic compression fracture
+lb_slip_old|lowback|Old crack with a slid back bone|Isthmic spondylolisthesis
+lb_scoli_adult|lowback|Sideways curve with back pain, adult|Adult degenerative scoliosis
+lb_strain_ql|lowback|Strained muscle beside the low spine|Quadratus lumborum strain
+lb_sore|lowback|Sore back after hard training|Delayed onset muscle soreness of the back
+lb_tail_fall|lowback|Bruised or cracked tailbone|Traumatic coccydynia
+lb_postbirth|lowback|Back and pelvis pain after birth|Postpartum lumbopelvic pain
+lb_postop|lowback|Back pain that stays after spine surgery|Persistent spinal pain syndrome type 2
+lb_kidstone|lowback|Kidney stone on the move|Ureteral colic, urolithiasis
+lb_modic|lowback|Irritated bone beside a disc|Active endplate changes, Modic type 1
+lb_tail_slow|lowback|Tailbone pain that stays or creeps in|Persistent or non-traumatic coccydynia
+lb_teen|lowback|Ordinary back pain in teenagers|Adolescent non-specific low back pain
+lb_spondylolysis|lowback|Stress crack in a young back|Active lumbar spondylolysis, pars stress fracture
+lb_kidinf|lowback|Kidney infection|Acute pyelonephritis
+lb_endo|lowback|Womb-type tissue in the wrong place|Endometriosis with pelvic and back pain
+nv_l3_root|lowback|Pinched back nerve to the front thigh|Lumbar radiculopathy L3
+lb_kiss|lowback|Touching spines at the back|Interspinous bursitis, Baastrup disease
+lb_pilonidal|lowback|Sore cyst above the buttock crease|Pilonidal abscess
+nv_l5_drop|lowback|Sciatica with a dropping foot|Lumbar radiculopathy L5 with marked weakness (foot drop)
+lb_tumour|lowback|Cancer that has spread to the spine|Spinal metastasis
+lb_sacral_frail|lowback|Cracked sacrum from thin bones|Sacral insufficiency fracture
+nv_l2_root|lowback|Pinched back nerve to the groin|Lumbar radiculopathy L2 (and L1)
+nv_sacral_low|lowback|Saddle and sitting pain from sacral nerves|Sacral radiculopathy S2 to S4, symptomatic Tarlov cyst
+lb_sacral_stress|lowback|Stress crack in the sacrum of runners|Sacral fatigue fracture
+nv_l1_root|lowback|Pinched top low-back nerve, groin|Radiculopathy L1
+lb_bigfracture|lowback|Broken back after a hard accident|Traumatic lumbar or thoracolumbar fracture
+nv_cauda|lowback|Squeezed nerves to bladder and bowel|Cauda equina syndrome
+lb_infect|lowback|Infection in the spine|Vertebral osteomyelitis, discitis
+lb_myeloma|lowback|Bone marrow cancer with back pain|Multiple myeloma
+lb_aorta|lowback|Swollen main artery that may burst|Symptomatic or ruptured abdominal aortic aneurysm
+lb_epidural|lowback|Abscess pressing on the spinal nerves|Spinal epidural abscess
+nk_ordinary_long|neck|Long-lasting ordinary neck pain|Chronic non-specific neck pain
+nk_ordinary_new|neck|Ordinary neck pain, new|Acute non-specific neck pain with stiffness
+nk_desk|neck|Neck ache from desk or phone|Work-related neck pain, posture-provoked
+nk_facet|neck|Sore small neck joints|Cervical facet joint pain
+nk_worn|neck|Worn, stiff neck joints|Cervical spondylosis (osteoarthritis of the neck)
+nk_wry|neck|Stuck neck on waking|Acute torticollis (wry neck, acute locked facet)
+nk_trapezius|neck|Sore top-of-shoulder muscle|Trapezius myalgia, upper fibres
+nk_whip_new|neck|Whiplash, first weeks|Acute whiplash-associated disorder, grade I to II
+nv_c7_root|neck|Pinched neck nerve to the middle finger|Cervical radiculopathy C7
+nk_disc|neck|Sore neck disc without arm nerve|Cervical discogenic pain
+nk_whip_long|neck|Whiplash that lasts for months|Chronic whiplash-associated disorder
+nv_c6_root|neck|Pinched neck nerve to the thumb side|Cervical radiculopathy C6
+nk_levator|neck|Sore neck-to-shoulder-blade muscle|Levator scapulae myofascial pain
+gb_stress_tension|neck|Tense shoulders, neck and jaw from stress|Stress-related muscle tension
+nk_strain|neck|Pulled neck muscle|Acute cervical muscle strain
+nk_deep_weak|neck|Neck that tires quickly|Neck pain with movement coordination impairment (weak deep neck muscles)
+nk_suboccipital|neck|Sore muscles at the skull base|Suboccipital myofascial pain
+nk_gland|neck|Swollen, sore gland in the neck|Reactive cervical lymphadenopathy
+nv_c5_root|neck|Pinched neck nerve to the shoulder|Cervical radiculopathy C5
+nk_scm|neck|Sore front-side neck cord|Sternocleidomastoid myofascial pain
+nk_splenius|neck|Sore head-turning muscle|Splenius capitis and cervicis myofascial pain
+nk_scalene|neck|Sore side-of-neck muscle|Scalene myofascial pain
+nk_first_rib|neck|Stiff or sore top rib|First rib dysfunction
+nk_cord_slow|neck|Slowly squeezed spinal cord in the neck|Degenerative cervical myelopathy
+nv_myelopathy|neck|Squeezed spinal cord in the neck|Degenerative cervical myelopathy
+nv_c8_root|neck|Pinched neck nerve to the little finger|Cervical radiculopathy C8
+nk_inflam|neck|Inflamed neck joints from rheumatic disease|Neck involvement in rheumatoid arthritis or axial spondyloarthritis
+nv_c4_root|neck|Pinched upper neck nerve, no arm pain|Cervical radiculopathy C4 (and C3)
+nk_whip_nerve|neck|Whiplash with arm nerve signs|Whiplash-associated disorder, grade III
+nk_dystonia|neck|Neck that pulls to one side|Cervical dystonia (spasmodic torticollis)
+nk_baby_tilt|neck|Baby who always tilts the head|Congenital muscular torticollis
+nk_lump|neck|Neck lump that does not go away|Persistent neck mass, possible cancer
+nv_stinger|neck|Burning arm after a hit, gone soon|Stinger or burner (upper trunk stretch or root pinch)
+nk_thyroid|neck|Sore, inflamed thyroid after a virus|Subacute (de Quervain) thyroiditis
+nk_fracture|neck|Broken neck bone after an accident|Cervical spine fracture
+nv_t1_root|neck|Pinched nerve with inner arm pain|T1 radiculopathy or tumour at the top of the lung
+nv_c3_root|neck|Pinched top neck nerve, back of head|Upper cervical radiculopathy or neuralgia C2 or C3 (C1 very rarely)
+nk_fracture_old|neck|Broken top neck bone after small fall|Odontoid (C2) fracture in an older adult
+nk_cancer|neck|Cancer that spread to neck bones|Cervical spine metastasis
+nk_upper_loose|neck|Loose joints at the top neck|Upper cervical (atlantoaxial) instability
+nk_crowned|neck|Crystal flare at top of neck|Crowned dens syndrome (calcium crystal arthritis)
+nk_child_lock|neck|Child with a locked, tilted neck|Atlantoaxial rotatory subluxation in a child
+nk_cord_sudden|neck|Suddenly squeezed spinal cord in the neck|Acute cervical cord compression or central cord injury
+gb_lymphoma|neck|Swollen glands, night sweats and weight loss|Lymphoma
+nk_carotid_tear|neck|Tear in the front neck artery|Internal carotid artery dissection
+nk_vertebral_tear|neck|Tear in the back neck artery|Vertebral artery dissection
+nk_longus_calc|neck|Chalk flare deep in front neck|Acute calcific tendinitis of the longus colli
+nv_cord_centre|neck|Weak arms after a fall, spinal cord|Acute traumatic central cord syndrome
+nv_laryngeal|neck|Throat nerve pain when swallowing or talking|Superior laryngeal nerve (vagus) neuralgia or neuropathy
+nk_infection|neck|Infection in the neck spine|Cervical spondylodiscitis or epidural abscess
+nv_syrinx|neck|Fluid pocket inside the spinal cord|Syringomyelia, with or without Chiari malformation
+sn_cramp_night|shin|Night cramps in the calf|Nocturnal leg cramps
+sn_calf_strain|shin|Pulled calf muscle, mild|Gastrocnemius strain, grade 1
+sn_vein_insuff|shin|Tired, heavy legs from weak veins|Chronic venous insufficiency, varicose veins
+sn_mtss|shin|Shin splints|Medial tibial stress syndrome
+sn_calf_tight|shin|Tight, sore calf with tender knots|Myofascial pain of the calf, trigger points
+sn_soleus_strain|shin|Strained deep calf muscle|Soleus strain
+sn_calf_tear|shin|Torn calf muscle|Medial gastrocnemius tear, grade 2 to 3 (tennis leg)
+nv_rls|shin|Restless legs in the evening|Restless legs syndrome
+sn_doms|shin|Sore calves after unusual exercise|Delayed onset muscle soreness of the calf
+sn_contusion|shin|Bruised shin or calf|Contusion of the lower leg
+sn_oedema|shin|Swelling of both lower legs|Bilateral leg oedema from heart, kidney, liver, medicine or lymph
+sn_pad|shin|Calf pain from narrowed leg arteries|Intermittent claudication, peripheral artery disease
+sn_tib_ant|shin|Overworked front shin muscle|Tibialis anterior overload or strain
+sn_calf_recur|shin|Calf strain that keeps coming back|Recurrent calf muscle strain injury
+sn_cramp_ex|shin|Calf cramps during sport|Exercise-associated muscle cramps
+sn_cellulitis|shin|Skin infection of the lower leg|Cellulitis, erysipelas
+sn_dvt|shin|Blood clot in the calf vein|Deep vein thrombosis of the leg
+sn_svt|shin|Sore, inflamed vein under the skin|Superficial vein thrombosis, phlebitis
+sn_tib_stress|shin|Stress injury of the inner shin bone|Posteromedial tibial stress fracture
+sn_cecs_ant|shin|Exercise pressure pain, front of the shin|Chronic exertional compartment syndrome, anterior and lateral
+nv_fibular|shin|Foot slaps after pressure at outer knee|Common fibular (peroneal) neuropathy at the fibular neck
+sn_vein_ulcer|shin|Open sore above the ankle|Venous leg ulcer
+sn_baker_burst|shin|Burst cyst behind the knee|Ruptured popliteal (Baker) cyst
+sn_cecs_post|shin|Exercise pressure pain, deep in the calf|Chronic exertional compartment syndrome, deep posterior
+sn_growing|shin|Growing pains|Benign nocturnal limb pains of childhood
+nv_sup_fibular|shin|Burning lower outer shin and foot top|Superficial fibular (peroneal) nerve entrapment
+sn_fib_stress|shin|Stress fracture of the outer shin bone|Fibular stress fracture
+sn_plantaris|shin|Torn thin tendon in the calf|Plantaris tendon rupture
+sn_tibfib_fx|shin|Broken lower leg|Fracture of the tibia and fibula shaft
+sn_hernia|shin|Soft lump on the shin when standing|Muscle hernia through the fascia of the leg
+sn_tib_stress_ant|shin|Crack in the front of the shin|Anterior cortex tibial stress fracture, high risk
+sn_paes|shin|Calf pain from a pinched knee artery|Popliteal artery entrapment syndrome
+sn_ali|shin|Leg suddenly without blood|Acute limb ischaemia
+sn_acs|shin|Dangerous pressure in the lower leg|Acute compartment syndrome of the leg
+sn_tumour|shin|Growth in the leg bone or muscle|Bone tumour or soft tissue sarcoma of the leg
+sn_osteomyelitis|shin|Bone infection in the shin|Osteomyelitis of the tibia
+sh_cuff_tendon|shoulder|Overworked tendon on top of the shoulder|Rotator cuff tendinopathy (supraspinatus)
+sh_bursitis|shoulder|Irritated cushion under the shoulder roof|Subacromial bursitis
+sh_cuff_partial|shoulder|Partly torn shoulder tendon|Partial-thickness rotator cuff tear
+sh_cuff_full_wear|shoulder|Worn through shoulder tendon|Degenerative full-thickness rotator cuff tear
+sh_frozen_stiff|shoulder|Frozen shoulder, stiff stage|Adhesive capsulitis, frozen stage
+sh_frozen_early|shoulder|Frozen shoulder, painful stage|Adhesive capsulitis, freezing stage
+sh_ac_arthritis|shoulder|Worn joint on top of the shoulder|Acromioclavicular joint osteoarthritis
+sh_arthritis|shoulder|Worn main shoulder joint|Glenohumeral osteoarthritis
+sh_trigger_points|shoulder|Sore knots in the shoulder muscles|Myofascial pain of the shoulder girdle
+sh_infraspinatus_tendon|shoulder|Overworked tendon at back of shoulder|Infraspinatus and teres minor tendinopathy
+sh_biceps_tendon|shoulder|Sore biceps tendon at the shoulder|Long head of biceps tendinopathy
+sh_ref_neck|shoulder|Shoulder pain that comes from the neck|Shoulder pain referred from the cervical spine
+sh_calcific_rest|shoulder|Chalk in a shoulder tendon, slow type|Chronic calcific tendinopathy of the rotator cuff
+sh_instab_front|shoulder|Shoulder that slips out to the front|Recurrent anterior shoulder instability (Bankart lesion)
+sh_subscap_tendon|shoulder|Overworked deep tendon at the front|Subscapularis tendinopathy
+sh_frozen_thaw|shoulder|Frozen shoulder, loosening stage|Adhesive capsulitis, thawing stage
+sh_lifter|shoulder|Pressing shoulder in the gym|Weight-training related anterior shoulder pain
+sh_cuff_full_injury|shoulder|Shoulder tendon torn in an accident|Acute traumatic rotator cuff tear
+sh_instab_multi|shoulder|Loose shoulder in all directions|Multidirectional shoulder instability, atraumatic
+sh_ac_sprain|shoulder|Sprained joint on top of the shoulder|Acromioclavicular joint sprain, grade I to II
+sh_calcific_flare|shoulder|Chalk in a shoulder tendon, acute attack|Acute calcific tendinitis, resorptive phase
+sh_blade_control|shoulder|Tired, poorly steered shoulder blade|Scapular dyskinesis with shoulder girdle pain
+sh_stiff_after_injury|shoulder|Stiff shoulder after a sling or break|Post-traumatic shoulder stiffness
+sh_cuff_massive|shoulder|Very large shoulder tendon tear|Massive rotator cuff tear with pseudoparalysis
+sh_slap|shoulder|Torn rim at top of the socket|SLAP lesion (superior labrum tear)
+sh_fx_hum_old|shoulder|Broken upper arm at the shoulder|Proximal humerus fracture, over 50
+sh_stiff_after_op|shoulder|Stiff shoulder after an operation|Postoperative shoulder stiffness
+sh_stroke|shoulder|Painful shoulder after a stroke|Hemiplegic shoulder pain, with or without subluxation
+sh_biceps_rupture|shoulder|Snapped biceps tendon at the shoulder|Rupture of the long head of biceps (Popeye sign)
+sh_cuff_arthropathy|shoulder|Worn joint after an old tendon tear|Cuff tear arthropathy
+sh_inflam_arthritis|shoulder|Inflamed shoulder joints from immune disease|Rheumatoid or other inflammatory arthritis of the shoulder
+sh_swimmer|shoulder|Swimmer shoulder|Swimming-related shoulder pain, load-related cuff and biceps overload
+sh_thrower|shoulder|Thrower shoulder|Internal impingement, painful throwing shoulder with internal rotation loss
+sh_dislocation_first|shoulder|First weeks after a dislocation, under 40|First-time traumatic anterior shoulder dislocation, reduced
+sh_instab_back|shoulder|Shoulder that slips out to the back|Posterior shoulder instability
+sh_ac_osteolysis|shoulder|Weightlifter shoulder, worn collarbone end|Distal clavicular osteolysis
+sh_fx_clav_adult|shoulder|Broken collarbone|Clavicle fracture, adult
+sh_pec_strain|shoulder|Strained chest muscle near the shoulder|Pectoralis major strain, grade I to II
+sh_blade_snap|shoulder|Grinding or snapping shoulder blade|Snapping scapula syndrome, scapulothoracic bursitis
+sh_subscap_tear|shoulder|Torn tendon deep in the front shoulder|Subscapularis tendon tear
+sh_breast_op|shoulder|Tight shoulder after breast cancer treatment|Shoulder dysfunction after breast or armpit surgery and radiotherapy, axillary cording
+nv_neuritis|shoulder|Sudden severe shoulder pain, then weakness|Neuralgic amyotrophy (Parsonage-Turner syndrome)
+sh_ac_sep|shoulder|Collarbone end popped up|Acromioclavicular dislocation, grade III to V
+sh_sc_arthritis|shoulder|Worn joint at the breastbone|Sternoclavicular joint osteoarthritis
+sh_delt_front_strain|shoulder|Strained front shoulder muscle|Anterior deltoid strain
+nv_tos|shoulder|Arm nerves squeezed near the collarbone|Neurogenic thoracic outlet syndrome
+sh_cuff_retear|shoulder|Shoulder tendon repair that did not hold|Retear after rotator cuff repair
+sh_dislocation_now|shoulder|Shoulder out of its socket right now|Acute anterior glenohumeral dislocation, unreduced
+sh_dislocation_old|shoulder|First weeks after a dislocation, over 40|Anterior shoulder dislocation in people over 40, often with cuff tear or nerve injury
+sh_delt_side_strain|shoulder|Strained side shoulder muscle|Middle deltoid strain
+sh_delt_back_strain|shoulder|Strained back shoulder muscle|Posterior deltoid strain
+sh_lat_strain|shoulder|Strained big back muscle near the armpit|Latissimus dorsi strain or tendon tear
+sh_climber|shoulder|Climber shoulder|Climbing-related shoulder overload
+sh_wheelchair|shoulder|Shoulder worn by wheels or crutches|Shoulder overuse in wheelchair and crutch users
+sh_fx_tuberosity|shoulder|Chipped bone where the tendon holds|Greater tuberosity fracture, often hidden
+sh_vaccine|shoulder|Shoulder pain that stays after a jab|Shoulder injury related to vaccine administration (SIRVA)
+nv_axillary|shoulder|Weak, numb shoulder after it slipped out|Axillary nerve injury
+sh_biceps_slip|shoulder|Biceps tendon slipping out of its groove|Long head of biceps instability, pulley lesion
+sh_sc_sprain|shoulder|Sprained joint at the breastbone|Sternoclavicular joint sprain or anterior dislocation
+sh_fx_clav_child|shoulder|Broken collarbone in a child|Clavicle fracture, paediatric
+sh_wing_serratus|shoulder|Winging shoulder blade, side muscle asleep|Long thoracic nerve palsy, medial scapular winging
+sh_crystal|shoulder|Sudden hot swollen shoulder, crystals|Calcium crystal arthritis of the shoulder, Milwaukee shoulder
+nv_parkinson|shoulder|Stiff, slow arm that shakes at rest|Early Parkinson disease felt as shoulder stiffness
+nv_suprascap_top|shoulder|Pinched shoulder blade nerve, upper notch|Suprascapular neuropathy at the suprascapular notch
+sh_replacement|shoulder|Sore shoulder after a joint replacement|Painful shoulder arthroplasty, including loosening or low-grade infection
+nv_long_thoracic|shoulder|Shoulder blade that sticks out when pushing|Long thoracic nerve palsy
+sh_teres_strain|shoulder|Strained muscle below the shoulder blade|Teres major strain
+nv_suprascap_low|shoulder|Wasted back of the shoulder, little pain|Suprascapular neuropathy at the spinoglenoid notch
+sh_little_league|shoulder|Young thrower with a sore growth plate|Proximal humeral epiphysiolysis (Little League shoulder)
+sh_avn|shoulder|Shoulder bone losing its blood supply|Avascular necrosis of the humeral head
+sh_pec_rupture|shoulder|Chest muscle torn off the arm|Pectoralis major rupture
+sh_wing_trap|shoulder|Drooping shoulder after neck surgery or injury|Spinal accessory nerve palsy, lateral scapular winging
+sh_fx_hum_child|shoulder|Broken upper arm in a growing child|Proximal humerus fracture, growth plate or buckle
+nv_accessory|shoulder|Drooping shoulder after a neck operation|Spinal accessory nerve palsy
+sh_fx_scapula|shoulder|Broken shoulder blade|Scapula fracture
+sh_tumour_bone|shoulder|A growth in the shoulder bone|Primary bone tumour or metastasis of the proximal humerus or scapula
+nv_plexus_pull|shoulder|Arm nerves torn in a crash|Traumatic brachial plexus injury
+sh_septic|shoulder|Germs in the shoulder joint|Septic arthritis of the shoulder
+nv_thoracodorsal|shoulder|Weak pull-down after armpit surgery|Thoracodorsal nerve injury
+nv_tos_vein|shoulder|Swollen blue arm after hard effort|Venous thoracic outlet syndrome, effort thrombosis (Paget-Schroetter)
+nv_plexus_rays|shoulder|Slowly failing arm after breast cancer rays|Radiation or tumour plexopathy of the arm
+sh_posterior_locked|shoulder|Shoulder stuck out at the back|Locked posterior shoulder dislocation
+nv_musculocut|shoulder|Weak elbow bend, numb outer forearm|Musculocutaneous nerve palsy
+gb_pancoast|shoulder|Growth in the lung top, shoulder pain|Pancoast tumour
+nv_pectoral|shoulder|Shrinking chest muscle on one side|Medial or lateral pectoral nerve neuropathy
+nv_quad_space|shoulder|Shoulder nerve squeezed at the back armpit|Quadrilateral space syndrome
+sh_sc_infection|shoulder|Germs in the joint at the breastbone|Septic arthritis of the sternoclavicular joint
+nv_subscapular|shoulder|Weak inward turn, nerve hurt|Subscapular nerve injury
+sh_sc_back|shoulder|Collarbone pushed in behind the breastbone|Posterior sternoclavicular dislocation
+nv_tos_artery|shoulder|Cold, pale arm when it is lifted|Arterial thoracic outlet syndrome
+th_ham_strain1|thigh|Slightly pulled hamstring|Hamstring strain, grade 1
+th_from_back|thigh|Thigh ache that comes from the back|Somatic referred pain from the lumbar spine
+th_quad_strain1|thigh|Slightly pulled front thigh muscle|Rectus femoris strain, grade 1
+th_quad_doms|thigh|Front thighs sore after new training|Delayed onset muscle soreness of the quadriceps
+th_ham_tight|thigh|Tight back of the thighs|Reduced hamstring flexibility
+th_dead_leg|thigh|Dead leg, bruised thigh muscle|Quadriceps contusion, mild to moderate
+nv_meralgia|thigh|Numb, burning patch on the outer thigh|Meralgia paraesthetica (lateral femoral cutaneous nerve)
+th_ham_doms|thigh|Back thighs sore after new training|Delayed onset muscle soreness of the hamstrings
+th_ham_strain2|thigh|Torn hamstring fibres|Hamstring strain, grade 2
+th_cramp|thigh|Cramps in the thigh|Muscle cramps of the hamstrings or quadriceps
+th_outer_sore|thigh|Sore outer thigh|Vastus lateralis and iliotibial tract soreness
+th_ham_again|thigh|Hamstring strain that keeps coming back|Recurrent hamstring strain injury
+th_quad_tight|thigh|Tight front of the thigh|Reduced quadriceps flexibility
+th_ham_knots|thigh|Sore tight spots, back of the thigh|Myofascial pain of the hamstrings
+th_quad_weak|thigh|Weak front of the thigh|Quadriceps weakness
+th_quad_knots|thigh|Sore tight spots, front of the thigh|Myofascial pain of the quadriceps
+th_quad_strain2|thigh|Torn front thigh muscle fibres|Rectus femoris strain, grade 2 to 3
+th_inner_sore|thigh|Sore inner thigh muscles|Adductor muscle overload or soreness
+th_ham_weak|thigh|Weak back of the thigh|Hamstring weakness or strength deficit
+th_vasti_strain|thigh|Pulled outer or deep thigh muscle|Vastus muscle strain
+th_dvt|thigh|Blood clot in the thigh vein|Proximal deep vein thrombosis
+th_lipoma|thigh|Soft harmless lump under the thigh skin|Lipoma or epidermal cyst of the thigh
+th_dead_leg_bad|thigh|Deep thigh bleed after a knock|Severe quadriceps contusion with haematoma
+th_ham_strain3|thigh|Badly torn hamstring|Hamstring tear, grade 3 or through the inner tendon
+th_rf_tendon|thigh|Front thigh tendon torn at the top|Proximal rectus femoris tendon tear or avulsion
+th_bone_in_muscle|thigh|Bone growing in a bruised thigh|Myositis ossificans traumatica of the thigh
+th_fem_stress|thigh|Stress crack in the thigh bone|Femoral shaft bone stress injury
+th_ham_avulsion|thigh|Hamstring torn off the sit bone|Proximal hamstring tendon avulsion in an adult
+nv_femoral|thigh|Knee gives way, numb front thigh|Femoral neuropathy
+nv_amyotrophy|thigh|Severe thigh pain, then wasting leg|Diabetic or non-diabetic lumbosacral radiculoplexus neuropathy
+nv_back_thigh_skin|thigh|Burning lower buttock and back thigh skin|Posterior femoral cutaneous neuralgia, inferior cluneal neuralgia
+nv_obturator|thigh|Inner thigh nerve pain with sport|Obturator nerve entrapment or neuropathy
+th_fem_break|thigh|Broken thigh bone|Femoral shaft or lower femur fracture
+th_sarcoma|thigh|Growing lump deep in the thigh|Soft tissue or bone sarcoma of the thigh
+th_skin_shear|thigh|Fluid pocket after the skin was sheared|Morel-Lavallee lesion
+th_new_hip_break|thigh|Break around a new hip|Periprosthetic femoral fracture
+th_atypical|thigh|Thigh bone weakened by long bone medicine|Atypical femoral fracture, incomplete or complete
+up_long|upperback|Long-standing ache between the shoulder blades|Persistent non-specific thoracic back pain
+up_costo|upperback|Sore rib cartilage at the breastbone|Costochondritis
+up_acute|upperback|Sudden crick in the upper back|Acute non-specific thoracic back pain
+up_rib_joint|upperback|Sore rib joint next to the spine|Costovertebral or costotransverse joint pain
+up_trig|upperback|Sore knots between the shoulder blades|Myofascial trigger point pain, upper back
+up_facet|upperback|Stiff, sore joints of the middle back|Thoracic facet joint pain
+up_intercostal|upperback|Strained muscle between the ribs|Intercostal muscle strain
+gb_reflux|upperback|Burning behind the breastbone from stomach acid|Gastro-oesophageal reflux
+gb_anxiety_chest|upperback|Tight chest and fast breath from anxiety|Anxiety or panic with chest wall tension
+up_rhomboid|upperback|Strained muscle between the shoulder blades|Rhomboid or middle trapezius strain
+up_ribfrac|upperback|Broken rib after a blow|Traumatic rib fracture
+up_ribbruise|upperback|Bruised ribs|Chest wall contusion
+up_pec|upperback|Strained chest muscle|Pectoralis major strain, minor
+gb_pleurisy|upperback|Chest infection with a stabbing breath|Pneumonia or viral pleurisy
+gb_angina|upperback|Chest pressure with effort, gone with rest|Stable angina, chronic coronary syndrome
+up_neck_ref|upperback|Shoulder blade ache from the neck|Interscapular pain referred from the lower neck
+up_stiff|upperback|Stiff upper back without much pain|Thoracic mobility restriction
+up_compress|upperback|Crushed upper back bone from thin bones|Thoracic osteoporotic compression fracture
+up_worn|upperback|Worn joints in the middle back|Thoracic spondylosis
+nv_shingles|upperback|Shingles|Herpes zoster
+up_cough|upperback|Sore ribs and sides from coughing|Overworked breathing muscles after a cough
+up_doms|upperback|Sore upper back after new training|Delayed onset muscle soreness of the upper back or chest
+gb_asthma_ex|upperback|Tight chest and cough after hard exercise|Exercise-induced bronchoconstriction
+up_lat|upperback|Strained big back muscle|Latissimus dorsi strain
+up_bent|upperback|Bent upper back in later life|Age-related hyperkyphosis, often after old fractures
+up_scoli_teen|upperback|Sideways curve in a growing spine|Adolescent idiopathic scoliosis
+nv_phn|upperback|Nerve pain left over after shingles|Postherpetic neuralgia
+gb_heart_attack|upperback|Heart attack, felt in chest, arm, jaw|Acute coronary syndrome
+up_ribfrail|upperback|Rib cracked by coughing or weak bone|Cough or insufficiency fracture of a rib
+up_scheuer|upperback|Round, stiff back from growth|Scheuermann kyphosis
+up_breast_op|upperback|Chest and armpit pain after breast surgery|Persistent pain after breast cancer surgery, intercostobrachial neuralgia
+up_sliprib|upperback|A loose lower rib that slips|Slipping rib syndrome
+up_serratus|upperback|Strained muscle on the side ribs|Serratus anterior strain
+up_dish|upperback|Extra bone that stiffens the spine|Diffuse idiopathic skeletal hyperostosis
+up_catch|upperback|Sudden chest stitch in young people|Precordial catch syndrome
+up_breast_heavy|upperback|Upper back ache with heavy breasts|Upper back pain related to macromastia
+up_teen|upperback|Ordinary upper back ache in teenagers|Non-specific thoracic pain in adolescence
+nv_tx_root|upperback|Pinched nerve around the ribs|Thoracic radiculopathy
+up_scoli_adult|upperback|Sideways curve with an uneven sore back|Adult thoracic scoliosis
+up_chest_op|upperback|Chest wall pain after an operation|Chronic post-thoracotomy or post-sternotomy pain
+nv_intercostal|upperback|Burning band along one rib|Intercostal neuralgia or neuropathy
+nv_dorsal_scap|upperback|Nerve ache beside the shoulder blade|Dorsal scapular nerve entrapment
+gb_lung_clot|upperback|Blood clot in the lung|Pulmonary embolism
+up_axspa|upperback|Inflamed chest and upper back joints|Axial spondyloarthritis of the thoracic spine and chest wall
+nv_shingles_early|upperback|Burning band before the shingles rash|Herpes zoster, pain before the rash
+up_tietze|upperback|Swollen rib joint at the front|Tietze syndrome
+up_ribstress|upperback|Stress crack in a rib|Rib stress fracture
+up_tumour|upperback|Cancer in the upper back or ribs|Thoracic spine or rib metastasis
+gb_pericarditis|upperback|Inflamed skin around the heart|Acute pericarditis
+gb_lung_collapse|upperback|Collapsed lung|Spontaneous pneumothorax
+up_disc|upperback|Slipped disc in the upper back|Symptomatic thoracic disc herniation
+up_xiph|upperback|Sore tip of the breastbone|Xiphodynia
+up_pectear|upperback|Torn chest muscle or tendon|Pectoralis major rupture
+up_sternum|upperback|Cracked breastbone|Sternal fracture
+up_break|upperback|Broken upper back after an accident|Traumatic thoracic spine fracture
+nv_cord_fast|upperback|Spinal cord under pressure, getting worse|Acute spinal cord compression (tumour, infection, bleed, thoracic disc)
+nv_phrenic|upperback|Short of breath lying flat, nerve cause|Phrenic nerve palsy (weak diaphragm)
+up_dissect|upperback|Tear in the main artery wall|Acute aortic dissection
+up_spine_infect|upperback|Infection in the upper spine|Thoracic spondylodiscitis or epidural abscess
+gb_oa_many|whole|Worn joints in several places|Generalised osteoarthritis
+gb_widespread|whole|Long-lasting pain in many places|Chronic widespread or multisite musculoskeletal pain
+gb_decond|whole|Out of shape after too little movement|Deconditioning
+gb_viral_ache|whole|Aching all over with a virus|Viral myalgia
+gb_doms|whole|Sore all over after new exercise|Delayed onset muscle soreness, several muscles
+gb_fibro|whole|Fibromyalgia, pain with an oversensitive alarm|Fibromyalgia
+gb_tight_feel|whole|Feels tight but moves all the way|Sensation of stiffness without loss of range
+gb_stillness|whole|Ache from sitting still too long|Postural ache from sustained positions
+gb_menopause|whole|Aching joints and muscles around menopause|Musculoskeletal syndrome of menopause
+gb_badsleep|whole|Aches that come with bad sleep|Insomnia with increased pain sensitivity
+gb_ageing_stiff|whole|Normal morning stiffness of getting older|Age-related start-up stiffness
+gb_ra|whole|Rheumatoid arthritis, many swollen joints|Rheumatoid arthritis
+gb_depress|whole|Aches and heaviness with low mood|Depression with bodily pain
+gb_sarcopenia|whole|Muscle loss with age|Sarcopenia
+gb_postop|whole|Slow, sore weeks after an operation|Postoperative recovery, general
+gb_hypermobile|whole|Bendy joints that ache and slip|Hypermobility spectrum disorder or hypermobile EDS
+gb_falls|whole|Falling or nearly falling again and again|Recurrent falls, balance trouble in later life
+gb_preg_aches|whole|Whole-body aches in a normal pregnancy|Musculoskeletal discomfort of pregnancy
+gb_anxiety_body|whole|Shaky, tingling body from anxiety|Anxiety with bodily symptoms
+gb_cracking|whole|Joints that crack but do not hurt|Physiological joint cracking or crepitus
+gb_postviral|whole|Long-lasting tiredness after a virus|Long COVID or post-viral syndrome
+gb_lowiron|whole|Tired, heavy muscles from low iron|Iron deficiency, with or without anaemia
+gb_overreach|whole|Too much training in a short time|Functional overreaching
+gb_convalesce|whole|Weak, achy weeks after a virus|Normal convalescence
+gb_osteoporosis|whole|Thin bones that do not hurt yet|Osteoporosis without a fracture
+gb_frail|whole|Slow, tired and thinner in old age|Frailty
+gb_psa|whole|Joint inflammation that goes with psoriasis|Psoriatic arthritis
+gb_pmr|whole|Sudden stiff shoulders and hips after fifty|Polymyalgia rheumatica
+gb_postbirth|whole|Sore and worn out after giving birth|Postpartum recovery
+gb_asymmetry|whole|One side bigger, higher or stronger|Normal body asymmetry
+gb_gout_many|whole|Gout that returns in several joints|Polyarticular or chronic tophaceous gout
+gb_lowvitd|whole|Low vitamin D in a blood test|Vitamin D insufficiency without soft bone
+gb_cancer_after|whole|Tired and weak after cancer treatment|Cancer-related fatigue and deconditioning
+gb_vaccine_ache|whole|Aches for a day after a vaccine|Post-vaccination myalgia
+gb_lowthyroid|whole|Aches from a slow thyroid|Hypothyroid myopathy and arthralgia
+gb_bedrest|whole|Weak after days or weeks in bed|Disuse atrophy after bed rest or hospital stay
+gb_scan_only|whole|A scan shows wear, but no pain|Incidental age-related imaging finding
+gb_cppd_many|whole|Calcium crystal attacks in knees and wrists|Calcium pyrophosphate deposition disease, pseudogout
+gb_growspurt|whole|Stiff, sore and clumsy growth spurt|Adolescent growth spurt with load soreness
+gb_muscle_shake|whole|Muscles shake during hard effort|Physiological tremor with fatigue
+gb_bendy_fine|whole|Naturally bendy, nothing wrong|Asymptomatic joint hypermobility
+gb_spa_periph|whole|Swollen joints and heels, immune type|Peripheral spondyloarthritis, also with bowel disease
+gb_statin|whole|Sore muscles from cholesterol tablets|Statin-associated muscle symptoms
+nv_twitch|whole|Muscles that flicker, with normal strength|Benign fasciculation, often with cramps
+gb_viral_arthritis|whole|Short joint swelling after a virus|Viral arthritis, for example parvovirus or chikungunya
+gb_mecfs|whole|Exhaustion that crashes after small efforts|Myalgic encephalomyelitis, chronic fatigue syndrome
+gb_reds|whole|Eating too little for the training|Relative energy deficiency in sport
+gb_poststroke|whole|Stiff, weak side after a stroke|Post-stroke hemiparesis and spasticity
+nv_b12|whole|Tingling feet and hands, low B12|Vitamin B12 deficiency neuropathy
+nv_stroke|whole|Stroke that looks like a trapped nerve|Ischaemic stroke or TIA mimicking a peripheral nerve lesion
+gb_aromatase|whole|Stiff joints from breast cancer tablets|Aromatase inhibitor arthralgia
+gb_osteomalacia|whole|Soft, aching bones, too little vitamin D|Osteomalacia
+gb_heat_exhaust|whole|Drained by the heat|Exertional heat exhaustion
+gb_sleep_jerk|whole|Sudden jerk while falling asleep|Hypnic jerk
+nv_ms|whole|Nerve signs that come in bouts|Multiple sclerosis (first or new attack)
+gb_reactive|whole|Swollen joints weeks after an infection|Reactive arthritis
+gb_overtrain|whole|Months of tiredness from too much training|Overtraining syndrome
+nv_phantom|whole|Pain in a limb that is gone|Phantom limb and stump pain after amputation
+gb_sjogren|whole|Dry eyes and mouth with aching joints|Sjögren disease
+gb_salts|whole|Cramps and weakness from upset body salts|Low potassium, magnesium or calcium
+gb_lyme|whole|Aches and swollen knee after a tick|Lyme disease
+gb_bone_mets|whole|Cancer that has spread to a bone|Bone metastases
+gb_jia|whole|Child with swollen, stiff joints|Juvenile idiopathic arthritis
+gb_steroid_muscle|whole|Weak thighs from steroid tablets|Glucocorticoid-induced myopathy
+gb_highcalcium|whole|Aches from too much blood calcium|Primary hyperparathyroidism
+gb_lupus|whole|Lupus with aching joints|Systemic lupus erythematosus
+gb_highthyroid|whole|Weak, shaky muscles from a fast thyroid|Thyrotoxic myopathy
+gb_septic_joint|whole|Infected joint, any place in the body|Septic arthritis
+gb_icu_weak|whole|Very weak after intensive care|Intensive care acquired weakness
+gb_myositis|whole|Muscles inflamed by the defence system|Idiopathic inflammatory myopathy
+gb_sickle|whole|Sickle cell pain attack|Vaso-occlusive crisis
+gb_bone_infect|whole|Infection inside a bone|Osteomyelitis
+gb_sepsis|whole|Blood poisoning with aches and chills|Sepsis
+gb_paget|whole|Thick, warm, aching bone in older age|Paget's disease of bone
+gb_dystrophy|whole|Muscle weakness that runs in the family|Inherited myopathy or muscular dystrophy
+gb_rhabdo|whole|Muscle breakdown with dark urine|Rhabdomyolysis
+gb_bleeding_joint|whole|Bleeding into a joint without real injury|Haemophilia or blood thinner bleed
+nv_gbs|whole|Weakness climbing up from both feet|Guillain-Barre syndrome
+nv_mnd|whole|Painless weakness that keeps spreading|Motor neuron disease (amyotrophic lateral sclerosis)
+gb_gonococcal|whole|Joint infection that travels, from sex|Disseminated gonococcal infection
+nv_cidp|whole|Arms and legs slowly getting weaker, numb|Chronic inflammatory demyelinating polyneuropathy
+gb_myasthenia|whole|Muscles that fade with use, drooping eyelid|Myasthenia gravis
+nv_pressure_family|whole|Nerves that go numb from light pressure|Hereditary neuropathy with liability to pressure palsies
+nv_vasculitis|whole|One nerve after another stops working|Vasculitic neuropathy (mononeuritis multiplex)
+gb_ibm|whole|Slowly thinning thighs and weak finger grip|Inclusion body myositis
+gb_scleroderma|whole|Tight, thick finger skin and white fingers|Systemic sclerosis
+gb_leukaemia|whole|Blood cancer with bone pain and bruises|Leukaemia
+gb_heat_stroke|whole|Heat stroke|Exertional or classic heat stroke
+gb_heart_infect|whole|Heart valve infection with aching back|Infective endocarditis
+gb_lowsodium|whole|Too much water during long exercise|Exercise-associated hyponatraemia
+gb_necro|whole|Skin and muscle infection that races|Necrotising soft tissue infection
+nv_cts|wrist|Squeezed nerve at the wrist, early|Carpal tunnel syndrome, mild to moderate
+wr_thumb_oa|wrist|Worn joint at the thumb base|Thumb base osteoarthritis, trapeziometacarpal joint
+wr_trigger|wrist|Finger that catches or locks|Trigger finger or trigger thumb, stenosing tenosynovitis
+wr_finger_oa|wrist|Worn finger joints|Finger joint osteoarthritis, nodal
+wr_sprain|wrist|Sprained wrist|Wrist sprain, x-ray normal
+wr_dequervain|wrist|Sore thumb tendons at the wrist|De Quervain tenosynovitis
+wr_desk_ache|wrist|Aching hands and wrists from repeated work|Non-specific work-related wrist and hand pain
+wr_finger_sprain|wrist|Jammed or sprained finger joint|Collateral ligament sprain of a finger, PIP joint
+wr_radius_after|wrist|Stiff weak wrist after a cast|Rehabilitation phase after distal radius fracture
+wr_ganglion_back|wrist|Lump on the back of the wrist|Dorsal wrist ganglion
+wr_radius_break|wrist|Broken wrist|Distal radius fracture
+nv_cts_severe|wrist|Squeezed wrist nerve, numb all day|Carpal tunnel syndrome, severe
+wr_ra|wrist|Inflamed hands from joint disease|Rheumatoid arthritis of the hand and wrist
+wr_wrist_oa|wrist|Worn wrist joint|Wrist osteoarthritis, often after an old injury
+wr_extensor_sheath|wrist|Sore tendons on the back wrist|Extensor tenosynovitis or tendinopathy, wrist
+wr_finger_break|wrist|Broken finger|Phalanx fracture
+wr_tfcc_tear|wrist|Torn cushion at the little-finger wrist|Triangular fibrocartilage complex injury
+wr_pushup|wrist|Pinch at the back of the wrist|Dorsal wrist impingement
+wr_dupuytren|wrist|Cord in the palm that bends fingers|Dupuytren disease
+wr_ecu|wrist|Sore tendon at the little-finger wrist|Extensor carpi ulnaris tendinopathy
+wr_ulnar_wear|wrist|Slow wear at the little-finger wrist|Ulnar impaction syndrome, degenerative TFCC
+wr_scaphoid|wrist|Hidden break at the thumb-side wrist|Scaphoid fracture, fresh
+nv_sleepy_hand|wrist|Hand that falls asleep at night, harmless|Positional nerve paraesthesia (transient)
+wr_ganglion_palm|wrist|Lump at the thumb-side wrist crease|Volar wrist ganglion
+wr_phone_thumb|wrist|Sore thumb from phone or controller|Thumb overuse, texting or gamer's thumb
+wr_boxer|wrist|Broken knuckle bone after a punch|Metacarpal neck fracture, boxer's fracture
+wr_mallet|wrist|Fingertip that will not straighten|Mallet finger
+wr_volar_plate|wrist|Finger bent backwards by a ball|Volar plate injury of the middle finger joint
+wr_cppd|wrist|Sudden hot swollen wrist or finger joint|Gout or calcium crystal attack of the wrist or hand
+gb_raynaud|wrist|Fingers turn white in the cold|Raynaud phenomenon
+wr_skier_full|wrist|Torn inner thumb ligament from a fall|Skier's thumb, ulnar collateral ligament injury
+wr_hand_bruise|wrist|Bruised hand or knuckles|Hand contusion
+wr_fcr|wrist|Sore tendon at the front wrist|Flexor carpi radialis tendinopathy
+wr_loose|wrist|Loose wrist that clunks and tires|Midcarpal instability with joint hypermobility
+wr_stt|wrist|Worn joint deep at the thumb-side wrist|Scaphotrapeziotrapezoid osteoarthritis
+wr_thumb_jam|wrist|Jammed or bent-back thumb|Thumb sprain without a full tear
+wr_paronychia|wrist|Hot, sore nail fold or fingertip|Paronychia or felon
+wr_finger_lump|wrist|Firm lump on a finger or palm|Tendon sheath ganglion, giant cell tumour or mucous cyst
+wr_intersection|wrist|Creaking tendons above the wrist|Intersection syndrome
+wr_fcu|wrist|Sore tendon at the inner front wrist|Flexor carpi ulnaris tendinopathy
+wr_scapholunate|wrist|Torn ligament in the middle wrist|Scapholunate ligament injury
+wr_tip_crush|wrist|Crushed fingertip|Fingertip crush, tuft fracture, blood under the nail
+nv_cts_preg|wrist|Hand tingling in pregnancy|Pregnancy-related carpal tunnel syndrome
+nv_havs|wrist|Numb, white fingers from vibrating tools|Hand-arm vibration syndrome
+wr_erosive_oa|wrist|Finger joints that flare hot and knobbly|Erosive hand osteoarthritis
+nv_wartenberg|wrist|Burning back of thumb, watch or cuff|Superficial radial nerve irritation (Wartenberg syndrome)
+nv_digital|wrist|Numb side of one finger or thumb|Digital nerve cut or pressure (includes bowler's thumb)
+wr_boss|wrist|Hard bump on the hand back|Carpal boss
+wr_musician|wrist|Sore hands and forearms from playing music|Playing-related musculoskeletal disorder of the hand
+wr_finger_out|wrist|Finger joint knocked out of place|Dislocated finger or thumb joint
+nv_guyon|wrist|Cyclist's numb little finger|Ulnar nerve squeeze at the wrist (Guyon canal)
+gb_crps|wrist|Burning, swollen hand after an injury|Complex regional pain syndrome of the hand
+wr_buckle|wrist|Buckled wrist bone in a child|Torus fracture of the distal radius
+wr_pulley|wrist|Climber's finger, torn pulley|Finger pulley (A2 or A4) injury
+wr_psa|wrist|Whole finger swollen like a sausage, psoriasis|Psoriatic arthritis of the hand, dactylitis
+nv_radial_arm|wrist|Hanging wrist after sleeping on the arm|Radial nerve palsy in the upper arm (compression or humerus fracture)
+gb_lymphoedema|wrist|Swollen, heavy arm or leg after cancer|Lymphoedema
+wr_scaphoid_old|wrist|Old wrist break that never healed|Scaphoid nonunion
+wr_triquetrum|wrist|Chip off the back of the wrist|Triquetral avulsion fracture
+wr_ecu_slip|wrist|Tendon that snaps over the wrist bone|Extensor carpi ulnaris subluxation
+wr_thumb_break|wrist|Broken base of the thumb|First metacarpal base fracture, Bennett or Rolando
+wr_boutonniere|wrist|Middle finger joint stuck bent|Boutonniere injury, central slip tear
+wr_climber_joint|wrist|Climber's swollen middle finger joints|Climber's finger joint capsulitis, or growth plate stress in teens
+wr_kienbock|wrist|Middle wrist bone losing its blood|Kienbock disease
+nv_palm_skin|wrist|Burning or numb base of the palm|Palmar cutaneous branch neuropathy of the median nerve
+wr_knuckle_strap|wrist|Finger tendon slips off the knuckle|Boxer's knuckle, sagittal band injury
+wr_hamate|wrist|Broken hook in the palm|Hook of hamate fracture
+wr_flexor_off|wrist|Fingertip that will not bend|Jersey finger or cut flexor tendon
+gb_ironload|wrist|Sore knuckles from too much iron|Haemochromatosis arthropathy
+wr_bite|wrist|Infected knuckle after a punch or bite|Fight bite or animal bite infection of the hand
+wr_calcific|wrist|Sudden hot sore wrist with chalk|Acute calcific periarthritis of the hand or wrist
+wr_gymnast|wrist|Gymnast's sore wrist growth plate|Distal radial physeal stress injury
+wr_dystonia|wrist|Fingers cramp only when writing or playing|Focal hand dystonia, writer's or musician's cramp
+nv_cts_acute|wrist|Hand going numb fast after an injury|Acute carpal tunnel syndrome (fracture, bleed, infection)
+nv_deep_ulnar|wrist|Weak hand muscles, normal feeling|Deep ulnar motor branch palsy at the wrist
+nv_dorsal_ulnar|wrist|Numb back of the little finger side|Dorsal ulnar cutaneous nerve irritation
+wr_epl_tear|wrist|Thumb that suddenly will not lift|Rupture of the long thumb extensor tendon
+wr_tendon_infect|wrist|Whole finger hot, swollen and stuck bent|Infected flexor tendon sheath or deep hand infection
+wr_nail_lump|wrist|Tiny spot under the nail, sharp pain|Glomus tumour of the finger
+wr_lunate_out|wrist|Wrist bones out of place|Perilunate or lunate dislocation

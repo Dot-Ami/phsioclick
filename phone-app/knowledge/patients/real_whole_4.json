@@ -1,110 +1,5 @@
 [
  {
-  "id": "PMC13735405",
-  "title": "Bony Union Following Platelet-Rich Plasma and Focused Extracorporeal Shock Wave Therapy for Delayed Union of Bilateral Lumbar Spondylolysis in an Adolescent Gymnast: A Case Report",
-  "year": 2026,
-  "lic": "CC BY",
-  "area": "low back",
-  "age": 16,
-  "sex": "m",
-  "who": [
-   "wh.teen",
-   "wh.dancer"
-  ],
-  "where": {
-   "spinelow": 1,
-   "lower-back": 1
-  },
-  "side": "both",
-  "yes": [
-   "ti.new",
-   "wo.arch",
-   "si.bony",
-   "on.repeat",
-   "on.load"
-  ],
-  "no": [
-   "on.fall",
-   "on.pop",
-   "sp.belowknee",
-   "fe.numb",
-   "fe.tingle",
-   "fe.weak",
-   "sp.buttock"
-  ],
-  "text": "A sixteen-year-old boy has done gymnastics since he was four and trains hard five days a week. Two weeks ago his low back began to hurt during practice. No single move or fall started it. Leaning back brings the pain on. When someone presses on the bones in the middle of his low back, one level is clearly sore. Nothing goes down his legs, and his legs feel and work as usual. He is healthy and takes no medicines.",
-  "dx": "Lumbar spondylolysis on both sides (stress fracture of the L4 vertebral arch)",
-  "accept": [
-   "spondylolysis",
-   "pars stress fracture",
-   "pars interarticularis defect",
-   "lumbar stress fracture"
-  ],
-  "group": "stress injury of the low back bone",
-  "how": "MRI with CT-like pictures",
-  "urgent": 1,
-  "ordinary": true,
-  "first_wrong": null,
-  "fix": "Sport stopped and a rigid brace; pain eased but the bone was slow to join, so plasma injections and shock waves were added and the bone healed.",
-  "weeks": 36
- },
- {
-  "id": "PMC12949716",
-  "title": "Adhesive Capsulitis in a Postmenopausal Woman With Thyroid Dysfunction",
-  "year": 2026,
-  "lic": "CC BY",
-  "area": "shoulder",
-  "age": 50,
-  "sex": "f",
-  "who": [
-   "wh.fifty",
-   "wh.female",
-   "ge.menopause",
-   "ge.thyroid"
-  ],
-  "where": {
-   "deltoid-lateral": 1,
-   "deltoid-anterior": 1
-  },
-  "side": "left",
-  "yes": [
-   "on.gradual",
-   "ti.long",
-   "ti.worsening",
-   "fe.stiff",
-   "wo.overhead",
-   "wo.push",
-   "wo.behind",
-   "si.short",
-   "sp.upperarm",
-   "sp.head",
-   "ge.thyroid",
-   "ge.menopause",
-   "ge.stress",
-   "si.stuck"
-  ],
-  "no": [
-   "on.fall",
-   "ti.before",
-   "fe.numb",
-   "fe.tingle"
-  ],
-  "text": "A fifty-year-old woman has had a sore, stiff left shoulder for a year. It began quietly during her morning yoga and grew over six months. Now reaching up hurts a lot, push-ups are impossible, and she can hardly reach behind her back. The pain pulls up toward the neck and down the arm, but her hand feels normal. She did not injure it and never had shoulder trouble before. She takes tablets for a thyroid that no longer works, is past the menopause, and is an anxious person. Months of physiotherapy and an injection helped only for a short while. The arm also stops early when someone else moves it.",
-  "dx": "Frozen shoulder (adhesive capsulitis)",
-  "accept": [
-   "adhesive capsulitis",
-   "frozen shoulder",
-   "capsulitis of the shoulder"
-  ],
-  "group": "stiff painful shoulder joint",
-  "how": "Examination with MRI showing no tear, and relief after stretching the joint capsule with fluid",
-  "urgent": 0,
-  "ordinary": true,
-  "first_wrong": null,
-  "fix": "The joint was filled with fluid and medicine under ultrasound with a nerve block. Pain eased at once and movement slowly improved with physiotherapy.",
-  "weeks": null
- },
- {
   "id": "PMC10973742",
   "title": "Shoulder Pain in a Pediatric Throwing Athlete",
   "year": 2024,
@@ -316,7 +211,7 @@
   "title": "Lumbar Disc Herniation during Pregnancy: A Case Report and Literature Review",
   "year": 2025,
   "lic": "open access",
-  "area": "low back",
+  "area": "lowback",
   "age": 35,
   "sex": "f",
   "who": [
@@ -557,56 +452,5 @@
   "first_wrong": null,
   "fix": "No weight on the arm and four sessions of shock waves. Weight-bearing again after two months; pain fell from 10 to 1 and he was selected for the team.",
   "weeks": 13
- },
- {
-  "id": "PMC13412237",
-  "title": "Weight Drop-Foot Drop: A Case Series of Peroneal Nerve Palsy from Leg Crossing after Tirzepatide-Mediated Weight Loss",
-  "year": 2026,
-  "lic": "CC BY-NC",
-  "area": "lower leg",
-  "age": 55,
-  "sex": "m",
-  "who": [
-   "wh.fifty",
-   "ge.diabetes"
-  ],
-  "where": {
-   "shinouter": 1,
-   "ankles": 1
-  },
-  "side": "left",
-  "yes": [
-   "fe.weak",
-   "si.wkfootup",
-   "fe.nopain",
-   "on.sudden",
-   "ti.weeks",
-   "ge.diabetes",
-   "ti.constant",
-   "wo.crosslegs"
-  ],
-  "no": [
-   "on.fall",
-   "sp.belowknee",
-   "fe.numb",
-   "fe.tingle",
-   "si.wkhipside",
-   "wo.sit"
-  ],
-  "text": "A fifty-five-year-old man with diabetes has not been able to lift his left foot properly for three weeks. The foot slaps and he also cannot turn it outward with force. Nothing hurts, there is no back pain, and he did not notice any numbness. He did not hurt the leg. In the last five months he lost fifty pounds with a weekly injection and started hard training after years of hardly moving. He always sits with his left leg crossed over the right. His hip on that side feels strong.",
-  "dx": "Foot drop from the peroneal nerve pinched at the knee (leg crossing after fast weight loss)",
-  "accept": [
-   "common peroneal nerve palsy",
-   "peroneal neuropathy at the fibular head",
-   "fibular nerve palsy",
-   "compression of the peroneal nerve"
-  ],
-  "group": "pinched nerve causing foot drop",
-  "how": "Nerve tests, ultrasound of the nerve and a normal back MRI",
-  "urgent": 2,
-  "ordinary": true,
-  "first_wrong": null,
-  "fix": "He crossed his legs far less, had physiotherapy and wore an ankle brace; all gone after about four months.",
-  "weeks": 17
  }
 ]

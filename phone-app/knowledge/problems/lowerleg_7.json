@@ -1,1998 +1,1998 @@
 [
-{
-"id": "an_sinus_tarsi",
-"n": "Pain in the hollow of the outer ankle",
-"med": "Sinus tarsi syndrome",
-"area": "ankle",
-"st": [
-"jnt:subtalar",
-"lig:interosseous_talocalcaneal"
-],
-"kind": "joint",
-"freq": 12,
-"who": {
-"child": 0.1,
-"teen": 1.2,
-"young": 1.5,
-"mid": 1.3,
-"fifty": 0.8,
-"old": 0.5,
-"f": 1.4
-},
-"risk": {
-"ge.heavy": 1.5,
-"wh.dancer": 1.6,
-"wh.jumper": 1.4
-},
-"where": {
-"ankleout": 0.88,
-"anklefront": 0.18,
-"footside": 0.14
-},
-"f": {
-"on.twist": 0.68,
-"on.gradual": 0.32,
-"on.fall": 0.06,
-"on.load": 0.12,
-"on.sudden": 0.03,
-"ti.new": 0.03,
-"ti.weeks": 0.27,
-"ti.long": 0.7,
-"ti.improving": 0.07,
-"ti.worsewith": 0.54,
-"ti.nextday": 0.42,
-"ti.warmsup": 0.18,
-"ti.night": 0.04,
-"ti.constant": 0.04,
-"sp.finger": 0.7,
-"sp.deep": 0.52,
-"sp.both": 0.06,
-"fe.ache": 0.66,
-"fe.giveway": 0.44,
-"fe.loose": 0.24,
-"fe.stiff": 0.26,
-"wo.uneven": 0.84,
-"wo.walkfar": 0.54,
-"wo.stand": 0.46,
-"wo.oneleg": 0.4,
-"wo.run": 0.48,
-"wo.pivot": 0.52,
-"wo.footup": 0.12,
-"wo.press": 0.86,
-"si.swell": 0.3,
-"si.flatfoot": 0.38,
-"si.jointline": 0.38,
-"si.tendon": 0.07,
-"si.resist": 0.09,
-"be.support": 0.46
-},
-"tests": [],
-"urgent": 0,
-"why": "The small tunnel between the ankle and heel bones stays irritated, mostly after a sprain, and uneven ground stirs it up.",
-"time": [
-6,
-20
-],
-"helps": [
-[
-"control",
-0.55,
-"weak"
-],
-[
-"strong_slow",
-0.4,
-"expert"
-],
-[
-"insole",
-0.4,
-"weak"
-],
-[
-"brace",
-0.4,
-"expert"
-],
-[
-"injection",
-0.35,
-"weak"
-],
-[
-"mobil_hands",
-0.2,
-"weak"
-],
-[
-"shoes",
-0.3,
-"expert"
-],
-[
-"surgery",
-0.3,
-"weak"
-],
-[
-"tape",
-0.25,
-"expert"
-]
-],
-"avoid": [
-"Long walks on slopes in a flare"
-],
-"knock": [
-[
-"an_cai",
-"raises",
-0.2,
-"weak"
-],
-[
-"mus:fibularis_longus",
-"overload",
-0.15,
-"expert"
-]
-],
-"alike": [
-"an_cai",
-"an_imp_soft",
-"an_subtalar_oa",
-"an_peroneal"
-],
-"src": []
-},
-{
-"id": "an_subtalar_oa",
-"n": "Worn joint under the ankle",
-"med": "Subtalar osteoarthritis",
-"area": "ankle",
-"st": [
-"jnt:subtalar",
-"car:talus"
-],
-"kind": "joint",
-"freq": 11,
-"who": {
-"child": 0.005,
-"teen": 0.03,
-"young": 0.25,
-"mid": 0.9,
-"fifty": 1.7,
-"old": 2.1
-},
-"risk": {
-"ge.heavy": 1.8,
-"wh.manual": 1.4
-},
-"where": {
-"ankleout": 0.6,
-"ankles": 0.4,
-"heel": 0.22,
-"anklein": 0.2
-},
-"f": {
-"on.gradual": 0.86,
-"on.sudden": 0.02,
-"on.pop": 0.0,
-"on.load": 0.08,
-"ti.new": 0.01,
-"ti.weeks": 0.09,
-"ti.long": 0.9,
-"ti.mornshort": 0.58,
-"ti.warmsup": 0.36,
-"ti.worsewith": 0.58,
-"ti.endday": 0.5,
-"ti.weather": 0.26,
-"ti.improving": 0.03,
-"sp.deep": 0.72,
-"sp.finger": 0.12,
-"sp.both": 0.09,
-"fe.stiff": 0.8,
-"fe.ache": 0.8,
-"fe.grind": 0.22,
-"fe.sharp": 0.16,
-"fe.giveway": 0.15,
-"wo.uneven": 0.88,
-"wo.walkfar": 0.74,
-"wo.stand": 0.56,
-"wo.walk": 0.48,
-"wo.stairsdown": 0.28,
-"wo.footup": 0.14,
-"wo.firststeps": 0.48,
-"si.stuck": 0.62,
-"si.short": 0.72,
-"si.shape": 0.26,
-"si.flatfoot": 0.32,
-"si.jointline": 0.48,
-"si.swell": 0.34,
-"si.limp": 0.3
-},
-"tests": [],
-"urgent": 1,
-"why": "The joint that lets the heel tip in and out is worn, so slopes and rough ground hurt most.",
-"time": [
-8,
-52
-],
-"helps": [
-[
-"brace",
-0.4,
-"expert"
-],
-[
-"shoes",
-0.45,
-"expert"
-],
-[
-"insole",
-0.35,
-"expert"
-],
-[
-"strong_slow",
-0.35,
-"expert"
-],
-[
-"weight",
-0.3,
-"weak"
-],
-[
-"antiinf",
-0.3,
-"weak"
-],
-[
-"injection",
-0.3,
-"weak"
-],
-[
-"surgery",
-0.55,
-"moderate"
-],
-[
-"aerobic",
-0.3,
-"expert"
-]
-],
-"avoid": [
-"Long hikes on rough ground in low shoes"
-],
-"knock": [
-[
-"jnt:talocrural",
-"overload",
-0.25,
-"weak"
-],
-[
-"jnt:midfoot",
-"overload",
-0.25,
-"weak"
-],
-[
-"mus:tibialis_posterior",
-"weak",
-0.2,
-"weak"
-]
-],
-"alike": [
-"an_oa",
-"an_sinus_tarsi",
-"an_tibpost_flat",
-"ft_coalition"
-],
-"src": []
-},
-{
-"id": "an_peroneal_slip",
-"n": "Tendon that snaps over the outer ankle",
-"med": "Peroneal tendon subluxation",
-"area": "ankle",
-"st": [
-"ten:fibularis_longus",
-"ten:fibularis_brevis",
-"lig:superior_peroneal_retinaculum"
-],
-"kind": "tendon",
-"freq": 3.5,
-"who": {
-"child": 0.2,
-"teen": 2.0,
-"young": 2.3,
-"mid": 0.9,
-"fifty": 0.4,
-"old": 0.2,
-"f": 0.8
-},
-"risk": {
-"wh.kicker": 2.0,
-"wh.dancer": 2.0,
-"wh.climber": 1.8,
-"wh.jumper": 1.4
-},
-"where": {
-"ankleout": 0.95,
-"shinouter": 0.08
-},
-"f": {
-"on.twist": 0.74,
-"on.pop": 0.48,
-"on.fall": 0.24,
-"on.gradual": 0.14,
-"on.load": 0.06,
-"ti.new": 0.22,
-"ti.weeks": 0.32,
-"ti.long": 0.46,
-"ti.comesgoes": 0.72,
-"ti.before": 0.58,
-"ti.night": 0.02,
-"ti.constant": 0.01,
-"ti.warmsup": 0.06,
-"ti.mornshort": 0.1,
-"sp.finger": 0.72,
-"sp.both": 0.05,
-"fe.click": 0.9,
-"fe.loose": 0.78,
-"fe.giveway": 0.42,
-"fe.ache": 0.34,
-"fe.nopain": 0.12,
-"wo.pivot": 0.82,
-"wo.uneven": 0.62,
-"wo.run": 0.58,
-"wo.squat": 0.28,
-"wo.tiptoe": 0.32,
-"wo.footup": 0.4,
-"wo.press": 0.58,
-"si.tendon": 0.9,
-"si.swell": 0.38,
-"si.jointline": 0.04,
-"si.lump": 0.18,
-"si.resist": 0.72,
-"si.bruise": 0.14,
-"be.support": 0.42
-},
-"tests": [],
-"urgent": 1,
-"why": "The band that holds the outer tendons in their groove tore, so they jump over the ankle bone with a snap.",
-"time": [
-8,
-20
-],
-"helps": [
-[
-"doctor",
-0.8,
-"expert"
-],
-[
-"surgery",
-0.8,
-"moderate"
-],
-[
-"protect",
-0.45,
-"weak"
-],
-[
-"tape",
-0.25,
-"expert"
-],
-[
-"brace",
-0.3,
-"expert"
-],
-[
-"strong_slow",
-0.35,
-"expert"
-],
-[
-"control",
-0.35,
-"expert"
-]
-],
-"avoid": [
-"Making it snap again and again to show it"
-],
-"knock": [
-[
-"an_peroneal_tear",
-"raises",
-0.4,
-"moderate"
-],
-[
-"mus:fibularis_longus",
-"weak",
-0.25,
-"weak"
-]
-],
-"alike": [
-"an_cai",
-"an_peroneal",
-"an_sprain_mild"
-],
-"src": []
-},
-{
-"id": "an_peroneal_tear",
-"n": "Split tendon at the outer ankle",
-"med": "Peroneal tendon tear, fibularis brevis",
-"area": "ankle",
-"st": [
-"ten:fibularis_brevis",
-"ten:fibularis_longus"
-],
-"kind": "tendon",
-"freq": 7,
-"who": {
-"child": 0.02,
-"teen": 0.4,
-"young": 0.9,
-"mid": 1.4,
-"fifty": 1.4,
-"old": 0.9
-},
-"risk": {
-"wh.runner": 1.3,
-"wh.kicker": 1.3,
-"ge.steroid": 2.0,
-"ge.diabetes": 1.4,
-"ge.antibiotic": 3.0
-},
-"where": {
-"ankleout": 0.86,
-"footside": 0.3
-},
-"f": {
-"on.twist": 0.46,
-"on.pop": 0.1,
-"on.load": 0.16,
-"on.sudden": 0.07,
-"ti.new": 0.05,
-"ti.weeks": 0.25,
-"ti.long": 0.7,
-"ti.improving": 0.03,
-"ti.worsening": 0.26,
-"ti.before": 0.52,
-"ti.warmsup": 0.16,
-"ti.worsewith": 0.62,
-"ti.nextday": 0.54,
-"sp.finger": 0.26,
-"sp.both": 0.01,
-"fe.ache": 0.72,
-"fe.weak": 0.48,
-"fe.giveway": 0.42,
-"fe.click": 0.34,
-"wo.uneven": 0.78,
-"wo.walk": 0.58,
-"wo.walkfar": 0.68,
-"wo.run": 0.66,
-"wo.pivot": 0.58,
-"wo.tiptoe": 0.5,
-"wo.press": 0.86,
-"si.tendon": 0.9,
-"si.swell": 0.76,
-"si.resist": 0.76,
-"si.limp": 0.26,
-"si.warm": 0.11,
-"si.wkheelraise": 0.15,
-"si.bruise": 0.03,
-"si.jointline": 0.07,
-"be.support": 0.42
-},
-"tests": [],
-"urgent": 1,
-"why": "One of the outer ankle tendons has split along its length. The swelling behind the ankle bone stays and pushing outwards is weak.",
-"time": [
-10,
-30
-],
-"helps": [
-[
-"doctor",
-0.8,
-"expert"
-],
-[
-"strong_slow",
-0.45,
-"weak"
-],
-[
-"protect",
-0.35,
-"expert"
-],
-[
-"brace",
-0.4,
-"expert"
-],
-[
-"insole",
-0.3,
-"expert"
-],
-[
-"load_less",
-0.45,
-"expert"
-],
-[
-"surgery",
-0.6,
-"moderate"
-],
-[
-"control",
-0.35,
-"expert"
-],
-[
-"injection",
--0.1,
-"expert"
-]
-],
-"avoid": [
-"Steroid injections next to the tendon"
-],
-"knock": [
-[
-"mus:fibularis_longus",
-"weak",
-0.4,
-"moderate"
-],
-[
-"an_cai",
-"raises",
-0.3,
-"weak"
-]
-],
-"alike": [
-"an_peroneal",
-"an_cai",
-"an_peroneal_slip"
-],
-"src": []
-},
-{
-"id": "an_fhl",
-"n": "Sore big toe tendon behind the ankle",
-"med": "Flexor hallucis longus tendinopathy",
-"area": "ankle",
-"st": [
-"ten:flexor_hallucis_longus",
-"mus:flexor_hallucis_longus"
-],
-"kind": "tendon",
-"freq": 6,
-"who": {
-"child": 0.3,
-"teen": 2.6,
-"young": 2.2,
-"mid": 0.9,
-"fifty": 0.5,
-"old": 0.3,
-"f": 1.7
-},
-"risk": {
-"wh.dancer": 22.0,
-"wh.runner": 1.8,
-"wh.kicker": 1.4,
-"wh.swimmer": 1.2
-},
-"where": {
-"anklein": 0.76,
-"arch": 0.28,
-"achilles": 0.14,
-"bigtoe": 0.12
-},
-"f": {
-"on.gradual": 0.8,
-"on.load": 0.6,
-"on.sudden": 0.04,
-"on.fall": 0.01,
-"on.twist": 0.05,
-"on.pop": 0.01,
-"ti.new": 0.1,
-"ti.weeks": 0.42,
-"ti.long": 0.48,
-"ti.warmsup": 0.42,
-"ti.back": 0.34,
-"ti.nextday": 0.5,
-"ti.worsewith": 0.44,
-"ti.night": 0.03,
-"ti.before": 0.44,
-"sp.deep": 0.48,
-"sp.finger": 0.34,
-"sp.both": 0.12,
-"sp.foottop": 0.09,
-"fe.click": 0.44,
-"fe.catch": 0.28,
-"fe.sharp": 0.28,
-"fe.stiff": 0.26,
-"fe.tingle": 0.04,
-"wo.tiptoe": 0.82,
-"wo.jump": 0.58,
-"wo.run": 0.4,
-"wo.footup": 0.44,
-"wo.stand": 0.11,
-"wo.press": 0.72,
-"si.tendon": 0.78,
-"si.resist": 0.6,
-"si.stretchhurt": 0.48,
-"si.creak": 0.13,
-"si.swell": 0.2
-},
-"tests": [],
-"urgent": 0,
-"why": "The tendon that bends the big toe rubs in its tunnel behind the ankle, most often in dancers who work on their toes.",
-"time": [
-6,
-24
-],
-"helps": [
-[
-"load_less",
-0.6,
-"expert"
-],
-[
-"strong_slow",
-0.5,
-"expert"
-],
-[
-"load_plan",
-0.55,
-"expert"
-],
-[
-"control",
-0.35,
-"expert"
-],
-[
-"setup",
-0.35,
-"expert"
-],
-[
-"mobil_self",
-0.15,
-"expert"
-],
-[
-"massage_hands",
-0.15,
-"expert"
-],
-[
-"surgery",
-0.6,
-"weak"
-],
-[
-"injection",
-0.1,
-"expert"
-],
-[
-"insole",
-0.2,
-"expert"
-]
-],
-"avoid": [
-"Gripping the floor with the toes",
-"More point work through pain"
-],
-"knock": [
-[
-"mus:tibialis_posterior",
-"overload",
-0.2,
-"expert"
-],
-[
-"an_imp_post",
-"raises",
-0.3,
-"weak"
-]
-],
-"alike": [
-"an_imp_post",
-"an_tibpost",
-"Tarsal tunnel syndrome"
-],
-"src": [
-[
-"Flexor hallucis longus tenolysis and tenosynovectomy in dancers, 2022",
-"https://pubmed.ncbi.nlm.nih.gov/34301473/"
-],
-[
-"Postoperative results of posterior ankle impingement syndrome in athletes and its clinical features, 2026",
-"https://pubmed.ncbi.nlm.nih.gov/42004456/"
-]
-]
-},
-{
-"id": "an_tibant_tendon",
-"n": "Sore tendon at the front of the ankle",
-"med": "Tibialis anterior tendinopathy",
-"area": "ankle",
-"st": [
-"ten:tibialis_anterior",
-"ten:extensor_hallucis_longus"
-],
-"kind": "tendon",
-"freq": 7,
-"who": {
-"child": 0.05,
-"teen": 0.5,
-"young": 0.8,
-"mid": 1.1,
-"fifty": 1.5,
-"old": 1.4,
-"f": 1.4
-},
-"risk": {
-"wh.runner": 1.8,
-"wh.climber": 1.4,
-"wh.stander": 1.2
-},
-"where": {
-"anklefront": 0.68,
-"anklein": 0.26,
-"foottop": 0.34
-},
-"f": {
-"on.load": 0.56,
-"on.gradual": 0.66,
-"on.newgear": 0.28,
-"on.sudden": 0.05,
-"on.fall": 0.02,
-"on.twist": 0.02,
-"on.pop": 0.0,
-"ti.new": 0.18,
-"ti.weeks": 0.44,
-"ti.long": 0.38,
-"ti.night": 0.22,
-"ti.nextday": 0.48,
-"ti.worsewith": 0.44,
-"sp.finger": 0.28,
-"sp.both": 0.09,
-"fe.burn": 0.38,
-"fe.sharp": 0.24,
-"fe.stiff": 0.28,
-"fe.catch": 0.03,
-"wo.stairsdown": 0.58,
-"wo.footup": 0.7,
-"wo.walkfar": 0.52,
-"wo.walk": 0.42,
-"wo.run": 0.52,
-"wo.tightshoes": 0.4,
-"wo.press": 0.78,
-"si.tendon": 0.86,
-"si.swell": 0.42,
-"si.creak": 0.16,
-"si.resist": 0.72,
-"si.warm": 0.12,
-"si.jointline": 0.07,
-"si.stuck": 0.02,
-"si.short": 0.09,
-"si.wkfootup": 0.08
-},
-"tests": [],
-"urgent": 0,
-"why": "The tendon that lifts the foot is irritated by hills, tight laces or more walking than usual.",
-"time": [
-3,
-14
-],
-"helps": [
-[
-"shoes",
-0.5,
-"expert"
-],
-[
-"load_less",
-0.55,
-"expert"
-],
-[
-"strong_slow",
-0.55,
-"expert"
-],
-[
-"load_plan",
-0.5,
-"expert"
-],
-[
-"cold",
-0.2,
-"expert"
-],
-[
-"antiinf",
-0.2,
-"expert"
-],
-[
-"brace",
-0.2,
-"expert"
-]
-],
-"avoid": [
-"Tight laces over the tendon",
-"Long downhill walks"
-],
-"knock": [
-[
-"an_tibant_rupture",
-"raises",
-0.08,
-"weak"
-],
-[
-"mus:extensor_digitorum_longus",
-"overload",
-0.2,
-"expert"
-]
-],
-"alike": [
-"an_imp_ant",
-"ft_ext_tendon",
-"sn_tib_ant",
-"an_tibant_rupture"
-],
-"src": []
-},
-{
-"id": "an_tibant_rupture",
-"n": "Torn tendon that lifts the foot",
-"med": "Tibialis anterior tendon rupture",
-"area": "ankle",
-"st": [
-"ten:tibialis_anterior"
-],
-"kind": "tendon",
-"freq": 0.8,
-"who": {
-"child": 0.0,
-"teen": 0.02,
-"young": 0.1,
-"mid": 0.4,
-"fifty": 1.5,
-"old": 3.5,
-"f": 0.5
-},
-"risk": {
-"ge.diabetes": 2.0,
-"ge.steroid": 3.0,
-"ge.gout": 2.0,
-"on.injection": 3.0
-},
-"where": {
-"anklefront": 0.88,
-"foottop": 0.18
-},
-"f": {
-"on.sudden": 0.42,
-"on.pop": 0.32,
-"on.twist": 0.28,
-"on.fall": 0.18,
-"on.gradual": 0.26,
-"on.load": 0.12,
-"ti.new": 0.22,
-"ti.weeks": 0.44,
-"ti.long": 0.34,
-"ti.night": 0.04,
-"ti.mornshort": 0.05,
-"ti.warmsup": 0.02,
-"fe.weak": 0.82,
-"fe.nopain": 0.52,
-"fe.ache": 0.28,
-"fe.sharp": 0.14,
-"fe.numb": 0.03,
-"fe.tingle": 0.03,
-"sp.both": 0.0,
-"sp.belowknee": 0.01,
-"wo.walk": 0.48,
-"wo.uneven": 0.48,
-"wo.stairsup": 0.3,
-"wo.press": 0.32,
-"wo.bend": 0.01,
-"si.wkfootup": 0.92,
-"si.lump": 0.62,
-"si.dent": 0.36,
-"si.swell": 0.4,
-"si.bruise": 0.14,
-"si.limp": 0.6,
-"si.wkbigtoe": 0.14,
-"si.numbpatch": 0.03,
-"si.legraise": 0.01,
-"si.shape": 0.2
-},
-"tests": [],
-"urgent": 1,
-"why": "The tendon that lifts the foot has torn, sometimes with little pain. The foot slaps on the floor and a lump sits in front of the ankle.",
-"time": [
-12,
-30
-],
-"helps": [
-[
-"doctor",
-0.95,
-"expert"
-],
-[
-"surgery",
-0.65,
-"weak"
-],
-[
-"brace",
-0.6,
-"expert"
-],
-[
-"protect",
-0.3,
-"expert"
-],
-[
-"strong_slow",
-0.4,
-"expert"
-],
-[
-"control",
-0.3,
-"expert"
-]
-],
-"avoid": [
-"Assuming it is only a nerve problem"
-],
-"knock": [
-[
-"mus:extensor_hallucis_longus",
-"overload",
-0.4,
-"moderate"
-],
-[
-"mus:rectus_femoris",
-"overload",
-0.15,
-"expert"
-]
-],
-"alike": [
-"Foot drop from the fibular nerve",
-"L5 nerve root pain",
-"an_tibant_tendon"
-],
-"src": []
-},
-{
-"id": "an_medmal_stress",
-"n": "Stress fracture of the inner ankle bone",
-"med": "Medial malleolus stress fracture, high risk",
-"area": "ankle",
-"st": [
-"bon:tibia"
-],
-"kind": "bone",
-"freq": 1.1,
-"who": {
-"child": 0.1,
-"teen": 2.2,
-"young": 2.7,
-"mid": 0.5,
-"fifty": 0.2,
-"old": 0.2,
-"f": 0.8
-},
-"risk": {
-"wh.jumper": 5.0,
-"wh.runner": 4.0,
-"wh.kicker": 2.5,
-"ge.badeating": 3.0,
-"ge.missedperiods": 3.0,
-"ge.thinbones": 2.0
-},
-"where": {
-"anklein": 0.95,
-"shininner": 0.08
-},
-"f": {
-"on.gradual": 0.68,
-"on.load": 0.58,
-"on.sudden": 0.2,
-"on.twist": 0.04,
-"on.fall": 0.01,
-"on.pop": 0.06,
-"ti.new": 0.13,
-"ti.weeks": 0.58,
-"ti.long": 0.29,
-"ti.worsewith": 0.74,
-"ti.worsening": 0.48,
-"ti.nextday": 0.56,
-"ti.warmsup": 0.06,
-"ti.mornshort": 0.07,
-"ti.before": 0.07,
-"sp.finger": 0.78,
-"sp.both": 0.01,
-"fe.ache": 0.58,
-"fe.sharp": 0.54,
-"fe.tight": 0.03,
-"fe.stiff": 0.12,
-"wo.run": 0.94,
-"wo.jump": 0.9,
-"wo.walk": 0.4,
-"wo.pivot": 0.52,
-"wo.stairsdown": 0.34,
-"wo.tiptoe": 0.26,
-"wo.press": 0.92,
-"si.bony": 0.95,
-"si.swell": 0.5,
-"si.tendon": 0.03,
-"si.limp": 0.32,
-"si.resist": 0.05,
-"si.heelsqueeze": 0.14,
-"be.rest": 0.9
-},
-"tests": [],
-"urgent": 2,
-"why": "A crack in the inner ankle bone from repeated jumping and running. It can break through, so it needs a scan soon.",
-"time": [
-10,
-24
-],
-"helps": [
-[
-"doctor",
-0.95,
-"expert"
-],
-[
-"protect",
-0.8,
-"expert"
-],
-[
-"load_less",
-0.85,
-"expert"
-],
-[
-"surgery",
-0.5,
-"weak"
-],
-[
-"fuel",
-0.5,
-"moderate"
-],
-[
-"load_plan",
-0.5,
-"expert"
-]
-],
-"avoid": [
-"Any jumping or sprinting before a scan"
-],
-"knock": [
-[
-"an_fracture",
-"raises",
-0.15,
-"weak"
-],
-[
-"mus:soleus",
-"lessuse",
-0.3,
-"expert"
-]
-],
-"alike": [
-"an_tibpost",
-"an_sprain_medial",
-"sn_tib_stress"
-],
-"src": [
-[
-"The natural history of bone stress injuries in athletes: from inception to resolution, 2025",
-"https://pubmed.ncbi.nlm.nih.gov/40721688/"
-]
-]
-},
-{
-"id": "an_stiff",
-"n": "Stiff ankle after a cast or break",
-"med": "Post-immobilisation ankle stiffness",
-"area": "ankle",
-"st": [
-"jnt:talocrural",
-"mus:soleus",
-"mus:medial_head_of_gastrocnemius"
-],
-"kind": "joint",
-"freq": 22,
-"who": {
-"child": 0.3,
-"teen": 0.7,
-"young": 0.9,
-"mid": 1.0,
-"fifty": 1.3,
-"old": 1.3,
-"f": 1.1
-},
-"risk": {
-"on.surgery": 6.0,
-"ge.diabetes": 1.3
-},
-"where": {
-"ankles": 0.62,
-"anklefront": 0.4,
-"calves": 0.16
-},
-"f": {
-"on.stopped": 0.88,
-"on.fall": 0.52,
-"on.twist": 0.34,
-"on.gradual": 0.09,
-"on.load": 0.02,
-"ti.new": 0.13,
-"ti.weeks": 0.58,
-"ti.long": 0.29,
-"ti.improving": 0.66,
-"ti.before": 0.03,
-"ti.mornshort": 0.6,
-"ti.warmsup": 0.58,
-"ti.endday": 0.46,
-"ti.worsening": 0.02,
-"sp.both": 0.01,
-"sp.finger": 0.07,
-"fe.stiff": 0.96,
-"fe.tight": 0.58,
-"fe.weak": 0.6,
-"fe.sharp": 0.14,
-"wo.stairsdown": 0.74,
-"wo.squat": 0.72,
-"wo.walk": 0.58,
-"wo.stairsup": 0.48,
-"wo.footup": 0.6,
-"wo.firststeps": 0.6,
-"wo.press": 0.18,
-"si.short": 0.95,
-"si.stuck": 0.58,
-"si.wasted": 0.74,
-"si.swell": 0.5,
-"si.limp": 0.62,
-"si.wkheelraise": 0.74,
-"si.skin": 0.14,
-"be.move": 0.52
-},
-"tests": [],
-"urgent": 0,
-"why": "After weeks without movement the joint is stiff and the calf is thin and weak. Most of it comes back with steady use.",
-"time": [
-6,
-26
-],
-"helps": [
-[
-"range",
-0.55,
-"moderate"
-],
-[
-"walk",
-0.55,
-"moderate"
-],
-[
-"strong_slow",
-0.6,
-"moderate"
-],
-[
-"control",
-0.45,
-"moderate"
-],
-[
-"stretch",
-0.25,
-"weak"
-],
-[
-"mobil_hands",
-0,
-"against"
-],
-[
-"load_plan",
-0.5,
-"expert"
-],
-[
-"heat",
-0.2,
-"expert"
-],
-[
-"teach",
-0.3,
-"moderate"
-],
-[
-"cold",
-0.1,
-"expert"
-]
-],
-"avoid": [
-"Waiting for it to loosen by itself",
-"Forcing it with sharp pain"
-],
-"knock": [
-[
-"mus:soleus",
-"weak",
-0.7,
-"strong"
-],
-[
-"mus:gluteus_medius",
-"lessuse",
-0.3,
-"weak"
-],
-[
-"jnt:knee",
-"overload",
-0.15,
-"expert"
-],
-[
-"sys:balance",
-"weak",
-0.4,
-"moderate"
-]
-],
-"alike": [
-"an_oa",
-"an_imp_ant",
-"Complex regional pain syndrome"
-],
-"src": [
-[
-"Rehabilitation for ankle fractures in adults, Cochrane 2024",
-"https://pubmed.ncbi.nlm.nih.gov/39312389/"
-]
-]
-},
-{
-"id": "an_septic",
-"n": "Infected ankle joint",
-"med": "Septic arthritis of the ankle",
-"area": "ankle",
-"st": [
-"jnt:talocrural",
-"sys:immune"
-],
-"kind": "infection",
-"freq": 0.6,
-"who": {
-"child": 2.0,
-"teen": 0.6,
-"young": 0.6,
-"mid": 0.8,
-"fifty": 1.2,
-"old": 2.2,
-"f": 0.8
-},
-"risk": {
-"ge.diabetes": 2.5,
-"ge.steroid": 3.0,
-"on.surgery": 4.0,
-"on.injection": 4.0,
-"ge.gout": 1.8,
-"ge.cancer": 2.0
-},
-"where": {
-"ankles": 0.82,
-"anklefront": 0.42
-},
-"f": {
-"on.sudden": 0.58,
-"on.gradual": 0.14,
-"on.ill": 0.32,
-"on.load": 0.0,
-"on.fall": 0.05,
-"on.twist": 0.02,
-"on.pop": 0.0,
-"ti.new": 0.93,
-"ti.weeks": 0.06,
-"ti.long": 0.01,
-"ti.constant": 0.9,
-"ti.worsening": 0.8,
-"ti.improving": 0.01,
-"ti.night": 0.72,
-"ti.before": 0.06,
-"ti.warmsup": 0.0,
-"ti.comesgoes": 0.03,
-"sp.both": 0.01,
-"fe.severe": 0.74,
-"fe.throb": 0.62,
-"wo.everything": 0.9,
-"wo.walk": 0.9,
-"wo.press": 0.86,
-"wo.touch": 0.34,
-"si.swell": 0.92,
-"si.warm": 0.9,
-"si.red": 0.66,
-"si.short": 0.9,
-"si.stuck": 0.58,
-"si.noload": 0.74,
-"si.jointline": 0.7,
-"ge.fever": 0.58,
-"ge.tired": 0.42,
-"be.rest": 0.14,
-"be.nothing": 0.48
-},
-"tests": [],
-"urgent": 3,
-"why": "Bacteria in the joint can destroy it within days. A hot, swollen joint with fever that you cannot move needs hospital now.",
-"time": [
-4,
-26
-],
-"helps": [
-[
-"emergency",
-1.0,
-"strong"
-],
-[
-"medicine",
-0.95,
-"strong"
-],
-[
-"surgery",
-0.85,
-"strong"
-],
-[
-"range",
-0.3,
-"expert"
-]
-],
-"avoid": [
-"Waiting for it to settle",
-"Assuming gout without a test of the joint fluid"
-],
-"knock": [
-[
-"jnt:talocrural",
-"stiff",
-0.5,
-"moderate"
-],
-[
-"an_oa",
-"raises",
-0.4,
-"moderate"
-]
-],
-"alike": [
-"an_gout",
-"sn_cellulitis",
-"an_inflam",
-"an_sprain_severe"
-],
-"src": []
-},
-{
-"id": "an_gout",
-"n": "Gout or crystal attack in the ankle",
-"med": "Acute gout or pseudogout of the ankle",
-"area": "ankle",
-"st": [
-"jnt:talocrural",
-"sys:uric_acid"
-],
-"kind": "metabolic",
-"freq": 9,
-"who": {
-"child": 0.0,
-"teen": 0.02,
-"young": 0.3,
-"mid": 1.0,
-"fifty": 1.5,
-"old": 2.0,
-"f": 0.4
-},
-"risk": {
-"ge.gout": 25.0,
-"ge.heavy": 1.8,
-"ge.diabetes": 1.5
-},
-"where": {
-"ankles": 0.72,
-"anklefront": 0.34,
-"ankleout": 0.18,
-"anklein": 0.16
-},
-"f": {
-"on.sudden": 0.7,
-"on.woke": 0.48,
-"on.gradual": 0.07,
-"on.load": 0.06,
-"on.ill": 0.08,
-"on.twist": 0.02,
-"on.fall": 0.02,
-"on.pop": 0.0,
-"ti.new": 0.87,
-"ti.weeks": 0.11,
-"ti.long": 0.02,
-"ti.constant": 0.68,
-"ti.night": 0.62,
-"ti.before": 0.66,
-"ti.comesgoes": 0.58,
-"ti.improving": 0.26,
-"ti.warmsup": 0.01,
-"sp.both": 0.06,
-"sp.many": 0.14,
-"fe.severe": 0.6,
-"fe.throb": 0.52,
-"fe.burn": 0.32,
-"wo.everything": 0.62,
-"wo.walk": 0.88,
-"wo.touch": 0.46,
-"wo.press": 0.86,
-"si.swell": 0.92,
-"si.red": 0.66,
-"si.warm": 0.84,
-"si.short": 0.74,
-"si.noload": 0.38,
-"si.limp": 0.74,
-"si.bruise": 0.01,
-"ge.fever": 0.11,
-"be.antiinf": 0.55
-},
-"tests": [],
-"urgent": 2,
-"why": "Crystals in the ankle joint set off a sudden, hot swelling. The first time, a doctor must rule out an infection.",
-"time": [
-1,
-3
-],
-"helps": [
-[
-"medicine",
-0.9,
-"strong"
-],
-[
-"antiinf",
-0.7,
-"strong"
-],
-[
-"doctor",
-0.9,
-"strong"
-],
-[
-"cold",
-0.35,
-"weak"
-],
-[
-"rest_short",
-0.4,
-"expert"
-],
-[
-"injection",
-0.6,
-"moderate"
-],
-[
-"weight",
-0.3,
-"weak"
-]
-],
-"avoid": [
-"Assuming gout when you have a fever",
-"Working the hot joint"
-],
-"knock": [
-[
-"jnt:talocrural",
-"stiff",
-0.2,
-"weak"
-],
-[
-"ft_gout",
-"raises",
-0.4,
-"strong"
-],
-[
-"org:kidney",
-"raises",
-0.2,
-"moderate"
-]
-],
-"alike": [
-"an_septic",
-"sn_cellulitis",
-"an_inflam",
-"an_sprain_mild"
-],
-"src": [
-[
-"2016 updated EULAR evidence-based recommendations for the management of gout",
-"https://pubmed.ncbi.nlm.nih.gov/27457514/"
-],
-[
-"A diagnostic rule for acute gouty arthritis in primary care without joint fluid analysis, 2010",
-"https://pubmed.ncbi.nlm.nih.gov/20625017/"
-]
-]
-},
-{
-"id": "an_inflam",
-"n": "Ankle swollen from joint inflammation",
-"med": "Inflammatory arthritis of the ankle",
-"area": "ankle",
-"st": [
-"jnt:talocrural",
-"jnt:subtalar",
-"sys:immune"
-],
-"kind": "immune",
-"freq": 9,
-"who": {
-"child": 0.5,
-"teen": 0.7,
-"young": 1.2,
-"mid": 1.2,
-"fifty": 1.1,
-"old": 0.8,
-"f": 1.5
-},
-"risk": {
-"ge.rash": 5.0,
-"ge.bowel": 5.0,
-"ge.eye": 6.0,
-"ge.family": 3.0,
-"ge.smoke": 1.3,
-"ge.thyroid": 1.3
-},
-"where": {
-"ankles": 0.82,
-"anklefront": 0.32,
-"feet": 0.2
-},
-"f": {
-"on.gradual": 0.6,
-"on.ill": 0.22,
-"on.load": 0.02,
-"on.twist": 0.01,
-"on.fall": 0.01,
-"ti.new": 0.16,
-"ti.weeks": 0.44,
-"ti.long": 0.4,
-"ti.mornlong": 0.68,
-"ti.warmsup": 0.5,
-"ti.comesgoes": 0.38,
-"ti.constant": 0.26,
-"ti.night": 0.38,
-"ti.worsening": 0.3,
-"sp.many": 0.68,
-"sp.both": 0.56,
-"sp.finger": 0.04,
-"fe.stiff": 0.84,
-"fe.ache": 0.74,
-"fe.throb": 0.22,
-"fe.sharp": 0.09,
-"wo.walk": 0.6,
-"wo.firststeps": 0.66,
-"wo.everything": 0.34,
-"si.swell": 0.9,
-"si.warm": 0.54,
-"si.red": 0.14,
-"si.short": 0.58,
-"si.limp": 0.38,
-"be.move": 0.44,
-"be.rest": 0.12,
-"be.antiinf": 0.58,
-"ge.tired": 0.54,
-"ge.fever": 0.09,
-"ge.weightloss": 0.07
-},
-"tests": [],
-"urgent": 1,
-"why": "The immune system inflames the joint lining. Morning stiffness for an hour, both sides or several joints are the clues. Early treatment saves joints.",
-"time": [
-6,
-52
-],
-"helps": [
-[
-"medicine",
-0.85,
-"strong"
-],
-[
-"doctor",
-0.95,
-"strong"
-],
-[
-"antiinf",
-0.5,
-"strong"
-],
-[
-"aerobic",
-0.45,
-"strong"
-],
-[
-"strong_slow",
-0.4,
-"moderate"
-],
-[
-"insole",
-0.3,
-"weak"
-],
-[
-"injection",
-0.4,
-"moderate"
-],
-[
-"smoke_stop",
-0.3,
-"moderate"
-],
-[
-"rest_short",
-0.1,
-"expert"
-]
-],
-"avoid": [
-"Waiting months for a blood test"
-],
-"knock": [
-[
-"jnt:subtalar",
-"stiff",
-0.4,
-"moderate"
-],
-[
-"mus:soleus",
-"weak",
-0.3,
-"moderate"
-],
-[
-"sys:heart",
-"raises",
-0.2,
-"moderate"
-]
-],
-"alike": [
-"an_gout",
-"an_oa",
-"sn_oedema",
-"an_septic"
-],
-"src": []
-},
-{
-"id": "an_growthplate",
-"n": "Injured growth plate of the ankle",
-"med": "Distal fibula or tibia physeal injury (Salter-Harris)",
-"area": "ankle",
-"st": [
-"bon:fibula",
-"bon:tibia",
-"sys:growth"
-],
-"kind": "growth",
-"freq": 1.6,
-"who": {
-"child": 15.0,
-"teen": 8.0,
-"young": 0.0,
-"mid": 0.0,
-"fifty": 0.0,
-"old": 0.0,
-"f": 0.9
-},
-"risk": {
-"wh.kicker": 1.8,
-"wh.jumper": 1.6,
-"wh.dancer": 1.2
-},
-"where": {
-"ankleout": 0.82,
-"anklein": 0.24,
-"ankles": 0.1
-},
-"f": {
-"on.twist": 0.82,
-"on.fall": 0.46,
-"on.pop": 0.18,
-"on.gradual": 0.01,
-"on.sudden": 0.01,
-"on.load": 0.01,
-"ti.new": 0.92,
-"ti.weeks": 0.08,
-"ti.long": 0.0,
-"ti.improving": 0.32,
-"ti.constant": 0.28,
-"ti.night": 0.22,
-"ti.before": 0.12,
-"ti.warmsup": 0.04,
-"fe.sharp": 0.58,
-"fe.ache": 0.36,
-"fe.throb": 0.24,
-"fe.loose": 0.02,
-"fe.giveway": 0.04,
-"fe.severe": 0.26,
-"sp.finger": 0.56,
-"sp.both": 0.0,
-"wo.walk": 0.84,
-"wo.run": 0.88,
-"wo.uneven": 0.4,
-"wo.press": 0.94,
-"si.bony": 0.92,
-"si.swell": 0.74,
-"si.swellfast": 0.44,
-"si.bruise": 0.3,
-"si.noload": 0.46,
-"si.limp": 0.86,
-"si.jointline": 0.07,
-"si.crooked": 0.05,
-"be.rest": 0.7
-},
-"tests": [],
-"urgent": 2,
-"why": "In a growing child the bone near the ankle has a soft growth zone that can crack before a ligament tears. The bone itself is sore.",
-"time": [
-3,
-8
-],
-"helps": [
-[
-"doctor",
-0.9,
-"strong"
-],
-[
-"protect",
-0.8,
-"strong"
-],
-[
-"walk",
-0.4,
-"moderate"
-],
-[
-"control",
-0.4,
-"expert"
-],
-[
-"emergency",
-0.4,
-"expert"
-]
-],
-"avoid": [
-"Calling it a sprain when a child has pain right on the bone"
-],
-"knock": [
-[
-"jnt:talocrural",
-"stiff",
-0.2,
-"expert"
-]
-],
-"alike": [
-"an_sprain_mild",
-"an_fracture",
-"an_sprain_severe"
-],
-"src": [
-[
-"Accuracy of Ottawa ankle rules to exclude fractures of the ankle and mid-foot, systematic review, 2003",
-"https://pubmed.ncbi.nlm.nih.gov/12595378/"
-]
-]
-},
-{
-"id": "an_talus_process",
-"n": "Hidden break below the outer ankle",
-"med": "Lateral talar process fracture",
-"area": "ankle",
-"st": [
-"bon:talus",
-"jnt:subtalar"
-],
-"kind": "bone",
-"freq": 1.5,
-"who": {
-"child": 0.1,
-"teen": 1.5,
-"young": 2.6,
-"mid": 0.9,
-"fifty": 0.4,
-"old": 0.2,
-"f": 0.6
-},
-"risk": {
-"wh.jumper": 1.3,
-"wh.contact": 1.5
-},
-"where": {
-"ankleout": 0.92,
-"heel": 0.07
-},
-"f": {
-"on.fall": 0.82,
-"on.twist": 0.48,
-"on.pop": 0.34,
-"on.gradual": 0.01,
-"on.sudden": 0.01,
-"on.load": 0.01,
-"ti.new": 0.5,
-"ti.weeks": 0.4,
-"ti.long": 0.1,
-"ti.improving": 0.14,
-"ti.constant": 0.28,
-"ti.night": 0.26,
-"ti.before": 0.05,
-"ti.warmsup": 0.03,
-"ti.nextday": 0.5,
-"fe.sharp": 0.6,
-"fe.severe": 0.34,
-"fe.giveway": 0.12,
-"sp.finger": 0.62,
-"sp.deep": 0.44,
-"sp.both": 0.0,
-"wo.walk": 0.88,
-"wo.uneven": 0.78,
-"wo.stand": 0.6,
-"wo.run": 0.88,
-"wo.press": 0.95,
-"si.bony": 0.76,
-"si.swell": 0.84,
-"si.swellfast": 0.5,
-"si.bruise": 0.62,
-"si.noload": 0.44,
-"si.limp": 0.8,
-"si.short": 0.56,
-"si.jointline": 0.28,
-"be.support": 0.34
-},
-"tests": [],
-"urgent": 2,
-"why": "A corner of the ankle bone broke in a landing, typically in snowboarding. It is easily taken for a sprain and missed on X-rays.",
-"time": [
-8,
-20
-],
-"helps": [
-[
-"doctor",
-0.95,
-"expert"
-],
-[
-"protect",
-0.8,
-"moderate"
-],
-[
-"surgery",
-0.55,
-"moderate"
-],
-[
-"range",
-0.3,
-"expert"
-],
-[
-"strong_slow",
-0.35,
-"expert"
-],
-[
-"control",
-0.35,
-"expert"
-]
-],
-"avoid": [
-"Training on a sprain that does not improve in two weeks"
-],
-"knock": [
-[
-"an_subtalar_oa",
-"raises",
-0.4,
-"moderate"
-],
-[
-"an_stiff",
-"raises",
-0.3,
-"expert"
-]
-],
-"alike": [
-"an_sprain_severe",
-"an_sprain_mild",
-"an_sinus_tarsi"
-],
-"src": []
-}
+ {
+  "id": "an_sinus_tarsi",
+  "n": "Pain in the outer ankle hollow",
+  "med": "Sinus tarsi syndrome",
+  "area": "ankle",
+  "st": [
+   "jnt:subtalar",
+   "lig:interosseous_talocalcaneal"
+  ],
+  "kind": "joint",
+  "freq": 12,
+  "who": {
+   "child": 0.1,
+   "teen": 1.2,
+   "young": 1.5,
+   "mid": 1.3,
+   "fifty": 0.8,
+   "old": 0.5,
+   "f": 1.4
+  },
+  "risk": {
+   "ge.heavy": 1.5,
+   "wh.dancer": 1.6,
+   "wh.jumper": 1.4
+  },
+  "where": {
+   "ankleout": 0.88,
+   "anklefront": 0.18,
+   "footside": 0.14
+  },
+  "f": {
+   "on.twist": 0.68,
+   "on.gradual": 0.32,
+   "on.fall": 0.06,
+   "on.load": 0.12,
+   "on.sudden": 0.03,
+   "ti.new": 0.03,
+   "ti.weeks": 0.27,
+   "ti.long": 0.7,
+   "ti.improving": 0.07,
+   "ti.worsewith": 0.54,
+   "ti.nextday": 0.42,
+   "ti.warmsup": 0.18,
+   "ti.night": 0.04,
+   "ti.constant": 0.04,
+   "sp.finger": 0.7,
+   "sp.deep": 0.52,
+   "sp.both": 0.06,
+   "fe.ache": 0.66,
+   "fe.giveway": 0.44,
+   "fe.loose": 0.24,
+   "fe.stiff": 0.26,
+   "wo.uneven": 0.84,
+   "wo.walkfar": 0.54,
+   "wo.stand": 0.46,
+   "wo.oneleg": 0.4,
+   "wo.run": 0.48,
+   "wo.pivot": 0.52,
+   "wo.footup": 0.12,
+   "wo.press": 0.86,
+   "si.swell": 0.3,
+   "si.flatfoot": 0.38,
+   "si.jointline": 0.38,
+   "si.tendon": 0.07,
+   "si.resist": 0.09,
+   "be.support": 0.46
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "The small tunnel between the ankle and heel bones stays irritated, mostly after a sprain, and uneven ground stirs it up.",
+  "time": [
+   6,
+   20
+  ],
+  "helps": [
+   [
+    "control",
+    0.55,
+    "weak"
+   ],
+   [
+    "strong_slow",
+    0.4,
+    "expert"
+   ],
+   [
+    "insole",
+    0.4,
+    "weak"
+   ],
+   [
+    "brace",
+    0.4,
+    "expert"
+   ],
+   [
+    "injection",
+    0.35,
+    "weak"
+   ],
+   [
+    "mobil_hands",
+    0.2,
+    "weak"
+   ],
+   [
+    "shoes",
+    0.3,
+    "expert"
+   ],
+   [
+    "surgery",
+    0.3,
+    "weak"
+   ],
+   [
+    "tape",
+    0.25,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Long walks on slopes in a flare"
+  ],
+  "knock": [
+   [
+    "an_cai",
+    "raises",
+    0.2,
+    "weak"
+   ],
+   [
+    "mus:fibularis_longus",
+    "overload",
+    0.15,
+    "expert"
+   ]
+  ],
+  "alike": [
+   "an_cai",
+   "an_imp_soft",
+   "an_subtalar_oa",
+   "an_peroneal"
+  ],
+  "src": []
+ },
+ {
+  "id": "an_subtalar_oa",
+  "n": "Worn joint under the ankle",
+  "med": "Subtalar osteoarthritis",
+  "area": "ankle",
+  "st": [
+   "jnt:subtalar",
+   "car:talus"
+  ],
+  "kind": "joint",
+  "freq": 11,
+  "who": {
+   "child": 0.005,
+   "teen": 0.03,
+   "young": 0.25,
+   "mid": 0.9,
+   "fifty": 1.7,
+   "old": 2.1
+  },
+  "risk": {
+   "ge.heavy": 1.8,
+   "wh.manual": 1.4
+  },
+  "where": {
+   "ankleout": 0.6,
+   "ankles": 0.4,
+   "heel": 0.22,
+   "anklein": 0.2
+  },
+  "f": {
+   "on.gradual": 0.86,
+   "on.sudden": 0.02,
+   "on.pop": 0.0,
+   "on.load": 0.08,
+   "ti.new": 0.01,
+   "ti.weeks": 0.09,
+   "ti.long": 0.9,
+   "ti.mornshort": 0.58,
+   "ti.warmsup": 0.36,
+   "ti.worsewith": 0.58,
+   "ti.endday": 0.5,
+   "ti.weather": 0.26,
+   "ti.improving": 0.03,
+   "sp.deep": 0.72,
+   "sp.finger": 0.12,
+   "sp.both": 0.09,
+   "fe.stiff": 0.8,
+   "fe.ache": 0.8,
+   "fe.grind": 0.22,
+   "fe.sharp": 0.16,
+   "fe.giveway": 0.15,
+   "wo.uneven": 0.88,
+   "wo.walkfar": 0.74,
+   "wo.stand": 0.56,
+   "wo.walk": 0.48,
+   "wo.stairsdown": 0.28,
+   "wo.footup": 0.14,
+   "wo.firststeps": 0.48,
+   "si.stuck": 0.62,
+   "si.short": 0.72,
+   "si.shape": 0.26,
+   "si.flatfoot": 0.32,
+   "si.jointline": 0.48,
+   "si.swell": 0.34,
+   "si.limp": 0.3
+  },
+  "tests": [],
+  "urgent": 1,
+  "why": "The joint that lets the heel tip in and out is worn, so slopes and rough ground hurt most.",
+  "time": [
+   8,
+   52
+  ],
+  "helps": [
+   [
+    "brace",
+    0.4,
+    "expert"
+   ],
+   [
+    "shoes",
+    0.45,
+    "expert"
+   ],
+   [
+    "insole",
+    0.35,
+    "expert"
+   ],
+   [
+    "strong_slow",
+    0.35,
+    "expert"
+   ],
+   [
+    "weight",
+    0.3,
+    "weak"
+   ],
+   [
+    "antiinf",
+    0.3,
+    "weak"
+   ],
+   [
+    "injection",
+    0.3,
+    "weak"
+   ],
+   [
+    "surgery",
+    0.55,
+    "moderate"
+   ],
+   [
+    "aerobic",
+    0.3,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Long hikes on rough ground in low shoes"
+  ],
+  "knock": [
+   [
+    "jnt:talocrural",
+    "overload",
+    0.25,
+    "weak"
+   ],
+   [
+    "jnt:midfoot",
+    "overload",
+    0.25,
+    "weak"
+   ],
+   [
+    "mus:tibialis_posterior",
+    "weak",
+    0.2,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "an_oa",
+   "an_sinus_tarsi",
+   "an_tibpost_flat",
+   "ft_coalition"
+  ],
+  "src": []
+ },
+ {
+  "id": "an_peroneal_slip",
+  "n": "Tendon that snaps over the outer ankle",
+  "med": "Peroneal tendon subluxation",
+  "area": "ankle",
+  "st": [
+   "ten:fibularis_longus",
+   "ten:fibularis_brevis",
+   "lig:superior_peroneal_retinaculum"
+  ],
+  "kind": "tendon",
+  "freq": 3.5,
+  "who": {
+   "child": 0.2,
+   "teen": 2.0,
+   "young": 2.3,
+   "mid": 0.9,
+   "fifty": 0.4,
+   "old": 0.2,
+   "f": 0.8
+  },
+  "risk": {
+   "wh.kicker": 2.0,
+   "wh.dancer": 2.0,
+   "wh.climber": 1.8,
+   "wh.jumper": 1.4
+  },
+  "where": {
+   "ankleout": 0.95,
+   "shinouter": 0.08
+  },
+  "f": {
+   "on.twist": 0.74,
+   "on.pop": 0.48,
+   "on.fall": 0.24,
+   "on.gradual": 0.14,
+   "on.load": 0.06,
+   "ti.new": 0.22,
+   "ti.weeks": 0.32,
+   "ti.long": 0.46,
+   "ti.comesgoes": 0.72,
+   "ti.before": 0.58,
+   "ti.night": 0.02,
+   "ti.constant": 0.01,
+   "ti.warmsup": 0.06,
+   "ti.mornshort": 0.1,
+   "sp.finger": 0.72,
+   "sp.both": 0.05,
+   "fe.click": 0.9,
+   "fe.loose": 0.78,
+   "fe.giveway": 0.42,
+   "fe.ache": 0.34,
+   "fe.nopain": 0.12,
+   "wo.pivot": 0.82,
+   "wo.uneven": 0.62,
+   "wo.run": 0.58,
+   "wo.squat": 0.28,
+   "wo.tiptoe": 0.32,
+   "wo.footup": 0.4,
+   "wo.press": 0.58,
+   "si.tendon": 0.9,
+   "si.swell": 0.38,
+   "si.jointline": 0.04,
+   "si.lump": 0.18,
+   "si.resist": 0.72,
+   "si.bruise": 0.14,
+   "be.support": 0.42
+  },
+  "tests": [],
+  "urgent": 1,
+  "why": "The band that holds the outer tendons in their groove tore, so they jump over the ankle bone with a snap.",
+  "time": [
+   8,
+   20
+  ],
+  "helps": [
+   [
+    "doctor",
+    0.8,
+    "expert"
+   ],
+   [
+    "surgery",
+    0.8,
+    "moderate"
+   ],
+   [
+    "protect",
+    0.45,
+    "weak"
+   ],
+   [
+    "tape",
+    0.25,
+    "expert"
+   ],
+   [
+    "brace",
+    0.3,
+    "expert"
+   ],
+   [
+    "strong_slow",
+    0.35,
+    "expert"
+   ],
+   [
+    "control",
+    0.35,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Making it snap again and again to show it"
+  ],
+  "knock": [
+   [
+    "an_peroneal_tear",
+    "raises",
+    0.4,
+    "moderate"
+   ],
+   [
+    "mus:fibularis_longus",
+    "weak",
+    0.25,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "an_cai",
+   "an_peroneal",
+   "an_sprain_mild"
+  ],
+  "src": []
+ },
+ {
+  "id": "an_peroneal_tear",
+  "n": "Split tendon at the outer ankle",
+  "med": "Peroneal tendon tear, fibularis brevis",
+  "area": "ankle",
+  "st": [
+   "ten:fibularis_brevis",
+   "ten:fibularis_longus"
+  ],
+  "kind": "tendon",
+  "freq": 7,
+  "who": {
+   "child": 0.02,
+   "teen": 0.4,
+   "young": 0.9,
+   "mid": 1.4,
+   "fifty": 1.4,
+   "old": 0.9
+  },
+  "risk": {
+   "wh.runner": 1.3,
+   "wh.kicker": 1.3,
+   "ge.steroid": 2.0,
+   "ge.diabetes": 1.4,
+   "ge.antibiotic": 3.0
+  },
+  "where": {
+   "ankleout": 0.86,
+   "footside": 0.3
+  },
+  "f": {
+   "on.twist": 0.46,
+   "on.pop": 0.1,
+   "on.load": 0.16,
+   "on.sudden": 0.07,
+   "ti.new": 0.05,
+   "ti.weeks": 0.25,
+   "ti.long": 0.7,
+   "ti.improving": 0.03,
+   "ti.worsening": 0.26,
+   "ti.before": 0.52,
+   "ti.warmsup": 0.16,
+   "ti.worsewith": 0.62,
+   "ti.nextday": 0.54,
+   "sp.finger": 0.26,
+   "sp.both": 0.01,
+   "fe.ache": 0.72,
+   "fe.weak": 0.48,
+   "fe.giveway": 0.42,
+   "fe.click": 0.34,
+   "wo.uneven": 0.78,
+   "wo.walk": 0.58,
+   "wo.walkfar": 0.68,
+   "wo.run": 0.66,
+   "wo.pivot": 0.58,
+   "wo.tiptoe": 0.5,
+   "wo.press": 0.86,
+   "si.tendon": 0.9,
+   "si.swell": 0.76,
+   "si.resist": 0.76,
+   "si.limp": 0.26,
+   "si.warm": 0.11,
+   "si.wkheelraise": 0.15,
+   "si.bruise": 0.03,
+   "si.jointline": 0.07,
+   "be.support": 0.42
+  },
+  "tests": [],
+  "urgent": 1,
+  "why": "One of the outer ankle tendons has split along its length. The swelling behind the ankle bone stays and pushing outwards is weak.",
+  "time": [
+   10,
+   30
+  ],
+  "helps": [
+   [
+    "doctor",
+    0.8,
+    "expert"
+   ],
+   [
+    "strong_slow",
+    0.45,
+    "weak"
+   ],
+   [
+    "protect",
+    0.35,
+    "expert"
+   ],
+   [
+    "brace",
+    0.4,
+    "expert"
+   ],
+   [
+    "insole",
+    0.3,
+    "expert"
+   ],
+   [
+    "load_less",
+    0.45,
+    "expert"
+   ],
+   [
+    "surgery",
+    0.6,
+    "moderate"
+   ],
+   [
+    "control",
+    0.35,
+    "expert"
+   ],
+   [
+    "injection",
+    -0.1,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Steroid injections next to the tendon"
+  ],
+  "knock": [
+   [
+    "mus:fibularis_longus",
+    "weak",
+    0.4,
+    "moderate"
+   ],
+   [
+    "an_cai",
+    "raises",
+    0.3,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "an_peroneal",
+   "an_cai",
+   "an_peroneal_slip"
+  ],
+  "src": []
+ },
+ {
+  "id": "an_fhl",
+  "n": "Sore big toe tendon behind the ankle",
+  "med": "Flexor hallucis longus tendinopathy",
+  "area": "ankle",
+  "st": [
+   "ten:flexor_hallucis_longus",
+   "mus:flexor_hallucis_longus"
+  ],
+  "kind": "tendon",
+  "freq": 6,
+  "who": {
+   "child": 0.3,
+   "teen": 2.6,
+   "young": 2.2,
+   "mid": 0.9,
+   "fifty": 0.5,
+   "old": 0.3,
+   "f": 1.7
+  },
+  "risk": {
+   "wh.dancer": 22.0,
+   "wh.runner": 1.8,
+   "wh.kicker": 1.4,
+   "wh.swimmer": 1.2
+  },
+  "where": {
+   "anklein": 0.76,
+   "arch": 0.28,
+   "achilles": 0.14,
+   "bigtoe": 0.12
+  },
+  "f": {
+   "on.gradual": 0.8,
+   "on.load": 0.6,
+   "on.sudden": 0.04,
+   "on.fall": 0.01,
+   "on.twist": 0.05,
+   "on.pop": 0.01,
+   "ti.new": 0.1,
+   "ti.weeks": 0.42,
+   "ti.long": 0.48,
+   "ti.warmsup": 0.42,
+   "ti.back": 0.34,
+   "ti.nextday": 0.5,
+   "ti.worsewith": 0.44,
+   "ti.night": 0.03,
+   "ti.before": 0.44,
+   "sp.deep": 0.48,
+   "sp.finger": 0.34,
+   "sp.both": 0.12,
+   "sp.foottop": 0.09,
+   "fe.click": 0.44,
+   "fe.catch": 0.28,
+   "fe.sharp": 0.28,
+   "fe.stiff": 0.26,
+   "fe.tingle": 0.04,
+   "wo.tiptoe": 0.82,
+   "wo.jump": 0.58,
+   "wo.run": 0.4,
+   "wo.footup": 0.44,
+   "wo.stand": 0.11,
+   "wo.press": 0.72,
+   "si.tendon": 0.78,
+   "si.resist": 0.6,
+   "si.stretchhurt": 0.48,
+   "si.creak": 0.13,
+   "si.swell": 0.2
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "The tendon that bends the big toe rubs in its tunnel behind the ankle, most often in dancers who work on their toes.",
+  "time": [
+   6,
+   24
+  ],
+  "helps": [
+   [
+    "load_less",
+    0.6,
+    "expert"
+   ],
+   [
+    "strong_slow",
+    0.5,
+    "expert"
+   ],
+   [
+    "load_plan",
+    0.55,
+    "expert"
+   ],
+   [
+    "control",
+    0.35,
+    "expert"
+   ],
+   [
+    "setup",
+    0.35,
+    "expert"
+   ],
+   [
+    "mobil_self",
+    0.15,
+    "expert"
+   ],
+   [
+    "massage_hands",
+    0.15,
+    "expert"
+   ],
+   [
+    "surgery",
+    0.6,
+    "weak"
+   ],
+   [
+    "injection",
+    0.1,
+    "expert"
+   ],
+   [
+    "insole",
+    0.2,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Gripping the floor with the toes",
+   "More point work through pain"
+  ],
+  "knock": [
+   [
+    "mus:tibialis_posterior",
+    "overload",
+    0.2,
+    "expert"
+   ],
+   [
+    "an_imp_post",
+    "raises",
+    0.3,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "an_imp_post",
+   "an_tibpost",
+   "Tarsal tunnel syndrome"
+  ],
+  "src": [
+   [
+    "Flexor hallucis longus tenolysis and tenosynovectomy in dancers, 2022",
+    "https://pubmed.ncbi.nlm.nih.gov/34301473/"
+   ],
+   [
+    "Postoperative results of posterior ankle impingement syndrome in athletes and its clinical features, 2026",
+    "https://pubmed.ncbi.nlm.nih.gov/42004456/"
+   ]
+  ]
+ },
+ {
+  "id": "an_tibant_tendon",
+  "n": "Sore tendon in front of ankle",
+  "med": "Tibialis anterior tendinopathy",
+  "area": "ankle",
+  "st": [
+   "ten:tibialis_anterior",
+   "ten:extensor_hallucis_longus"
+  ],
+  "kind": "tendon",
+  "freq": 7,
+  "who": {
+   "child": 0.05,
+   "teen": 0.5,
+   "young": 0.8,
+   "mid": 1.1,
+   "fifty": 1.5,
+   "old": 1.4,
+   "f": 1.4
+  },
+  "risk": {
+   "wh.runner": 1.8,
+   "wh.climber": 1.4,
+   "wh.stander": 1.2
+  },
+  "where": {
+   "anklefront": 0.68,
+   "anklein": 0.26,
+   "foottop": 0.34
+  },
+  "f": {
+   "on.load": 0.56,
+   "on.gradual": 0.66,
+   "on.newgear": 0.28,
+   "on.sudden": 0.05,
+   "on.fall": 0.02,
+   "on.twist": 0.02,
+   "on.pop": 0.0,
+   "ti.new": 0.18,
+   "ti.weeks": 0.44,
+   "ti.long": 0.38,
+   "ti.night": 0.22,
+   "ti.nextday": 0.48,
+   "ti.worsewith": 0.44,
+   "sp.finger": 0.28,
+   "sp.both": 0.09,
+   "fe.burn": 0.38,
+   "fe.sharp": 0.24,
+   "fe.stiff": 0.28,
+   "fe.catch": 0.03,
+   "wo.stairsdown": 0.58,
+   "wo.footup": 0.7,
+   "wo.walkfar": 0.52,
+   "wo.walk": 0.42,
+   "wo.run": 0.52,
+   "wo.tightshoes": 0.4,
+   "wo.press": 0.78,
+   "si.tendon": 0.86,
+   "si.swell": 0.42,
+   "si.creak": 0.16,
+   "si.resist": 0.72,
+   "si.warm": 0.12,
+   "si.jointline": 0.07,
+   "si.stuck": 0.02,
+   "si.short": 0.09,
+   "si.wkfootup": 0.08
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "The tendon that lifts the foot is irritated by hills, tight laces or more walking than usual.",
+  "time": [
+   3,
+   14
+  ],
+  "helps": [
+   [
+    "shoes",
+    0.5,
+    "expert"
+   ],
+   [
+    "load_less",
+    0.55,
+    "expert"
+   ],
+   [
+    "strong_slow",
+    0.55,
+    "expert"
+   ],
+   [
+    "load_plan",
+    0.5,
+    "expert"
+   ],
+   [
+    "cold",
+    0.2,
+    "expert"
+   ],
+   [
+    "antiinf",
+    0.2,
+    "expert"
+   ],
+   [
+    "brace",
+    0.2,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Tight laces over the tendon",
+   "Long downhill walks"
+  ],
+  "knock": [
+   [
+    "an_tibant_rupture",
+    "raises",
+    0.08,
+    "weak"
+   ],
+   [
+    "mus:extensor_digitorum_longus",
+    "overload",
+    0.2,
+    "expert"
+   ]
+  ],
+  "alike": [
+   "an_imp_ant",
+   "ft_ext_tendon",
+   "sn_tib_ant",
+   "an_tibant_rupture"
+  ],
+  "src": []
+ },
+ {
+  "id": "an_tibant_rupture",
+  "n": "Torn tendon that lifts the foot",
+  "med": "Tibialis anterior tendon rupture",
+  "area": "ankle",
+  "st": [
+   "ten:tibialis_anterior"
+  ],
+  "kind": "tendon",
+  "freq": 0.8,
+  "who": {
+   "child": 0.0,
+   "teen": 0.02,
+   "young": 0.1,
+   "mid": 0.4,
+   "fifty": 1.5,
+   "old": 3.5,
+   "f": 0.5
+  },
+  "risk": {
+   "ge.diabetes": 2.0,
+   "ge.steroid": 3.0,
+   "ge.gout": 2.0,
+   "on.injection": 3.0
+  },
+  "where": {
+   "anklefront": 0.88,
+   "foottop": 0.18
+  },
+  "f": {
+   "on.sudden": 0.42,
+   "on.pop": 0.32,
+   "on.twist": 0.28,
+   "on.fall": 0.18,
+   "on.gradual": 0.26,
+   "on.load": 0.12,
+   "ti.new": 0.22,
+   "ti.weeks": 0.44,
+   "ti.long": 0.34,
+   "ti.night": 0.04,
+   "ti.mornshort": 0.05,
+   "ti.warmsup": 0.02,
+   "fe.weak": 0.82,
+   "fe.nopain": 0.52,
+   "fe.ache": 0.28,
+   "fe.sharp": 0.14,
+   "fe.numb": 0.03,
+   "fe.tingle": 0.03,
+   "sp.both": 0.0,
+   "sp.belowknee": 0.01,
+   "wo.walk": 0.48,
+   "wo.uneven": 0.48,
+   "wo.stairsup": 0.3,
+   "wo.press": 0.32,
+   "wo.bend": 0.01,
+   "si.wkfootup": 0.92,
+   "si.lump": 0.62,
+   "si.dent": 0.36,
+   "si.swell": 0.4,
+   "si.bruise": 0.14,
+   "si.limp": 0.6,
+   "si.wkbigtoe": 0.14,
+   "si.numbpatch": 0.03,
+   "si.legraise": 0.01,
+   "si.shape": 0.2
+  },
+  "tests": [],
+  "urgent": 1,
+  "why": "The tendon that lifts the foot has torn, sometimes with little pain. The foot slaps on the floor and a lump sits in front of the ankle.",
+  "time": [
+   12,
+   30
+  ],
+  "helps": [
+   [
+    "doctor",
+    0.95,
+    "expert"
+   ],
+   [
+    "surgery",
+    0.65,
+    "weak"
+   ],
+   [
+    "brace",
+    0.6,
+    "expert"
+   ],
+   [
+    "protect",
+    0.3,
+    "expert"
+   ],
+   [
+    "strong_slow",
+    0.4,
+    "expert"
+   ],
+   [
+    "control",
+    0.3,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Assuming it is only a nerve problem"
+  ],
+  "knock": [
+   [
+    "mus:extensor_hallucis_longus",
+    "overload",
+    0.4,
+    "moderate"
+   ],
+   [
+    "mus:rectus_femoris",
+    "overload",
+    0.15,
+    "expert"
+   ]
+  ],
+  "alike": [
+   "Foot drop from the fibular nerve",
+   "L5 nerve root pain",
+   "an_tibant_tendon"
+  ],
+  "src": []
+ },
+ {
+  "id": "an_medmal_stress",
+  "n": "Stress fracture of the inner ankle bone",
+  "med": "Medial malleolus stress fracture, high risk",
+  "area": "ankle",
+  "st": [
+   "bon:tibia"
+  ],
+  "kind": "bone",
+  "freq": 1.1,
+  "who": {
+   "child": 0.1,
+   "teen": 2.2,
+   "young": 2.7,
+   "mid": 0.5,
+   "fifty": 0.2,
+   "old": 0.2,
+   "f": 0.8
+  },
+  "risk": {
+   "wh.jumper": 5.0,
+   "wh.runner": 4.0,
+   "wh.kicker": 2.5,
+   "ge.badeating": 3.0,
+   "ge.missedperiods": 3.0,
+   "ge.thinbones": 2.0
+  },
+  "where": {
+   "anklein": 0.95,
+   "shininner": 0.08
+  },
+  "f": {
+   "on.gradual": 0.68,
+   "on.load": 0.58,
+   "on.sudden": 0.2,
+   "on.twist": 0.04,
+   "on.fall": 0.01,
+   "on.pop": 0.06,
+   "ti.new": 0.13,
+   "ti.weeks": 0.58,
+   "ti.long": 0.29,
+   "ti.worsewith": 0.74,
+   "ti.worsening": 0.48,
+   "ti.nextday": 0.56,
+   "ti.warmsup": 0.06,
+   "ti.mornshort": 0.07,
+   "ti.before": 0.07,
+   "sp.finger": 0.78,
+   "sp.both": 0.01,
+   "fe.ache": 0.58,
+   "fe.sharp": 0.54,
+   "fe.tight": 0.03,
+   "fe.stiff": 0.12,
+   "wo.run": 0.94,
+   "wo.jump": 0.9,
+   "wo.walk": 0.4,
+   "wo.pivot": 0.52,
+   "wo.stairsdown": 0.34,
+   "wo.tiptoe": 0.26,
+   "wo.press": 0.92,
+   "si.bony": 0.95,
+   "si.swell": 0.5,
+   "si.tendon": 0.03,
+   "si.limp": 0.32,
+   "si.resist": 0.05,
+   "si.heelsqueeze": 0.14,
+   "be.rest": 0.9
+  },
+  "tests": [],
+  "urgent": 2,
+  "why": "A crack in the inner ankle bone from repeated jumping and running. It can break through, so it needs a scan soon.",
+  "time": [
+   10,
+   24
+  ],
+  "helps": [
+   [
+    "doctor",
+    0.95,
+    "expert"
+   ],
+   [
+    "protect",
+    0.8,
+    "expert"
+   ],
+   [
+    "load_less",
+    0.85,
+    "expert"
+   ],
+   [
+    "surgery",
+    0.5,
+    "weak"
+   ],
+   [
+    "fuel",
+    0.5,
+    "moderate"
+   ],
+   [
+    "load_plan",
+    0.5,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Any jumping or sprinting before a scan"
+  ],
+  "knock": [
+   [
+    "an_fracture",
+    "raises",
+    0.15,
+    "weak"
+   ],
+   [
+    "mus:soleus",
+    "lessuse",
+    0.3,
+    "expert"
+   ]
+  ],
+  "alike": [
+   "an_tibpost",
+   "an_sprain_medial",
+   "sn_tib_stress"
+  ],
+  "src": [
+   [
+    "The natural history of bone stress injuries in athletes: from inception to resolution, 2025",
+    "https://pubmed.ncbi.nlm.nih.gov/40721688/"
+   ]
+  ]
+ },
+ {
+  "id": "an_stiff",
+  "n": "Stiff ankle after a cast or break",
+  "med": "Post-immobilisation ankle stiffness",
+  "area": "ankle",
+  "st": [
+   "jnt:talocrural",
+   "mus:soleus",
+   "mus:medial_head_of_gastrocnemius"
+  ],
+  "kind": "joint",
+  "freq": 22,
+  "who": {
+   "child": 0.3,
+   "teen": 0.7,
+   "young": 0.9,
+   "mid": 1.0,
+   "fifty": 1.3,
+   "old": 1.3,
+   "f": 1.1
+  },
+  "risk": {
+   "on.surgery": 6.0,
+   "ge.diabetes": 1.3
+  },
+  "where": {
+   "ankles": 0.62,
+   "anklefront": 0.4,
+   "calves": 0.16
+  },
+  "f": {
+   "on.stopped": 0.88,
+   "on.fall": 0.52,
+   "on.twist": 0.34,
+   "on.gradual": 0.09,
+   "on.load": 0.02,
+   "ti.new": 0.13,
+   "ti.weeks": 0.58,
+   "ti.long": 0.29,
+   "ti.improving": 0.66,
+   "ti.before": 0.03,
+   "ti.mornshort": 0.6,
+   "ti.warmsup": 0.58,
+   "ti.endday": 0.46,
+   "ti.worsening": 0.02,
+   "sp.both": 0.01,
+   "sp.finger": 0.07,
+   "fe.stiff": 0.96,
+   "fe.tight": 0.58,
+   "fe.weak": 0.6,
+   "fe.sharp": 0.14,
+   "wo.stairsdown": 0.74,
+   "wo.squat": 0.72,
+   "wo.walk": 0.58,
+   "wo.stairsup": 0.48,
+   "wo.footup": 0.6,
+   "wo.firststeps": 0.6,
+   "wo.press": 0.18,
+   "si.short": 0.95,
+   "si.stuck": 0.58,
+   "si.wasted": 0.74,
+   "si.swell": 0.5,
+   "si.limp": 0.62,
+   "si.wkheelraise": 0.74,
+   "si.skin": 0.14,
+   "be.move": 0.52
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "After weeks without movement the joint is stiff and the calf is thin and weak. Most of it comes back with steady use.",
+  "time": [
+   6,
+   26
+  ],
+  "helps": [
+   [
+    "range",
+    0.55,
+    "moderate"
+   ],
+   [
+    "walk",
+    0.55,
+    "moderate"
+   ],
+   [
+    "strong_slow",
+    0.6,
+    "moderate"
+   ],
+   [
+    "control",
+    0.45,
+    "moderate"
+   ],
+   [
+    "stretch",
+    0.25,
+    "weak"
+   ],
+   [
+    "mobil_hands",
+    0,
+    "against"
+   ],
+   [
+    "load_plan",
+    0.5,
+    "expert"
+   ],
+   [
+    "heat",
+    0.2,
+    "expert"
+   ],
+   [
+    "teach",
+    0.3,
+    "moderate"
+   ],
+   [
+    "cold",
+    0.1,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Waiting for it to loosen by itself",
+   "Forcing it with sharp pain"
+  ],
+  "knock": [
+   [
+    "mus:soleus",
+    "weak",
+    0.7,
+    "strong"
+   ],
+   [
+    "mus:gluteus_medius",
+    "lessuse",
+    0.3,
+    "weak"
+   ],
+   [
+    "jnt:knee",
+    "overload",
+    0.15,
+    "expert"
+   ],
+   [
+    "sys:balance",
+    "weak",
+    0.4,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "an_oa",
+   "an_imp_ant",
+   "Complex regional pain syndrome"
+  ],
+  "src": [
+   [
+    "Rehabilitation for ankle fractures in adults, Cochrane 2024",
+    "https://pubmed.ncbi.nlm.nih.gov/39312389/"
+   ]
+  ]
+ },
+ {
+  "id": "an_septic",
+  "n": "Infected ankle joint",
+  "med": "Septic arthritis of the ankle",
+  "area": "ankle",
+  "st": [
+   "jnt:talocrural",
+   "sys:immune"
+  ],
+  "kind": "infection",
+  "freq": 0.6,
+  "who": {
+   "child": 2.0,
+   "teen": 0.6,
+   "young": 0.6,
+   "mid": 0.8,
+   "fifty": 1.2,
+   "old": 2.2,
+   "f": 0.8
+  },
+  "risk": {
+   "ge.diabetes": 2.5,
+   "ge.steroid": 3.0,
+   "on.surgery": 4.0,
+   "on.injection": 4.0,
+   "ge.gout": 1.8,
+   "ge.cancer": 2.0
+  },
+  "where": {
+   "ankles": 0.82,
+   "anklefront": 0.42
+  },
+  "f": {
+   "on.sudden": 0.58,
+   "on.gradual": 0.14,
+   "on.ill": 0.32,
+   "on.load": 0.0,
+   "on.fall": 0.05,
+   "on.twist": 0.02,
+   "on.pop": 0.0,
+   "ti.new": 0.93,
+   "ti.weeks": 0.06,
+   "ti.long": 0.01,
+   "ti.constant": 0.9,
+   "ti.worsening": 0.8,
+   "ti.improving": 0.01,
+   "ti.night": 0.72,
+   "ti.before": 0.06,
+   "ti.warmsup": 0.0,
+   "ti.comesgoes": 0.03,
+   "sp.both": 0.01,
+   "fe.severe": 0.74,
+   "fe.throb": 0.62,
+   "wo.everything": 0.9,
+   "wo.walk": 0.9,
+   "wo.press": 0.86,
+   "wo.touch": 0.34,
+   "si.swell": 0.92,
+   "si.warm": 0.9,
+   "si.red": 0.66,
+   "si.short": 0.9,
+   "si.stuck": 0.58,
+   "si.noload": 0.74,
+   "si.jointline": 0.7,
+   "ge.fever": 0.58,
+   "ge.tired": 0.42,
+   "be.rest": 0.14,
+   "be.nothing": 0.48
+  },
+  "tests": [],
+  "urgent": 3,
+  "why": "Bacteria in the joint can destroy it within days. A hot, swollen joint with fever that you cannot move needs hospital now.",
+  "time": [
+   4,
+   26
+  ],
+  "helps": [
+   [
+    "emergency",
+    1.0,
+    "strong"
+   ],
+   [
+    "medicine",
+    0.95,
+    "strong"
+   ],
+   [
+    "surgery",
+    0.85,
+    "strong"
+   ],
+   [
+    "range",
+    0.3,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Waiting for it to settle",
+   "Assuming gout without a test of the joint fluid"
+  ],
+  "knock": [
+   [
+    "jnt:talocrural",
+    "stiff",
+    0.5,
+    "moderate"
+   ],
+   [
+    "an_oa",
+    "raises",
+    0.4,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "an_gout",
+   "sn_cellulitis",
+   "an_inflam",
+   "an_sprain_severe"
+  ],
+  "src": []
+ },
+ {
+  "id": "an_gout",
+  "n": "Gout or crystal attack in the ankle",
+  "med": "Acute gout or pseudogout of the ankle",
+  "area": "ankle",
+  "st": [
+   "jnt:talocrural",
+   "sys:uric_acid"
+  ],
+  "kind": "metabolic",
+  "freq": 9,
+  "who": {
+   "child": 0.0,
+   "teen": 0.02,
+   "young": 0.3,
+   "mid": 1.0,
+   "fifty": 1.5,
+   "old": 2.0,
+   "f": 0.4
+  },
+  "risk": {
+   "ge.gout": 25.0,
+   "ge.heavy": 1.8,
+   "ge.diabetes": 1.5
+  },
+  "where": {
+   "ankles": 0.72,
+   "anklefront": 0.34,
+   "ankleout": 0.18,
+   "anklein": 0.16
+  },
+  "f": {
+   "on.sudden": 0.7,
+   "on.woke": 0.48,
+   "on.gradual": 0.07,
+   "on.load": 0.06,
+   "on.ill": 0.08,
+   "on.twist": 0.02,
+   "on.fall": 0.02,
+   "on.pop": 0.0,
+   "ti.new": 0.87,
+   "ti.weeks": 0.11,
+   "ti.long": 0.02,
+   "ti.constant": 0.68,
+   "ti.night": 0.62,
+   "ti.before": 0.66,
+   "ti.comesgoes": 0.58,
+   "ti.improving": 0.26,
+   "ti.warmsup": 0.01,
+   "sp.both": 0.06,
+   "sp.many": 0.14,
+   "fe.severe": 0.6,
+   "fe.throb": 0.52,
+   "fe.burn": 0.32,
+   "wo.everything": 0.62,
+   "wo.walk": 0.88,
+   "wo.touch": 0.46,
+   "wo.press": 0.86,
+   "si.swell": 0.92,
+   "si.red": 0.66,
+   "si.warm": 0.84,
+   "si.short": 0.74,
+   "si.noload": 0.38,
+   "si.limp": 0.74,
+   "si.bruise": 0.01,
+   "ge.fever": 0.11,
+   "be.antiinf": 0.55
+  },
+  "tests": [],
+  "urgent": 2,
+  "why": "Crystals in the ankle joint set off a sudden, hot swelling. The first time, a doctor must rule out an infection.",
+  "time": [
+   1,
+   3
+  ],
+  "helps": [
+   [
+    "medicine",
+    0.9,
+    "strong"
+   ],
+   [
+    "antiinf",
+    0.7,
+    "strong"
+   ],
+   [
+    "doctor",
+    0.9,
+    "strong"
+   ],
+   [
+    "cold",
+    0.35,
+    "weak"
+   ],
+   [
+    "rest_short",
+    0.4,
+    "expert"
+   ],
+   [
+    "injection",
+    0.6,
+    "moderate"
+   ],
+   [
+    "weight",
+    0.3,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Assuming gout when you have a fever",
+   "Working the hot joint"
+  ],
+  "knock": [
+   [
+    "jnt:talocrural",
+    "stiff",
+    0.2,
+    "weak"
+   ],
+   [
+    "ft_gout",
+    "raises",
+    0.4,
+    "strong"
+   ],
+   [
+    "org:kidney",
+    "raises",
+    0.2,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "an_septic",
+   "sn_cellulitis",
+   "an_inflam",
+   "an_sprain_mild"
+  ],
+  "src": [
+   [
+    "2016 updated EULAR evidence-based recommendations for the management of gout",
+    "https://pubmed.ncbi.nlm.nih.gov/27457514/"
+   ],
+   [
+    "A diagnostic rule for acute gouty arthritis in primary care without joint fluid analysis, 2010",
+    "https://pubmed.ncbi.nlm.nih.gov/20625017/"
+   ]
+  ]
+ },
+ {
+  "id": "an_inflam",
+  "n": "Ankle swollen from joint inflammation",
+  "med": "Inflammatory arthritis of the ankle",
+  "area": "ankle",
+  "st": [
+   "jnt:talocrural",
+   "jnt:subtalar",
+   "sys:immune"
+  ],
+  "kind": "immune",
+  "freq": 9,
+  "who": {
+   "child": 0.5,
+   "teen": 0.7,
+   "young": 1.2,
+   "mid": 1.2,
+   "fifty": 1.1,
+   "old": 0.8,
+   "f": 1.5
+  },
+  "risk": {
+   "ge.rash": 5.0,
+   "ge.bowel": 5.0,
+   "ge.eye": 6.0,
+   "ge.family": 3.0,
+   "ge.smoke": 1.3,
+   "ge.thyroid": 1.3
+  },
+  "where": {
+   "ankles": 0.82,
+   "anklefront": 0.32,
+   "feet": 0.2
+  },
+  "f": {
+   "on.gradual": 0.6,
+   "on.ill": 0.22,
+   "on.load": 0.02,
+   "on.twist": 0.01,
+   "on.fall": 0.01,
+   "ti.new": 0.16,
+   "ti.weeks": 0.44,
+   "ti.long": 0.4,
+   "ti.mornlong": 0.68,
+   "ti.warmsup": 0.5,
+   "ti.comesgoes": 0.38,
+   "ti.constant": 0.26,
+   "ti.night": 0.38,
+   "ti.worsening": 0.3,
+   "sp.many": 0.68,
+   "sp.both": 0.56,
+   "sp.finger": 0.04,
+   "fe.stiff": 0.84,
+   "fe.ache": 0.74,
+   "fe.throb": 0.22,
+   "fe.sharp": 0.09,
+   "wo.walk": 0.6,
+   "wo.firststeps": 0.66,
+   "wo.everything": 0.34,
+   "si.swell": 0.9,
+   "si.warm": 0.54,
+   "si.red": 0.14,
+   "si.short": 0.58,
+   "si.limp": 0.38,
+   "be.move": 0.44,
+   "be.rest": 0.12,
+   "be.antiinf": 0.58,
+   "ge.tired": 0.54,
+   "ge.fever": 0.09,
+   "ge.weightloss": 0.07
+  },
+  "tests": [],
+  "urgent": 1,
+  "why": "The immune system inflames the joint lining. Morning stiffness for an hour, both sides or several joints are the clues. Early treatment saves joints.",
+  "time": [
+   6,
+   52
+  ],
+  "helps": [
+   [
+    "medicine",
+    0.85,
+    "strong"
+   ],
+   [
+    "doctor",
+    0.95,
+    "strong"
+   ],
+   [
+    "antiinf",
+    0.5,
+    "strong"
+   ],
+   [
+    "aerobic",
+    0.45,
+    "strong"
+   ],
+   [
+    "strong_slow",
+    0.4,
+    "moderate"
+   ],
+   [
+    "insole",
+    0.3,
+    "weak"
+   ],
+   [
+    "injection",
+    0.4,
+    "moderate"
+   ],
+   [
+    "smoke_stop",
+    0.3,
+    "moderate"
+   ],
+   [
+    "rest_short",
+    0.1,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Waiting months for a blood test"
+  ],
+  "knock": [
+   [
+    "jnt:subtalar",
+    "stiff",
+    0.4,
+    "moderate"
+   ],
+   [
+    "mus:soleus",
+    "weak",
+    0.3,
+    "moderate"
+   ],
+   [
+    "sys:heart",
+    "raises",
+    0.2,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "an_gout",
+   "an_oa",
+   "sn_oedema",
+   "an_septic"
+  ],
+  "src": []
+ },
+ {
+  "id": "an_growthplate",
+  "n": "Injured growth plate of the ankle",
+  "med": "Distal fibula or tibia physeal injury (Salter-Harris)",
+  "area": "ankle",
+  "st": [
+   "bon:fibula",
+   "bon:tibia",
+   "sys:growth"
+  ],
+  "kind": "growth",
+  "freq": 1.6,
+  "who": {
+   "child": 15.0,
+   "teen": 8.0,
+   "young": 0.0,
+   "mid": 0.0,
+   "fifty": 0.0,
+   "old": 0.0,
+   "f": 0.9
+  },
+  "risk": {
+   "wh.kicker": 1.8,
+   "wh.jumper": 1.6,
+   "wh.dancer": 1.2
+  },
+  "where": {
+   "ankleout": 0.82,
+   "anklein": 0.24,
+   "ankles": 0.1
+  },
+  "f": {
+   "on.twist": 0.82,
+   "on.fall": 0.46,
+   "on.pop": 0.18,
+   "on.gradual": 0.01,
+   "on.sudden": 0.01,
+   "on.load": 0.01,
+   "ti.new": 0.92,
+   "ti.weeks": 0.08,
+   "ti.long": 0.0,
+   "ti.improving": 0.32,
+   "ti.constant": 0.28,
+   "ti.night": 0.22,
+   "ti.before": 0.12,
+   "ti.warmsup": 0.04,
+   "fe.sharp": 0.58,
+   "fe.ache": 0.36,
+   "fe.throb": 0.24,
+   "fe.loose": 0.02,
+   "fe.giveway": 0.04,
+   "fe.severe": 0.26,
+   "sp.finger": 0.56,
+   "sp.both": 0.0,
+   "wo.walk": 0.84,
+   "wo.run": 0.88,
+   "wo.uneven": 0.4,
+   "wo.press": 0.94,
+   "si.bony": 0.92,
+   "si.swell": 0.74,
+   "si.swellfast": 0.44,
+   "si.bruise": 0.3,
+   "si.noload": 0.46,
+   "si.limp": 0.86,
+   "si.jointline": 0.07,
+   "si.crooked": 0.05,
+   "be.rest": 0.7
+  },
+  "tests": [],
+  "urgent": 2,
+  "why": "In a growing child the bone near the ankle has a soft growth zone that can crack before a ligament tears. The bone itself is sore.",
+  "time": [
+   3,
+   8
+  ],
+  "helps": [
+   [
+    "doctor",
+    0.9,
+    "strong"
+   ],
+   [
+    "protect",
+    0.8,
+    "strong"
+   ],
+   [
+    "walk",
+    0.4,
+    "moderate"
+   ],
+   [
+    "control",
+    0.4,
+    "expert"
+   ],
+   [
+    "emergency",
+    0.4,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Calling it a sprain when a child has pain right on the bone"
+  ],
+  "knock": [
+   [
+    "jnt:talocrural",
+    "stiff",
+    0.2,
+    "expert"
+   ]
+  ],
+  "alike": [
+   "an_sprain_mild",
+   "an_fracture",
+   "an_sprain_severe"
+  ],
+  "src": [
+   [
+    "Accuracy of Ottawa ankle rules to exclude fractures of the ankle and mid-foot, systematic review, 2003",
+    "https://pubmed.ncbi.nlm.nih.gov/12595378/"
+   ]
+  ]
+ },
+ {
+  "id": "an_talus_process",
+  "n": "Hidden break below the outer ankle",
+  "med": "Lateral talar process fracture",
+  "area": "ankle",
+  "st": [
+   "bon:talus",
+   "jnt:subtalar"
+  ],
+  "kind": "bone",
+  "freq": 1.5,
+  "who": {
+   "child": 0.1,
+   "teen": 1.5,
+   "young": 2.6,
+   "mid": 0.9,
+   "fifty": 0.4,
+   "old": 0.2,
+   "f": 0.6
+  },
+  "risk": {
+   "wh.jumper": 1.3,
+   "wh.contact": 1.5
+  },
+  "where": {
+   "ankleout": 0.92,
+   "heel": 0.07
+  },
+  "f": {
+   "on.fall": 0.82,
+   "on.twist": 0.48,
+   "on.pop": 0.34,
+   "on.gradual": 0.01,
+   "on.sudden": 0.01,
+   "on.load": 0.01,
+   "ti.new": 0.5,
+   "ti.weeks": 0.4,
+   "ti.long": 0.1,
+   "ti.improving": 0.14,
+   "ti.constant": 0.28,
+   "ti.night": 0.26,
+   "ti.before": 0.05,
+   "ti.warmsup": 0.03,
+   "ti.nextday": 0.5,
+   "fe.sharp": 0.6,
+   "fe.severe": 0.34,
+   "fe.giveway": 0.12,
+   "sp.finger": 0.62,
+   "sp.deep": 0.44,
+   "sp.both": 0.0,
+   "wo.walk": 0.88,
+   "wo.uneven": 0.78,
+   "wo.stand": 0.6,
+   "wo.run": 0.88,
+   "wo.press": 0.95,
+   "si.bony": 0.76,
+   "si.swell": 0.84,
+   "si.swellfast": 0.5,
+   "si.bruise": 0.62,
+   "si.noload": 0.44,
+   "si.limp": 0.8,
+   "si.short": 0.56,
+   "si.jointline": 0.28,
+   "be.support": 0.34
+  },
+  "tests": [],
+  "urgent": 2,
+  "why": "A corner of the ankle bone broke in a landing, typically in snowboarding. It is easily taken for a sprain and missed on X-rays.",
+  "time": [
+   8,
+   20
+  ],
+  "helps": [
+   [
+    "doctor",
+    0.95,
+    "expert"
+   ],
+   [
+    "protect",
+    0.8,
+    "moderate"
+   ],
+   [
+    "surgery",
+    0.55,
+    "moderate"
+   ],
+   [
+    "range",
+    0.3,
+    "expert"
+   ],
+   [
+    "strong_slow",
+    0.35,
+    "expert"
+   ],
+   [
+    "control",
+    0.35,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Training on a sprain that does not improve in two weeks"
+  ],
+  "knock": [
+   [
+    "an_subtalar_oa",
+    "raises",
+    0.4,
+    "moderate"
+   ],
+   [
+    "an_stiff",
+    "raises",
+    0.3,
+    "expert"
+   ]
+  ],
+  "alike": [
+   "an_sprain_severe",
+   "an_sprain_mild",
+   "an_sinus_tarsi"
+  ],
+  "src": []
+ }
 ]

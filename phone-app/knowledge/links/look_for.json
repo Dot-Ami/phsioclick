@@ -1,0 +1,2198 @@
+[
+ {
+  "who": "physio",
+  "area": "head",
+  "sees": "spinning for seconds when rolling over or lying back",
+  "f": [
+   "ge.dizzy",
+   "wo.rollbed",
+   "wo.lookup"
+  ],
+  "thinks": "loose crystals in the balance organ, not a neck or brain problem; a tilt test and a guided manoeuvre show it",
+  "does": [
+   "vestibular"
+  ],
+  "ev": "strong",
+  "src": [
+   [
+    "Clinical Practice Guideline: Benign Paroxysmal Positional Vertigo (Update), 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/28248609/"
+   ]
+  ]
+ },
+ {
+  "who": "sports_doctor",
+  "area": "head",
+  "sees": "spinning that does not stop for hours, with double vision or unsteady walking",
+  "f": [
+   "ge.dizzy",
+   "ge.unsteady",
+   "ge.vision",
+   "ti.constant"
+  ],
+  "thinks": "a stroke must be ruled out by looking at the eye movements",
+  "does": [
+   "emergency"
+  ],
+  "ev": "strong",
+  "src": [
+   [
+    "Using \"HINTS family\" to diagnose stroke in the acute vestibular syndrome: A systematic review and meta-analysis, 2026",
+    "https://pubmed.ncbi.nlm.nih.gov/41045791/"
+   ]
+  ]
+ },
+ {
+  "who": "sports_doctor",
+  "area": "head",
+  "sees": "a new or different headache with fever, weight loss, age over 50 or a sudden start",
+  "f": [
+   "ge.headnew",
+   "on.sudden",
+   "ge.fever",
+   "wh.old"
+  ],
+  "thinks": "a cause that needs a doctor, not a tension headache",
+  "does": [
+   "doctor",
+   "emergency"
+  ],
+  "ev": "moderate",
+  "src": [
+   [
+    "Red and orange flags for secondary headaches in clinical practice: SNNOOP10 list, 2019",
+    "https://pubmed.ncbi.nlm.nih.gov/30587518/"
+   ]
+  ]
+ },
+ {
+  "who": "physio",
+  "area": "head",
+  "sees": "headache with less turning to one side when the chin is on the chest",
+  "f": [
+   "sp.head",
+   "wo.turnneck",
+   "si.short"
+  ],
+  "thinks": "the headache may come from the top neck joints",
+  "does": [
+   "mobil_hands",
+   "control"
+  ],
+  "ev": "moderate",
+  "src": [
+   [
+    "The flexion-rotation test performed actively and passively: a comparison of range of motion in patients with cervicogenic headache, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/26109826/"
+   ]
+  ]
+ },
+ {
+  "who": "physio",
+  "area": "head",
+  "sees": "jaw pain that is brought back by chewing, opening wide or pressing the chewing muscle",
+  "f": [
+   "sp.jaw",
+   "wo.chew",
+   "fe.click"
+  ],
+  "thinks": "jaw muscle or joint pain; a click without pain needs no treatment",
+  "does": [
+   "teach",
+   "range",
+   "relax"
+  ],
+  "ev": "strong",
+  "src": [
+   [
+    "Diagnostic Criteria for Temporomandibular Disorders (DC/TMD) for Clinical and Research Applications: recommendations of the International RDC/TMD Consortium Network* and Orofacial Pain Special Interest Group†, 2014",
+    "https://pubmed.ncbi.nlm.nih.gov/24482784/"
+   ]
+  ]
+ },
+ {
+  "who": "osteo",
+  "area": "head",
+  "sees": "feeling the skull bones move with a slow rhythm",
+  "f": [
+   "sp.head",
+   "fe.pressure"
+  ],
+  "thinks": "skull bones are said to be out of rhythm; testers do not agree with each other and no good study shows it helps",
+  "does": [
+   "teach"
+  ],
+  "ev": "against",
+  "src": [
+   [
+    "Reliability of Diagnosis and Clinical Efficacy of Cranial Osteopathy: A Systematic Review, 2016",
+    "https://pubmed.ncbi.nlm.nih.gov/27936211/"
+   ]
+  ]
+ },
+ {
+  "who": "physio",
+  "area": "neck",
+  "sees": "arm pain when the head tilts and leans to the sore side",
+  "f": [
+   "si.necktilt",
+   "sp.belowelbow",
+   "sp.thumbside"
+  ],
+  "thinks": "an irritated nerve root in the neck; a clear answer makes it likely, no answer does not rule it out",
+  "does": [
+   "control",
+   "nerve_glide"
+  ],
+  "ev": "moderate",
+  "src": [
+   [
+    "Value of physical tests in diagnosing cervical radiculopathy: a systematic review, 2018",
+    "https://pubmed.ncbi.nlm.nih.gov/28838857/"
+   ],
+   [
+    "Reliability and diagnostic accuracy of the clinical examination and patient self-report measures for cervical radiculopathy, 2003",
+    "https://pubmed.ncbi.nlm.nih.gov/12544957/"
+   ]
+  ]
+ },
+ {
+  "who": "sports_doctor",
+  "area": "neck",
+  "sees": "clumsy hands, unsteady walking and brisk reflexes",
+  "f": [
+   "ge.clumsy",
+   "ge.unsteady",
+   "ge.bothlegs"
+  ],
+  "thinks": "pressure on the spinal cord in the neck: a scan soon, no neck thrusts",
+  "does": [
+   "doctor",
+   "surgery"
+  ],
+  "ev": "strong",
+  "src": [
+   [
+    "Clustered clinical findings for diagnosis of cervical spine myelopathy, 2010",
+    "https://pubmed.ncbi.nlm.nih.gov/22131790/"
+   ]
+  ]
+ },
+ {
+  "who": "physio",
+  "area": "neck",
+  "sees": "short holding time when nodding and lifting the head",
+  "f": [
+   "wo.lookdown",
+   "fe.heavy",
+   "ti.endday"
+  ],
+  "thinks": "tired deep neck muscles; helpful as a starting point, but the test itself is not very exact",
+  "does": [
+   "endur",
+   "control"
+  ],
+  "ev": "weak",
+  "src": [
+   [
+    "Reliability, Validity, and Responsiveness of the Craniocervical Flexion Test in People Who Are Asymptomatic and Patients With Nonspecific Neck Pain: A Systematic Review and Meta-Analysis, 2022",
+    "https://pubmed.ncbi.nlm.nih.gov/35554598/"
+   ],
+   [
+    "Active neck muscle training in the treatment of chronic neck pain in women: a randomized controlled trial, 2003",
+    "https://pubmed.ncbi.nlm.nih.gov/12759322/"
+   ]
+  ]
+ },
+ {
+  "who": "trainer",
+  "area": "neck",
+  "sees": "a head that sits in front of the shoulders",
+  "f": [
+   "wh.desk",
+   "wo.lookdown"
+  ],
+  "thinks": "blamed for neck pain; in adults the link is there but small, in teens it is not, and it does not prove the cause",
+  "does": [
+   "posture_vary",
+   "habit",
+   "strong_slow"
+  ],
+  "ev": "weak",
+  "src": [
+   [
+    "The Relationship Between Forward Head Posture and Neck Pain: a Systematic Review and Meta-Analysis, 2019",
+    "https://pubmed.ncbi.nlm.nih.gov/31773477/"
+   ],
+   [
+    "Relationships between prolonged neck/shoulder pain and sitting spinal posture in male and female adolescents, 2009",
+    "https://pubmed.ncbi.nlm.nih.gov/18555730/"
+   ]
+  ]
+ },
+ {
+  "who": "chiro",
+  "area": "neck",
+  "sees": "feeling with the fingers for a neck joint that does not move",
+  "f": [
+   "fe.stiff",
+   "si.short"
+  ],
+  "thinks": "a blocked joint; testers agree more often on pain than on the feel of movement in one single joint, so the pain says more",
+  "does": [
+   "mobil_hands",
+   "range"
+  ],
+  "ev": "weak",
+  "src": [
+   [
+    "Reliability of spinal palpation for diagnosis of back and neck pain: a systematic review of the literature, 2004",
+    "https://pubmed.ncbi.nlm.nih.gov/15454722/"
+   ]
+  ]
+ },
+ {
+  "who": "chiro",
+  "area": "neck",
+  "sees": "turning the head far back for a while before a neck thrust",
+  "f": [
+   "ge.dizzy",
+   "wo.lookup",
+   "wo.turnneck"
+  ],
+  "thinks": "meant to show a weak artery to the brain; it misses most, so history and blood pressure matter more",
+  "does": [
+   "doctor"
+  ],
+  "ev": "against",
+  "src": [
+   [
+    "Diagnostic accuracy of premanipulative vertebrobasilar insufficiency tests: a systematic review, 2013",
+    "https://pubmed.ncbi.nlm.nih.gov/23127991/"
+   ]
+  ]
+ },
+ {
+  "who": "massage",
+  "area": "neck",
+  "sees": "a sore knot in the top of the shoulder that brings back the known ache",
+  "f": [
+   "fe.knot",
+   "be.press",
+   "si.muscle"
+  ],
+  "thinks": "a sore spot in the muscle; people agree on the pain, not on the feel of a tight band",
+  "does": [
+   "press",
+   "massage_hands",
+   "strong_light"
+  ],
+  "ev": "weak",
+  "src": [
+   [
+    "Reliability of physical examination for diagnosis of myofascial trigger points: a systematic review of the literature, 2009",
+    "https://pubmed.ncbi.nlm.nih.gov/19158550/"
+   ]
+  ]
+ },
+ {
+  "who": "sports_doctor",
+  "area": "neck",
+  "sees": "bulging discs on a scan in someone with neck pain only",
+  "f": [
+   "wh.fifty",
+   "sp.none"
+  ],
+  "thinks": "found in almost 9 of 10 people without pain, so the scan alone does not explain the pain",
+  "does": [
+   "teach",
+   "strong_slow"
+  ],
+  "ev": "strong",
+  "src": [
+   [
+    "Abnormal findings on magnetic resonance images of the cervical spines in 1211 asymptomatic subjects, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/25584950/"
+   ]
+  ]
+ },
+ {
+  "who": "physio",
+  "area": "shoulder",
+  "sees": "painful arc halfway up, with full passive range",
+  "f": [
+   "wo.overhead",
+   "si.fullfree",
+   "wo.armout"
+  ],
+  "thinks": "a sore shoulder tendon rather than a stuck joint",
+  "does": [
+   "strong_slow",
+   "load_plan"
+  ],
+  "ev": "moderate",
+  "src": [
+   [
+    "Does this patient with shoulder pain have rotator cuff disease?: The Rational Clinical Examination systematic review, 2013",
+    "https://pubmed.ncbi.nlm.nih.gov/23982370/"
+   ],
+   [
+    "Which physical examination tests provide clinicians with the most value when examining the shoulder? Update of a systematic review with meta-analysis of individual tests, 2012",
+    "https://pubmed.ncbi.nlm.nih.gov/22773322/"
+   ]
+  ]
+ },
+ {
+  "who": "physio",
+  "area": "shoulder",
+  "sees": "the arm drops back when it is turned out and let go",
+  "f": [
+   "si.wkturnout",
+   "si.wkshoulder",
+   "ti.night"
+  ],
+  "thinks": "a full tear of a shoulder tendon becomes likely; after a fall this needs a scan soon",
+  "does": [
+   "doctor",
+   "strong_slow"
+  ],
+  "ev": "strong",
+  "src": [
+   [
+    "Does this patient with shoulder pain have rotator cuff disease?: The Rational Clinical Examination systematic review, 2013",
+    "https://pubmed.ncbi.nlm.nih.gov/23982370/"
+   ]
+  ]
+ },
+ {
+  "who": "physio",
+  "area": "shoulder",
+  "sees": "cannot turn the arm out, even when someone else moves it",
+  "f": [
+   "si.stuck",
+   "wo.behind",
+   "ti.night"
+  ],
+  "thinks": "a frozen shoulder when an X-ray shows no worn joint",
+  "does": [
+   "injection",
+   "range",
+   "teach"
+  ],
+  "ev": "moderate",
+  "src": [
+   [
+    "Management of adults with primary frozen shoulder in secondary care (UK FROST): a multicentre, pragmatic, three-arm, superiority randomised clinical trial, 2020",
+    "https://pubmed.ncbi.nlm.nih.gov/33010843/"
+   ],
+   [
+    "Comparison of Treatments for Frozen Shoulder: A Systematic Review and Meta-analysis, 2020",
+    "https://pubmed.ncbi.nlm.nih.gov/33326025/"
+   ]
+  ]
+ },
+ {
+  "who": "sports_doctor",
+  "area": "shoulder",
+  "sees": "a feeling that the shoulder will slip when the arm is up and turned out",
+  "f": [
+   "fe.loose",
+   "wo.throw",
+   "on.fall"
+  ],
+  "thinks": "a loose shoulder after it slipped out; young athletes slip out again often",
+  "does": [
+   "strong_slow",
+   "control",
+   "surgery"
+  ],
+  "ev": "moderate",
+  "src": [
+   [
+    "Anatomic Bankart repair compared with nonoperative treatment and/or arthroscopic lavage for first-time traumatic shoulder dislocation, 2012",
+    "https://pubmed.ncbi.nlm.nih.gov/22336435/"
+   ],
+   [
+    "Position and duration of immobilization after primary anterior shoulder dislocation: a systematic review and meta-analysis of the literature, 2010",
+    "https://pubmed.ncbi.nlm.nih.gov/21159993/"
+   ]
+  ]
+ },
+ {
+  "who": "trainer",
+  "area": "shoulder",
+  "sees": "a shoulder blade that wings or moves unevenly when lifting the arms",
+  "f": [
+   "si.wingblade",
+   "wo.overhead",
+   "wh.thrower"
+  ],
+  "thinks": "in athletes without pain it went with 43 percent more shoulder pain later, but many people with it never get pain",
+  "does": [
+   "strong_slow",
+   "control"
+  ],
+  "ev": "weak",
+  "src": [
+   [
+    "Scapular dyskinesis increases the risk of future shoulder pain by 43% in asymptomatic athletes: a systematic review and meta-analysis, 2018",
+    "https://pubmed.ncbi.nlm.nih.gov/28735288/"
+   ]
+  ]
+ },
+ {
+  "who": "sports_doctor",
+  "area": "shoulder",
+  "sees": "deep pain or a click with special twisting tests for the joint rim",
+  "f": [
+   "sp.deep",
+   "fe.click",
+   "wo.throw"
+  ],
+  "thinks": "single tests for a torn rim are often wrong; combine them with the story",
+  "does": [
+   "strong_slow",
+   "doctor"
+  ],
+  "ev": "weak",
+  "src": [
+   [
+    "Physical Examination Maneuvers for SLAP Lesions: A Systematic Review and Meta-analysis of Individual and Combinations of Maneuvers, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/35997579/"
+   ]
+  ]
+ },
+ {
+  "who": "sports_doctor",
+  "area": "shoulder",
+  "sees": "a small tendon tear on a scan after 60",
+  "f": [
+   "wh.old",
+   "wo.overhead"
+  ],
+  "thinks": "common with age, also without pain; treat the person, not the picture",
+  "does": [
+   "strong_slow",
+   "teach"
+  ],
+  "ev": "strong",
+  "src": [
+   [
+    "A systematic review and pooled analysis of the prevalence of rotator cuff disease with increasing age, 2014",
+    "https://pubmed.ncbi.nlm.nih.gov/25441568/"
+   ]
+  ]
+ },
+ {
+  "who": "sports_doctor",
+  "area": "elbow",
+  "sees": "cannot fully straighten the elbow after a fall",
+  "f": [
+   "on.fall",
+   "wo.straightelbow",
+   "si.short"
+  ],
+  "thinks": "a break is possible, so take an X-ray; with full straightening a break is unlikely",
+  "does": [
+   "doctor"
+  ],
+  "ev": "strong",
+  "src": [
+   [
+    "Elbow extension test to rule out elbow fracture: multicentre, prospective validation and observational study of diagnostic accuracy in adults and children, 2008",
+    "https://pubmed.ncbi.nlm.nih.gov/19066257/"
+   ]
+  ]
+ },
+ {
+  "who": "physio",
+  "area": "elbow",
+  "sees": "weaker or painful grip with the elbow straight than with it bent",
+  "f": [
+   "wo.grip",
+   "wo.straightelbow",
+   "si.tendon"
+  ],
+  "thinks": "a sore tendon on the outside of the elbow",
+  "does": [
+   "strong_slow",
+   "load_plan",
+   "watch"
+  ],
+  "ev": "moderate",
+  "src": [
+   [
+    "Diagnostic accuracy of examination tests for lateral elbow tendinopathy (LET) - A systematic review, 2022",
+    "https://pubmed.ncbi.nlm.nih.gov/33814224/"
+   ]
+  ]
+ },
+ {
+  "who": "sports_doctor",
+  "area": "elbow",
+  "sees": "cannot hook a finger under the tendon at the front of the bent elbow after a heavy lift",
+  "f": [
+   "on.lift",
+   "on.pop",
+   "si.wkbiceps",
+   "si.shape"
+  ],
+  "thinks": "the biceps tendon has torn off: see a surgeon within days",
+  "does": [
+   "doctor",
+   "surgery"
+  ],
+  "ev": "moderate",
+  "src": [
+   [
+    "The hook test for distal biceps tendon avulsion, 2007",
+    "https://pubmed.ncbi.nlm.nih.gov/17687121/"
+   ]
+  ]
+ },
+ {
+  "who": "sports_doctor",
+  "area": "elbow",
+  "sees": "pain on the inside of the elbow while it moves under a sideways push",
+  "f": [
+   "wo.throw",
+   "wh.thrower",
+   "fe.sharp"
+  ],
+  "thinks": "the inner elbow ligament of a thrower is overloaded or torn",
+  "does": [
+   "load_less",
+   "strong_slow",
+   "doctor"
+  ],
+  "ev": "weak",
+  "src": [
+   [
+    "The \"moving valgus stress test\" for medial collateral ligament tears of the elbow, 2005",
+    "https://pubmed.ncbi.nlm.nih.gov/15701609/"
+   ]
+  ]
+ },
+ {
+  "who": "physio",
+  "area": "wrist",
+  "sees": "tingling thumb and fingers at night that eases with shaking",
+  "f": [
+   "ti.night",
+   "be.shake",
+   "sp.thumbside"
+  ],
+  "thinks": "a squeezed nerve in the wrist; the story and a hand drawing help more than one single test",
+  "does": [
+   "night_splint",
+   "injection",
+   "surgery"
+  ],
+  "ev": "moderate",
+  "src": [
+   [
+    "Diagnosing Carpal Tunnel Syndrome: Diagnostic Test Accuracy of Scales, Questionnaires, and Hand Symptom Diagrams-A Systematic Review, 2020",
+    "https://pubmed.ncbi.nlm.nih.gov/32938312/"
+   ],
+   [
+    "Development of a clinical prediction rule for the diagnosis of carpal tunnel syndrome, 2005",
+    "https://pubmed.ncbi.nlm.nih.gov/15827908/"
+   ]
+  ]
+ },
+ {
+  "who": "sports_doctor",
+  "area": "wrist",
+  "sees": "sore spot in the hollow at the base of the thumb after a fall on the hand",
+  "f": [
+   "on.fall",
+   "wo.pinch",
+   "si.bony"
+  ],
+  "thinks": "a hidden wrist bone break until shown otherwise, even with a normal first X-ray",
+  "does": [
+   "doctor",
+   "protect"
+  ],
+  "ev": "moderate",
+  "src": [
+   [
+    "Adult scaphoid fracture, 2014",
+    "https://pubmed.ncbi.nlm.nih.gov/24673666/"
+   ]
+  ]
+ },
+ {
+  "who": "physio",
+  "area": "wrist",
+  "sees": "a sharp spot in the dip next to the little-finger bone of the wrist",
+  "f": [
+   "sp.littleside",
+   "wo.twistlid",
+   "sp.finger"
+  ],
+  "thinks": "the ligament or cartilage plate on the little-finger side is hurt",
+  "does": [
+   "brace",
+   "doctor"
+  ],
+  "ev": "moderate",
+  "src": [
+   [
+    "The \"ulnar fovea sign\" for defining ulnar wrist pain: an analysis of sensitivity and specificity, 2007",
+    "https://pubmed.ncbi.nlm.nih.gov/17398352/"
+   ]
+  ]
+ },
+ {
+  "who": "physio",
+  "area": "wrist",
+  "sees": "grinding pain when the thumb is pushed in and turned",
+  "f": [
+   "fe.grind",
+   "wo.pinch",
+   "wo.twistlid",
+   "wh.fifty"
+  ],
+  "thinks": "worn thumb base; a clear answer helps, no answer does not rule it out",
+  "does": [
+   "night_splint",
+   "strong_light",
+   "heat"
+  ],
+  "ev": "weak",
+  "src": [
+   [
+    "Diagnostic value of clinical grind test for carpometacarpal osteoarthritis of the thumb, 2010",
+    "https://pubmed.ncbi.nlm.nih.gov/20452743/"
+   ]
+  ]
+ },
+ {
+  "who": "sports_doctor",
+  "area": "wrist",
+  "sees": "a finger that catches and snaps straight, worse in the morning",
+  "f": [
+   "fe.catch",
+   "wo.fingerbend",
+   "ge.diabetes"
+  ],
+  "thinks": "a thick spot in the bending tendon; no scan needed",
+  "does": [
+   "night_splint",
+   "injection"
+  ],
+  "ev": "moderate",
+  "src": [
+   [
+    "From diagnosis to rehabilitation of trigger finger: a narrative review, 2024",
+    "https://pubmed.ncbi.nlm.nih.gov/39716186/"
+   ]
+  ]
+ },
+ {
+  "who": "sports_doctor",
+  "area": "chest",
+  "sees": "chest pressure that goes to both arms and comes with effort",
+  "f": [
+   "ge.chestpress",
+   "sp.chest",
+   "wo.exert",
+   "ge.breathless"
+  ],
+  "thinks": "the heart comes first, also in fit people",
+  "does": [
+   "emergency"
+  ],
+  "ev": "strong",
+  "src": [
+   [
+    "Does This Patient With Chest Pain Have Acute Coronary Syndrome?: The Rational Clinical Examination Systematic Review, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/26547467/"
+   ]
+  ]
+ },
+ {
+  "who": "sports_doctor",
+  "area": "chest",
+  "sees": "chest pain in one small spot that pressing brings back, without cough",
+  "f": [
+   "wo.press",
+   "sp.finger",
+   "fe.sharp"
+  ],
+  "thinks": "more likely the chest wall than the heart, but a sore spot alone never rules the heart out",
+  "does": [
+   "teach",
+   "watch"
+  ],
+  "ev": "moderate",
+  "src": [
+   [
+    "Development and validation of a clinical prediction rule for chest wall syndrome in primary care, 2012",
+    "https://pubmed.ncbi.nlm.nih.gov/22866824/"
+   ]
+  ]
+ },
+ {
+  "who": "chiro",
+  "area": "chest",
+  "sees": "pressing along the spine for joints that are out of place",
+  "f": [
+   "fe.stiff",
+   "be.press"
+  ],
+  "thinks": "testers often do not agree on where the bones sit (good agreement in 33 percent of the studies) and not at all on the feel of the soft tissue; soreness is the useful part",
+  "does": [
+   "mobil_hands",
+   "range"
+  ],
+  "ev": "against",
+  "src": [
+   [
+    "Reliability of spinal palpation for diagnosis of back and neck pain: a systematic review of the literature, 2004",
+    "https://pubmed.ncbi.nlm.nih.gov/15454722/"
+   ]
+  ]
+ },
+ {
+  "who": "physio",
+  "area": "lowback",
+  "sees": "leg pain that moves back to the spine with repeated leaning back",
+  "f": [
+   "wo.bend",
+   "be.standwalk",
+   "sp.buttock"
+  ],
+  "thinks": "a direction that eases it: a good sign for recovery, so use it as an exercise",
+  "does": [
+   "direction",
+   "walk"
+  ],
+  "ev": "moderate",
+  "src": [
+   [
+    "Centralization and directional preference: a systematic review, 2012",
+    "https://pubmed.ncbi.nlm.nih.gov/22695365/"
+   ]
+  ]
+ },
+ {
+  "who": "physio",
+  "area": "lowback",
+  "sees": "lifting the straight leg brings back the leg pain",
+  "f": [
+   "si.legraise",
+   "sp.belowknee",
+   "si.wkbigtoe"
+  ],
+  "thinks": "a nerve root pressed by a disc; no pain with the test makes it less likely, a positive test alone proves little",
+  "does": [
+   "walk",
+   "watch",
+   "doctor"
+  ],
+  "ev": "moderate",
+  "src": [
+   [
+    "Physical examination for lumbar radiculopathy due to disc herniation in patients with low-back pain, 2010",
+    "https://pubmed.ncbi.nlm.nih.gov/20166095/"
+   ]
+  ]
+ },
+ {
+  "who": "physio",
+  "area": "lowback",
+  "sees": "heavy legs with walking that ease when sitting or bending forward",
+  "f": [
+   "wo.walkfar",
+   "be.sitbend",
+   "wh.old",
+   "ge.bothlegs"
+  ],
+  "thinks": "a narrow spinal canal",
+  "does": [
+   "strong_slow",
+   "walk"
+  ],
+  "ev": "strong",
+  "src": [
+   [
+    "Does this older adult with lower extremity pain have the clinical syndrome of lumbar spinal stenosis?, 2010",
+    "https://pubmed.ncbi.nlm.nih.gov/21156951/"
+   ],
+   [
+    "Diagnosis and Management of Lumbar Spinal Stenosis: A Review, 2022",
+    "https://pubmed.ncbi.nlm.nih.gov/35503342/"
+   ]
+  ]
+ },
+ {
+  "who": "sports_doctor",
+  "area": "lowback",
+  "sees": "numb between the legs and new trouble passing urine",
+  "f": [
+   "ge.saddle",
+   "ge.bladder",
+   "ge.bothlegs"
+  ],
+  "thinks": "pressure on the nerves of the bladder: hospital today; do not wait for all signs, single signs miss many",
+  "does": [
+   "emergency"
+  ],
+  "ev": "strong",
+  "src": [
+   [
+    "What is the diagnostic accuracy of red flags related to cauda equina syndrome (CES), when compared to Magnetic Resonance Imaging (MRI)? A systematic review, 2019",
+    "https://pubmed.ncbi.nlm.nih.gov/31132655/"
+   ],
+   [
+    "Guidelines for cauda equina syndrome. Red flags and white flags. Systematic review and implications for triage, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/28637110/"
+   ]
+  ]
+ },
+ {
+  "who": "sports_doctor",
+  "area": "lowback",
+  "sees": "back pain after a small fall in an older person or after long steroid use",
+  "f": [
+   "wh.old",
+   "on.fall",
+   "ge.steroid",
+   "ge.thinbones"
+  ],
+  "thinks": "a broken vertebra; age, steroids and a fall count most",
+  "does": [
+   "doctor"
+  ],
+  "ev": "moderate",
+  "src": [
+   [
+    "Red flags to screen for malignancy and fracture in patients with low back pain: systematic review, 2013",
+    "https://pubmed.ncbi.nlm.nih.gov/24335669/"
+   ]
+  ]
+ },
+ {
+  "who": "sports_doctor",
+  "area": "lowback",
+  "sees": "back pain with cancer in the past",
+  "f": [
+   "ge.cancer",
+   "ge.weightloss",
+   "ti.constant"
+  ],
+  "thinks": "a history of cancer is one of the few warning signs that really changes the chance",
+  "does": [
+   "doctor"
+  ],
+  "ev": "moderate",
+  "src": [
+   [
+    "Red flags to screen for malignancy and fracture in patients with low back pain: systematic review, 2013",
+    "https://pubmed.ncbi.nlm.nih.gov/24335669/"
+   ]
+  ]
+ },
+ {
+  "who": "sports_doctor",
+  "area": "lowback",
+  "sees": "back pain before 40 that wakes at night and eases with moving, not with rest",
+  "f": [
+   "ti.mornlong",
+   "be.move",
+   "ti.night",
+   "wh.young"
+  ],
+  "thinks": "an inflamed spine: a blood test and a rheumatologist",
+  "does": [
+   "doctor",
+   "range",
+   "medicine"
+  ],
+  "ev": "strong",
+  "src": [
+   [
+    "Inflammatory back pain in ankylosing spondylitis: a reassessment of the clinical history for application as classification and diagnostic criteria, 2006",
+    "https://pubmed.ncbi.nlm.nih.gov/16447233/"
+   ]
+  ]
+ },
+ {
+  "who": "physio",
+  "area": "lowback",
+  "sees": "three or more tests that push on the pelvis joints bring back the pain",
+  "f": [
+   "sp.buttock",
+   "wo.rollbed",
+   "sp.finger"
+  ],
+  "thinks": "the joint between spine and pelvis is likely the source",
+  "does": [
+   "strong_slow",
+   "brace",
+   "control"
+  ],
+  "ev": "moderate",
+  "src": [
+   [
+    "Diagnosis of sacroiliac joint pain: validity of individual provocation tests and composites of tests, 2005",
+    "https://pubmed.ncbi.nlm.nih.gov/16038856/"
+   ]
+  ]
+ },
+ {
+  "who": "physio",
+  "area": "lowback",
+  "sees": "pelvis pain in pregnancy with turning in bed or standing on one leg",
+  "f": [
+   "ge.pregnant",
+   "wo.rollbed",
+   "wo.oneleg",
+   "wo.openlegs"
+  ],
+  "thinks": "pelvic girdle pain; it often settles after birth",
+  "does": [
+   "strong_light",
+   "brace",
+   "teach"
+  ],
+  "ev": "moderate",
+  "src": [
+   [
+    "European guidelines for the diagnosis and treatment of pelvic girdle pain, 2008",
+    "https://pubmed.ncbi.nlm.nih.gov/18259783/"
+   ]
+  ]
+ },
+ {
+  "who": "physio",
+  "area": "lowback",
+  "sees": "much fear and worry next to the pain",
+  "f": [
+   "ge.stress",
+   "ge.sleepbad",
+   "ti.long"
+  ],
+  "thinks": "a higher chance that the pain lasts; add talks and a step by step plan early",
+  "does": [
+   "teach",
+   "talk",
+   "load_plan"
+  ],
+  "ev": "moderate",
+  "src": [
+   [
+    "Prognostic ability of STarT Back Screening Tool combined with work-related factors in patients with low back pain in primary care: a prospective study, 2021",
+    "https://pubmed.ncbi.nlm.nih.gov/34083340/"
+   ]
+  ]
+ },
+ {
+  "who": "osteo",
+  "area": "lowback",
+  "sees": "feeling whether one side of the pelvis moves less",
+  "f": [
+   "sp.buttock",
+   "fe.stiff"
+  ],
+  "thinks": "said to show a stuck pelvis joint; testers agree well only when several movement and pain tests are taken together, and that does not prove it causes the pain",
+  "does": [
+   "mobil_hands",
+   "strong_slow"
+  ],
+  "ev": "weak",
+  "src": [
+   [
+    "Inter- and intra-examiner reliability of single and composites of selected motion palpation and pain provocation tests for sacroiliac joint, 2009",
+    "https://pubmed.ncbi.nlm.nih.gov/18373938/"
+   ]
+  ]
+ },
+ {
+  "who": "trainer",
+  "area": "lowback",
+  "sees": "a pelvis that tips forward",
+  "f": [
+   "fe.tight",
+   "wh.desk"
+  ],
+  "thinks": "called a fault, but about 8 of 10 people without pain have it",
+  "does": [
+   "strong_slow",
+   "teach"
+  ],
+  "ev": "against",
+  "src": [
+   [
+    "Assessment of the degree of pelvic tilt within a normal asymptomatic population, 2011",
+    "https://pubmed.ncbi.nlm.nih.gov/21658988/"
+   ]
+  ]
+ },
+ {
+  "who": "chiro",
+  "area": "lowback",
+  "sees": "one leg looks shorter when lying down",
+  "f": [
+   "si.legshort"
+  ],
+  "thinks": "a small difference is common; the lying check is not proven to be exact or to matter for pain",
+  "does": [
+   "insole",
+   "teach"
+  ],
+  "ev": "weak",
+  "src": [
+   [
+    "Anatomic and functional leg-length inequality: a review and recommendation for clinical decision-making. Part II. The functional or unloaded leg-length asymmetry, 2005",
+    "https://pubmed.ncbi.nlm.nih.gov/16080787/"
+   ],
+   [
+    "Anatomic and functional leg-length inequality: a review and recommendation for clinical decision-making. Part I, anatomic leg-length inequality: prevalence, magnitude, effects and clinical significance, 2005",
+    "https://pubmed.ncbi.nlm.nih.gov/16026625/"
+   ]
+  ]
+ },
+ {
+  "who": "chiro",
+  "area": "lowback",
+  "sees": "X-ray of the whole spine to look for a wrong curve",
+  "f": [
+   "si.hump",
+   "ti.long"
+  ],
+  "thinks": "no proof that it improves results without warning signs, and it costs radiation",
+  "does": [
+   "teach"
+  ],
+  "ev": "against",
+  "src": [
+   [
+    "The clinical utility of routine spinal radiographs by chiropractors: a rapid review of the literature, 2020",
+    "https://pubmed.ncbi.nlm.nih.gov/32641135/"
+   ]
+  ]
+ },
+ {
+  "who": "sports_doctor",
+  "area": "lowback",
+  "sees": "worn discs on a scan",
+  "f": [
+   "ti.long",
+   "wh.fifty"
+  ],
+  "thinks": "seen in 37 of 100 people at 20 and in 96 of 100 at 80 without any pain",
+  "does": [
+   "teach",
+   "walk",
+   "strong_slow"
+  ],
+  "ev": "strong",
+  "src": [
+   [
+    "Systematic literature review of imaging features of spinal degeneration in asymptomatic populations, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/25430861/"
+   ]
+  ]
+ },
+ {
+  "who": "trainer",
+  "area": "lowback",
+  "sees": "a round back while lifting",
+  "f": [
+   "wo.lift",
+   "wo.bend",
+   "wh.lifter"
+  ],
+  "thinks": "blamed for back pain; studies in people do not show that it causes it, so build up the weight slowly instead",
+  "does": [
+   "load_plan",
+   "strong_slow"
+  ],
+  "ev": "against",
+  "src": [
+   [
+    "To Flex or Not to Flex? Is There a Relationship Between Lumbar Spine Flexion During Lifting and Low Back Pain? A Systematic Review With Meta-analysis, 2020",
+    "https://pubmed.ncbi.nlm.nih.gov/31775556/"
+   ]
+  ]
+ },
+ {
+  "who": "chiro",
+  "area": "lowback",
+  "sees": "too much or too little hollow in the low back",
+  "f": [
+   "wo.arch",
+   "si.hump"
+  ],
+  "thinks": "people with back pain have a slightly flatter back on average, which may follow from pain; it does not show the cause",
+  "does": [
+   "range",
+   "strong_slow"
+  ],
+  "ev": "weak",
+  "src": [
+   [
+    "The relationships between low back pain and lumbar lordosis: a systematic review and meta-analysis, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/28476690/"
+   ],
+   [
+    "No consensus on causality of spine postures or physical exposure and low back pain: A systematic review of systematic reviews, 2020",
+    "https://pubmed.ncbi.nlm.nih.gov/31451200/"
+   ]
+  ]
+ },
+ {
+  "who": "sports_doctor",
+  "area": "belly",
+  "sees": "belly pain in one spot that gets worse when the belly muscles tense",
+  "f": [
+   "ge.bellypain",
+   "sp.finger",
+   "wo.situp"
+  ],
+  "thinks": "the pain comes from the belly wall, not from an organ",
+  "does": [
+   "injection",
+   "teach"
+  ],
+  "ev": "moderate",
+  "src": [
+   [
+    "Chronic abdominal wall pain: a frequently overlooked problem. Practical approach to diagnosis and management, 2002",
+    "https://pubmed.ncbi.nlm.nih.gov/12003414/"
+   ]
+  ]
+ },
+ {
+  "who": "physio",
+  "area": "belly",
+  "sees": "a gap between the belly muscles after birth",
+  "f": [
+   "ge.postbirth",
+   "on.birth",
+   "si.lump"
+  ],
+  "thinks": "often blamed for back pain; most studies do not find that link, training is still useful",
+  "does": [
+   "strong_light",
+   "pelvicfloor"
+  ],
+  "ev": "weak",
+  "src": [
+   [
+    "Is Diastasis Recti Abdominis Associated With Low Back Pain? A Systematic Review, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/36894002/"
+   ]
+  ]
+ },
+ {
+  "who": "physio",
+  "area": "belly",
+  "sees": "leaking with coughing, laughing or jumping",
+  "f": [
+   "wo.cough",
+   "ge.bladder",
+   "ge.postbirth"
+  ],
+  "thinks": "weak or badly timed pelvic floor",
+  "does": [
+   "pelvicfloor"
+  ],
+  "ev": "strong",
+  "src": [
+   [
+    "Pelvic floor muscle training versus no treatment, or inactive control treatments, for urinary incontinence in women, 2018",
+    "https://pubmed.ncbi.nlm.nih.gov/30288727/"
+   ]
+  ]
+ },
+ {
+  "who": "osteo",
+  "area": "belly",
+  "sees": "feeling whether organs move freely",
+  "f": [
+   "ge.bellypain",
+   "sp.belly"
+  ],
+  "thinks": "said to cause back or belly pain; no good study shows that hands can feel this or that treatment works",
+  "does": [
+   "doctor"
+  ],
+  "ev": "against",
+  "src": [
+   [
+    "Reliability of diagnosis and clinical efficacy of visceral osteopathy: a systematic review, 2018",
+    "https://pubmed.ncbi.nlm.nih.gov/29452579/"
+   ]
+  ]
+ },
+ {
+  "who": "physio",
+  "area": "hip",
+  "sees": "groin pain when the bent hip is turned in",
+  "f": [
+   "wo.socks",
+   "sp.groin",
+   "si.hipturnin"
+  ],
+  "thinks": "the hip joint; no pain with this test makes a joint problem unlikely, but many painful hips test positive",
+  "does": [
+   "strong_slow",
+   "load_plan"
+  ],
+  "ev": "moderate",
+  "src": [
+   [
+    "Diagnostic accuracy of clinical tests for the diagnosis of hip femoroacetabular impingement/labral tear: a systematic review with meta-analysis, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/25515771/"
+   ]
+  ]
+ },
+ {
+  "who": "sports_doctor",
+  "area": "hip",
+  "sees": "little turning in and groin pain when the leg goes sideways, after 50",
+  "f": [
+   "si.hipturnin",
+   "sp.groin",
+   "wh.fifty",
+   "wo.socks"
+  ],
+  "thinks": "a worn hip",
+  "does": [
+   "strong_slow",
+   "walk",
+   "weight"
+  ],
+  "ev": "strong",
+  "src": [
+   [
+    "Does This Patient Have Hip Osteoarthritis?: The Rational Clinical Examination Systematic Review, 2019",
+    "https://pubmed.ncbi.nlm.nih.gov/31846019/"
+   ]
+  ]
+ },
+ {
+  "who": "physio",
+  "area": "hip",
+  "sees": "pain on the side of the hip within 30 seconds of standing on that leg",
+  "f": [
+   "wo.oneleg",
+   "wo.lieonit",
+   "si.wkhipside",
+   "ge.menopause"
+  ],
+  "thinks": "sore tendons on the side of the hip, not the joint",
+  "does": [
+   "strong_slow",
+   "load_less",
+   "teach"
+  ],
+  "ev": "strong",
+  "src": [
+   [
+    "Utility of clinical tests to diagnose MRI-confirmed gluteal tendinopathy in patients presenting with lateral hip pain, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/27633027/"
+   ]
+  ]
+ },
+ {
+  "who": "sports_doctor",
+  "area": "hip",
+  "sees": "deep groin pain with running and hopping in a runner",
+  "f": [
+   "sp.groin",
+   "wo.run",
+   "wh.runner",
+   "ge.missedperiods"
+  ],
+  "thinks": "a stress break of the hip must be ruled out with an MRI; stop running now",
+  "does": [
+   "protect",
+   "doctor"
+  ],
+  "ev": "moderate",
+  "src": [
+   [
+    "Stress Fractures of the Hip and Pelvis, 2021",
+    "https://pubmed.ncbi.nlm.nih.gov/33673892/"
+   ]
+  ]
+ },
+ {
+  "who": "trainer",
+  "area": "hip",
+  "sees": "weak or painful squeeze of the legs in football players",
+  "f": [
+   "wo.squeezelegs",
+   "wo.kick",
+   "wh.kicker"
+  ],
+  "thinks": "a higher chance of groin injury; train the inner thigh before the season",
+  "does": [
+   "strong_slow"
+  ],
+  "ev": "weak",
+  "src": [
+   [
+    "Adductor squeeze test and groin injuries in elite football players: A prospective study, 2019",
+    "https://pubmed.ncbi.nlm.nih.gov/30856592/"
+   ]
+  ]
+ },
+ {
+  "who": "physio",
+  "area": "thigh",
+  "sees": "how strong the hamstring is in the long position a week after the strain",
+  "f": [
+   "on.sprint",
+   "si.stretchhurt",
+   "si.wkham"
+  ],
+  "thinks": "tells more about the time to return than an MRI scan",
+  "does": [
+   "eccentric",
+   "stretch_loaded",
+   "load_plan"
+  ],
+  "ev": "moderate",
+  "src": [
+   [
+    "A combination of initial and follow-up physiotherapist examination predicts physician-determined time to return to play after hamstring injury, with no added value of MRI, 2016",
+    "https://pubmed.ncbi.nlm.nih.gov/26843538/"
+   ]
+  ]
+ },
+ {
+  "who": "trainer",
+  "area": "thigh",
+  "sees": "tight hamstrings in a sit and reach test",
+  "f": [
+   "fe.tight",
+   "si.short"
+  ],
+  "thinks": "the test says little about the back and tight hamstrings hardly predict a tear; strength matters more",
+  "does": [
+   "eccentric",
+   "strong_slow"
+  ],
+  "ev": "against",
+  "src": [
+   [
+    "Hamstring and Ankle Flexibility Deficits Are Weak Risk Factors for Hamstring Injury in Professional Soccer Players: A Prospective Cohort Study of 438 Players Including 78 Injuries, 2018",
+    "https://pubmed.ncbi.nlm.nih.gov/29772188/"
+   ],
+   [
+    "Criterion-Related Validity of Sit-and-Reach Tests for Estimating Hamstring and Lumbar Extensibility: a Meta-Analysis, 2014",
+    "https://pubmed.ncbi.nlm.nih.gov/24570599/"
+   ]
+  ]
+ },
+ {
+  "who": "sports_doctor",
+  "area": "knee",
+  "sees": "swelling within two hours after a twist, with a pop",
+  "f": [
+   "on.twist",
+   "on.pop",
+   "si.swellfast",
+   "si.kneeloose"
+  ],
+  "thinks": "a torn front knee ligament until shown otherwise; the pull test at slight bend is the best one",
+  "does": [
+   "strong_slow",
+   "doctor",
+   "surgery"
+  ],
+  "ev": "strong",
+  "src": [
+   [
+    "Clinical diagnosis of an anterior cruciate ligament rupture: a meta-analysis, 2006",
+    "https://pubmed.ncbi.nlm.nih.gov/16715828/"
+   ]
+  ]
+ },
+ {
+  "who": "sports_doctor",
+  "area": "knee",
+  "sees": "cannot take four steps or bend to a right angle after an injury",
+  "f": [
+   "on.fall",
+   "si.noload",
+   "si.bony"
+  ],
+  "thinks": "X-ray first; if none of the rules fits, a break is very unlikely",
+  "does": [
+   "doctor"
+  ],
+  "ev": "strong",
+  "src": [
+   [
+    "Diagnostic accuracy of the Ottawa Knee Rule in adult acute knee injuries: a systematic review and meta-analysis, 2020",
+    "https://pubmed.ncbi.nlm.nih.gov/32222797/"
+   ]
+  ]
+ },
+ {
+  "who": "physio",
+  "area": "knee",
+  "sees": "sore line at the side of the knee joint",
+  "f": [
+   "si.jointline",
+   "on.twist",
+   "fe.catch"
+  ],
+  "thinks": "a torn meniscus is possible, more certain on the outer side; an old tear from wear needs training first",
+  "does": [
+   "strong_slow"
+  ],
+  "ev": "moderate",
+  "src": [
+   [
+    "The accuracy of joint line tenderness by physical examination in the diagnosis of meniscal tears, 2003",
+    "https://pubmed.ncbi.nlm.nih.gov/14551547/"
+   ],
+   [
+    "Exercise therapy versus arthroscopic partial meniscectomy for degenerative meniscal tear in middle aged patients: randomised controlled trial with two year follow-up, 2016",
+    "https://pubmed.ncbi.nlm.nih.gov/27440192/"
+   ]
+  ]
+ },
+ {
+  "who": "physio",
+  "area": "knee",
+  "sees": "pain around the kneecap with squats and stairs",
+  "f": [
+   "wo.squat",
+   "wo.stairsdown",
+   "wo.bentsit"
+  ],
+  "thinks": "pain around the kneecap; no single test proves it, squatting that brings it on is the best clue",
+  "does": [
+   "strong_slow",
+   "insole",
+   "load_plan"
+  ],
+  "ev": "moderate",
+  "src": [
+   [
+    "2016 Patellofemoral pain consensus statement from the 4th International Patellofemoral Pain Research Retreat, Manchester. Part 1: Terminology, definitions, clinical examination, natural history, patellofemoral osteoarthritis and patient-reported outcome measures, 2016",
+    "https://pubmed.ncbi.nlm.nih.gov/27343241/"
+   ],
+   [
+    "Best tests/clinical findings for screening and diagnosis of patellofemoral pain syndrome: a systematic review, 2012",
+    "https://pubmed.ncbi.nlm.nih.gov/22507358/"
+   ]
+  ]
+ },
+ {
+  "who": "sports_doctor",
+  "area": "knee",
+  "sees": "short morning stiffness, creaking and hard edges on the knee after 45",
+  "f": [
+   "ti.mornshort",
+   "fe.grind",
+   "si.shape",
+   "wh.fifty"
+  ],
+  "thinks": "a worn knee; no scan needed to start training",
+  "does": [
+   "strong_slow",
+   "walk",
+   "weight"
+  ],
+  "ev": "strong",
+  "src": [
+   [
+    "EULAR evidence-based recommendations for the diagnosis of knee osteoarthritis, 2010",
+    "https://pubmed.ncbi.nlm.nih.gov/19762361/"
+   ]
+  ]
+ },
+ {
+  "who": "trainer",
+  "area": "knee",
+  "sees": "knees that fall inward when landing from a box",
+  "f": [
+   "wo.jump",
+   "wh.jumper",
+   "wh.female"
+  ],
+  "thinks": "did not predict knee ligament tears in 710 players; still train landings, because that helps the whole team",
+  "does": [
+   "control",
+   "power"
+  ],
+  "ev": "against",
+  "src": [
+   [
+    "The Vertical Drop Jump Is a Poor Screening Test for ACL Injuries in Female Elite Soccer and Handball Players: A Prospective Cohort Study of 710 Athletes, 2016",
+    "https://pubmed.ncbi.nlm.nih.gov/26867936/"
+   ]
+  ]
+ },
+ {
+  "who": "trainer",
+  "area": "knee",
+  "sees": "weak thigh compared with others of the same age",
+  "f": [
+   "si.wkquad",
+   "wo.risechair"
+  ],
+  "thinks": "weak thighs go with more worn knees later",
+  "does": [
+   "strong_slow"
+  ],
+  "ev": "moderate",
+  "src": [
+   [
+    "Knee extensor muscle weakness is a risk factor for the development of knee osteoarthritis: an updated systematic review and meta-analysis including 46 819 men and women, 2022",
+    "https://pubmed.ncbi.nlm.nih.gov/34916210/"
+   ]
+  ]
+ },
+ {
+  "who": "physio",
+  "area": "knee",
+  "sees": "jump distance equal left and right after knee ligament surgery",
+  "f": [
+   "on.surgery",
+   "wo.jump"
+  ],
+  "thinks": "equal legs can hide that both got weaker; compare with before the injury and wait at least nine months",
+  "does": [
+   "strong_slow",
+   "power",
+   "load_plan"
+  ],
+  "ev": "moderate",
+  "src": [
+   [
+    "Limb Symmetry Indexes Can Overestimate Knee Function After Anterior Cruciate Ligament Injury, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/28355978/"
+   ],
+   [
+    "Young Athletes Who Return to Sport Before 9 Months After Anterior Cruciate Ligament Reconstruction Have a Rate of New Injury 7 Times That of Those Who Delay Return, 2020",
+    "https://pubmed.ncbi.nlm.nih.gov/32005095/"
+   ]
+  ]
+ },
+ {
+  "who": "physio",
+  "area": "shin",
+  "sees": "a sore strip along the inner shin that hurts when pressed, in a runner",
+  "f": [
+   "wo.run",
+   "si.bony",
+   "wo.press",
+   "wh.runner"
+  ],
+  "thinks": "shin splints; the story and pressing are enough",
+  "does": [
+   "load_less",
+   "strong_slow",
+   "load_plan"
+  ],
+  "ev": "strong",
+  "src": [
+   [
+    "Medial tibial stress syndrome can be diagnosed reliably using history and physical examination, 2018",
+    "https://pubmed.ncbi.nlm.nih.gov/28179260/"
+   ]
+  ]
+ },
+ {
+  "who": "sports_doctor",
+  "area": "shin",
+  "sees": "one spot on the shin bone that hurts with hopping and at night",
+  "f": [
+   "sp.finger",
+   "si.heelsqueeze",
+   "ti.night",
+   "si.bony"
+  ],
+  "thinks": "a stress break: stop running and get a scan",
+  "does": [
+   "protect",
+   "fuel",
+   "doctor"
+  ],
+  "ev": "moderate",
+  "src": [
+   [
+    "Interventions for preventing and treating stress fractures and stress reactions of bone of the lower limbs in young adults, 2005",
+    "https://pubmed.ncbi.nlm.nih.gov/15846606/"
+   ],
+   [
+    "Higher incidence of bone stress injuries with increasing female athlete triad-related risk factors: a prospective multisite study of exercising girls and women, 2014",
+    "https://pubmed.ncbi.nlm.nih.gov/24567250/"
+   ]
+  ]
+ },
+ {
+  "who": "sports_doctor",
+  "area": "shin",
+  "sees": "a swollen, warm calf after a long trip, a cast or an operation",
+  "f": [
+   "si.swell",
+   "si.warm",
+   "ge.clot",
+   "on.surgery"
+  ],
+  "thinks": "a clot: use the score and a blood test today",
+  "does": [
+   "emergency"
+  ],
+  "ev": "strong",
+  "src": [
+   [
+    "Exclusion of deep vein thrombosis using the Wells rule in clinically important subgroups: individual patient data meta-analysis, 2014",
+    "https://pubmed.ncbi.nlm.nih.gov/24615063/"
+   ]
+  ]
+ },
+ {
+  "who": "sports_doctor",
+  "area": "shin",
+  "sees": "tight cramping lower leg that starts at the same distance each run and stops with rest",
+  "f": [
+   "ti.distance",
+   "ti.minutes",
+   "fe.tight",
+   "wo.run"
+  ],
+  "thinks": "too much pressure in a muscle room",
+  "does": [
+   "load_less",
+   "doctor"
+  ],
+  "ev": "moderate",
+  "src": [
+   [
+    "Exertional compartment syndrome, 2010",
+    "https://pubmed.ncbi.nlm.nih.gov/20610031/"
+   ]
+  ]
+ },
+ {
+  "who": "sports_doctor",
+  "area": "ankle",
+  "sees": "sore bone at the back of the ankle knob, or no four steps after a twist",
+  "f": [
+   "si.bony",
+   "si.noload",
+   "on.twist"
+  ],
+  "thinks": "X-ray; without these signs a break is very unlikely",
+  "does": [
+   "doctor"
+  ],
+  "ev": "strong",
+  "src": [
+   [
+    "Accuracy of Ottawa ankle rules to exclude fractures of the ankle and mid-foot: systematic review, 2003",
+    "https://pubmed.ncbi.nlm.nih.gov/12595378/"
+   ]
+  ]
+ },
+ {
+  "who": "sports_doctor",
+  "area": "ankle",
+  "sees": "looking at a sprained ankle again after five days",
+  "f": [
+   "on.twist",
+   "si.bruise",
+   "si.swell"
+  ],
+  "thinks": "the torn ligament shows better on day five than in the first two days",
+  "does": [
+   "control",
+   "brace"
+  ],
+  "ev": "moderate",
+  "src": [
+   [
+    "Physical examination is sufficient for the diagnosis of sprained ankles, 1996",
+    "https://pubmed.ncbi.nlm.nih.gov/8951015/"
+   ]
+  ]
+ },
+ {
+  "who": "sports_doctor",
+  "area": "ankle",
+  "sees": "the foot does not move when the calf is squeezed",
+  "f": [
+   "on.pop",
+   "si.wkheelraise",
+   "si.dent"
+  ],
+  "thinks": "a torn Achilles tendon: boot and a doctor today",
+  "does": [
+   "doctor",
+   "protect",
+   "surgery"
+  ],
+  "ev": "strong",
+  "src": [
+   [
+    "The clinical diagnosis of subcutaneous tear of the Achilles tendon. A prospective study in 174 patients, 1998",
+    "https://pubmed.ncbi.nlm.nih.gov/9548122/"
+   ],
+   [
+    "The utility of clinical measures for the diagnosis of achilles tendon injuries: a systematic review with meta-analysis, 2014",
+    "https://pubmed.ncbi.nlm.nih.gov/25243736/"
+   ]
+  ]
+ },
+ {
+  "who": "sports_doctor",
+  "area": "ankle",
+  "sees": "pain above the ankle when shin and calf bone are squeezed together or the foot is turned out",
+  "f": [
+   "wo.pivot",
+   "on.twist",
+   "si.noload"
+  ],
+  "thinks": "a sprain of the upper ankle ligaments; one test is not enough, take a scan when in doubt",
+  "does": [
+   "protect",
+   "doctor"
+  ],
+  "ev": "weak",
+  "src": [
+   [
+    "Diagnostic accuracy of clinical tests for diagnosis of ankle syndesmosis injury: a systematic review, 2013",
+    "https://pubmed.ncbi.nlm.nih.gov/23222193/"
+   ]
+  ]
+ },
+ {
+  "who": "physio",
+  "area": "ankle",
+  "sees": "how far the knee goes past the toes with the heel down",
+  "f": [
+   "si.short",
+   "fe.stiff",
+   "wo.squat"
+  ],
+  "thinks": "a stiff ankle; measure the distance to the wall and compare both sides",
+  "does": [
+   "mobil_self",
+   "strong_slow"
+  ],
+  "ev": "moderate",
+  "src": [
+   [
+    "Intra-rater reliability and agreement of various methods of measurement to assess dorsiflexion in the Weight Bearing Dorsiflexion Lunge Test (WBLT) among female athletes, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/27665249/"
+   ],
+   [
+    "Effect of Joint Mobilization in Individuals with Chronic Ankle Instability: A Systematic Review and Meta-Analysis, 2022",
+    "https://pubmed.ncbi.nlm.nih.gov/36135424/"
+   ]
+  ]
+ },
+ {
+  "who": "trainer",
+  "area": "ankle",
+  "sees": "how many heel raises on one leg",
+  "f": [
+   "si.wkheelraise",
+   "wh.runner"
+  ],
+  "thinks": "calf strength for your age; fewer than the other side is a training goal",
+  "does": [
+   "strong_slow",
+   "endur"
+  ],
+  "ev": "moderate",
+  "src": [
+   [
+    "Normative values for calf muscle strength-endurance in the general population assessed with the Calf Raise Application: A large international cross-sectional study, 2025",
+    "https://pubmed.ncbi.nlm.nih.gov/40020545/"
+   ]
+  ]
+ },
+ {
+  "who": "trainer",
+  "area": "foot",
+  "sees": "feet that roll inward when standing",
+  "f": [
+   "si.flatfoot",
+   "wh.runner"
+  ],
+  "thinks": "a small extra chance of shin splints, hardly anything else; no reason to fix a foot without pain",
+  "does": [
+   "strong_light",
+   "insole"
+  ],
+  "ev": "weak",
+  "src": [
+   [
+    "Foot posture as a risk factor for lower limb overuse injury: a systematic review and meta-analysis, 2014",
+    "https://pubmed.ncbi.nlm.nih.gov/25558288/"
+   ]
+  ]
+ },
+ {
+  "who": "physio",
+  "area": "foot",
+  "sees": "squeezing the front of the foot between two toes brings back the burning",
+  "f": [
+   "wo.tightshoes",
+   "fe.burn",
+   "be.shoesoff"
+  ],
+  "thinks": "a thickened nerve between the toes",
+  "does": [
+   "shoes",
+   "insole",
+   "injection"
+  ],
+  "ev": "moderate",
+  "src": [
+   [
+    "Diagnostic Accuracy of Clinical Tests for Morton's Neuroma Compared With Ultrasonography, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/25432459/"
+   ]
+  ]
+ },
+ {
+  "who": "physio",
+  "area": "foot",
+  "sees": "stabbing heel with the first steps in the morning",
+  "f": [
+   "wo.firststeps",
+   "ge.heavy",
+   "wh.stander"
+  ],
+  "thinks": "plantar heel pain; a scan is seldom needed",
+  "does": [
+   "strong_slow",
+   "stretch",
+   "insole"
+  ],
+  "ev": "moderate",
+  "src": [
+   [
+    "Prevalence, characteristics, and associated risk factors of plantar heel pain in americans : The cross-sectional NHANES study, 2024",
+    "https://pubmed.ncbi.nlm.nih.gov/39609875/"
+   ]
+  ]
+ },
+ {
+  "who": "sports_doctor",
+  "area": "foot",
+  "sees": "a thin nylon thread on the sole is not felt",
+  "f": [
+   "si.numbpatch",
+   "sp.stock",
+   "ge.diabetes"
+  ],
+  "thinks": "nerve damage from sugar disease; a normal test does not rule it out",
+  "does": [
+   "doctor",
+   "shoes"
+  ],
+  "ev": "moderate",
+  "src": [
+   [
+    "Diagnostic accuracy of the 5.07 monofilament test for diabetes polyneuropathy: influence of age, sex, neuropathic pain and neuropathy severity, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/37989346/"
+   ]
+  ]
+ },
+ {
+  "who": "sports_doctor",
+  "area": "whole",
+  "sees": "joints that bend further than normal",
+  "f": [
+   "si.hyper",
+   "fe.loose",
+   "ti.long"
+  ],
+  "thinks": "more than one joint is needed to call it general looseness; the score alone does not explain pain",
+  "does": [
+   "strong_slow",
+   "control"
+  ],
+  "ev": "moderate",
+  "src": [
+   [
+    "The Beighton Score as a measure of generalised joint hypermobility, 2021",
+    "https://pubmed.ncbi.nlm.nih.gov/33738549/"
+   ]
+  ]
+ },
+ {
+  "who": "sports_doctor",
+  "area": "whole",
+  "sees": "pain in many places for more than three months, with bad sleep and tiredness",
+  "f": [
+   "sp.many",
+   "ti.long",
+   "ge.tired",
+   "ge.sleepbad"
+  ],
+  "thinks": "fibromyalgia; it can sit next to another disease, so check that too",
+  "does": [
+   "aerobic",
+   "teach",
+   "sleep"
+  ],
+  "ev": "strong",
+  "src": [
+   [
+    "2016 Revisions to the 2010/2011 fibromyalgia diagnostic criteria, 2016",
+    "https://pubmed.ncbi.nlm.nih.gov/27916278/"
+   ]
+  ]
+ },
+ {
+  "who": "sports_doctor",
+  "area": "whole",
+  "sees": "periods that stopped, bone pain or tiredness in someone who trains a lot",
+  "f": [
+   "ge.missedperiods",
+   "ge.badeating",
+   "ge.tired",
+   "wh.runner"
+  ],
+  "thinks": "too little food for the training: eat more first, then train",
+  "does": [
+   "fuel",
+   "load_less",
+   "doctor"
+  ],
+  "ev": "strong",
+  "src": [
+   [
+    "2023 International Olympic Committee's (IOC) consensus statement on Relative Energy Deficiency in Sport (REDs), 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/37752011/"
+   ],
+   [
+    "Higher incidence of bone stress injuries with increasing female athlete triad-related risk factors: a prospective multisite study of exercising girls and women, 2014",
+    "https://pubmed.ncbi.nlm.nih.gov/24567250/"
+   ]
+  ]
+ },
+ {
+  "who": "trainer",
+  "area": "whole",
+  "sees": "a sum score from seven screening movements",
+  "f": [
+   "wh.contact",
+   "wh.lifter"
+  ],
+  "thinks": "a low score goes with slightly more injuries in soldiers only; it does not tell who will get hurt",
+  "does": [
+   "strong_slow",
+   "control"
+  ],
+  "ev": "against",
+  "src": [
+   [
+    "Do Functional Movement Screen (FMS) composite scores predict subsequent injury? A systematic review with meta-analysis, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/28360142/"
+   ],
+   [
+    "Why screening tests to predict injury do not work-and probably never will…: a critical review, 2016",
+    "https://pubmed.ncbi.nlm.nih.gov/27095747/"
+   ]
+  ]
+ },
+ {
+  "who": "trainer",
+  "area": "whole",
+  "sees": "last week divided by the last four weeks of training",
+  "f": [
+   "on.load",
+   "ti.nextday"
+  ],
+  "thinks": "sold as an injury alarm; the number itself is flawed, so just avoid big sudden jumps",
+  "does": [
+   "load_plan"
+  ],
+  "ev": "against",
+  "src": [
+   [
+    "Acute:Chronic Workload Ratio: Conceptual Issues and Fundamental Pitfalls, 2020",
+    "https://pubmed.ncbi.nlm.nih.gov/32502973/"
+   ]
+  ]
+ },
+ {
+  "who": "trainer",
+  "area": "whole",
+  "sees": "how many repeats were still possible at the end of a set",
+  "f": [
+   "wh.lifter",
+   "fe.heavy"
+  ],
+  "thinks": "a useful way to set the weight; people who train guess it within about one repeat",
+  "does": [
+   "strong_slow"
+  ],
+  "ev": "moderate",
+  "src": [
+   [
+    "Accuracy of Intraset Repetitions-in-Reserve Predictions During the Bench Press Exercise in Resistance-Trained Male and Female Subjects, 2024",
+    "https://pubmed.ncbi.nlm.nih.gov/37967832/"
+   ]
+  ]
+ },
+ {
+  "who": "trainer",
+  "area": "whole",
+  "sees": "being able to talk while moving",
+  "f": [
+   "ge.breathless",
+   "wh.inactive"
+  ],
+  "thinks": "easy cardio when you can still talk in full sentences",
+  "does": [
+   "aerobic",
+   "walk"
+  ],
+  "ev": "moderate",
+  "src": [
+   [
+    "The talk test as a useful tool to monitor aerobic exercise intensity in healthy population, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/37435593/"
+   ]
+  ]
+ },
+ {
+  "who": "trainer",
+  "area": "whole",
+  "sees": "time to stand up five times from a chair",
+  "f": [
+   "wo.risechair",
+   "wh.old",
+   "si.wkquad"
+  ],
+  "thinks": "slower than about 14 seconds goes with more falls: train legs and balance",
+  "does": [
+   "strong_slow",
+   "control"
+  ],
+  "ev": "moderate",
+  "src": [
+   [
+    "The Five Times Sit-to-Stand Test is associated with both history of falls and fear of falling among community adults aged 50 years and older, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/36701043/"
+   ]
+  ]
+ },
+ {
+  "who": "sports_doctor",
+  "area": "whole",
+  "sees": "standing on one leg for ten seconds",
+  "f": [
+   "wo.oneleg",
+   "ge.unsteady",
+   "wh.fifty"
+  ],
+  "thinks": "a quick check of balance; not managing it goes with poorer health later, it is not a cause",
+  "does": [
+   "control",
+   "strong_slow"
+  ],
+  "ev": "moderate",
+  "src": [
+   [
+    "Successful 10-second one-legged stance performance predicts survival in middle-aged and older individuals, 2022",
+    "https://pubmed.ncbi.nlm.nih.gov/35728834/"
+   ]
+  ]
+ },
+ {
+  "who": "sports_doctor",
+  "area": "whole",
+  "sees": "strength of the grip",
+  "f": [
+   "si.wkgrip",
+   "wh.old",
+   "ge.tired"
+  ],
+  "thinks": "a mirror of whole-body strength and health; train the whole body, not the hand",
+  "does": [
+   "strong_slow",
+   "fuel"
+  ],
+  "ev": "strong",
+  "src": [
+   [
+    "Prognostic value of grip strength: findings from the Prospective Urban Rural Epidemiology (PURE) study, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/25982160/"
+   ]
+  ]
+ },
+ {
+  "who": "chiro",
+  "area": "whole",
+  "sees": "pushing on an arm to find weak organs or bad food",
+  "f": [
+   "si.wkshoulder",
+   "ge.tired"
+  ],
+  "thinks": "called applied kinesiology; testers do not agree well enough to trust it for a diagnosis",
+  "does": [
+   "teach"
+  ],
+  "ev": "against",
+  "src": [
+   [
+    "Reliability of Manual Muscle Testing in Applied Kinesiology: A Systematic Review, 2025",
+    "https://pubmed.ncbi.nlm.nih.gov/41236460/"
+   ]
+  ]
+ },
+ {
+  "who": "massage",
+  "area": "whole",
+  "sees": "stiff tissue that seems to melt under the hands",
+  "f": [
+   "fe.tight",
+   "be.press",
+   "be.heat"
+  ],
+  "thinks": "hands cannot reshape firm fascia such as that of the thigh or sole: that needs far more force; softer layers can shift, and the ease people feel is real but short",
+  "does": [
+   "massage_hands",
+   "press"
+  ],
+  "ev": "against",
+  "src": [
+   [
+    "Three-dimensional mathematical model for deformation of human fasciae in manual therapy, 2008",
+    "https://pubmed.ncbi.nlm.nih.gov/18723456/"
+   ]
+  ]
+ },
+ {
+  "who": "massage",
+  "area": "whole",
+  "sees": "muscles that feel sore and tight after sport",
+  "f": [
+   "fe.tight",
+   "on.load",
+   "si.muscle"
+  ],
+  "thinks": "massage eases soreness and helps you feel loose, it does not improve performance",
+  "does": [
+   "massage_hands",
+   "press"
+  ],
+  "ev": "moderate",
+  "src": [
+   [
+    "Effect of sports massage on performance and recovery: a systematic review and meta-analysis, 2020",
+    "https://pubmed.ncbi.nlm.nih.gov/32426160/"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,2279 @@
+[
+{
+"id": "gb_postop",
+"n": "Slow, sore weeks after an operation",
+"med": "Postoperative recovery, general",
+"area": "whole",
+"st": [
+"org:skin",
+"mus:rectus_abdominis",
+"mus:vastus_lateralis",
+"sys:energy"
+],
+"kind": "muscle",
+"freq": 12.0,
+"who": {
+"child": 0.3,
+"teen": 0.5,
+"young": 0.7,
+"mid": 1.0,
+"fifty": 1.3,
+"old": 1.6,
+"f": 1.1
+},
+"risk": {
+"ge.cancer": 2.0,
+"ge.smoke": 1.3,
+"ge.heavy": 1.2
+},
+"where": {
+"abs": 0.28,
+"lower-back": 0.22,
+"knees": 0.2,
+"hipfront": 0.12,
+"deltoid-lateral": 0.12,
+"trapezius": 0.15
+},
+"f": {
+"sp.none": 0.5,
+"sp.many": 0.2,
+"sp.both": 0.15,
+"fe.ache": 0.65,
+"fe.tight": 0.5,
+"fe.weak": 0.6,
+"fe.stiff": 0.5,
+"fe.sharp": 0.3,
+"fe.numb": 0.25,
+"fe.heavy": 0.35,
+"on.surgery": 0.98,
+"on.stopped": 0.4,
+"on.gradual": 0.06,
+"on.load": 0.03,
+"ti.new": 0.4,
+"ti.weeks": 0.5,
+"ti.long": 0.08,
+"ti.improving": 0.75,
+"ti.worsening": 0.04,
+"ti.nextday": 0.35,
+"ti.constant": 0.15,
+"wo.lift": 0.4,
+"wo.cough": 0.25,
+"wo.risechair": 0.4,
+"be.rest": 0.55,
+"be.support": 0.2,
+"si.swell": 0.35,
+"si.warm": 0.15,
+"si.red": 0.08,
+"si.bruise": 0.3,
+"si.numbpatch": 0.3,
+"si.short": 0.4,
+"ge.tired": 0.55,
+"ge.fever": 0.02,
+"ge.sleepbad": 0.4
+},
+"tests": [],
+"urgent": 0,
+"why": "Cut tissue needs weeks to knit and rest has cost strength and energy. Step by step loading within the surgeon's limits is safe and speeds recovery.",
+"time": [
+4,
+16
+],
+"helps": [
+[
+"walk",
+0.5,
+"strong"
+],
+[
+"strong_light",
+0.4,
+"moderate"
+],
+[
+"load_plan",
+0.6,
+"moderate"
+],
+[
+"range",
+0.3,
+"moderate"
+],
+[
+"breathing",
+0.2,
+"moderate"
+],
+[
+"fuel",
+0.3,
+"moderate"
+],
+[
+"painkill",
+0.4,
+"strong"
+],
+[
+"sleep",
+0.2,
+"weak"
+],
+[
+"doctor",
+0.4,
+"expert"
+],
+[
+"press",
+0.15,
+"weak"
+]
+],
+"avoid": [
+"Lifting more than your surgeon allowed",
+"Ignoring fever, a hot leaking wound, a swollen calf or new short breath"
+],
+"knock": [
+[
+"sn_dvt",
+"raises",
+0.3,
+"strong"
+],
+[
+"gb_decond",
+"raises",
+0.4,
+"strong"
+],
+[
+"mus:transversus_abdominis",
+"weak",
+0.3,
+"moderate"
+],
+[
+"lb_repeat",
+"raises",
+0.15,
+"weak"
+]
+],
+"alike": [
+"gb_bedrest",
+"be_strain",
+"lb_postop"
+],
+"src": [
+[
+"Prehabilitation and postoperative outcomes in colorectal surgery: an umbrella review, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/42237392/"
+]
+]
+},
+{
+"id": "gb_icu_weak",
+"n": "Very weak after intensive care",
+"med": "Intensive care acquired weakness",
+"area": "whole",
+"st": [
+"mus:vastus_lateralis",
+"mus:diaphragm",
+"mus:tibialis_anterior",
+"nrv:common_fibular"
+],
+"kind": "muscle",
+"freq": 0.8,
+"who": {
+"child": 0.2,
+"teen": 0.3,
+"young": 0.5,
+"mid": 0.9,
+"fifty": 1.4,
+"old": 1.8,
+"f": 0.95
+},
+"risk": {
+"ge.diabetes": 1.6,
+"ge.steroid": 2.0,
+"on.surgery": 1.5
+},
+"where": {
+"quad-rectus-femoris": 0.45,
+"deltoid-lateral": 0.25,
+"calves": 0.3,
+"feet": 0.25,
+"lower-back": 0.2
+},
+"f": {
+"sp.none": 0.03,
+"sp.both": 0.96,
+"sp.many": 0.75,
+"sp.stock": 0.25,
+"fe.weak": 0.97,
+"fe.numb": 0.3,
+"fe.tingle": 0.25,
+"fe.heavy": 0.7,
+"fe.nopain": 0.3,
+"fe.stiff": 0.45,
+"fe.ache": 0.45,
+"on.stopped": 0.9,
+"on.ill": 0.9,
+"on.load": 0.003,
+"ti.new": 0.1,
+"ti.weeks": 0.45,
+"ti.long": 0.45,
+"ti.improving": 0.6,
+"ti.nextday": 0.5,
+"wo.risechair": 0.9,
+"wo.stairsup": 0.92,
+"wo.stand": 0.7,
+"wo.exert": 0.7,
+"si.wasted": 0.85,
+"si.wkgrip": 0.7,
+"si.wkfootup": 0.4,
+"si.wkhipflex": 0.7,
+"si.wkshoulder": 0.55,
+"ge.tired": 0.92,
+"ge.breathless": 0.5,
+"ge.unsteady": 0.7,
+"ge.sleepbad": 0.6,
+"ge.stress": 0.5,
+"ge.weightloss": 0.6
+},
+"tests": [],
+"urgent": 1,
+"why": "A severe illness, long lying and strong medicine have weakened muscles and sometimes nerves. Recovery takes months, with small daily steps.",
+"time": [
+12,
+104
+],
+"helps": [
+[
+"strong_light",
+0.45,
+"weak"
+],
+[
+"walk",
+0.4,
+"weak"
+],
+[
+"aerobic",
+0.35,
+"weak"
+],
+[
+"fuel",
+0.4,
+"moderate"
+],
+[
+"breathing",
+0.35,
+"moderate"
+],
+[
+"control",
+0.3,
+"expert"
+],
+[
+"talk",
+0.3,
+"weak"
+],
+[
+"doctor",
+0.6,
+"expert"
+],
+[
+"load_plan",
+0.5,
+"expert"
+]
+],
+"avoid": [
+"Comparing week by week with your old self",
+"Doing it all without help at home"
+],
+"knock": [
+[
+"gb_falls",
+"raises",
+0.5,
+"moderate"
+],
+[
+"gb_depress",
+"raises",
+0.35,
+"strong"
+],
+[
+"sh_frozen_early",
+"raises",
+0.15,
+"weak"
+],
+[
+"gb_sarcopenia",
+"raises",
+0.5,
+"strong"
+]
+],
+"alike": [
+"gb_bedrest",
+"nv_gbs",
+"gb_myositis"
+],
+"src": [
+[
+"Intensive Care Unit Acquired Weakness as a Modifiable Organ Dysfunction? A Narrative Review of Evolving Diagnostic and Therapeutic Concepts, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/41829990/"
+]
+]
+},
+{
+"id": "gb_cancer_after",
+"n": "Tired and weak after cancer treatment",
+"med": "Cancer-related fatigue and deconditioning",
+"area": "whole",
+"st": [
+"sys:energy",
+"mus:vastus_lateralis",
+"org:heart",
+"sys:immune"
+],
+"kind": "muscle",
+"freq": 6.0,
+"who": {
+"child": 0.2,
+"teen": 0.3,
+"young": 0.3,
+"mid": 0.9,
+"fifty": 1.7,
+"old": 1.9,
+"f": 1.15
+},
+"risk": {
+"ge.cancer": 32.0,
+"on.surgery": 1.5
+},
+"where": {
+"quad-rectus-femoris": 0.28,
+"trapezius": 0.22,
+"lower-back": 0.25,
+"chest-upper": 0.18,
+"hands": 0.15,
+"feet": 0.15
+},
+"f": {
+"sp.none": 0.12,
+"sp.both": 0.7,
+"sp.many": 0.55,
+"sp.wide": 0.6,
+"sp.stock": 0.25,
+"fe.heavy": 0.75,
+"fe.weak": 0.72,
+"fe.ache": 0.5,
+"fe.numb": 0.22,
+"fe.tingle": 0.25,
+"fe.tight": 0.3,
+"on.gradual": 0.72,
+"on.stopped": 0.4,
+"on.load": 0.02,
+"ti.new": 0.03,
+"ti.weeks": 0.3,
+"ti.long": 0.65,
+"ti.improving": 0.3,
+"ti.night": 0.12,
+"ti.constant": 0.12,
+"ti.nextday": 0.4,
+"wo.exert": 0.5,
+"wo.stairsup": 0.55,
+"be.rest": 0.3,
+"si.wasted": 0.2,
+"si.fullfree": 0.6,
+"si.bony": 0.05,
+"ge.tired": 0.95,
+"ge.sleepbad": 0.55,
+"ge.stress": 0.48,
+"ge.breathless": 0.25,
+"ge.weightloss": 0.1,
+"ge.fever": 0.02
+},
+"tests": [],
+"urgent": 1,
+"why": "Treatment has cost muscle, blood and energy, and rest alone does not bring them back. Regular training is the best studied way to lift this tiredness.",
+"time": [
+8,
+52
+],
+"helps": [
+[
+"aerobic",
+0.55,
+"strong"
+],
+[
+"strong_slow",
+0.5,
+"strong"
+],
+[
+"walk",
+0.4,
+"strong"
+],
+[
+"talk",
+0.35,
+"moderate"
+],
+[
+"sleep",
+0.25,
+"moderate"
+],
+[
+"relax",
+0.2,
+"moderate"
+],
+[
+"fuel",
+0.3,
+"moderate"
+],
+[
+"doctor",
+0.5,
+"expert"
+],
+[
+"stretch",
+0.1,
+"weak"
+]
+],
+"avoid": [
+"Resting until the tiredness is gone",
+"Ignoring new bone pain, fever or short breath"
+],
+"knock": [
+[
+"gb_osteoporosis",
+"raises",
+0.3,
+"moderate"
+],
+[
+"gb_lymphoedema",
+"raises",
+0.25,
+"strong"
+],
+[
+"sh_breast_op",
+"raises",
+0.25,
+"strong"
+],
+[
+"gb_decond",
+"raises",
+0.5,
+"strong"
+]
+],
+"alike": [
+"gb_decond",
+"gb_lowiron",
+"gb_depress",
+"gb_bone_mets"
+],
+"src": [
+[
+"Exercise Guidelines for Cancer Survivors: Consensus Statement from International Multidisciplinary Roundtable, 2019",
+"https://pubmed.ncbi.nlm.nih.gov/31626055/"
+]
+]
+},
+{
+"id": "gb_lymphoedema",
+"n": "Swollen, heavy arm or leg after cancer",
+"med": "Lymphoedema",
+"area": "wrist",
+"st": [
+"ves:lymph",
+"org:skin"
+],
+"kind": "vessel",
+"freq": 3.0,
+"who": {
+"child": 0.1,
+"teen": 0.2,
+"young": 0.4,
+"mid": 1.0,
+"fifty": 1.7,
+"old": 1.8,
+"f": 1.6
+},
+"risk": {
+"ge.cancer": 32.0,
+"on.surgery": 3.0,
+"ge.heavy": 1.8
+},
+"where": {
+"forearm": 0.45,
+"hands": 0.4,
+"biceps": 0.3,
+"calves": 0.28,
+"ankles": 0.25
+},
+"f": {
+"sp.none": 0.3,
+"sp.both": 0.1,
+"sp.wide": 0.75,
+"sp.finger": 0.02,
+"fe.heavy": 0.85,
+"fe.tight": 0.65,
+"fe.pressure": 0.55,
+"fe.ache": 0.4,
+"fe.nopain": 0.45,
+"fe.sharp": 0.03,
+"fe.tingle": 0.2,
+"on.gradual": 0.82,
+"on.sudden": 0.08,
+"on.load": 0.08,
+"ti.new": 0.06,
+"ti.long": 0.8,
+"ti.endday": 0.62,
+"ti.improving": 0.05,
+"ti.night": 0.08,
+"ti.comesgoes": 0.45,
+"ti.weather": 0.35,
+"be.support": 0.5,
+"be.move": 0.4,
+"wo.grip": 0.15,
+"si.swell": 0.98,
+"si.warm": 0.06,
+"si.red": 0.04,
+"si.skin": 0.2,
+"si.fullfree": 0.6,
+"si.short": 0.3,
+"si.muscle": 0.05,
+"ge.fever": 0.01
+},
+"tests": [],
+"urgent": 1,
+"why": "The drains for tissue fluid were damaged, so fluid stays in an arm or leg. Compression, skin care and training control it; strength training does not make it worse.",
+"time": [
+8,
+104
+],
+"helps": [
+[
+"brace",
+0.7,
+"moderate"
+],
+[
+"strong_slow",
+0.3,
+"strong"
+],
+[
+"aerobic",
+0.25,
+"moderate"
+],
+[
+"massage_hands",
+0.2,
+"weak"
+],
+[
+"weight",
+0.35,
+"moderate"
+],
+[
+"doctor",
+0.7,
+"expert"
+],
+[
+"teach",
+0.3,
+"expert"
+]
+],
+"avoid": [
+"Small wounds without care, they can get infected",
+"Fear of using the arm"
+],
+"knock": [
+[
+"sn_cellulitis",
+"raises",
+0.4,
+"strong"
+],
+[
+"sh_breast_op",
+"raises",
+0.2,
+"moderate"
+],
+[
+"mus:acromial_part_of_deltoid",
+"overload",
+0.2,
+"weak"
+]
+],
+"alike": [
+"nv_tos_vein",
+"sn_oedema",
+"sn_dvt"
+],
+"src": [
+[
+"A systematic review and meta-analysis evaluating the effect of exercise on the development of cancer-related lymphedema, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/41783998/"
+]
+]
+},
+{
+"id": "gb_menopause",
+"n": "Aching joints and muscles around menopause",
+"med": "Musculoskeletal syndrome of menopause",
+"area": "whole",
+"st": [
+"sys:hormones",
+"jnt:finger_middle",
+"mus:longissimus_thoracis",
+"ten:gluteus_medius"
+],
+"kind": "joint",
+"freq": 18.0,
+"who": {
+"child": 0.0,
+"teen": 0.0,
+"young": 0.02,
+"mid": 1.3,
+"fifty": 2.7,
+"old": 0.3,
+"f": 1.92
+},
+"risk": {
+"ge.menopause": 8.0,
+"ge.heavy": 1.3,
+"ge.smoke": 1.2
+},
+"where": {
+"fingers": 0.32,
+"knees": 0.32,
+"trapezius": 0.3,
+"lower-back": 0.35,
+"deltoid-lateral": 0.25,
+"gluteal-medius": 0.25,
+"hands": 0.2
+},
+"f": {
+"sp.none": 0.1,
+"sp.both": 0.72,
+"sp.many": 0.78,
+"sp.moves": 0.45,
+"fe.ache": 0.85,
+"fe.stiff": 0.72,
+"fe.tingle": 0.12,
+"fe.sharp": 0.08,
+"on.gradual": 0.88,
+"on.load": 0.08,
+"on.fall": 0.003,
+"on.ill": 0.005,
+"ti.new": 0.03,
+"ti.long": 0.82,
+"ti.mornshort": 0.7,
+"ti.mornlong": 0.06,
+"ti.warmsup": 0.55,
+"ti.comesgoes": 0.6,
+"ti.stress": 0.45,
+"ti.night": 0.2,
+"wo.grip": 0.25,
+"wo.press": 0.3,
+"be.move": 0.58,
+"be.heat": 0.35,
+"be.antiinf": 0.2,
+"si.swell": 0.1,
+"si.warm": 0.02,
+"si.fullfree": 0.75,
+"si.muscle": 0.35,
+"ge.sleepbad": 0.78,
+"ge.nightsweat": 0.55,
+"ge.tired": 0.55,
+"ge.stress": 0.5,
+"ge.missedperiods": 0.5,
+"ge.weightloss": 0.01
+},
+"tests": [],
+"urgent": 0,
+"why": "Falling oestrogen goes along with stiffer, achier joints and tendons, bad sleep and some muscle loss. Strength training helps; whether hormones ease these aches is still not certain.",
+"time": [
+12,
+104
+],
+"helps": [
+[
+"strong_slow",
+0.5,
+"moderate"
+],
+[
+"aerobic",
+0.4,
+"moderate"
+],
+[
+"sleep",
+0.3,
+"weak"
+],
+[
+"medicine",
+0.2,
+"weak"
+],
+[
+"teach",
+0.3,
+"expert"
+],
+[
+"fuel",
+0.2,
+"weak"
+],
+[
+"relax",
+0.15,
+"weak"
+],
+[
+"doctor",
+0.4,
+"expert"
+],
+[
+"heat",
+0.15,
+"weak"
+]
+],
+"avoid": [
+"Putting swollen joints down to menopause without a check",
+"Resting instead of training"
+],
+"knock": [
+[
+"gb_osteoporosis",
+"raises",
+0.4,
+"strong"
+],
+[
+"sh_frozen_early",
+"raises",
+0.3,
+"moderate"
+],
+[
+"hp_gtps",
+"raises",
+0.3,
+"moderate"
+],
+[
+"gb_badsleep",
+"raises",
+0.4,
+"strong"
+]
+],
+"alike": [
+"gb_ra",
+"gb_fibro",
+"gb_lowthyroid",
+"gb_oa_many"
+],
+"src": [
+[
+"Musculoskeletal syndrome of menopause: a useful clinical construct in search of validation, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/43146552/"
+],
+[
+"Pharmacological interventions for musculoskeletal pain in menopausal women: a systematic review, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/43185801/"
+]
+]
+},
+{
+"id": "gb_preg_aches",
+"n": "Whole-body aches in a normal pregnancy",
+"med": "Musculoskeletal discomfort of pregnancy",
+"area": "whole",
+"st": [
+"sys:hormones",
+"mus:longissimus_thoracis",
+"mus:medial_head_of_gastrocnemius",
+"lig:sacroiliac"
+],
+"kind": "joint",
+"freq": 10.0,
+"who": {
+"child": 0.0,
+"teen": 0.5,
+"young": 2.8,
+"mid": 1.0,
+"fifty": 0.0,
+"old": 0.0,
+"f": 1.92
+},
+"risk": {
+"ge.pregnant": 48.0,
+"wh.parent": 1.5,
+"ge.heavy": 1.2
+},
+"where": {
+"lower-back": 0.55,
+"ribs": 0.22,
+"calves": 0.3,
+"trapezius": 0.2,
+"feet": 0.22,
+"gluteal-medius": 0.25,
+"hands": 0.1
+},
+"f": {
+"sp.none": 0.15,
+"sp.both": 0.72,
+"sp.many": 0.65,
+"fe.ache": 0.85,
+"fe.heavy": 0.55,
+"fe.cramp": 0.4,
+"fe.tight": 0.4,
+"fe.tingle": 0.15,
+"fe.sharp": 0.15,
+"on.gradual": 0.85,
+"on.birth": 0.3,
+"on.load": 0.05,
+"on.fall": 0.005,
+"ti.new": 0.12,
+"ti.weeks": 0.6,
+"ti.long": 0.22,
+"ti.endday": 0.6,
+"ti.night": 0.4,
+"ti.nightturn": 0.45,
+"ti.worsening": 0.35,
+"ti.mornlong": 0.01,
+"wo.stand": 0.55,
+"wo.rollbed": 0.5,
+"wo.walkfar": 0.4,
+"wo.sit": 0.35,
+"be.rest": 0.6,
+"be.lie": 0.3,
+"be.support": 0.3,
+"be.move": 0.35,
+"si.swell": 0.28,
+"si.fullfree": 0.8,
+"ge.tired": 0.6,
+"ge.sleepbad": 0.62,
+"ge.headnew": 0.04,
+"ge.vision": 0.003
+},
+"tests": [],
+"urgent": 0,
+"why": "The body carries more weight in a new place and hormones loosen joints a little, so muscles work harder. Staying active is safe in a healthy pregnancy and eases aches.",
+"time": [
+4,
+30
+],
+"helps": [
+[
+"aerobic",
+0.3,
+"moderate"
+],
+[
+"strong_light",
+0.35,
+"moderate"
+],
+[
+"walk",
+0.25,
+"moderate"
+],
+[
+"stretch",
+0.2,
+"weak"
+],
+[
+"brace",
+0.2,
+"weak"
+],
+[
+"habit",
+0.25,
+"weak"
+],
+[
+"massage_hands",
+0.15,
+"weak"
+],
+[
+"sleep",
+0.15,
+"weak"
+],
+[
+"antiinf",
+-0.6,
+"strong"
+],
+[
+"teach",
+0.3,
+"expert"
+]
+],
+"avoid": [
+"Anti-inflammatory tablets without your midwife or doctor",
+"Contact sport and falls"
+],
+"knock": [
+[
+"lb_preg",
+"raises",
+0.5,
+"strong"
+],
+[
+"nv_cts_preg",
+"raises",
+0.3,
+"strong"
+],
+[
+"hp_floor_leak",
+"raises",
+0.3,
+"strong"
+]
+],
+"alike": [
+"lb_preg",
+"hp_girdle_preg",
+"gb_preeclampsia"
+],
+"src": [
+[
+"Physical activity throughout pregnancy: guideline critical appraisal and implementation tool, 2021",
+"https://pubmed.ncbi.nlm.nih.gov/34035540/"
+]
+]
+},
+{
+"id": "gb_preeclampsia",
+"n": "Dangerous blood pressure in pregnancy",
+"med": "Pre-eclampsia",
+"area": "belly",
+"st": [
+"org:placenta",
+"org:liver",
+"org:kidney",
+"ves:brain"
+],
+"kind": "vessel",
+"freq": 0.6,
+"who": {
+"child": 0.0,
+"teen": 1.6,
+"young": 2.6,
+"mid": 1.0,
+"fifty": 0.0,
+"old": 0.0,
+"f": 1.92
+},
+"risk": {
+"ge.pregnant": 45.0,
+"ge.postbirth": 5.0,
+"ge.heavy": 2.2,
+"ge.diabetes": 2.5,
+"ge.family": 2.5
+},
+"where": {
+"ribs": 0.35,
+"abs": 0.45,
+"head": 0.6,
+"hands": 0.15
+},
+"f": {
+"sp.none": 0.3,
+"sp.both": 0.4,
+"sp.many": 0.3,
+"sp.head": 0.4,
+"fe.pressure": 0.4,
+"fe.ache": 0.5,
+"fe.severe": 0.5,
+"fe.throb": 0.4,
+"on.sudden": 0.45,
+"on.gradual": 0.4,
+"on.load": 0.003,
+"on.birth": 0.3,
+"ti.new": 0.85,
+"ti.long": 0.02,
+"ti.constant": 0.6,
+"ti.worsening": 0.7,
+"ti.improving": 0.03,
+"wo.meals": 0.03,
+"wo.press": 0.2,
+"be.rest": 0.12,
+"be.nothing": 0.45,
+"si.swell": 0.6,
+"si.fullfree": 0.9,
+"si.muscle": 0.03,
+"ge.headnew": 0.62,
+"ge.vision": 0.35,
+"ge.bellypain": 0.45,
+"ge.breathless": 0.15,
+"ge.dizzy": 0.25,
+"ge.fever": 0.01,
+"ge.tired": 0.3
+},
+"tests": [],
+"urgent": 3,
+"why": "In the second half of pregnancy or just after birth, blood pressure can rise dangerously. Strong headache, seeing spots, pain under the right ribs or sudden swelling need a hospital now.",
+"time": [
+1,
+8
+],
+"helps": [
+[
+"emergency",
+1.0,
+"strong"
+],
+[
+"medicine",
+0.85,
+"strong"
+],
+[
+"watch",
+-1.0,
+"strong"
+],
+[
+"painkill",
+0.05,
+"expert"
+]
+],
+"avoid": [
+"Waiting for the next check-up"
+],
+"knock": [
+[
+"gb_heart_attack",
+"raises",
+0.05,
+"moderate"
+]
+],
+"alike": [
+"hd_migraine",
+"hd_tension_some",
+"be_gall",
+"gb_preg_aches"
+],
+"src": [
+[
+"The hypertensive disorders of pregnancy: ISSHP classification, diagnosis & management recommendations for international practice, 2018",
+"https://pubmed.ncbi.nlm.nih.gov/29803330/"
+]
+]
+},
+{
+"id": "gb_postbirth",
+"n": "Sore and worn out after giving birth",
+"med": "Postpartum recovery",
+"area": "whole",
+"st": [
+"mus:pubococcygeus",
+"mus:rectus_abdominis",
+"mus:longissimus_thoracis",
+"sys:energy"
+],
+"kind": "muscle",
+"freq": 7.0,
+"who": {
+"child": 0.0,
+"teen": 0.5,
+"young": 2.8,
+"mid": 1.0,
+"fifty": 0.0,
+"old": 0.0,
+"f": 1.92
+},
+"risk": {
+"ge.postbirth": 48.0,
+"wh.parent": 6.0
+},
+"where": {
+"lower-back": 0.5,
+"trapezius": 0.35,
+"abs": 0.25,
+"pelvicfloor": 0.25,
+"wrist": 0.15,
+"trap-middle": 0.2,
+"neck:back": 0.25
+},
+"f": {
+"sp.none": 0.15,
+"sp.both": 0.55,
+"sp.many": 0.6,
+"fe.ache": 0.85,
+"fe.weak": 0.6,
+"fe.heavy": 0.55,
+"fe.tight": 0.4,
+"fe.loose": 0.15,
+"fe.sharp": 0.1,
+"on.birth": 0.92,
+"on.gradual": 0.4,
+"on.load": 0.05,
+"on.posture": 0.35,
+"ti.new": 0.3,
+"ti.weeks": 0.5,
+"ti.long": 0.2,
+"ti.improving": 0.55,
+"ti.endday": 0.5,
+"ti.mornlong": 0.02,
+"wo.lift": 0.55,
+"wo.situp": 0.35,
+"wo.stand": 0.35,
+"wo.lookdown": 0.3,
+"be.rest": 0.5,
+"be.heat": 0.35,
+"be.move": 0.3,
+"si.swell": 0.08,
+"si.fullfree": 0.75,
+"si.muscle": 0.5,
+"ge.tired": 0.92,
+"ge.sleepbad": 0.95,
+"ge.stress": 0.5,
+"ge.bladder": 0.12,
+"ge.fever": 0.01
+},
+"tests": [],
+"urgent": 0,
+"why": "Belly, pelvic floor and back were stretched and now carry a baby all day on little sleep. Strength returns step by step; the pelvic floor deserves its own training.",
+"time": [
+6,
+26
+],
+"helps": [
+[
+"pelvicfloor",
+0.45,
+"strong"
+],
+[
+"strong_light",
+0.4,
+"moderate"
+],
+[
+"walk",
+0.35,
+"moderate"
+],
+[
+"aerobic",
+0.3,
+"moderate"
+],
+[
+"load_plan",
+0.45,
+"expert"
+],
+[
+"sleep",
+0.3,
+"expert"
+],
+[
+"setup",
+0.3,
+"expert"
+],
+[
+"talk",
+0.3,
+"moderate"
+],
+[
+"fuel",
+0.2,
+"expert"
+],
+[
+"massage_hands",
+0.15,
+"weak"
+]
+],
+"avoid": [
+"Running and jumping while you still leak or feel heaviness",
+"Ignoring fever, a swollen calf, chest pain or dark thoughts"
+],
+"knock": [
+[
+"hp_floor_leak",
+"raises",
+0.4,
+"strong"
+],
+[
+"wr_dequervain",
+"raises",
+0.3,
+"moderate"
+],
+[
+"gb_depress",
+"raises",
+0.3,
+"strong"
+],
+[
+"lb_postbirth",
+"raises",
+0.5,
+"strong"
+]
+],
+"alike": [
+"lb_postbirth",
+"hp_floor_birth",
+"gb_badsleep",
+"gb_lowiron"
+],
+"src": [
+[
+"Postpartum Physical Activity and Sleep: Guidelines From the Canadian Society for Exercise Physiology, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/42789634/"
+]
+]
+},
+{
+"id": "gb_badsleep",
+"n": "Aches that come with bad sleep",
+"med": "Insomnia with increased pain sensitivity",
+"area": "whole",
+"st": [
+"sys:sleep",
+"sys:pain"
+],
+"kind": "pain-system",
+"freq": 18.0,
+"who": {
+"child": 0.2,
+"teen": 0.9,
+"young": 1.0,
+"mid": 1.2,
+"fifty": 1.2,
+"old": 0.9,
+"f": 1.2
+},
+"risk": {
+"ge.menopause": 1.6,
+"wh.parent": 1.6,
+"ge.heavy": 1.3,
+"ge.smoke": 1.2
+},
+"where": {
+"trapezius": 0.45,
+"neck:back": 0.42,
+"lower-back": 0.45,
+"head": 0.2,
+"trap-middle": 0.15
+},
+"f": {
+"sp.none": 0.22,
+"sp.both": 0.6,
+"sp.many": 0.5,
+"sp.wide": 0.55,
+"sp.moves": 0.28,
+"fe.ache": 0.82,
+"fe.heavy": 0.45,
+"fe.tight": 0.5,
+"fe.stiff": 0.5,
+"fe.sharp": 0.06,
+"fe.numb": 0.02,
+"on.gradual": 0.75,
+"on.woke": 0.3,
+"on.load": 0.05,
+"on.fall": 0.005,
+"ti.new": 0.08,
+"ti.long": 0.7,
+"ti.comesgoes": 0.55,
+"ti.stress": 0.72,
+"ti.mornshort": 0.5,
+"ti.night": 0.3,
+"ti.constant": 0.06,
+"wo.press": 0.35,
+"wo.sit": 0.3,
+"be.move": 0.42,
+"be.heat": 0.35,
+"be.rest": 0.3,
+"be.antiinf": 0.1,
+"si.swell": 0.01,
+"si.fullfree": 0.85,
+"si.muscle": 0.55,
+"ge.sleepbad": 0.99,
+"ge.tired": 0.8,
+"ge.stress": 0.6,
+"ge.headnew": 0.04
+},
+"tests": [],
+"urgent": 0,
+"why": "Short or broken sleep turns up the volume of pain the next day, and pain disturbs sleep. Working on sleep often lowers pain a little too.",
+"time": [
+4,
+12
+],
+"helps": [
+[
+"sleep",
+0.5,
+"moderate"
+],
+[
+"talk",
+0.55,
+"strong"
+],
+[
+"aerobic",
+0.4,
+"moderate"
+],
+[
+"relax",
+0.25,
+"moderate"
+],
+[
+"strong_slow",
+0.25,
+"weak"
+],
+[
+"habit",
+0.2,
+"weak"
+],
+[
+"teach",
+0.25,
+"weak"
+],
+[
+"medicine",
+0.1,
+"weak"
+],
+[
+"heat",
+0.1,
+"weak"
+]
+],
+"avoid": [
+"Long naps and lying awake in bed for hours",
+"Screens and coffee late in the evening"
+],
+"knock": [
+[
+"gb_widespread",
+"raises",
+0.3,
+"strong"
+],
+[
+"hd_tension_some",
+"raises",
+0.3,
+"moderate"
+],
+[
+"gb_depress",
+"raises",
+0.3,
+"strong"
+]
+],
+"alike": [
+"gb_stress_tension",
+"gb_depress",
+"gb_fibro",
+"hd_apnoea"
+],
+"src": [
+[
+"The bidirectional relationship between sleep problems and chronic musculoskeletal pain: a systematic review with meta-analysis, 2024",
+"https://pubmed.ncbi.nlm.nih.gov/38809241/"
+]
+]
+},
+{
+"id": "gb_stress_tension",
+"n": "Tense shoulders, neck and jaw from stress",
+"med": "Stress-related muscle tension",
+"area": "neck",
+"st": [
+"mus:descending_part_of_trapezius",
+"mus:levator_scapulae",
+"mus:temporalis",
+"sys:stress"
+],
+"kind": "pain-system",
+"freq": 24.0,
+"who": {
+"child": 0.15,
+"teen": 0.9,
+"young": 1.4,
+"mid": 1.4,
+"fifty": 0.9,
+"old": 0.4,
+"f": 1.2
+},
+"risk": {
+"wh.desk": 1.5,
+"wh.parent": 1.3
+},
+"where": {
+"trapezius": 0.72,
+"neck:back": 0.55,
+"jaw": 0.15,
+"trap-middle": 0.3,
+"head": 0.25,
+"skullbase": 0.2
+},
+"f": {
+"sp.none": 0.3,
+"sp.both": 0.82,
+"sp.many": 0.3,
+"sp.head": 0.35,
+"sp.finger": 0.1,
+"sp.belowelbow": 0.01,
+"fe.tight": 0.92,
+"fe.ache": 0.7,
+"fe.knot": 0.4,
+"fe.heavy": 0.2,
+"fe.sharp": 0.06,
+"fe.tingle": 0.04,
+"on.gradual": 0.72,
+"on.posture": 0.35,
+"on.load": 0.05,
+"on.fall": 0.003,
+"ti.comesgoes": 0.75,
+"ti.before": 0.75,
+"ti.stress": 0.95,
+"ti.endday": 0.52,
+"ti.new": 0.15,
+"ti.night": 0.06,
+"ti.constant": 0.05,
+"wo.sit": 0.4,
+"wo.type": 0.35,
+"be.heat": 0.55,
+"be.press": 0.55,
+"be.move": 0.55,
+"be.stretch": 0.42,
+"si.muscle": 0.85,
+"si.fullfree": 0.82,
+"si.swell": 0.005,
+"ge.stress": 0.92,
+"ge.sleepbad": 0.5,
+"ge.tired": 0.22
+},
+"tests": [],
+"urgent": 0,
+"why": "Under stress muscles stay switched on a little all day, so they feel tight and tired. That is uncomfortable, not harmful.",
+"time": [
+1,
+12
+],
+"helps": [
+[
+"aerobic",
+0.4,
+"moderate"
+],
+[
+"relax",
+0.4,
+"moderate"
+],
+[
+"breathing",
+0.3,
+"moderate"
+],
+[
+"strong_light",
+0.4,
+"moderate"
+],
+[
+"massage_hands",
+0.3,
+"weak"
+],
+[
+"heat",
+0.25,
+"weak"
+],
+[
+"habit",
+0.25,
+"weak"
+],
+[
+"talk",
+0.3,
+"moderate"
+],
+[
+"stretch",
+0.15,
+"weak"
+],
+[
+"press",
+0.15,
+"weak"
+],
+[
+"setup",
+0.05,
+"weak"
+]
+],
+"avoid": [
+"Holding a \"perfect\" posture all day"
+],
+"knock": [
+[
+"hd_tension_some",
+"raises",
+0.45,
+"strong"
+],
+[
+"hd_grind",
+"raises",
+0.3,
+"moderate"
+],
+[
+"nk_ordinary_long",
+"raises",
+0.3,
+"moderate"
+],
+[
+"gb_badsleep",
+"raises",
+0.4,
+"strong"
+]
+],
+"alike": [
+"nk_desk",
+"nk_trapezius",
+"gb_badsleep",
+"gb_anxiety_chest"
+],
+"src": [
+[
+"Systematic Review and Meta-Analysis Suggest Strength Training and Workplace Modifications May Reduce Neck Pain in Office Workers, 2021",
+"https://pubmed.ncbi.nlm.nih.gov/32657531/"
+]
+]
+},
+{
+"id": "gb_depress",
+"n": "Aches and heaviness with low mood",
+"med": "Depression with bodily pain",
+"area": "whole",
+"st": [
+"sys:mood",
+"sys:pain",
+"sys:sleep"
+],
+"kind": "pain-system",
+"freq": 16.0,
+"who": {
+"child": 0.1,
+"teen": 1.0,
+"young": 1.2,
+"mid": 1.2,
+"fifty": 1.1,
+"old": 0.8,
+"f": 1.3
+},
+"risk": {
+"ge.family": 1.4,
+"wh.inactive": 1.6,
+"ge.postbirth": 1.6,
+"ge.cancer": 1.5,
+"ge.smoke": 1.5
+},
+"where": {
+"lower-back": 0.4,
+"trapezius": 0.35,
+"head": 0.3,
+"neck:back": 0.3,
+"chest-lower": 0.12,
+"quad-rectus-femoris": 0.15
+},
+"f": {
+"sp.none": 0.15,
+"sp.both": 0.55,
+"sp.many": 0.55,
+"sp.wide": 0.65,
+"sp.moves": 0.32,
+"sp.finger": 0.04,
+"fe.ache": 0.8,
+"fe.heavy": 0.72,
+"fe.weak": 0.25,
+"fe.tight": 0.4,
+"fe.sharp": 0.04,
+"on.gradual": 0.85,
+"on.load": 0.02,
+"on.fall": 0.01,
+"ti.new": 0.04,
+"ti.long": 0.75,
+"ti.comesgoes": 0.35,
+"ti.constant": 0.28,
+"ti.stress": 0.8,
+"ti.improving": 0.05,
+"ti.mornlong": 0.08,
+"ti.night": 0.22,
+"wo.nothing": 0.32,
+"wo.press": 0.3,
+"be.move": 0.25,
+"be.rest": 0.15,
+"be.nothing": 0.22,
+"be.antiinf": 0.06,
+"si.swell": 0.005,
+"si.fullfree": 0.88,
+"ge.stress": 0.97,
+"ge.sleepbad": 0.82,
+"ge.tired": 0.85,
+"ge.weightloss": 0.12,
+"ge.fever": 0.002
+},
+"tests": [],
+"urgent": 1,
+"why": "Low mood and pain use the same alarm systems, so each makes the other louder. Treating the mood is real treatment for the aches. Thoughts of ending your life need help today.",
+"time": [
+6,
+26
+],
+"helps": [
+[
+"talk",
+0.55,
+"strong"
+],
+[
+"aerobic",
+0.5,
+"strong"
+],
+[
+"strong_slow",
+0.45,
+"strong"
+],
+[
+"walk",
+0.45,
+"strong"
+],
+[
+"medicine",
+0.45,
+"strong"
+],
+[
+"doctor",
+0.7,
+"strong"
+],
+[
+"sleep",
+0.3,
+"moderate"
+],
+[
+"relax",
+0.15,
+"weak"
+],
+[
+"antiinf",
+0.05,
+"weak"
+]
+],
+"avoid": [
+"Carrying it alone",
+"Stopping medicine suddenly"
+],
+"knock": [
+[
+"gb_widespread",
+"raises",
+0.35,
+"strong"
+],
+[
+"lb_long",
+"raises",
+0.3,
+"strong"
+],
+[
+"gb_decond",
+"raises",
+0.4,
+"strong"
+]
+],
+"alike": [
+"gb_lowthyroid",
+"gb_fibro",
+"gb_badsleep",
+"gb_postviral"
+],
+"src": [
+[
+"Effect of exercise for depression: systematic review and network meta-analysis of randomised controlled trials, 2024",
+"https://pubmed.ncbi.nlm.nih.gov/38806193/"
+]
+]
+},
+{
+"id": "gb_anxiety_body",
+"n": "Shaky, tingling body from anxiety",
+"med": "Anxiety with bodily symptoms",
+"area": "whole",
+"st": [
+"sys:stress",
+"nrv:autonomic",
+"mus:diaphragm"
+],
+"kind": "pain-system",
+"freq": 10.0,
+"who": {
+"child": 0.3,
+"teen": 1.4,
+"young": 1.9,
+"mid": 1.1,
+"fifty": 0.6,
+"old": 0.35,
+"f": 1.3
+},
+"risk": {
+"ge.family": 1.3,
+"ge.thyroid": 1.2
+},
+"where": {
+"hands": 0.35,
+"chest-lower": 0.3,
+"trapezius": 0.3,
+"quad-rectus-femoris": 0.2,
+"throat": 0.12,
+"head": 0.2
+},
+"f": {
+"sp.none": 0.06,
+"sp.both": 0.82,
+"sp.many": 0.6,
+"sp.moves": 0.65,
+"sp.wide": 0.6,
+"sp.stock": 0.3,
+"sp.finger": 0.04,
+"fe.tingle": 0.65,
+"fe.tight": 0.5,
+"fe.weak": 0.4,
+"fe.nopain": 0.3,
+"fe.ache": 0.3,
+"fe.numb": 0.3,
+"on.sudden": 0.4,
+"on.load": 0.02,
+"on.fall": 0.003,
+"ti.comesgoes": 0.92,
+"ti.before": 0.8,
+"ti.stress": 0.92,
+"ti.worsening": 0.08,
+"ti.distance": 0.01,
+"wo.nothing": 0.5,
+"wo.press": 0.08,
+"be.rest": 0.3,
+"si.jumpy": 0.3,
+"si.fullfree": 0.95,
+"si.swell": 0.003,
+"si.wasted": 0.003,
+"ge.stress": 0.92,
+"ge.sleepbad": 0.68,
+"ge.dizzy": 0.5,
+"ge.breathless": 0.42,
+"ge.tired": 0.4,
+"ge.unsteady": 0.08,
+"ge.weightloss": 0.04
+},
+"tests": [],
+"urgent": 0,
+"why": "The alarm system of the body runs high: fast breath makes hands tingle and muscles shake. It is real, it is not dangerous, and it responds well to treatment.",
+"time": [
+2,
+16
+],
+"helps": [
+[
+"talk",
+0.6,
+"strong"
+],
+[
+"breathing",
+0.35,
+"moderate"
+],
+[
+"aerobic",
+0.4,
+"strong"
+],
+[
+"relax",
+0.35,
+"moderate"
+],
+[
+"teach",
+0.35,
+"moderate"
+],
+[
+"medicine",
+0.45,
+"strong"
+],
+[
+"sleep",
+0.25,
+"weak"
+],
+[
+"doctor",
+0.5,
+"expert"
+]
+],
+"avoid": [
+"Searching symptoms late at night",
+"Avoiding everything that raises your pulse"
+],
+"knock": [
+[
+"gb_badsleep",
+"raises",
+0.4,
+"strong"
+],
+[
+"gb_anxiety_chest",
+"raises",
+0.5,
+"strong"
+],
+[
+"gb_stress_tension",
+"raises",
+0.4,
+"moderate"
+]
+],
+"alike": [
+"gb_highthyroid",
+"nv_ms",
+"nv_twitch",
+"gb_salts"
+],
+"src": []
+},
+{
+"id": "gb_poststroke",
+"n": "Stiff, weak side after a stroke",
+"med": "Post-stroke hemiparesis and spasticity",
+"area": "whole",
+"st": [
+"org:brain",
+"mus:long_head_of_biceps_brachii",
+"mus:flexor_digitorum_profundus",
+"mus:soleus",
+"mus:tibialis_anterior"
+],
+"kind": "nerve",
+"freq": 3.0,
+"who": {
+"child": 0.02,
+"teen": 0.03,
+"young": 0.1,
+"mid": 0.5,
+"fifty": 1.4,
+"old": 3.0,
+"f": 0.95
+},
+"risk": {
+"ge.diabetes": 1.8,
+"ge.smoke": 1.8,
+"ge.statin": 3.5,
+"ge.thinner": 4.0,
+"ge.heavy": 1.1
+},
+"where": {
+"hands": 0.38,
+"deltoid-lateral": 0.35,
+"forearm": 0.3,
+"calves": 0.3,
+"quad-rectus-femoris": 0.2,
+"lower-back": 0.15
+},
+"f": {
+"sp.none": 0.12,
+"sp.both": 0.03,
+"sp.many": 0.72,
+"sp.wide": 0.7,
+"fe.stiff": 0.72,
+"fe.weak": 0.92,
+"fe.tight": 0.62,
+"fe.heavy": 0.55,
+"fe.numb": 0.35,
+"fe.ache": 0.35,
+"fe.nopain": 0.32,
+"on.sudden": 0.75,
+"on.gradual": 0.15,
+"on.load": 0.003,
+"ti.new": 0.03,
+"ti.weeks": 0.2,
+"ti.long": 0.78,
+"ti.improving": 0.35,
+"ti.stress": 0.4,
+"ti.minutes": 0.06,
+"wo.walkfar": 0.65,
+"wo.uneven": 0.5,
+"wo.stairsup": 0.55,
+"wo.grip": 0.4,
+"si.activeonly": 0.6,
+"si.short": 0.55,
+"si.wkgrip": 0.72,
+"si.wkfootup": 0.5,
+"si.wkshoulder": 0.55,
+"si.wasted": 0.3,
+"si.limp": 0.65,
+"ge.clumsy": 0.62,
+"ge.unsteady": 0.6,
+"ge.tired": 0.55,
+"ge.stress": 0.4
+},
+"tests": [],
+"urgent": 1,
+"why": "The brain area that steers one side was damaged, so that side is weak and stiffens. Much repeated practice of real tasks teaches the brain new ways, also months later.",
+"time": [
+12,
+104
+],
+"helps": [
+[
+"strong_slow",
+0.5,
+"strong"
+],
+[
+"aerobic",
+0.5,
+"strong"
+],
+[
+"control",
+0.5,
+"strong"
+],
+[
+"walk",
+0.5,
+"strong"
+],
+[
+"stretch",
+0.0,
+"strong"
+],
+[
+"medicine",
+0.35,
+"strong"
+],
+[
+"brace",
+0.3,
+"moderate"
+],
+[
+"doctor",
+0.7,
+"strong"
+],
+[
+"night_splint",
+0.0,
+"strong"
+],
+[
+"talk",
+0.2,
+"weak"
+]
+],
+"avoid": [
+"Pulling on the weak arm",
+"Sitting out the rest of life because month six has passed"
+],
+"knock": [
+[
+"sh_stroke",
+"raises",
+0.5,
+"strong"
+],
+[
+"gb_falls",
+"raises",
+0.5,
+"strong"
+],
+[
+"gb_decond",
+"raises",
+0.5,
+"strong"
+],
+[
+"gb_depress",
+"raises",
+0.35,
+"strong"
+]
+],
+"alike": [
+"nv_stroke",
+"nv_parkinson",
+"nv_myelopathy"
+],
+"src": [
+[
+"Physical fitness training for stroke patients, 2020",
+"https://pubmed.ncbi.nlm.nih.gov/32196635/"
+],
+[
+"Stretch for the treatment and prevention of contractures, 2017",
+"https://pubmed.ncbi.nlm.nih.gov/28146605/"
+]
+]
+},
+{
+"id": "gb_growspurt",
+"n": "Stiff, sore and clumsy growth spurt",
+"med": "Adolescent growth spurt with load soreness",
+"area": "whole",
+"st": [
+"bon:growth_plate",
+"mus:rectus_femoris",
+"mus:semitendinosus"
+],
+"kind": "growth",
+"freq": 4.0,
+"who": {
+"child": 6.0,
+"teen": 13.0,
+"young": 0.02,
+"mid": 0.0,
+"fifty": 0.0,
+"old": 0.0,
+"f": 0.95
+},
+"risk": {
+"wh.kicker": 2.0,
+"wh.jumper": 2.0,
+"wh.runner": 1.5,
+"wh.dancer": 1.8
+},
+"where": {
+"knees": 0.42,
+"heel": 0.2,
+"hamstring-semitendinosus": 0.3,
+"lower-back": 0.25,
+"kneebelow": 0.22,
+"calves": 0.15
+},
+"f": {
+"sp.none": 0.3,
+"sp.both": 0.65,
+"sp.many": 0.4,
+"sp.moves": 0.3,
+"fe.tight": 0.7,
+"fe.ache": 0.7,
+"fe.stiff": 0.42,
+"fe.sharp": 0.12,
+"fe.nopain": 0.12,
+"on.gradual": 0.7,
+"on.load": 0.5,
+"on.fall": 0.02,
+"ti.new": 0.15,
+"ti.weeks": 0.45,
+"ti.long": 0.4,
+"ti.comesgoes": 0.62,
+"ti.nextday": 0.4,
+"ti.mornlong": 0.01,
+"ti.night": 0.1,
+"ti.endday": 0.35,
+"wo.run": 0.5,
+"wo.jump": 0.4,
+"wo.squat": 0.25,
+"wo.press": 0.35,
+"be.rest": 0.75,
+"si.swell": 0.03,
+"si.short": 0.5,
+"si.fullfree": 0.6,
+"si.stretchhurt": 0.45,
+"si.limp": 0.05,
+"ge.clumsy": 0.3,
+"ge.tired": 0.12,
+"ge.fever": 0.002,
+"ge.weightloss": 0.003
+},
+"tests": [],
+"urgent": 0,
+"why": "Bones grow faster than strength and steering can follow for some months, so load feels heavier. Fewer jumps and good strength work carry a teen through it.",
+"time": [
+4,
+52
+],
+"helps": [
+[
+"load_plan",
+0.6,
+"moderate"
+],
+[
+"load_less",
+0.5,
+"moderate"
+],
+[
+"strong_light",
+0.45,
+"moderate"
+],
+[
+"control",
+0.4,
+"moderate"
+],
+[
+"teach",
+0.4,
+"expert"
+],
+[
+"sleep",
+0.3,
+"weak"
+],
+[
+"fuel",
+0.3,
+"expert"
+],
+[
+"stretch",
+0.15,
+"weak"
+],
+[
+"watch",
+0.5,
+"expert"
+]
+],
+"avoid": [
+"Several teams and tournaments in the same week",
+"Playing through a limp"
+],
+"knock": [
+[
+"kn_osgood",
+"raises",
+0.4,
+"strong"
+],
+[
+"an_sever",
+"raises",
+0.35,
+"strong"
+],
+[
+"lb_teen",
+"raises",
+0.2,
+"moderate"
+]
+],
+"alike": [
+"sn_growing",
+"kn_osgood",
+"gb_jia",
+"an_sever"
+],
+"src": []
+}
+]

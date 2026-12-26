@@ -1,0 +1,2175 @@
+[
+ {
+  "id": "PMC12313312",
+  "age": 48,
+  "sex": "m",
+  "says": "I was water skiing with my right arm stretched out in front of me, holding the rope, when I felt a pop at the elbow. It hurt immediately and soon the inner side of the elbow swelled up. The front of my upper arm now looks odd compared with the other side, as if the muscle has moved. Bending the elbow is weak, and turning my palm up or down is weak too. I am right-handed and very active, so I notice it with everything I do.",
+  "reader_1": [
+   "el_biceps_tear: Torn biceps tendon at the elbow (Distal biceps tendon rupture)",
+   "el_biceps_tendon: Sore biceps tendon at the elbow (Distal biceps tendinopathy or partial tear)",
+   "el_brachialis: Climber's elbow, front (Brachialis strain or tendinopathy)",
+   "el_ucl_tear: Torn inner elbow ligament (Acute ulnar collateral ligament tear)",
+   "el_dislocation: Dislocated elbow (Elbow dislocation)"
+  ],
+  "reader_2": [
+   "el_biceps_tear: Torn biceps tendon at the elbow (Distal biceps tendon rupture)",
+   "sh_pec_rupture: Chest muscle torn off the arm (Pectoralis major rupture)",
+   "el_triceps_tear: Torn triceps tendon (Distal triceps tendon rupture)",
+   "sh_biceps_rupture: Snapped biceps tendon at the shoulder (Rupture of the long head of biceps (Popeye sign))",
+   "el_forearm_break: Broken forearm bone (Radius or ulna shaft fracture)"
+  ]
+ },
+ {
+  "id": "PMC8978669",
+  "age": 38,
+  "sex": "f",
+  "says": "I have climbed boulders for twenty years. For over a year I have had a slight ache at the back of my right elbow, just above the point. I had a baby four months ago and in the last three months I have trained harder and more often, and now the pain is about 4 out of 10 with push-ups, bench press and even wiping the kitchen counter. Hard moves where I hold a bent arm or push sideways set it off. Pressing on the spot hurts, and so does straightening my elbow against my other hand. No numbness or tingling. I have dropped two grades because of it.",
+  "reader_1": [
+   "el_triceps_tendon: Sore tendon behind the elbow (Distal triceps tendinopathy)",
+   "sh_climber: Climber shoulder (Climbing-related shoulder overload)",
+   "el_brachialis: Climber's elbow, front (Brachialis strain or tendinopathy)",
+   "wr_dequervain: Sore thumb tendons at the wrist (De Quervain tenosynovitis)",
+   "el_tennis_long: Tennis elbow that will not leave (Persistent lateral elbow tendinopathy, over 3 months)"
+  ],
+  "reader_2": [
+   "el_triceps_tendon: Sore tendon behind the elbow (Distal triceps tendinopathy)",
+   "el_back_pinch: Pinching at the back of the elbow (Posterior elbow impingement, valgus extension overload)",
+   "el_stress: Stress crack at the elbow tip (Olecranon stress fracture)",
+   "el_triceps_tear: Torn triceps tendon (Distal triceps tendon rupture)",
+   "el_snap_triceps: Snapping at the inner back elbow (Snapping triceps syndrome)"
+  ]
+ },
+ {
+  "id": "PMC12385937",
+  "age": 63,
+  "sex": "f",
+  "says": "My head hurts two or three days a week now, and it lasts all day. The pain starts where my skull meets my neck and then moves forward to above my right eye. My neck hurts too, and I can bring it on by turning my head, mostly to the left, by looking up, or by working with my arms above my head. It keeps me from sleeping well and I have begun to dread the next one. No dizziness, no trouble with sight or balance, no numbness. I had migraines as a young woman, but this is different. Numbing injections at the back of the skull helped for a while some years ago, and so did hands-on neck treatment and exercises.",
+  "reader_1": [
+   "hd_neck: Headache that comes from the neck (Cervicogenic headache)",
+   "nv_occipital: Shooting pain from neck over the skull (Occipital neuralgia)",
+   "hd_migraine: Migraine (Episodic migraine without aura)",
+   "hd_tension_some: Tension headache now and then (Episodic tension-type headache)",
+   "nk_facet: Sore small neck joints (Cervical facet joint pain)"
+  ],
+  "reader_2": [
+   "hd_neck: Headache that comes from the neck (Cervicogenic headache)",
+   "nk_worn: Worn, stiff neck joints (Cervical spondylosis (osteoarthritis of the neck))",
+   "nk_ordinary_long: Long-lasting ordinary neck pain (Chronic non-specific neck pain)",
+   "nk_facet: Sore small neck joints (Cervical facet joint pain)",
+   "hd_migraine_daily: Migraine on most days (Chronic migraine)"
+  ]
+ },
+ {
+  "id": "PMC11060885",
+  "age": 63,
+  "sex": "m",
+  "says": "For five months my head has been hurting while I type at my computer. It begins as a dull ache at the top inner corner of both shoulder blades and climbs up my neck to the back of my head. The longer I work, the worse it gets, with the peak in the afternoon, and then it fades in the evening. A hot shower, a heating pad or rubbing my neck and upper back takes it away. My neck and shoulders always feel tight. When someone pinches the muscle just above the shoulder blade it is very sore and gives me exactly my usual head pain. At its worst it is 6 out of 10 and I can't concentrate. I am active outside work.",
+  "reader_1": [
+   "nk_trapezius: Sore top-of-shoulder muscle (Trapezius myalgia, upper fibres)",
+   "nk_suboccipital: Sore muscles at the skull base (Suboccipital myofascial pain)",
+   "nk_desk: Neck ache from desk or phone (Work-related neck pain, posture-provoked)",
+   "nk_levator: Sore neck-to-shoulder-blade muscle (Levator scapulae myofascial pain)",
+   "gb_stress_tension: Tense shoulders, neck and jaw from stress (Stress-related muscle tension)"
+  ],
+  "reader_2": [
+   "hd_neck: Headache that comes from the neck (Cervicogenic headache)",
+   "nk_trapezius: Sore top-of-shoulder muscle (Trapezius myalgia, upper fibres)",
+   "hd_tension_daily: Tension headache on most days (Chronic tension-type headache)",
+   "hd_tension_some: Tension headache now and then (Episodic tension-type headache)",
+   "nk_levator: Sore neck-to-shoulder-blade muscle (Levator scapulae myofascial pain)"
+  ]
+ },
+ {
+  "id": "PMC12225772",
+  "age": 54,
+  "sex": "f",
+  "says": "Five days ago I was chewing gum when there was a loud click in front of my left ear, and since then I can't open my mouth properly. I can only get about two finger-widths, and when I try, my chin swings to the left. It hurts a lot when I force it. Before this I could open normally. I have ground my teeth for years and was given a night guard which I never wore. Someone tried to pull the jaw down and free it by hand and that did not work.",
+  "reader_1": [
+   "hd_jaw_out: Jaw stuck wide open (Temporomandibular joint dislocation (open lock))",
+   "hd_jaw_lock: Jaw that will not open fully (Temporomandibular disc displacement without reduction (closed lock))",
+   "hd_ear: Ear infection felt near the jaw (Acute otitis media or externa)",
+   "hd_jaw_worn: Worn jaw joint (Temporomandibular joint osteoarthritis)",
+   "hd_jaw_click: Clicking jaw joint (Temporomandibular disc displacement with reduction)"
+  ],
+  "reader_2": [
+   "hd_jaw_lock: Jaw that will not open fully (Temporomandibular disc displacement without reduction (closed lock))",
+   "hd_jaw_muscle: Sore, tight jaw muscles (Temporomandibular disorder, muscle type (masticatory myalgia))",
+   "hd_jaw_click: Clicking jaw joint (Temporomandibular disc displacement with reduction)",
+   "hd_jaw_worn: Worn jaw joint (Temporomandibular joint osteoarthritis)",
+   "hd_jaw_out: Jaw stuck wide open (Temporomandibular joint dislocation (open lock))"
+  ]
+ },
+ {
+  "id": "PMC13552032",
+  "age": 16,
+  "sex": "m",
+  "says": "Three days ago I was tackled in a kabaddi match and came down hard. I felt giddy for a moment and can't say exactly how I landed. Since then my head is tilted to the right and it hurts if I try to move it straight. My left arm hurts too and my left shoulder sits lower than the right. The sorest spot is at the bottom of my throat on the left, right beside the top of the breastbone. There is no cut or bruise to see. I can breathe and swallow normally, my voice is fine, and my arm has normal feeling and strength.",
+  "reader_1": [
+   "sh_sc_back: Collarbone pushed in behind the breastbone (Posterior sternoclavicular dislocation)",
+   "sh_fx_clav_adult: Broken collarbone (Clavicle fracture, adult)",
+   "sh_fx_clav_child: Broken collarbone in a child (Clavicle fracture, paediatric)",
+   "nk_child_lock: Child with a locked, tilted neck (Atlantoaxial rotatory subluxation in a child)",
+   "sh_sc_sprain: Sprained joint at the breastbone (Sternoclavicular joint sprain or anterior dislocation)"
+  ],
+  "reader_2": [
+   "sh_sc_back: Collarbone pushed in behind the breastbone (Posterior sternoclavicular dislocation)",
+   "sh_sc_sprain: Sprained joint at the breastbone (Sternoclavicular joint sprain or anterior dislocation)",
+   "sh_fx_clav_child: Broken collarbone in a child (Clavicle fracture, paediatric)",
+   "nk_child_lock: Child with a locked, tilted neck (Atlantoaxial rotatory subluxation in a child)",
+   "sh_fx_clav_adult: Broken collarbone (Clavicle fracture, adult)"
+  ]
+ },
+ {
+  "id": "PMC10755800",
+  "age": 60,
+  "sex": "m",
+  "says": "I am an airline pilot. Two months ago I moved to a different type of plane, and on the ground I have to hold a spring-loaded lever back with my right hand for minutes at a time, palm down and wrist cocked up, four to six times a day. Now the outside of my right elbow is mildly sore when I use the arm. There is a tender spot on the bony bump there. Lifting my wrist or middle finger against resistance hurts it, and so does stretching the wrist down with a straight elbow. It is not swollen, red or warm, the elbow moves fully and my grip is as strong as ever. I play no sports.",
+  "reader_1": [
+   "el_tennis_new: Tennis elbow, first months (Lateral elbow tendinopathy, under 3 months)",
+   "el_golfer: Golfer's elbow (Medial elbow tendinopathy)",
+   "el_tennis_long: Tennis elbow that will not leave (Persistent lateral elbow tendinopathy, over 3 months)",
+   "el_forearm_over: Overworked forearm muscles (Forearm muscle overuse, work-related upper limb pain)",
+   "nv_radial_tunnel: Deep forearm ache below the outer elbow (Radial tunnel syndrome)"
+  ],
+  "reader_2": [
+   "el_tennis_new: Tennis elbow, first months (Lateral elbow tendinopathy, under 3 months)",
+   "el_tennis_long: Tennis elbow that will not leave (Persistent lateral elbow tendinopathy, over 3 months)",
+   "nv_radial_tunnel: Deep forearm ache below the outer elbow (Radial tunnel syndrome)",
+   "el_forearm_over: Overworked forearm muscles (Forearm muscle overuse, work-related upper limb pain)",
+   "el_fold: Snapping fold in the outer elbow (Radiocapitellar plica syndrome)"
+  ]
+ },
+ {
+  "id": "PMC12567523",
+  "age": 34,
+  "sex": "m",
+  "says": "I am a carpenter. For over a year I have had strong pain in my right lower arm, and it has got so bad, 9 out of 10, that I can't work. It comes when I turn my palm down against resistance, as with a screwdriver, and when I bend the elbow. Pressing the fleshy part just below the elbow crease is very sore. It began with odd feelings in the middle finger; now the whole palm feels dull. The pad at the base of my thumb has shrunk and my first two fingers are weak. Bending my wrists or tapping on the wrist does not bring on tingling. Injections, tablets and months of therapy did nothing.",
+  "reader_1": [
+   "nv_pronator: Forearm ache with numb thumb side, daytime (Pronator syndrome (median nerve in the forearm))",
+   "nv_cts_severe: Squeezed wrist nerve, numb all day (Carpal tunnel syndrome, severe)",
+   "nv_ain: Cannot make an OK sign (Anterior interosseous nerve syndrome)",
+   "nv_c6_root: Pinched neck nerve to the thumb side (Cervical radiculopathy C6)",
+   "nv_c7_root: Pinched neck nerve to the middle finger (Cervical radiculopathy C7)"
+  ],
+  "reader_2": [
+   "nv_cubital_severe: Funny-bone nerve damage with hand weakness (Cubital tunnel syndrome, severe)",
+   "nv_cts_severe: Squeezed wrist nerve, numb all day (Carpal tunnel syndrome, severe)",
+   "nv_plexus_rays: Slowly failing arm after breast cancer rays (Radiation or tumour plexopathy of the arm)",
+   "nv_pronator: Forearm ache with numb thumb side, daytime (Pronator syndrome (median nerve in the forearm))",
+   "nv_cubital: Squeezed funny-bone nerve at the elbow (Cubital tunnel syndrome, mild to moderate)"
+  ]
+ },
+ {
+  "id": "PMC11297479",
+  "age": 17,
+  "sex": "f",
+  "says": "I am a cheerleader. Two weeks ago I came out of a flip, put my right hand on the turf for the next move and felt a crackle on the inside of my right elbow. It hurt at once, felt unstable and I stopped. The inner side swelled up and went black and blue. The bruise has gone, but it is still a bit puffy. It does not hurt when I rest, though I hold the arm bent against my body. I can bend and straighten it fully; it even goes a little further back than the left one. My grip and pushing the arm straight are weaker. I have put no weight on that hand since.",
+  "reader_1": [
+   "el_ucl_tear: Torn inner elbow ligament (Acute ulnar collateral ligament tear)",
+   "el_sprain: Strained elbow after a jolt (Elbow sprain, no fracture or dislocation)",
+   "wr_sprain: Sprained wrist (Wrist sprain, x-ray normal)",
+   "wr_tfcc_tear: Torn cushion at the little-finger wrist (Triangular fibrocartilage complex injury)",
+   "el_ucl_wear: Worn inner elbow ligament of throwers (Chronic ulnar collateral ligament insufficiency)"
+  ],
+  "reader_2": [
+   "el_ucl_tear: Torn inner elbow ligament (Acute ulnar collateral ligament tear)",
+   "el_sprain: Strained elbow after a jolt (Elbow sprain, no fracture or dislocation)",
+   "el_dislocation: Dislocated elbow (Elbow dislocation)",
+   "el_child_break: Broken elbow in a child (Supracondylar or lateral condyle fracture of the humerus)",
+   "el_golfer: Golfer's elbow (Medial elbow tendinopathy)"
+  ]
+ },
+ {
+  "id": "PMC12126252",
+  "age": 51,
+  "sex": "f",
+  "says": "A 51-year-old woman has had pain on the right side of her neck for nine months. With it comes a tingling that runs down the outside of her arm and forearm into the thumb, index and middle finger. It does not stay: it comes when she tips her head back, and goes again. Leaning her head back and to the right brings it on straight away. Her arm and hand are as strong as before and the skin feels normal when touched. Twelve years ago she had a rib taken out on that side for another arm problem. Tablets, a course of steroid tablets, exercises and neck adjustments have not helped.",
+  "reader_1": [
+   "nv_c6_root: Pinched neck nerve to the thumb side (Cervical radiculopathy C6)",
+   "nv_c7_root: Pinched neck nerve to the middle finger (Cervical radiculopathy C7)",
+   "nk_whip_nerve: Whiplash with arm nerve signs (Whiplash-associated disorder, grade III)",
+   "nv_c8_root: Pinched neck nerve to the little finger (Cervical radiculopathy C8)",
+   "nk_cord_slow: Slowly squeezed spinal cord in the neck (Degenerative cervical myelopathy)"
+  ],
+  "reader_2": [
+   "nv_c6_root: Pinched neck nerve to the thumb side (Cervical radiculopathy C6)",
+   "nv_c7_root: Pinched neck nerve to the middle finger (Cervical radiculopathy C7)",
+   "nv_tos: Arm nerves squeezed near the collarbone (Neurogenic thoracic outlet syndrome)",
+   "nk_facet: Sore small neck joints (Cervical facet joint pain)",
+   "nv_cts: Squeezed nerve at the wrist, early (Carpal tunnel syndrome, mild to moderate)"
+  ]
+ },
+ {
+  "id": "PMC10515476",
+  "age": 60,
+  "sex": "m",
+  "says": "A 60-year-old man who works long hours at a computer and travels a lot has strong pain, 8 out of 10, at the base of his neck on the left. The outside of the shoulder feels numb and tingly, and this runs down the thumb side of the arm to the thumb. Lifting the left arm out to the side has become weak, and he sees small muscles in the forearm twitch. Looking down or turning his head to the left while upright sets the pain off, so he holds his neck very carefully. He sleeps badly, driving is hard, and he had to stop his weekly dance class. He has had two heart stents for years.",
+  "reader_1": [
+   "nv_c6_root: Pinched neck nerve to the thumb side (Cervical radiculopathy C6)",
+   "nv_c5_root: Pinched neck nerve to the shoulder (Cervical radiculopathy C5)",
+   "nk_disc: Sore neck disc without arm nerve (Cervical discogenic pain)",
+   "nv_neuritis: Sudden severe shoulder pain, then weakness (Neuralgic amyotrophy (Parsonage-Turner syndrome))",
+   "nk_cord_slow: Slowly squeezed spinal cord in the neck (Degenerative cervical myelopathy)"
+  ],
+  "reader_2": [
+   "nv_c6_root: Pinched neck nerve to the thumb side (Cervical radiculopathy C6)",
+   "nv_c5_root: Pinched neck nerve to the shoulder (Cervical radiculopathy C5)",
+   "nv_c7_root: Pinched neck nerve to the middle finger (Cervical radiculopathy C7)",
+   "nv_stinger: Burning arm after a hit, gone soon (Stinger or burner (upper trunk stretch or root pinch))",
+   "nk_whip_nerve: Whiplash with arm nerve signs (Whiplash-associated disorder, grade III)"
+  ]
+ },
+ {
+  "id": "PMC11345812",
+  "age": 38,
+  "sex": "f",
+  "says": "A 38-year-old woman has had a sore, stiff neck for eight weeks. Three weeks ago it got worse: pain now shoots down the left arm, her left thumb has gone numb, and that hand has become less handy with small things. The muscle at the base of the thumb looks flatter than on the other side. The left side of the neck is tight and tender. Tilting her head to the left brings on the arm pain, and bending the neck can send a shock down. Her arm is still strong. She walks normally and has no trouble with her bladder or bowels. She had no accident and does not smoke. Tablets and physiotherapy did not help.",
+  "reader_1": [
+   "nk_cord_slow: Slowly squeezed spinal cord in the neck (Degenerative cervical myelopathy)",
+   "nv_c6_root: Pinched neck nerve to the thumb side (Cervical radiculopathy C6)",
+   "nv_plexus_rays: Slowly failing arm after breast cancer rays (Radiation or tumour plexopathy of the arm)",
+   "nv_cts_severe: Squeezed wrist nerve, numb all day (Carpal tunnel syndrome, severe)",
+   "nv_cubital_severe: Funny-bone nerve damage with hand weakness (Cubital tunnel syndrome, severe)"
+  ],
+  "reader_2": [
+   "nv_c6_root: Pinched neck nerve to the thumb side (Cervical radiculopathy C6)",
+   "nk_cord_slow: Slowly squeezed spinal cord in the neck (Degenerative cervical myelopathy)",
+   "nv_c8_root: Pinched neck nerve to the little finger (Cervical radiculopathy C8)",
+   "nv_cts_severe: Squeezed wrist nerve, numb all day (Carpal tunnel syndrome, severe)"
+  ]
+ },
+ {
+  "id": "PMC13499984",
+  "age": 25,
+  "sex": "f",
+  "says": "A 25-year-old student has had a sore neck and sore shoulders for five years, together with frequent pain in the head. The ache is dull, 5 to 6 out of 10, lasts for hours, starts at the sides of the neck and goes up to the back of the head and down to the shoulders. In bad spells she feels sick. It got worse when all her classes moved online and she spent eight to ten hours a day on a laptop and phone. Her head sits forward and her neck does not bend or turn as far as it should. The muscles there are tight and sore. She has no numbness, no weakness and never had an accident. Painkillers did not help, and she sleeps and studies badly.",
+  "reader_1": [
+   "hd_neck: Headache that comes from the neck (Cervicogenic headache)",
+   "nk_desk: Neck ache from desk or phone (Work-related neck pain, posture-provoked)",
+   "nk_ordinary_long: Long-lasting ordinary neck pain (Chronic non-specific neck pain)",
+   "hd_tension_daily: Tension headache on most days (Chronic tension-type headache)",
+   "nk_trapezius: Sore top-of-shoulder muscle (Trapezius myalgia, upper fibres)"
+  ],
+  "reader_2": [
+   "nk_ordinary_long: Long-lasting ordinary neck pain (Chronic non-specific neck pain)",
+   "nk_desk: Neck ache from desk or phone (Work-related neck pain, posture-provoked)",
+   "gb_stress_tension: Tense shoulders, neck and jaw from stress (Stress-related muscle tension)",
+   "nk_suboccipital: Sore muscles at the skull base (Suboccipital myofascial pain)",
+   "nk_levator: Sore neck-to-shoulder-blade muscle (Levator scapulae myofascial pain)"
+  ]
+ },
+ {
+  "id": "PMC13046216",
+  "age": 36,
+  "sex": "f",
+  "says": "A 36-year-old office worker has had pain on the right side of the neck and in the shoulder for two weeks. Nothing happened to start it. Sharp electric jolts, up to 9 out of 10, run along the inner edge of the right shoulder blade and down the arm to the little finger side of the hand. Mornings are worst, and it also gets worse when she holds the arm up while walking. Holding both hands up and opening and closing them brings it on. Tilting the head to the sore side does not. The shoulder moves all the way, her hand is strong, the skin is not numb, and the inside of the elbow is not sore.",
+  "reader_1": [
+   "nv_tos: Arm nerves squeezed near the collarbone (Neurogenic thoracic outlet syndrome)",
+   "nv_c8_root: Pinched neck nerve to the little finger (Cervical radiculopathy C8)",
+   "nv_t1_root: Pinched nerve with inner arm pain (T1 radiculopathy or tumour at the top of the lung)",
+   "nk_scalene: Sore side-of-neck muscle (Scalene myofascial pain)",
+   "nv_cubital: Squeezed funny-bone nerve at the elbow (Cubital tunnel syndrome, mild to moderate)"
+  ],
+  "reader_2": [
+   "nv_c7_root: Pinched neck nerve to the middle finger (Cervical radiculopathy C7)",
+   "nv_c8_root: Pinched neck nerve to the little finger (Cervical radiculopathy C8)",
+   "nv_c6_root: Pinched neck nerve to the thumb side (Cervical radiculopathy C6)",
+   "nv_c5_root: Pinched neck nerve to the shoulder (Cervical radiculopathy C5)",
+   "nv_tos: Arm nerves squeezed near the collarbone (Neurogenic thoracic outlet syndrome)"
+  ]
+ },
+ {
+  "id": "PMC10025577",
+  "age": 39,
+  "sex": "f",
+  "says": "For six months a 39-year-old woman has had an ache in front of both ears and in the temples, and it is slowly getting worse. Chewing, yawning and talking bring it on, about 6 out of 10. There is clicking and a gritty crunch when she moves her mouth, it often gets stuck wide open, and on most days she cannot open as far as before; her chin drifts to one side. For the last four weeks her head hurts three or four times a week, her ears ache and her neck is stiff. The spots in front of the ears and the cheek muscles are tender. The dentist found nothing wrong with the teeth and a night guard did not help. She had no blow and there is no swelling.",
+  "reader_1": [
+   "hd_jaw_click: Clicking jaw joint (Temporomandibular disc displacement with reduction)",
+   "hd_jaw_muscle: Sore, tight jaw muscles (Temporomandibular disorder, muscle type (masticatory myalgia))",
+   "hd_jaw_worn: Worn jaw joint (Temporomandibular joint osteoarthritis)",
+   "hd_jaw_headache: Headache from sore chewing muscles (Headache attributed to temporomandibular disorder)",
+   "hd_jaw_lock: Jaw that will not open fully (Temporomandibular disc displacement without reduction (closed lock))"
+  ],
+  "reader_2": [
+   "hd_jaw_worn: Worn jaw joint (Temporomandibular joint osteoarthritis)",
+   "hd_jaw_muscle: Sore, tight jaw muscles (Temporomandibular disorder, muscle type (masticatory myalgia))",
+   "hd_jaw_headache: Headache from sore chewing muscles (Headache attributed to temporomandibular disorder)",
+   "hd_jaw_lock: Jaw that will not open fully (Temporomandibular disc displacement without reduction (closed lock))",
+   "hd_jaw_out: Jaw stuck wide open (Temporomandibular joint dislocation (open lock))"
+  ]
+ },
+ {
+  "id": "PMC12588101",
+  "age": 25,
+  "sex": "f",
+  "says": "Fifteen days ago a 25-year-old woman had a bout of vomiting, and after it her mouth stayed open. Since then she cannot bring her teeth together. Her face looks lopsided, with the chin pushed over to the right, and on the right side there is a gap between the upper and lower teeth. The left side of the jaw is swollen, painful and tender in front of the ear and in the cheek. It does not move back when she or someone else pushes. At a first clinic she was told a tooth was to blame and got antibiotics and painkillers, which changed nothing.",
+  "reader_1": [
+   "hd_jaw_out: Jaw stuck wide open (Temporomandibular joint dislocation (open lock))",
+   "hd_jaw_lock: Jaw that will not open fully (Temporomandibular disc displacement without reduction (closed lock))",
+   "hd_tooth: Toothache felt in jaw or head (Odontogenic pain (pulpitis, tooth abscess))",
+   "hd_jaw_muscle: Sore, tight jaw muscles (Temporomandibular disorder, muscle type (masticatory myalgia))",
+   "hd_jaw_click: Clicking jaw joint (Temporomandibular disc displacement with reduction)"
+  ],
+  "reader_2": [
+   "hd_jaw_out: Jaw stuck wide open (Temporomandibular joint dislocation (open lock))",
+   "hd_jaw_lock: Jaw that will not open fully (Temporomandibular disc displacement without reduction (closed lock))",
+   "wr_finger_out: Finger joint knocked out of place (Dislocated finger or thumb joint)",
+   "wr_boutonniere: Middle finger joint stuck bent (Boutonniere injury, central slip tear)",
+   "nv_facial: One side of the face droops (Facial nerve palsy (Bell palsy))"
+  ]
+ },
+ {
+  "id": "PMC7717826",
+  "age": 53,
+  "sex": "f",
+  "says": "A 53-year-old woman has had pain in her right shoulder and upper arm for a month. She never hurt it and did nothing unusual with the arm. It is 6 out of 10. Lifting the arm out to the side hurts most in the middle part of the way, and she does not get it as high as the other one because of the pain. Reaching up and turning the lifted arm inward hurts too, and pressing just under the bony roof of the shoulder is sore. Two rounds of injections and tablets took the pain away for about a week each time, and then it came back, now up to 8 out of 10.",
+  "reader_1": [
+   "sh_frozen_early: Frozen shoulder, painful stage (Adhesive capsulitis, freezing stage)",
+   "sh_cuff_full_wear: Worn through shoulder tendon (Degenerative full-thickness rotator cuff tear)",
+   "sh_cuff_massive: Very large shoulder tendon tear (Massive rotator cuff tear with pseudoparalysis)",
+   "sh_cuff_partial: Partly torn shoulder tendon (Partial-thickness rotator cuff tear)",
+   "sh_cuff_tendon: Overworked tendon on top of the shoulder (Rotator cuff tendinopathy (supraspinatus))"
+  ],
+  "reader_2": [
+   "sh_cuff_tendon: Overworked tendon on top of the shoulder (Rotator cuff tendinopathy (supraspinatus))",
+   "sh_bursitis: Irritated cushion under the shoulder roof (Subacromial bursitis)",
+   "sh_cuff_partial: Partly torn shoulder tendon (Partial-thickness rotator cuff tear)",
+   "sh_calcific_rest: Chalk in a shoulder tendon, slow type (Chronic calcific tendinopathy of the rotator cuff)",
+   "sh_frozen_early: Frozen shoulder, painful stage (Adhesive capsulitis, freezing stage)"
+  ]
+ },
+ {
+  "id": "PMC11262752",
+  "age": 17,
+  "sex": "m",
+  "says": "A 17-year-old volleyball player has had pain at the front of his right shoulder for twenty days, sometimes also in the belly of the upper arm muscle. It crept in: a little before a match, more during it, and most afterwards, up to 8 out of 10. Smashing and any daily job above his head make it worse. There is one very tender spot in the groove at the front of the shoulder. Lifting the arm forward with the palm up against someone's hand hurts right there, and so does turning the palm up against resistance. Nothing pops. He has played for six years and also does strength training. Ibuprofen did not help.",
+  "reader_1": [
+   "sh_little_league: Young thrower with a sore growth plate (Proximal humeral epiphysiolysis (Little League shoulder))",
+   "sh_thrower: Thrower shoulder (Internal impingement, painful throwing shoulder with internal rotation loss)",
+   "sh_biceps_tendon: Sore biceps tendon at the shoulder (Long head of biceps tendinopathy)",
+   "sh_slap: Torn rim at top of the socket (SLAP lesion (superior labrum tear))",
+   "sh_lifter: Pressing shoulder in the gym (Weight-training related anterior shoulder pain)"
+  ],
+  "reader_2": [
+   "sh_biceps_tendon: Sore biceps tendon at the shoulder (Long head of biceps tendinopathy)",
+   "sh_cuff_tendon: Overworked tendon on top of the shoulder (Rotator cuff tendinopathy (supraspinatus))",
+   "sh_slap: Torn rim at top of the socket (SLAP lesion (superior labrum tear))",
+   "sh_lifter: Pressing shoulder in the gym (Weight-training related anterior shoulder pain)",
+   "sh_subscap_tendon: Overworked deep tendon at the front (Subscapularis tendinopathy)"
+  ]
+ },
+ {
+  "id": "PMC12605610",
+  "age": 20,
+  "sex": "m",
+  "says": "A 20-year-old college baseball outfielder felt pain in his right shoulder on a throw in a game two months ago. He played on without treatment. The pain sits at the back of the shoulder and comes when he draws the arm back to throw, just as it is cocked. Lifting the arm out to the side hurts from shoulder height on, 8 out of 10, and it stops short of the top. With the arm lifted he can hardly turn it inward at all, and turning it outward is weaker than on the other side. He sees that he hitches the whole shoulder up early when he throws. The joint does not slip, click or catch. An X-ray was normal.",
+  "reader_1": [
+   "sh_thrower: Thrower shoulder (Internal impingement, painful throwing shoulder with internal rotation loss)",
+   "nv_quad_space: Shoulder nerve squeezed at the back armpit (Quadrilateral space syndrome)",
+   "sh_infraspinatus_tendon: Overworked tendon at back of shoulder (Infraspinatus and teres minor tendinopathy)",
+   "sh_dislocation_first: First weeks after a dislocation, under 40 (First-time traumatic anterior shoulder dislocation, reduced)",
+   "nv_suprascap_low: Wasted back of the shoulder, little pain (Suprascapular neuropathy at the spinoglenoid notch)"
+  ],
+  "reader_2": [
+   "sh_thrower: Thrower shoulder (Internal impingement, painful throwing shoulder with internal rotation loss)",
+   "sh_slap: Torn rim at top of the socket (SLAP lesion (superior labrum tear))",
+   "sh_cuff_partial: Partly torn shoulder tendon (Partial-thickness rotator cuff tear)",
+   "sh_infraspinatus_tendon: Overworked tendon at back of shoulder (Infraspinatus and teres minor tendinopathy)",
+   "sh_blade_control: Tired, poorly steered shoulder blade (Scapular dyskinesis with shoulder girdle pain)"
+  ]
+ },
+ {
+  "id": "PMC12758932",
+  "age": 23,
+  "sex": "m",
+  "says": "A 23-year-old tennis player and coach has had pain in his right shoulder on and off since he was about fifteen. It sits at the front and top of the shoulder and comes with every serve and after playing, sharp and aching, up to 8 out of 10. Since he began coaching regularly it comes more often and is stronger, and now there is a mild ache every day. The arm feels weak. Reaching high with the arm hurts, and the cords at the front and on top are tender. His shoulders are rounded forward, and in the mirror the right shoulder blade moves unevenly when he raises the arm. He never fell on it and has no tingling. Ice and tablets help only for a while.",
+  "reader_1": [
+   "sh_cuff_tendon: Overworked tendon on top of the shoulder (Rotator cuff tendinopathy (supraspinatus))",
+   "sh_blade_control: Tired, poorly steered shoulder blade (Scapular dyskinesis with shoulder girdle pain)",
+   "sh_thrower: Thrower shoulder (Internal impingement, painful throwing shoulder with internal rotation loss)",
+   "sh_biceps_tendon: Sore biceps tendon at the shoulder (Long head of biceps tendinopathy)",
+   "sh_slap: Torn rim at top of the socket (SLAP lesion (superior labrum tear))"
+  ],
+  "reader_2": [
+   "sh_thrower: Thrower shoulder (Internal impingement, painful throwing shoulder with internal rotation loss)",
+   "sh_instab_front: Shoulder that slips out to the front (Recurrent anterior shoulder instability (Bankart lesion))",
+   "sh_little_league: Young thrower with a sore growth plate (Proximal humeral epiphysiolysis (Little League shoulder))",
+   "sh_slap: Torn rim at top of the socket (SLAP lesion (superior labrum tear))",
+   "sh_cuff_tendon: Overworked tendon on top of the shoulder (Rotator cuff tendinopathy (supraspinatus))"
+  ]
+ },
+ {
+  "id": "PMC11364463",
+  "age": 73,
+  "sex": "m",
+  "says": "A 73-year-old truck driver has had swellings on the tips of both elbows for several years, and they keep growing. They are round, firm, about the size of a small orange, and do not hurt, not even when pressed. The skin does not itch. He leans on his elbows for hours while driving, and after a long day they are bigger. Rest, ice and painkillers changed nothing, and by now they get in the way at work. He has asthma and a liver disease, but no fever and no weight loss.",
+  "reader_1": [
+   "el_bursa: Swollen cushion on the elbow tip (Olecranon bursitis, not infected)",
+   "el_gout: Gout at the elbow (Gouty arthritis or bursitis of the elbow)",
+   "gb_gout_many: Gout that returns in several joints (Polyarticular or chronic tophaceous gout)",
+   "el_inflamed: Inflamed elbow from joint disease (Elbow synovitis in rheumatoid or psoriatic arthritis)",
+   "el_bursa_infect: Infected cushion on the elbow tip (Septic olecranon bursitis)"
+  ],
+  "reader_2": [
+   "el_bursa: Swollen cushion on the elbow tip (Olecranon bursitis, not infected)",
+   "wr_finger_oa: Worn finger joints (Finger joint osteoarthritis, nodal)",
+   "wr_dupuytren: Cord in the palm that bends fingers (Dupuytren disease)",
+   "gb_lymphoedema: Swollen, heavy arm or leg after cancer (Lymphoedema)",
+   "nk_lump: Neck lump that does not go away (Persistent neck mass, possible cancer)"
+  ]
+ },
+ {
+  "id": "PMC12317662",
+  "age": 40,
+  "sex": "m",
+  "says": "A healthy 40-year-old man started to play tennis for at least two hours every day. After one week his right elbow began to hurt and swell, and in the week since then it has become worse every day. His trainer said it was the usual tennis player's problem and gave him strength exercises, which did not help. He now holds the arm half bent. He cannot straighten it, and it also stops when someone else tries. The whole elbow is sore, at the front, at the back and on the outside, and it feels warm, but it is not red. He has no fever, did not fall, and has no other illness.",
+  "reader_1": [
+   "el_septic: Infected elbow joint (Septic arthritis of the elbow)",
+   "el_back_pinch: Pinching at the back of the elbow (Posterior elbow impingement, valgus extension overload)",
+   "el_gout: Gout at the elbow (Gouty arthritis or bursitis of the elbow)",
+   "el_triceps_tear: Torn triceps tendon (Distal triceps tendon rupture)",
+   "el_inflamed: Inflamed elbow from joint disease (Elbow synovitis in rheumatoid or psoriatic arthritis)"
+  ],
+  "reader_2": [
+   "el_inflamed: Inflamed elbow from joint disease (Elbow synovitis in rheumatoid or psoriatic arthritis)",
+   "el_septic: Infected elbow joint (Septic arthritis of the elbow)",
+   "el_loose_body: Loose piece in the elbow (Loose bodies in the elbow joint)",
+   "el_gout: Gout at the elbow (Gouty arthritis or bursitis of the elbow)",
+   "el_oa: Worn elbow joint (Elbow osteoarthritis)"
+  ]
+ },
+ {
+  "id": "PMC6559090",
+  "age": 48,
+  "sex": "m",
+  "says": "A man in his late forties slowly got pain on the thumb side of his right wrist. It comes when he stretches the thumb back, spreads it out or pulls it in; when he keeps the hand still there is no pain at all. The cords that run to the thumb are sore to press. It is not swollen or red, and the palm side is fine. He can no longer hold heavy things because of it. About two months before it began he bought a much bigger phone, which he holds in the right hand while typing with the thumb of that same hand, and typing makes it worse.",
+  "reader_1": [
+   "wr_dequervain: Sore thumb tendons at the wrist (De Quervain tenosynovitis)",
+   "wr_phone_thumb: Sore thumb from phone or controller (Thumb overuse, texting or gamer's thumb)",
+   "wr_thumb_oa: Worn joint at the thumb base (Thumb base osteoarthritis, trapeziometacarpal joint)",
+   "wr_intersection: Creaking tendons above the wrist (Intersection syndrome)",
+   "wr_stt: Worn joint deep at the thumb-side wrist (Scaphotrapeziotrapezoid osteoarthritis)"
+  ],
+  "reader_2": [
+   "wr_dequervain: Sore thumb tendons at the wrist (De Quervain tenosynovitis)",
+   "wr_phone_thumb: Sore thumb from phone or controller (Thumb overuse, texting or gamer's thumb)",
+   "wr_desk_ache: Aching hands and wrists from repeated work (Non-specific work-related wrist and hand pain)",
+   "wr_thumb_oa: Worn joint at the thumb base (Thumb base osteoarthritis, trapeziometacarpal joint)",
+   "wr_fcr: Sore tendon at the front wrist (Flexor carpi radialis tendinopathy)"
+  ]
+ },
+ {
+  "id": "PMC13561812",
+  "age": 56,
+  "sex": "f",
+  "says": "For two years a 56-year-old woman has had numbness in the thumb, index, middle and ring finger of her right hand. At night it tingles and feels hot, and that is when it is worst. In the morning the hand feels puffy and stiff. She has diabetes. She used to have jobs with a lot of repeated hand work and now runs her home. Bending the wrist for a minute brings on the tingling, and so does tapping the palm side of the wrist. Her neck does not hurt, the hand has not become weak and the ball of the thumb looks normal. Physiotherapy and tablets did not help, and surgery was suggested.",
+  "reader_1": [
+   "nv_cts: Squeezed nerve at the wrist, early (Carpal tunnel syndrome, mild to moderate)",
+   "nv_cts_severe: Squeezed wrist nerve, numb all day (Carpal tunnel syndrome, severe)",
+   "nv_sleepy_hand: Hand that falls asleep at night, harmless (Positional nerve paraesthesia (transient))",
+   "nv_cts_preg: Hand tingling in pregnancy (Pregnancy-related carpal tunnel syndrome)",
+   "nv_wartenberg: Burning back of thumb, watch or cuff (Superficial radial nerve irritation (Wartenberg syndrome))"
+  ],
+  "reader_2": [
+   "nv_cts: Squeezed nerve at the wrist, early (Carpal tunnel syndrome, mild to moderate)",
+   "nv_cts_severe: Squeezed wrist nerve, numb all day (Carpal tunnel syndrome, severe)",
+   "nv_diabetic: Diabetes nerve pain in the feet (Painful diabetic peripheral neuropathy)",
+   "nv_c6_root: Pinched neck nerve to the thumb side (Cervical radiculopathy C6)",
+   "nv_c7_root: Pinched neck nerve to the middle finger (Cervical radiculopathy C7)"
+  ]
+ },
+ {
+  "id": "PMC12455697",
+  "age": 45,
+  "sex": "f",
+  "says": "A 45-year-old woman has worked at a sewing machine for nine years. In the jeans factory she turns her left wrist over and back again for each of more than a hundred pairs an hour. For two years the little finger side of that wrist has hurt, slowly more, and it is a bit swollen and warm. The pain wakes her, and wringing out clothes, opening jars and shaking out laundry are hard. Bending the hand towards the little finger or turning the forearm hurts, and there is a sore dip next to the bone at that side. She never fell on it. Nothing tingles. Creams, painkillers and a splint did little, but it eased when she was moved to other work.",
+  "reader_1": [
+   "wr_tfcc_tear: Torn cushion at the little-finger wrist (Triangular fibrocartilage complex injury)",
+   "wr_ulnar_wear: Slow wear at the little-finger wrist (Ulnar impaction syndrome, degenerative TFCC)",
+   "wr_ecu: Sore tendon at the little-finger wrist (Extensor carpi ulnaris tendinopathy)",
+   "wr_ecu_slip: Tendon that snaps over the wrist bone (Extensor carpi ulnaris subluxation)",
+   "wr_fcu: Sore tendon at the inner front wrist (Flexor carpi ulnaris tendinopathy)"
+  ],
+  "reader_2": [
+   "wr_ulnar_wear: Slow wear at the little-finger wrist (Ulnar impaction syndrome, degenerative TFCC)",
+   "wr_ecu: Sore tendon at the little-finger wrist (Extensor carpi ulnaris tendinopathy)",
+   "wr_dequervain: Sore thumb tendons at the wrist (De Quervain tenosynovitis)",
+   "wr_wrist_oa: Worn wrist joint (Wrist osteoarthritis, often after an old injury)",
+   "wr_ra: Inflamed hands from joint disease (Rheumatoid arthritis of the hand and wrist)"
+  ]
+ },
+ {
+  "id": "PMC13839588",
+  "age": 39,
+  "sex": "f",
+  "says": "A 39-year-old woman whose job means repeated work with both wrists has had sore wrists for six months, about 6 out of 10. First a lump came up on the back of the right wrist, towards the thumb, and slowly grew. Some weeks later a smaller one appeared on the palm side of the left wrist. Both are soft and springy, a bit sore to press, and the skin slides freely over them. The right one hurts now and then, mostly when she bends the wrist back, which it does a little less far than the other, and her grip there is slightly weaker. She had no blow, no fever and no other illness. Anti-inflammatory tablets hardly helped.",
+  "reader_1": [
+   "wr_ganglion_back: Lump on the back of the wrist (Dorsal wrist ganglion)",
+   "wr_dequervain: Sore thumb tendons at the wrist (De Quervain tenosynovitis)",
+   "wr_wrist_oa: Worn wrist joint (Wrist osteoarthritis, often after an old injury)",
+   "nv_cts: Squeezed nerve at the wrist, early (Carpal tunnel syndrome, mild to moderate)",
+   "wr_kienbock: Middle wrist bone losing its blood (Kienbock disease)"
+  ],
+  "reader_2": [
+   "wr_ganglion_back: Lump on the back of the wrist (Dorsal wrist ganglion)",
+   "wr_ganglion_palm: Lump at the thumb-side wrist crease (Volar wrist ganglion)",
+   "wr_extensor_sheath: Sore tendons on the back wrist (Extensor tenosynovitis or tendinopathy, wrist)",
+   "wr_boss: Hard bump on the hand back (Carpal boss)",
+   "wr_finger_lump: Firm lump on a finger or palm (Tendon sheath ganglion, giant cell tumour or mucous cyst)"
+  ]
+ },
+ {
+  "id": "PMC6822555",
+  "age": 50,
+  "sex": "m",
+  "says": "Two months ago a 50-year-old man was doing jiu-jitsu when his left middle finger got caught in the other man's sleeve during a throw. He felt and heard a pop on the palm side of the finger. Since then bending the finger hurts and he cannot make a full fist: the tip of that finger stops about a centimetre short of the palm. It is not sore to press any more, and each joint of the finger can still be bent by itself. The odd thing is that when a snug ring is pushed onto the base of the finger, he can bend it all the way.",
+  "reader_1": [
+   "wr_pulley: Climber's finger, torn pulley (Finger pulley (A2 or A4) injury)",
+   "wr_flexor_off: Fingertip that will not bend (Jersey finger or cut flexor tendon)",
+   "wr_finger_sprain: Jammed or sprained finger joint (Collateral ligament sprain of a finger, PIP joint)",
+   "wr_volar_plate: Finger bent backwards by a ball (Volar plate injury of the middle finger joint)",
+   "wr_trigger: Finger that catches or locks (Trigger finger or trigger thumb, stenosing tenosynovitis)"
+  ],
+  "reader_2": [
+   "wr_finger_out: Finger joint knocked out of place (Dislocated finger or thumb joint)",
+   "wr_flexor_off: Fingertip that will not bend (Jersey finger or cut flexor tendon)",
+   "wr_finger_sprain: Jammed or sprained finger joint (Collateral ligament sprain of a finger, PIP joint)",
+   "wr_boutonniere: Middle finger joint stuck bent (Boutonniere injury, central slip tear)",
+   "wr_volar_plate: Finger bent backwards by a ball (Volar plate injury of the middle finger joint)"
+  ]
+ },
+ {
+  "id": "PMC12301749",
+  "age": 20,
+  "sex": "m",
+  "says": "A 20-year-old car mechanic has a right ring finger that is numb, sore and cold. It gets worse when he uses an electric drill. The tip of that finger is paler and feels colder than the others. At the base of the palm, on the little finger side, there is a swelling of about two by two centimetres that is slightly sore when pressed. When he makes a fist, presses on the thumb side of the wrist and the little finger side together and then lets go only on the little finger side, the hand stays pale for a long time. There is no sore or black spot on the finger. He does not smoke and has never had trouble with his blood.",
+  "reader_1": [
+   "nv_havs: Numb, white fingers from vibrating tools (Hand-arm vibration syndrome)",
+   "gb_raynaud: Fingers turn white in the cold (Raynaud phenomenon)",
+   "nv_guyon: Cyclist's numb little finger (Ulnar nerve squeeze at the wrist (Guyon canal))",
+   "nv_tos_artery: Cold, pale arm when it is lifted (Arterial thoracic outlet syndrome)",
+   "wr_hamate: Broken hook in the palm (Hook of hamate fracture)"
+  ],
+  "reader_2": [
+   "nv_havs: Numb, white fingers from vibrating tools (Hand-arm vibration syndrome)",
+   "nv_guyon: Cyclist's numb little finger (Ulnar nerve squeeze at the wrist (Guyon canal))",
+   "gb_raynaud: Fingers turn white in the cold (Raynaud phenomenon)",
+   "gb_scleroderma: Tight, thick finger skin and white fingers (Systemic sclerosis)",
+   "nv_tos_artery: Cold, pale arm when it is lifted (Arterial thoracic outlet syndrome)"
+  ]
+ },
+ {
+  "id": "PMC11867299",
+  "age": 29,
+  "sex": "f",
+  "says": "A week ago a 29-year-old woman was fighting in a taekwondo match and put a hand in front of a kick. The foot bent her thumb hard away from the hand. She fought on, and in the next round the same thing happened to the other thumb. Since then both thumbs are swollen and sore at the big knuckle, on the side facing the index finger, and holding or gripping things is difficult. Bringing the thumb against the fingers has little strength. When someone gently pushes the thumb outward, it wobbles away further than it should. She can still bend and straighten both thumbs, and the skin feels normal.",
+  "reader_1": [
+   "wr_skier_full: Torn inner thumb ligament from a fall (Skier's thumb, ulnar collateral ligament injury)",
+   "wr_thumb_break: Broken base of the thumb (First metacarpal base fracture, Bennett or Rolando)",
+   "wr_thumb_jam: Jammed or bent-back thumb (Thumb sprain without a full tear)",
+   "wr_scaphoid: Hidden break at the thumb-side wrist (Scaphoid fracture, fresh)",
+   "wr_finger_sprain: Jammed or sprained finger joint (Collateral ligament sprain of a finger, PIP joint)"
+  ],
+  "reader_2": [
+   "wr_skier_full: Torn inner thumb ligament from a fall (Skier's thumb, ulnar collateral ligament injury)",
+   "wr_thumb_jam: Jammed or bent-back thumb (Thumb sprain without a full tear)",
+   "wr_thumb_break: Broken base of the thumb (First metacarpal base fracture, Bennett or Rolando)",
+   "wr_finger_out: Finger joint knocked out of place (Dislocated finger or thumb joint)",
+   "wr_volar_plate: Finger bent backwards by a ball (Volar plate injury of the middle finger joint)"
+  ]
+ },
+ {
+  "id": "PMC11180490",
+  "age": 25,
+  "sex": "f",
+  "says": "A 25-year-old nursing student has had pain across her lower back for three months, since she lifted something heavy. It has slowly got worse: 4 out of 10 at rest and 7 when she is active. Sitting or standing for long, bending forward and lifting bring it on, and rest eases it. She cannot stay in one position for long. The thick cords on both sides of the spine are tight and sore, and her back bends much less than it used to. Nothing goes down the legs, and slumping with a leg stretched out does not cause leg pain. A week of tablets did not help.",
+  "reader_1": [
+   "lb_disc: A sore disc without leg pain (Discogenic low back pain)",
+   "lb_disc_new: Sudden disc strain in the low back (Acute annular tear, lumbar disc)",
+   "lb_preg: Low back pain in pregnancy (Pregnancy-related lumbar pain)",
+   "lb_strain_es: Strained long back muscle (Lumbar erector spinae strain)",
+   "lb_flex: Back pain from bending and sitting (Non-specific low back pain, flexion pattern)"
+  ],
+  "reader_2": [
+   "lb_long: Long-standing back pain (Chronic primary low back pain)",
+   "lb_strain_es: Strained long back muscle (Lumbar erector spinae strain)",
+   "lb_flex: Back pain from bending and sitting (Non-specific low back pain, flexion pattern)",
+   "lb_trig: Sore knots in the low back (Myofascial trigger point pain, low back)",
+   "lb_disc: A sore disc without leg pain (Discogenic low back pain)"
+  ]
+ },
+ {
+  "id": "PMC13142766",
+  "age": 34,
+  "sex": "f",
+  "says": "A 34-year-old teacher fell on her bottom. About a month later a pain set in right at the lowest tip of her spine, between the buttocks, and it has not gone away. It stays in that one spot, 7 out of 10. Sitting for long is the worst, and so is changing position, such as getting up from a chair. Pressing on the tip gives exactly her pain. The low back and the joints at the back of the pelvis are not sore. Her legs are strong and feel normal. A week of anti-inflammatory tablets twice a day did not help. She has had two children, both by caesarean.",
+  "reader_1": [
+   "lb_tail_fall: Bruised or cracked tailbone (Traumatic coccydynia)",
+   "lb_tail_slow: Tailbone pain that stays or creeps in (Persistent or non-traumatic coccydynia)",
+   "lb_flex: Back pain from bending and sitting (Non-specific low back pain, flexion pattern)",
+   "lb_disc_new: Sudden disc strain in the low back (Acute annular tear, lumbar disc)",
+   "lb_bigfracture: Broken back after a hard accident (Traumatic lumbar or thoracolumbar fracture)"
+  ],
+  "reader_2": [
+   "lb_tail_slow: Tailbone pain that stays or creeps in (Persistent or non-traumatic coccydynia)",
+   "lb_tail_fall: Bruised or cracked tailbone (Traumatic coccydynia)",
+   "lb_pilonidal: Sore cyst above the buttock crease (Pilonidal abscess)",
+   "nv_sacral_low: Saddle and sitting pain from sacral nerves (Sacral radiculopathy S2 to S4, symptomatic Tarlov cyst)",
+   "hp_floor_tight: Pelvic floor that won't let go (Overactive pelvic floor with pain (pelvic floor myalgia))"
+  ]
+ },
+ {
+  "id": "PMC12947956",
+  "age": 45,
+  "sex": "m",
+  "says": "A 45-year-old man who worked as a trainer and labourer has had pain deep in his left buttock for more than five years, with tingling that runs down the back of the thigh. After ten minutes of sitting or standing it is so strong that he has to change position, and he has not been able to keep a job for years. Pulling the bent knee across the body towards the other shoulder brings the pain on, and so does pushing the knee outward against resistance. Lifting the straight leg while lying on his back does not. The legs are strong. He was treated for a worn disc with injections in the back, exercises and needles, without any change.",
+  "reader_1": [
+   "nv_deep_gluteal: Sciatic nerve irritated in the buttock (Deep gluteal syndrome (includes piriformis syndrome))",
+   "nv_s1_root: Sciatica to the sole and outer foot (Lumbar radiculopathy S1)",
+   "lb_stenosis: Narrowed canal for the leg nerves (Lumbar spinal stenosis with neurogenic claudication)",
+   "hp_hamstring_top: Sore hamstring tendon at the sit bone (Proximal hamstring tendinopathy)",
+   "lb_slip_old: Old crack with a slid back bone (Isthmic spondylolisthesis)"
+  ],
+  "reader_2": [
+   "nv_deep_gluteal: Sciatic nerve irritated in the buttock (Deep gluteal syndrome (includes piriformis syndrome))",
+   "hp_ischiofemoral: Pinch between sit bone and thigh (Ischiofemoral impingement (quadratus femoris))",
+   "hp_hamstring_top: Sore hamstring tendon at the sit bone (Proximal hamstring tendinopathy)",
+   "nv_s1_root: Sciatica to the sole and outer foot (Lumbar radiculopathy S1)"
+  ]
+ },
+ {
+  "id": "PMC10701787",
+  "age": 64,
+  "sex": "f",
+  "says": "A 64-year-old secretary was cleaning her house six weeks ago when she got a strong pain in her low back that also runs down the front of her left thigh. She cannot bend forward as far as usual, and the left buttock and hip are a bit sore to press. Lying on her belly and having the left knee bent up pulls on the painful front of the thigh. Lifting the straight leg while lying on her back does not bring it on. Her legs are as strong as before and nothing is numb. She passes water and stool normally, feels normal between the legs, eats well and has not lost weight.",
+  "reader_1": [
+   "nv_l3_root: Pinched back nerve to the front thigh (Lumbar radiculopathy L3)",
+   "nv_l4_root: Pinched back nerve to knee and shin (Lumbar radiculopathy L4)",
+   "nv_l2_root: Pinched back nerve to the groin (Lumbar radiculopathy L2 (and L1))",
+   "lb_disc_new: Sudden disc strain in the low back (Acute annular tear, lumbar disc)",
+   "hp_from_back: Buttock or hip pain from the back (Referred buttock and hip pain from the lumbar spine)"
+  ],
+  "reader_2": [
+   "nv_l3_root: Pinched back nerve to the front thigh (Lumbar radiculopathy L3)",
+   "nv_l4_root: Pinched back nerve to knee and shin (Lumbar radiculopathy L4)",
+   "lb_disc_new: Sudden disc strain in the low back (Acute annular tear, lumbar disc)",
+   "lb_acute: Sudden ordinary back pain (Acute non-specific low back pain)",
+   "hp_oa_late: Worn hip joint, advanced (Hip osteoarthritis, advanced)"
+  ]
+ },
+ {
+  "id": "PMC11327842",
+  "age": 21,
+  "sex": "f",
+  "says": "A 21-year-old woman who runs long distances for fun has had aching behind both kneecaps for six months. It came on over about a month and she cannot remember any knock or twist. Running gets it up to 7 out of 10, and it is about 3 at rest. Climbing stairs, getting out of a chair, deep squats and sitting with bent knees for longer than half an hour all bring it on. It settles if she rests and keeps getting up to straighten her legs. Her legs feel weaker and less steady than they used to.",
+  "reader_1": [
+   "kn_pfp: Pain around or behind the kneecap (Patellofemoral pain)",
+   "kn_oa_pf: Wear behind the kneecap (Patellofemoral osteoarthritis)",
+   "kn_tilt: Kneecap pulling to the outside (Lateral patellar compression syndrome, patellar maltracking)",
+   "kn_plica: Pinched fold on the inner kneecap (Medial plica syndrome)",
+   "kn_pfp_teen: Kneecap pain in growing teenagers (Adolescent patellofemoral pain)"
+  ],
+  "reader_2": [
+   "kn_pfp: Pain around or behind the kneecap (Patellofemoral pain)",
+   "kn_runner: Sore knee after running too much (Running-related knee overload without structural damage)",
+   "kn_tilt: Kneecap pulling to the outside (Lateral patellar compression syndrome, patellar maltracking)",
+   "kn_fatpad: Pinched fat pad below the kneecap (Infrapatellar fat pad (Hoffa) syndrome)",
+   "kn_pat_ten: Jumper's knee (Patellar tendinopathy, long-standing)"
+  ]
+ },
+ {
+  "id": "PMC13829995",
+  "age": 24,
+  "sex": "m",
+  "says": "A 24-year-old who has run for years on roads has had a sharp pain on the outer side of the right knee for six months. It builds the longer he runs, is worse downhill and on weeks with more distance, and strangely is worse at a slow jog than when sprinting. He can cover it with one finger: a bony bump just below the joint on the outer front of the shin. The knee moves fully, is not swollen and feels stable. Filmed from behind, his feet land on or across the middle line, and his right leg measures a little shorter.",
+  "reader_1": [
+   "kn_itb: Pain on the outer knee when running (Iliotibial band syndrome)",
+   "kn_runner: Sore knee after running too much (Running-related knee overload without structural damage)",
+   "kn_ptfj: Sore joint at the outer shin top (Proximal tibiofibular joint sprain or instability)",
+   "kn_men_lat_wear: Worn outer meniscus (Degenerative lateral meniscal tear)",
+   "kn_ham_out: Sore cord at the outer back knee (Distal biceps femoris tendinopathy)"
+  ],
+  "reader_2": [
+   "kn_itb: Pain on the outer knee when running (Iliotibial band syndrome)",
+   "kn_popliteus: Pain at the outer back knee corner (Popliteus tendinopathy)",
+   "kn_ham_out: Sore cord at the outer back knee (Distal biceps femoris tendinopathy)",
+   "kn_tilt: Kneecap pulling to the outside (Lateral patellar compression syndrome, patellar maltracking)",
+   "kn_ptfj: Sore joint at the outer shin top (Proximal tibiofibular joint sprain or instability)"
+  ]
+ },
+ {
+  "id": "PMC11417438",
+  "age": 22,
+  "sex": "m",
+  "says": "A 22-year-old took up running half a year ago, four or five days a week on hard concrete. Pain began along the inner edge of both shin bones after about a kilometre. He rested four days and it came back after 700 metres. He pushed on for two or three weeks, then had to stop altogether. Now even walking hurts there, 8 out of 10, and pressing along the inner shin is very sore on both sides. His calves are tight and the ankles do not bend up as far as they should. Rest calms it, but it returns as soon as he runs.",
+  "reader_1": [
+   "sn_mtss: Shin splints (Medial tibial stress syndrome)",
+   "sn_cecs_post: Exercise pressure pain, deep in the calf (Chronic exertional compartment syndrome, deep posterior)",
+   "sn_cecs_ant: Exercise pressure pain, front of the shin (Chronic exertional compartment syndrome, anterior and lateral)",
+   "sn_tib_ant: Overworked front shin muscle (Tibialis anterior overload or strain)",
+   "sn_tib_stress: Stress injury of the inner shin bone (Posteromedial tibial stress fracture)"
+  ],
+  "reader_2": [
+   "sn_mtss: Shin splints (Medial tibial stress syndrome)",
+   "sn_tib_stress: Stress injury of the inner shin bone (Posteromedial tibial stress fracture)",
+   "sn_cecs_post: Exercise pressure pain, deep in the calf (Chronic exertional compartment syndrome, deep posterior)",
+   "sn_soleus_strain: Strained deep calf muscle (Soleus strain)",
+   "sn_tib_ant: Overworked front shin muscle (Tibialis anterior overload or strain)"
+  ]
+ },
+ {
+  "id": "PMC13005906",
+  "age": 40,
+  "sex": "m",
+  "says": "A 40-year-old man has had pain for a long time in the front of the left foot. It burns and goes numb between the bases of the third and fourth toes. He can point to the exact place, and pressing deep between those two bones brings on just the pain he knows. Wider, softer shoes made no difference. Nothing about his work or health explains it, and there was no injury. A nerve test he had earlier was normal and he has already seen other doctors without getting better.",
+  "reader_1": [
+   "nv_morton: Pinched nerve between the toes (Interdigital neuroma (Morton))",
+   "ft_metatarsalgia: Sore, overloaded ball of the foot (Mechanical metatarsalgia)",
+   "ft_plantar_plate: Torn cushion plate under the second toe (Plantar plate tear, second toe joint instability)",
+   "nv_lat_plantar: Tingling outer sole and small toes (Lateral plantar nerve entrapment)",
+   "ft_mt_stress: Stress fracture in the front foot (Metatarsal stress fracture, second to fourth)"
+  ],
+  "reader_2": [
+   "nv_morton: Pinched nerve between the toes (Interdigital neuroma (Morton))",
+   "ft_plantar_plate: Torn cushion plate under the second toe (Plantar plate tear, second toe joint instability)",
+   "ft_corn: Corns and hard skin (Corn, callus)",
+   "ft_sesamoid: Sore little bones under the big toe (Sesamoiditis)",
+   "ft_rest_pain: Foot pain from too little blood (Chronic limb-threatening ischaemia, rest pain)"
+  ]
+ },
+ {
+  "id": "PMC12268303",
+  "age": 60,
+  "sex": "f",
+  "says": "A 60-year-old woman, treated in the past for cancer of the ovary, has had pain under the ball of one foot for about a year. It sits between the second, third and fourth toes and feels like an electric shock. Walking, running and narrow shoes bring it on, and it feels as if there is something lying in the shoe. Pressing there hurts 8 out of 10, and squeezing the front of the foot together brings on the shock with a click. The bones at the base of the toes seem to have dropped towards the sole.",
+  "reader_1": [
+   "ft_plantar_plate: Torn cushion plate under the second toe (Plantar plate tear, second toe joint instability)",
+   "nv_morton: Pinched nerve between the toes (Interdigital neuroma (Morton))",
+   "ft_hammer: Bent, clawed smaller toes (Hammer toe, claw toe, mallet toe)",
+   "ft_corn: Corns and hard skin (Corn, callus)",
+   "ft_metatarsalgia: Sore, overloaded ball of the foot (Mechanical metatarsalgia)"
+  ],
+  "reader_2": [
+   "nv_morton: Pinched nerve between the toes (Interdigital neuroma (Morton))",
+   "ft_metatarsalgia: Sore, overloaded ball of the foot (Mechanical metatarsalgia)",
+   "ft_plantar_plate: Torn cushion plate under the second toe (Plantar plate tear, second toe joint instability)",
+   "nv_chemo: Numb hands and feet after cancer medicine (Chemotherapy-induced peripheral neuropathy)",
+   "ft_ra_fore: Swollen balls of both feet (Forefoot synovitis from inflammatory arthritis)"
+  ]
+ },
+ {
+  "id": "PMC12121967",
+  "age": 57,
+  "sex": "f",
+  "says": "A 57-year-old woman who smokes, takes thyroid tablets and uses a steroid inhaler for asthma stepped off a low footstep at home and felt pain in the left heel. There was no real fall. It is a deep ache right over the heel bone, most on the inner back part, with slight redness. It gets worse the more she stands and walks, and it is not especially bad with the first steps in the morning. She was told it was a soft tissue injury and sent home, but a week later it was worse with some swelling. She hardly exercises.",
+  "reader_1": [
+   "ft_calc_stress: Stress crack in the heel bone (Calcaneal stress fracture)",
+   "ft_fatpad: Thin or bruised heel cushion (Heel fat pad syndrome)",
+   "ft_plantar_fasc: Plantar heel pain (Plantar fasciitis, plantar fasciopathy)",
+   "nv_baxter: Heel pain from a pinched small nerve (Baxter neuropathy, first branch of the lateral plantar nerve)",
+   "an_retrocalc: Inflamed bursa behind the heel (Retrocalcaneal bursitis)"
+  ],
+  "reader_2": [
+   "ft_calc_stress: Stress crack in the heel bone (Calcaneal stress fracture)",
+   "sn_cellulitis: Skin infection of the lower leg (Cellulitis, erysipelas)",
+   "an_retrocalc: Inflamed bursa behind the heel (Retrocalcaneal bursitis)",
+   "ft_mt_stress: Stress fracture in the front foot (Metatarsal stress fracture, second to fourth)",
+   "ft_fifth_base: Chipped bone at the outer foot (Avulsion fracture of the fifth metatarsal base)"
+  ]
+ },
+ {
+  "id": "PMC10239071",
+  "age": 22,
+  "sex": "m",
+  "says": "A 22-year-old footballer jumped for a ball and, as he landed, felt something pop under his right foot with a sharp pain through the sole and heel. He could not put weight on it and had to leave the pitch. The sole is now swollen and bruised, and pressing along it is very sore. Bending the big toe up stretches the sole and hurts badly. The ankle still moves fully and does not feel loose. He has high arches. He never had heel pain or injections in that foot before.",
+  "reader_1": [
+   "ft_fascia_tear: Torn band under the foot (Plantar fascia rupture)",
+   "ft_lisfranc: Hidden midfoot sprain or break (Lisfranc injury)",
+   "ft_fifth_base: Chipped bone at the outer foot (Avulsion fracture of the fifth metatarsal base)",
+   "sn_calf_tear: Torn calf muscle (Medial gastrocnemius tear, grade 2 to 3 (tennis leg))",
+   "an_sprain_high: High ankle sprain (Syndesmosis injury)"
+  ],
+  "reader_2": [
+   "ft_fascia_tear: Torn band under the foot (Plantar fascia rupture)",
+   "ft_plantar_fasc: Plantar heel pain (Plantar fasciitis, plantar fasciopathy)",
+   "ft_calc_stress: Stress crack in the heel bone (Calcaneal stress fracture)",
+   "ft_turf_toe: Big toe bent back too far (Turf toe, plantar plate sprain of the big toe)",
+   "ft_lisfranc: Hidden midfoot sprain or break (Lisfranc injury)"
+  ]
+ },
+ {
+  "id": "PMC8916200",
+  "age": 32,
+  "sex": "f",
+  "says": "A 32-year-old woman fell off a bike a year ago and scraped the front of her left knee. For the last ten months a dull ache, about 5 out of 10, has come and gone at the front of that knee, just below and to the outer side of the kneecap. She managed it with painkillers and nobody could name it. Now it is there more often. Kneeling, heavy work, and bending or straightening the knee right to the end all hurt. Beside the old scar there is a small puffy patch that is a little pink and warm, and one spot there is quite sore when pressed. She has never had a job on her knees.",
+  "reader_1": [
+   "kn_burs_infra: Swollen cushion below the kneecap (Infrapatellar bursitis, superficial or deep)",
+   "kn_fatpad: Pinched fat pad below the kneecap (Infrapatellar fat pad (Hoffa) syndrome)",
+   "kn_burs_pre: Swollen cushion in front of the kneecap (Prepatellar bursitis, not infected)",
+   "nv_infrapatellar: Numb patch beside the kneecap after surgery (Infrapatellar branch neuropathy)",
+   "kn_burs_sept: Infected cushion in front of the kneecap (Septic prepatellar bursitis)"
+  ],
+  "reader_2": [
+   "kn_burs_pre: Swollen cushion in front of the kneecap (Prepatellar bursitis, not infected)",
+   "kn_burs_infra: Swollen cushion below the kneecap (Infrapatellar bursitis, superficial or deep)",
+   "kn_burs_sept: Infected cushion in front of the kneecap (Septic prepatellar bursitis)",
+   "kn_fatpad: Pinched fat pad below the kneecap (Infrapatellar fat pad (Hoffa) syndrome)",
+   "kn_after_acl: First months after cross ligament surgery (Early rehabilitation after anterior cruciate ligament reconstruction)"
+  ]
+ },
+ {
+  "id": "PMC11550630",
+  "age": 28,
+  "sex": "m",
+  "says": "A 28-year-old man hurt his left knee playing cricket a year ago. For eight months he has had pain on the inner side with a swelling that started small and has slowly grown to about the size of a small egg. It is firm, does not slide about, and is neither red nor hot. The whole knee is a bit puffy too. Going up and down stairs is the worst. Pressing right along the inner joint gap is sore and he cannot quite bend the knee as far as the other one. The knee does not feel loose. He is otherwise well.",
+  "reader_1": [
+   "kn_men_med_tear: Fresh tear of the inner meniscus (Acute traumatic medial meniscal tear)",
+   "kn_pvns: Slowly swelling knee in a younger adult (Tenosynovial giant cell tumour (PVNS) of the knee)",
+   "kn_men_med_wear: Worn inner meniscus (Degenerative medial meniscal tear)",
+   "kn_pes: Sore spot below the inner knee (Pes anserine bursitis or tendinopathy)",
+   "kn_tumour: Growing lump or bone pain in youth (Bone tumour near the knee (osteosarcoma, Ewing sarcoma))"
+  ],
+  "reader_2": [
+   "kn_plica: Pinched fold on the inner kneecap (Medial plica syndrome)",
+   "kn_oa_med_late: Strong wear of the inner knee (Medial tibiofemoral osteoarthritis, severe)",
+   "kn_men_med_wear: Worn inner meniscus (Degenerative medial meniscal tear)",
+   "kn_pvns: Slowly swelling knee in a younger adult (Tenosynovial giant cell tumour (PVNS) of the knee)",
+   "kn_men_med_tear: Fresh tear of the inner meniscus (Acute traumatic medial meniscal tear)"
+  ]
+ },
+ {
+  "id": "PMC12974987",
+  "age": 19,
+  "sex": "m",
+  "says": "A 19-year-old college basketball player has had a dull ache just below the right kneecap for two months, and it is getting worse. There was no injury, and the knee does not lock or give way. Running, squats, jumping and above all straightening the leg bring it on, and the last few degrees of straightening are now missing. It is a little sore when he presses beside the tendon below the kneecap. The knee is not swollen. Anti-inflammatory tablets, physiotherapy and training less have hardly changed it.",
+  "reader_1": [
+   "kn_pat_ten: Jumper's knee (Patellar tendinopathy, long-standing)",
+   "kn_pat_ten_new: Freshly overloaded kneecap tendon (Reactive patellar tendinopathy)",
+   "kn_fatpad: Pinched fat pad below the kneecap (Infrapatellar fat pad (Hoffa) syndrome)",
+   "kn_pfp: Pain around or behind the kneecap (Patellofemoral pain)",
+   "kn_stress: Stress crack near the knee (Stress fracture of the proximal tibia or femoral condyle)"
+  ],
+  "reader_2": [
+   "kn_fatpad: Pinched fat pad below the kneecap (Infrapatellar fat pad (Hoffa) syndrome)",
+   "kn_pat_ten: Jumper's knee (Patellar tendinopathy, long-standing)",
+   "kn_pat_ten_new: Freshly overloaded kneecap tendon (Reactive patellar tendinopathy)",
+   "kn_pvns: Slowly swelling knee in a younger adult (Tenosynovial giant cell tumour (PVNS) of the knee)",
+   "kn_loose: Loose piece floating in the knee (Intra-articular loose body)"
+  ]
+ },
+ {
+  "id": "PMC9975902",
+  "age": 83,
+  "sex": "f",
+  "says": "An 83-year-old woman with diabetes and a larger body had a very strong pain start all at once on the inner side of her right knee, without any fall or twist. That was fifteen months ago and it is still 8 out of 10. Standing and walking make it far worse, so she uses a crutch and needs someone beside her, and she needs help with daily chores. She holds the knee slightly bent. The inner joint line is sore to press, it hurts when someone else moves the knee, and it neither bends nor straightens all the way. It is not swollen, red or hot.",
+  "reader_1": [
+   "kn_oa_med_late: Strong wear of the inner knee (Medial tibiofemoral osteoarthritis, severe)",
+   "kn_sifk: Tired bone that cracked under the joint (Subchondral insufficiency fracture of the knee (SIFK, SONK))",
+   "kn_men_root: Meniscus torn off at the back (Medial meniscus posterior root tear)",
+   "kn_tkr_stiff: New knee that will not bend (Stiffness (arthrofibrosis) after total knee replacement)",
+   "kn_men_med_wear: Worn inner meniscus (Degenerative medial meniscal tear)"
+  ],
+  "reader_2": [
+   "kn_sifk: Tired bone that cracked under the joint (Subchondral insufficiency fracture of the knee (SIFK, SONK))",
+   "kn_men_root: Meniscus torn off at the back (Medial meniscus posterior root tear)",
+   "kn_oa_med_late: Strong wear of the inner knee (Medial tibiofemoral osteoarthritis, severe)",
+   "kn_oa_med: Early wear of the inner knee (Medial tibiofemoral osteoarthritis, mild to moderate)",
+   "kn_men_med_wear: Worn inner meniscus (Degenerative medial meniscal tear)"
+  ]
+ },
+ {
+  "id": "PMC13835446",
+  "age": 17,
+  "sex": "f",
+  "says": "A 17-year-old gymnast felt a sudden sharp pain high at the back of the left thigh in the middle of an exercise. It is swollen and extremely tender up there, close to the bone she sits on, and stretching the back of the leg hurts a lot. The day before nothing was wrong.",
+  "reader_1": [
+   "hp_avulsion_sitbone: Teen's sit bone pulled off (Ischial tuberosity avulsion (apophyseal))",
+   "th_ham_strain3: Badly torn hamstring (Hamstring tear, grade 3 or through the inner tendon)",
+   "th_ham_avulsion: Hamstring torn off the sit bone (Proximal hamstring tendon avulsion in an adult)",
+   "th_ham_strain2: Torn hamstring fibres (Hamstring strain, grade 2)",
+   "hp_growth_pull: Sore growth plate at the hip (Apophysitis of the iliac crest, ASIS, AIIS or ischium)"
+  ],
+  "reader_2": [
+   "hp_avulsion_sitbone: Teen's sit bone pulled off (Ischial tuberosity avulsion (apophyseal))",
+   "th_ham_avulsion: Hamstring torn off the sit bone (Proximal hamstring tendon avulsion in an adult)",
+   "th_ham_strain2: Torn hamstring fibres (Hamstring strain, grade 2)",
+   "th_ham_strain3: Badly torn hamstring (Hamstring tear, grade 3 or through the inner tendon)",
+   "hp_avulsion_front: Teen's front hip bone pulled off (Avulsion of the anterior iliac spine (ASIS or AIIS))"
+  ]
+ },
+ {
+  "id": "PMC13062347",
+  "age": 40,
+  "sex": "m",
+  "says": "A 40-year-old man with a larger body and psoriasis was woken by a violent cramp in his calf that held on for about fifteen minutes. He had not done anything hard in the days before. A month earlier he had started a daily stimulant tablet for attention problems. The next day the calf was more painful, swollen and bruised along the inner side. Pulling the foot up hurts, much more when the knee is straight. The inner upper belly of the calf is sore to press, but squeezing it still makes the foot move. After some days it is slowly settling.",
+  "reader_1": [
+   "sn_calf_tear: Torn calf muscle (Medial gastrocnemius tear, grade 2 to 3 (tennis leg))",
+   "sn_calf_strain: Pulled calf muscle, mild (Gastrocnemius strain, grade 1)",
+   "sn_dvt: Blood clot in the calf vein (Deep vein thrombosis of the leg)",
+   "sn_cramp_night: Night cramps in the calf (Nocturnal leg cramps)",
+   "kn_baker_burst: Burst fluid lump behind the knee (Ruptured popliteal cyst)"
+  ],
+  "reader_2": [
+   "kn_baker_burst: Burst fluid lump behind the knee (Ruptured popliteal cyst)",
+   "sn_plantaris: Torn thin tendon in the calf (Plantaris tendon rupture)",
+   "sn_calf_tear: Torn calf muscle (Medial gastrocnemius tear, grade 2 to 3 (tennis leg))",
+   "sn_calf_strain: Pulled calf muscle, mild (Gastrocnemius strain, grade 1)",
+   "kn_gastroc: Sore calf muscle top behind the knee (Proximal gastrocnemius strain or tendinopathy)"
+  ]
+ },
+ {
+  "id": "PMC8500391",
+  "age": 51,
+  "sex": "m",
+  "says": "A 51-year-old man who skates as an ice hockey referee has had nine months of growing pain and swelling at the front and inner side of both ankles. Skating is the worst and he has started to turn down games. Pulling the foot up against his hand brings on the pain, and pressing across the front of the ankle is sore on both sides. On the right he can feel a small knot, about a centimetre, in the cord that lifts the foot. His calves are very short. Arch supports, stretching, strengthening and later a boot did not help, and it now reaches 8 out of 10.",
+  "reader_1": [
+   "an_tibant_tendon: Sore tendon in front of ankle (Tibialis anterior tendinopathy)",
+   "an_imp_ant: Pinching at the front of the ankle (Anterior ankle impingement, bony)",
+   "an_tibpost: Sore tendon at the inner ankle (Tibialis posterior tendinopathy, stage 1)",
+   "ft_ext_tendon: Sore tendons on top of the foot (Extensor tendinopathy of the foot)",
+   "an_tibant_rupture: Torn tendon that lifts the foot (Tibialis anterior tendon rupture)"
+  ],
+  "reader_2": [
+   "an_tibant_tendon: Sore tendon in front of ankle (Tibialis anterior tendinopathy)",
+   "an_ach_insert: Sore Achilles where it meets the heel (Insertional Achilles tendinopathy)",
+   "an_imp_ant: Pinching at the front of the ankle (Anterior ankle impingement, bony)",
+   "an_tibpost: Sore tendon at the inner ankle (Tibialis posterior tendinopathy, stage 1)",
+   "an_fhl: Sore big toe tendon behind the ankle (Flexor hallucis longus tendinopathy)"
+  ]
+ },
+ {
+  "id": "PMC13750469",
+  "age": 13,
+  "sex": "m",
+  "says": "A 13-year-old boy fell and his foot was forced outward and turned. In the months after, the arch of that foot sank until it was flat on the floor, the heel leaned outward and the front of the foot pointed away from the midline. It does not hurt. Seen from behind, more toes show on that side than on the other. He cannot rise on his toes on that foot alone. He cannot turn the sole inward by himself, but someone else can move the foot everywhere without pain and can push the arch back into shape. He was not flat-footed before.",
+  "reader_1": [
+   "ft_flat_adult: Tired, sore flat feet (Symptomatic flexible flat foot)",
+   "an_tibpost_flat: Arch that is dropping in an adult (Progressive collapsing foot, tibialis posterior dysfunction stage 2 or later)",
+   "ft_weak: Weak small foot muscles (Intrinsic foot muscle weakness)",
+   "ft_lisfranc: Hidden midfoot sprain or break (Lisfranc injury)",
+   "an_sprain_medial: Sprain of the inner ankle (Deltoid ligament sprain)"
+  ],
+  "reader_2": [
+   "an_tibpost_flat: Arch that is dropping in an adult (Progressive collapsing foot, tibialis posterior dysfunction stage 2 or later)",
+   "an_sprain_medial: Sprain of the inner ankle (Deltoid ligament sprain)",
+   "an_tibpost: Sore tendon at the inner ankle (Tibialis posterior tendinopathy, stage 1)",
+   "ft_coalition: Two foot bones grown together (Tarsal coalition)",
+   "ft_flat_adult: Tired, sore flat feet (Symptomatic flexible flat foot)"
+  ]
+ },
+ {
+  "id": "PMC13366247",
+  "age": 31,
+  "sex": "f",
+  "says": "A 31-year-old sports teacher has had pain deep at the back of the right ankle for over a year. It crept in with no injury. Sprinting, running uphill, jumping and anything that points the foot fully down set it off. Rest helps a bit, but it returns as soon as she trains again and she has given up her sport. When someone else pushes her foot down as far as it goes, that is exactly the pain. It is sore to press in the hollow just in front of the big heel tendon, not on the tendon. The ankle feels firm. Three months of rest, tablets, a brace and physiotherapy made little difference.",
+  "reader_1": [
+   "ft_nav_stress: Stress crack in the midfoot bone (Navicular stress fracture)",
+   "an_ach_mid: Long-standing sore Achilles, middle part (Midportion Achilles tendinopathy)",
+   "an_imp_post: Pinching at the back of the ankle (Posterior ankle impingement, os trigonum)",
+   "an_fhl: Sore big toe tendon behind the ankle (Flexor hallucis longus tendinopathy)",
+   "an_medmal_stress: Stress fracture of the inner ankle bone (Medial malleolus stress fracture, high risk)"
+  ],
+  "reader_2": [
+   "an_imp_post: Pinching at the back of the ankle (Posterior ankle impingement, os trigonum)",
+   "an_fhl: Sore big toe tendon behind the ankle (Flexor hallucis longus tendinopathy)",
+   "an_retrocalc: Inflamed bursa behind the heel (Retrocalcaneal bursitis)",
+   "an_ach_insert: Sore Achilles where it meets the heel (Insertional Achilles tendinopathy)",
+   "an_subtalar_oa: Worn joint under the ankle (Subtalar osteoarthritis)"
+  ]
+ },
+ {
+  "id": "PMC13412154",
+  "age": 28,
+  "sex": "m",
+  "says": "A professional footballer in his late twenties rolled his right foot inward with the toes pointing down during a match, with nobody touching him. The outer ankle and the outer edge of the sole hurt at once, and three days later it is still puffy and he needs crutches. He had small sprains before, but always recovered. This time the sore line runs behind the outer ankle bone and under the outer edge of the foot by the little toe side, not in front of the ankle bone. Pushing the foot down and out against a hand hurts. There is no bruise and nothing snaps over the bone. His heels lean inward when he stands.",
+  "reader_1": [
+   "an_sprain_mild: Ankle sprain, mild to moderate (Lateral ankle sprain, anterior talofibular ligament, grade 1 to 2)",
+   "an_peroneal_tear: Split tendon at the outer ankle (Peroneal tendon tear, fibularis brevis)",
+   "ft_fifth_base: Chipped bone at the outer foot (Avulsion fracture of the fifth metatarsal base)",
+   "an_sprain_severe: Ankle sprain with torn outer ligaments (Lateral ankle sprain, grade 3, talofibular and calcaneofibular ligaments)",
+   "an_peroneal: Sore tendons at the outer ankle (Peroneal tendinopathy)"
+  ],
+  "reader_2": [
+   "an_peroneal_tear: Split tendon at the outer ankle (Peroneal tendon tear, fibularis brevis)",
+   "an_peroneal: Sore tendons at the outer ankle (Peroneal tendinopathy)",
+   "an_sprain_mild: Ankle sprain, mild to moderate (Lateral ankle sprain, anterior talofibular ligament, grade 1 to 2)",
+   "ft_cuboid: Sore outer midfoot after a twist (Cuboid syndrome)",
+   "ft_fifth_base: Chipped bone at the outer foot (Avulsion fracture of the fifth metatarsal base)"
+  ]
+ },
+ {
+  "id": "PMC10536627",
+  "age": 15,
+  "sex": "f",
+  "says": "A 15-year-old girl has played football for three years and has had pain on the inner side of the left foot for over a year. The sore place is a hard bony point on the inner edge, a little in front of and below the inner ankle. It hurts when she puts weight on the foot, and she can do everyday things but hardly any sport. Pressing the bony point is just the pain. Her arch is not flat. Insoles, tablets and physiotherapy for more than a year helped only partly.",
+  "reader_1": [
+   "ft_accessory_nav: Sore extra bone, inner foot (Symptomatic accessory navicular)",
+   "ft_fifth_jones: Slow-healing crack, outer foot bone (Jones or proximal shaft stress fracture, fifth metatarsal)",
+   "ft_freiberg: Flattened toe bone head (Freiberg disease)",
+   "ft_mt_stress: Stress fracture in the front foot (Metatarsal stress fracture, second to fourth)",
+   "ft_sesamoid: Sore little bones under the big toe (Sesamoiditis)"
+  ],
+  "reader_2": [
+   "ft_accessory_nav: Sore extra bone, inner foot (Symptomatic accessory navicular)",
+   "an_tibpost: Sore tendon at the inner ankle (Tibialis posterior tendinopathy, stage 1)",
+   "ft_nav_stress: Stress crack in the midfoot bone (Navicular stress fracture)",
+   "ft_coalition: Two foot bones grown together (Tarsal coalition)",
+   "an_sprain_medial: Sprain of the inner ankle (Deltoid ligament sprain)"
+  ]
+ },
+ {
+  "id": "PMC11044192",
+  "age": 19,
+  "sex": "f",
+  "says": "A 19-year-old badminton player turned her right ankle over while playing. The outer side hurt straight away. She rested a week, went back to play and did exactly the same thing again, this time with much more pain and swelling. Hot water made it swell more and she found it hard to walk. It has now been over two months, with a brace for a month and then ultrasound treatment, and it is still puffy around the outer ankle bone. It hurts 8 out of 10 when she is active and 3 at rest. Turning the sole inward with the toes down is the worst. The ankle is stiffer and weaker than the other.",
+  "reader_1": [
+   "an_sprain_severe: Ankle sprain with torn outer ligaments (Lateral ankle sprain, grade 3, talofibular and calcaneofibular ligaments)",
+   "an_sprain_mild: Ankle sprain, mild to moderate (Lateral ankle sprain, anterior talofibular ligament, grade 1 to 2)",
+   "an_talus_process: Hidden break below the outer ankle (Lateral talar process fracture)",
+   "an_sprain_high: High ankle sprain (Syndesmosis injury)",
+   "an_imp_soft: Pinched soft tissue after a sprain (Anterolateral ankle impingement)"
+  ],
+  "reader_2": [
+   "an_sprain_mild: Ankle sprain, mild to moderate (Lateral ankle sprain, anterior talofibular ligament, grade 1 to 2)",
+   "an_sprain_severe: Ankle sprain with torn outer ligaments (Lateral ankle sprain, grade 3, talofibular and calcaneofibular ligaments)",
+   "an_cai: Ankle that keeps giving way (Chronic ankle instability)",
+   "an_ocd: Damaged cartilage inside the ankle (Osteochondral lesion of the talus)",
+   "an_peroneal_tear: Split tendon at the outer ankle (Peroneal tendon tear, fibularis brevis)"
+  ]
+ },
+ {
+  "id": "PMC12352482",
+  "age": 56,
+  "sex": "f",
+  "says": "A 56-year-old woman has had electric shocks over the top of her left foot for six months, and they have grown stronger until they are there all the time. Three months after they began she found a lump at the front outer side of the ankle. It is firm, about as big as a hazelnut with three small bulges, and hardly moves. Tapping on it sends a shock into the foot. She has not lost any feeling or strength, and there was no injury.",
+  "reader_1": [
+   "nv_deep_fibular: Pinched nerve on top of the foot (Deep fibular (peroneal) nerve entrapment, anterior tarsal tunnel)",
+   "nv_sup_fibular: Burning lower outer shin and foot top (Superficial fibular (peroneal) nerve entrapment)",
+   "ft_midfoot_oa: Worn joints of the middle foot (Midfoot osteoarthritis)",
+   "ft_hammer: Bent, clawed smaller toes (Hammer toe, claw toe, mallet toe)",
+   "nv_tarsal: Burning sole from inner ankle nerve (Tarsal tunnel syndrome, tibial nerve)"
+  ],
+  "reader_2": [
+   "nv_sup_fibular: Burning lower outer shin and foot top (Superficial fibular (peroneal) nerve entrapment)",
+   "nv_deep_fibular: Pinched nerve on top of the foot (Deep fibular (peroneal) nerve entrapment, anterior tarsal tunnel)",
+   "nv_sural: Burning outer ankle and foot edge (Sural neuropathy or entrapment)",
+   "sn_tumour: Growth in the leg bone or muscle (Bone tumour or soft tissue sarcoma of the leg)",
+   "ft_ext_tendon: Sore tendons on top of the foot (Extensor tendinopathy of the foot)"
+  ]
+ },
+ {
+  "id": "PMC6154829",
+  "age": 47,
+  "sex": "m",
+  "says": "A 47-year-old man with a joint disease that has already stiffened his elbow and swollen his wrist now has a painful, swollen, red right calf, 8 out of 10. The skin over it keeps itching. Pulling the foot up hurts in the calf. The right knee is full of fluid and does not bend as far as it should, while the left knee is not swollen. He has not hurt the leg.",
+  "reader_1": [
+   "kn_baker_burst: Burst fluid lump behind the knee (Ruptured popliteal cyst)",
+   "sn_dvt: Blood clot in the calf vein (Deep vein thrombosis of the leg)",
+   "sn_cellulitis: Skin infection of the lower leg (Cellulitis, erysipelas)",
+   "kn_inflam: Swollen knee from joint inflammation disease (Inflammatory arthritis of the knee (rheumatoid, psoriatic, reactive))"
+  ],
+  "reader_2": [
+   "kn_baker_burst: Burst fluid lump behind the knee (Ruptured popliteal cyst)",
+   "sn_calf_tear: Torn calf muscle (Medial gastrocnemius tear, grade 2 to 3 (tennis leg))",
+   "sn_dvt: Blood clot in the calf vein (Deep vein thrombosis of the leg)",
+   "kn_gout: Gout attack in the knee (Gout flare of the knee)",
+   "an_retrocalc: Inflamed bursa behind the heel (Retrocalcaneal bursitis)"
+  ]
+ },
+ {
+  "id": "PMC526763",
+  "age": 42,
+  "sex": "m",
+  "says": "A 42-year-old former semi-professional footballer was tackled hard on the back of the right lower leg ten days ago. There was no pop or tear and he finished the match with only slight discomfort. On the third day the knee and calf became very painful when he walked. A doctor called it a soft tissue injury. The calf is now extremely sore to press and clearly thicker than the other one, about 3 cm around. The knee is a little swollen, and behind it there is a bruise and a lump. Nobody in his family has had clots and he has been up and about.",
+  "reader_1": [
+   "sn_dvt: Blood clot in the calf vein (Deep vein thrombosis of the leg)",
+   "kn_baker_burst: Burst fluid lump behind the knee (Ruptured popliteal cyst)",
+   "sn_calf_tear: Torn calf muscle (Medial gastrocnemius tear, grade 2 to 3 (tennis leg))",
+   "sn_contusion: Bruised shin or calf (Contusion of the lower leg)",
+   "sn_acs: Dangerous pressure in the lower leg (Acute compartment syndrome of the leg)"
+  ],
+  "reader_2": [
+   "kn_baker_burst: Burst fluid lump behind the knee (Ruptured popliteal cyst)",
+   "th_dead_leg_bad: Deep thigh bleed after a knock (Severe quadriceps contusion with haematoma)",
+   "sn_calf_tear: Torn calf muscle (Medial gastrocnemius tear, grade 2 to 3 (tennis leg))",
+   "sn_acs: Dangerous pressure in the lower leg (Acute compartment syndrome of the leg)",
+   "sn_contusion: Bruised shin or calf (Contusion of the lower leg)"
+  ]
+ },
+ {
+  "id": "PMC12579355",
+  "age": 79,
+  "sex": "f",
+  "says": "A 79-year-old woman who smokes a little has had pain in her right heel for two years. She was told it was an ordinary strain under the heel and had injections in the foot, but it never went away. Now the back half of the foot is swollen and red from the heel to the middle, pressing there is sore, and she cannot get a shoe on because of the pain. The ankle itself still moves normally and the feeling in the foot is normal. She has worn-out joints and two new hips, and takes regular pain medicine.",
+  "reader_1": [
+   "gb_bone_infect: Infection inside a bone (Osteomyelitis)",
+   "ft_calc_stress: Stress crack in the heel bone (Calcaneal stress fracture)",
+   "gb_bone_mets: Cancer that has spread to a bone (Bone metastases)",
+   "sn_cellulitis: Skin infection of the lower leg (Cellulitis, erysipelas)",
+   "ft_charcot: Hot, swollen foot with numb nerves (Charcot foot, neuro-osteoarthropathy)"
+  ],
+  "reader_2": [
+   "an_haglund: Bony bump at the heel back (Haglund deformity)",
+   "an_skin_bursa: Sore swelling under the heel skin (Superficial calcaneal bursitis (pump bump))",
+   "an_retrocalc: Inflamed bursa behind the heel (Retrocalcaneal bursitis)",
+   "an_ach_insert: Sore Achilles where it meets the heel (Insertional Achilles tendinopathy)",
+   "ft_ingrown: Ingrown toenail (Onychocryptosis)"
+  ]
+ },
+ {
+  "id": "PMC12596947",
+  "age": 55,
+  "sex": "m",
+  "says": "A 55-year-old man was climbing a mountain two weeks ago when he came down hard on a pointed rock with his left foot. There was a sharp stab that soon faded. Since then every step gives a pinprick under the outer front of the foot, sometimes spreading across the sole. The moment he lifts the foot or rests, the pain is gone. He has had heel pain before that went away with rest, but this is further forward. Two weeks of staying at home changed nothing. There is no swelling and pressing with a finger is not sore. Under a good light there is a tiny flat black dot in the skin.",
+  "reader_1": [
+   "ft_wart: Wart under the foot (Plantar wart)",
+   "ft_corn: Corns and hard skin (Corn, callus)",
+   "ft_metatarsalgia: Sore, overloaded ball of the foot (Mechanical metatarsalgia)",
+   "nv_morton: Pinched nerve between the toes (Interdigital neuroma (Morton))",
+   "ft_mt_stress: Stress fracture in the front foot (Metatarsal stress fracture, second to fourth)"
+  ],
+  "reader_2": [
+   "ft_wart: Wart under the foot (Plantar wart)",
+   "ft_metatarsalgia: Sore, overloaded ball of the foot (Mechanical metatarsalgia)",
+   "nv_morton: Pinched nerve between the toes (Interdigital neuroma (Morton))",
+   "ft_fifth_base: Chipped bone at the outer foot (Avulsion fracture of the fifth metatarsal base)",
+   "ft_corn: Corns and hard skin (Corn, callus)"
+  ]
+ },
+ {
+  "id": "PMC12399844",
+  "age": 32,
+  "sex": "f",
+  "says": "A 32-year-old office worker was carrying an awkward, unbalanced load and twisted sharply on her right leg. At once she had a very strong pain on the inner side of the knee. She can hardly move the knee and cannot put weight on it. Walking, squatting, kneeling and stairs all hurt. The inner joint line is sore when pressed, and bending the knee fully while turning the shin brings on the pain. The knee is not blown up with fluid. She never had trouble with it before. At work she sits with bent knees for about ten hours a day.",
+  "reader_1": [
+   "kn_men_med_tear: Fresh tear of the inner meniscus (Acute traumatic medial meniscal tear)",
+   "kn_mcl_1: Slightly stretched inner knee ligament (Medial collateral ligament sprain, grade 1)",
+   "kn_men_locked: Knee stuck after a twist (Locked knee, bucket-handle meniscal tear)",
+   "kn_mcl_2: Partly torn inner knee ligament (Medial collateral ligament injury, grade 2)",
+   "kn_sprain: Twisted knee without big damage (Minor knee sprain)"
+  ],
+  "reader_2": [
+   "kn_pat_disloc: Kneecap popped out for the first time (Acute first-time lateral patellar dislocation)",
+   "kn_men_med_tear: Fresh tear of the inner meniscus (Acute traumatic medial meniscal tear)",
+   "kn_mcl_3: Fully torn inner knee ligament (Medial collateral ligament rupture, grade 3)",
+   "kn_men_locked: Knee stuck after a twist (Locked knee, bucket-handle meniscal tear)",
+   "kn_fx_patella: Broken kneecap (Patellar fracture)"
+  ]
+ },
+ {
+  "id": "PMC13792323",
+  "age": 78,
+  "sex": "f",
+  "says": "A 78-year-old woman who still cycles has had pain in both knees for five years, the left worse than the right. It has slowly crept up to 8 out of 10, she takes painkillers at night, and it now gets in the way of everyday life. Injections into the knee helped less each time. She walks without a stick, and the left knee still bends to about 120 degrees. It is slightly sore along the inner joint line. The knees feel firm and the feeling in her legs is normal.",
+  "reader_1": [
+   "kn_oa_med_late: Strong wear of the inner knee (Medial tibiofemoral osteoarthritis, severe)",
+   "kn_oa_med: Early wear of the inner knee (Medial tibiofemoral osteoarthritis, mild to moderate)",
+   "gb_oa_many: Worn joints in several places (Generalised osteoarthritis)",
+   "kn_oa_lat: Wear of the outer knee (Lateral tibiofemoral osteoarthritis)",
+   "gb_cppd_many: Calcium crystal attacks in knees and wrists (Calcium pyrophosphate deposition disease, pseudogout)"
+  ],
+  "reader_2": [
+   "kn_oa_med_late: Strong wear of the inner knee (Medial tibiofemoral osteoarthritis, severe)",
+   "kn_oa_med: Early wear of the inner knee (Medial tibiofemoral osteoarthritis, mild to moderate)",
+   "kn_sifk: Tired bone that cracked under the joint (Subchondral insufficiency fracture of the knee (SIFK, SONK))",
+   "kn_men_med_wear: Worn inner meniscus (Degenerative medial meniscal tear)",
+   "kn_men_root: Meniscus torn off at the back (Medial meniscus posterior root tear)"
+  ]
+ },
+ {
+  "id": "PMC13542709",
+  "age": 16,
+  "sex": "m",
+  "says": "A 16-year-old footballer was running backward, planted his right foot and turned quickly. Nobody touched him. He heard and felt a clear pop in the knee and it seemed to give way, yet he played on carefully. Over the next hours it became slightly swollen. A week later he can bend and straighten it fully, with a little pain at the very end of bending, but when he cuts, turns or brakes hard on the pitch it hurts and gives way. Pressing along the joint line is not sore and it does not lock. When someone pulls the shin forward it slides further than on the other knee, with a soft stop.",
+  "reader_1": [
+   "kn_acl_new: Fresh tear of the front cross ligament (Acute anterior cruciate ligament rupture)",
+   "kn_acl_part: Partly torn front cross ligament (Partial anterior cruciate ligament tear)",
+   "kn_mcl_3: Fully torn inner knee ligament (Medial collateral ligament rupture, grade 3)",
+   "kn_pat_disloc: Kneecap popped out for the first time (Acute first-time lateral patellar dislocation)",
+   "kn_mcl_2: Partly torn inner knee ligament (Medial collateral ligament injury, grade 2)"
+  ],
+  "reader_2": [
+   "kn_acl_new: Fresh tear of the front cross ligament (Acute anterior cruciate ligament rupture)",
+   "kn_acl_part: Partly torn front cross ligament (Partial anterior cruciate ligament tear)",
+   "kn_men_med_tear: Fresh tear of the inner meniscus (Acute traumatic medial meniscal tear)",
+   "kn_men_lat_tear: Fresh tear of the outer meniscus (Acute traumatic lateral meniscal tear)",
+   "kn_bone_bruise: Deep bone bruise in the knee (Traumatic bone marrow lesion of the knee)"
+  ]
+ },
+ {
+  "id": "PMC13718293",
+  "age": 30,
+  "sex": "m",
+  "says": "A 30-year-old cyclist took up running last spring and by January was running over 80 km a month with more fast sessions. Then the outer middle part of his left foot began to ache on runs, and when walking the day after. He stopped for a month until it was gone. When he started again it came back stronger, 6 out of 10 running and 3 walking, and now it is there even at rest. The foot is not swollen, red or hot. It is a bit sore on top, near the base of the fourth and fifth toe bones and just behind them. He limps slightly.",
+  "reader_1": [
+   "ft_mt_stress: Stress fracture in the front foot (Metatarsal stress fracture, second to fourth)",
+   "ft_fifth_jones: Slow-healing crack, outer foot bone (Jones or proximal shaft stress fracture, fifth metatarsal)",
+   "ft_cuboid: Sore outer midfoot after a twist (Cuboid syndrome)",
+   "an_peroneal: Sore tendons at the outer ankle (Peroneal tendinopathy)",
+   "ft_runner: Sore feet after running too much (Running-related foot overload)"
+  ],
+  "reader_2": [
+   "ft_mt_stress: Stress fracture in the front foot (Metatarsal stress fracture, second to fourth)",
+   "ft_fifth_jones: Slow-healing crack, outer foot bone (Jones or proximal shaft stress fracture, fifth metatarsal)",
+   "ft_nav_stress: Stress crack in the midfoot bone (Navicular stress fracture)",
+   "ft_calc_stress: Stress crack in the heel bone (Calcaneal stress fracture)",
+   "ft_sesamoid_fx: Cracked little bone under big toe (Sesamoid fracture or stress fracture)"
+  ]
+ },
+ {
+  "id": "PMC10035271",
+  "age": 29,
+  "sex": "f",
+  "says": "A 29-year-old bank employee has had pain in her left calf since she was fifteen. At first it came for a moment once a week, when she bent forward to clean. In the last year it is there every day, sometimes strong enough to stop her, now and then with electric shocks, burning or tingling. It is there in the morning after sleep and after long sitting, and it goes away completely when she walks. She has no pain in the back, buttock or hip. Lifting the straight left leg while lying brings the calf pain on. Strength and feeling in the leg are normal and pressing the back is not sore. Nobody has found a cause.",
+  "reader_1": [
+   "nv_s1_root: Sciatica to the sole and outer foot (Lumbar radiculopathy S1)",
+   "nv_deep_gluteal: Sciatic nerve irritated in the buttock (Deep gluteal syndrome (includes piriformis syndrome))",
+   "nv_sural: Burning outer ankle and foot edge (Sural neuropathy or entrapment)",
+   "sn_calf_tight: Tight, sore calf with tender knots (Myofascial pain of the calf, trigger points)"
+  ],
+  "reader_2": [
+   "nv_s1_root: Sciatica to the sole and outer foot (Lumbar radiculopathy S1)",
+   "sn_cramp_night: Night cramps in the calf (Nocturnal leg cramps)",
+   "nv_rls: Restless legs in the evening (Restless legs syndrome)",
+   "lb_postop: Back pain that stays after spine surgery (Persistent spinal pain syndrome type 2)",
+   "nv_l5_root: Sciatica to the top of the foot (Lumbar radiculopathy L5)"
+  ]
+ },
+ {
+  "id": "PMC10210293",
+  "age": 51,
+  "sex": "m",
+  "says": "A 51-year-old man fell off his bicycle three months ago. The first X-ray looked fine. Since then he has had pain in the low back and left buttock that runs down the back of the thigh, the outer lower leg and onto the top of the foot. It has slowly got worse. Lifting the straight left leg only a little off the bed hurts terribly, and so does letting the bent knee drop out to the side. His leg is not weak. He limps, but he still walks everywhere by himself. Scans of his whole back found nothing that explains it.",
+  "reader_1": [
+   "nv_l5_root: Sciatica to the top of the foot (Lumbar radiculopathy L5)",
+   "nv_s1_root: Sciatica to the sole and outer foot (Lumbar radiculopathy S1)",
+   "nv_cauda: Squeezed nerves to bladder and bowel (Cauda equina syndrome)",
+   "nv_l5_drop: Sciatica with a dropping foot (Lumbar radiculopathy L5 with marked weakness (foot drop))",
+   "nv_deep_gluteal: Sciatic nerve irritated in the buttock (Deep gluteal syndrome (includes piriformis syndrome))"
+  ],
+  "reader_2": [
+   "nv_deep_gluteal: Sciatic nerve irritated in the buttock (Deep gluteal syndrome (includes piriformis syndrome))",
+   "hp_crack_hidden: Hidden hip crack in thin bones (Occult or insufficiency fracture of the femoral neck)",
+   "lb_si: Sore joint at the pelvis back (Sacroiliac joint pain)",
+   "hp_fracture: Broken hip after a fall (Hip fracture (femoral neck or trochanteric))"
+  ]
+ },
+ {
+  "id": "PMC11981373",
+  "age": 40,
+  "sex": "f",
+  "says": "A 40-year-old woman has had a sharp pain on the outer side of one knee for a week. It started after normal housework and gets a little worse each day. Moving makes it worse, but it is there at rest too. She can put a finger on it: the bony knob on the outer side just below the knee and the cord that runs to it from the back of the thigh. Pulling the heel back against someone's hand hurts right there. The knee bends and straightens fully, is not swollen or red, and she walks normally. She has no fever and never had knee trouble.",
+  "reader_1": [
+   "kn_ham_out: Sore cord at the outer back knee (Distal biceps femoris tendinopathy)",
+   "kn_ptfj: Sore joint at the outer shin top (Proximal tibiofibular joint sprain or instability)",
+   "kn_lcl: Strained outer knee ligament (Lateral collateral ligament sprain)",
+   "kn_itb: Pain on the outer knee when running (Iliotibial band syndrome)",
+   "kn_men_lat_wear: Worn outer meniscus (Degenerative lateral meniscal tear)"
+  ],
+  "reader_2": [
+   "kn_ham_out: Sore cord at the outer back knee (Distal biceps femoris tendinopathy)",
+   "kn_itb: Pain on the outer knee when running (Iliotibial band syndrome)",
+   "kn_ptfj: Sore joint at the outer shin top (Proximal tibiofibular joint sprain or instability)",
+   "kn_popliteus: Pain at the outer back knee corner (Popliteus tendinopathy)",
+   "kn_men_lat_wear: Worn outer meniscus (Degenerative lateral meniscal tear)"
+  ]
+ },
+ {
+  "id": "PMC12051653",
+  "age": 17,
+  "sex": "m",
+  "says": "A 17-year-old ice hockey goalie has hurt his right knee several times over the years and it always healed. The last time, almost two years ago, he hurt the inner side, and this time the pain never left. It is now constant, runs from the inner knee down the inner front of the shin, and gets worse with sport and when he rests with the knee straight. Cold bothers it. The lower leg goes numb and tingles. Usual painkillers do nothing. Tapping the inner knee sends a tingle, but the worst spot is on the inner thigh, about halfway up. The leg is strong. He cannot play and even walking is hard.",
+  "reader_1": [
+   "nv_saphenous: Inner knee and shin skin nerve pain (Saphenous neuralgia, entrapment at the adductor canal)",
+   "nv_infrapatellar: Numb patch beside the kneecap after surgery (Infrapatellar branch neuropathy)",
+   "nv_ilioinguinal: Burning groin after a hernia repair (Ilioinguinal neuralgia)",
+   "nv_sup_fibular: Burning lower outer shin and foot top (Superficial fibular (peroneal) nerve entrapment)",
+   "kn_mcl_3: Fully torn inner knee ligament (Medial collateral ligament rupture, grade 3)"
+  ],
+  "reader_2": [
+   "nv_saphenous: Inner knee and shin skin nerve pain (Saphenous neuralgia, entrapment at the adductor canal)",
+   "kn_mcl_1: Slightly stretched inner knee ligament (Medial collateral ligament sprain, grade 1)",
+   "kn_pes: Sore spot below the inner knee (Pes anserine bursitis or tendinopathy)",
+   "nv_infrapatellar: Numb patch beside the kneecap after surgery (Infrapatellar branch neuropathy)",
+   "nv_l4_root: Pinched back nerve to knee and shin (Lumbar radiculopathy L4)"
+  ]
+ },
+ {
+  "id": "PMC12422666",
+  "age": 26,
+  "sex": "m",
+  "says": "A 26-year-old professional footballer has had pain at the front of both shins for four months. At first it was mild and only got worse while he played. Now it is there all the time on the left, disturbs his sleep and spoils his day; the right is only a little uncomfortable. He was not kicked and did not fall. Tablets and eight sessions of physiotherapy did not solve it. The middle of the left shin is slightly sore when pressed, the right is not. His legs look straight, he walks normally, and strength and feeling are fine.",
+  "reader_1": [
+   "sn_tib_stress_ant: Crack in the front of the shin (Anterior cortex tibial stress fracture, high risk)",
+   "sn_tib_stress: Stress injury of the inner shin bone (Posteromedial tibial stress fracture)",
+   "sn_mtss: Shin splints (Medial tibial stress syndrome)",
+   "sn_tumour: Growth in the leg bone or muscle (Bone tumour or soft tissue sarcoma of the leg)",
+   "sn_cecs_ant: Exercise pressure pain, front of the shin (Chronic exertional compartment syndrome, anterior and lateral)"
+  ],
+  "reader_2": [
+   "sn_tib_stress_ant: Crack in the front of the shin (Anterior cortex tibial stress fracture, high risk)",
+   "sn_mtss: Shin splints (Medial tibial stress syndrome)",
+   "sn_tib_stress: Stress injury of the inner shin bone (Posteromedial tibial stress fracture)",
+   "gb_reds: Eating too little for the training (Relative energy deficiency in sport)",
+   "gb_osteomalacia: Soft, aching bones, too little vitamin D (Osteomalacia)"
+  ]
+ },
+ {
+  "id": "PMC9125947",
+  "age": 17,
+  "sex": "f",
+  "says": "A 17-year-old girl fell down several steps and landed hard on both feet with the ankles bent up. She did not roll either ankle. She can stand and take steps, but it hurts. On both feet the top, inner part in the middle of the foot is clearly swollen, and it is sore when someone bends the foot. She can move the feet only a little on her own, and that hurts as well.",
+  "reader_1": [
+   "ft_lisfranc: Hidden midfoot sprain or break (Lisfranc injury)",
+   "ft_toe_break: Broken or badly stubbed toe (Phalangeal fracture of the foot)",
+   "ft_fifth_base: Chipped bone at the outer foot (Avulsion fracture of the fifth metatarsal base)",
+   "ft_fascia_tear: Torn band under the foot (Plantar fascia rupture)",
+   "ft_mt_stress: Stress fracture in the front foot (Metatarsal stress fracture, second to fourth)"
+  ],
+  "reader_2": [
+   "ft_lisfranc: Hidden midfoot sprain or break (Lisfranc injury)",
+   "ft_nav_stress: Stress crack in the midfoot bone (Navicular stress fracture)",
+   "an_sprain_medial: Sprain of the inner ankle (Deltoid ligament sprain)",
+   "an_fracture: Broken ankle (Malleolar fracture of the ankle)",
+   "ft_accessory_nav: Sore extra bone, inner foot (Symptomatic accessory navicular)"
+  ]
+ },
+ {
+  "id": "PMC12522052",
+  "age": 20,
+  "sex": "m",
+  "says": "A 20-year-old college footballer took an opponent's knee straight into the front of his right thigh in a match. It swelled and hurt badly. He rested and took tablets, but more than three months later the knee still does not bend all the way. Lying on his belly he gets the heel only a bit past a right angle. When he tries to go further, one deep spot in the front of the thigh hurts, up to 8 out of 10. At rest it no longer hurts. More weeks of rest did not bring the bending back.",
+  "reader_1": [
+   "th_bone_in_muscle: Bone growing in a bruised thigh (Myositis ossificans traumatica of the thigh)",
+   "th_dead_leg_bad: Deep thigh bleed after a knock (Severe quadriceps contusion with haematoma)",
+   "th_quad_strain2: Torn front thigh muscle fibres (Rectus femoris strain, grade 2 to 3)",
+   "th_quad_tight: Tight front of the thigh (Reduced quadriceps flexibility)",
+   "th_dead_leg: Dead leg, bruised thigh muscle (Quadriceps contusion, mild to moderate)"
+  ],
+  "reader_2": [
+   "th_dead_leg_bad: Deep thigh bleed after a knock (Severe quadriceps contusion with haematoma)",
+   "th_bone_in_muscle: Bone growing in a bruised thigh (Myositis ossificans traumatica of the thigh)",
+   "th_dead_leg: Dead leg, bruised thigh muscle (Quadriceps contusion, mild to moderate)",
+   "th_quad_strain2: Torn front thigh muscle fibres (Rectus femoris strain, grade 2 to 3)",
+   "th_rf_tendon: Front thigh tendon torn at the top (Proximal rectus femoris tendon tear or avulsion)"
+  ]
+ },
+ {
+  "id": "PMC10031377",
+  "age": 52,
+  "sex": "m",
+  "says": "A 52-year-old large man was fine until last night. He had been drinking at a bar, went to bed, and as soon as the sheet lay on his left knee it hurt terribly, and so did his right big toe. Both are now red, hot, swollen and extremely sore even to a light touch, and he can barely bend the knee. Over the last years his big toe has flared up like this now and then, always after a lot of alcohol, and ibuprofen settled it. He takes a water tablet for blood pressure. His family has the same kind of joint trouble. He did not hurt himself and has no wound.",
+  "reader_1": [
+   "gb_gout_many: Gout that returns in several joints (Polyarticular or chronic tophaceous gout)",
+   "ft_gout: Gout attack in the big toe (Acute gout of the first metatarsophalangeal joint)",
+   "kn_gout: Gout attack in the knee (Gout flare of the knee)",
+   "an_gout: Gout or crystal attack in the ankle (Acute gout or pseudogout of the ankle)",
+   "wr_cppd: Sudden hot swollen wrist or finger joint (Gout or calcium crystal attack of the wrist or hand)"
+  ],
+  "reader_2": [
+   "kn_gout: Gout attack in the knee (Gout flare of the knee)",
+   "gb_gout_many: Gout that returns in several joints (Polyarticular or chronic tophaceous gout)",
+   "ft_gout: Gout attack in the big toe (Acute gout of the first metatarsophalangeal joint)",
+   "kn_septic: Infected knee joint (Septic arthritis of the knee)",
+   "kn_cppd: Calcium crystal attack in the knee (Acute CPP crystal arthritis (pseudogout))"
+  ]
+ },
+ {
+  "id": "PMC13745603",
+  "age": 10,
+  "sex": "m",
+  "says": "A 10-year-old boy fell and wore a cast on the left foot for a month. While that heel got better, his right heel began to hurt, and over the next year it only got worse. He was told it was growing pain of the heel and got a heel cup, stretches and tablets, without success. Now he cannot put the right heel down at all and walks on the front of the foot. Even stroking the heel with cotton hurts badly. Tapping just behind the inner ankle, near the big cord, sends a tingle to the heel. The skin looks normal, with no swelling or change of colour. He also has belly pain and misses school.",
+  "reader_1": [
+   "an_sever: Heel pain in a growing child (Calcaneal apophysitis (Sever disease))",
+   "nv_med_heel: Burning skin on the inner heel (Medial calcaneal neuritis)",
+   "ft_wart: Wart under the foot (Plantar wart)",
+   "ft_fatpad: Thin or bruised heel cushion (Heel fat pad syndrome)",
+   "be_wall_nerve: Trapped skin nerve in the belly wall (Anterior cutaneous nerve entrapment syndrome)"
+  ],
+  "reader_2": [
+   "nv_med_heel: Burning skin on the inner heel (Medial calcaneal neuritis)",
+   "nv_tarsal: Burning sole from inner ankle nerve (Tarsal tunnel syndrome, tibial nerve)",
+   "nv_crps_foot: Swollen, burning foot that will not calm (Complex regional pain syndrome of the foot and leg)",
+   "an_sever: Heel pain in a growing child (Calcaneal apophysitis (Sever disease))",
+   "ft_calc_stress: Stress crack in the heel bone (Calcaneal stress fracture)"
+  ]
+ },
+ {
+  "id": "PMC13581938",
+  "age": 17,
+  "sex": "f",
+  "says": "A 17-year-old girl, normally healthy, had a sore throat and a high temperature a few days ago, like her brother. That passed one or two days ago, but she keeps getting weaker. Now her right calf hurts so much that she can hardly walk. The calf is thicker than the other, firm and extremely sore, and nobody can bend the foot up because of the pain. The skin over it looks normal: not red, no blisters, no wound. She did not hurt the leg and was not bitten. She is restless and frightened, breathes fast, and her heart is racing.",
+  "reader_1": [
+   "sn_calf_tear: Torn calf muscle (Medial gastrocnemius tear, grade 2 to 3 (tennis leg))",
+   "sn_doms: Sore calves after unusual exercise (Delayed onset muscle soreness of the calf)",
+   "sn_calf_strain: Pulled calf muscle, mild (Gastrocnemius strain, grade 1)",
+   "sn_acs: Dangerous pressure in the lower leg (Acute compartment syndrome of the leg)",
+   "kn_baker_burst: Burst fluid lump behind the knee (Ruptured popliteal cyst)"
+  ],
+  "reader_2": [
+   "gb_necro: Skin and muscle infection that races (Necrotising soft tissue infection)",
+   "sn_acs: Dangerous pressure in the lower leg (Acute compartment syndrome of the leg)",
+   "gb_sepsis: Blood poisoning with aches and chills (Sepsis)",
+   "sn_dvt: Blood clot in the calf vein (Deep vein thrombosis of the leg)",
+   "gb_rhabdo: Muscle breakdown with dark urine (Rhabdomyolysis)"
+  ]
+ },
+ {
+  "id": "PMC13348602",
+  "age": 36,
+  "sex": "m",
+  "says": "A 36-year-old healthy man has had a swollen right knee for four days. He did not bump or twist it. The knee is full and tight like a balloon, a little warm, and does not bend as far as it should. He feels well otherwise: he has no temperature, no chills and is not tired. He takes no medicine and has no other illness.",
+  "reader_1": [
+   "kn_gout: Gout attack in the knee (Gout flare of the knee)",
+   "kn_swollen: Swollen knee without a clear cause (Atraumatic knee effusion, cause not yet clear)",
+   "kn_oa_flare: Worn knee that suddenly flares up (Flare of knee osteoarthritis with effusion)",
+   "kn_baker_burst: Burst fluid lump behind the knee (Ruptured popliteal cyst)",
+   "kn_septic: Infected knee joint (Septic arthritis of the knee)"
+  ],
+  "reader_2": [
+   "gb_lyme: Aches and swollen knee after a tick (Lyme disease)",
+   "kn_inflam: Swollen knee from joint inflammation disease (Inflammatory arthritis of the knee (rheumatoid, psoriatic, reactive))",
+   "kn_swollen: Swollen knee without a clear cause (Atraumatic knee effusion, cause not yet clear)",
+   "kn_pvns: Slowly swelling knee in a younger adult (Tenosynovial giant cell tumour (PVNS) of the knee)",
+   "kn_septic: Infected knee joint (Septic arthritis of the knee)"
+  ]
+ },
+ {
+  "id": "PMC9403697",
+  "age": 26,
+  "sex": "f",
+  "says": "A 26-year-old woman did hard 45-minute interval classes five times a week. After some months the inner side of both shins hurt. Six weeks of rest did not cure it, and although she was told to stop she went on training. Half a year later she comes back because of very strong pain deep in the right groin. She did not fall. The hip bends well, but turning the leg inward is short and painful on that side. Her walk used to be normal, she is healthy, and her bones are of normal strength.",
+  "reader_1": [
+   "hp_fai: Hip bones pinch when you bend (Femoroacetabular impingement syndrome)",
+   "hp_groin_mix: Groin pain with several sore parts (Long-standing athletic groin pain, multiple entities)",
+   "hp_avn_late: Collapsed ball of the hip (Avascular necrosis of the femoral head with collapse)",
+   "hp_skater: Skater's or goalie's hip (Hip joint and adductor overload in hockey players)",
+   "hp_dancer: Dancer's front-of-hip overload (Hip flexor and joint overload in dancers (turnout and high leg work))"
+  ],
+  "reader_2": [
+   "hp_neck_stress: Stress crack in the hip bone (Femoral neck stress fracture)",
+   "hp_labrum: Torn rim of the hip socket (Acetabular labral tear)",
+   "hp_fai: Hip bones pinch when you bend (Femoroacetabular impingement syndrome)",
+   "hp_pubic_stress: Stress crack in the pubic bone (Pubic ramus stress fracture)",
+   "gb_reds: Eating too little for the training (Relative energy deficiency in sport)"
+  ]
+ },
+ {
+  "id": "PMC13078661",
+  "age": 55,
+  "sex": "f",
+  "says": "A cook in her fifties has had pain down the front of the left thigh for three weeks. Nothing set it off that she can name. She rates it ten out of ten. She can walk only about 100 metres with a cane, cannot stay standing for more than five minutes and has had to stop work. The left leg is a little weak when she straightens the knee, lifts the thigh or pulls the foot up. The skin on the inner side of her lower leg feels duller than on the right. Lying on her front and having the knee bent and the thigh lifted backwards brings on the thigh pain, and the hip does not go back as far as it should.",
+  "reader_1": [
+   "nv_l4_root: Pinched back nerve to knee and shin (Lumbar radiculopathy L4)",
+   "nv_l3_root: Pinched back nerve to the front thigh (Lumbar radiculopathy L3)",
+   "nv_femoral: Knee gives way, numb front thigh (Femoral neuropathy)",
+   "nv_l2_root: Pinched back nerve to the groin (Lumbar radiculopathy L2 (and L1))",
+   "nv_amyotrophy: Severe thigh pain, then wasting leg (Diabetic or non-diabetic lumbosacral radiculoplexus neuropathy)"
+  ],
+  "reader_2": [
+   "nv_l3_root: Pinched back nerve to the front thigh (Lumbar radiculopathy L3)",
+   "nv_l4_root: Pinched back nerve to knee and shin (Lumbar radiculopathy L4)",
+   "nv_amyotrophy: Severe thigh pain, then wasting leg (Diabetic or non-diabetic lumbosacral radiculoplexus neuropathy)",
+   "nv_femoral: Knee gives way, numb front thigh (Femoral neuropathy)",
+   "nv_gbs: Weakness climbing up from both feet (Guillain-Barre syndrome)"
+  ]
+ },
+ {
+  "id": "PMC13644300",
+  "age": 69,
+  "sex": "f",
+  "says": "A 69-year-old restaurant worker who used to compete in judo has had low back pain for years, and it has flared lately. It is a constant ache of about eight out of ten. Both outer thighs feel numb and pulled tight. Getting up from a chair, standing for long and leaning back make it worse. She walks with a guarded limp and her back moves less than it should. Slumping forward with a straight leg, or lifting either straight leg, brings on the leg feelings. The skin at the front of the right thigh and knee feels dull.",
+  "reader_1": [
+   "nv_cauda: Squeezed nerves to bladder and bowel (Cauda equina syndrome)",
+   "nv_l5_drop: Sciatica with a dropping foot (Lumbar radiculopathy L5 with marked weakness (foot drop))",
+   "lb_stenosis: Narrowed canal for the leg nerves (Lumbar spinal stenosis with neurogenic claudication)",
+   "nv_l5_root: Sciatica to the top of the foot (Lumbar radiculopathy L5)",
+   "nv_l4_root: Pinched back nerve to knee and shin (Lumbar radiculopathy L4)"
+  ],
+  "reader_2": [
+   "lb_stenosis: Narrowed canal for the leg nerves (Lumbar spinal stenosis with neurogenic claudication)",
+   "nv_l3_root: Pinched back nerve to the front thigh (Lumbar radiculopathy L3)",
+   "lb_slip_wear: Back bone slid forward from wear (Degenerative spondylolisthesis)",
+   "lb_facet: Sore small joints of the low back (Lumbar facet joint pain)",
+   "nv_l4_root: Pinched back nerve to knee and shin (Lumbar radiculopathy L4)"
+  ]
+ },
+ {
+  "id": "PMC10868490",
+  "age": 24,
+  "sex": "f",
+  "says": "A 24-year-old national-level sprinter had been resting a sore Achilles tendon, so she did much more upper-body work: bench press three times a week instead of once, letting the bar bounce on her chest. About two weeks into that, a vague soreness began at the front of the right chest. It has grown week by week over the last weeks while she kept pressing. Sneezing, jumping and bending the trunk forward hurt. She cannot find one exact sore point with her fingers. Her periods had been absent for three months before this, and she had a broken bone in her foot from training the year before.",
+  "reader_1": [
+   "up_ribstress: Stress crack in a rib (Rib stress fracture)",
+   "lb_sacral_stress: Stress crack in the sacrum of runners (Sacral fatigue fracture)",
+   "up_serratus: Strained muscle on the side ribs (Serratus anterior strain)",
+   "up_sliprib: A loose lower rib that slips (Slipping rib syndrome)",
+   "up_pec: Strained chest muscle (Pectoralis major strain, minor)"
+  ],
+  "reader_2": [
+   "up_ribstress: Stress crack in a rib (Rib stress fracture)",
+   "up_sternum: Cracked breastbone (Sternal fracture)",
+   "up_costo: Sore rib cartilage at the breastbone (Costochondritis)",
+   "gb_reds: Eating too little for the training (Relative energy deficiency in sport)",
+   "up_pec: Strained chest muscle (Pectoralis major strain, minor)"
+  ]
+ },
+ {
+  "id": "PMC10907986",
+  "age": 54,
+  "sex": "f",
+  "says": "A 54-year-old woman who trains five times a week has had an itch beside the right shoulder blade for six years. It is always there, about four out of ten, and nothing she does makes it better or worse. Creams have not helped and there is no rash to see. Her neck and upper back also feel tight, mostly on the right. Arms and hands are strong and feel normal. She never had shingles and has no diabetes. In the last half year she also had an eye inflammation, and she often feels tired.",
+  "reader_1": [
+   "nv_tx_root: Pinched nerve around the ribs (Thoracic radiculopathy)",
+   "nv_dorsal_scap: Nerve ache beside the shoulder blade (Dorsal scapular nerve entrapment)",
+   "up_neck_ref: Shoulder blade ache from the neck (Interscapular pain referred from the lower neck)",
+   "up_trig: Sore knots between the shoulder blades (Myofascial trigger point pain, upper back)",
+   "nv_ms: Nerve signs that come in bouts (Multiple sclerosis (first or new attack))"
+  ],
+  "reader_2": [
+   "up_trig: Sore knots between the shoulder blades (Myofascial trigger point pain, upper back)",
+   "up_tumour: Cancer in the upper back or ribs (Thoracic spine or rib metastasis)",
+   "nv_phn: Nerve pain left over after shingles (Postherpetic neuralgia)",
+   "up_long: Long-standing ache between the shoulder blades (Persistent non-specific thoracic back pain)",
+   "gb_lymphoma: Swollen glands, night sweats and weight loss (Lymphoma)"
+  ]
+ },
+ {
+  "id": "PMC6884954",
+  "age": 47,
+  "sex": "m",
+  "says": "A 47-year-old man has had pain in the left groin, side of the hip and low back that gets worse with sitting and when he stands up from a chair. Two years ago he had back surgery for it, with several repairs afterwards, and the pain on the inside of his left thigh is still as strong as before. The inner thigh is sore when pressed. Taking the leg out to the side is sore, and lifting the straight leg hurts. The hip is stiff and moves only a little over half of normal.",
+  "reader_1": [
+   "hp_skater: Skater's or goalie's hip (Hip joint and adductor overload in hockey players)",
+   "hp_oa_late: Worn hip joint, advanced (Hip osteoarthritis, advanced)",
+   "hp_fai: Hip bones pinch when you bend (Femoroacetabular impingement syndrome)",
+   "hp_adductor_tendon: Long-lasting inner groin tendon pain (Adductor-related groin pain (adductor longus tendinopathy))",
+   "hp_inguinal: Groin pain without a bulge (Inguinal-related groin pain (sports hernia))"
+  ],
+  "reader_2": [
+   "hp_oa_late: Worn hip joint, advanced (Hip osteoarthritis, advanced)",
+   "hp_fai: Hip bones pinch when you bend (Femoroacetabular impingement syndrome)",
+   "lb_postop: Back pain that stays after spine surgery (Persistent spinal pain syndrome type 2)",
+   "hp_adductor_tendon: Long-lasting inner groin tendon pain (Adductor-related groin pain (adductor longus tendinopathy))",
+   "hp_oa_mild: Early wear in the hip joint (Hip osteoarthritis, early or mild)"
+  ]
+ },
+ {
+  "id": "PMC9793256",
+  "age": 18,
+  "sex": "m",
+  "says": "An 18-year-old who has played football for six years has had pain in the right groin for about two years. It first showed when he kicked the ball. Now he cannot get through a match without it, yet daily life does not bother him. It is worst on the right, but it reaches over the middle to the other side, the pubic bone and the lowest part of the belly muscles. There is no bump, swelling or bruise. Several clinics and many scans found nothing, and pain tablets do not help.",
+  "reader_1": [
+   "hp_groin_mix: Groin pain with several sore parts (Long-standing athletic groin pain, multiple entities)",
+   "hp_pubic: Sore joint at the pubic bone (Pubic-related groin pain (osteitis pubis))",
+   "hp_inguinal: Groin pain without a bulge (Inguinal-related groin pain (sports hernia))",
+   "hp_adductor_tendon: Long-lasting inner groin tendon pain (Adductor-related groin pain (adductor longus tendinopathy))",
+   "hp_floor_men: Pelvic pain in men (Chronic prostatitis or chronic pelvic pain syndrome in men)"
+  ],
+  "reader_2": [
+   "hp_pubic: Sore joint at the pubic bone (Pubic-related groin pain (osteitis pubis))",
+   "hp_groin_mix: Groin pain with several sore parts (Long-standing athletic groin pain, multiple entities)",
+   "hp_inguinal: Groin pain without a bulge (Inguinal-related groin pain (sports hernia))",
+   "hp_adductor_tendon: Long-lasting inner groin tendon pain (Adductor-related groin pain (adductor longus tendinopathy))",
+   "hp_fai: Hip bones pinch when you bend (Femoroacetabular impingement syndrome)"
+  ]
+ },
+ {
+  "id": "PMC13318187",
+  "age": 21,
+  "sex": "m",
+  "says": "A 21-year-old semi-professional footballer has had pain at the pubic bone and groin for a month. There was no blow or tear, but his training had gone up sharply. At first it hurt only when he ran, kicked or changed direction. Now everyday activities hurt as well. The bone at the front in the middle is very sore to press. Squeezing the legs together against a hand hurts and standing on one leg is uncomfortable. The hip still moves fully, with pain only at the very end. No numbness or weakness.",
+  "reader_1": [
+   "hp_pubic: Sore joint at the pubic bone (Pubic-related groin pain (osteitis pubis))",
+   "hp_adductor_tendon: Long-lasting inner groin tendon pain (Adductor-related groin pain (adductor longus tendinopathy))",
+   "hp_pubic_stress: Stress crack in the pubic bone (Pubic ramus stress fracture)",
+   "hp_groin_mix: Groin pain with several sore parts (Long-standing athletic groin pain, multiple entities)",
+   "hp_inguinal: Groin pain without a bulge (Inguinal-related groin pain (sports hernia))"
+  ],
+  "reader_2": [
+   "hp_pubic: Sore joint at the pubic bone (Pubic-related groin pain (osteitis pubis))",
+   "hp_groin_mix: Groin pain with several sore parts (Long-standing athletic groin pain, multiple entities)",
+   "hp_adductor_tendon: Long-lasting inner groin tendon pain (Adductor-related groin pain (adductor longus tendinopathy))",
+   "hp_pubic_stress: Stress crack in the pubic bone (Pubic ramus stress fracture)",
+   "hp_symphysis_preg: Pubic bone pain in pregnancy (Symphysis pubis dysfunction)"
+  ]
+ },
+ {
+  "id": "PMC10707014",
+  "age": 19,
+  "sex": "m",
+  "says": "A 19-year-old attacking midfielder suddenly got strong left groin pain when shooting and changing direction, eight to nine out of ten. There was no accident, and it came in a quiet stretch of the season with little training. After each session a dull ache and a stiff hip last for hours and are gone the next morning. Nothing is sore to press at the groin or the pubic bone, and the inner thigh muscles are not tender. Bending the hip up, across and turning it inwards brings on the same pain, and the hip turns in less than it should.",
+  "reader_1": [
+   "hp_fai: Hip bones pinch when you bend (Femoroacetabular impingement syndrome)",
+   "hp_labrum: Torn rim of the hip socket (Acetabular labral tear)",
+   "hp_neck_stress: Stress crack in the hip bone (Femoral neck stress fracture)",
+   "hp_flexor_tendon: Sore tendon, front of the hip (Iliopsoas-related groin pain (iliopsoas tendinopathy))",
+   "hp_unclear: Hip or groin pain, no clear cause (Non-specific hip-related pain)"
+  ],
+  "reader_2": [
+   "hp_groin_mix: Groin pain with several sore parts (Long-standing athletic groin pain, multiple entities)",
+   "hp_skater: Skater's or goalie's hip (Hip joint and adductor overload in hockey players)",
+   "hp_inguinal: Groin pain without a bulge (Inguinal-related groin pain (sports hernia))",
+   "hp_fai: Hip bones pinch when you bend (Femoroacetabular impingement syndrome)",
+   "hp_adductor_tendon: Long-lasting inner groin tendon pain (Adductor-related groin pain (adductor longus tendinopathy))"
+  ]
+ },
+ {
+  "id": "PMC13268618",
+  "age": 86,
+  "sex": "f",
+  "says": "An 86-year-old woman, healthy until now, tripped and landed on her buttocks two weeks ago. Since then she has had low back pain of nine out of ten that also runs into the right leg. It is sore to press low in the back and at the right hip. She was X-rayed and told nothing was broken. Her legs are strong, feeling is normal everywhere, and she controls urine and stool as before.",
+  "reader_1": [
+   "lb_sacral_frail: Cracked sacrum from thin bones (Sacral insufficiency fracture)",
+   "nv_cluneal: Nerve pain at the back pelvis rim (Superior or middle cluneal nerve entrapment)",
+   "lb_compress: Crushed low back bone from thin bones (Lumbar or thoracolumbar osteoporotic compression fracture)",
+   "hp_ramus_break: Cracked pelvis after a small fall (Fragility fracture of the pubic rami)",
+   "nv_l4_root: Pinched back nerve to knee and shin (Lumbar radiculopathy L4)"
+  ],
+  "reader_2": [
+   "lb_sacral_frail: Cracked sacrum from thin bones (Sacral insufficiency fracture)",
+   "lb_compress: Crushed low back bone from thin bones (Lumbar or thoracolumbar osteoporotic compression fracture)",
+   "hp_crack_hidden: Hidden hip crack in thin bones (Occult or insufficiency fracture of the femoral neck)",
+   "hp_ramus_break: Cracked pelvis after a small fall (Fragility fracture of the pubic rami)",
+   "nv_l5_root: Sciatica to the top of the foot (Lumbar radiculopathy L5)"
+  ]
+ },
+ {
+  "id": "PMC9979938",
+  "age": 14,
+  "sex": "m",
+  "says": "A 14-year-old boy was running in a baseball game and changed direction sharply. At once he had pain at the front of the right hip and groin and could no longer walk on it. He keeps the leg slightly bent and does not let the hip move far because it hurts. The very sore point is the bony corner at the front of the pelvis; the rim further back and the hip joint itself are not sore. No tingling.",
+  "reader_1": [
+   "hp_avulsion_front: Teen's front hip bone pulled off (Avulsion of the anterior iliac spine (ASIS or AIIS))",
+   "hp_slip_sudden: Teen who suddenly cannot stand (Unstable slipped capital femoral epiphysis)",
+   "hp_adductor_rupture: Inner thigh tendon torn off (Complete adductor longus tear or avulsion)",
+   "hp_adductor_strain: Pulled inner thigh muscle (Acute adductor strain, grade 1 to 2)",
+   "hp_flexor_strain: Pulled front-of-hip muscle (Acute hip flexor strain (iliopsoas or upper rectus femoris))"
+  ],
+  "reader_2": [
+   "hp_avulsion_front: Teen's front hip bone pulled off (Avulsion of the anterior iliac spine (ASIS or AIIS))",
+   "hp_growth_pull: Sore growth plate at the hip (Apophysitis of the iliac crest, ASIS, AIIS or ischium)",
+   "hp_flexor_strain: Pulled front-of-hip muscle (Acute hip flexor strain (iliopsoas or upper rectus femoris))",
+   "hp_slip: Slipped growth plate of the hip (Slipped capital femoral epiphysis, still able to walk)",
+   "hp_slip_sudden: Teen who suddenly cannot stand (Unstable slipped capital femoral epiphysis)"
+  ]
+ },
+ {
+  "id": "PMC12294765",
+  "age": 48,
+  "sex": "f",
+  "says": "A 48-year-old healthy triathlete has had pain at the top of the left buttock for two years, mostly while she runs, swims or trains. The spot where the spine meets the pelvis on the left is mildly sore to press. She is as supple as before, and strength and feeling in her legs are normal. Physiotherapy, hands-on treatment, manipulation and several injections in the low back and the joint beside it each helped for a few weeks at most. She can no longer train as she wants.",
+  "reader_1": [
+   "lb_sacral_stress: Stress crack in the sacrum of runners (Sacral fatigue fracture)",
+   "lb_si: Sore joint at the pelvis back (Sacroiliac joint pain)",
+   "hp_from_back: Buttock or hip pain from the back (Referred buttock and hip pain from the lumbar spine)",
+   "nv_deep_gluteal: Sciatic nerve irritated in the buttock (Deep gluteal syndrome (includes piriformis syndrome))",
+   "lb_axspa: Back pain from an overactive immune system (Axial spondyloarthritis)"
+  ],
+  "reader_2": [
+   "lb_si: Sore joint at the pelvis back (Sacroiliac joint pain)",
+   "nv_cluneal: Nerve pain at the back pelvis rim (Superior or middle cluneal nerve entrapment)",
+   "lb_facet: Sore small joints of the low back (Lumbar facet joint pain)",
+   "hp_glute_knots: Sore tight spots in the buttock muscles (Myofascial (trigger point) pain of the gluteal muscles)",
+   "lb_sacral_stress: Stress crack in the sacrum of runners (Sacral fatigue fracture)"
+  ]
+ },
+ {
+  "id": "PMC7056333",
+  "age": 54,
+  "sex": "m",
+  "says": "A 54-year-old man with high blood pressure has had sharp pain in the left side of the back under the ribs, down to the rim of the pelvis, for a week. He calls it ten out of ten and it hardly lets up; tablets from a local clinic did little. His urine was checked and is clear, and he never had stones. A blood vessel to the kidney was then treated and the pain dropped by half, but it was back the day after he went home. Rolling a fold of skin over the flank and the pelvic rim between the fingers is very painful, and the deep muscles beside the lowest chest vertebrae on the left are sore.",
+  "reader_1": [
+   "nv_tx_root: Pinched nerve around the ribs (Thoracic radiculopathy)",
+   "nv_cluneal: Nerve pain at the back pelvis rim (Superior or middle cluneal nerve entrapment)",
+   "up_facet: Stiff, sore joints of the middle back (Thoracic facet joint pain)",
+   "nv_intercostal: Burning band along one rib (Intercostal neuralgia or neuropathy)",
+   "lb_kidstone: Kidney stone on the move (Ureteral colic, urolithiasis)"
+  ],
+  "reader_2": [
+   "lb_kidstone: Kidney stone on the move (Ureteral colic, urolithiasis)",
+   "lb_kidinf: Kidney infection (Acute pyelonephritis)",
+   "lb_aorta: Swollen main artery that may burst (Symptomatic or ruptured abdominal aortic aneurysm)",
+   "lb_strain_ql: Strained muscle beside the low spine (Quadratus lumborum strain)",
+   "lb_sens: Back pain with an overactive alarm system (Chronic low back pain with nociplastic features)"
+  ]
+ },
+ {
+  "id": "PMC11302394",
+  "age": 70,
+  "sex": "f",
+  "says": "A 70-year-old woman has had left shoulder and back pain for three days without any knock. Pain tablets worked at first; for the last twelve hours nothing holds it, it is ten out of ten, sharp, and she cannot lie still. Two weeks ago she had keyhole surgery for a stomach hernia and went home after two days. She is not short of breath, has no cough and no fever, and breathing in does not hurt. Her legs are not swollen. The left shoulder looks normal and moves all the way. The back of the chest on the left is sore over a wide area when pressed deeply.",
+  "reader_1": [
+   "nv_neuritis: Sudden severe shoulder pain, then weakness (Neuralgic amyotrophy (Parsonage-Turner syndrome))",
+   "sh_septic: Germs in the shoulder joint (Septic arthritis of the shoulder)",
+   "nv_shingles_early: Burning band before the shingles rash (Herpes zoster, pain before the rash)",
+   "lb_aorta: Swollen main artery that may burst (Symptomatic or ruptured abdominal aortic aneurysm)",
+   "sh_infraspinatus_tendon: Overworked tendon at back of shoulder (Infraspinatus and teres minor tendinopathy)"
+  ],
+  "reader_2": [
+   "gb_lung_clot: Blood clot in the lung (Pulmonary embolism)",
+   "gb_heart_attack: Heart attack, felt in chest, arm, jaw (Acute coronary syndrome)",
+   "up_dissect: Tear in the main artery wall (Acute aortic dissection)",
+   "gb_pleurisy: Chest infection with a stabbing breath (Pneumonia or viral pleurisy)",
+   "gb_pericarditis: Inflamed skin around the heart (Acute pericarditis)"
+  ]
+ },
+ {
+  "id": "PMC11902969",
+  "age": 14,
+  "sex": "m",
+  "says": "A 14-year-old boy, small and light for his age, suddenly felt a dull pain in the left hip while running at school. A week later it came back and rest no longer helped. Over three weeks it grew stronger and spoiled his walking, but he told nobody. Cupping treatment did not help. By six weeks he could not walk on it at all. The hip bends, turns inwards and goes out to the side less than the other one. There was no fall and he takes no medicine.",
+  "reader_1": [
+   "hp_slip_sudden: Teen who suddenly cannot stand (Unstable slipped capital femoral epiphysis)",
+   "hp_slip: Slipped growth plate of the hip (Slipped capital femoral epiphysis, still able to walk)",
+   "hp_neck_stress: Stress crack in the hip bone (Femoral neck stress fracture)",
+   "hp_perthes: Child's hip ball softens (Legg-Calve-Perthes disease)",
+   "hp_septic_child: Infected hip joint in a child (Septic arthritis of the hip in a child)"
+  ],
+  "reader_2": [
+   "hp_slip_sudden: Teen who suddenly cannot stand (Unstable slipped capital femoral epiphysis)",
+   "hp_slip: Slipped growth plate of the hip (Slipped capital femoral epiphysis, still able to walk)",
+   "hp_neck_stress: Stress crack in the hip bone (Femoral neck stress fracture)",
+   "hp_synovitis_child: Irritable hip in a child (Transient synovitis of the hip)",
+   "hp_avulsion_front: Teen's front hip bone pulled off (Avulsion of the anterior iliac spine (ASIS or AIIS))"
+  ]
+ },
+ {
+  "id": "PMC12609735",
+  "age": 40,
+  "sex": "m",
+  "says": "A 40-year-old man went to a back clinic because of very strong pain in the middle of his back. It came on all of a sudden. He had not fallen, had not carried anything heavy and had not hurt himself in sport. He does not smoke, never had an operation and as far as he knows has normal blood pressure. The back looks normal, and pressing and moving it shows nothing special. He was given pain medicine while the doctors looked for the cause.",
+  "reader_1": [
+   "up_dissect: Tear in the main artery wall (Acute aortic dissection)",
+   "lb_kidstone: Kidney stone on the move (Ureteral colic, urolithiasis)",
+   "up_acute: Sudden crick in the upper back (Acute non-specific thoracic back pain)",
+   "up_compress: Crushed upper back bone from thin bones (Thoracic osteoporotic compression fracture)",
+   "sh_calcific_flare: Chalk in a shoulder tendon, acute attack (Acute calcific tendinitis, resorptive phase)"
+  ],
+  "reader_2": [
+   "up_dissect: Tear in the main artery wall (Acute aortic dissection)",
+   "gb_heart_attack: Heart attack, felt in chest, arm, jaw (Acute coronary syndrome)",
+   "lb_aorta: Swollen main artery that may burst (Symptomatic or ruptured abdominal aortic aneurysm)",
+   "gb_lung_clot: Blood clot in the lung (Pulmonary embolism)",
+   "up_disc: Slipped disc in the upper back (Symptomatic thoracic disc herniation)"
+  ]
+ },
+ {
+  "id": "PMC12557585",
+  "age": 13,
+  "sex": "m",
+  "says": "A thirteen-year-old boy who plays football for fun has had pain at the front of his right knee for three months. He can point to it: the bony bump just under the kneecap. That bump looks swollen and a bit red and is sore to press. The more sport he does, the worse it gets, and it has slowly become worse over the months. He did not fall or get kicked. The knee itself bends and straightens all the way, does not puff up as a whole and feels steady. The other knee is fine.",
+  "reader_1": [
+   "kn_osgood: Sore bump below the knee in teens (Osgood-Schlatter disease)",
+   "kn_sinding: Sore kneecap tip in growing kids (Sinding-Larsen-Johansson syndrome)",
+   "hp_growth_pull: Sore growth plate at the hip (Apophysitis of the iliac crest, ASIS, AIIS or ischium)",
+   "kn_pat_ten_new: Freshly overloaded kneecap tendon (Reactive patellar tendinopathy)",
+   "kn_burs_infra: Swollen cushion below the kneecap (Infrapatellar bursitis, superficial or deep)"
+  ],
+  "reader_2": [
+   "kn_osgood: Sore bump below the knee in teens (Osgood-Schlatter disease)",
+   "kn_sinding: Sore kneecap tip in growing kids (Sinding-Larsen-Johansson syndrome)",
+   "kn_pat_ten_new: Freshly overloaded kneecap tendon (Reactive patellar tendinopathy)",
+   "kn_fx_tubercle: Bone torn off below the kneecap (Tibial tubercle avulsion fracture)",
+   "kn_pfp_teen: Kneecap pain in growing teenagers (Adolescent patellofemoral pain)"
+  ]
+ },
+ {
+  "id": "PMC12410119",
+  "age": 8,
+  "sex": "m",
+  "says": "An eight-year-old boy has had pain in the middle of his right foot for about six months. All that time he has limped, and he puts his weight on the outer edge of the foot to spare the inner side. His mother sees that walking and playing are getting harder for him. She does not remember an accident. He was treated for a hip that had not formed well when he was small, but the hip is not what bothers him now. He is otherwise well.",
+  "reader_1": [
+   "an_sever: Heel pain in a growing child (Calcaneal apophysitis (Sever disease))",
+   "ft_nav_stress: Stress crack in the midfoot bone (Navicular stress fracture)",
+   "ft_mt_stress: Stress fracture in the front foot (Metatarsal stress fracture, second to fourth)",
+   "ft_calc_stress: Stress crack in the heel bone (Calcaneal stress fracture)",
+   "nv_cmt: Inherited weak ankles and high arches (Charcot-Marie-Tooth disease, hereditary neuropathy)"
+  ],
+  "reader_2": [
+   "ft_accessory_nav: Sore extra bone, inner foot (Symptomatic accessory navicular)",
+   "ft_nav_stress: Stress crack in the midfoot bone (Navicular stress fracture)",
+   "ft_coalition: Two foot bones grown together (Tarsal coalition)",
+   "gb_bone_infect: Infection inside a bone (Osteomyelitis)",
+   "gb_jia: Child with swollen, stiff joints (Juvenile idiopathic arthritis)"
+  ]
+ },
+ {
+  "id": "PMC11604349",
+  "age": 0,
+  "sex": "f",
+  "says": "The mother of a six-month-old baby girl tells this. She rolled her sleeping daughter from her right side onto her back, and the right arm stayed trapped behind the baby. The girl began to cry and since then she will not use that arm at all. She lies quietly with the arm straight along her body, palm turned down. When the elbow is touched or someone tries to bend it, she cries. There is no swelling, no bruise and nothing looks bent. She did not fall and nobody tugged her by the hand. She is well otherwise and it never happened before.",
+  "reader_1": [
+   "el_pulled: Pulled elbow in a small child (Radial head subluxation, nursemaid's elbow)",
+   "el_sprain: Strained elbow after a jolt (Elbow sprain, no fracture or dislocation)",
+   "el_septic: Infected elbow joint (Septic arthritis of the elbow)",
+   "el_child_break: Broken elbow in a child (Supracondylar or lateral condyle fracture of the humerus)",
+   "nk_wry: Stuck neck on waking (Acute torticollis (wry neck, acute locked facet))"
+  ],
+  "reader_2": [
+   "el_pulled: Pulled elbow in a small child (Radial head subluxation, nursemaid's elbow)",
+   "el_child_break: Broken elbow in a child (Supracondylar or lateral condyle fracture of the humerus)",
+   "sh_fx_clav_child: Broken collarbone in a child (Clavicle fracture, paediatric)",
+   "el_radial_head: Small break near the outer elbow (Radial head or neck fracture)",
+   "el_septic: Infected elbow joint (Septic arthritis of the elbow)"
+  ]
+ },
+ {
+  "id": "PMC13816512",
+  "age": 9,
+  "sex": "m",
+  "says": "A sporty nine-year-old boy has had trouble with his right knee for four months, since a session of sport. The knee hurts and stays puffy. Sometimes it locks, and now it will not go straight: it stops a little short, as if something is in the way, also when a parent gently tries to push it down. Bending is limited as well, to about a right angle. He walks with a limp. There were no knee problems before, and nobody in the family has the same.",
+  "reader_1": [
+   "kn_men_locked: Knee stuck after a twist (Locked knee, bucket-handle meniscal tear)",
+   "kn_cyclops: Can't straighten knee after ACL surgery (Cyclops lesion, extension loss after anterior cruciate ligament reconstruction)",
+   "kn_ocd: Loose bone patch in a young knee (Osteochondritis dissecans of the knee)",
+   "kn_acl_new: Fresh tear of the front cross ligament (Acute anterior cruciate ligament rupture)",
+   "kn_stiff: Knee stiff after a cast or injury (Post-traumatic or post-immobilisation knee stiffness)"
+  ],
+  "reader_2": [
+   "kn_men_locked: Knee stuck after a twist (Locked knee, bucket-handle meniscal tear)",
+   "kn_men_lat_tear: Fresh tear of the outer meniscus (Acute traumatic lateral meniscal tear)",
+   "kn_ocd: Loose bone patch in a young knee (Osteochondritis dissecans of the knee)",
+   "kn_loose: Loose piece floating in the knee (Intra-articular loose body)",
+   "kn_pvns: Slowly swelling knee in a younger adult (Tenosynovial giant cell tumour (PVNS) of the knee)"
+  ]
+ },
+ {
+  "id": "PMC10972649",
+  "age": 17,
+  "sex": "m",
+  "says": "A seventeen-year-old boy has had stiff, aching feet for a year and a half. It is in the middle of both feet, the right one worse, and it came on slowly. Long standing and sport bring on a dull ache. He never injured them. His arches are flat on both sides. When someone holds his heel and tries to tilt the foot inwards and outwards, it hardly moves on either side, though that does not really hurt. The skin looks normal. One spot on top of the right midfoot is sore to press.",
+  "reader_1": [
+   "ft_coalition: Two foot bones grown together (Tarsal coalition)",
+   "ft_flat_adult: Tired, sore flat feet (Symptomatic flexible flat foot)",
+   "ft_accessory_nav: Sore extra bone, inner foot (Symptomatic accessory navicular)",
+   "ft_midfoot_oa: Worn joints of the middle foot (Midfoot osteoarthritis)",
+   "ft_nav_stress: Stress crack in the midfoot bone (Navicular stress fracture)"
+  ],
+  "reader_2": [
+   "ft_coalition: Two foot bones grown together (Tarsal coalition)",
+   "ft_flat_adult: Tired, sore flat feet (Symptomatic flexible flat foot)",
+   "ft_midfoot_oa: Worn joints of the middle foot (Midfoot osteoarthritis)",
+   "ft_accessory_nav: Sore extra bone, inner foot (Symptomatic accessory navicular)",
+   "an_subtalar_oa: Worn joint under the ankle (Subtalar osteoarthritis)"
+  ]
+ },
+ {
+  "id": "PMC13265683",
+  "age": 11,
+  "sex": "f",
+  "says": "An eleven-year-old girl swims in competitions, about ten hours a week. Two months ago her left elbow started to hurt during a swim, without any knock. The pain is at the back and outer side. It clicks and pops painfully and sometimes locks. Pulling through the water, opening doors and lifting her school bag all set it off. A month of rest in a splint did not help; it even got worse. The elbow bends all the way, but it does not go quite as straight as the other one. The soft spot on the outer side is tender.",
+  "reader_1": [
+   "el_ocd: Cartilage damage in a young elbow (Osteochondritis dissecans of the capitellum)",
+   "el_fold: Snapping fold in the outer elbow (Radiocapitellar plica syndrome)",
+   "el_loose_body: Loose piece in the elbow (Loose bodies in the elbow joint)",
+   "el_back_pinch: Pinching at the back of the elbow (Posterior elbow impingement, valgus extension overload)",
+   "el_inflamed: Inflamed elbow from joint disease (Elbow synovitis in rheumatoid or psoriatic arthritis)"
+  ],
+  "reader_2": [
+   "el_fold: Snapping fold in the outer elbow (Radiocapitellar plica syndrome)",
+   "el_ocd: Cartilage damage in a young elbow (Osteochondritis dissecans of the capitellum)",
+   "el_loose_body: Loose piece in the elbow (Loose bodies in the elbow joint)",
+   "el_panner: Outer elbow growth pain in a child (Panner disease)",
+   "el_back_pinch: Pinching at the back of the elbow (Posterior elbow impingement, valgus extension overload)"
+  ]
+ },
+ {
+  "id": "PMC12885782",
+  "age": 32,
+  "sex": "f",
+  "says": "A thirty-two-year-old woman had her first baby twelve days ago. The birth was normal, but the head was stuck low in the pelvis for about an hour. The next day both hips hurt when she moved, and walking and passing urine were hard. Now there is a constant dull ache, sometimes crushing, about eight out of ten, over the pubic bone and at the back of the pelvis on both sides. Standing, stairs, carrying and walking all make it worse. She waddles, feels unstable on her feet, and can hardly lift her legs. The pubic bone is very sore to touch.",
+  "reader_1": [
+   "hp_symphysis_split: Pubic joint pulled apart at birth (Postpartum symphyseal diastasis)",
+   "lb_preg_girdle: Sore pelvis joints in pregnancy (Pregnancy-related pelvic girdle pain)",
+   "hp_symphysis_preg: Pubic bone pain in pregnancy (Symphysis pubis dysfunction)",
+   "gb_postbirth: Sore and worn out after giving birth (Postpartum recovery)",
+   "lb_postbirth: Back and pelvis pain after birth (Postpartum lumbopelvic pain)"
+  ],
+  "reader_2": [
+   "hp_symphysis_split: Pubic joint pulled apart at birth (Postpartum symphyseal diastasis)",
+   "hp_symphysis_preg: Pubic bone pain in pregnancy (Symphysis pubis dysfunction)",
+   "lb_postbirth: Back and pelvis pain after birth (Postpartum lumbopelvic pain)",
+   "hp_floor_birth: Pelvic floor hurt by giving birth (Postpartum pelvic floor injury (perineal tear or levator injury))",
+   "lb_si: Sore joint at the pelvis back (Sacroiliac joint pain)"
+  ]
+ },
+ {
+  "id": "PMC11320678",
+  "age": 35,
+  "sex": "m",
+  "says": "A thirty-five-year-old hotel manager was at work last night when his low back seized up. The spasms are so strong that he cannot stand, and even turning in bed is torture. The pain runs down his right leg. There was no fall or lift. In the past weeks his right knee and ankle were sore too, in the way his joints have flared before, and his left knee is puffy. By the evening he is feverish. His legs feel strong, nothing is numb, and he passes urine and stool as usual. Strong painkillers hardly touch it. He takes no illegal drugs and has not lost weight.",
+  "reader_1": [
+   "gb_gout_many: Gout that returns in several joints (Polyarticular or chronic tophaceous gout)",
+   "lb_infect: Infection in the spine (Vertebral osteomyelitis, discitis)",
+   "lb_epidural: Abscess pressing on the spinal nerves (Spinal epidural abscess)",
+   "gb_reactive: Swollen joints weeks after an infection (Reactive arthritis)",
+   "gb_gonococcal: Joint infection that travels, from sex (Disseminated gonococcal infection)"
+  ],
+  "reader_2": [
+   "lb_lock: Locked back, stuck and crooked (Acute locked back, lumbago with protective shift)",
+   "lb_infect: Infection in the spine (Vertebral osteomyelitis, discitis)",
+   "gb_sickle: Sickle cell pain attack (Vaso-occlusive crisis)",
+   "lb_kidstone: Kidney stone on the move (Ureteral colic, urolithiasis)",
+   "lb_epidural: Abscess pressing on the spinal nerves (Spinal epidural abscess)"
+  ]
+ },
+ {
+  "id": "PMC7667614",
+  "age": 60,
+  "sex": "f",
+  "says": "A sixty-year-old woman had her worn left shoulder replaced. The first months went well. Then, five months after the operation, a strong pain came on suddenly at the top and back of that shoulder, over the ridge of the shoulder blade. She had not fallen or knocked it. X-rays were said to look fine, yet the pain has stayed for months. She can lift the arm only a little way up and cannot turn it outward at all, so she needs help with dressing and cannot reach overhead. She walks with a stick and has worn joints in both hands.",
+  "reader_1": [
+   "sh_stiff_after_op: Stiff shoulder after an operation (Postoperative shoulder stiffness)",
+   "sh_replacement: Sore shoulder after a joint replacement (Painful shoulder arthroplasty, including loosening or low-grade infection)",
+   "sh_breast_op: Tight shoulder after breast cancer treatment (Shoulder dysfunction after breast or armpit surgery and radiotherapy, axillary cording)",
+   "sh_infraspinatus_tendon: Overworked tendon at back of shoulder (Infraspinatus and teres minor tendinopathy)",
+   "nv_neuritis: Sudden severe shoulder pain, then weakness (Neuralgic amyotrophy (Parsonage-Turner syndrome))"
+  ],
+  "reader_2": [
+   "sh_fx_scapula: Broken shoulder blade (Scapula fracture)",
+   "sh_replacement: Sore shoulder after a joint replacement (Painful shoulder arthroplasty, including loosening or low-grade infection)",
+   "nv_suprascap_top: Pinched shoulder blade nerve, upper notch (Suprascapular neuropathy at the suprascapular notch)",
+   "sh_cuff_retear: Shoulder tendon repair that did not hold (Retear after rotator cuff repair)",
+   "nv_axillary: Weak, numb shoulder after it slipped out (Axillary nerve injury)"
+  ]
+ },
+ {
+  "id": "PMC13450194",
+  "age": 36,
+  "sex": "m",
+  "says": "A thirty-six-year-old office worker had a brain tumour removed two months ago, lying face down for about four hours. Soon after, his right shoulder began to hurt when he moves it, and it has become worse. At rest it is quiet. The whole shoulder hangs lower than the left one, and the shoulder blade sticks out at the back, which he never saw before. The joint pops and cracks and feels as if it wants to slip out. He never hurt that shoulder in his life. He still works long hours at the computer.",
+  "reader_1": [
+   "sh_wing_trap: Drooping shoulder after neck surgery or injury (Spinal accessory nerve palsy, lateral scapular winging)",
+   "sh_wing_serratus: Winging shoulder blade, side muscle asleep (Long thoracic nerve palsy, medial scapular winging)",
+   "nv_suprascap_top: Pinched shoulder blade nerve, upper notch (Suprascapular neuropathy at the suprascapular notch)",
+   "sh_instab_multi: Loose shoulder in all directions (Multidirectional shoulder instability, atraumatic)",
+   "nv_axillary: Weak, numb shoulder after it slipped out (Axillary nerve injury)"
+  ],
+  "reader_2": [
+   "sh_wing_trap: Drooping shoulder after neck surgery or injury (Spinal accessory nerve palsy, lateral scapular winging)",
+   "sh_wing_serratus: Winging shoulder blade, side muscle asleep (Long thoracic nerve palsy, medial scapular winging)",
+   "nv_neuritis: Sudden severe shoulder pain, then weakness (Neuralgic amyotrophy (Parsonage-Turner syndrome))"
+  ]
+ },
+ {
+  "id": "PMC10279937",
+  "age": 70,
+  "sex": "m",
+  "says": "A seventy-year-old man went for a long walk on a holiday three days ago, and since then the back of his right hip and the low back on that side hurt. He did not fall. He limps badly on the right. One spot beside the base of the spine is sore to press, but the hip itself moves freely in every direction without much trouble. No numbness, no weakness, no pain down the leg. His belly does not hurt and he feels well otherwise. He has both hips replaced, high blood pressure, high cholesterol, diabetes, narrowed leg arteries, and had a heart bypass years ago. He is worried about the hip replacement.",
+  "reader_1": [
+   "lb_sacral_frail: Cracked sacrum from thin bones (Sacral insufficiency fracture)",
+   "hp_from_back: Buttock or hip pain from the back (Referred buttock and hip pain from the lumbar spine)",
+   "lb_facet: Sore small joints of the low back (Lumbar facet joint pain)",
+   "lb_slip_wear: Back bone slid forward from wear (Degenerative spondylolisthesis)",
+   "lb_si: Sore joint at the pelvis back (Sacroiliac joint pain)"
+  ],
+  "reader_2": [
+   "lb_si: Sore joint at the pelvis back (Sacroiliac joint pain)",
+   "lb_acute: Sudden ordinary back pain (Acute non-specific low back pain)",
+   "hp_from_back: Buttock or hip pain from the back (Referred buttock and hip pain from the lumbar spine)",
+   "hp_glute_strain: Pulled buttock muscle (Acute gluteal muscle strain)",
+   "hp_new_loose: New hip coming loose (Aseptic loosening after hip replacement)"
+  ]
+ },
+ {
+  "id": "PMC13654623",
+  "age": 57,
+  "sex": "f",
+  "says": "A fifty-seven-year-old woman got a strong pain in her right shoulder without any reason. Five days later she could no longer lift the arm out to the side. The arm can be lifted for her, but her own muscle will not do it. Bending and straightening the elbow and lifting the wrist are weaker too. Another three days later a crop of small blisters on red skin came up on the outside of the upper arm. The pain is nine out of ten. Since yesterday she also has a headache, but no fever and no stiff neck. Touch still feels normal on the arm.",
+  "reader_1": [
+   "sh_stroke: Painful shoulder after a stroke (Hemiplegic shoulder pain, with or without subluxation)",
+   "nv_neuritis: Sudden severe shoulder pain, then weakness (Neuralgic amyotrophy (Parsonage-Turner syndrome))",
+   "sh_calcific_flare: Chalk in a shoulder tendon, acute attack (Acute calcific tendinitis, resorptive phase)",
+   "sh_cuff_full_injury: Shoulder tendon torn in an accident (Acute traumatic rotator cuff tear)",
+   "nv_c5_root: Pinched neck nerve to the shoulder (Cervical radiculopathy C5)"
+  ],
+  "reader_2": [
+   "nv_shingles: Shingles (Herpes zoster)",
+   "nv_c5_root: Pinched neck nerve to the shoulder (Cervical radiculopathy C5)",
+   "nv_neuritis: Sudden severe shoulder pain, then weakness (Neuralgic amyotrophy (Parsonage-Turner syndrome))",
+   "nv_shingles_early: Burning band before the shingles rash (Herpes zoster, pain before the rash)",
+   "hd_meningitis: Infection around the brain (Bacterial or viral meningitis)"
+  ]
+ },
+ {
+  "id": "PMC13179641",
+  "age": 33,
+  "sex": "m",
+  "says": "A healthy thirty-three-year-old man has had pain in his right shoulder and his right hip for two and a half months. Two weeks after it began he was checked, the X-rays were called normal, and he was given a muscle relaxant. It did not go away. Now he is also worn out all the time, which is new for him. The front of his chest on the right and the front of the hip are sore to press, and moving the hip hurts. He has also found a hard bump on his right collarbone. He does not sweat at night, has not lost weight, does not smoke or drink.",
+  "reader_1": [
+   "lb_myeloma: Bone marrow cancer with back pain (Multiple myeloma)",
+   "gb_bone_mets: Cancer that has spread to a bone (Bone metastases)",
+   "gb_highcalcium: Aches from too much blood calcium (Primary hyperparathyroidism)",
+   "gb_lymphoma: Swollen glands, night sweats and weight loss (Lymphoma)",
+   "gb_bone_infect: Infection inside a bone (Osteomyelitis)"
+  ],
+  "reader_2": [
+   "sh_sc_infection: Germs in the joint at the breastbone (Septic arthritis of the sternoclavicular joint)",
+   "gb_osteomalacia: Soft, aching bones, too little vitamin D (Osteomalacia)",
+   "gb_preg_aches: Whole-body aches in a normal pregnancy (Musculoskeletal discomfort of pregnancy)",
+   "sh_sc_sprain: Sprained joint at the breastbone (Sternoclavicular joint sprain or anterior dislocation)",
+   "up_tietze: Swollen rib joint at the front (Tietze syndrome)"
+  ]
+ },
+ {
+  "id": "PMC6366376",
+  "age": 23,
+  "sex": "m",
+  "says": "A twenty-three-year-old man woke five days ago with pain in his low back that ran into both legs. With strong tablets he could go back to work at first, but it has got worse each day. Now it mostly goes down the left leg and he has trouble walking; it is about eight out of ten. The sorest spot is on the bone beside the base of the spine on the left, and even a light push there is too much. He had no injury. He passes urine normally and has no numbness between the legs. No fever, no weight loss, but he eats less because of the pain. His legs are strong.",
+  "reader_1": [
+   "gb_septic_joint: Infected joint, any place in the body (Septic arthritis)",
+   "lb_axspa: Back pain from an overactive immune system (Axial spondyloarthritis)",
+   "lb_si: Sore joint at the pelvis back (Sacroiliac joint pain)",
+   "lb_infect: Infection in the spine (Vertebral osteomyelitis, discitis)",
+   "nv_s1_root: Sciatica to the sole and outer foot (Lumbar radiculopathy S1)"
+  ],
+  "reader_2": [
+   "nv_s1_root: Sciatica to the sole and outer foot (Lumbar radiculopathy S1)",
+   "nv_l5_root: Sciatica to the top of the foot (Lumbar radiculopathy L5)",
+   "lb_preg_girdle: Sore pelvis joints in pregnancy (Pregnancy-related pelvic girdle pain)",
+   "nv_cauda: Squeezed nerves to bladder and bowel (Cauda equina syndrome)",
+   "lb_disc_new: Sudden disc strain in the low back (Acute annular tear, lumbar disc)"
+  ]
+ },
+ {
+  "id": "PMC13662665",
+  "age": 60,
+  "sex": "f",
+  "says": "A healthy sixty-year-old woman has pain in her left groin that has become terrible in the last twelve hours. Any movement of the hip hurts, whether she does it or someone else does, and turning the leg inward is worst. She can hardly stand on it. The groin is very tender but there is no lump. Odd things happened in the past month: she strained a calf, then rolled her ankle slightly, and a week ago her whole left forearm turned black and blue though she had not knocked it. She takes no blood thinners, never bled easily before, and nobody in her family does.",
+  "reader_1": [
+   "hp_septic: Infected hip joint in an adult (Septic arthritis of the native hip)",
+   "hp_fracture: Broken hip after a fall (Hip fracture (femoral neck or trochanteric))",
+   "hp_crack_hidden: Hidden hip crack in thin bones (Occult or insufficiency fracture of the femoral neck)",
+   "hp_dislocation: Hip knocked out of its socket (Traumatic dislocation of a natural hip)",
+   "hp_new_out: New hip popped out (Dislocation of a hip replacement)"
+  ],
+  "reader_2": [
+   "gb_bleeding_joint: Bleeding into a joint without real injury (Haemophilia or blood thinner bleed)",
+   "hp_crack_hidden: Hidden hip crack in thin bones (Occult or insufficiency fracture of the femoral neck)",
+   "hp_septic: Infected hip joint in an adult (Septic arthritis of the native hip)",
+   "nv_femoral: Knee gives way, numb front thigh (Femoral neuropathy)",
+   "gb_leukaemia: Blood cancer with bone pain and bruises (Leukaemia)"
+  ]
+ },
+ {
+  "id": "PMC13222672",
+  "age": 60,
+  "sex": "m",
+  "says": "A healthy sixty-year-old man has had a strange discomfort at the back of his left elbow for a few hours. It is deep, dull and hard to pin down. He has not hurt the arm. It stays the same whatever he does: moving, pressing and resting change nothing. The elbow looks normal, is not swollen or red, and bends and straightens fully. His hand feels and works as usual. He has no chest pain, is not sweaty or sick, and is not short of breath. He does not smoke and takes no medicines.",
+  "reader_1": [
+   "gb_heart_attack: Heart attack, felt in chest, arm, jaw (Acute coronary syndrome)",
+   "gb_angina: Chest pressure with effort, gone with rest (Stable angina, chronic coronary syndrome)",
+   "nv_shingles_early: Burning band before the shingles rash (Herpes zoster, pain before the rash)",
+   "up_dissect: Tear in the main artery wall (Acute aortic dissection)",
+   "nv_c8_root: Pinched neck nerve to the little finger (Cervical radiculopathy C8)"
+  ],
+  "reader_2": [
+   "gb_viral_ache: Aching all over with a virus (Viral myalgia)",
+   "el_forearm_over: Overworked forearm muscles (Forearm muscle overuse, work-related upper limb pain)",
+   "nv_stroke: Stroke that looks like a trapped nerve (Ischaemic stroke or TIA mimicking a peripheral nerve lesion)",
+   "nk_carotid_tear: Tear in the front neck artery (Internal carotid artery dissection)",
+   "nv_pin: Fingers do not lift, no numb skin (Posterior interosseous nerve palsy)"
+  ]
+ },
+ {
+  "id": "PMC9536398",
+  "age": 75,
+  "sex": "m",
+  "says": "A seventy-five-year-old man tried to lift a washing machine two months ago and felt a painful pop at the back of his left shoulder. Since then it hurts there all the time, and more as the day goes on. Ice, heat, rest and tablets do little. He can still lift the arm nearly as high as the other one in every direction, but turning the forearm outward against a push is clearly weak. Looking in the mirror, there is a hollow just below the bony ridge of the left shoulder blade. His hand is not numb and the shoulder does not slip.",
+  "reader_1": [
+   "sh_cuff_full_injury: Shoulder tendon torn in an accident (Acute traumatic rotator cuff tear)",
+   "nv_suprascap_low: Wasted back of the shoulder, little pain (Suprascapular neuropathy at the spinoglenoid notch)",
+   "nv_suprascap_top: Pinched shoulder blade nerve, upper notch (Suprascapular neuropathy at the suprascapular notch)",
+   "sh_cuff_massive: Very large shoulder tendon tear (Massive rotator cuff tear with pseudoparalysis)",
+   "sh_cuff_full_wear: Worn through shoulder tendon (Degenerative full-thickness rotator cuff tear)"
+  ],
+  "reader_2": [
+   "nv_suprascap_low: Wasted back of the shoulder, little pain (Suprascapular neuropathy at the spinoglenoid notch)",
+   "sh_infraspinatus_tendon: Overworked tendon at back of shoulder (Infraspinatus and teres minor tendinopathy)",
+   "nv_suprascap_top: Pinched shoulder blade nerve, upper notch (Suprascapular neuropathy at the suprascapular notch)",
+   "gb_pancoast: Growth in the lung top, shoulder pain (Pancoast tumour)",
+   "sh_trigger_points: Sore knots in the shoulder muscles (Myofascial pain of the shoulder girdle)"
+  ]
+ },
+ {
+  "id": "PMC13248610",
+  "age": 12,
+  "sex": "f",
+  "says": "A twelve-year-old girl swung her leg in excitement and hit the outer side of her left foot on a table. It was not a hard knock, but the pain stayed. She was told that a bone was cracked and got a boot and crutches. The pain is sharp and sits on one spot, on the knobbly bone halfway along the outer edge of the foot. Weeks later she needs no more tablets and gets about better, but that spot still hurts, and running is out of the question, even after six weeks without putting weight on it. The rest of the foot is fine.",
+  "reader_1": [
+   "ft_fifth_base: Chipped bone at the outer foot (Avulsion fracture of the fifth metatarsal base)",
+   "ft_fifth_jones: Slow-healing crack, outer foot bone (Jones or proximal shaft stress fracture, fifth metatarsal)",
+   "ft_toe_break: Broken or badly stubbed toe (Phalangeal fracture of the foot)",
+   "ft_accessory_nav: Sore extra bone, inner foot (Symptomatic accessory navicular)",
+   "ft_cuboid: Sore outer midfoot after a twist (Cuboid syndrome)"
+  ],
+  "reader_2": [
+   "ft_fifth_base: Chipped bone at the outer foot (Avulsion fracture of the fifth metatarsal base)",
+   "ft_fifth_jones: Slow-healing crack, outer foot bone (Jones or proximal shaft stress fracture, fifth metatarsal)",
+   "ft_cuboid: Sore outer midfoot after a twist (Cuboid syndrome)",
+   "an_peroneal: Sore tendons at the outer ankle (Peroneal tendinopathy)",
+   "ft_toe_break: Broken or badly stubbed toe (Phalangeal fracture of the foot)"
+  ]
+ },
+ {
+  "id": "PMC13166508",
+  "age": 18,
+  "sex": "f",
+  "says": "An eighteen-year-old woman is training to join the army. She used to run less than a mile; then it became about six miles every day. Since then, for five months, the front inner side of her right ankle has ached, up to seven out of ten, sometimes into the middle of the foot. It came on slowly, without a twist. Running and walking downhill are worst, and she cannot go down stairs; rest helps. There is some swelling and it is sore to press. The ankle moves fully, but she limps. She takes thyroid tablets, and years ago she broke a small bone in a foot. Her periods are regular.",
+  "reader_1": [
+   "an_medmal_stress: Stress fracture of the inner ankle bone (Medial malleolus stress fracture, high risk)",
+   "ft_nav_stress: Stress crack in the midfoot bone (Navicular stress fracture)",
+   "an_tibant_tendon: Sore tendon in front of ankle (Tibialis anterior tendinopathy)",
+   "an_ocd: Damaged cartilage inside the ankle (Osteochondral lesion of the talus)",
+   "an_imp_ant: Pinching at the front of the ankle (Anterior ankle impingement, bony)"
+  ],
+  "reader_2": [
+   "an_medmal_stress: Stress fracture of the inner ankle bone (Medial malleolus stress fracture, high risk)",
+   "an_tibant_tendon: Sore tendon in front of ankle (Tibialis anterior tendinopathy)",
+   "an_tibpost: Sore tendon at the inner ankle (Tibialis posterior tendinopathy, stage 1)",
+   "an_imp_ant: Pinching at the front of the ankle (Anterior ankle impingement, bony)",
+   "an_fhl: Sore big toe tendon behind the ankle (Flexor hallucis longus tendinopathy)"
+  ]
+ },
+ {
+  "id": "PMC12208792",
+  "age": 35,
+  "sex": "f",
+  "says": "A thirty-five-year-old woman is about four months pregnant. When she was seven weeks along, her low back began to hurt, and the pain also runs down her right leg to below the knee. That was two months ago. Only mild painkillers are allowed now, and they hardly help. She was told to rest, even stayed in bed in hospital, but the leg pain does not let up and keeps her from normal life. She did not fall.",
+  "reader_1": [
+   "nv_s1_root: Sciatica to the sole and outer foot (Lumbar radiculopathy S1)",
+   "gb_preg_aches: Whole-body aches in a normal pregnancy (Musculoskeletal discomfort of pregnancy)",
+   "lb_stenosis: Narrowed canal for the leg nerves (Lumbar spinal stenosis with neurogenic claudication)",
+   "lb_preg: Low back pain in pregnancy (Pregnancy-related lumbar pain)",
+   "lb_preg_girdle: Sore pelvis joints in pregnancy (Pregnancy-related pelvic girdle pain)"
+  ],
+  "reader_2": [
+   "nv_l5_root: Sciatica to the top of the foot (Lumbar radiculopathy L5)",
+   "nv_s1_root: Sciatica to the sole and outer foot (Lumbar radiculopathy S1)",
+   "lb_preg: Low back pain in pregnancy (Pregnancy-related lumbar pain)",
+   "lb_preg_girdle: Sore pelvis joints in pregnancy (Pregnancy-related pelvic girdle pain)",
+   "nv_l4_root: Pinched back nerve to knee and shin (Lumbar radiculopathy L4)"
+  ]
+ },
+ {
+  "id": "PMC13496515",
+  "age": 35,
+  "sex": "m",
+  "says": "A healthy man in his thirties got burning when passing urine and was given one antibiotic, then another. After the second tablet of the new one his knees, ankles and several other places began to ache. A few hours after the third tablet a fierce pain hit the thick cord above his right heel, and soon the left one too. Every movement of the feet hurts and he can hardly put weight on them; he needs a wheelchair to get around and cannot drive. He had not run or trained more than usual, felt no snap, and never had trouble there before. He has no diabetes and does not smoke.",
+  "reader_1": [
+   "an_ach_drug: Achilles pain after a quinolone antibiotic (Fluoroquinolone-associated tendinopathy)",
+   "an_ach_rupture: Torn Achilles tendon (Acute Achilles tendon rupture)",
+   "an_ach_early: Freshly irritated Achilles tendon (Reactive Achilles tendinopathy)",
+   "an_ach_partial: Partly torn Achilles tendon (Partial Achilles tendon tear)",
+   "sn_calf_tear: Torn calf muscle (Medial gastrocnemius tear, grade 2 to 3 (tennis leg))"
+  ],
+  "reader_2": [
+   "an_ach_drug: Achilles pain after a quinolone antibiotic (Fluoroquinolone-associated tendinopathy)",
+   "an_ach_early: Freshly irritated Achilles tendon (Reactive Achilles tendinopathy)",
+   "gb_reactive: Swollen joints weeks after an infection (Reactive arthritis)",
+   "an_enthesitis: Heel pain from an inflammatory disease (Achilles or heel enthesitis in spondyloarthritis)",
+   "an_ach_partial: Partly torn Achilles tendon (Partial Achilles tendon tear)"
+  ]
+ }
+]

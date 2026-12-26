@@ -1,0 +1,26 @@
+cuff|shoulder|Overworked shoulder tendons
+frozen|shoulder|A shoulder joint that is stiffening
+neckarm|shoulder|Pain coming from the neck
+stiffneck|neck|A stiff, guarded neck
+necknerve|neck|An irritated nerve in the neck
+upperback|upback|A stiff, underused upper back
+plainback|back|Ordinary back pain
+sciatica|back|An irritated nerve from the low back
+canal|back|Less room for the nerves in the low back
+glutetendon|hip|Sore tendons at the side of the hip
+hipnerve|hip|An irritated nerve from the low back
+hipjoint|hip|A stiff or irritated hip joint
+groin|hip|A strained groin or hip muscle
+hamstring|thigh|A strained or overworked thigh muscle
+sitbone|thigh|A sore tendon at the sitting bone
+thighnerve|thigh|A sensitive nerve in the thigh
+kneecap|knee|Sore kneecap from load
+kneetendon|knee|Overworked tendon below the kneecap
+outerknee|knee|Sore outer side of the knee from running
+kneejoint|knee|A cranky knee joint
+achilles|shin|Overworked calf or Achilles tendon
+shinbone|shin|Sore shin bone from running
+heel|shin|Sore tissue under the heel
+ankle|shin|An ankle that needs its strength and balance back
+elbow|arm|Overworked forearm tendons
+handnerve|arm|An irritated nerve in the wrist, arm or neck

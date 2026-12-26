@@ -1,0 +1,2284 @@
+[
+{
+"id": "gb_ra",
+"n": "Rheumatoid arthritis, many swollen joints",
+"med": "Rheumatoid arthritis",
+"area": "whole",
+"st": [
+"jnt:knuckle",
+"jnt:wrist",
+"jnt:ball_of_foot",
+"jnt:knee",
+"sys:immune"
+],
+"kind": "immune",
+"freq": 16.0,
+"who": {
+"child": 0.05,
+"teen": 0.2,
+"young": 0.6,
+"mid": 1.1,
+"fifty": 1.5,
+"old": 1.3,
+"f": 1.4
+},
+"risk": {
+"ge.family": 3.0,
+"ge.smoke": 1.6,
+"ge.postbirth": 2.0,
+"ge.thyroid": 1.6,
+"ge.heavy": 1.2
+},
+"where": {
+"knuckles": 0.5,
+"fingers": 0.4,
+"wrist": 0.42,
+"ballfoot": 0.32,
+"knees": 0.3,
+"deltoid-lateral": 0.18,
+"hands": 0.25
+},
+"f": {
+"sp.none": 0.04,
+"sp.both": 0.85,
+"sp.many": 0.92,
+"sp.moves": 0.15,
+"sp.finger": 0.1,
+"fe.ache": 0.75,
+"fe.stiff": 0.9,
+"fe.weak": 0.42,
+"fe.throb": 0.22,
+"on.gradual": 0.7,
+"on.load": 0.04,
+"on.fall": 0.01,
+"on.repeat": 0.04,
+"ti.new": 0.05,
+"ti.mornlong": 0.74,
+"ti.mornshort": 0.18,
+"ti.warmsup": 0.55,
+"ti.night": 0.42,
+"ti.worsening": 0.42,
+"ti.improving": 0.05,
+"wo.grip": 0.62,
+"wo.twistlid": 0.55,
+"wo.firststeps": 0.35,
+"be.move": 0.55,
+"be.rest": 0.25,
+"be.antiinf": 0.58,
+"si.swell": 0.82,
+"si.warm": 0.42,
+"si.red": 0.08,
+"si.jointline": 0.7,
+"si.muscle": 0.1,
+"si.wkgrip": 0.58,
+"ge.tired": 0.62,
+"ge.fever": 0.06,
+"ge.weightloss": 0.08
+},
+"tests": [
+{
+"t": "Squeezing across the knuckles hurts",
+"x": "partner",
+"sens": 0.53,
+"spec": 0.82,
+"src": 1
+}
+],
+"urgent": 1,
+"why": "The body's defence system attacks the lining of many joints. The right medicine, started early, can calm it before joints are damaged, so do not wait.",
+"time": [
+8,
+104
+],
+"helps": [
+[
+"medicine",
+0.9,
+"strong"
+],
+[
+"doctor",
+0.9,
+"strong"
+],
+[
+"aerobic",
+0.4,
+"strong"
+],
+[
+"strong_slow",
+0.4,
+"strong"
+],
+[
+"range",
+0.3,
+"moderate"
+],
+[
+"teach",
+0.3,
+"moderate"
+],
+[
+"smoke_stop",
+0.3,
+"moderate"
+],
+[
+"antiinf",
+0.3,
+"moderate"
+],
+[
+"insole",
+0.25,
+"moderate"
+],
+[
+"heat",
+0.1,
+"weak"
+],
+[
+"sleep",
+0.15,
+"weak"
+]
+],
+"avoid": [
+"Waiting months with swollen joints",
+"Hard gripping or impact on a hot, swollen joint"
+],
+"knock": [
+[
+"mus:dorsal_interossei_hand",
+"weak",
+0.4,
+"moderate"
+],
+[
+"sys:heart_vessels",
+"overload",
+0.35,
+"strong"
+],
+[
+"gb_osteoporosis",
+"raises",
+0.3,
+"strong"
+],
+[
+"gb_sarcopenia",
+"raises",
+0.35,
+"moderate"
+],
+[
+"nk_upper_loose",
+"raises",
+0.1,
+"moderate"
+]
+],
+"alike": [
+"gb_oa_many",
+"gb_psa",
+"gb_viral_arthritis",
+"gb_pmr"
+],
+"src": [
+[
+"EULAR recommendations for the management of rheumatoid arthritis with synthetic and biologic disease-modifying antirheumatic drugs: 2025 update, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/41826212/"
+],
+[
+"The diagnostic accuracy of the squeeze test to identify arthritis: a cross-sectional cohort study, 2015",
+"https://pubmed.ncbi.nlm.nih.gov/25911456/"
+],
+[
+"EULAR recommendations for physical activity in people with inflammatory arthritis and osteoarthritis: 2025 update, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/42036268/"
+]
+]
+},
+{
+"id": "gb_psa",
+"n": "Joint inflammation that goes with psoriasis",
+"med": "Psoriatic arthritis",
+"area": "whole",
+"st": [
+"jnt:finger_end",
+"jnt:toe",
+"jnt:knee",
+"jnt:sacroiliac",
+"ten:achilles",
+"sys:immune"
+],
+"kind": "immune",
+"freq": 7.0,
+"who": {
+"child": 0.1,
+"teen": 0.2,
+"young": 0.9,
+"mid": 1.4,
+"fifty": 1.3,
+"old": 0.7
+},
+"risk": {
+"ge.family": 3.0,
+"ge.heavy": 1.5
+},
+"where": {
+"fingers": 0.42,
+"toes": 0.3,
+"knees": 0.32,
+"heel": 0.26,
+"lower-back": 0.22,
+"achilles": 0.15,
+"sole": 0.15,
+"knuckles": 0.2,
+"elbowout": 0.1
+},
+"f": {
+"sp.none": 0.08,
+"sp.both": 0.4,
+"sp.many": 0.78,
+"sp.moves": 0.15,
+"sp.buttock": 0.15,
+"fe.ache": 0.75,
+"fe.stiff": 0.82,
+"fe.throb": 0.25,
+"on.gradual": 0.65,
+"on.sudden": 0.2,
+"on.load": 0.08,
+"on.fall": 0.04,
+"ti.new": 0.05,
+"ti.long": 0.65,
+"ti.mornlong": 0.58,
+"ti.mornshort": 0.25,
+"ti.warmsup": 0.55,
+"ti.night": 0.35,
+"ti.comesgoes": 0.45,
+"wo.firststeps": 0.35,
+"wo.grip": 0.4,
+"be.move": 0.5,
+"be.rest": 0.25,
+"be.antiinf": 0.52,
+"si.swell": 0.75,
+"si.warm": 0.35,
+"si.red": 0.2,
+"si.tendon": 0.38,
+"si.shape": 0.25,
+"si.nail": 0.62,
+"si.skin": 0.7,
+"si.jointline": 0.55,
+"ge.rash": 0.82,
+"ge.tired": 0.5,
+"ge.eye": 0.07
+},
+"tests": [],
+"urgent": 1,
+"why": "The same overactive defence that causes psoriasis also inflames joints, tendon ends or a whole finger or toe. Treatment works best when it starts early.",
+"time": [
+8,
+104
+],
+"helps": [
+[
+"medicine",
+0.85,
+"strong"
+],
+[
+"doctor",
+0.9,
+"strong"
+],
+[
+"aerobic",
+0.35,
+"moderate"
+],
+[
+"strong_slow",
+0.35,
+"moderate"
+],
+[
+"weight",
+0.35,
+"moderate"
+],
+[
+"antiinf",
+0.35,
+"moderate"
+],
+[
+"range",
+0.25,
+"weak"
+],
+[
+"insole",
+0.2,
+"weak"
+],
+[
+"smoke_stop",
+0.15,
+"weak"
+],
+[
+"injection",
+0.3,
+"moderate"
+]
+],
+"avoid": [
+"Blaming only wear when you also have psoriasis",
+"Jumping on a swollen heel or toe"
+],
+"knock": [
+[
+"sys:heart_vessels",
+"overload",
+0.3,
+"strong"
+],
+[
+"ten:achilles",
+"sore",
+0.3,
+"moderate"
+],
+[
+"lb_axspa",
+"raises",
+0.25,
+"strong"
+],
+[
+"mus:vastus_lateralis",
+"weak",
+0.2,
+"weak"
+]
+],
+"alike": [
+"gb_ra",
+"gb_oa_many",
+"gb_gout_many",
+"gb_spa_periph"
+],
+"src": [
+[
+"EULAR recommendations for the management of psoriatic arthritis with pharmacological therapies: 2023 update, 2024",
+"https://pubmed.ncbi.nlm.nih.gov/38499325/"
+],
+[
+"EULAR recommendations for physical activity in people with inflammatory arthritis and osteoarthritis: 2025 update, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/42036268/"
+]
+]
+},
+{
+"id": "gb_oa_many",
+"n": "Worn joints in several places",
+"med": "Generalised osteoarthritis",
+"area": "whole",
+"st": [
+"jnt:finger_end",
+"jnt:thumb_base",
+"jnt:knee",
+"jnt:hip",
+"jnt:big_toe",
+"car:knee"
+],
+"kind": "joint",
+"freq": 65.0,
+"who": {
+"child": 0.001,
+"teen": 0.003,
+"young": 0.05,
+"mid": 0.5,
+"fifty": 1.7,
+"old": 2.6,
+"f": 1.25
+},
+"risk": {
+"ge.family": 2.2,
+"ge.heavy": 1.8,
+"wh.manual": 1.4,
+"ge.menopause": 1.5,
+"wh.kneeler": 1.4
+},
+"where": {
+"knees": 0.55,
+"fingers": 0.36,
+"thumb": 0.3,
+"hipfront": 0.2,
+"lower-back": 0.3,
+"bigtoe": 0.15,
+"neck:back": 0.15,
+"hands": 0.15
+},
+"f": {
+"sp.none": 0.08,
+"sp.both": 0.6,
+"sp.many": 0.85,
+"fe.ache": 0.85,
+"fe.stiff": 0.75,
+"fe.grind": 0.4,
+"fe.numb": 0.04,
+"on.gradual": 0.88,
+"on.sudden": 0.03,
+"on.fall": 0.03,
+"on.load": 0.15,
+"ti.new": 0.02,
+"ti.long": 0.93,
+"ti.mornshort": 0.72,
+"ti.weather": 0.4,
+"ti.warmsup": 0.5,
+"ti.endday": 0.4,
+"ti.nextday": 0.4,
+"ti.comesgoes": 0.4,
+"wo.stairsdown": 0.45,
+"wo.risechair": 0.5,
+"wo.twistlid": 0.35,
+"wo.walkfar": 0.45,
+"wo.kneel": 0.35,
+"be.rest": 0.6,
+"be.move": 0.5,
+"be.heat": 0.45,
+"be.antiinf": 0.35,
+"si.swell": 0.22,
+"si.bony": 0.3,
+"si.shape": 0.32,
+"si.short": 0.4,
+"si.jointline": 0.55,
+"si.muscle": 0.12,
+"ge.sleepbad": 0.35
+},
+"tests": [],
+"urgent": 0,
+"why": "Several joints have worn and rebuilt themselves with age, genes and load. Bodies adapt well to this: stronger muscles and regular movement usually matter more than what a scan shows.",
+"time": [
+12,
+104
+],
+"helps": [
+[
+"strong_slow",
+0.5,
+"strong"
+],
+[
+"aerobic",
+0.45,
+"strong"
+],
+[
+"walk",
+0.4,
+"strong"
+],
+[
+"weight",
+0.5,
+"strong"
+],
+[
+"teach",
+0.35,
+"strong"
+],
+[
+"antiinf",
+0.4,
+"strong"
+],
+[
+"painkill",
+0.1,
+"strong"
+],
+[
+"range",
+0.2,
+"moderate"
+],
+[
+"heat",
+0.2,
+"weak"
+],
+[
+"brace",
+0.25,
+"moderate"
+],
+[
+"injection",
+0.3,
+"moderate"
+],
+[
+"mobil_hands",
+0.2,
+"weak"
+],
+[
+"massage_hands",
+0.1,
+"weak"
+]
+],
+"avoid": [
+"Stopping all movement because of a scan",
+"Sudden big jumps in walking or gardening"
+],
+"knock": [
+[
+"mus:vastus_medialis",
+"weak",
+0.4,
+"strong"
+],
+[
+"mus:gluteus_medius",
+"weak",
+0.3,
+"moderate"
+],
+[
+"gb_decond",
+"raises",
+0.35,
+"moderate"
+],
+[
+"gb_badsleep",
+"raises",
+0.25,
+"moderate"
+],
+[
+"gb_falls",
+"raises",
+0.2,
+"moderate"
+]
+],
+"alike": [
+"gb_ra",
+"gb_widespread",
+"gb_psa",
+"gb_cppd_many"
+],
+"src": [
+[
+"EULAR recommendations for the non-pharmacological core management of hip and knee osteoarthritis: 2023 update, 2024",
+"https://pubmed.ncbi.nlm.nih.gov/38212040/"
+],
+[
+"Efficacy and safety of non-pharmacological, pharmacological and surgical treatment for hand osteoarthritis: a systematic literature review informing the 2018 update of the EULAR recommendations for the management of hand osteoarthritis, 2018",
+"https://pubmed.ncbi.nlm.nih.gov/30402266/"
+]
+]
+},
+{
+"id": "gb_fibro",
+"n": "Fibromyalgia, pain with an oversensitive alarm",
+"med": "Fibromyalgia",
+"area": "whole",
+"st": [
+"sys:pain",
+"sys:sleep"
+],
+"kind": "pain-system",
+"freq": 26.0,
+"who": {
+"child": 0.05,
+"teen": 0.3,
+"young": 0.75,
+"mid": 1.3,
+"fifty": 1.4,
+"old": 0.8,
+"f": 1.6
+},
+"risk": {
+"ge.family": 2.0,
+"wh.inactive": 1.3,
+"ge.thyroid": 1.3,
+"ge.heavy": 1.3
+},
+"where": {
+"trapezius": 0.5,
+"neck:back": 0.45,
+"lower-back": 0.55,
+"gluteal-medius": 0.28,
+"trap-middle": 0.3,
+"knees": 0.25,
+"hands": 0.2,
+"deltoid-lateral": 0.22,
+"forearm": 0.15
+},
+"f": {
+"sp.none": 0.02,
+"sp.finger": 0.04,
+"sp.wide": 0.85,
+"sp.many": 0.9,
+"sp.both": 0.92,
+"sp.moves": 0.55,
+"sp.head": 0.4,
+"sp.stock": 0.15,
+"fe.ache": 0.85,
+"fe.burn": 0.4,
+"fe.tingle": 0.42,
+"fe.stiff": 0.7,
+"fe.heavy": 0.6,
+"fe.severe": 0.3,
+"on.gradual": 0.7,
+"on.load": 0.04,
+"ti.new": 0.01,
+"ti.long": 0.97,
+"ti.constant": 0.5,
+"ti.mornlong": 0.4,
+"ti.night": 0.4,
+"ti.stress": 0.72,
+"ti.weather": 0.5,
+"ti.nextday": 0.65,
+"ti.improving": 0.03,
+"wo.touch": 0.32,
+"wo.press": 0.8,
+"wo.everything": 0.4,
+"be.heat": 0.5,
+"be.antiinf": 0.08,
+"si.fullfree": 0.75,
+"si.muscle": 0.65,
+"ge.tired": 0.92,
+"ge.sleepbad": 0.9,
+"ge.stress": 0.62
+},
+"tests": [],
+"urgent": 0,
+"why": "The body's pain alarm is set too loud, so normal signals from many places hurt, and sleep and energy suffer. The tissues are not being damaged.",
+"time": [
+26,
+156
+],
+"helps": [
+[
+"aerobic",
+0.45,
+"strong"
+],
+[
+"strong_slow",
+0.4,
+"moderate"
+],
+[
+"walk",
+0.35,
+"strong"
+],
+[
+"teach",
+0.35,
+"moderate"
+],
+[
+"talk",
+0.3,
+"moderate"
+],
+[
+"sleep",
+0.3,
+"moderate"
+],
+[
+"relax",
+0.25,
+"weak"
+],
+[
+"breathing",
+0.15,
+"weak"
+],
+[
+"stretch",
+0.1,
+"weak"
+],
+[
+"needle",
+0.15,
+"weak"
+],
+[
+"heat",
+0.2,
+"weak"
+],
+[
+"medicine",
+0.2,
+"moderate"
+],
+[
+"antiinf",
+0.0,
+"against"
+],
+[
+"massage_hands",
+0.15,
+"weak"
+]
+],
+"avoid": [
+"Pushing hard on a good day and crashing after",
+"Long rest in bed",
+"Strong opioid painkillers"
+],
+"knock": [
+[
+"gb_decond",
+"raises",
+0.5,
+"moderate"
+],
+[
+"gb_depress",
+"raises",
+0.35,
+"strong"
+],
+[
+"gb_badsleep",
+"raises",
+0.5,
+"strong"
+],
+[
+"hd_tension_daily",
+"raises",
+0.3,
+"moderate"
+],
+[
+"hd_jaw_muscle",
+"raises",
+0.3,
+"moderate"
+],
+[
+"org:bowel",
+"sore",
+0.3,
+"moderate"
+]
+],
+"alike": [
+"gb_widespread",
+"gb_pmr",
+"gb_lowthyroid",
+"gb_mecfs"
+],
+"src": [
+[
+"EULAR revised recommendations for the management of fibromyalgia, 2017",
+"https://pubmed.ncbi.nlm.nih.gov/27377815/"
+],
+[
+"Mixed exercise training for adults with fibromyalgia, 2019",
+"https://pubmed.ncbi.nlm.nih.gov/31124142/"
+],
+[
+"Flexibility exercise training for adults with fibromyalgia, 2019",
+"https://pubmed.ncbi.nlm.nih.gov/31476271/"
+]
+]
+},
+{
+"id": "gb_widespread",
+"n": "Long-lasting pain in many places",
+"med": "Chronic widespread or multisite musculoskeletal pain",
+"area": "whole",
+"st": [
+"sys:pain",
+"sys:sleep"
+],
+"kind": "pain-system",
+"freq": 50.0,
+"who": {
+"child": 0.1,
+"teen": 0.5,
+"young": 0.8,
+"mid": 1.15,
+"fifty": 1.3,
+"old": 1.0,
+"f": 1.2
+},
+"risk": {
+"wh.inactive": 1.5,
+"ge.heavy": 1.3,
+"ge.smoke": 1.3,
+"wh.manual": 1.2,
+"ge.family": 1.2
+},
+"where": {
+"lower-back": 0.6,
+"neck:back": 0.4,
+"trapezius": 0.45,
+"knees": 0.28,
+"gluteal-medius": 0.18,
+"deltoid-lateral": 0.22,
+"trap-middle": 0.2,
+"feet": 0.12
+},
+"f": {
+"sp.none": 0.05,
+"sp.wide": 0.6,
+"sp.many": 0.85,
+"sp.both": 0.6,
+"sp.moves": 0.3,
+"sp.head": 0.2,
+"fe.ache": 0.85,
+"fe.stiff": 0.6,
+"fe.tight": 0.5,
+"fe.burn": 0.15,
+"fe.tingle": 0.16,
+"fe.heavy": 0.25,
+"on.gradual": 0.72,
+"on.load": 0.15,
+"ti.new": 0.02,
+"ti.long": 0.95,
+"ti.comesgoes": 0.4,
+"ti.constant": 0.22,
+"ti.mornshort": 0.4,
+"ti.mornlong": 0.12,
+"ti.stress": 0.5,
+"ti.nextday": 0.4,
+"ti.warmsup": 0.35,
+"ti.weather": 0.28,
+"wo.sit": 0.35,
+"wo.lift": 0.35,
+"be.move": 0.42,
+"be.heat": 0.4,
+"be.antiinf": 0.15,
+"si.swell": 0.05,
+"si.fullfree": 0.65,
+"si.muscle": 0.55,
+"ge.tired": 0.4,
+"ge.sleepbad": 0.55,
+"ge.stress": 0.42
+},
+"tests": [],
+"urgent": 0,
+"why": "Pain has settled in several places at once and the alarm has become a bit too eager. Sleep, stress, fitness and load all turn it up or down.",
+"time": [
+12,
+104
+],
+"helps": [
+[
+"aerobic",
+0.4,
+"moderate"
+],
+[
+"strong_slow",
+0.4,
+"moderate"
+],
+[
+"walk",
+0.35,
+"moderate"
+],
+[
+"teach",
+0.35,
+"moderate"
+],
+[
+"talk",
+0.3,
+"moderate"
+],
+[
+"sleep",
+0.3,
+"weak"
+],
+[
+"load_plan",
+0.35,
+"weak"
+],
+[
+"relax",
+0.2,
+"weak"
+],
+[
+"needle",
+0.2,
+"moderate"
+],
+[
+"massage_hands",
+0.15,
+"weak"
+],
+[
+"painkill",
+0.05,
+"against"
+],
+[
+"antiinf",
+0.05,
+"against"
+]
+],
+"avoid": [
+"Waiting for zero pain before you move",
+"Chasing each sore spot separately"
+],
+"knock": [
+[
+"gb_decond",
+"raises",
+0.4,
+"moderate"
+],
+[
+"gb_fibro",
+"raises",
+0.2,
+"moderate"
+],
+[
+"gb_badsleep",
+"raises",
+0.35,
+"strong"
+],
+[
+"gb_depress",
+"raises",
+0.25,
+"moderate"
+]
+],
+"alike": [
+"gb_fibro",
+"gb_oa_many",
+"gb_stress_tension",
+"gb_decond"
+],
+"src": [
+[
+"A systematic review and meta-analysis of the prevalence of chronic widespread pain in the general population, 2016",
+"https://pubmed.ncbi.nlm.nih.gov/26270591/"
+],
+[
+"Evidence review for exercise for chronic primary pain: Chronic pain (primary and secondary) in over 16s: assessment of all chronic pain and management of chronic primary pain: Evidence review E, 2021",
+"https://pubmed.ncbi.nlm.nih.gov/33939358/"
+]
+]
+},
+{
+"id": "gb_pmr",
+"n": "Sudden stiff shoulders and hips after fifty",
+"med": "Polymyalgia rheumatica",
+"area": "whole",
+"st": [
+"bur:subdeltoid",
+"jnt:glenohumeral",
+"jnt:hip",
+"sys:immune"
+],
+"kind": "immune",
+"freq": 7.0,
+"who": {
+"child": 0.0,
+"teen": 0.0,
+"young": 0.0,
+"mid": 0.02,
+"fifty": 1.1,
+"old": 4.3,
+"f": 1.3
+},
+"risk": {},
+"where": {
+"deltoid-lateral": 0.75,
+"trapezius": 0.3,
+"gluteal-medius": 0.35,
+"quad-rectus-femoris": 0.28,
+"neck:back": 0.35,
+"hipfront": 0.2,
+"gluteal-maximus": 0.2
+},
+"f": {
+"sp.none": 0.03,
+"sp.both": 0.95,
+"sp.many": 0.7,
+"sp.wide": 0.7,
+"sp.upperarm": 0.5,
+"sp.finger": 0.04,
+"fe.ache": 0.85,
+"fe.stiff": 0.95,
+"fe.weak": 0.35,
+"fe.severe": 0.32,
+"fe.tingle": 0.04,
+"fe.click": 0.04,
+"on.sudden": 0.5,
+"on.woke": 0.35,
+"on.load": 0.03,
+"ti.new": 0.12,
+"ti.weeks": 0.68,
+"ti.long": 0.2,
+"ti.mornlong": 0.9,
+"ti.mornshort": 0.05,
+"ti.night": 0.55,
+"ti.nightturn": 0.55,
+"ti.worsening": 0.45,
+"ti.improving": 0.04,
+"wo.overhead": 0.75,
+"wo.rollbed": 0.7,
+"wo.risechair": 0.68,
+"wo.socks": 0.55,
+"be.move": 0.5,
+"si.activeonly": 0.35,
+"ge.tired": 0.58,
+"ge.fever": 0.12,
+"ge.weightloss": 0.28,
+"ge.sleepbad": 0.6,
+"ge.headnew": 0.1
+},
+"tests": [
+{
+"t": "Morning stiffness over 45 minutes, hip pain and no sore small joints, scored by a doctor",
+"x": "clinic",
+"sens": 0.68,
+"spec": 0.78,
+"src": 0
+}
+],
+"urgent": 2,
+"why": "Inflammation around the shoulders and hips makes mornings very stiff, mostly after fifty. A doctor can often bring quick relief with a low dose of steroid.",
+"time": [
+4,
+104
+],
+"helps": [
+[
+"medicine",
+0.9,
+"strong"
+],
+[
+"doctor",
+0.95,
+"strong"
+],
+[
+"strong_light",
+0.3,
+"weak"
+],
+[
+"walk",
+0.25,
+"weak"
+],
+[
+"range",
+0.2,
+"expert"
+],
+[
+"teach",
+0.3,
+"expert"
+],
+[
+"painkill",
+0.05,
+"weak"
+],
+[
+"massage_hands",
+0.05,
+"weak"
+]
+],
+"avoid": [
+"Starting or stopping steroid tablets on your own",
+"Ignoring a new headache, jaw pain when chewing or sight trouble"
+],
+"knock": [
+[
+"hd_gca",
+"raises",
+0.15,
+"strong"
+],
+[
+"gb_steroid_muscle",
+"raises",
+0.2,
+"moderate"
+],
+[
+"gb_osteoporosis",
+"raises",
+0.3,
+"strong"
+],
+[
+"mus:gluteus_maximus",
+"lessuse",
+0.3,
+"weak"
+]
+],
+"alike": [
+"sh_frozen_early",
+"gb_ra",
+"gb_statin",
+"gb_myositis"
+],
+"src": [
+[
+"2012 provisional classification criteria for polymyalgia rheumatica: a European League Against Rheumatism/American College of Rheumatology collaborative initiative, 2012",
+"https://pubmed.ncbi.nlm.nih.gov/22388996/"
+],
+[
+"2025 EULAR recommendations for the management of polymyalgia rheumatica and primary large vessel vasculitis, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/42481270/"
+]
+]
+},
+{
+"id": "gb_spa_periph",
+"n": "Swollen joints and heels, immune type",
+"med": "Peripheral spondyloarthritis, also with bowel disease",
+"area": "whole",
+"st": [
+"jnt:knee",
+"jnt:ankle",
+"ten:achilles",
+"jnt:sacroiliac",
+"sys:immune",
+"org:bowel"
+],
+"kind": "immune",
+"freq": 3.5,
+"who": {
+"child": 0.3,
+"teen": 0.9,
+"young": 1.8,
+"mid": 1.3,
+"fifty": 0.6,
+"old": 0.3,
+"f": 0.9
+},
+"risk": {
+"ge.family": 5.0,
+"ge.smoke": 1.3,
+"ge.bowel": 10.0
+},
+"where": {
+"knees": 0.42,
+"ankles": 0.35,
+"heel": 0.4,
+"achilles": 0.28,
+"lower-back": 0.3,
+"sacrum": 0.25,
+"toes": 0.15
+},
+"f": {
+"sp.none": 0.1,
+"sp.both": 0.25,
+"sp.many": 0.6,
+"sp.buttock": 0.25,
+"fe.ache": 0.75,
+"fe.stiff": 0.8,
+"fe.throb": 0.22,
+"fe.click": 0.05,
+"on.gradual": 0.55,
+"on.sudden": 0.3,
+"on.ill": 0.08,
+"on.load": 0.08,
+"on.fall": 0.03,
+"ti.new": 0.06,
+"ti.long": 0.65,
+"ti.mornlong": 0.55,
+"ti.warmsup": 0.65,
+"ti.night": 0.42,
+"ti.comesgoes": 0.5,
+"wo.firststeps": 0.55,
+"wo.tiptoe": 0.3,
+"be.move": 0.65,
+"be.rest": 0.18,
+"be.antiinf": 0.65,
+"si.swell": 0.75,
+"si.warm": 0.38,
+"si.tendon": 0.5,
+"si.jointline": 0.4,
+"si.nail": 0.06,
+"ge.eye": 0.22,
+"ge.tired": 0.45,
+"ge.rash": 0.1,
+"ge.fever": 0.04,
+"ge.weightloss": 0.08
+},
+"tests": [],
+"urgent": 1,
+"why": "A family of immune diseases inflames a few big joints and the places where tendons meet bone. It often runs together with a sore low back, a red eye or bowel disease.",
+"time": [
+8,
+104
+],
+"helps": [
+[
+"medicine",
+0.8,
+"strong"
+],
+[
+"doctor",
+0.85,
+"strong"
+],
+[
+"antiinf",
+0.5,
+"strong"
+],
+[
+"aerobic",
+0.35,
+"strong"
+],
+[
+"range",
+0.3,
+"moderate"
+],
+[
+"strong_slow",
+0.35,
+"moderate"
+],
+[
+"insole",
+0.2,
+"weak"
+],
+[
+"smoke_stop",
+0.25,
+"weak"
+],
+[
+"injection",
+0.3,
+"moderate"
+]
+],
+"avoid": [
+"Resting for weeks, it usually stiffens more",
+"Injecting steroid straight into the Achilles tendon"
+],
+"knock": [
+[
+"lb_axspa",
+"raises",
+0.4,
+"strong"
+],
+[
+"ten:achilles",
+"sore",
+0.4,
+"moderate"
+],
+[
+"mus:soleus",
+"weak",
+0.25,
+"weak"
+]
+],
+"alike": [
+"an_enthesitis",
+"gb_psa",
+"gb_reactive",
+"gb_gout_many"
+],
+"src": [
+[
+"ECCO Guidelines on Extraintestinal Manifestations in Inflammatory Bowel Disease, 2024",
+"https://pubmed.ncbi.nlm.nih.gov/37351850/"
+],
+[
+"EULAR recommendations for physical activity in people with inflammatory arthritis and osteoarthritis: 2025 update, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/42036268/"
+]
+]
+},
+{
+"id": "gb_reactive",
+"n": "Swollen joints weeks after an infection",
+"med": "Reactive arthritis",
+"area": "whole",
+"st": [
+"jnt:knee",
+"jnt:ankle",
+"ten:achilles",
+"sys:immune"
+],
+"kind": "immune",
+"freq": 1.8,
+"who": {
+"child": 0.4,
+"teen": 0.8,
+"young": 2.2,
+"mid": 1.2,
+"fifty": 0.5,
+"old": 0.2,
+"f": 0.8
+},
+"risk": {
+"ge.family": 2.5
+},
+"where": {
+"knees": 0.6,
+"ankles": 0.45,
+"heel": 0.3,
+"lower-back": 0.25,
+"toes": 0.2,
+"feet": 0.2
+},
+"f": {
+"sp.none": 0.15,
+"sp.many": 0.65,
+"sp.both": 0.25,
+"fe.ache": 0.75,
+"fe.stiff": 0.75,
+"fe.throb": 0.3,
+"fe.severe": 0.22,
+"on.ill": 0.72,
+"on.sudden": 0.5,
+"on.gradual": 0.15,
+"on.load": 0.03,
+"on.fall": 0.02,
+"ti.new": 0.3,
+"ti.weeks": 0.55,
+"ti.long": 0.15,
+"ti.before": 0.1,
+"ti.mornlong": 0.5,
+"ti.night": 0.4,
+"ti.warmsup": 0.5,
+"wo.firststeps": 0.42,
+"wo.walk": 0.55,
+"be.antiinf": 0.5,
+"be.move": 0.4,
+"si.swell": 0.88,
+"si.warm": 0.5,
+"si.red": 0.15,
+"si.limp": 0.45,
+"si.tendon": 0.3,
+"si.skin": 0.15,
+"ge.fever": 0.28,
+"ge.eye": 0.32,
+"ge.urine": 0.35,
+"ge.bowel": 0.2,
+"ge.tired": 0.45,
+"ge.rash": 0.15
+},
+"tests": [],
+"urgent": 2,
+"why": "One to four weeks after a gut, bladder or sexual infection the defence system can inflame a few joints. Most people get better in months, but a doctor should rule out germs in the joint first.",
+"time": [
+8,
+52
+],
+"helps": [
+[
+"doctor",
+0.9,
+"expert"
+],
+[
+"antiinf",
+0.5,
+"moderate"
+],
+[
+"medicine",
+0.5,
+"moderate"
+],
+[
+"injection",
+0.35,
+"weak"
+],
+[
+"rest_short",
+0.2,
+"expert"
+],
+[
+"range",
+0.25,
+"expert"
+],
+[
+"strong_light",
+0.25,
+"expert"
+],
+[
+"cold",
+0.15,
+"weak"
+],
+[
+"watch",
+0.3,
+"moderate"
+]
+],
+"avoid": [
+"Hiding a recent sexual or gut infection from the doctor",
+"Hard training on a swollen knee"
+],
+"knock": [
+[
+"mus:vastus_medialis",
+"weak",
+0.4,
+"moderate"
+],
+[
+"gb_spa_periph",
+"raises",
+0.25,
+"moderate"
+],
+[
+"ten:achilles",
+"sore",
+0.3,
+"weak"
+]
+],
+"alike": [
+"gb_spa_periph",
+"kn_septic",
+"gb_gonococcal",
+"gb_gout_many"
+],
+"src": [
+[
+"Antibiotics for treatment of reactive arthritis: a systematic review and metaanalysis, 2013",
+"https://pubmed.ncbi.nlm.nih.gov/23588936/"
+]
+]
+},
+{
+"id": "gb_lupus",
+"n": "Lupus with aching joints",
+"med": "Systemic lupus erythematosus",
+"area": "whole",
+"st": [
+"jnt:knuckle",
+"jnt:wrist",
+"sys:immune",
+"org:kidney",
+"org:skin"
+],
+"kind": "immune",
+"freq": 0.9,
+"who": {
+"child": 0.3,
+"teen": 1.2,
+"young": 1.7,
+"mid": 1.3,
+"fifty": 0.7,
+"old": 0.4,
+"f": 1.75
+},
+"risk": {
+"ge.family": 5.0,
+"ge.smoke": 1.4,
+"ge.clot": 3.0
+},
+"where": {
+"knuckles": 0.45,
+"fingers": 0.4,
+"wrist": 0.4,
+"knees": 0.35,
+"hands": 0.3,
+"breastbone": 0.12
+},
+"f": {
+"sp.none": 0.05,
+"sp.both": 0.8,
+"sp.many": 0.85,
+"sp.moves": 0.4,
+"fe.ache": 0.85,
+"fe.stiff": 0.65,
+"fe.heavy": 0.35,
+"on.gradual": 0.6,
+"on.ill": 0.1,
+"on.load": 0.02,
+"ti.new": 0.06,
+"ti.long": 0.6,
+"ti.comesgoes": 0.62,
+"ti.mornlong": 0.35,
+"ti.mornshort": 0.35,
+"ti.night": 0.25,
+"wo.grip": 0.4,
+"wo.breath": 0.16,
+"wo.cold": 0.2,
+"be.antiinf": 0.35,
+"be.move": 0.35,
+"si.swell": 0.5,
+"si.warm": 0.15,
+"si.red": 0.1,
+"si.pale": 0.3,
+"si.skin": 0.6,
+"si.shape": 0.06,
+"ge.rash": 0.62,
+"ge.tired": 0.88,
+"ge.fever": 0.4,
+"ge.weightloss": 0.2,
+"ge.headnew": 0.15,
+"ge.nightsweat": 0.15,
+"ge.breathless": 0.15,
+"ge.stress": 0.4
+},
+"tests": [],
+"urgent": 2,
+"why": "The defence system attacks several parts of the body in bouts: joints, skin, sometimes the kidneys. Blood and urine tests find it, and medicine protects the organs.",
+"time": [
+8,
+156
+],
+"helps": [
+[
+"medicine",
+0.85,
+"strong"
+],
+[
+"doctor",
+0.95,
+"strong"
+],
+[
+"aerobic",
+0.4,
+"moderate"
+],
+[
+"teach",
+0.3,
+"moderate"
+],
+[
+"smoke_stop",
+0.3,
+"moderate"
+],
+[
+"strong_light",
+0.25,
+"weak"
+],
+[
+"sleep",
+0.2,
+"weak"
+],
+[
+"talk",
+0.2,
+"moderate"
+],
+[
+"antiinf",
+0.2,
+"weak"
+]
+],
+"avoid": [
+"Strong sun without protection",
+"Stopping the medicine when you feel fine"
+],
+"knock": [
+[
+"gb_decond",
+"raises",
+0.4,
+"moderate"
+],
+[
+"sys:heart_vessels",
+"overload",
+0.4,
+"strong"
+],
+[
+"gb_osteoporosis",
+"raises",
+0.3,
+"moderate"
+],
+[
+"gb_raynaud",
+"raises",
+0.3,
+"strong"
+]
+],
+"alike": [
+"gb_ra",
+"gb_fibro",
+"gb_sjogren",
+"gb_viral_arthritis"
+],
+"src": [
+[
+"EULAR recommendations for the management of systemic lupus erythematosus: 2023 update, 2024",
+"https://pubmed.ncbi.nlm.nih.gov/37827694/"
+],
+[
+"EULAR recommendations for the non-pharmacological management of systemic lupus erythematosus and systemic sclerosis, 2024",
+"https://pubmed.ncbi.nlm.nih.gov/37433575/"
+]
+]
+},
+{
+"id": "gb_gout_many",
+"n": "Gout that returns in several joints",
+"med": "Polyarticular or chronic tophaceous gout",
+"area": "whole",
+"st": [
+"jnt:big_toe",
+"jnt:ankle",
+"jnt:knee",
+"jnt:wrist",
+"bur:olecranon",
+"sys:metabolism"
+],
+"kind": "metabolic",
+"freq": 6.0,
+"who": {
+"child": 0.0,
+"teen": 0.02,
+"young": 0.25,
+"mid": 1.0,
+"fifty": 1.6,
+"old": 1.9,
+"f": 0.45
+},
+"risk": {
+"ge.gout": 20.0,
+"ge.family": 2.5,
+"ge.heavy": 2.0,
+"ge.diabetes": 1.6
+},
+"where": {
+"bigtoe": 0.55,
+"foottop": 0.3,
+"ankles": 0.38,
+"knees": 0.35,
+"wrist": 0.2,
+"fingers": 0.2,
+"elbowtip": 0.16
+},
+"f": {
+"sp.none": 0.22,
+"sp.many": 0.58,
+"sp.both": 0.2,
+"sp.moves": 0.25,
+"fe.throb": 0.55,
+"fe.ache": 0.5,
+"fe.burn": 0.3,
+"fe.severe": 0.7,
+"on.sudden": 0.7,
+"on.woke": 0.5,
+"on.gradual": 0.06,
+"on.load": 0.06,
+"on.ill": 0.04,
+"ti.new": 0.7,
+"ti.long": 0.2,
+"ti.before": 0.88,
+"ti.comesgoes": 0.82,
+"ti.night": 0.62,
+"ti.constant": 0.4,
+"ti.warmsup": 0.08,
+"ti.mornlong": 0.15,
+"wo.touch": 0.5,
+"wo.walk": 0.6,
+"wo.press": 0.75,
+"be.cold": 0.4,
+"be.antiinf": 0.62,
+"si.swell": 0.9,
+"si.warm": 0.78,
+"si.red": 0.7,
+"si.lump": 0.32,
+"si.limp": 0.55,
+"si.noload": 0.22,
+"si.jointline": 0.65,
+"ge.fever": 0.12,
+"ge.tired": 0.15
+},
+"tests": [],
+"urgent": 1,
+"why": "Tiny sharp crystals of uric acid sit in several joints and set them on fire in attacks. Long-term tablets that lower uric acid can dissolve them and stop the attacks.",
+"time": [
+1,
+52
+],
+"helps": [
+[
+"medicine",
+0.9,
+"strong"
+],
+[
+"antiinf",
+0.7,
+"strong"
+],
+[
+"cold",
+0.3,
+"moderate"
+],
+[
+"rest_short",
+0.3,
+"expert"
+],
+[
+"injection",
+0.5,
+"moderate"
+],
+[
+"doctor",
+0.8,
+"strong"
+],
+[
+"weight",
+0.2,
+"weak"
+],
+[
+"teach",
+0.3,
+"moderate"
+]
+],
+"avoid": [
+"Heavy training of the joint during an attack",
+"A lot of beer, spirits or sweet drinks",
+"Stopping the uric acid tablets because the pain is gone"
+],
+"knock": [
+[
+"sys:heart_vessels",
+"overload",
+0.3,
+"strong"
+],
+[
+"org:kidney",
+"overload",
+0.3,
+"moderate"
+],
+[
+"jnt:big_toe",
+"stiff",
+0.35,
+"moderate"
+]
+],
+"alike": [
+"gb_cppd_many",
+"gb_psa",
+"kn_septic",
+"gb_ra"
+],
+"src": [
+[
+"2020 American College of Rheumatology Guideline for the Management of Gout, 2020",
+"https://pubmed.ncbi.nlm.nih.gov/32390306/"
+]
+]
+},
+{
+"id": "gb_cppd_many",
+"n": "Calcium crystal attacks in knees and wrists",
+"med": "Calcium pyrophosphate deposition disease, pseudogout",
+"area": "whole",
+"st": [
+"jnt:knee",
+"jnt:wrist",
+"jnt:knuckle",
+"car:knee",
+"sys:metabolism"
+],
+"kind": "metabolic",
+"freq": 4.0,
+"who": {
+"child": 0.0,
+"teen": 0.0,
+"young": 0.01,
+"mid": 0.1,
+"fifty": 0.8,
+"old": 4.5
+},
+"risk": {
+"ge.family": 1.3,
+"on.surgery": 1.8
+},
+"where": {
+"knees": 0.6,
+"wrist": 0.42,
+"knuckles": 0.2,
+"deltoid-lateral": 0.15,
+"ankles": 0.15,
+"neck:back": 0.06
+},
+"f": {
+"sp.none": 0.35,
+"sp.many": 0.42,
+"sp.both": 0.25,
+"fe.ache": 0.65,
+"fe.throb": 0.4,
+"fe.stiff": 0.5,
+"fe.severe": 0.42,
+"fe.grind": 0.2,
+"on.sudden": 0.62,
+"on.ill": 0.15,
+"on.gradual": 0.28,
+"on.load": 0.06,
+"on.woke": 0.25,
+"ti.new": 0.55,
+"ti.long": 0.32,
+"ti.before": 0.55,
+"ti.comesgoes": 0.55,
+"ti.night": 0.45,
+"ti.mornlong": 0.25,
+"ti.warmsup": 0.15,
+"wo.walk": 0.5,
+"wo.touch": 0.2,
+"wo.press": 0.6,
+"wo.bendwrist": 0.3,
+"be.cold": 0.3,
+"be.antiinf": 0.5,
+"si.swell": 0.88,
+"si.warm": 0.62,
+"si.red": 0.28,
+"si.short": 0.5,
+"si.limp": 0.45,
+"si.jointline": 0.65,
+"ge.fever": 0.28,
+"ge.gout": 0.04,
+"ge.tired": 0.2
+},
+"tests": [],
+"urgent": 1,
+"why": "Calcium crystals in the gristle of older joints can suddenly inflame them, often a knee or a wrist. It feels like gout but the crystals and the tablets differ, so the fluid may need a test.",
+"time": [
+1,
+26
+],
+"helps": [
+[
+"antiinf",
+0.5,
+"moderate"
+],
+[
+"injection",
+0.55,
+"moderate"
+],
+[
+"medicine",
+0.5,
+"moderate"
+],
+[
+"cold",
+0.3,
+"weak"
+],
+[
+"rest_short",
+0.3,
+"expert"
+],
+[
+"doctor",
+0.7,
+"expert"
+],
+[
+"strong_slow",
+0.3,
+"weak"
+],
+[
+"range",
+0.2,
+"expert"
+]
+],
+"avoid": [
+"Assuming it is wear when the joint is suddenly hot",
+"Heavy use while the joint is hot"
+],
+"knock": [
+[
+"gb_oa_many",
+"raises",
+0.35,
+"moderate"
+],
+[
+"mus:vastus_medialis",
+"weak",
+0.35,
+"moderate"
+],
+[
+"nk_crowned",
+"raises",
+0.1,
+"weak"
+]
+],
+"alike": [
+"gb_gout_many",
+"kn_septic",
+"gb_oa_many",
+"gb_ra"
+],
+"src": [
+[
+"EULAR recommendations for calcium pyrophosphate deposition. Part II: management, 2011",
+"https://pubmed.ncbi.nlm.nih.gov/21257614/"
+]
+]
+},
+{
+"id": "gb_viral_arthritis",
+"n": "Short joint swelling after a virus",
+"med": "Viral arthritis, for example parvovirus or chikungunya",
+"area": "whole",
+"st": [
+"jnt:knuckle",
+"jnt:wrist",
+"jnt:knee",
+"sys:immune"
+],
+"kind": "infection",
+"freq": 3.0,
+"who": {
+"child": 0.5,
+"teen": 0.6,
+"young": 1.4,
+"mid": 1.6,
+"fifty": 0.8,
+"old": 0.4,
+"f": 1.3
+},
+"risk": {
+"wh.parent": 1.8
+},
+"where": {
+"fingers": 0.45,
+"knuckles": 0.42,
+"wrist": 0.4,
+"knees": 0.38,
+"ankles": 0.28,
+"hands": 0.2
+},
+"f": {
+"sp.none": 0.05,
+"sp.both": 0.85,
+"sp.many": 0.9,
+"sp.moves": 0.15,
+"fe.ache": 0.85,
+"fe.stiff": 0.78,
+"fe.weak": 0.2,
+"on.ill": 0.65,
+"on.sudden": 0.5,
+"on.gradual": 0.12,
+"on.load": 0.02,
+"ti.new": 0.55,
+"ti.weeks": 0.4,
+"ti.long": 0.06,
+"ti.improving": 0.55,
+"ti.mornlong": 0.5,
+"ti.worsening": 0.1,
+"ti.warmsup": 0.4,
+"ti.before": 0.03,
+"wo.grip": 0.5,
+"be.antiinf": 0.55,
+"be.move": 0.4,
+"si.swell": 0.6,
+"si.warm": 0.25,
+"si.red": 0.1,
+"si.nail": 0.01,
+"ge.rash": 0.42,
+"ge.fever": 0.4,
+"ge.tired": 0.55,
+"ge.weightloss": 0.02
+},
+"tests": [],
+"urgent": 1,
+"why": "Some viruses, like the one that gives small children red cheeks, make many joints ache and swell for a few weeks. It nearly always fades; joints still swollen after six weeks need a blood test.",
+"time": [
+2,
+12
+],
+"helps": [
+[
+"watch",
+0.7,
+"moderate"
+],
+[
+"antiinf",
+0.4,
+"moderate"
+],
+[
+"painkill",
+0.3,
+"weak"
+],
+[
+"rest_short",
+0.25,
+"expert"
+],
+[
+"range",
+0.25,
+"expert"
+],
+[
+"doctor",
+0.5,
+"expert"
+],
+[
+"walk",
+0.2,
+"weak"
+]
+],
+"avoid": [
+"Hard training while you have fever",
+"Waiting longer than six weeks with swollen joints"
+],
+"knock": [
+[
+"gb_decond",
+"raises",
+0.15,
+"weak"
+],
+[
+"gb_postviral",
+"raises",
+0.15,
+"weak"
+]
+],
+"alike": [
+"gb_ra",
+"gb_viral_ache",
+"gb_lupus",
+"gb_reactive"
+],
+"src": [
+[
+"Predictors of chronic arthralgia after chikungunya virus infection: a systematic review and meta-analysis, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/42664233/"
+]
+]
+},
+{
+"id": "gb_sjogren",
+"n": "Dry eyes and mouth with aching joints",
+"med": "Sjögren disease",
+"area": "whole",
+"st": [
+"org:tear_gland",
+"org:salivary_gland",
+"jnt:finger_middle",
+"sys:immune"
+],
+"kind": "immune",
+"freq": 1.2,
+"who": {
+"child": 0.02,
+"teen": 0.1,
+"young": 0.35,
+"mid": 1.2,
+"fifty": 1.9,
+"old": 1.3,
+"f": 1.8
+},
+"risk": {
+"ge.family": 3.0,
+"ge.thyroid": 2.5,
+"ge.menopause": 1.5
+},
+"where": {
+"fingers": 0.4,
+"hands": 0.35,
+"wrist": 0.3,
+"knees": 0.3,
+"throat": 0.12,
+"jaw": 0.15
+},
+"f": {
+"sp.none": 0.06,
+"sp.both": 0.75,
+"sp.many": 0.8,
+"sp.moves": 0.35,
+"sp.stock": 0.15,
+"fe.ache": 0.85,
+"fe.stiff": 0.55,
+"fe.burn": 0.2,
+"fe.tingle": 0.2,
+"on.gradual": 0.88,
+"on.sudden": 0.03,
+"on.load": 0.02,
+"ti.new": 0.01,
+"ti.long": 0.93,
+"ti.mornlong": 0.22,
+"ti.mornshort": 0.45,
+"ti.comesgoes": 0.5,
+"ti.worsening": 0.12,
+"si.swell": 0.22,
+"si.warm": 0.05,
+"si.pale": 0.22,
+"si.lump": 0.15,
+"si.skin": 0.15,
+"ge.tired": 0.82,
+"ge.eye": 0.22,
+"ge.rash": 0.15,
+"ge.sleepbad": 0.5,
+"ge.fever": 0.06,
+"ge.stress": 0.4,
+"be.antiinf": 0.3
+},
+"tests": [],
+"urgent": 1,
+"why": "The defence system attacks the glands that make tears and saliva, and joints and energy suffer too. Eye and mouth care and a check by a doctor make a real difference.",
+"time": [
+12,
+156
+],
+"helps": [
+[
+"doctor",
+0.8,
+"expert"
+],
+[
+"medicine",
+0.4,
+"moderate"
+],
+[
+"aerobic",
+0.35,
+"moderate"
+],
+[
+"teach",
+0.3,
+"expert"
+],
+[
+"strong_light",
+0.2,
+"weak"
+],
+[
+"sleep",
+0.15,
+"weak"
+],
+[
+"antiinf",
+0.25,
+"weak"
+]
+],
+"avoid": [
+"Ignoring dry, gritty eyes or a gland that stays swollen"
+],
+"knock": [
+[
+"gb_fibro",
+"raises",
+0.3,
+"moderate"
+],
+[
+"gb_decond",
+"raises",
+0.3,
+"weak"
+],
+[
+"nrv:sural",
+"numb",
+0.1,
+"moderate"
+]
+],
+"alike": [
+"gb_ra",
+"gb_fibro",
+"gb_lupus",
+"gb_menopause"
+],
+"src": [
+[
+"EULAR recommendations for the management of Sjögren's syndrome with topical and systemic therapies, 2020",
+"https://pubmed.ncbi.nlm.nih.gov/31672775/"
+]
+]
+}
+]

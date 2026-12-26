@@ -1,17 +1,2389 @@
 [
-{"id": "nv_suprascap_top", "n": "Pinched shoulder blade nerve, upper notch", "med": "Suprascapular neuropathy at the suprascapular notch", "area": "shoulder", "st": ["nrv:suprascapular", "lig:transverse_scapular", "mus:supraspinatus", "mus:infraspinatus"], "kind": "nerve", "freq": 1.5, "who": {"child": 0.02, "teen": 0.8, "young": 1.8, "mid": 1.3, "fifty": 0.8, "old": 0.4, "f": 0.6}, "risk": {"wh.thrower": 6.0, "wh.lifter": 2.0, "wh.manual": 1.5, "wh.swimmer": 1.5, "wh.contact": 1.5}, "where": {"deltoid-posterior": 0.5, "back-infraspinatus": 0.52, "trapezius": 0.38, "deltoid-lateral": 0.3}, "f": {"sp.deep": 0.72, "sp.none": 0.42, "sp.shoulderblade": 0.35, "sp.upperarm": 0.22, "sp.belowelbow": 0.03, "sp.head": 0.06, "sp.both": 0.02, "fe.ache": 0.85, "fe.burn": 0.25, "fe.weak": 0.55, "fe.tingle": 0.04, "fe.numb": 0.03, "fe.heavy": 0.28, "fe.click": 0.1, "on.gradual": 0.55, "on.fall": 0.22, "on.repeat": 0.3, "ti.long": 0.68, "ti.night": 0.32, "wo.overhead": 0.62, "wo.across": 0.48, "wo.armout": 0.4, "wo.turnneck": 0.05, "si.wkturnout": 0.68, "si.wkshoulder": 0.5, "si.wasted": 0.48, "si.fullfree": 0.5, "si.stuck": 0.04, "si.numbpatch": 0.02, "si.necktilt": 0.02, "si.resist": 0.4, "si.wingblade": 0.06, "wo.lieonit": 0.2}, "tests": [], "urgent": 1, "why": "The nerve to two shoulder blade muscles is stretched or squeezed at the top of the blade. It gives a deep ache and weakness when turning the arm out, without numb skin.", "time": [12, 52], "helps": [["load_less", 0.4, "expert"], ["strong_light", 0.4, "weak"], ["strong_slow", 0.35, "weak"], ["load_plan", 0.35, "expert"], ["doctor", 0.5, "expert"], ["injection", 0.2, "weak"], ["surgery", 0.45, "weak"], ["range", 0.2, "expert"], ["stretch", 0.1, "expert"]], "avoid": ["Heavy reaching across the body while it aches"], "knock": [["mus:supraspinatus", "weak", 0.6, "strong"], ["mus:infraspinatus", "weak", 0.65, "strong"], ["jnt:glenohumeral", "overload", 0.25, "weak"], ["mus:acromial_part_of_deltoid", "overload", 0.25, "weak"]], "alike": ["Rotator cuff tear", "nv_c5_root", "nv_neuritis", "nv_suprascap_low"], "src": [["Suprascapular neuropathy, 2010", "https://pubmed.ncbi.nlm.nih.gov/20926731/"], ["Suprascapular nerve entrapment. A meta-analysis, 2002", "https://pubmed.ncbi.nlm.nih.gov/12466865/"], ["Prevalence of latent and manifest suprascapular neuropathy in high-performance volleyball players, 1994", "https://pubmed.ncbi.nlm.nih.gov/8000816/"]]},
-{"id": "nv_suprascap_low", "n": "Wasted back of the shoulder, little pain", "med": "Suprascapular neuropathy at the spinoglenoid notch", "area": "shoulder", "st": ["nrv:suprascapular", "mus:infraspinatus", "lig:labrum_posterior"], "kind": "nerve", "freq": 1, "who": {"child": 0.01, "teen": 1.0, "young": 2.4, "mid": 1.0, "fifty": 0.5, "old": 0.2, "f": 0.8}, "risk": {"wh.thrower": 14.0, "wh.racket": 3.0, "wh.lifter": 1.8, "wh.jumper": 4.0}, "where": {"back-infraspinatus": 0.68, "deltoid-posterior": 0.5}, "f": {"fe.nopain": 0.55, "fe.weak": 0.62, "fe.ache": 0.4, "fe.burn": 0.06, "fe.tingle": 0.02, "fe.numb": 0.02, "fe.sharp": 0.08, "fe.click": 0.15, "sp.none": 0.75, "sp.deep": 0.4, "sp.upperarm": 0.06, "sp.belowelbow": 0.01, "sp.shoulderblade": 0.1, "sp.both": 0.02, "on.gradual": 0.85, "on.repeat": 0.4, "on.fall": 0.06, "on.sudden": 0.03, "ti.long": 0.82, "ti.night": 0.08, "wo.throw": 0.4, "wo.overhead": 0.32, "wo.turnneck": 0.01, "wo.press": 0.1, "si.wasted": 0.85, "si.wkturnout": 0.82, "si.wkshoulder": 0.08, "si.activeonly": 0.06, "si.fullfree": 0.8, "si.numbpatch": 0.01, "si.short": 0.12, "si.resist": 0.15, "si.wingblade": 0.05, "wo.lieonit": 0.06}, "tests": [], "urgent": 1, "why": "Only the lower shoulder blade muscle loses its nerve, from years of hard serving or a small cyst. Many athletes notice a hollow on the blade before they notice any pain.", "time": [12, 78], "helps": [["strong_slow", 0.45, "weak"], ["strong_light", 0.4, "weak"], ["load_plan", 0.3, "expert"], ["doctor", 0.5, "expert"], ["surgery", 0.5, "weak"], ["watch", 0.3, "weak"], ["stretch", 0.1, "expert"], ["injection", 0.15, "weak"]], "avoid": ["More serving volume while the turning-out strength drops"], "knock": [["mus:infraspinatus", "weak", 0.8, "strong"], ["mus:teres_minor", "overload", 0.3, "weak"], ["jnt:glenohumeral", "unstable", 0.2, "weak"]], "alike": ["nv_suprascap_top", "nv_neuritis", "Rotator cuff tear", "Labrum tear with a cyst"], "src": [["Injury of the suprascapular nerve at the spinoglenoid notch. The natural history of infraspinatus atrophy in volleyball players, 1998", "https://pubmed.ncbi.nlm.nih.gov/9850775/"], ["Suprascapular neuropathy in volleyball players, 1987", "https://pubmed.ncbi.nlm.nih.gov/3805088/"], ["Suprascapular nerve palsy secondary to spinoglenoid cysts: results of arthroscopic treatment, 2006", "https://pubmed.ncbi.nlm.nih.gov/16843807/"]]},
-{"id": "nv_axillary", "n": "Weak, numb shoulder after it slipped out", "med": "Axillary nerve injury", "area": "shoulder", "st": ["nrv:axillary", "mus:acromial_part_of_deltoid", "mus:teres_minor"], "kind": "nerve", "freq": 2, "who": {"child": 0.05, "teen": 0.8, "young": 1.2, "mid": 0.8, "fifty": 1.1, "old": 1.5, "f": 0.75}, "risk": {"wh.contact": 3.0, "on.surgery": 3.0, "ge.thinbones": 1.5, "on.injection": 1.5, "wh.cyclist": 1.3}, "where": {"deltoid-lateral": 0.82, "deltoid-posterior": 0.3, "deltoid-anterior": 0.3}, "f": {"on.fall": 0.86, "on.gradual": 0.03, "on.pop": 0.3, "on.posture": 0.0, "ti.new": 0.45, "ti.weeks": 0.4, "ti.long": 0.15, "ti.improving": 0.42, "ti.night": 0.3, "sp.none": 0.55, "sp.upperarm": 0.2, "sp.belowelbow": 0.04, "sp.shoulderblade": 0.04, "sp.both": 0.01, "fe.weak": 0.82, "fe.numb": 0.56, "fe.tingle": 0.2, "fe.ache": 0.5, "fe.loose": 0.35, "fe.electric": 0.05, "wo.overhead": 0.6, "wo.armout": 0.62, "wo.turnneck": 0.02, "si.wkshoulder": 0.86, "si.wkturnout": 0.35, "si.activeonly": 0.68, "si.stuck": 0.06, "si.wasted": 0.42, "si.shape": 0.35, "si.numbpatch": 0.58, "si.bruise": 0.3, "si.necktilt": 0.01, "si.wkbiceps": 0.04}, "tests": [], "urgent": 2, "why": "The nerve to the big shoulder muscle was stretched, mostly when the joint slipped out or broke. Most of these come back by themselves over three to six months.", "time": [8, 40], "helps": [["watch", 0.6, "moderate"], ["doctor", 0.6, "expert"], ["range", 0.45, "expert"], ["strong_light", 0.4, "expert"], ["brace", 0.2, "expert"], ["surgery", 0.35, "weak"], ["control", 0.25, "expert"], ["strong_slow", 0.3, "expert"]], "avoid": ["Letting the shoulder get stiff while the nerve heals"], "knock": [["mus:acromial_part_of_deltoid", "weak", 0.85, "strong"], ["mus:scapular_spinal_part_of_deltoid", "weak", 0.75, "strong"], ["mus:teres_minor", "weak", 0.6, "strong"], ["jnt:glenohumeral", "unstable", 0.3, "moderate"], ["jnt:glenohumeral", "stiff", 0.3, "moderate"]], "alike": ["Rotator cuff tear", "nv_c5_root", "nv_neuritis", "nv_quad_space"], "src": [["Axillary nerve injuries in contact sports: recommendations for treatment and rehabilitation, 1998", "https://pubmed.ncbi.nlm.nih.gov/9858397/"], ["Axillary nerve repair in 99 patients with 101 stretch injuries, 2003", "https://pubmed.ncbi.nlm.nih.gov/14567596/"], ["Axillary nerve palsy following blunt trauma to the shoulder region: a clinical and electrophysiological review, 1982", "https://pubmed.ncbi.nlm.nih.gov/7175526/"]]},
-{"id": "nv_quad_space", "n": "Shoulder nerve squeezed at the back armpit", "med": "Quadrilateral space syndrome", "area": "shoulder", "st": ["nrv:axillary", "mus:teres_minor", "mus:teres_major", "ves:posterior_circumflex_humeral"], "kind": "nerve", "freq": 0.15, "who": {"child": 0.02, "teen": 1.0, "young": 2.6, "mid": 1.0, "fifty": 0.3, "old": 0.1, "f": 0.5}, "risk": {"wh.thrower": 12.0, "wh.swimmer": 3.0, "wh.jumper": 3.0, "wh.lifter": 1.8}, "where": {"deltoid-posterior": 0.75, "deltoid-lateral": 0.35, "back-teres-major": 0.3}, "f": {"sp.none": 0.4, "sp.upperarm": 0.42, "sp.belowelbow": 0.12, "sp.finger": 0.35, "sp.deep": 0.55, "sp.both": 0.02, "fe.ache": 0.75, "fe.tingle": 0.45, "fe.numb": 0.3, "fe.weak": 0.32, "fe.burn": 0.2, "on.gradual": 0.75, "on.repeat": 0.4, "on.fall": 0.08, "ti.long": 0.8, "ti.night": 0.18, "ti.worsewith": 0.5, "wo.throw": 0.6, "wo.overhead": 0.75, "wo.armout": 0.55, "wo.press": 0.8, "wo.turnneck": 0.02, "si.wasted": 0.18, "si.wkshoulder": 0.12, "si.wkturnout": 0.2, "si.numbpatch": 0.25, "si.fullfree": 0.6, "si.pale": 0.08, "si.resist": 0.3, "si.necktilt": 0.01}, "tests": [], "urgent": 1, "why": "A nerve and vessel are pinched in a small gap at the back of the armpit when the arm is held up and out. It is rare and seen mostly in throwers.", "time": [12, 52], "helps": [["load_less", 0.4, "expert"], ["stretch", 0.2, "expert"], ["load_plan", 0.3, "expert"], ["strong_light", 0.25, "expert"], ["injection", 0.15, "weak"], ["surgery", 0.4, "weak"], ["doctor", 0.5, "expert"], ["massage_hands", 0.15, "expert"]], "avoid": ["Throwing through the ache"], "knock": [["mus:teres_minor", "weak", 0.5, "moderate"], ["mus:acromial_part_of_deltoid", "weak", 0.2, "weak"]], "alike": ["nv_axillary", "Rotator cuff tendon pain", "Labrum tear", "nv_tos"], "src": [["Quadrilateral space syndrome, 1983", "https://pubmed.ncbi.nlm.nih.gov/6827057/"]]},
-{"id": "nv_long_thoracic", "n": "Shoulder blade that sticks out when pushing", "med": "Long thoracic nerve palsy", "area": "shoulder", "st": ["nrv:long_thoracic", "mus:serratus_anterior"], "kind": "nerve", "freq": 1.2, "who": {"child": 0.05, "teen": 1.0, "young": 1.6, "mid": 1.3, "fifty": 0.8, "old": 0.4, "f": 0.7}, "risk": {"on.surgery": 3.0, "wh.lifter": 1.8, "wh.contact": 1.6, "wh.thrower": 1.6, "wh.manual": 1.4, "on.injection": 1.5}, "where": {"back-infraspinatus": 0.45, "trap-middle": 0.5, "deltoid-lateral": 0.2, "ribs": 0.1}, "f": {"si.wingblade": 0.92, "si.activeonly": 0.42, "si.wkshoulder": 0.32, "si.wkturnout": 0.05, "si.fullfree": 0.4, "si.wasted": 0.15, "si.numbpatch": 0.02, "si.stuck": 0.03, "fe.weak": 0.7, "fe.ache": 0.62, "fe.heavy": 0.32, "fe.numb": 0.03, "fe.tingle": 0.04, "fe.nopain": 0.2, "fe.severe": 0.12, "on.gradual": 0.35, "on.sudden": 0.2, "on.load": 0.32, "on.fall": 0.15, "ti.long": 0.48, "ti.weeks": 0.4, "ti.night": 0.22, "sp.none": 0.42, "sp.shoulderblade": 0.42, "sp.belowelbow": 0.02, "sp.both": 0.02, "wo.push": 0.7, "wo.overhead": 0.74, "wo.armout": 0.3, "wo.turnneck": 0.06, "si.necktilt": 0.02}, "tests": [], "urgent": 1, "why": "The nerve to the muscle that holds the shoulder blade on the ribs was stretched or inflamed. The blade lifts off when you push, and it mostly comes back over six to twenty-four months.", "time": [26, 104], "helps": [["watch", 0.55, "weak"], ["strong_light", 0.35, "weak"], ["control", 0.4, "weak"], ["range", 0.35, "expert"], ["doctor", 0.55, "expert"], ["brace", 0.12, "weak"], ["load_less", 0.3, "expert"], ["surgery", 0.35, "weak"], ["teach", 0.3, "expert"], ["tape", 0.08, "weak"]], "avoid": ["Heavy push-ups and overhead presses until the blade stays down"], "knock": [["mus:serratus_anterior", "weak", 0.9, "strong"], ["mus:descending_part_of_trapezius", "overload", 0.45, "moderate"], ["mus:pectoralis_minor", "tight", 0.3, "weak"], ["ten:supraspinatus", "overload", 0.3, "weak"], ["jnt:glenohumeral", "overload", 0.25, "weak"]], "alike": ["nv_accessory", "nv_neuritis", "nv_dorsal_scap", "Shoulder that slips backwards"], "src": [["Scapular winging: anatomical review, diagnosis, and treatments, 2008", "https://pubmed.ncbi.nlm.nih.gov/19468892/"], ["Long thoracic nerve injury, 1999", "https://pubmed.ncbi.nlm.nih.gov/10613149/"], ["Microneurolysis and decompression of long thoracic nerve injury are effective in reversing scapular winging: long-term results in 50 cases, 2007", "https://pubmed.ncbi.nlm.nih.gov/17343759/"]]},
-{"id": "nv_accessory", "n": "Drooping shoulder after a neck operation", "med": "Spinal accessory nerve palsy", "area": "shoulder", "st": ["nrv:accessory", "mus:descending_part_of_trapezius"], "kind": "nerve", "freq": 0.6, "who": {"child": 0.1, "teen": 0.4, "young": 0.8, "mid": 1.1, "fifty": 1.4, "old": 1.3, "f": 0.9}, "risk": {"ge.cancer": 8.0, "wh.contact": 1.3}, "where": {"trapezius": 0.7, "trap-upper": 0.5, "neck:back": 0.2, "trap-middle": 0.3}, "f": {"on.surgery": 0.68, "on.fall": 0.15, "on.gradual": 0.12, "on.sudden": 0.06, "ti.long": 0.65, "ti.weeks": 0.3, "ti.night": 0.22, "si.wingblade": 0.55, "si.wkshoulder": 0.72, "si.activeonly": 0.6, "si.wasted": 0.72, "si.shape": 0.55, "si.numbpatch": 0.15, "si.wkturnout": 0.04, "si.stuck": 0.06, "fe.weak": 0.82, "fe.ache": 0.72, "fe.heavy": 0.62, "fe.numb": 0.1, "fe.tingle": 0.05, "fe.tight": 0.4, "sp.none": 0.3, "sp.shoulderblade": 0.35, "sp.belowelbow": 0.03, "sp.both": 0.01, "wo.overhead": 0.72, "wo.armout": 0.75, "wo.lift": 0.5, "wo.push": 0.2, "wo.turnneck": 0.12, "be.support": 0.5, "si.necktilt": 0.02}, "tests": [], "urgent": 2, "why": "The nerve that lifts the top of the shoulder was hurt, most often by a lymph node or neck operation. The shoulder hangs, aches and cannot lift out to the side.", "time": [26, 104], "helps": [["doctor", 0.85, "expert"], ["surgery", 0.5, "weak"], ["strong_slow", 0.45, "moderate"], ["strong_light", 0.4, "moderate"], ["range", 0.35, "expert"], ["control", 0.35, "weak"], ["brace", 0.15, "weak"], ["massage_hands", 0.1, "expert"], ["watch", 0.2, "weak"]], "avoid": ["Waiting more than a few months after an operation without a nerve check", "Heavy bags on that shoulder"], "knock": [["mus:descending_part_of_trapezius", "weak", 0.85, "strong"], ["mus:transverse_part_of_trapezius", "weak", 0.7, "strong"], ["mus:levator_scapulae", "overload", 0.5, "moderate"], ["jnt:glenohumeral", "stiff", 0.35, "moderate"], ["mus:supraspinatus", "overload", 0.3, "weak"]], "alike": ["nv_long_thoracic", "Rotator cuff tear", "Frozen shoulder", "nv_c4_root"], "src": [["Spinal accessory nerve palsy: associated signs and symptoms, 2008", "https://pubmed.ncbi.nlm.nih.gov/18560187/"], ["The posterior triangle and the painful shoulder: spinal accessory nerve injury, 1996", "https://pubmed.ncbi.nlm.nih.gov/8943637/"]]},
-{"id": "nv_dorsal_scap", "n": "Nerve ache beside the shoulder blade", "med": "Dorsal scapular nerve entrapment", "area": "upperback", "st": ["nrv:dorsal_scapular", "mus:rhomboid_major", "mus:levator_scapulae", "mus:scalenus_medius"], "kind": "nerve", "freq": 4, "who": {"child": 0.02, "teen": 0.5, "young": 1.2, "mid": 1.4, "fifty": 1.0, "old": 0.5, "f": 1.1}, "risk": {"wh.lifter": 1.6, "wh.thrower": 1.6, "wh.swimmer": 1.5, "wh.desk": 1.1, "wh.hands": 1.2}, "where": {"trap-middle": 0.86, "trap-upper": 0.25, "neck:back": 0.22}, "f": {"sp.shoulderblade": 0.55, "sp.none": 0.42, "sp.head": 0.1, "sp.upperarm": 0.12, "sp.belowelbow": 0.04, "sp.ribs": 0.06, "sp.both": 0.06, "sp.deep": 0.45, "fe.ache": 0.75, "fe.burn": 0.42, "fe.sharp": 0.3, "fe.knot": 0.4, "fe.itch": 0.06, "fe.tingle": 0.1, "fe.numb": 0.04, "fe.weak": 0.12, "on.gradual": 0.68, "on.posture": 0.3, "on.fall": 0.04, "on.load": 0.2, "ti.long": 0.62, "ti.night": 0.2, "wo.pull": 0.32, "wo.overhead": 0.32, "wo.armout": 0.15, "wo.turnneck": 0.3, "wo.twisttrunk": 0.12, "wo.breath": 0.05, "be.press": 0.32, "si.wingblade": 0.18, "si.muscle": 0.62, "si.numbpatch": 0.04, "si.necktilt": 0.08, "si.wasted": 0.06, "si.skin": 0.01}, "tests": [], "urgent": 0, "why": "A small nerve to the muscles between the shoulder blades may be irritated in the side of the neck. It is hard to prove, and ordinary muscle pain or a neck nerve is more likely.", "time": [6, 30], "helps": [["strong_light", 0.35, "expert"], ["range", 0.25, "expert"], ["load_less", 0.3, "expert"], ["posture_vary", 0.2, "expert"], ["massage_hands", 0.2, "expert"], ["injection", 0.25, "weak"], ["teach", 0.3, "expert"], ["press", 0.2, "expert"], ["needle", 0.12, "weak"], ["nerve_glide", 0.1, "expert"]], "avoid": ["Long heavy carries on the shoulder while it burns"], "knock": [["mus:rhomboid_major", "weak", 0.3, "weak"], ["mus:rhomboid_minor", "weak", 0.3, "weak"], ["mus:levator_scapulae", "tight", 0.3, "weak"]], "alike": ["nv_c7_root", "Muscle pain between the shoulder blades", "Rib joint sprain", "nv_tx_root"], "src": [["Role of dorsal scapular nerve entrapment in unilateral interscapular pain, 2013", "https://pubmed.ncbi.nlm.nih.gov/23220342/"]]},
-{"id": "nv_musculocut", "n": "Weak elbow bend, numb outer forearm", "med": "Musculocutaneous nerve palsy", "area": "shoulder", "st": ["nrv:musculocutaneous", "mus:coracobrachialis", "mus:short_head_of_biceps_brachii"], "kind": "nerve", "freq": 0.25, "who": {"child": 0.05, "teen": 0.7, "young": 1.8, "mid": 1.2, "fifty": 0.7, "old": 0.5, "f": 0.35}, "risk": {"wh.lifter": 4.0, "on.surgery": 4.0, "wh.contact": 2.0, "wh.rower": 2.0}, "where": {"biceps": 0.7, "forearm": 0.4, "elbowfront": 0.2}, "f": {"si.wkbiceps": 0.92, "si.wasted": 0.5, "si.wkshoulder": 0.06, "si.wktriceps": 0.01, "si.wkwrist": 0.02, "si.numbpatch": 0.62, "si.fullfree": 0.7, "si.dent": 0.05, "si.activeonly": 0.4, "si.lump": 0.02, "fe.weak": 0.9, "fe.numb": 0.55, "fe.tingle": 0.35, "fe.ache": 0.35, "fe.nopain": 0.42, "on.load": 0.35, "on.fall": 0.25, "on.lift": 0.2, "on.sudden": 0.2, "on.gradual": 0.15, "on.pop": 0.02, "ti.new": 0.3, "ti.weeks": 0.45, "ti.night": 0.1, "sp.belowelbow": 0.5, "sp.thumbside": 0.1, "sp.middle": 0.01, "sp.none": 0.3, "wo.turnneck": 0.01, "wo.lift": 0.5, "wo.pull": 0.45, "si.necktilt": 0.01, "si.bruise": 0.05}, "tests": [], "urgent": 2, "why": "The nerve to the front arm muscles was stretched, by heavy training, a shoulder operation or an injury. The elbow bends weakly and the outer forearm feels dull.", "time": [8, 40], "helps": [["doctor", 0.65, "expert"], ["watch", 0.55, "weak"], ["range", 0.3, "expert"], ["strong_light", 0.35, "expert"], ["load_less", 0.35, "expert"], ["surgery", 0.3, "weak"], ["load_plan", 0.3, "expert"]], "avoid": ["Heavy curls and rows until the strength returns"], "knock": [["mus:long_head_of_biceps_brachii", "weak", 0.85, "strong"], ["mus:short_head_of_biceps_brachii", "weak", 0.85, "strong"], ["mus:brachialis", "weak", 0.7, "strong"], ["mus:brachioradialis", "overload", 0.3, "weak"]], "alike": ["nv_c6_root", "Torn biceps tendon", "nv_lat_forearm", "nv_neuritis"], "src": []},
-{"id": "nv_plexus_pull", "n": "Arm nerves torn or stretched in a crash", "med": "Traumatic brachial plexus injury", "area": "shoulder", "st": ["nrv:brachial_plexus", "nrv:c5", "nrv:c6", "nrv:c7", "nrv:c8", "nrv:t1"], "kind": "nerve", "freq": 0.4, "who": {"child": 0.3, "teen": 1.8, "young": 2.3, "mid": 0.9, "fifty": 0.5, "old": 0.3, "f": 0.12}, "risk": {"wh.contact": 2.0, "wh.cyclist": 2.0}, "where": {"deltoid-lateral": 0.5, "trapezius": 0.42, "hands": 0.4, "biceps": 0.3, "neck:front": 0.3}, "f": {"on.fall": 0.95, "on.stretchhard": 0.4, "on.gradual": 0.0, "on.posture": 0.0, "ti.new": 0.55, "ti.weeks": 0.25, "ti.long": 0.2, "ti.minutes": 0.02, "ti.improving": 0.12, "ti.constant": 0.65, "ti.night": 0.55, "sp.wholehand": 0.4, "sp.belowelbow": 0.65, "sp.both": 0.01, "sp.none": 0.1, "fe.weak": 0.97, "fe.numb": 0.88, "fe.burn": 0.55, "fe.electric": 0.5, "fe.severe": 0.55, "si.wkshoulder": 0.88, "si.wkbiceps": 0.82, "si.wkturnout": 0.8, "si.wktriceps": 0.5, "si.wkgrip": 0.5, "si.wkwrist": 0.45, "si.numbpatch": 0.92, "si.wasted": 0.4, "si.bruise": 0.45, "be.nothing": 0.4, "ge.eye": 0.06, "ge.clumsy": 0.5}, "tests": [], "urgent": 3, "why": "A crash or hard fall pulled the whole nerve bundle to the arm. How much comes back depends on whether nerves were stretched or torn, so a nerve centre should see it early.", "time": [26, 156], "helps": [["emergency", 0.7, "expert"], ["doctor", 1.0, "expert"], ["surgery", 0.6, "moderate"], ["range", 0.4, "expert"], ["medicine", 0.35, "moderate"], ["brace", 0.35, "expert"], ["strong_light", 0.3, "expert"], ["talk", 0.25, "expert"], ["watch", -0.6, "expert"]], "avoid": ["Waiting beyond a few weeks for a nerve specialist", "Letting the numb arm hang or burn"], "knock": [["mus:acromial_part_of_deltoid", "weak", 0.9, "strong"], ["mus:long_head_of_biceps_brachii", "weak", 0.85, "strong"], ["mus:infraspinatus", "weak", 0.85, "strong"], ["jnt:glenohumeral", "unstable", 0.5, "moderate"], ["jnt:glenohumeral", "stiff", 0.4, "moderate"], ["nv_crps_hand", "raises", 0.05, "weak"]], "alike": ["nv_stinger", "nv_neuritis", "nv_axillary", "nv_cord_centre"], "src": [["The epidemiology of adult traumatic brachial plexus lesions in a large metropolis, 2014", "https://pubmed.ncbi.nlm.nih.gov/24318512/"]]},
-{"id": "nv_plexus_rays", "n": "Slowly failing arm after breast cancer rays", "med": "Radiation or tumour plexopathy of the arm", "area": "shoulder", "st": ["nrv:brachial_plexus", "sys:cancer"], "kind": "nerve", "freq": 0.3, "who": {"child": 0.0, "teen": 0.01, "young": 0.1, "mid": 0.7, "fifty": 1.6, "old": 2.0, "f": 1.7}, "risk": {"ge.smoke": 1.3, "ge.weightloss": 2.0}, "where": {"armpit": 0.45, "hands": 0.5, "deltoid-lateral": 0.25, "forearm": 0.3, "collarbone": 0.15}, "f": {"ge.cancer": 0.97, "on.gradual": 0.85, "on.fall": 0.01, "on.sudden": 0.04, "ti.long": 0.85, "ti.new": 0.02, "ti.worsening": 0.72, "ti.improving": 0.02, "ti.constant": 0.6, "ti.night": 0.4, "sp.wholehand": 0.45, "sp.thumbside": 0.35, "sp.littleside": 0.35, "sp.belowelbow": 0.55, "sp.none": 0.08, "sp.both": 0.01, "fe.numb": 0.82, "fe.tingle": 0.72, "fe.weak": 0.72, "fe.burn": 0.32, "fe.severe": 0.25, "fe.heavy": 0.4, "si.swell": 0.42, "si.lump": 0.15, "si.wasted": 0.42, "si.wkgrip": 0.6, "si.wkpinch": 0.5, "si.wkshoulder": 0.35, "si.numbpatch": 0.75, "si.skin": 0.35, "wo.turnneck": 0.08, "be.nothing": 0.4, "si.necktilt": 0.04, "ge.clumsy": 0.55}, "tests": [], "urgent": 2, "why": "The arm nerves are harmed by a growth or by radiotherapy given years ago. The two need different care, so the cancer team should scan it soon.", "time": [52, 260], "helps": [["doctor", 1.0, "expert"], ["medicine", 0.35, "moderate"], ["range", 0.35, "expert"], ["strong_light", 0.25, "expert"], ["brace", 0.25, "expert"], ["surgery", 0.15, "weak"], ["manip", -0.4, "expert"], ["talk", 0.2, "expert"]], "avoid": ["Assuming it is just a stiff shoulder after treatment"], "knock": [["mus:dorsal_interossei_hand", "weak", 0.6, "strong"], ["mus:acromial_part_of_deltoid", "weak", 0.45, "strong"], ["jnt:glenohumeral", "stiff", 0.4, "moderate"]], "alike": ["Swollen arm after breast surgery", "nv_t1_root", "nv_cts_severe", "Frozen shoulder"], "src": [["Radiation-induced brachial plexus injury: follow-up of two different fractionation schedules, 1990", "https://pubmed.ncbi.nlm.nih.gov/2217869/"]]},
-{"id": "nv_tos_artery", "n": "Cold, pale arm when it is lifted", "med": "Arterial thoracic outlet syndrome", "area": "shoulder", "st": ["ves:subclavian_artery", "bon:cervical_rib", "bon:first_rib"], "kind": "vessel", "freq": 0.05, "who": {"child": 0.05, "teen": 0.8, "young": 2.0, "mid": 1.2, "fifty": 0.6, "old": 0.4, "f": 1.1}, "risk": {"wh.thrower": 4.0, "ge.smoke": 1.5, "wh.swimmer": 2.0}, "where": {"hands": 0.55, "fingers": 0.5, "forearm": 0.42, "collarbone": 0.2}, "f": {"si.pale": 0.85, "fe.cold": 0.82, "fe.ache": 0.5, "fe.numb": 0.55, "fe.tingle": 0.5, "fe.weak": 0.45, "fe.heavy": 0.55, "fe.cramp": 0.35, "fe.throb": 0.15, "on.gradual": 0.5, "on.sudden": 0.32, "on.fall": 0.04, "ti.comesgoes": 0.5, "ti.minutes": 0.5, "ti.constant": 0.22, "ti.worsening": 0.5, "sp.wholehand": 0.72, "sp.belowelbow": 0.6, "sp.both": 0.02, "wo.overhead": 0.72, "wo.throw": 0.25, "wo.cold": 0.5, "wo.grip": 0.3, "wo.turnneck": 0.05, "si.swell": 0.06, "si.vein": 0.02, "si.skin": 0.15, "si.lump": 0.2, "si.numbpatch": 0.2, "be.rest": 0.55, "be.shake": 0.1}, "tests": [], "urgent": 3, "why": "The artery to the arm is squeezed under the collarbone, often by an extra rib, and small clots can travel to the fingers. A cold, pale hand needs a doctor the same day.", "time": [4, 26], "helps": [["emergency", 0.9, "expert"], ["surgery", 0.8, "weak"], ["medicine", 0.6, "expert"], ["watch", -1.0, "expert"], ["massage_hands", -0.6, "expert"], ["manip", -0.6, "expert"]], "avoid": ["Overhead training until the artery is checked"], "knock": [["mus:flexor_digitorum_profundus", "weak", 0.3, "moderate"], ["mus:abductor_pollicis_brevis", "weak", 0.2, "weak"]], "alike": ["nv_tos", "Raynaud phenomenon", "nv_havs", "nv_tos_vein"], "src": [["The Incidence of Thoracic Outlet Syndrome, 2021", "https://pubmed.ncbi.nlm.nih.gov/32771464/"], ["Outcome of Surgical Treatment for Thoracic Outlet Syndrome: Systematic Review and Meta-Analysis, 2017", "https://pubmed.ncbi.nlm.nih.gov/27666803/"]]},
-{"id": "nv_phrenic", "n": "Short of breath lying flat, nerve cause", "med": "Phrenic nerve palsy (weak diaphragm)", "area": "upperback", "st": ["nrv:phrenic", "nrv:c4", "mus:diaphragm"], "kind": "nerve", "freq": 0.3, "who": {"child": 0.1, "teen": 0.1, "young": 0.4, "mid": 1.0, "fifty": 1.6, "old": 1.6, "f": 0.45}, "risk": {"ge.cancer": 3.0, "on.injection": 2.0, "ge.diabetes": 1.4, "ge.heavy": 1.4}, "where": {"chest-lower": 0.4, "ribs": 0.32, "trap-upper": 0.3, "neck:front": 0.12}, "f": {"ge.breathless": 0.9, "wo.exert": 0.72, "wo.lieonit": 0.35, "be.lie": 0.02, "be.standwalk": 0.3, "ge.tired": 0.5, "ge.sleepbad": 0.6, "ge.chestpress": 0.05, "fe.nopain": 0.58, "fe.ache": 0.3, "fe.heavy": 0.35, "fe.weak": 0.2, "fe.numb": 0.05, "fe.tingle": 0.04, "on.surgery": 0.4, "on.sudden": 0.3, "on.gradual": 0.28, "on.ill": 0.15, "on.fall": 0.1, "ti.long": 0.55, "ti.weeks": 0.35, "ti.night": 0.35, "ti.improving": 0.2, "sp.none": 0.4, "sp.shoulder": 0.22, "sp.belowelbow": 0.03, "wo.bend": 0.4, "wo.breath": 0.15, "wo.meals": 0.2, "wo.press": 0.02, "si.wkshoulder": 0.1, "si.fullfree": 0.8}, "tests": [], "urgent": 2, "why": "The nerve to the breathing muscle is hurt, after an operation, nerve inflammation or for no clear reason. Breathing gets hard when lying flat, bending or in water.", "time": [12, 104], "helps": [["doctor", 0.9, "expert"], ["breathing", 0.35, "weak"], ["aerobic", 0.25, "weak"], ["watch", 0.4, "weak"], ["surgery", 0.4, "weak"], ["weight", 0.25, "expert"], ["sleep", 0.2, "expert"]], "avoid": ["Swimming alone until breathing is checked"], "knock": [["mus:diaphragm", "weak", 0.8, "strong"], ["mus:scalenus_anterior", "overload", 0.4, "moderate"], ["mus:external_intercostal", "overload", 0.4, "moderate"], ["sys:sleep", "weak", 0.4, "moderate"]], "alike": ["Heart failure", "Asthma or lung disease", "nv_neuritis", "nv_mnd"], "src": [["Phrenic Nerve Palsy and Regional Anesthesia for Shoulder Surgery: Anatomical, Physiologic, and Clinical Considerations, 2017", "https://pubmed.ncbi.nlm.nih.gov/28514241/"]]},
-{"id": "nv_occipital", "n": "Shooting pain from neck over the skull", "med": "Occipital neuralgia", "area": "head", "st": ["nrv:greater_occipital", "nrv:lesser_occipital", "mus:obliquus_inferior_capitis"], "kind": "nerve", "freq": 8, "who": {"child": 0.05, "teen": 0.3, "young": 0.8, "mid": 1.3, "fifty": 1.3, "old": 1.0, "f": 1.3}, "risk": {"ge.stress": 1.2, "wh.contact": 1.3}, "where": {"skullbase": 0.86, "head": 0.5, "neck:back": 0.32, "forehead": 0.15}, "f": {"sp.head": 0.82, "sp.none": 0.1, "sp.finger": 0.3, "sp.jaw": 0.06, "sp.shoulder": 0.08, "sp.belowelbow": 0.01, "sp.both": 0.2, "fe.electric": 0.72, "fe.sharp": 0.75, "fe.burn": 0.3, "fe.ache": 0.5, "fe.throb": 0.15, "fe.numb": 0.2, "fe.tingle": 0.3, "fe.severe": 0.35, "fe.stiff": 0.3, "on.sudden": 0.35, "on.gradual": 0.35, "on.fall": 0.15, "ti.comesgoes": 0.72, "ti.minutes": 0.32, "ti.long": 0.6, "ti.night": 0.15, "wo.press": 0.72, "wo.touch": 0.42, "wo.turnneck": 0.4, "wo.lookup": 0.3, "wo.lieonit": 0.4, "wo.exert": 0.04, "ge.vision": 0.02, "si.tapnerve": 0.5, "si.numbpatch": 0.22}, "tests": [], "urgent": 0, "why": "A nerve that climbs from the neck over the back of the head is irritated and shoots like electricity. True cases are much rarer than tension or neck headaches.", "time": [4, 40], "helps": [["injection", 0.4, "weak"], ["medicine", 0.3, "weak"], ["range", 0.25, "expert"], ["mobil_hands", 0.25, "expert"], ["massage_hands", 0.2, "expert"], ["heat", 0.15, "expert"], ["strong_light", 0.2, "expert"], ["relax", 0.15, "expert"], ["surgery", 0.2, "weak"], ["needle", 0.15, "weak"], ["teach", 0.3, "expert"]], "avoid": ["Quick neck thrusts", "Tight helmets, headbands or goggles over the sore spot"], "knock": [["mus:splenius_capitis", "tight", 0.3, "weak"], ["mus:obliquus_inferior_capitis", "tight", 0.3, "weak"]], "alike": ["Headache from the neck", "Migraine", "Tension headache", "nv_c4_root"], "src": [["Neuralgias of the Head: Occipital Neuralgia, 2016", "https://pubmed.ncbi.nlm.nih.gov/27051229/"]]},
-{"id": "nv_trigeminal", "n": "Electric face pain set off by touch", "med": "Trigeminal neuralgia", "area": "head", "st": ["nrv:trigeminal"], "kind": "nerve", "freq": 5, "who": {"child": 0.01, "teen": 0.03, "young": 0.2, "mid": 0.7, "fifty": 1.7, "old": 2.4, "f": 1.55}, "risk": {"ge.family": 1.6}, "where": {"jaw": 0.62, "temple": 0.15, "forehead": 0.12, "head": 0.3}, "f": {"fe.electric": 0.92, "fe.severe": 0.88, "fe.sharp": 0.7, "fe.ache": 0.2, "fe.burn": 0.2, "fe.numb": 0.06, "fe.throb": 0.04, "fe.stiff": 0.02, "fe.click": 0.02, "sp.jaw": 0.6, "sp.none": 0.4, "sp.head": 0.2, "sp.both": 0.03, "sp.shoulder": 0.01, "on.sudden": 0.72, "on.gradual": 0.1, "on.fall": 0.02, "ti.comesgoes": 0.88, "ti.minutes": 0.85, "ti.constant": 0.1, "ti.long": 0.7, "ti.night": 0.08, "wo.touch": 0.82, "wo.chew": 0.72, "wo.cold": 0.45, "wo.press": 0.2, "wo.turnneck": 0.04, "wo.meals": 0.3, "be.antiinf": 0.03, "be.nothing": 0.3, "si.stuck": 0.01, "si.numbpatch": 0.06, "si.swell": 0.01, "ge.vision": 0.02}, "tests": [], "urgent": 1, "why": "The feeling nerve of the face fires in short, very strong shocks when you touch, chew or brush. Special medicine works well at first, and common painkillers do not.", "time": [2, 104], "helps": [["medicine", 0.75, "strong"], ["doctor", 0.8, "strong"], ["surgery", 0.7, "moderate"], ["injection", 0.2, "weak"], ["painkill", 0.0, "expert"], ["antiinf", 0.0, "expert"], ["needle", 0.1, "weak"], ["talk", 0.15, "expert"]], "avoid": ["Pulling teeth before a nerve cause is ruled out", "Eating less and less from fear of an attack"], "knock": [["mus:superficial_part_of_masseter", "lessuse", 0.2, "weak"], ["sys:energy", "weak", 0.3, "weak"]], "alike": ["Tooth pain", "Jaw joint pain", "Cluster headache", "nv_shingles"], "src": [["European Academy of Neurology guideline on trigeminal neuralgia, 2019", "https://pubmed.ncbi.nlm.nih.gov/30860637/"]]},
-{"id": "nv_facial", "n": "One side of the face droops", "med": "Facial nerve palsy (Bell palsy)", "area": "head", "st": ["nrv:facial"], "kind": "nerve", "freq": 4, "who": {"child": 0.4, "teen": 0.6, "young": 1.0, "mid": 1.1, "fifty": 1.1, "old": 1.1, "f": 1.0}, "risk": {"ge.diabetes": 1.8, "ge.pregnant": 2.2}, "where": {"head": 0.62, "jaw": 0.5, "forehead": 0.25, "temple": 0.12}, "f": {"fe.weak": 0.88, "fe.nopain": 0.5, "fe.ache": 0.35, "fe.numb": 0.35, "fe.tight": 0.3, "fe.heavy": 0.3, "fe.electric": 0.02, "fe.sharp": 0.05, "fe.tingle": 0.15, "on.sudden": 0.72, "on.woke": 0.5, "on.ill": 0.22, "on.gradual": 0.05, "on.fall": 0.02, "ti.new": 0.72, "ti.weeks": 0.22, "ti.long": 0.06, "ti.worsening": 0.3, "ti.comesgoes": 0.01, "ti.constant": 0.65, "sp.none": 0.65, "sp.jaw": 0.3, "sp.both": 0.01, "sp.belowelbow": 0.01, "sp.thumbside": 0.01, "ge.eye": 0.25, "ge.dizzy": 0.05, "ge.unsteady": 0.03, "ge.clumsy": 0.02, "si.shape": 0.72, "si.activeonly": 0.3, "si.skin": 0.06, "wo.press": 0.05, "wo.nothing": 0.6}, "tests": [], "urgent": 2, "why": "The nerve that moves half of the face swells, often overnight, and the eye may not close. If forehead, arm or speech are odd too, think of a stroke first. Most people recover in weeks to months.", "time": [3, 26], "helps": [["medicine", 0.6, "strong"], ["doctor", 0.9, "strong"], ["watch", 0.5, "moderate"], ["massage_hands", 0.1, "weak"], ["control", 0.25, "weak"], ["surgery", 0.02, "weak"], ["needle", 0.05, "weak"], ["injection", 0.05, "expert"]], "avoid": ["Leaving the open eye dry at night", "Waiting more than three days for the tablets"], "knock": [["mus:platysma", "weak", 0.5, "strong"], ["org:eye", "lessuse", 0.4, "strong"]], "alike": ["nv_stroke", "Ear shingles (Ramsay Hunt)", "nv_lyme"], "src": [["Clinical practice guideline: Bell's palsy, 2013", "https://pubmed.ncbi.nlm.nih.gov/24189771/"]]}
+ {
+  "id": "nv_suprascap_top",
+  "n": "Pinched shoulder blade nerve, upper notch",
+  "med": "Suprascapular neuropathy at the suprascapular notch",
+  "area": "shoulder",
+  "st": [
+   "nrv:suprascapular",
+   "lig:transverse_scapular",
+   "mus:supraspinatus",
+   "mus:infraspinatus"
+  ],
+  "kind": "nerve",
+  "freq": 1.5,
+  "who": {
+   "child": 0.02,
+   "teen": 0.8,
+   "young": 1.8,
+   "mid": 1.3,
+   "fifty": 0.8,
+   "old": 0.4,
+   "f": 0.6
+  },
+  "risk": {
+   "wh.thrower": 6.0,
+   "wh.lifter": 2.0,
+   "wh.manual": 1.5,
+   "wh.swimmer": 1.5,
+   "wh.contact": 1.5
+  },
+  "where": {
+   "deltoid-posterior": 0.5,
+   "back-infraspinatus": 0.52,
+   "trapezius": 0.38,
+   "deltoid-lateral": 0.3
+  },
+  "f": {
+   "sp.deep": 0.72,
+   "sp.none": 0.42,
+   "sp.shoulderblade": 0.35,
+   "sp.upperarm": 0.22,
+   "sp.belowelbow": 0.03,
+   "sp.head": 0.06,
+   "sp.both": 0.02,
+   "fe.ache": 0.85,
+   "fe.burn": 0.25,
+   "fe.weak": 0.55,
+   "fe.tingle": 0.04,
+   "fe.numb": 0.03,
+   "fe.heavy": 0.28,
+   "fe.click": 0.1,
+   "on.gradual": 0.55,
+   "on.fall": 0.22,
+   "on.repeat": 0.3,
+   "ti.long": 0.68,
+   "ti.night": 0.32,
+   "wo.overhead": 0.62,
+   "wo.across": 0.48,
+   "wo.armout": 0.4,
+   "wo.turnneck": 0.05,
+   "si.wkturnout": 0.68,
+   "si.wkshoulder": 0.5,
+   "si.wasted": 0.48,
+   "si.fullfree": 0.5,
+   "si.stuck": 0.04,
+   "si.numbpatch": 0.02,
+   "si.necktilt": 0.02,
+   "si.resist": 0.4,
+   "si.wingblade": 0.06,
+   "wo.lieonit": 0.2
+  },
+  "tests": [],
+  "urgent": 1,
+  "why": "The nerve to two shoulder blade muscles is stretched or squeezed at the top of the blade. It gives a deep ache and weakness when turning the arm out, without numb skin.",
+  "time": [
+   12,
+   52
+  ],
+  "helps": [
+   [
+    "load_less",
+    0.4,
+    "expert"
+   ],
+   [
+    "strong_light",
+    0.4,
+    "weak"
+   ],
+   [
+    "strong_slow",
+    0.35,
+    "weak"
+   ],
+   [
+    "load_plan",
+    0.35,
+    "expert"
+   ],
+   [
+    "doctor",
+    0.5,
+    "expert"
+   ],
+   [
+    "injection",
+    0.2,
+    "weak"
+   ],
+   [
+    "surgery",
+    0.45,
+    "weak"
+   ],
+   [
+    "range",
+    0.2,
+    "expert"
+   ],
+   [
+    "stretch",
+    0.1,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Heavy reaching across the body while it aches"
+  ],
+  "knock": [
+   [
+    "mus:supraspinatus",
+    "weak",
+    0.6,
+    "strong"
+   ],
+   [
+    "mus:infraspinatus",
+    "weak",
+    0.65,
+    "strong"
+   ],
+   [
+    "jnt:glenohumeral",
+    "overload",
+    0.25,
+    "weak"
+   ],
+   [
+    "mus:acromial_part_of_deltoid",
+    "overload",
+    0.25,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "Rotator cuff tear",
+   "nv_c5_root",
+   "nv_neuritis",
+   "nv_suprascap_low"
+  ],
+  "src": [
+   [
+    "Suprascapular neuropathy, 2010",
+    "https://pubmed.ncbi.nlm.nih.gov/20926731/"
+   ],
+   [
+    "Suprascapular nerve entrapment. A meta-analysis, 2002",
+    "https://pubmed.ncbi.nlm.nih.gov/12466865/"
+   ],
+   [
+    "Prevalence of latent and manifest suprascapular neuropathy in high-performance volleyball players, 1994",
+    "https://pubmed.ncbi.nlm.nih.gov/8000816/"
+   ]
+  ]
+ },
+ {
+  "id": "nv_suprascap_low",
+  "n": "Wasted back of the shoulder, little pain",
+  "med": "Suprascapular neuropathy at the spinoglenoid notch",
+  "area": "shoulder",
+  "st": [
+   "nrv:suprascapular",
+   "mus:infraspinatus",
+   "lig:labrum_posterior"
+  ],
+  "kind": "nerve",
+  "freq": 1,
+  "who": {
+   "child": 0.01,
+   "teen": 1.0,
+   "young": 2.4,
+   "mid": 1.0,
+   "fifty": 0.5,
+   "old": 0.2,
+   "f": 0.8
+  },
+  "risk": {
+   "wh.thrower": 14.0,
+   "wh.racket": 3.0,
+   "wh.lifter": 1.8,
+   "wh.jumper": 4.0
+  },
+  "where": {
+   "back-infraspinatus": 0.68,
+   "deltoid-posterior": 0.5
+  },
+  "f": {
+   "fe.nopain": 0.55,
+   "fe.weak": 0.62,
+   "fe.ache": 0.4,
+   "fe.burn": 0.06,
+   "fe.tingle": 0.02,
+   "fe.numb": 0.02,
+   "fe.sharp": 0.08,
+   "fe.click": 0.15,
+   "sp.none": 0.75,
+   "sp.deep": 0.4,
+   "sp.upperarm": 0.06,
+   "sp.belowelbow": 0.01,
+   "sp.shoulderblade": 0.1,
+   "sp.both": 0.02,
+   "on.gradual": 0.85,
+   "on.repeat": 0.4,
+   "on.fall": 0.06,
+   "on.sudden": 0.03,
+   "ti.long": 0.82,
+   "ti.night": 0.08,
+   "wo.throw": 0.4,
+   "wo.overhead": 0.32,
+   "wo.turnneck": 0.01,
+   "wo.press": 0.1,
+   "si.wasted": 0.85,
+   "si.wkturnout": 0.82,
+   "si.wkshoulder": 0.08,
+   "si.activeonly": 0.06,
+   "si.fullfree": 0.8,
+   "si.numbpatch": 0.01,
+   "si.short": 0.12,
+   "si.resist": 0.15,
+   "si.wingblade": 0.05,
+   "wo.lieonit": 0.06
+  },
+  "tests": [],
+  "urgent": 1,
+  "why": "Only the lower shoulder blade muscle loses its nerve, from years of hard serving or a small cyst. Many athletes notice a hollow on the blade before they notice any pain.",
+  "time": [
+   12,
+   78
+  ],
+  "helps": [
+   [
+    "strong_slow",
+    0.45,
+    "weak"
+   ],
+   [
+    "strong_light",
+    0.4,
+    "weak"
+   ],
+   [
+    "load_plan",
+    0.3,
+    "expert"
+   ],
+   [
+    "doctor",
+    0.5,
+    "expert"
+   ],
+   [
+    "surgery",
+    0.5,
+    "weak"
+   ],
+   [
+    "watch",
+    0.3,
+    "weak"
+   ],
+   [
+    "stretch",
+    0.1,
+    "expert"
+   ],
+   [
+    "injection",
+    0.15,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "More serving volume while the turning-out strength drops"
+  ],
+  "knock": [
+   [
+    "mus:infraspinatus",
+    "weak",
+    0.8,
+    "strong"
+   ],
+   [
+    "mus:teres_minor",
+    "overload",
+    0.3,
+    "weak"
+   ],
+   [
+    "jnt:glenohumeral",
+    "unstable",
+    0.2,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "nv_suprascap_top",
+   "nv_neuritis",
+   "Rotator cuff tear",
+   "Labrum tear with a cyst"
+  ],
+  "src": [
+   [
+    "Injury of the suprascapular nerve at the spinoglenoid notch. The natural history of infraspinatus atrophy in volleyball players, 1998",
+    "https://pubmed.ncbi.nlm.nih.gov/9850775/"
+   ],
+   [
+    "Suprascapular neuropathy in volleyball players, 1987",
+    "https://pubmed.ncbi.nlm.nih.gov/3805088/"
+   ],
+   [
+    "Suprascapular nerve palsy secondary to spinoglenoid cysts: results of arthroscopic treatment, 2006",
+    "https://pubmed.ncbi.nlm.nih.gov/16843807/"
+   ]
+  ]
+ },
+ {
+  "id": "nv_axillary",
+  "n": "Weak, numb shoulder after it slipped out",
+  "med": "Axillary nerve injury",
+  "area": "shoulder",
+  "st": [
+   "nrv:axillary",
+   "mus:acromial_part_of_deltoid",
+   "mus:teres_minor"
+  ],
+  "kind": "nerve",
+  "freq": 2,
+  "who": {
+   "child": 0.05,
+   "teen": 0.8,
+   "young": 1.2,
+   "mid": 0.8,
+   "fifty": 1.1,
+   "old": 1.5,
+   "f": 0.75
+  },
+  "risk": {
+   "wh.contact": 3.0,
+   "on.surgery": 3.0,
+   "ge.thinbones": 1.5,
+   "on.injection": 1.5,
+   "wh.cyclist": 1.3
+  },
+  "where": {
+   "deltoid-lateral": 0.82,
+   "deltoid-posterior": 0.3,
+   "deltoid-anterior": 0.3
+  },
+  "f": {
+   "on.fall": 0.86,
+   "on.gradual": 0.03,
+   "on.pop": 0.3,
+   "on.posture": 0.0,
+   "ti.new": 0.45,
+   "ti.weeks": 0.4,
+   "ti.long": 0.15,
+   "ti.improving": 0.42,
+   "ti.night": 0.3,
+   "sp.none": 0.55,
+   "sp.upperarm": 0.2,
+   "sp.belowelbow": 0.04,
+   "sp.shoulderblade": 0.04,
+   "sp.both": 0.01,
+   "fe.weak": 0.82,
+   "fe.numb": 0.56,
+   "fe.tingle": 0.2,
+   "fe.ache": 0.5,
+   "fe.loose": 0.35,
+   "fe.electric": 0.05,
+   "wo.overhead": 0.6,
+   "wo.armout": 0.62,
+   "wo.turnneck": 0.02,
+   "si.wkshoulder": 0.86,
+   "si.wkturnout": 0.35,
+   "si.activeonly": 0.68,
+   "si.stuck": 0.06,
+   "si.wasted": 0.42,
+   "si.shape": 0.35,
+   "si.numbpatch": 0.58,
+   "si.bruise": 0.3,
+   "si.necktilt": 0.01,
+   "si.wkbiceps": 0.04
+  },
+  "tests": [],
+  "urgent": 2,
+  "why": "The nerve to the big shoulder muscle was stretched, mostly when the joint slipped out or broke. Most of these come back by themselves over three to six months.",
+  "time": [
+   8,
+   40
+  ],
+  "helps": [
+   [
+    "watch",
+    0.6,
+    "moderate"
+   ],
+   [
+    "doctor",
+    0.6,
+    "expert"
+   ],
+   [
+    "range",
+    0.45,
+    "expert"
+   ],
+   [
+    "strong_light",
+    0.4,
+    "expert"
+   ],
+   [
+    "brace",
+    0.2,
+    "expert"
+   ],
+   [
+    "surgery",
+    0.35,
+    "weak"
+   ],
+   [
+    "control",
+    0.25,
+    "expert"
+   ],
+   [
+    "strong_slow",
+    0.3,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Letting the shoulder get stiff while the nerve heals"
+  ],
+  "knock": [
+   [
+    "mus:acromial_part_of_deltoid",
+    "weak",
+    0.85,
+    "strong"
+   ],
+   [
+    "mus:scapular_spinal_part_of_deltoid",
+    "weak",
+    0.75,
+    "strong"
+   ],
+   [
+    "mus:teres_minor",
+    "weak",
+    0.6,
+    "strong"
+   ],
+   [
+    "jnt:glenohumeral",
+    "unstable",
+    0.3,
+    "moderate"
+   ],
+   [
+    "jnt:glenohumeral",
+    "stiff",
+    0.3,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "Rotator cuff tear",
+   "nv_c5_root",
+   "nv_neuritis",
+   "nv_quad_space"
+  ],
+  "src": [
+   [
+    "Axillary nerve injuries in contact sports: recommendations for treatment and rehabilitation, 1998",
+    "https://pubmed.ncbi.nlm.nih.gov/9858397/"
+   ],
+   [
+    "Axillary nerve repair in 99 patients with 101 stretch injuries, 2003",
+    "https://pubmed.ncbi.nlm.nih.gov/14567596/"
+   ],
+   [
+    "Axillary nerve palsy following blunt trauma to the shoulder region: a clinical and electrophysiological review, 1982",
+    "https://pubmed.ncbi.nlm.nih.gov/7175526/"
+   ]
+  ]
+ },
+ {
+  "id": "nv_quad_space",
+  "n": "Shoulder nerve squeezed at the back armpit",
+  "med": "Quadrilateral space syndrome",
+  "area": "shoulder",
+  "st": [
+   "nrv:axillary",
+   "mus:teres_minor",
+   "mus:teres_major",
+   "ves:posterior_circumflex_humeral"
+  ],
+  "kind": "nerve",
+  "freq": 0.15,
+  "who": {
+   "child": 0.02,
+   "teen": 1.0,
+   "young": 2.6,
+   "mid": 1.0,
+   "fifty": 0.3,
+   "old": 0.1,
+   "f": 0.5
+  },
+  "risk": {
+   "wh.thrower": 12.0,
+   "wh.swimmer": 3.0,
+   "wh.jumper": 3.0,
+   "wh.lifter": 1.8
+  },
+  "where": {
+   "deltoid-posterior": 0.75,
+   "deltoid-lateral": 0.35,
+   "back-teres-major": 0.3
+  },
+  "f": {
+   "sp.none": 0.4,
+   "sp.upperarm": 0.42,
+   "sp.belowelbow": 0.12,
+   "sp.finger": 0.35,
+   "sp.deep": 0.55,
+   "sp.both": 0.02,
+   "fe.ache": 0.75,
+   "fe.tingle": 0.45,
+   "fe.numb": 0.3,
+   "fe.weak": 0.32,
+   "fe.burn": 0.2,
+   "on.gradual": 0.75,
+   "on.repeat": 0.4,
+   "on.fall": 0.08,
+   "ti.long": 0.8,
+   "ti.night": 0.18,
+   "ti.worsewith": 0.5,
+   "wo.throw": 0.6,
+   "wo.overhead": 0.75,
+   "wo.armout": 0.55,
+   "wo.press": 0.8,
+   "wo.turnneck": 0.02,
+   "si.wasted": 0.18,
+   "si.wkshoulder": 0.12,
+   "si.wkturnout": 0.2,
+   "si.numbpatch": 0.25,
+   "si.fullfree": 0.6,
+   "si.pale": 0.08,
+   "si.resist": 0.3,
+   "si.necktilt": 0.01
+  },
+  "tests": [],
+  "urgent": 1,
+  "why": "A nerve and vessel are pinched in a small gap at the back of the armpit when the arm is held up and out. It is rare and seen mostly in throwers.",
+  "time": [
+   12,
+   52
+  ],
+  "helps": [
+   [
+    "load_less",
+    0.4,
+    "expert"
+   ],
+   [
+    "stretch",
+    0.2,
+    "expert"
+   ],
+   [
+    "load_plan",
+    0.3,
+    "expert"
+   ],
+   [
+    "strong_light",
+    0.25,
+    "expert"
+   ],
+   [
+    "injection",
+    0.15,
+    "weak"
+   ],
+   [
+    "surgery",
+    0.4,
+    "weak"
+   ],
+   [
+    "doctor",
+    0.5,
+    "expert"
+   ],
+   [
+    "massage_hands",
+    0.15,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Throwing through the ache"
+  ],
+  "knock": [
+   [
+    "mus:teres_minor",
+    "weak",
+    0.5,
+    "moderate"
+   ],
+   [
+    "mus:acromial_part_of_deltoid",
+    "weak",
+    0.2,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "nv_axillary",
+   "Rotator cuff tendon pain",
+   "Labrum tear",
+   "nv_tos"
+  ],
+  "src": [
+   [
+    "Quadrilateral space syndrome, 1983",
+    "https://pubmed.ncbi.nlm.nih.gov/6827057/"
+   ]
+  ]
+ },
+ {
+  "id": "nv_long_thoracic",
+  "n": "Shoulder blade that sticks out when pushing",
+  "med": "Long thoracic nerve palsy",
+  "area": "shoulder",
+  "st": [
+   "nrv:long_thoracic",
+   "mus:serratus_anterior"
+  ],
+  "kind": "nerve",
+  "freq": 1.2,
+  "who": {
+   "child": 0.05,
+   "teen": 1.0,
+   "young": 1.6,
+   "mid": 1.3,
+   "fifty": 0.8,
+   "old": 0.4,
+   "f": 0.7
+  },
+  "risk": {
+   "on.surgery": 3.0,
+   "wh.lifter": 1.8,
+   "wh.contact": 1.6,
+   "wh.thrower": 1.6,
+   "wh.manual": 1.4,
+   "on.injection": 1.5
+  },
+  "where": {
+   "back-infraspinatus": 0.45,
+   "trap-middle": 0.5,
+   "deltoid-lateral": 0.2,
+   "ribs": 0.1
+  },
+  "f": {
+   "si.wingblade": 0.92,
+   "si.activeonly": 0.42,
+   "si.wkshoulder": 0.32,
+   "si.wkturnout": 0.05,
+   "si.fullfree": 0.4,
+   "si.wasted": 0.15,
+   "si.numbpatch": 0.02,
+   "si.stuck": 0.03,
+   "fe.weak": 0.7,
+   "fe.ache": 0.62,
+   "fe.heavy": 0.32,
+   "fe.numb": 0.03,
+   "fe.tingle": 0.04,
+   "fe.nopain": 0.2,
+   "fe.severe": 0.12,
+   "on.gradual": 0.35,
+   "on.sudden": 0.2,
+   "on.load": 0.32,
+   "on.fall": 0.15,
+   "ti.long": 0.48,
+   "ti.weeks": 0.4,
+   "ti.night": 0.22,
+   "sp.none": 0.42,
+   "sp.shoulderblade": 0.42,
+   "sp.belowelbow": 0.02,
+   "sp.both": 0.02,
+   "wo.push": 0.7,
+   "wo.overhead": 0.74,
+   "wo.armout": 0.3,
+   "wo.turnneck": 0.06,
+   "si.necktilt": 0.02
+  },
+  "tests": [],
+  "urgent": 1,
+  "why": "The nerve to the muscle that holds the shoulder blade on the ribs was stretched or inflamed. The blade lifts off when you push, and it mostly comes back over six to twenty-four months.",
+  "time": [
+   26,
+   104
+  ],
+  "helps": [
+   [
+    "watch",
+    0.55,
+    "weak"
+   ],
+   [
+    "strong_light",
+    0.35,
+    "weak"
+   ],
+   [
+    "control",
+    0.4,
+    "weak"
+   ],
+   [
+    "range",
+    0.35,
+    "expert"
+   ],
+   [
+    "doctor",
+    0.55,
+    "expert"
+   ],
+   [
+    "brace",
+    0.12,
+    "weak"
+   ],
+   [
+    "load_less",
+    0.3,
+    "expert"
+   ],
+   [
+    "surgery",
+    0.35,
+    "weak"
+   ],
+   [
+    "teach",
+    0.3,
+    "expert"
+   ],
+   [
+    "tape",
+    0.08,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Heavy push-ups and overhead presses until the blade stays down"
+  ],
+  "knock": [
+   [
+    "mus:serratus_anterior",
+    "weak",
+    0.9,
+    "strong"
+   ],
+   [
+    "mus:descending_part_of_trapezius",
+    "overload",
+    0.45,
+    "moderate"
+   ],
+   [
+    "mus:pectoralis_minor",
+    "tight",
+    0.3,
+    "weak"
+   ],
+   [
+    "ten:supraspinatus",
+    "overload",
+    0.3,
+    "weak"
+   ],
+   [
+    "jnt:glenohumeral",
+    "overload",
+    0.25,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "nv_accessory",
+   "nv_neuritis",
+   "nv_dorsal_scap",
+   "Shoulder that slips backwards"
+  ],
+  "src": [
+   [
+    "Scapular winging: anatomical review, diagnosis, and treatments, 2008",
+    "https://pubmed.ncbi.nlm.nih.gov/19468892/"
+   ],
+   [
+    "Long thoracic nerve injury, 1999",
+    "https://pubmed.ncbi.nlm.nih.gov/10613149/"
+   ],
+   [
+    "Microneurolysis and decompression of long thoracic nerve injury are effective in reversing scapular winging: long-term results in 50 cases, 2007",
+    "https://pubmed.ncbi.nlm.nih.gov/17343759/"
+   ]
+  ]
+ },
+ {
+  "id": "nv_accessory",
+  "n": "Drooping shoulder after a neck operation",
+  "med": "Spinal accessory nerve palsy",
+  "area": "shoulder",
+  "st": [
+   "nrv:accessory",
+   "mus:descending_part_of_trapezius"
+  ],
+  "kind": "nerve",
+  "freq": 0.6,
+  "who": {
+   "child": 0.1,
+   "teen": 0.4,
+   "young": 0.8,
+   "mid": 1.1,
+   "fifty": 1.4,
+   "old": 1.3,
+   "f": 0.9
+  },
+  "risk": {
+   "ge.cancer": 8.0,
+   "wh.contact": 1.3
+  },
+  "where": {
+   "trapezius": 0.7,
+   "trap-upper": 0.5,
+   "neck:back": 0.2,
+   "trap-middle": 0.3
+  },
+  "f": {
+   "on.surgery": 0.68,
+   "on.fall": 0.15,
+   "on.gradual": 0.12,
+   "on.sudden": 0.06,
+   "ti.long": 0.65,
+   "ti.weeks": 0.3,
+   "ti.night": 0.22,
+   "si.wingblade": 0.55,
+   "si.wkshoulder": 0.72,
+   "si.activeonly": 0.6,
+   "si.wasted": 0.72,
+   "si.shape": 0.55,
+   "si.numbpatch": 0.15,
+   "si.wkturnout": 0.04,
+   "si.stuck": 0.06,
+   "fe.weak": 0.82,
+   "fe.ache": 0.72,
+   "fe.heavy": 0.62,
+   "fe.numb": 0.1,
+   "fe.tingle": 0.05,
+   "fe.tight": 0.4,
+   "sp.none": 0.3,
+   "sp.shoulderblade": 0.35,
+   "sp.belowelbow": 0.03,
+   "sp.both": 0.01,
+   "wo.overhead": 0.72,
+   "wo.armout": 0.75,
+   "wo.lift": 0.5,
+   "wo.push": 0.2,
+   "wo.turnneck": 0.12,
+   "be.support": 0.5,
+   "si.necktilt": 0.02
+  },
+  "tests": [],
+  "urgent": 2,
+  "why": "The nerve that lifts the top of the shoulder was hurt, most often by a lymph node or neck operation. The shoulder hangs, aches and cannot lift out to the side.",
+  "time": [
+   26,
+   104
+  ],
+  "helps": [
+   [
+    "doctor",
+    0.85,
+    "expert"
+   ],
+   [
+    "surgery",
+    0.5,
+    "weak"
+   ],
+   [
+    "strong_slow",
+    0.45,
+    "moderate"
+   ],
+   [
+    "strong_light",
+    0.4,
+    "moderate"
+   ],
+   [
+    "range",
+    0.35,
+    "expert"
+   ],
+   [
+    "control",
+    0.35,
+    "weak"
+   ],
+   [
+    "brace",
+    0.15,
+    "weak"
+   ],
+   [
+    "massage_hands",
+    0.1,
+    "expert"
+   ],
+   [
+    "watch",
+    0.2,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Waiting more than a few months after an operation without a nerve check",
+   "Heavy bags on that shoulder"
+  ],
+  "knock": [
+   [
+    "mus:descending_part_of_trapezius",
+    "weak",
+    0.85,
+    "strong"
+   ],
+   [
+    "mus:transverse_part_of_trapezius",
+    "weak",
+    0.7,
+    "strong"
+   ],
+   [
+    "mus:levator_scapulae",
+    "overload",
+    0.5,
+    "moderate"
+   ],
+   [
+    "jnt:glenohumeral",
+    "stiff",
+    0.35,
+    "moderate"
+   ],
+   [
+    "mus:supraspinatus",
+    "overload",
+    0.3,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "nv_long_thoracic",
+   "Rotator cuff tear",
+   "Frozen shoulder",
+   "nv_c4_root"
+  ],
+  "src": [
+   [
+    "Spinal accessory nerve palsy: associated signs and symptoms, 2008",
+    "https://pubmed.ncbi.nlm.nih.gov/18560187/"
+   ],
+   [
+    "The posterior triangle and the painful shoulder: spinal accessory nerve injury, 1996",
+    "https://pubmed.ncbi.nlm.nih.gov/8943637/"
+   ]
+  ]
+ },
+ {
+  "id": "nv_dorsal_scap",
+  "n": "Nerve ache beside the shoulder blade",
+  "med": "Dorsal scapular nerve entrapment",
+  "area": "upperback",
+  "st": [
+   "nrv:dorsal_scapular",
+   "mus:rhomboid_major",
+   "mus:levator_scapulae",
+   "mus:scalenus_medius"
+  ],
+  "kind": "nerve",
+  "freq": 4,
+  "who": {
+   "child": 0.02,
+   "teen": 0.5,
+   "young": 1.2,
+   "mid": 1.4,
+   "fifty": 1.0,
+   "old": 0.5,
+   "f": 1.1
+  },
+  "risk": {
+   "wh.lifter": 1.6,
+   "wh.thrower": 1.6,
+   "wh.swimmer": 1.5,
+   "wh.desk": 1.1,
+   "wh.hands": 1.2
+  },
+  "where": {
+   "trap-middle": 0.86,
+   "trap-upper": 0.25,
+   "neck:back": 0.22
+  },
+  "f": {
+   "sp.shoulderblade": 0.55,
+   "sp.none": 0.42,
+   "sp.head": 0.1,
+   "sp.upperarm": 0.12,
+   "sp.belowelbow": 0.04,
+   "sp.ribs": 0.06,
+   "sp.both": 0.06,
+   "sp.deep": 0.45,
+   "fe.ache": 0.75,
+   "fe.burn": 0.42,
+   "fe.sharp": 0.3,
+   "fe.knot": 0.4,
+   "fe.itch": 0.06,
+   "fe.tingle": 0.1,
+   "fe.numb": 0.04,
+   "fe.weak": 0.12,
+   "on.gradual": 0.68,
+   "on.posture": 0.3,
+   "on.fall": 0.04,
+   "on.load": 0.2,
+   "ti.long": 0.62,
+   "ti.night": 0.2,
+   "wo.pull": 0.32,
+   "wo.overhead": 0.32,
+   "wo.armout": 0.15,
+   "wo.turnneck": 0.3,
+   "wo.twisttrunk": 0.12,
+   "wo.breath": 0.05,
+   "be.press": 0.32,
+   "si.wingblade": 0.18,
+   "si.muscle": 0.62,
+   "si.numbpatch": 0.04,
+   "si.necktilt": 0.08,
+   "si.wasted": 0.06,
+   "si.skin": 0.01
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "A small nerve to the muscles between the shoulder blades may be irritated in the side of the neck. It is hard to prove, and ordinary muscle pain or a neck nerve is more likely.",
+  "time": [
+   6,
+   30
+  ],
+  "helps": [
+   [
+    "strong_light",
+    0.35,
+    "expert"
+   ],
+   [
+    "range",
+    0.25,
+    "expert"
+   ],
+   [
+    "load_less",
+    0.3,
+    "expert"
+   ],
+   [
+    "posture_vary",
+    0.2,
+    "expert"
+   ],
+   [
+    "massage_hands",
+    0.2,
+    "expert"
+   ],
+   [
+    "injection",
+    0.25,
+    "weak"
+   ],
+   [
+    "teach",
+    0.3,
+    "expert"
+   ],
+   [
+    "press",
+    0.2,
+    "expert"
+   ],
+   [
+    "needle",
+    0.12,
+    "weak"
+   ],
+   [
+    "nerve_glide",
+    0.1,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Long heavy carries on the shoulder while it burns"
+  ],
+  "knock": [
+   [
+    "mus:rhomboid_major",
+    "weak",
+    0.3,
+    "weak"
+   ],
+   [
+    "mus:rhomboid_minor",
+    "weak",
+    0.3,
+    "weak"
+   ],
+   [
+    "mus:levator_scapulae",
+    "tight",
+    0.3,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "nv_c7_root",
+   "Muscle pain between the shoulder blades",
+   "Rib joint sprain",
+   "nv_tx_root"
+  ],
+  "src": [
+   [
+    "Role of dorsal scapular nerve entrapment in unilateral interscapular pain, 2013",
+    "https://pubmed.ncbi.nlm.nih.gov/23220342/"
+   ]
+  ]
+ },
+ {
+  "id": "nv_musculocut",
+  "n": "Weak elbow bend, numb outer forearm",
+  "med": "Musculocutaneous nerve palsy",
+  "area": "shoulder",
+  "st": [
+   "nrv:musculocutaneous",
+   "mus:coracobrachialis",
+   "mus:short_head_of_biceps_brachii"
+  ],
+  "kind": "nerve",
+  "freq": 0.25,
+  "who": {
+   "child": 0.05,
+   "teen": 0.7,
+   "young": 1.8,
+   "mid": 1.2,
+   "fifty": 0.7,
+   "old": 0.5,
+   "f": 0.35
+  },
+  "risk": {
+   "wh.lifter": 4.0,
+   "on.surgery": 4.0,
+   "wh.contact": 2.0,
+   "wh.rower": 2.0
+  },
+  "where": {
+   "biceps": 0.7,
+   "forearm": 0.4,
+   "elbowfront": 0.2
+  },
+  "f": {
+   "si.wkbiceps": 0.92,
+   "si.wasted": 0.5,
+   "si.wkshoulder": 0.06,
+   "si.wktriceps": 0.01,
+   "si.wkwrist": 0.02,
+   "si.numbpatch": 0.62,
+   "si.fullfree": 0.7,
+   "si.dent": 0.05,
+   "si.activeonly": 0.4,
+   "si.lump": 0.02,
+   "fe.weak": 0.9,
+   "fe.numb": 0.55,
+   "fe.tingle": 0.35,
+   "fe.ache": 0.35,
+   "fe.nopain": 0.42,
+   "on.load": 0.35,
+   "on.fall": 0.25,
+   "on.lift": 0.2,
+   "on.sudden": 0.2,
+   "on.gradual": 0.15,
+   "on.pop": 0.02,
+   "ti.new": 0.3,
+   "ti.weeks": 0.45,
+   "ti.night": 0.1,
+   "sp.belowelbow": 0.5,
+   "sp.thumbside": 0.1,
+   "sp.middle": 0.01,
+   "sp.none": 0.3,
+   "wo.turnneck": 0.01,
+   "wo.lift": 0.5,
+   "wo.pull": 0.45,
+   "si.necktilt": 0.01,
+   "si.bruise": 0.05
+  },
+  "tests": [],
+  "urgent": 2,
+  "why": "The nerve to the front arm muscles was stretched, by heavy training, a shoulder operation or an injury. The elbow bends weakly and the outer forearm feels dull.",
+  "time": [
+   8,
+   40
+  ],
+  "helps": [
+   [
+    "doctor",
+    0.65,
+    "expert"
+   ],
+   [
+    "watch",
+    0.55,
+    "weak"
+   ],
+   [
+    "range",
+    0.3,
+    "expert"
+   ],
+   [
+    "strong_light",
+    0.35,
+    "expert"
+   ],
+   [
+    "load_less",
+    0.35,
+    "expert"
+   ],
+   [
+    "surgery",
+    0.3,
+    "weak"
+   ],
+   [
+    "load_plan",
+    0.3,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Heavy curls and rows until the strength returns"
+  ],
+  "knock": [
+   [
+    "mus:long_head_of_biceps_brachii",
+    "weak",
+    0.85,
+    "strong"
+   ],
+   [
+    "mus:short_head_of_biceps_brachii",
+    "weak",
+    0.85,
+    "strong"
+   ],
+   [
+    "mus:brachialis",
+    "weak",
+    0.7,
+    "strong"
+   ],
+   [
+    "mus:brachioradialis",
+    "overload",
+    0.3,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "nv_c6_root",
+   "Torn biceps tendon",
+   "nv_lat_forearm",
+   "nv_neuritis"
+  ],
+  "src": []
+ },
+ {
+  "id": "nv_plexus_pull",
+  "n": "Arm nerves torn in a crash",
+  "med": "Traumatic brachial plexus injury",
+  "area": "shoulder",
+  "st": [
+   "nrv:brachial_plexus",
+   "nrv:c5",
+   "nrv:c6",
+   "nrv:c7",
+   "nrv:c8",
+   "nrv:t1"
+  ],
+  "kind": "nerve",
+  "freq": 0.4,
+  "who": {
+   "child": 0.3,
+   "teen": 1.8,
+   "young": 2.3,
+   "mid": 0.9,
+   "fifty": 0.5,
+   "old": 0.3,
+   "f": 0.12
+  },
+  "risk": {
+   "wh.contact": 2.0,
+   "wh.cyclist": 2.0
+  },
+  "where": {
+   "deltoid-lateral": 0.5,
+   "trapezius": 0.42,
+   "hands": 0.4,
+   "biceps": 0.3,
+   "neck:front": 0.3
+  },
+  "f": {
+   "on.fall": 0.95,
+   "on.stretchhard": 0.4,
+   "on.gradual": 0.0,
+   "on.posture": 0.0,
+   "ti.new": 0.55,
+   "ti.weeks": 0.25,
+   "ti.long": 0.2,
+   "ti.minutes": 0.02,
+   "ti.improving": 0.12,
+   "ti.constant": 0.65,
+   "ti.night": 0.55,
+   "sp.wholehand": 0.4,
+   "sp.belowelbow": 0.65,
+   "sp.both": 0.01,
+   "sp.none": 0.1,
+   "fe.weak": 0.97,
+   "fe.numb": 0.88,
+   "fe.burn": 0.55,
+   "fe.electric": 0.5,
+   "fe.severe": 0.55,
+   "si.wkshoulder": 0.88,
+   "si.wkbiceps": 0.82,
+   "si.wkturnout": 0.8,
+   "si.wktriceps": 0.5,
+   "si.wkgrip": 0.5,
+   "si.wkwrist": 0.45,
+   "si.numbpatch": 0.92,
+   "si.wasted": 0.4,
+   "si.bruise": 0.45,
+   "be.nothing": 0.4,
+   "ge.eye": 0.06,
+   "ge.clumsy": 0.5
+  },
+  "tests": [],
+  "urgent": 3,
+  "why": "A crash or hard fall pulled the whole nerve bundle to the arm. How much comes back depends on whether nerves were stretched or torn, so a nerve centre should see it early.",
+  "time": [
+   26,
+   156
+  ],
+  "helps": [
+   [
+    "emergency",
+    0.7,
+    "expert"
+   ],
+   [
+    "doctor",
+    1.0,
+    "expert"
+   ],
+   [
+    "surgery",
+    0.6,
+    "moderate"
+   ],
+   [
+    "range",
+    0.4,
+    "expert"
+   ],
+   [
+    "medicine",
+    0.35,
+    "moderate"
+   ],
+   [
+    "brace",
+    0.35,
+    "expert"
+   ],
+   [
+    "strong_light",
+    0.3,
+    "expert"
+   ],
+   [
+    "talk",
+    0.25,
+    "expert"
+   ],
+   [
+    "watch",
+    -0.6,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Waiting beyond a few weeks for a nerve specialist",
+   "Letting the numb arm hang or burn"
+  ],
+  "knock": [
+   [
+    "mus:acromial_part_of_deltoid",
+    "weak",
+    0.9,
+    "strong"
+   ],
+   [
+    "mus:long_head_of_biceps_brachii",
+    "weak",
+    0.85,
+    "strong"
+   ],
+   [
+    "mus:infraspinatus",
+    "weak",
+    0.85,
+    "strong"
+   ],
+   [
+    "jnt:glenohumeral",
+    "unstable",
+    0.5,
+    "moderate"
+   ],
+   [
+    "jnt:glenohumeral",
+    "stiff",
+    0.4,
+    "moderate"
+   ],
+   [
+    "nv_crps_hand",
+    "raises",
+    0.05,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "nv_stinger",
+   "nv_neuritis",
+   "nv_axillary",
+   "nv_cord_centre"
+  ],
+  "src": [
+   [
+    "The epidemiology of adult traumatic brachial plexus lesions in a large metropolis, 2014",
+    "https://pubmed.ncbi.nlm.nih.gov/24318512/"
+   ]
+  ]
+ },
+ {
+  "id": "nv_plexus_rays",
+  "n": "Slowly failing arm after breast cancer rays",
+  "med": "Radiation or tumour plexopathy of the arm",
+  "area": "shoulder",
+  "st": [
+   "nrv:brachial_plexus",
+   "sys:cancer"
+  ],
+  "kind": "nerve",
+  "freq": 0.3,
+  "who": {
+   "child": 0.0,
+   "teen": 0.01,
+   "young": 0.1,
+   "mid": 0.7,
+   "fifty": 1.6,
+   "old": 2.0,
+   "f": 1.7
+  },
+  "risk": {
+   "ge.smoke": 1.3,
+   "ge.weightloss": 2.0
+  },
+  "where": {
+   "armpit": 0.45,
+   "hands": 0.5,
+   "deltoid-lateral": 0.25,
+   "forearm": 0.3,
+   "collarbone": 0.15
+  },
+  "f": {
+   "ge.cancer": 0.97,
+   "on.gradual": 0.85,
+   "on.fall": 0.01,
+   "on.sudden": 0.04,
+   "ti.long": 0.85,
+   "ti.new": 0.02,
+   "ti.worsening": 0.72,
+   "ti.improving": 0.02,
+   "ti.constant": 0.6,
+   "ti.night": 0.4,
+   "sp.wholehand": 0.45,
+   "sp.thumbside": 0.35,
+   "sp.littleside": 0.35,
+   "sp.belowelbow": 0.55,
+   "sp.none": 0.08,
+   "sp.both": 0.01,
+   "fe.numb": 0.82,
+   "fe.tingle": 0.72,
+   "fe.weak": 0.72,
+   "fe.burn": 0.32,
+   "fe.severe": 0.25,
+   "fe.heavy": 0.4,
+   "si.swell": 0.42,
+   "si.lump": 0.15,
+   "si.wasted": 0.42,
+   "si.wkgrip": 0.6,
+   "si.wkpinch": 0.5,
+   "si.wkshoulder": 0.35,
+   "si.numbpatch": 0.75,
+   "si.skin": 0.35,
+   "wo.turnneck": 0.08,
+   "be.nothing": 0.4,
+   "si.necktilt": 0.04,
+   "ge.clumsy": 0.55
+  },
+  "tests": [],
+  "urgent": 2,
+  "why": "The arm nerves are harmed by a growth or by radiotherapy given years ago. The two need different care, so the cancer team should scan it soon.",
+  "time": [
+   52,
+   260
+  ],
+  "helps": [
+   [
+    "doctor",
+    1.0,
+    "expert"
+   ],
+   [
+    "medicine",
+    0.35,
+    "moderate"
+   ],
+   [
+    "range",
+    0.35,
+    "expert"
+   ],
+   [
+    "strong_light",
+    0.25,
+    "expert"
+   ],
+   [
+    "brace",
+    0.25,
+    "expert"
+   ],
+   [
+    "surgery",
+    0.15,
+    "weak"
+   ],
+   [
+    "manip",
+    -0.4,
+    "expert"
+   ],
+   [
+    "talk",
+    0.2,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Assuming it is just a stiff shoulder after treatment"
+  ],
+  "knock": [
+   [
+    "mus:dorsal_interossei_hand",
+    "weak",
+    0.6,
+    "strong"
+   ],
+   [
+    "mus:acromial_part_of_deltoid",
+    "weak",
+    0.45,
+    "strong"
+   ],
+   [
+    "jnt:glenohumeral",
+    "stiff",
+    0.4,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "Swollen arm after breast surgery",
+   "nv_t1_root",
+   "nv_cts_severe",
+   "Frozen shoulder"
+  ],
+  "src": [
+   [
+    "Radiation-induced brachial plexus injury: follow-up of two different fractionation schedules, 1990",
+    "https://pubmed.ncbi.nlm.nih.gov/2217869/"
+   ]
+  ]
+ },
+ {
+  "id": "nv_tos_artery",
+  "n": "Cold, pale arm when it is lifted",
+  "med": "Arterial thoracic outlet syndrome",
+  "area": "shoulder",
+  "st": [
+   "ves:subclavian_artery",
+   "bon:cervical_rib",
+   "bon:first_rib"
+  ],
+  "kind": "vessel",
+  "freq": 0.05,
+  "who": {
+   "child": 0.05,
+   "teen": 0.8,
+   "young": 2.0,
+   "mid": 1.2,
+   "fifty": 0.6,
+   "old": 0.4,
+   "f": 1.1
+  },
+  "risk": {
+   "wh.thrower": 4.0,
+   "ge.smoke": 1.5,
+   "wh.swimmer": 2.0
+  },
+  "where": {
+   "hands": 0.55,
+   "fingers": 0.5,
+   "forearm": 0.42,
+   "collarbone": 0.2
+  },
+  "f": {
+   "si.pale": 0.85,
+   "fe.cold": 0.82,
+   "fe.ache": 0.5,
+   "fe.numb": 0.55,
+   "fe.tingle": 0.5,
+   "fe.weak": 0.45,
+   "fe.heavy": 0.55,
+   "fe.cramp": 0.35,
+   "fe.throb": 0.15,
+   "on.gradual": 0.5,
+   "on.sudden": 0.32,
+   "on.fall": 0.04,
+   "ti.comesgoes": 0.5,
+   "ti.minutes": 0.5,
+   "ti.constant": 0.22,
+   "ti.worsening": 0.5,
+   "sp.wholehand": 0.72,
+   "sp.belowelbow": 0.6,
+   "sp.both": 0.02,
+   "wo.overhead": 0.72,
+   "wo.throw": 0.25,
+   "wo.cold": 0.5,
+   "wo.grip": 0.3,
+   "wo.turnneck": 0.05,
+   "si.swell": 0.06,
+   "si.vein": 0.02,
+   "si.skin": 0.15,
+   "si.lump": 0.2,
+   "si.numbpatch": 0.2,
+   "be.rest": 0.55,
+   "be.shake": 0.1
+  },
+  "tests": [],
+  "urgent": 3,
+  "why": "The artery to the arm is squeezed under the collarbone, often by an extra rib, and small clots can travel to the fingers. A cold, pale hand needs a doctor the same day.",
+  "time": [
+   4,
+   26
+  ],
+  "helps": [
+   [
+    "emergency",
+    0.9,
+    "expert"
+   ],
+   [
+    "surgery",
+    0.8,
+    "weak"
+   ],
+   [
+    "medicine",
+    0.6,
+    "expert"
+   ],
+   [
+    "watch",
+    -1.0,
+    "expert"
+   ],
+   [
+    "massage_hands",
+    -0.6,
+    "expert"
+   ],
+   [
+    "manip",
+    -0.6,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Overhead training until the artery is checked"
+  ],
+  "knock": [
+   [
+    "mus:flexor_digitorum_profundus",
+    "weak",
+    0.3,
+    "moderate"
+   ],
+   [
+    "mus:abductor_pollicis_brevis",
+    "weak",
+    0.2,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "nv_tos",
+   "Raynaud phenomenon",
+   "nv_havs",
+   "nv_tos_vein"
+  ],
+  "src": [
+   [
+    "The Incidence of Thoracic Outlet Syndrome, 2021",
+    "https://pubmed.ncbi.nlm.nih.gov/32771464/"
+   ],
+   [
+    "Outcome of Surgical Treatment for Thoracic Outlet Syndrome: Systematic Review and Meta-Analysis, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/27666803/"
+   ]
+  ]
+ },
+ {
+  "id": "nv_phrenic",
+  "n": "Short of breath lying flat, nerve cause",
+  "med": "Phrenic nerve palsy (weak diaphragm)",
+  "area": "upperback",
+  "st": [
+   "nrv:phrenic",
+   "nrv:c4",
+   "mus:diaphragm"
+  ],
+  "kind": "nerve",
+  "freq": 0.3,
+  "who": {
+   "child": 0.1,
+   "teen": 0.1,
+   "young": 0.4,
+   "mid": 1.0,
+   "fifty": 1.6,
+   "old": 1.6,
+   "f": 0.45
+  },
+  "risk": {
+   "ge.cancer": 3.0,
+   "on.injection": 2.0,
+   "ge.diabetes": 1.4,
+   "ge.heavy": 1.4
+  },
+  "where": {
+   "chest-lower": 0.4,
+   "ribs": 0.32,
+   "trap-upper": 0.3,
+   "neck:front": 0.12
+  },
+  "f": {
+   "ge.breathless": 0.9,
+   "wo.exert": 0.72,
+   "wo.lieonit": 0.35,
+   "be.lie": 0.02,
+   "be.standwalk": 0.3,
+   "ge.tired": 0.5,
+   "ge.sleepbad": 0.6,
+   "ge.chestpress": 0.05,
+   "fe.nopain": 0.58,
+   "fe.ache": 0.3,
+   "fe.heavy": 0.35,
+   "fe.weak": 0.2,
+   "fe.numb": 0.05,
+   "fe.tingle": 0.04,
+   "on.surgery": 0.4,
+   "on.sudden": 0.3,
+   "on.gradual": 0.28,
+   "on.ill": 0.15,
+   "on.fall": 0.1,
+   "ti.long": 0.55,
+   "ti.weeks": 0.35,
+   "ti.night": 0.35,
+   "ti.improving": 0.2,
+   "sp.none": 0.4,
+   "sp.shoulder": 0.22,
+   "sp.belowelbow": 0.03,
+   "wo.bend": 0.4,
+   "wo.breath": 0.15,
+   "wo.meals": 0.2,
+   "wo.press": 0.02,
+   "si.wkshoulder": 0.1,
+   "si.fullfree": 0.8
+  },
+  "tests": [],
+  "urgent": 2,
+  "why": "The nerve to the breathing muscle is hurt, after an operation, nerve inflammation or for no clear reason. Breathing gets hard when lying flat, bending or in water.",
+  "time": [
+   12,
+   104
+  ],
+  "helps": [
+   [
+    "doctor",
+    0.9,
+    "expert"
+   ],
+   [
+    "breathing",
+    0.35,
+    "weak"
+   ],
+   [
+    "aerobic",
+    0.25,
+    "weak"
+   ],
+   [
+    "watch",
+    0.4,
+    "weak"
+   ],
+   [
+    "surgery",
+    0.4,
+    "weak"
+   ],
+   [
+    "weight",
+    0.25,
+    "expert"
+   ],
+   [
+    "sleep",
+    0.2,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Swimming alone until breathing is checked"
+  ],
+  "knock": [
+   [
+    "mus:diaphragm",
+    "weak",
+    0.8,
+    "strong"
+   ],
+   [
+    "mus:scalenus_anterior",
+    "overload",
+    0.4,
+    "moderate"
+   ],
+   [
+    "mus:external_intercostal",
+    "overload",
+    0.4,
+    "moderate"
+   ],
+   [
+    "sys:sleep",
+    "weak",
+    0.4,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "Heart failure",
+   "Asthma or lung disease",
+   "nv_neuritis",
+   "nv_mnd"
+  ],
+  "src": [
+   [
+    "Phrenic Nerve Palsy and Regional Anesthesia for Shoulder Surgery: Anatomical, Physiologic, and Clinical Considerations, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/28514241/"
+   ]
+  ]
+ },
+ {
+  "id": "nv_occipital",
+  "n": "Shooting pain from neck over the skull",
+  "med": "Occipital neuralgia",
+  "area": "head",
+  "st": [
+   "nrv:greater_occipital",
+   "nrv:lesser_occipital",
+   "mus:obliquus_inferior_capitis"
+  ],
+  "kind": "nerve",
+  "freq": 8,
+  "who": {
+   "child": 0.05,
+   "teen": 0.3,
+   "young": 0.8,
+   "mid": 1.3,
+   "fifty": 1.3,
+   "old": 1.0,
+   "f": 1.3
+  },
+  "risk": {
+   "ge.stress": 1.2,
+   "wh.contact": 1.3
+  },
+  "where": {
+   "skullbase": 0.86,
+   "head": 0.5,
+   "neck:back": 0.32,
+   "forehead": 0.15
+  },
+  "f": {
+   "sp.head": 0.82,
+   "sp.none": 0.1,
+   "sp.finger": 0.3,
+   "sp.jaw": 0.06,
+   "sp.shoulder": 0.08,
+   "sp.belowelbow": 0.01,
+   "sp.both": 0.2,
+   "fe.electric": 0.72,
+   "fe.sharp": 0.75,
+   "fe.burn": 0.3,
+   "fe.ache": 0.5,
+   "fe.throb": 0.15,
+   "fe.numb": 0.2,
+   "fe.tingle": 0.3,
+   "fe.severe": 0.35,
+   "fe.stiff": 0.3,
+   "on.sudden": 0.35,
+   "on.gradual": 0.35,
+   "on.fall": 0.15,
+   "ti.comesgoes": 0.72,
+   "ti.minutes": 0.32,
+   "ti.long": 0.6,
+   "ti.night": 0.15,
+   "wo.press": 0.72,
+   "wo.touch": 0.42,
+   "wo.turnneck": 0.4,
+   "wo.lookup": 0.3,
+   "wo.lieonit": 0.4,
+   "wo.exert": 0.04,
+   "ge.vision": 0.02,
+   "si.tapnerve": 0.5,
+   "si.numbpatch": 0.22
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "A nerve that climbs from the neck over the back of the head is irritated and shoots like electricity. True cases are much rarer than tension or neck headaches.",
+  "time": [
+   4,
+   40
+  ],
+  "helps": [
+   [
+    "injection",
+    0.4,
+    "weak"
+   ],
+   [
+    "medicine",
+    0.3,
+    "weak"
+   ],
+   [
+    "range",
+    0.25,
+    "expert"
+   ],
+   [
+    "mobil_hands",
+    0.25,
+    "expert"
+   ],
+   [
+    "massage_hands",
+    0.2,
+    "expert"
+   ],
+   [
+    "heat",
+    0.15,
+    "expert"
+   ],
+   [
+    "strong_light",
+    0.2,
+    "expert"
+   ],
+   [
+    "relax",
+    0.15,
+    "expert"
+   ],
+   [
+    "surgery",
+    0.2,
+    "weak"
+   ],
+   [
+    "needle",
+    0.15,
+    "weak"
+   ],
+   [
+    "teach",
+    0.3,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Quick neck thrusts",
+   "Tight helmets, headbands or goggles over the sore spot"
+  ],
+  "knock": [
+   [
+    "mus:splenius_capitis",
+    "tight",
+    0.3,
+    "weak"
+   ],
+   [
+    "mus:obliquus_inferior_capitis",
+    "tight",
+    0.3,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "Headache from the neck",
+   "Migraine",
+   "Tension headache",
+   "nv_c4_root"
+  ],
+  "src": [
+   [
+    "Neuralgias of the Head: Occipital Neuralgia, 2016",
+    "https://pubmed.ncbi.nlm.nih.gov/27051229/"
+   ]
+  ]
+ },
+ {
+  "id": "nv_trigeminal",
+  "n": "Electric face pain set off by touch",
+  "med": "Trigeminal neuralgia",
+  "area": "head",
+  "st": [
+   "nrv:trigeminal"
+  ],
+  "kind": "nerve",
+  "freq": 5,
+  "who": {
+   "child": 0.01,
+   "teen": 0.03,
+   "young": 0.2,
+   "mid": 0.7,
+   "fifty": 1.7,
+   "old": 2.4,
+   "f": 1.55
+  },
+  "risk": {
+   "ge.family": 1.6
+  },
+  "where": {
+   "jaw": 0.62,
+   "temple": 0.15,
+   "forehead": 0.12,
+   "head": 0.3
+  },
+  "f": {
+   "fe.electric": 0.92,
+   "fe.severe": 0.88,
+   "fe.sharp": 0.7,
+   "fe.ache": 0.2,
+   "fe.burn": 0.2,
+   "fe.numb": 0.06,
+   "fe.throb": 0.04,
+   "fe.stiff": 0.02,
+   "fe.click": 0.02,
+   "sp.jaw": 0.6,
+   "sp.none": 0.4,
+   "sp.head": 0.2,
+   "sp.both": 0.03,
+   "sp.shoulder": 0.01,
+   "on.sudden": 0.72,
+   "on.gradual": 0.1,
+   "on.fall": 0.02,
+   "ti.comesgoes": 0.88,
+   "ti.minutes": 0.85,
+   "ti.constant": 0.1,
+   "ti.long": 0.7,
+   "ti.night": 0.08,
+   "wo.touch": 0.82,
+   "wo.chew": 0.72,
+   "wo.cold": 0.45,
+   "wo.press": 0.2,
+   "wo.turnneck": 0.04,
+   "wo.meals": 0.3,
+   "be.antiinf": 0.03,
+   "be.nothing": 0.3,
+   "si.stuck": 0.01,
+   "si.numbpatch": 0.06,
+   "si.swell": 0.01,
+   "ge.vision": 0.02
+  },
+  "tests": [],
+  "urgent": 1,
+  "why": "The feeling nerve of the face fires in short, very strong shocks when you touch, chew or brush. Special medicine works well at first, and common painkillers do not.",
+  "time": [
+   2,
+   104
+  ],
+  "helps": [
+   [
+    "medicine",
+    0.75,
+    "strong"
+   ],
+   [
+    "doctor",
+    0.8,
+    "strong"
+   ],
+   [
+    "surgery",
+    0.7,
+    "moderate"
+   ],
+   [
+    "injection",
+    0.2,
+    "weak"
+   ],
+   [
+    "painkill",
+    0.0,
+    "expert"
+   ],
+   [
+    "antiinf",
+    0.0,
+    "expert"
+   ],
+   [
+    "needle",
+    0.1,
+    "weak"
+   ],
+   [
+    "talk",
+    0.15,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Pulling teeth before a nerve cause is ruled out",
+   "Eating less and less from fear of an attack"
+  ],
+  "knock": [
+   [
+    "mus:superficial_part_of_masseter",
+    "lessuse",
+    0.2,
+    "weak"
+   ],
+   [
+    "sys:energy",
+    "weak",
+    0.3,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "Tooth pain",
+   "Jaw joint pain",
+   "Cluster headache",
+   "nv_shingles"
+  ],
+  "src": [
+   [
+    "European Academy of Neurology guideline on trigeminal neuralgia, 2019",
+    "https://pubmed.ncbi.nlm.nih.gov/30860637/"
+   ]
+  ]
+ },
+ {
+  "id": "nv_facial",
+  "n": "One side of the face droops",
+  "med": "Facial nerve palsy (Bell palsy)",
+  "area": "head",
+  "st": [
+   "nrv:facial"
+  ],
+  "kind": "nerve",
+  "freq": 4,
+  "who": {
+   "child": 0.4,
+   "teen": 0.6,
+   "young": 1.0,
+   "mid": 1.1,
+   "fifty": 1.1,
+   "old": 1.1,
+   "f": 1.0
+  },
+  "risk": {
+   "ge.diabetes": 1.8,
+   "ge.pregnant": 2.2
+  },
+  "where": {
+   "head": 0.62,
+   "jaw": 0.5,
+   "forehead": 0.25,
+   "temple": 0.12
+  },
+  "f": {
+   "fe.weak": 0.88,
+   "fe.nopain": 0.5,
+   "fe.ache": 0.35,
+   "fe.numb": 0.35,
+   "fe.tight": 0.3,
+   "fe.heavy": 0.3,
+   "fe.electric": 0.02,
+   "fe.sharp": 0.05,
+   "fe.tingle": 0.15,
+   "on.sudden": 0.72,
+   "on.woke": 0.5,
+   "on.ill": 0.22,
+   "on.gradual": 0.05,
+   "on.fall": 0.02,
+   "ti.new": 0.72,
+   "ti.weeks": 0.22,
+   "ti.long": 0.06,
+   "ti.worsening": 0.3,
+   "ti.comesgoes": 0.01,
+   "ti.constant": 0.65,
+   "sp.none": 0.65,
+   "sp.jaw": 0.3,
+   "sp.both": 0.01,
+   "sp.belowelbow": 0.01,
+   "sp.thumbside": 0.01,
+   "ge.eye": 0.25,
+   "ge.dizzy": 0.05,
+   "ge.unsteady": 0.03,
+   "ge.clumsy": 0.02,
+   "si.shape": 0.72,
+   "si.activeonly": 0.3,
+   "si.skin": 0.06,
+   "wo.press": 0.05,
+   "wo.nothing": 0.6
+  },
+  "tests": [],
+  "urgent": 2,
+  "why": "The nerve that moves half of the face swells, often overnight, and the eye may not close. If forehead, arm or speech are odd too, think of a stroke first. Most people recover in weeks to months.",
+  "time": [
+   3,
+   26
+  ],
+  "helps": [
+   [
+    "medicine",
+    0.6,
+    "strong"
+   ],
+   [
+    "doctor",
+    0.9,
+    "strong"
+   ],
+   [
+    "watch",
+    0.5,
+    "moderate"
+   ],
+   [
+    "massage_hands",
+    0.1,
+    "weak"
+   ],
+   [
+    "control",
+    0.25,
+    "weak"
+   ],
+   [
+    "surgery",
+    0.02,
+    "weak"
+   ],
+   [
+    "needle",
+    0.05,
+    "weak"
+   ],
+   [
+    "injection",
+    0.05,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Leaving the open eye dry at night",
+   "Waiting more than three days for the tablets"
+  ],
+  "knock": [
+   [
+    "mus:platysma",
+    "weak",
+    0.5,
+    "strong"
+   ],
+   [
+    "org:eye",
+    "lessuse",
+    0.4,
+    "strong"
+   ]
+  ],
+  "alike": [
+   "nv_stroke",
+   "Ear shingles (Ramsay Hunt)",
+   "nv_lyme"
+  ],
+  "src": [
+   [
+    "Clinical practice guideline: Bell's palsy, 2013",
+    "https://pubmed.ncbi.nlm.nih.gov/24189771/"
+   ]
+  ]
+ }
 ]

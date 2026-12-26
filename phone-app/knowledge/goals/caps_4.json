@@ -1,0 +1,2252 @@
+{
+ "a.max": {
+  "n": "Top cardio (VO2max)",
+  "test": {
+   "n": "12-minute run or run-walk",
+   "how": [
+    "Use a track or a flat path with a map app.",
+    "Warm up for 10 minutes, easy at first, then two short faster bits.",
+    "Cover as much ground as you can in 12 minutes. Walking breaks are fine.",
+    "Note the metres.",
+    "Skip it if you are new to hard effort, or have heart trouble, chest pain or fainting. Use the 6-minute walk instead."
+   ],
+   "unit": "metres",
+   "home": true
+  },
+  "norm": {
+   "m": {
+    "18-39": [
+     0,
+     2050,
+     2450,
+     2850,
+     3250
+    ],
+    "40-59": [
+     0,
+     1800,
+     2100,
+     2500,
+     2900
+    ],
+    "60+": [
+     0,
+     1450,
+     1750,
+     2100,
+     2450
+    ]
+   },
+   "f": {
+    "18-39": [
+     0,
+     1700,
+     2000,
+     2400,
+     2800
+    ],
+    "40-59": [
+     0,
+     1500,
+     1700,
+     2000,
+     2400
+    ],
+    "60+": [
+     0,
+     1300,
+     1500,
+     1700,
+     2000
+    ]
+   }
+  },
+  "main": [
+   "org:heart",
+   "org:lungs",
+   "sys:circulation",
+   "mus:soleus",
+   "mus:gluteus_maximus",
+   "mus:vastus_lateralis"
+  ],
+  "build": [
+   "aerobic",
+   "endur"
+  ],
+  "gain": {
+   "weeks": 10,
+   "pct": 10,
+   "src": null
+  },
+  "fade": {
+   "weeks": 3
+  },
+  "why": "One of the strongest signs of long-term health, and every hill feels smaller.",
+  "ev": "moderate",
+  "src": [
+   [
+    "Reference Standards for Cardiorespiratory Fitness Measured With Cardiopulmonary Exercise Testing: Data From the Fitness Registry and the Importance of Exercise National Database, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/26455884/"
+   ],
+   [
+    "Cardiorespiratory fitness is a strong and consistent predictor of morbidity and mortality among adults: an overview of meta-analyses representing over 20.9 million observations from 199 unique cohort studies, 2024",
+    "https://pubmed.ncbi.nlm.nih.gov/38599681/"
+   ],
+   [
+    "Aerobic high-intensity intervals improve VO2max more than moderate training, 2007",
+    "https://pubmed.ncbi.nlm.nih.gov/17414804/"
+   ],
+   [
+    "Effectiveness of High-Intensity Interval Training (HIT) and Continuous Endurance Training for VO2max Improvements: A Systematic Review and Meta-Analysis of Controlled Trials, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/26243014/"
+   ]
+  ]
+ },
+ "a.anaerobic": {
+  "n": "Hard efforts of 1 to 3 minutes",
+  "test": {
+   "n": "400 metres as fast as you can",
+   "how": [
+    "Use a track or a flat, measured 400 metres.",
+    "Warm up for 15 minutes with three faster runs.",
+    "Start fast but not flat out, hold on to the end.",
+    "Note the seconds. Rest for the day.",
+    "Skip it with heart trouble, high untreated blood pressure or a sore hamstring or calf."
+   ],
+   "unit": "seconds",
+   "home": true,
+   "low": true
+  },
+  "norm": {
+   "m": {
+    "18-39": [
+     300,
+     120,
+     88,
+     70,
+     57
+    ],
+    "40-59": [
+     320,
+     140,
+     102,
+     82,
+     66
+    ],
+    "60+": [
+     420,
+     210,
+     150,
+     115,
+     85
+    ]
+   },
+   "f": {
+    "18-39": [
+     320,
+     140,
+     102,
+     82,
+     66
+    ],
+    "40-59": [
+     340,
+     165,
+     122,
+     97,
+     78
+    ],
+    "60+": [
+     440,
+     240,
+     180,
+     140,
+     105
+    ]
+   }
+  },
+  "main": [
+   "org:heart",
+   "sys:circulation",
+   "mus:vastus_lateralis",
+   "mus:vastus_medialis",
+   "mus:gluteus_maximus",
+   "mus:long_head_of_biceps_femoris",
+   "mus:medial_head_of_gastrocnemius"
+  ],
+  "build": [
+   "endur",
+   "power",
+   "aerobic"
+  ],
+  "gain": {
+   "weeks": 6,
+   "pct": 6,
+   "src": null
+  },
+  "fade": {
+   "weeks": 2
+  },
+  "why": "Lets you go hard for a hill, a rally or a long flight of stairs, then recover.",
+  "ev": "expert",
+  "src": [
+   [
+    "The maximally accumulated oxygen deficit as an indicator of anaerobic capacity, 1991",
+    "https://pubmed.ncbi.nlm.nih.gov/2072841/"
+   ],
+   [
+    "The Effect of Combined Strength, Plyometric, and Sprint Training on Repeated Sprint Ability in Team-Sport Athletes: A Systematic Review and Meta-Analysis, 2024",
+    "https://pubmed.ncbi.nlm.nih.gov/39649565/"
+   ],
+   [
+    "Effects of High-Intensity Interval Training in Combat Sports: A Systematic Review with Meta-Analysis, 2020",
+    "https://pubmed.ncbi.nlm.nih.gov/31904713/"
+   ]
+  ],
+  "low": true
+ },
+ "b.single": {
+  "n": "Standing on one leg",
+  "test": {
+   "n": "One-leg stand, eyes open then shut",
+   "how": [
+    "Stand near a wall, shoes off, arms folded.",
+    "Lift one foot. Count seconds with open eyes, stop at 45.",
+    "If you reach 45, rest, then do it with eyes shut.",
+    "Your score is open seconds plus shut seconds. Best of three.",
+    "Stop the clock when the foot lands, moves or touches the other leg."
+   ],
+   "unit": "seconds",
+   "home": true
+  },
+  "norm": {
+   "m": {
+    "18-39": [
+     0,
+     20,
+     50,
+     65,
+     80
+    ],
+    "40-59": [
+     0,
+     15,
+     46,
+     56,
+     72
+    ],
+    "60+": [
+     0,
+     10,
+     28,
+     48,
+     60
+    ]
+   },
+   "f": {
+    "18-39": [
+     0,
+     20,
+     50,
+     65,
+     80
+    ],
+    "40-59": [
+     0,
+     15,
+     46,
+     56,
+     72
+    ],
+    "60+": [
+     0,
+     10,
+     28,
+     48,
+     60
+    ]
+   }
+  },
+  "main": [
+   "mus:gluteus_medius",
+   "mus:gluteus_minimus",
+   "mus:tibialis_posterior",
+   "mus:fibularis_longus",
+   "mus:fibularis_brevis",
+   "mus:flexor_hallucis_longus",
+   "mus:abductor_hallucis"
+  ],
+  "build": [
+   "control"
+  ],
+  "gain": {
+   "weeks": 8,
+   "pct": 30,
+   "src": null
+  },
+  "fade": {
+   "weeks": 4
+  },
+  "why": "Every step is a short one-leg stand, so this keeps you steady and upright.",
+  "ev": "moderate",
+  "src": [
+   [
+    "Normative values for the unipedal stance test with eyes open and closed, 2007",
+    "https://pubmed.ncbi.nlm.nih.gov/19839175/"
+   ],
+   [
+    "Successful 10-second one-legged stance performance predicts survival in middle-aged and older individuals, 2022",
+    "https://pubmed.ncbi.nlm.nih.gov/35728834/"
+   ],
+   [
+    "Dose-response relationships of balance training in healthy young adults: a systematic review and meta-analysis, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/25430598/"
+   ]
+  ]
+ },
+ "b.moving": {
+  "n": "Balance while moving",
+  "test": {
+   "n": "One-leg front reach",
+   "how": [
+    "Measure your leg from the front hip bone to the inner ankle bone.",
+    "Lay a tape on the floor. Stand on one leg behind its start.",
+    "Slide the other foot forward as far as you can, light touch, and come back without falling.",
+    "Best of three. Divide by leg length, times 100.",
+    "Do both sides. Use a wall or a helper if you are unsteady."
+   ],
+   "unit": "% of leg length",
+   "home": true
+  },
+  "norm": {
+   "m": {
+    "18-39": [
+     0,
+     45,
+     58,
+     67,
+     75
+    ],
+    "40-59": [
+     0,
+     40,
+     54,
+     63,
+     71
+    ],
+    "60+": [
+     0,
+     28,
+     43,
+     54,
+     63
+    ]
+   },
+   "f": {
+    "18-39": [
+     0,
+     45,
+     58,
+     67,
+     75
+    ],
+    "40-59": [
+     0,
+     40,
+     54,
+     63,
+     71
+    ],
+    "60+": [
+     0,
+     28,
+     43,
+     54,
+     63
+    ]
+   }
+  },
+  "main": [
+   "mus:gluteus_medius",
+   "mus:gluteus_maximus",
+   "mus:vastus_medialis",
+   "mus:vastus_lateralis",
+   "mus:soleus",
+   "mus:fibularis_longus",
+   "mus:tibialis_anterior"
+  ],
+  "build": [
+   "control",
+   "strong_light"
+  ],
+  "gain": {
+   "weeks": 6,
+   "pct": 8,
+   "src": null
+  },
+  "fade": {
+   "weeks": 4
+  },
+  "why": "Saves you when you trip, turn or step on a stone.",
+  "ev": "weak",
+  "src": [
+   [
+    "Using the Star Excursion Balance Test to assess dynamic postural-control deficits and outcomes in lower extremity injury: a literature and systematic review, 2012",
+    "https://pubmed.ncbi.nlm.nih.gov/22892416/"
+   ],
+   [
+    "Dose-response relationships of balance training in healthy young adults: a systematic review and meta-analysis, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/25430598/"
+   ],
+   [
+    "Exercise for preventing falls in older people living in the community, 2019",
+    "https://pubmed.ncbi.nlm.nih.gov/30703272/"
+   ]
+  ]
+ },
+ "t.impact": {
+  "n": "Handling impact",
+  "test": {
+   "n": "Hops on one leg",
+   "how": [
+    "Warm up and do 20 small hops on both legs first.",
+    "Hop on one leg, small and quick, next to a wall.",
+    "Count until you lose rhythm, or pain goes over 2 of 10.",
+    "Do both sides. The lower number counts.",
+    "Skip it with a fresh injury, known thin bones or a new joint."
+   ],
+   "unit": "hops",
+   "home": true
+  },
+  "norm": {
+   "m": {
+    "18-39": [
+     0,
+     10,
+     30,
+     60,
+     100
+    ],
+    "40-59": [
+     0,
+     5,
+     20,
+     45,
+     80
+    ],
+    "60+": [
+     0,
+     1,
+     8,
+     20,
+     40
+    ]
+   },
+   "f": {
+    "18-39": [
+     0,
+     8,
+     25,
+     50,
+     90
+    ],
+    "40-59": [
+     0,
+     4,
+     15,
+     35,
+     65
+    ],
+    "60+": [
+     0,
+     1,
+     5,
+     15,
+     30
+    ]
+   }
+  },
+  "main": [
+   "mus:soleus",
+   "mus:medial_head_of_gastrocnemius",
+   "mus:lateral_head_of_gastrocnemius",
+   "mus:vastus_lateralis",
+   "mus:vastus_medialis",
+   "ten:achilles"
+  ],
+  "build": [
+   "power",
+   "strong_slow"
+  ],
+  "gain": {
+   "weeks": 8,
+   "pct": 40,
+   "src": null
+  },
+  "fade": {
+   "weeks": 4
+  },
+  "why": "Each running step lands with more than twice your weight on one leg.",
+  "ev": "expert",
+  "src": [
+   [
+    "Between-session reliability of four hop tests and the agility T-test, 2011",
+    "https://pubmed.ncbi.nlm.nih.gov/21116200/"
+   ],
+   [
+    "Criteria and Guidelines for Returning to Running Following a Tibial Bone Stress Injury: A Scoping Review, 2024",
+    "https://pubmed.ncbi.nlm.nih.gov/39141251/"
+   ]
+  ]
+ },
+ "t.achilles": {
+  "n": "Achilles tendon capacity",
+  "test": {
+   "n": "Achilles load ladder",
+   "how": [
+    "Climb these steps on different days. Stop at the first one that hurts more than 2 of 10.",
+    "Step 1: 15 slow heel raises on both legs.",
+    "Step 2: 15 full heel raises on one leg.",
+    "Step 3: 20 quick hops on one leg.",
+    "Step 4: A 20-minute run with six fast bits, or three sets of 60 hops.",
+    "Next morning it must feel no stiffer than usual. If it does, your level is one step lower."
+   ],
+   "unit": "step reached",
+   "home": true
+  },
+  "norm": {
+   "m": {
+    "18-39": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "40-59": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "60+": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "f": {
+    "18-39": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "40-59": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "60+": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   }
+  },
+  "main": [
+   "ten:achilles",
+   "mus:soleus",
+   "mus:medial_head_of_gastrocnemius",
+   "mus:lateral_head_of_gastrocnemius"
+  ],
+  "build": [
+   "strong_slow",
+   "hold",
+   "eccentric"
+  ],
+  "gain": {
+   "weeks": 12,
+   "pct": 30,
+   "src": null
+  },
+  "fade": {
+   "weeks": 5
+  },
+  "why": "A tendon that is used to load lets you walk, run and jump without morning stiffness.",
+  "ev": "weak",
+  "src": [
+   [
+    "Achilles Pain, Stiffness, and Muscle Power Deficits: Midportion Achilles Tendinopathy Revision - 2024, 2024",
+    "https://pubmed.ncbi.nlm.nih.gov/39611662/"
+   ],
+   [
+    "Heavy Slow Resistance Versus Eccentric Training as Treatment for Achilles Tendinopathy: A Randomized Controlled Trial, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/26018970/"
+   ],
+   [
+    "Human tendon adaptation in response to mechanical loading: a systematic review and meta-analysis of exercise intervention studies on healthy adults, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/27747846/"
+   ]
+  ]
+ },
+ "t.patellar": {
+  "n": "Kneecap tendon capacity",
+  "test": {
+   "n": "Kneecap tendon load ladder",
+   "how": [
+    "Climb these steps on different days. Stop at the first one that hurts more than 2 of 10.",
+    "Step 1: 10 chair stands without hands.",
+    "Step 2: 10 slow step-downs on one leg from a 20 cm step.",
+    "Step 3: 10 jumps with a soft, deep landing.",
+    "Step 4: 30 hard jumps and quick stops, three days in one week.",
+    "Next morning it must feel no stiffer than usual. If it does, your level is one step lower."
+   ],
+   "unit": "step reached",
+   "home": true
+  },
+  "norm": {
+   "m": {
+    "18-39": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "40-59": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "60+": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "f": {
+    "18-39": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "40-59": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "60+": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   }
+  },
+  "main": [
+   "ten:patellar",
+   "mus:vastus_lateralis",
+   "mus:vastus_medialis",
+   "mus:vastus_intermedius",
+   "mus:rectus_femoris"
+  ],
+  "build": [
+   "strong_slow",
+   "hold",
+   "eccentric"
+  ],
+  "gain": {
+   "weeks": 12,
+   "pct": 30,
+   "src": null
+  },
+  "fade": {
+   "weeks": 5
+  },
+  "why": "Lets you squat, land and take stairs without pain under the kneecap.",
+  "ev": "weak",
+  "src": [
+   [
+    "Effectiveness of progressive tendon-loading exercise therapy in patients with patellar tendinopathy: a randomised clinical trial, 2021",
+    "https://pubmed.ncbi.nlm.nih.gov/33219115/"
+   ],
+   [
+    "Human tendon adaptation in response to mechanical loading: a systematic review and meta-analysis of exercise intervention studies on healthy adults, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/27747846/"
+   ],
+   [
+    "Modifiable risk factors for patellar tendinopathy in athletes: a systematic review and meta-analysis, 2018",
+    "https://pubmed.ncbi.nlm.nih.gov/30054341/"
+   ]
+  ]
+ },
+ "t.hamtendon": {
+  "n": "Hamstring tendon capacity",
+  "test": {
+   "n": "Hamstring tendon load ladder",
+   "how": [
+    "Climb these steps on different days. Stop at the first one that hurts more than 2 of 10.",
+    "Step 1: 10 bridges on both legs, and 20 minutes of sitting.",
+    "Step 2: 10 bridges on one leg, heel on a chair.",
+    "Step 3: 10 slow one-leg hinges with a quarter of your body weight in hand.",
+    "Step 4: Six fast uphill runs of 60 metres, or sprints on the flat.",
+    "Next morning it must feel no stiffer than usual. If it does, your level is one step lower."
+   ],
+   "unit": "step reached",
+   "home": true
+  },
+  "norm": {
+   "m": {
+    "18-39": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "40-59": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "60+": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "f": {
+    "18-39": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "40-59": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "60+": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   }
+  },
+  "main": [
+   "ten:semimembranosus",
+   "ten:long_head_of_biceps_femoris",
+   "mus:long_head_of_biceps_femoris",
+   "mus:semitendinosus",
+   "mus:semimembranosus"
+  ],
+  "build": [
+   "strong_slow",
+   "hold",
+   "eccentric"
+  ],
+  "gain": {
+   "weeks": 12,
+   "pct": 30,
+   "src": null
+  },
+  "fade": {
+   "weeks": 5
+  },
+  "why": "Lets you sit, bend forward and run fast without a sore sit bone.",
+  "ev": "expert",
+  "src": [
+   [
+    "Proximal Hamstring Tendinopathy: Clinical Aspects of Assessment and Management, 2016",
+    "https://pubmed.ncbi.nlm.nih.gov/27084841/"
+   ],
+   [
+    "Human tendon adaptation in response to mechanical loading: a systematic review and meta-analysis of exercise intervention studies on healthy adults, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/27747846/"
+   ]
+  ]
+ },
+ "t.cufftendon": {
+  "n": "Shoulder tendon capacity",
+  "test": {
+   "n": "Shoulder tendon load ladder",
+   "how": [
+    "Climb these steps on different days. Stop at the first one that hurts more than 2 of 10.",
+    "Step 1: Lift the arm overhead 10 times, empty hand.",
+    "Step 2: Lift 2 kg to the side, up to shoulder height, 10 times.",
+    "Step 3: Press 15% of your body weight overhead with one arm, 8 times. Half that is fine after 60.",
+    "Step 4: 30 hard throws or serves, or 1 km of front crawl.",
+    "Next morning it must feel no stiffer than usual. If it does, your level is one step lower."
+   ],
+   "unit": "step reached",
+   "home": true
+  },
+  "norm": {
+   "m": {
+    "18-39": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "40-59": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "60+": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "f": {
+    "18-39": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "40-59": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "60+": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   }
+  },
+  "main": [
+   "ten:supraspinatus",
+   "ten:infraspinatus",
+   "mus:supraspinatus",
+   "mus:infraspinatus",
+   "mus:teres_minor",
+   "mus:subscapularis"
+  ],
+  "build": [
+   "strong_slow",
+   "hold",
+   "eccentric"
+  ],
+  "gain": {
+   "weeks": 12,
+   "pct": 30,
+   "src": null
+  },
+  "fade": {
+   "weeks": 5
+  },
+  "why": "Lets you reach, lift and throw above your head without a night of aching.",
+  "ev": "weak",
+  "src": [
+   [
+    "Rotator Cuff Tendinopathy Diagnosis, Nonsurgical Medical Care, and Rehabilitation: A Clinical Practice Guideline, 2025",
+    "https://pubmed.ncbi.nlm.nih.gov/40165544/"
+   ],
+   [
+    "Human tendon adaptation in response to mechanical loading: a systematic review and meta-analysis of exercise intervention studies on healthy adults, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/27747846/"
+   ],
+   [
+    "Preventing overuse shoulder injuries among throwing athletes: a cluster-randomised controlled trial in 660 elite handball players, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/27313171/"
+   ]
+  ]
+ },
+ "t.elbowtendon": {
+  "n": "Elbow tendon capacity",
+  "test": {
+   "n": "Elbow tendon load ladder",
+   "how": [
+    "Climb these steps on different days. Stop at the first one that hurts more than 2 of 10.",
+    "Step 1: Wring out a wet towel 10 times.",
+    "Step 2: Hold 3 kg with a straight arm, palm down, for 30 seconds.",
+    "Step 3: Lower and lift 5% of your body weight with the wrist, palm down, 15 times. Repeat palm up.",
+    "Step 4: One hour of racket sport, climbing or heavy tool work.",
+    "Next morning it must feel no stiffer than usual. If it does, your level is one step lower."
+   ],
+   "unit": "step reached",
+   "home": true
+  },
+  "norm": {
+   "m": {
+    "18-39": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "40-59": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "60+": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "f": {
+    "18-39": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "40-59": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "60+": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   }
+  },
+  "main": [
+   "ten:extensor_carpi_radialis_brevis",
+   "ten:flexor_carpi_radialis",
+   "mus:extensor_carpi_radialis_brevis",
+   "mus:extensor_digitorum",
+   "mus:flexor_carpi_radialis"
+  ],
+  "build": [
+   "strong_slow",
+   "hold",
+   "eccentric"
+  ],
+  "gain": {
+   "weeks": 12,
+   "pct": 30,
+   "src": null
+  },
+  "fade": {
+   "weeks": 5
+  },
+  "why": "Grip, tools and rackets all pull on two small spots at the elbow.",
+  "ev": "weak",
+  "src": [
+   [
+    "Lateral Elbow Pain and Muscle Function Impairments, 2022",
+    "https://pubmed.ncbi.nlm.nih.gov/36453071/"
+   ],
+   [
+    "Human tendon adaptation in response to mechanical loading: a systematic review and meta-analysis of exercise intervention studies on healthy adults, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/27747846/"
+   ]
+  ]
+ },
+ "t.spine": {
+  "n": "Back load capacity",
+  "test": {
+   "n": "Lift from the floor, 5 times",
+   "how": [
+    "Use a box, a loaded backpack or a bar.",
+    "Warm up with half the weight.",
+    "Hinge at the hips, keep the load close, lift 5 times.",
+    "Score is the weight divided by your body weight.",
+    "Stop when form breaks or the back hurts more than 2 of 10. Skip it with leg pain, numbness or thin spine bones."
+   ],
+   "unit": "times body weight",
+   "home": true
+  },
+  "norm": {
+   "m": {
+    "18-39": [
+     0,
+     0.2,
+     0.6,
+     1.1,
+     1.75
+    ],
+    "40-59": [
+     0,
+     0.2,
+     0.5,
+     0.95,
+     1.5
+    ],
+    "60+": [
+     0,
+     0.12,
+     0.35,
+     0.7,
+     1.1
+    ]
+   },
+   "f": {
+    "18-39": [
+     0,
+     0.15,
+     0.45,
+     0.85,
+     1.4
+    ],
+    "40-59": [
+     0,
+     0.12,
+     0.4,
+     0.75,
+     1.2
+    ],
+    "60+": [
+     0,
+     0.1,
+     0.28,
+     0.55,
+     0.9
+    ]
+   }
+  },
+  "main": [
+   "mus:iliocostalis_lumborum",
+   "mus:longissimus_thoracis",
+   "mus:multifidus_lumborum",
+   "mus:gluteus_maximus",
+   "dsc:l5s1",
+   "jnt:lumbar"
+  ],
+  "build": [
+   "strong_slow",
+   "endur"
+  ],
+  "gain": {
+   "weeks": 12,
+   "pct": 25,
+   "src": null
+  },
+  "fade": {
+   "weeks": 6
+  },
+  "why": "A back that is used to lifting copes better with a move, a garden or a sleeping child.",
+  "ev": "expert",
+  "src": [
+   [
+    "To Flex or Not to Flex? Is There a Relationship Between Lumbar Spine Flexion During Lifting and Low Back Pain? A Systematic Review With Meta-analysis, 2020",
+    "https://pubmed.ncbi.nlm.nih.gov/31775556/"
+   ],
+   [
+    "Normative data for the squat, bench press and deadlift exercises in powerlifting: Data from 809,986 competition entries, 2024",
+    "https://pubmed.ncbi.nlm.nih.gov/39060209/"
+   ],
+   [
+    "WHO guideline for non-surgical management of chronic primary low back pain in adults in primary and community care settings, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/38198579/"
+   ]
+  ]
+ },
+ "t.bone": {
+  "n": "Bone load capacity",
+  "test": {
+   "n": "Bone density scan (T-score)",
+   "how": [
+    "This one needs a clinic scan of hip and spine (DXA).",
+    "Ask about it after a break from a small fall, long cortisone use, early menopause, or from 65 as a woman.",
+    "Take the lowest T-score of hip and spine.",
+    "No scan? Leave it empty. The app then uses your age, breaks and jumping history as a rough guess."
+   ],
+   "unit": "T-score",
+   "home": false
+  },
+  "norm": {
+   "m": {
+    "18-39": [
+     -5,
+     -2.5,
+     -1,
+     0,
+     1
+    ],
+    "40-59": [
+     -5,
+     -2.5,
+     -1,
+     0,
+     1
+    ],
+    "60+": [
+     -5,
+     -2.5,
+     -1,
+     0,
+     1
+    ]
+   },
+   "f": {
+    "18-39": [
+     -5,
+     -2.5,
+     -1,
+     0,
+     1
+    ],
+    "40-59": [
+     -5,
+     -2.5,
+     -1,
+     0,
+     1
+    ],
+    "60+": [
+     -5,
+     -2.5,
+     -1,
+     0,
+     1
+    ]
+   }
+  },
+  "main": [
+   "sys:bone",
+   "bon:femur",
+   "bon:lumbar_vertebrae"
+  ],
+  "build": [
+   "strong_slow",
+   "power"
+  ],
+  "gain": {
+   "weeks": 40,
+   "pct": 2,
+   "src": null
+  },
+  "fade": {
+   "weeks": 26
+  },
+  "why": "Strong bones turn a fall into a bruise and not a break.",
+  "ev": "moderate",
+  "src": [
+   [
+    "Assessment of fracture risk and its application to screening for postmenopausal osteoporosis: synopsis of a WHO report. WHO Study Group, 1994",
+    "https://pubmed.ncbi.nlm.nih.gov/7696835/"
+   ],
+   [
+    "High-Intensity Resistance and Impact Training Improves Bone Mineral Density and Physical Function in Postmenopausal Women With Osteopenia and Osteoporosis: The LIFTMOR Randomized Controlled Trial, 2018",
+    "https://pubmed.ncbi.nlm.nih.gov/28975661/"
+   ],
+   [
+    "Optimal resistance training parameters for improving bone mineral density in postmenopausal women: a systematic review and meta-analysis, 2025",
+    "https://pubmed.ncbi.nlm.nih.gov/40420105/"
+   ],
+   [
+    "Exercise for preventing and treating osteoporosis in postmenopausal women, 2011",
+    "https://pubmed.ncbi.nlm.nih.gov/21735380/"
+   ]
+  ]
+ },
+ "k.hinge": {
+  "n": "Hip hinge skill",
+  "test": {
+   "n": "Hinge check on film",
+   "how": [
+    "Film 10 slow hinges from the side, a stick along your back.",
+    "Point 1: The stick touches head, upper back and tailbone all the way.",
+    "Point 2: The hips go back, the shins stay almost upright.",
+    "Point 3: The hands reach the knees or lower.",
+    "Point 4: All 10 look the same with 10 kg or more in hand.",
+    "Add up your points."
+   ],
+   "unit": "points of 4",
+   "home": true
+  },
+  "norm": {
+   "m": {
+    "18-39": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "40-59": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "60+": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "f": {
+    "18-39": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "40-59": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "60+": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   }
+  },
+  "main": [
+   "mus:gluteus_maximus",
+   "mus:long_head_of_biceps_femoris",
+   "mus:semitendinosus",
+   "mus:semimembranosus",
+   "mus:iliocostalis_lumborum",
+   "mus:longissimus_thoracis",
+   "mus:multifidus_lumborum"
+  ],
+  "build": [
+   "control"
+  ],
+  "gain": {
+   "weeks": 6,
+   "pct": 25,
+   "src": null
+  },
+  "fade": {
+   "weeks": 12
+  },
+  "why": "Moves the work of lifting from the low back to the hips.",
+  "ev": "expert",
+  "src": [
+   [
+    "To Flex or Not to Flex? Is There a Relationship Between Lumbar Spine Flexion During Lifting and Low Back Pain? A Systematic Review With Meta-analysis, 2020",
+    "https://pubmed.ncbi.nlm.nih.gov/31775556/"
+   ],
+   [
+    "WHO guideline for non-surgical management of chronic primary low back pain in adults in primary and community care settings, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/38198579/"
+   ]
+  ]
+ },
+ "k.squat": {
+  "n": "Squat skill",
+  "test": {
+   "n": "Squat check on film",
+   "how": [
+    "Film 10 slow squats from the front and the side.",
+    "Point 1: Heels stay down.",
+    "Point 2: Knees point the same way as the toes.",
+    "Point 3: Thighs get at least level with the floor.",
+    "Point 4: The trunk stays steady with both arms held up overhead.",
+    "Add up your points."
+   ],
+   "unit": "points of 4",
+   "home": true
+  },
+  "norm": {
+   "m": {
+    "18-39": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "40-59": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "60+": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "f": {
+    "18-39": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "40-59": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "60+": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   }
+  },
+  "main": [
+   "mus:vastus_lateralis",
+   "mus:vastus_medialis",
+   "mus:vastus_intermedius",
+   "mus:rectus_femoris",
+   "mus:gluteus_maximus",
+   "jnt:hip",
+   "jnt:talocrural"
+  ],
+  "build": [
+   "control"
+  ],
+  "gain": {
+   "weeks": 6,
+   "pct": 25,
+   "src": null
+  },
+  "fade": {
+   "weeks": 12
+  },
+  "why": "You squat each time you sit down, garden or pick something up.",
+  "ev": "expert",
+  "src": [
+   [
+    "Lower extremity strength and the range of motion in relation to squat depth, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/25964810/"
+   ]
+  ]
+ },
+ "k.run": {
+  "n": "Running skill",
+  "test": {
+   "n": "Running check on film",
+   "how": [
+    "Film 20 seconds of easy running from the side and from behind.",
+    "Point 1: The foot lands close under your body, not far in front.",
+    "Point 2: You take 160 or more steps a minute.",
+    "Point 3: The hips stay level, the knees do not rub inward.",
+    "Point 4: You land quietly and could still chat after 10 minutes.",
+    "Add up your points."
+   ],
+   "unit": "points of 4",
+   "home": true
+  },
+  "norm": {
+   "m": {
+    "18-39": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "40-59": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "60+": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "f": {
+    "18-39": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "40-59": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "60+": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   }
+  },
+  "main": [
+   "mus:soleus",
+   "mus:medial_head_of_gastrocnemius",
+   "mus:lateral_head_of_gastrocnemius",
+   "mus:gluteus_maximus",
+   "mus:vastus_lateralis",
+   "mus:gluteus_medius"
+  ],
+  "build": [
+   "control"
+  ],
+  "gain": {
+   "weeks": 6,
+   "pct": 25,
+   "src": null
+  },
+  "fade": {
+   "weeks": 12
+  },
+  "why": "Shorter, quicker steps take load off the knee and hip.",
+  "ev": "weak",
+  "src": [
+   [
+    "Effects of step rate manipulation on joint mechanics during running, 2011",
+    "https://pubmed.ncbi.nlm.nih.gov/20581720/"
+   ],
+   [
+    "Increasing running step rate reduces patellofemoral joint forces, 2014",
+    "https://pubmed.ncbi.nlm.nih.gov/23917470/"
+   ]
+  ]
+ },
+ "k.land": {
+  "n": "Landing skill",
+  "test": {
+   "n": "Landing check on film",
+   "how": [
+    "Jump forward off a 20 to 30 cm step, land on both feet, jump up at once. Film from front and side.",
+    "Point 1: Both feet land at the same time.",
+    "Point 2: Knees stay over the feet and do not fall in.",
+    "Point 3: Hips and knees bend well, the landing is quiet.",
+    "Point 4: A one-leg landing looks just as good, held for 3 seconds.",
+    "Add up your points."
+   ],
+   "unit": "points of 4",
+   "home": true
+  },
+  "norm": {
+   "m": {
+    "18-39": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "40-59": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "60+": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "f": {
+    "18-39": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "40-59": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "60+": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   }
+  },
+  "main": [
+   "mus:vastus_lateralis",
+   "mus:vastus_medialis",
+   "mus:vastus_intermedius",
+   "mus:rectus_femoris",
+   "mus:gluteus_maximus",
+   "mus:long_head_of_biceps_femoris",
+   "mus:semitendinosus",
+   "mus:semimembranosus",
+   "mus:gluteus_medius"
+  ],
+  "build": [
+   "control"
+  ],
+  "gain": {
+   "weeks": 6,
+   "pct": 25,
+   "src": null
+  },
+  "fade": {
+   "weeks": 12
+  },
+  "why": "Soft, straight landings spare the front cross ligament and the kneecap.",
+  "ev": "moderate",
+  "src": [
+   [
+    "The Landing Error Scoring System (LESS) Is a valid and reliable clinical assessment tool of jump-landing biomechanics: The JUMP-ACL study, 2009",
+    "https://pubmed.ncbi.nlm.nih.gov/19726623/"
+   ],
+   [
+    "Factors influencing the Landing Error Scoring System: Systematic review with meta-analysis, 2021",
+    "https://pubmed.ncbi.nlm.nih.gov/32951976/"
+   ],
+   [
+    "Meta-analysis of meta-analyses of anterior cruciate ligament injury reduction training programs, 2018",
+    "https://pubmed.ncbi.nlm.nih.gov/29737024/"
+   ]
+  ]
+ },
+ "k.overhead": {
+  "n": "Overhead lifting skill",
+  "test": {
+   "n": "Overhead check on film",
+   "how": [
+    "Film 8 presses from the front and the side, with a light weight in both hands.",
+    "Point 1: The arms end beside the ears.",
+    "Point 2: The ribs stay down, the low back does not arch more.",
+    "Point 3: Both arms move the same way and at the same time.",
+    "Point 4: All 8 stay clean with 20% of your body weight in total.",
+    "Add up your points."
+   ],
+   "unit": "points of 4",
+   "home": true
+  },
+  "norm": {
+   "m": {
+    "18-39": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "40-59": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "60+": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "f": {
+    "18-39": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "40-59": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "60+": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   }
+  },
+  "main": [
+   "mus:serratus_anterior",
+   "mus:descending_part_of_trapezius",
+   "mus:ascending_part_of_trapezius",
+   "mus:clavicular_part_of_deltoid",
+   "mus:acromial_part_of_deltoid",
+   "mus:supraspinatus",
+   "mus:rectus_abdominis"
+  ],
+  "build": [
+   "control"
+  ],
+  "gain": {
+   "weeks": 6,
+   "pct": 25,
+   "src": null
+  },
+  "fade": {
+   "weeks": 12
+  },
+  "why": "Shares the load between shoulder blade, trunk and arm.",
+  "ev": "expert",
+  "src": [
+   [
+    "Rotator Cuff Tendinopathy Diagnosis, Nonsurgical Medical Care, and Rehabilitation: A Clinical Practice Guideline, 2025",
+    "https://pubmed.ncbi.nlm.nih.gov/40165544/"
+   ],
+   [
+    "Preventing overuse shoulder injuries among throwing athletes: a cluster-randomised controlled trial in 660 elite handball players, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/27313171/"
+   ]
+  ]
+ },
+ "k.breathbrace": {
+  "n": "Breathing and bracing",
+  "test": {
+   "n": "Breathe and brace check",
+   "how": [
+    "Lie on your back, knees bent, one hand on the belly and one on the ribs.",
+    "Point 1: The breath widens the low ribs all around, not only the chest.",
+    "Point 2: You can tense the belly gently and still breathe and talk.",
+    "Point 3: You can hold that while one leg lifts, with no belly bulge.",
+    "Point 4: You can hold it for 5 lifts of a heavy load, with no leak and no long breath hold.",
+    "Add up your points."
+   ],
+   "unit": "points of 4",
+   "home": true
+  },
+  "norm": {
+   "m": {
+    "18-39": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "40-59": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "60+": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "f": {
+    "18-39": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "40-59": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "60+": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   }
+  },
+  "main": [
+   "mus:diaphragm",
+   "mus:transversus_abdominis",
+   "mus:internal_abdominal_oblique",
+   "mus:external_abdominal_oblique",
+   "mus:multifidus_lumborum",
+   "mus:pubococcygeus"
+  ],
+  "build": [
+   "control",
+   "breathing"
+  ],
+  "gain": {
+   "weeks": 4,
+   "pct": 25,
+   "src": null
+  },
+  "fade": {
+   "weeks": 12
+  },
+  "why": "Keeps the trunk firm under load while blood pressure and pelvic floor stay calm.",
+  "ev": "expert",
+  "src": [
+   [
+    "Systematic review of intra-abdominal and intrathoracic pressures initiated by the Valsalva manoeuvre during high-intensity resistance exercises, 2019",
+    "https://pubmed.ncbi.nlm.nih.gov/31938009/"
+   ],
+   [
+    "Pelvic floor muscle training versus no treatment, or inactive control treatments, for urinary incontinence in women, 2018",
+    "https://pubmed.ncbi.nlm.nih.gov/30288727/"
+   ]
+  ]
+ },
+ "c.muscle": {
+  "n": "Muscle mass",
+  "test": {
+   "n": "Fat-free mass for your height",
+   "how": [
+    "Weigh yourself on a scale that shows body fat, in the morning, before food.",
+    "Weight without fat = weight times (1 minus fat share).",
+    "Divide by your height in metres, twice.",
+    "Home scales are rough. Use the same one each time and watch the trend."
+   ],
+   "unit": "kg per m²",
+   "home": true
+  },
+  "norm": {
+   "m": {
+    "18-39": [
+     10,
+     17,
+     18.8,
+     20.8,
+     23
+    ],
+    "40-59": [
+     10,
+     17,
+     18.8,
+     20.8,
+     23
+    ],
+    "60+": [
+     10,
+     17,
+     18.4,
+     20,
+     22
+    ]
+   },
+   "f": {
+    "18-39": [
+     8,
+     15,
+     15.8,
+     17.3,
+     19
+    ],
+    "40-59": [
+     8,
+     15,
+     16,
+     17.3,
+     19
+    ],
+    "60+": [
+     8,
+     15,
+     15.8,
+     17,
+     18.5
+    ]
+   }
+  },
+  "main": [
+   "sys:whole",
+   "mus:vastus_lateralis",
+   "mus:gluteus_maximus",
+   "mus:latissimus_dorsi",
+   "mus:sternocostal_head_of_pectoralis_major"
+  ],
+  "build": [
+   "strong_slow",
+   "strong_light"
+  ],
+  "gain": {
+   "weeks": 16,
+   "pct": 3,
+   "src": null
+  },
+  "fade": {
+   "weeks": 8
+  },
+  "why": "A store of strength, sugar control and spare parts for illness and later life.",
+  "ev": "moderate",
+  "src": [
+   [
+    "Fat-free mass index and fat mass index percentiles in Caucasians aged 18-98 y, 2002",
+    "https://pubmed.ncbi.nlm.nih.gov/12080449/"
+   ],
+   [
+    "Sarcopenia: revised European consensus on definition and diagnosis, 2019",
+    "https://pubmed.ncbi.nlm.nih.gov/31081853/"
+   ],
+   [
+    "Resistance training prescription for muscle strength and hypertrophy in healthy adults: a systematic review and Bayesian network meta-analysis, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/37414459/"
+   ]
+  ]
+ },
+ "c.fat": {
+  "n": "Body fat",
+  "test": {
+   "n": "Waist to height ratio",
+   "how": [
+    "Stand relaxed and breathe out.",
+    "Measure around the belly, halfway between the lowest rib and the hip bone.",
+    "Divide by your height in the same unit.",
+    "Under 0.5 is the healthy goal. Below 0.40 is not better and can be a sign of too little food.",
+    "Not for use in pregnancy."
+   ],
+   "unit": "waist divided by height",
+   "home": true,
+   "low": true
+  },
+  "norm": {
+   "m": {
+    "18-39": [
+     0.9,
+     0.6,
+     0.5,
+     0.47,
+     0.44
+    ],
+    "40-59": [
+     0.9,
+     0.6,
+     0.5,
+     0.47,
+     0.44
+    ],
+    "60+": [
+     0.9,
+     0.6,
+     0.5,
+     0.47,
+     0.44
+    ]
+   },
+   "f": {
+    "18-39": [
+     0.9,
+     0.6,
+     0.5,
+     0.47,
+     0.44
+    ],
+    "40-59": [
+     0.9,
+     0.6,
+     0.5,
+     0.47,
+     0.44
+    ],
+    "60+": [
+     0.9,
+     0.6,
+     0.5,
+     0.47,
+     0.44
+    ]
+   }
+  },
+  "main": [
+   "sys:whole",
+   "org:liver"
+  ],
+  "build": [
+   "walk",
+   "aerobic",
+   "strong_slow"
+  ],
+  "gain": {
+   "weeks": 16,
+   "pct": 5,
+   "src": null
+  },
+  "fade": {
+   "weeks": 12
+  },
+  "why": "Belly fat says more about heart and sugar risk than the scale does.",
+  "ev": "strong",
+  "src": [
+   [
+    "Waist-to-height ratio is a better screening tool than waist circumference and BMI for adult cardiometabolic risk factors: systematic review and meta-analysis, 2012",
+    "https://pubmed.ncbi.nlm.nih.gov/22106927/"
+   ],
+   [
+    "A systematic review of waist-to-height ratio as a screening tool for the prediction of cardiovascular disease and diabetes: 0·5 could be a suitable global boundary value, 2010",
+    "https://pubmed.ncbi.nlm.nih.gov/20819243/"
+   ],
+   [
+    "Aerobic Exercise and Weight Loss in Adults: A Systematic Review and Dose-Response Meta-Analysis, 2024",
+    "https://pubmed.ncbi.nlm.nih.gov/39724371/"
+   ]
+  ],
+  "low": true
+ },
+ "r.sleep": {
+  "n": "Sleep",
+  "test": {
+   "n": "Hours asleep per night",
+   "how": [
+    "For 7 nights, note lights out, time to fall asleep, time awake and getting up.",
+    "Take the average hours you really slept.",
+    "Feeling rested counts too. More than 9 hours and still tired is worth a check.",
+    "See a doctor for loud snoring with breathing stops."
+   ],
+   "unit": "hours",
+   "home": true
+  },
+  "norm": {
+   "m": {
+    "18-39": [
+     0,
+     6,
+     7,
+     7.5,
+     8
+    ],
+    "40-59": [
+     0,
+     6,
+     7,
+     7.5,
+     8
+    ],
+    "60+": [
+     0,
+     5.5,
+     6.8,
+     7.3,
+     7.8
+    ]
+   },
+   "f": {
+    "18-39": [
+     0,
+     6,
+     7,
+     7.5,
+     8
+    ],
+    "40-59": [
+     0,
+     6,
+     7,
+     7.5,
+     8
+    ],
+    "60+": [
+     0,
+     5.5,
+     6.8,
+     7.3,
+     7.8
+    ]
+   }
+  },
+  "main": [
+   "sys:brain",
+   "sys:whole"
+  ],
+  "build": [
+   "relax",
+   "walk"
+  ],
+  "gain": {
+   "weeks": 4,
+   "pct": 8,
+   "src": null
+  },
+  "fade": {
+   "weeks": 1
+  },
+  "why": "Muscle, tendon, mood and pain all recover while you sleep.",
+  "ev": "strong",
+  "src": [
+   [
+    "Recommended Amount of Sleep for a Healthy Adult: A Joint Consensus Statement of the American Academy of Sleep Medicine and Sleep Research Society, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/26039963/"
+   ],
+   [
+    "Cognitive Behavioral Therapy for Chronic Insomnia: A Systematic Review and Meta-analysis, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/26054060/"
+   ],
+   [
+    "Effects of Evening Exercise on Sleep in Healthy Participants: A Systematic Review and Meta-Analysis, 2019",
+    "https://pubmed.ncbi.nlm.nih.gov/30374942/"
+   ]
+  ]
+ },
+ "r.fuel": {
+  "n": "Enough food and protein",
+  "test": {
+   "n": "Protein per day",
+   "how": [
+    "Write down what you eat for 3 normal days.",
+    "Add up the protein in grams and take the average.",
+    "Divide by your body weight in kg.",
+    "Eat enough in total too. Lost periods, constant tiredness or repeated bone pain are signs of too little.",
+    "Kidney disease? Ask your doctor for your own number."
+   ],
+   "unit": "g per kg a day",
+   "home": true
+  },
+  "norm": {
+   "m": {
+    "18-39": [
+     0,
+     0.7,
+     1.0,
+     1.4,
+     1.6
+    ],
+    "40-59": [
+     0,
+     0.7,
+     1.0,
+     1.4,
+     1.6
+    ],
+    "60+": [
+     0,
+     0.8,
+     1.1,
+     1.4,
+     1.6
+    ]
+   },
+   "f": {
+    "18-39": [
+     0,
+     0.7,
+     1.0,
+     1.4,
+     1.6
+    ],
+    "40-59": [
+     0,
+     0.7,
+     1.0,
+     1.4,
+     1.6
+    ],
+    "60+": [
+     0,
+     0.8,
+     1.1,
+     1.4,
+     1.6
+    ]
+   }
+  },
+  "main": [
+   "org:gut",
+   "sys:whole"
+  ],
+  "build": [
+   "strong_slow"
+  ],
+  "gain": {
+   "weeks": 2,
+   "pct": 30,
+   "src": null
+  },
+  "fade": {
+   "weeks": 1
+  },
+  "why": "Training only builds what your food can pay for.",
+  "ev": "moderate",
+  "src": [
+   [
+    "Systematic review and meta-analysis of protein intake to support muscle mass and function in healthy adults, 2022",
+    "https://pubmed.ncbi.nlm.nih.gov/35187864/"
+   ],
+   [
+    "A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults, 2018",
+    "https://pubmed.ncbi.nlm.nih.gov/28698222/"
+   ],
+   [
+    "Evidence-based recommendations for optimal dietary protein intake in older people: a position paper from the PROT-AGE Study Group, 2013",
+    "https://pubmed.ncbi.nlm.nih.gov/23867520/"
+   ],
+   [
+    "2023 International Olympic Committee's (IOC) consensus statement on Relative Energy Deficiency in Sport (REDs), 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/37752011/"
+   ]
+  ]
+ },
+ "r.stress": {
+  "n": "Calm nervous system",
+  "test": {
+   "n": "Calm days in a week",
+   "how": [
+    "Each evening for 7 days, ask: was I mostly calm and in control today?",
+    "Count the days with a yes.",
+    "Your resting pulse in the morning is a good side check. A slow drift down is a good sign.",
+    "Low mood most days for two weeks? Talk to a doctor. In danger, call for help now."
+   ],
+   "unit": "days of 7",
+   "home": true
+  },
+  "norm": {
+   "m": {
+    "18-39": [
+     0,
+     2,
+     4,
+     5,
+     6
+    ],
+    "40-59": [
+     0,
+     2,
+     4,
+     5,
+     6
+    ],
+    "60+": [
+     0,
+     2,
+     4,
+     5,
+     6
+    ]
+   },
+   "f": {
+    "18-39": [
+     0,
+     2,
+     4,
+     5,
+     6
+    ],
+    "40-59": [
+     0,
+     2,
+     4,
+     5,
+     6
+    ],
+    "60+": [
+     0,
+     2,
+     4,
+     5,
+     6
+    ]
+   }
+  },
+  "main": [
+   "sys:nervous",
+   "org:heart",
+   "mus:diaphragm"
+  ],
+  "build": [
+   "breathing",
+   "relax",
+   "walk"
+  ],
+  "gain": {
+   "weeks": 6,
+   "pct": 25,
+   "src": null
+  },
+  "fade": {
+   "weeks": 2
+  },
+  "why": "Less tension, better sleep and less pain from the same body.",
+  "ev": "expert",
+  "src": [
+   [
+    "Effectiveness of physical activity interventions for improving depression, anxiety and distress: an overview of systematic reviews, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/36796860/"
+   ],
+   [
+    "The effect of heart rate variability biofeedback training on stress and anxiety: a meta-analysis, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/28478782/"
+   ],
+   [
+    "Brief structured respiration practices enhance mood and reduce physiological arousal, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/36630953/"
+   ]
+  ]
+ }
+}

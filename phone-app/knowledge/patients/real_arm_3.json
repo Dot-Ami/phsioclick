@@ -1,0 +1,759 @@
+[
+ {
+  "id": "PMC12126252",
+  "title": "The Value of Dynamic MRI in Cervical Radiculopathy: A Report of Two Cases",
+  "year": 2025,
+  "lic": "CC BY",
+  "area": "neck",
+  "age": 51,
+  "sex": "f",
+  "who": [],
+  "where": {
+   "neck:back": 1,
+   "forearm": 0.6,
+   "thumb": 0.6,
+   "fingers": 0.4
+  },
+  "side": "right",
+  "yes": [
+   "ti.long",
+   "ti.comesgoes",
+   "sp.upperarm",
+   "sp.belowelbow",
+   "sp.thumbside",
+   "sp.middle",
+   "fe.tingle",
+   "wo.lookup",
+   "si.necktilt"
+  ],
+  "no": [
+   "si.numbpatch",
+   "si.wkshoulder",
+   "si.wkbiceps",
+   "si.wktriceps",
+   "si.wkgrip"
+  ],
+  "text": "A 51-year-old woman has had pain on the right side of her neck for nine months. With it comes a tingling that runs down the outside of her arm and forearm into the thumb, index and middle finger. It does not stay: it comes when she tips her head back, and goes again. Leaning her head back and to the right brings it on straight away. Her arm and hand are as strong as before and the skin feels normal when touched. Twelve years ago she had a rib taken out on that side for another arm problem. Tablets, a course of steroid tablets, exercises and neck adjustments have not helped.",
+  "dx": "Pinched C6 nerve root in the neck (cervical radiculopathy at C5/C6)",
+  "accept": [
+   "cervical radiculopathy",
+   "trapped nerve in the neck",
+   "foraminal stenosis of the neck",
+   "C6 radiculopathy"
+  ],
+  "group": "nerve pinched in the neck",
+  "how": "MRI with the neck bent back showed the narrowing; the symptoms stopped at once after surgery",
+  "urgent": 1,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "The worn disc was replaced by a moving implant. The arm symptoms went at once and stayed away at four months.",
+  "weeks": 4
+ },
+ {
+  "id": "PMC10515476",
+  "title": "A No-Cost, Bedside, Self-Traction Maneuver for Relief From Chronic Cervical Radiculopathy: A Case Report",
+  "year": 2023,
+  "lic": "CC BY",
+  "area": "neck",
+  "age": 60,
+  "sex": "m",
+  "who": [
+   "wh.desk"
+  ],
+  "where": {
+   "neck:back": 1,
+   "deltoid-lateral": 0.6,
+   "forearm": 0.6,
+   "thumb": 0.4
+  },
+  "side": "left",
+  "yes": [
+   "sp.shoulder",
+   "sp.upperarm",
+   "sp.belowelbow",
+   "sp.thumbside",
+   "fe.tingle",
+   "fe.numb",
+   "fe.severe",
+   "fe.weak",
+   "si.wkshoulder",
+   "si.jumpy",
+   "wo.lookdown",
+   "wo.turnneck",
+   "wo.type",
+   "ge.sleepbad"
+  ],
+  "no": [],
+  "text": "A 60-year-old man who works long hours at a computer and travels a lot has strong pain, 8 out of 10, at the base of his neck on the left. The outside of the shoulder feels numb and tingly, and this runs down the thumb side of the arm to the thumb. Lifting the left arm out to the side has become weak, and he sees small muscles in the forearm twitch. Looking down or turning his head to the left while upright sets the pain off, so he holds his neck very carefully. He sleeps badly, driving is hard, and he had to stop his weekly dance class. He has had two heart stents for years.",
+  "dx": "Pinched C5 nerve root in the neck from bony narrowing (cervical radiculopathy at C4/C5)",
+  "accept": [
+   "cervical radiculopathy",
+   "trapped nerve in the neck",
+   "cervical spondylosis with nerve root irritation",
+   "C5 radiculopathy"
+  ],
+  "group": "nerve pinched in the neck",
+  "how": "MRI showed narrowing around the left C5 nerve that fits the signs",
+  "urgent": 1,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "Eight sessions of neck traction and physiotherapy brought back the shoulder strength; later he kept the pain away with a simple self-traction hang over the edge of the bed.",
+  "weeks": 16
+ },
+ {
+  "id": "PMC11345812",
+  "title": "Cervical Laminoforaminotomy for Treatment of Cervical Radiculopathy: A Case Report",
+  "year": 2024,
+  "lic": "CC BY",
+  "area": "neck",
+  "age": 38,
+  "sex": "f",
+  "who": [],
+  "where": {
+   "neck:back": 1,
+   "thumb": 0.8,
+   "hands": 0.3
+  },
+  "side": "left",
+  "yes": [
+   "ti.weeks",
+   "ti.worsening",
+   "fe.stiff",
+   "fe.numb",
+   "sp.belowelbow",
+   "sp.thumbside",
+   "ge.clumsy",
+   "si.necktilt",
+   "si.wasted",
+   "si.numbpatch",
+   "si.muscle",
+   "wo.press"
+  ],
+  "no": [
+   "on.fall",
+   "ge.smoke",
+   "ge.bladder",
+   "ge.unsteady",
+   "si.wkbiceps",
+   "si.wktriceps"
+  ],
+  "text": "A 38-year-old woman has had a sore, stiff neck for eight weeks. Three weeks ago it got worse: pain now shoots down the left arm, her left thumb has gone numb, and that hand has become less handy with small things. The muscle at the base of the thumb looks flatter than on the other side. The left side of the neck is tight and tender. Tilting her head to the left brings on the arm pain, and bending the neck can send a shock down. Her arm is still strong. She walks normally and has no trouble with her bladder or bowels. She had no accident and does not smoke. Tablets and physiotherapy did not help.",
+  "dx": "Slipped disc in the neck pinching the left C5 and C6 nerve roots (cervical radiculopathy)",
+  "accept": [
+   "cervical radiculopathy",
+   "cervical disc herniation",
+   "trapped nerve in the neck",
+   "C6 radiculopathy"
+  ],
+  "group": "nerve pinched in the neck",
+  "how": "MRI and what was seen at surgery",
+  "urgent": 1,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "The nerve roots were freed by a small operation at the back of the neck. At three months the arm pain, numbness and clumsiness were gone.",
+  "weeks": 12
+ },
+ {
+  "id": "PMC9675290",
+  "title": "Identification of Degenerative Cervical Myelopathy in the Chiropractic Office: Case Report and a Review of the Literature",
+  "year": 2022,
+  "lic": "CC BY",
+  "area": "neck",
+  "age": 62,
+  "sex": "f",
+  "who": [],
+  "where": {
+   "neck:back": 1,
+   "hands": 1
+  },
+  "side": "both",
+  "yes": [
+   "ti.long",
+   "ti.before",
+   "ti.worsening",
+   "sp.both",
+   "sp.wholehand",
+   "fe.tight",
+   "fe.numb",
+   "fe.tingle",
+   "ge.clumsy",
+   "si.wkgrip",
+   "ge.sleepbad",
+   "wo.turnneck",
+   "si.short"
+  ],
+  "no": [
+   "ge.bladder",
+   "ge.unsteady",
+   "ge.smoke"
+  ],
+  "text": "A 62-year-old woman has had neck trouble on and off since a fall on ice ten years ago. For the last three months her neck is often sore and tight, and both hands are numb and tingly all the time, all fingers. She drops things, finds it hard to hold a pencil or tie her shoes, and is slow at work because her hands are weak. There is an odd warm feeling down the sides of her body. Turning her head hurts and it does not turn far. She sleeps less than six hours. She walks normally and has no bladder trouble. Years ago she had both wrists operated on for numb fingers. A pain injection and a spinal injection did nothing.",
+  "dx": "Squeezed spinal cord in the neck from wear (degenerative cervical myelopathy)",
+  "accept": [
+   "cervical myelopathy",
+   "cervical spondylotic myelopathy",
+   "spinal cord compression in the neck",
+   "cervical spinal stenosis with cord compression"
+  ],
+  "group": "narrowing in the neck with nerve or cord pressure",
+  "how": "Signs of cord pressure on examination and MRI",
+  "urgent": 2,
+  "ordinary": false,
+  "first_wrong": "pinched neck nerve, fibromyalgia and carpal tunnel syndrome again",
+  "fix": "The chiropractor saw the signs and sent her to a surgeon. After the operation neck pain was mild and the hands only tingled faintly at two months.",
+  "weeks": 8
+ },
+ {
+  "id": "PMC13499984",
+  "title": "Text Neck-Induced Cervical Osteoarthritis in a Young Adult: A Case Report",
+  "year": 2026,
+  "lic": "CC BY",
+  "area": "neck",
+  "age": 25,
+  "sex": "f",
+  "who": [
+   "wh.desk"
+  ],
+  "where": {
+   "neck:back": 1,
+   "skullbase": 0.7,
+   "trap-upper": 0.8
+  },
+  "side": "both",
+  "yes": [
+   "ti.long",
+   "ti.worsening",
+   "ti.comesgoes",
+   "sp.head",
+   "sp.shoulder",
+   "sp.both",
+   "fe.ache",
+   "wo.type",
+   "on.posture",
+   "ge.sleepbad",
+   "si.short",
+   "si.muscle"
+  ],
+  "no": [
+   "on.fall",
+   "ge.fever",
+   "ge.weightloss",
+   "fe.numb",
+   "fe.weak",
+   "si.necktilt"
+  ],
+  "text": "A 25-year-old student has had a sore neck and sore shoulders for five years, together with frequent pain in the head. The ache is dull, 5 to 6 out of 10, lasts for hours, starts at the sides of the neck and goes up to the back of the head and down to the shoulders. In bad spells she feels sick. It got worse when all her classes moved online and she spent eight to ten hours a day on a laptop and phone. Her head sits forward and her neck does not bend or turn as far as it should. The muscles there are tight and sore. She has no numbness, no weakness and never had an accident. Painkillers did not help, and she sleeps and studies badly.",
+  "dx": "Neck pain from long screen posture with early wear of the neck joints (text neck, cervical osteoarthritis)",
+  "accept": [
+   "text neck",
+   "mechanical neck pain",
+   "cervical spondylosis",
+   "postural neck pain",
+   "cervicogenic headache"
+  ],
+  "group": "mechanical neck pain",
+  "how": "X-ray, normal nerve examination and clear improvement when posture and screen time changed",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "Neck treatment, exercises, a better desk and at most three hours of laptop and phone a day. Pain went from 6 to 1 out of 10 over ten months.",
+  "weeks": 40
+ },
+ {
+  "id": "PMC9922518",
+  "title": "Cervical Whiplash Syndrome: A Case Report of a Work Accident",
+  "year": 2023,
+  "lic": "CC BY",
+  "area": "neck",
+  "age": 45,
+  "sex": "f",
+  "who": [],
+  "where": {
+   "neck:back": 1,
+   "trap-upper": 0.6,
+   "back-infraspinatus": 0.5,
+   "fingers": 0.4
+  },
+  "side": "left",
+  "yes": [
+   "on.fall",
+   "on.pop",
+   "ti.long",
+   "ti.worsening",
+   "fe.electric",
+   "fe.severe",
+   "fe.tingle",
+   "fe.weak",
+   "sp.shoulderblade",
+   "sp.shoulder",
+   "sp.belowelbow",
+   "sp.middle",
+   "sp.littleside",
+   "si.muscle",
+   "si.wasted",
+   "ge.sleepbad",
+   "ge.stress"
+  ],
+  "no": [],
+  "text": "A 45-year-old gym teacher was helping a pupil into a handstand when the pupil's legs struck the back of her neck and left shoulder. She felt a loud snap, a pain that shot down her upper back, and for a moment she could not see or hear. She carried on working. The next day it was worse and within a week she could hardly get out of bed. Ten months later she still has neck pain that spreads to the left shoulder, between the shoulder blades and down the arm to the middle and ring fingers, which tingle. The muscles are tight and have become thinner on the left. She is weak, sleeps badly, is worn out and low, and has not gone back to work.",
+  "dx": "Neck sprain from a blow with long-lasting symptoms (whiplash-associated disorder)",
+  "accept": [
+   "whiplash",
+   "whiplash syndrome",
+   "cervical sprain",
+   "chronic neck pain after injury"
+  ],
+  "group": "neck sprain or strain",
+  "how": "Story of the injury, course over ten months, scans without another cause, nerve test with slight C5 and C6 irritation",
+  "urgent": 1,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "Months of physiotherapy, needles, heat and medicines gave little relief and she could not return to her job.",
+  "weeks": 43
+ },
+ {
+  "id": "PMC10279929",
+  "title": "Thyroid Cancer Presenting as Neck Pain at a Chiropractic Clinic",
+  "year": 2023,
+  "lic": "CC BY",
+  "area": "neck",
+  "age": 58,
+  "sex": "f",
+  "who": [],
+  "where": {
+   "neck:back": 1,
+   "neck:front": 0.5,
+   "trap-upper": 0.7
+  },
+  "side": "left",
+  "yes": [
+   "on.fall",
+   "ti.weeks",
+   "ti.worsening",
+   "ti.constant",
+   "fe.ache",
+   "sp.shoulder",
+   "sp.head",
+   "si.short",
+   "si.muscle",
+   "si.necktilt",
+   "be.press",
+   "ge.thinbones"
+  ],
+  "no": [
+   "ge.weightloss",
+   "ti.night",
+   "fe.numb",
+   "fe.weak",
+   "ge.bladder",
+   "ge.smoke"
+  ],
+  "text": "A 58-year-old woman broke her left wrist in a simple fall two months ago. Since then she has a dull, heavy pain low in the left side of the neck that goes to the front of the neck and the top of the shoulder. It is there all the time, 6 to 7 out of 10, slowly gets worse, and no position makes it better or worse. A massage or a strong painkiller helps for two hours at most. She can hardly look up and turns less than half the normal way. Tilting the head to the left sends a tingling up to the back of the head. Her arms are strong and not numb, she sleeps through and has not lost weight. An earlier scan of the front of her neck showed some harmless looking lumps.",
+  "dx": "Cancer spread to the neck spine with a collapsed C7 (from thyroid cancer)",
+  "accept": [
+   "metastatic cancer of the cervical spine",
+   "spinal metastasis",
+   "thyroid cancer",
+   "pathological fracture of C7",
+   "tumour in the neck spine"
+  ],
+  "group": "cancer in the spine",
+  "how": "MRI, then biopsy of the thyroid",
+  "urgent": 2,
+  "ordinary": false,
+  "first_wrong": "muscle pain after the fall",
+  "fix": "Neck treatment was not given; she was sent to a cancer specialist and had radiation and chemotherapy.",
+  "weeks": null
+ },
+ {
+  "id": "PMC13046216",
+  "title": "Ultrasound-Guided Hydrodissection for Neurogenic Thoracic Outlet Syndrome Caused by a Cervical Rib: A Case Report",
+  "year": 2026,
+  "lic": "CC BY",
+  "area": "neck",
+  "age": 36,
+  "sex": "f",
+  "who": [
+   "wh.desk"
+  ],
+  "where": {
+   "neck:back": 0.8,
+   "back-infraspinatus": 0.6,
+   "forearm": 0.5,
+   "fingers": 0.5,
+   "wristlittle": 0.4
+  },
+  "side": "right",
+  "yes": [
+   "ti.weeks",
+   "fe.electric",
+   "fe.sharp",
+   "fe.severe",
+   "sp.shoulder",
+   "sp.shoulderblade",
+   "sp.belowelbow",
+   "sp.littleside",
+   "wo.overhead",
+   "si.fullfree"
+  ],
+  "no": [
+   "on.fall",
+   "fe.weak",
+   "si.numbpatch",
+   "si.necktilt",
+   "si.wkspread"
+  ],
+  "text": "A 36-year-old office worker has had pain on the right side of the neck and in the shoulder for two weeks. Nothing happened to start it. Sharp electric jolts, up to 9 out of 10, run along the inner edge of the right shoulder blade and down the arm to the little finger side of the hand. Mornings are worst, and it also gets worse when she holds the arm up while walking. Holding both hands up and opening and closing them brings it on. Tilting the head to the sore side does not. The shoulder moves all the way, her hand is strong, the skin is not numb, and the inside of the elbow is not sore.",
+  "dx": "Nerves to the arm squeezed above the first rib by an extra neck rib (neurogenic thoracic outlet syndrome)",
+  "accept": [
+   "thoracic outlet syndrome",
+   "brachial plexus compression",
+   "cervical rib syndrome"
+  ],
+  "group": "nerve pinched between neck and arm",
+  "how": "Arm-raise test, X-ray with the extra rib, moving ultrasound, and full relief after freeing the nerves with fluid",
+  "urgent": 1,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "Five ultrasound-guided fluid injections around the nerves, two weeks apart. Pain went from 9 to 0 and stayed away at three months.",
+  "weeks": 10
+ },
+ {
+  "id": "PMC13635545",
+  "title": "Lesser Occipital Neuralgia Secondary to Continuous Positive Airway Pressure (CPAP) Mask Headgear: A Case Report",
+  "year": 2026,
+  "lic": "CC BY",
+  "area": "head",
+  "age": 81,
+  "sex": "m",
+  "who": [
+   "ge.heavy",
+   "wh.inactive",
+   "ge.thinner"
+  ],
+  "where": {
+   "skullbase": 1,
+   "neck:back": 0.8,
+   "temple": 0.7
+  },
+  "side": "right",
+  "yes": [
+   "ti.long",
+   "on.newgear",
+   "wo.turnneck",
+   "wo.touch",
+   "wo.press",
+   "sp.head",
+   "ti.weather",
+   "si.short",
+   "be.antiinf"
+  ],
+  "no": [
+   "ti.constant",
+   "sp.upperarm",
+   "sp.belowelbow",
+   "fe.tingle",
+   "fe.numb"
+  ],
+  "text": "An 81-year-old man has had pain high on the right side of his neck, behind the ear, for more than a year. It shoots from there to the right temple when he turns his head to the right, up to 6 out of 10; when he keeps still there is no pain at all. He can turn only a little way to the right. The skin behind and above the ear is so touchy that even light touch hurts. Weather changes make it worse. An anti-inflammatory tablet with a muscle relaxant helps a lot, but only for a short time. Nothing goes down the arm. It began around the time he started sleeping with a full-face breathing mask with straps round the head. Exercises and injections in the neck muscles did little.",
+  "dx": "Pinched skin nerve behind the ear (lesser occipital neuralgia)",
+  "accept": [
+   "occipital neuralgia",
+   "lesser occipital nerve entrapment",
+   "occipital nerve irritation"
+  ],
+  "group": "nerve pain at the back of the head",
+  "how": "The pain matched one skin nerve and went from 6 to 0 right after numbing that nerve",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": "worn neck joints with muscle pain, then a pinched C3 nerve root",
+  "fix": "One numbing injection at the nerve and advice to change the mask. No pain and free turning at three months.",
+  "weeks": 12
+ },
+ {
+  "id": "PMC13361385",
+  "title": "Chronic Migraine Resistance: A Case Report Highlights an Overlooked Factors in Family Medicine Clinics",
+  "year": 2026,
+  "lic": "CC BY",
+  "area": "head",
+  "age": 45,
+  "sex": "f",
+  "who": [],
+  "where": {
+   "temple": 1,
+   "head": 0.8
+  },
+  "side": "right",
+  "yes": [
+   "ti.long",
+   "ti.before",
+   "ti.comesgoes",
+   "fe.throb",
+   "fe.ache",
+   "sp.head",
+   "be.rest",
+   "ge.stress",
+   "ge.family"
+  ],
+  "no": [
+   "fe.numb",
+   "fe.weak",
+   "ge.fever",
+   "ge.weightloss",
+   "ge.headnew",
+   "ge.unsteady",
+   "ge.vision"
+  ],
+  "text": "A mother of three in her forties has had attacks of throbbing pain in the head for ten years. They sit mostly on the right, sometimes on the left or all over. In an attack light and noise are too much, she feels sick, and she has to lie in a dark, quiet room. That happens on more than eight days a month. Apart from that there is a dull ache over the whole head every day, which has been the same for years. Only one special tablet for the attacks works. Several close relatives have the same thing. She has a lot of stress at home. She has no numbness, weakness, trouble speaking or walking, no fever and no weight loss, and her eyes were checked and fine.",
+  "dx": "Chronic migraine",
+  "accept": [
+   "migraine",
+   "migraine without aura",
+   "migraine with tension-type headache"
+  ],
+  "group": "long-standing headache without a dangerous cause",
+  "how": "Typical attacks for years, normal nerve and eye examination and normal brain MRI",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "Preventive medicine, help with stress and physiotherapy for neck tension and posture. Over the next visits the attacks faded and she could do her daily work again.",
+  "weeks": null
+ },
+ {
+  "id": "PMC10025577",
+  "title": "Temporomandibular Disorder Treated With Chiropractic Therapy",
+  "year": 2023,
+  "lic": "CC BY",
+  "area": "jaw",
+  "age": 39,
+  "sex": "f",
+  "who": [],
+  "where": {
+   "jaw": 1,
+   "temple": 0.7,
+   "neck:back": 0.4
+  },
+  "side": "both",
+  "yes": [
+   "ti.long",
+   "ti.worsening",
+   "fe.ache",
+   "sp.head",
+   "sp.both",
+   "fe.click",
+   "fe.catch",
+   "fe.grind",
+   "wo.chew",
+   "si.short",
+   "si.jointline",
+   "si.muscle",
+   "ge.sleepbad"
+  ],
+  "no": [
+   "on.fall",
+   "si.swell"
+  ],
+  "text": "For six months a 39-year-old woman has had an ache in front of both ears and in the temples, and it is slowly getting worse. Chewing, yawning and talking bring it on, about 6 out of 10. There is clicking and a gritty crunch when she moves her mouth, it often gets stuck wide open, and on most days she cannot open as far as before; her chin drifts to one side. For the last four weeks her head hurts three or four times a week, her ears ache and her neck is stiff. The spots in front of the ears and the cheek muscles are tender. The dentist found nothing wrong with the teeth and a night guard did not help. She had no blow and there is no swelling.",
+  "dx": "Disorder of both jaw joints (temporomandibular disorder)",
+  "accept": [
+   "TMD",
+   "TMJ dysfunction",
+   "temporomandibular joint dysfunction",
+   "jaw joint derangement with myofascial pain"
+  ],
+  "group": "jaw joint or chewing muscle problem",
+  "how": "Examination of the jaw and normal dental X-rays, and recovery with treatment of jaw and neck",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "Hands-on treatment of neck and jaw muscles for six months. She could open and chew without pain or clicks.",
+  "weeks": 26
+ },
+ {
+  "id": "PMC12588101",
+  "title": "Single Injection of Twin Nerve Block in Longstanding Unilateral Temporomandibular Joint Dislocation: A Novel Technique",
+  "year": 2025,
+  "lic": "CC BY-NC",
+  "area": "jaw",
+  "age": 25,
+  "sex": "f",
+  "who": [],
+  "where": {
+   "jaw": 1
+  },
+  "side": "left",
+  "yes": [
+   "on.sudden",
+   "on.stretchhard",
+   "ti.weeks",
+   "si.stuck",
+   "si.shape",
+   "si.swell",
+   "wo.press",
+   "si.muscle",
+   "si.jointline"
+  ],
+  "no": [
+   "si.fullfree",
+   "on.gradual"
+  ],
+  "text": "Fifteen days ago a 25-year-old woman had a bout of vomiting, and after it her mouth stayed open. Since then she cannot bring her teeth together. Her face looks lopsided, with the chin pushed over to the right, and on the right side there is a gap between the upper and lower teeth. The left side of the jaw is swollen, painful and tender in front of the ear and in the cheek. It does not move back when she or someone else pushes. At a first clinic she was told a tooth was to blame and got antibiotics and painkillers, which changed nothing.",
+  "dx": "Dislocated jaw joint on the left (temporomandibular joint dislocation)",
+  "accept": [
+   "jaw dislocation",
+   "TMJ dislocation",
+   "mandible dislocation",
+   "locked open jaw"
+  ],
+  "group": "jaw joint problem",
+  "how": "X-ray of the whole jaw",
+  "urgent": 2,
+  "ordinary": false,
+  "first_wrong": "a bad tooth",
+  "fix": "After a numbing injection had relaxed the cramped muscles the joint could be put back. She wore a bandage and avoided wide opening for a week.",
+  "weeks": 1
+ },
+ {
+  "id": "PMC7717826",
+  "title": "Healing of partial tear of the supraspinatus tendon after atelocollagen injection confirmed by MRI: A case report",
+  "year": 2020,
+  "lic": "CC BY",
+  "area": "shoulder",
+  "age": 53,
+  "sex": "f",
+  "who": [],
+  "where": {
+   "deltoid-lateral": 1,
+   "deltoid-anterior": 0.6
+  },
+  "side": "right",
+  "yes": [
+   "ti.weeks",
+   "ti.worsening",
+   "sp.upperarm",
+   "wo.armout",
+   "wo.overhead",
+   "wo.press",
+   "si.short"
+  ],
+  "no": [
+   "on.fall",
+   "on.load",
+   "on.repeat",
+   "on.lift"
+  ],
+  "text": "A 53-year-old woman has had pain in her right shoulder and upper arm for a month. She never hurt it and did nothing unusual with the arm. It is 6 out of 10. Lifting the arm out to the side hurts most in the middle part of the way, and she does not get it as high as the other one because of the pain. Reaching up and turning the lifted arm inward hurts too, and pressing just under the bony roof of the shoulder is sore. Two rounds of injections and tablets took the pain away for about a week each time, and then it came back, now up to 8 out of 10.",
+  "dx": "Partial tear of the supraspinatus tendon (rotator cuff)",
+  "accept": [
+   "partial rotator cuff tear",
+   "rotator cuff tendinopathy",
+   "subacromial impingement syndrome",
+   "supraspinatus tendinopathy"
+  ],
+  "group": "rotator cuff problem",
+  "how": "MRI, and a second MRI after treatment",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "Two collagen injections into the tear a month apart. Pain fell from 8 to 2 and the MRI at two months showed the tear had healed.",
+  "weeks": 8
+ },
+ {
+  "id": "PMC11262752",
+  "title": "Rehabilitation With Eccentric Training Using Kettlebell and Kinesio Taping in a Young Volleyball Player With Proximal Biceps Tendinopathy: A Case Report",
+  "year": 2024,
+  "lic": "CC BY",
+  "area": "shoulder",
+  "age": 17,
+  "sex": "m",
+  "who": [
+   "wh.teen",
+   "wh.jumper",
+   "wh.thrower",
+   "wh.lifter"
+  ],
+  "where": {
+   "deltoid-anterior": 1,
+   "biceps": 0.5
+  },
+  "side": "right",
+  "yes": [
+   "on.gradual",
+   "ti.weeks",
+   "ti.worsening",
+   "ti.worsewith",
+   "wo.overhead",
+   "wo.throw",
+   "wo.press",
+   "si.tendon",
+   "si.resist",
+   "fe.severe"
+  ],
+  "no": [
+   "fe.click",
+   "be.antiinf",
+   "on.sudden",
+   "on.surgery"
+  ],
+  "text": "A 17-year-old volleyball player has had pain at the front of his right shoulder for twenty days, sometimes also in the belly of the upper arm muscle. It crept in: a little before a match, more during it, and most afterwards, up to 8 out of 10. Smashing and any daily job above his head make it worse. There is one very tender spot in the groove at the front of the shoulder. Lifting the arm forward with the palm up against someone's hand hurts right there, and so does turning the palm up against resistance. Nothing pops. He has played for six years and also does strength training. Ibuprofen did not help.",
+  "dx": "Irritated long biceps tendon at the front of the shoulder (proximal biceps tendinopathy)",
+  "accept": [
+   "biceps tendinitis",
+   "bicipital tendinitis",
+   "long head of biceps tendinopathy",
+   "biceps tenosynovitis"
+  ],
+  "group": "tendon problem of the shoulder",
+  "how": "Pain in the groove on pressing and on two resisted tests, and improvement with tendon loading",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "Slow lowering exercises with a kettlebell, shoulder blade work and tape; pain and strength improved and he went back to play.",
+  "weeks": 6
+ },
+ {
+  "id": "PMC12605610",
+  "title": "Ultrasound-Guided Real-Time Visual Biofeedback for Internal Impingement in a Collegiate Baseball Player: A Case Report",
+  "year": 2025,
+  "lic": "CC BY",
+  "area": "shoulder",
+  "age": 20,
+  "sex": "m",
+  "who": [
+   "wh.thrower"
+  ],
+  "where": {
+   "deltoid-posterior": 1
+  },
+  "side": "right",
+  "yes": [
+   "ti.weeks",
+   "wo.throw",
+   "wo.armout",
+   "wo.overhead",
+   "fe.severe",
+   "si.short",
+   "si.wkturnout"
+  ],
+  "no": [
+   "fe.loose",
+   "fe.catch",
+   "fe.click"
+  ],
+  "text": "A 20-year-old college baseball outfielder felt pain in his right shoulder on a throw in a game two months ago. He played on without treatment. The pain sits at the back of the shoulder and comes when he draws the arm back to throw, just as it is cocked. Lifting the arm out to the side hurts from shoulder height on, 8 out of 10, and it stops short of the top. With the arm lifted he can hardly turn it inward at all, and turning it outward is weaker than on the other side. He sees that he hitches the whole shoulder up early when he throws. The joint does not slip, click or catch. An X-ray was normal.",
+  "dx": "Pinching at the back of the throwing shoulder (internal impingement) with a poorly working teres minor",
+  "accept": [
+   "internal impingement of the shoulder",
+   "posterior shoulder impingement",
+   "thrower's shoulder",
+   "rotator cuff tendinopathy in a thrower"
+  ],
+  "group": "rotator cuff problem",
+  "how": "Examination, moving ultrasound of the muscles, and full recovery with exercises for that muscle",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "Five sessions of training the small turning muscle while watching it on ultrasound. No pain at week five, competition at week six, still well at three months.",
+  "weeks": 6
+ }
+]

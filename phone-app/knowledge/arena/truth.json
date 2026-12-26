@@ -1,0 +1,1890 @@
+{
+ "PMC12949716": {
+  "full": [
+   "sh_frozen_early",
+   "sh_frozen_stiff",
+   "sh_frozen_thaw"
+  ],
+  "half": [
+   "sh_stiff_after_injury",
+   "sh_stiff_after_op"
+  ]
+ },
+ "PMC12183470": {
+  "full": [
+   "sh_ac_osteolysis"
+  ],
+  "half": [
+   "sh_ac_arthritis",
+   "sh_ac_sprain"
+  ]
+ },
+ "PMC13053067": {
+  "full": [
+   "sh_calcific_rest",
+   "sh_calcific_flare"
+  ],
+  "half": [
+   "sh_cuff_tendon",
+   "sh_bursitis"
+  ]
+ },
+ "PMC12659715": {
+  "full": [
+   "sh_calcific_flare"
+  ],
+  "half": [
+   "sh_calcific_rest",
+   "sh_bursitis",
+   "sh_crystal"
+  ]
+ },
+ "PMC13354020": {
+  "full": [
+   "sh_pec_rupture",
+   "up_pectear"
+  ],
+  "half": [
+   "sh_pec_strain",
+   "up_pec"
+  ]
+ },
+ "PMC13785917": {
+  "full": [
+   "el_biceps_tendon"
+  ],
+  "half": [
+   "el_biceps_tear"
+  ]
+ },
+ "PMC12313312": {
+  "full": [
+   "el_biceps_tear"
+  ],
+  "half": [
+   "el_biceps_tendon"
+  ]
+ },
+ "PMC12023867": {
+  "full": [
+   "el_triceps_tear"
+  ],
+  "half": [
+   "el_triceps_tendon"
+  ]
+ },
+ "PMC8978669": {
+  "full": [
+   "el_triceps_tendon"
+  ],
+  "half": [
+   "el_triceps_tear"
+  ]
+ },
+ "PMC12618104": {
+  "full": [
+   "nv_suprascap_low"
+  ],
+  "half": [
+   "nv_suprascap_top"
+  ]
+ },
+ "PMC12012925": {
+  "full": [
+   "sh_wing_serratus",
+   "nv_long_thoracic"
+  ],
+  "half": []
+ },
+ "PMC10919972": {
+  "full": [
+   "nv_accessory",
+   "sh_wing_trap"
+  ],
+  "half": []
+ },
+ "PMC12385937": {
+  "full": [
+   "hd_neck"
+  ],
+  "half": [
+   "nk_facet",
+   "nk_suboccipital",
+   "nv_occipital",
+   "nv_c3_root"
+  ]
+ },
+ "PMC11060885": {
+  "full": [
+   "hd_tension_some",
+   "hd_tension_daily",
+   "nk_levator"
+  ],
+  "half": [
+   "hd_neck",
+   "nk_trapezius",
+   "nk_suboccipital",
+   "gb_stress_tension"
+  ]
+ },
+ "PMC12225772": {
+  "full": [
+   "hd_jaw_lock"
+  ],
+  "half": [
+   "hd_jaw_click"
+  ]
+ },
+ "PMC13773407": {
+  "full": [
+   "hd_jaw_muscle",
+   "hd_jaw_click",
+   "hd_jaw_lock"
+  ],
+  "half": [
+   "hd_jaw_headache",
+   "hd_jaw_worn"
+  ]
+ },
+ "PMC13552032": {
+  "full": [
+   "sh_sc_back"
+  ],
+  "half": [
+   "sh_sc_sprain"
+  ]
+ },
+ "PMC13779099": {
+  "full": [
+   "nk_crowned"
+  ],
+  "half": [
+   "gb_cppd_many"
+  ]
+ },
+ "PMC13653450": {
+  "full": [
+   "nk_vertebral_tear"
+  ],
+  "half": [
+   "nk_carotid_tear"
+  ]
+ },
+ "PMC10755800": {
+  "full": [
+   "el_tennis_new",
+   "el_tennis_long"
+  ],
+  "half": [
+   "el_forearm_over"
+  ]
+ },
+ "PMC13847248": {
+  "full": [
+   "gb_lymphoma"
+  ],
+  "half": []
+ },
+ "PMC12880857": {
+  "full": [
+   "nv_cubital",
+   "nv_cubital_severe"
+  ],
+  "half": [
+   "nv_guyon"
+  ]
+ },
+ "PMC12567523": {
+  "full": [
+   "nv_pronator"
+  ],
+  "half": [
+   "nv_ain",
+   "nv_cts"
+  ]
+ },
+ "PMC11297479": {
+  "full": [
+   "el_ucl_tear"
+  ],
+  "half": [
+   "el_ucl_wear",
+   "el_sprain"
+  ]
+ },
+ "PMC12126252": {
+  "full": [
+   "nv_c6_root"
+  ],
+  "half": [
+   "nv_c5_root",
+   "nv_c7_root"
+  ]
+ },
+ "PMC10515476": {
+  "full": [
+   "nv_c5_root"
+  ],
+  "half": [
+   "nv_c4_root",
+   "nv_c6_root",
+   "nk_worn",
+   "sh_ref_neck"
+  ]
+ },
+ "PMC11345812": {
+  "full": [
+   "nv_c5_root",
+   "nv_c6_root"
+  ],
+  "half": [
+   "nv_c7_root",
+   "nk_disc"
+  ]
+ },
+ "PMC9675290": {
+  "full": [
+   "nk_cord_slow",
+   "nv_myelopathy"
+  ],
+  "half": [
+   "nk_cord_sudden",
+   "nk_worn"
+  ]
+ },
+ "PMC13499984": {
+  "full": [
+   "nk_desk",
+   "nk_worn",
+   "nk_ordinary_long"
+  ],
+  "half": [
+   "nk_ordinary_new",
+   "nk_facet",
+   "hd_neck",
+   "gb_stillness"
+  ]
+ },
+ "PMC9922518": {
+  "full": [
+   "nk_whip_long"
+  ],
+  "half": [
+   "nk_whip_new",
+   "nk_whip_nerve",
+   "nk_ordinary_long"
+  ]
+ },
+ "PMC10279929": {
+  "full": [
+   "nk_cancer",
+   "gb_bone_mets"
+  ],
+  "half": [
+   "lb_tumour"
+  ]
+ },
+ "PMC13046216": {
+  "full": [
+   "nv_tos"
+  ],
+  "half": [
+   "nv_tos_artery",
+   "nv_tos_vein"
+  ]
+ },
+ "PMC13635545": {
+  "full": [
+   "nv_lesser_occipital",
+   "nv_occipital"
+  ],
+  "half": [
+   "nv_great_auricular",
+   "nv_c3_root"
+  ]
+ },
+ "PMC13361385": {
+  "full": [
+   "hd_migraine_daily",
+   "hd_migraine"
+  ],
+  "half": [
+   "hd_migraine_aura",
+   "hd_tension_daily"
+  ]
+ },
+ "PMC10025577": {
+  "full": [
+   "hd_jaw_muscle",
+   "hd_jaw_click",
+   "hd_jaw_lock"
+  ],
+  "half": [
+   "hd_jaw_headache",
+   "hd_jaw_worn"
+  ]
+ },
+ "PMC12588101": {
+  "full": [
+   "hd_jaw_out"
+  ],
+  "half": []
+ },
+ "PMC7717826": {
+  "full": [
+   "sh_cuff_partial"
+  ],
+  "half": [
+   "sh_cuff_tendon",
+   "sh_bursitis",
+   "sh_cuff_full_wear",
+   "sh_cuff_full_injury"
+  ]
+ },
+ "PMC11262752": {
+  "full": [
+   "sh_biceps_tendon"
+  ],
+  "half": [
+   "sh_biceps_slip"
+  ]
+ },
+ "PMC12605610": {
+  "full": [
+   "sh_thrower"
+  ],
+  "half": [
+   "sh_infraspinatus_tendon",
+   "sh_cuff_tendon"
+  ]
+ },
+ "PMC13271187": {
+  "full": [
+   "sh_cuff_full_wear",
+   "sh_cuff_full_injury",
+   "sh_cuff_massive"
+  ],
+  "half": [
+   "sh_cuff_partial"
+  ]
+ },
+ "PMC12018078": {
+  "full": [
+   "sh_teres_strain"
+  ],
+  "half": [
+   "sh_lat_strain"
+  ]
+ },
+ "PMC10386640": {
+  "full": [
+   "sh_vaccine",
+   "sh_frozen_early",
+   "sh_frozen_stiff",
+   "sh_frozen_thaw"
+  ],
+  "half": [
+   "sh_bursitis"
+  ]
+ },
+ "PMC11130563": {
+  "full": [
+   "sh_arthritis"
+  ],
+  "half": [
+   "gb_oa_many",
+   "sh_cuff_arthropathy"
+  ]
+ },
+ "PMC13525781": {
+  "full": [
+   "nv_neuritis"
+  ],
+  "half": []
+ },
+ "PMC12758932": {
+  "full": [
+   "sh_cuff_tendon",
+   "sh_blade_control",
+   "sh_biceps_tendon"
+  ],
+  "half": [
+   "sh_bursitis",
+   "sh_thrower"
+  ]
+ },
+ "PMC12312258": {
+  "full": [
+   "el_tennis_new",
+   "el_tennis_long"
+  ],
+  "half": [
+   "el_forearm_over"
+  ]
+ },
+ "PMC11364463": {
+  "full": [
+   "el_bursa"
+  ],
+  "half": [
+   "el_bursa_infect"
+  ]
+ },
+ "PMC12317662": {
+  "full": [
+   "el_septic",
+   "gb_septic_joint"
+  ],
+  "half": [
+   "el_bursa_infect"
+  ]
+ },
+ "PMC13229876": {
+  "full": [
+   "nv_pin"
+  ],
+  "half": [
+   "nv_radial_tunnel",
+   "nv_radial_arm"
+  ]
+ },
+ "PMC12924659": {
+  "full": [
+   "el_golfer",
+   "el_tennis_new",
+   "el_tennis_long"
+  ],
+  "half": [
+   "el_forearm_over"
+  ]
+ },
+ "PMC6559090": {
+  "full": [
+   "wr_dequervain"
+  ],
+  "half": [
+   "wr_phone_thumb",
+   "wr_intersection"
+  ]
+ },
+ "PMC13561812": {
+  "full": [
+   "nv_cts",
+   "nv_cts_severe"
+  ],
+  "half": [
+   "nv_cts_preg",
+   "nv_cts_acute",
+   "nv_pronator"
+  ]
+ },
+ "PMC12455697": {
+  "full": [
+   "wr_tfcc_tear"
+  ],
+  "half": [
+   "wr_ulnar_wear"
+  ]
+ },
+ "PMC7233779": {
+  "full": [
+   "wr_intersection"
+  ],
+  "half": [
+   "wr_dequervain",
+   "wr_extensor_sheath"
+  ]
+ },
+ "PMC13839588": {
+  "full": [
+   "wr_ganglion_back",
+   "wr_ganglion_palm"
+  ],
+  "half": [
+   "wr_finger_lump"
+  ]
+ },
+ "PMC7535877": {
+  "full": [
+   "nv_wartenberg"
+  ],
+  "half": []
+ },
+ "PMC11440070": {
+  "full": [
+   "wr_scapholunate"
+  ],
+  "half": [
+   "wr_sprain",
+   "wr_ganglion_back",
+   "wr_loose"
+  ]
+ },
+ "PMC8405909": {
+  "full": [
+   "wr_hamate"
+  ],
+  "half": []
+ },
+ "PMC12857580": {
+  "full": [
+   "wr_trigger"
+  ],
+  "half": []
+ },
+ "PMC6822555": {
+  "full": [
+   "wr_pulley"
+  ],
+  "half": []
+ },
+ "PMC11937632": {
+  "full": [
+   "wr_nail_lump"
+  ],
+  "half": []
+ },
+ "PMC12301749": {
+  "full": [],
+  "half": [
+   "gb_raynaud",
+   "nv_havs"
+  ],
+  "missing": "Hypothenar hammer syndrome (blocked ulnar artery in the palm)"
+ },
+ "PMC11954652": {
+  "full": [
+   "wr_tendon_infect"
+  ],
+  "half": [
+   "wr_bite",
+   "wr_paronychia"
+  ]
+ },
+ "PMC11867299": {
+  "full": [
+   "wr_skier_full"
+  ],
+  "half": [
+   "wr_thumb_jam"
+  ]
+ },
+ "PMC11180490": {
+  "full": [
+   "lb_acute",
+   "lb_repeat",
+   "lb_long",
+   "lb_flex",
+   "lb_ext",
+   "lb_strain_es"
+  ],
+  "half": [
+   "lb_trig",
+   "lb_strain_ql",
+   "lb_sens",
+   "lb_lock",
+   "lb_teen"
+  ]
+ },
+ "PMC13142766": {
+  "full": [
+   "lb_tail_fall"
+  ],
+  "half": [
+   "lb_tail_slow"
+  ]
+ },
+ "PMC8827249": {
+  "full": [
+   "lb_si"
+  ],
+  "half": []
+ },
+ "PMC12947956": {
+  "full": [
+   "hp_deep_buttock",
+   "nv_deep_gluteal"
+  ],
+  "half": [
+   "hp_ischiofemoral"
+  ]
+ },
+ "PMC10701787": {
+  "full": [
+   "nv_l4_root"
+  ],
+  "half": [
+   "nv_l3_root",
+   "nv_l5_root",
+   "lb_disc"
+  ]
+ },
+ "PMC12048112": {
+  "full": [
+   "ft_plantar_fasc"
+  ],
+  "half": [
+   "ft_fascia_tear"
+  ]
+ },
+ "PMC11327842": {
+  "full": [
+   "kn_pfp"
+  ],
+  "half": [
+   "kn_pfp_teen",
+   "kn_tilt",
+   "kn_runner",
+   "kn_oa_pf"
+  ]
+ },
+ "PMC13537924": {
+  "full": [
+   "kn_pat_ten"
+  ],
+  "half": [
+   "kn_pat_ten_new",
+   "kn_pat_ten_tear"
+  ]
+ },
+ "PMC12129631": {
+  "full": [
+   "th_from_back"
+  ],
+  "half": [
+   "nv_l4_root",
+   "nv_l3_root",
+   "lb_disc",
+   "hp_from_back"
+  ]
+ },
+ "PMC13829995": {
+  "full": [
+   "kn_itb"
+  ],
+  "half": [
+   "th_outer_sore",
+   "kn_runner"
+  ]
+ },
+ "PMC11417438": {
+  "full": [
+   "sn_mtss"
+  ],
+  "half": [
+   "sn_tib_stress"
+  ]
+ },
+ "PMC13398187": {
+  "full": [
+   "hp_hamstring_top"
+  ],
+  "half": [
+   "hp_sitbone_bursa"
+  ]
+ },
+ "PMC8146853": {
+  "full": [
+   "an_haglund",
+   "an_retrocalc",
+   "an_ach_insert"
+  ],
+  "half": [
+   "an_skin_bursa"
+  ]
+ },
+ "PMC5671838": {
+  "full": [
+   "kn_pes"
+  ],
+  "half": [
+   "kn_ham_in"
+  ]
+ },
+ "PMC13005906": {
+  "full": [
+   "nv_morton"
+  ],
+  "half": [
+   "ft_metatarsalgia"
+  ]
+ },
+ "PMC12268303": {
+  "full": [],
+  "half": [
+   "nv_morton",
+   "ft_metatarsalgia"
+  ],
+  "missing": "Intermetatarsal bursitis (swollen bursa between the toe bones)"
+ },
+ "PMC12121967": {
+  "full": [
+   "ft_calc_stress"
+  ],
+  "half": []
+ },
+ "PMC10239071": {
+  "full": [
+   "ft_fascia_tear"
+  ],
+  "half": [
+   "ft_plantar_fasc"
+  ]
+ },
+ "PMC8916200": {
+  "full": [
+   "kn_burs_infra"
+  ],
+  "half": [
+   "kn_pat_ten",
+   "kn_pat_ten_new",
+   "kn_burs_pre",
+   "kn_fatpad"
+  ]
+ },
+ "PMC11550630": {
+  "full": [
+   "kn_men_med_tear",
+   "kn_men_med_wear"
+  ],
+  "half": [
+   "kn_men_root",
+   "kn_men_locked"
+  ]
+ },
+ "PMC12974987": {
+  "full": [
+   "kn_fatpad"
+  ],
+  "half": []
+ },
+ "PMC9975902": {
+  "full": [
+   "kn_sifk"
+  ],
+  "half": [
+   "kn_stress"
+  ]
+ },
+ "PMC12706499": {
+  "full": [
+   "ft_fibroma"
+  ],
+  "half": []
+ },
+ "PMC10508435": {
+  "full": [
+   "kn_popliteus"
+  ],
+  "half": [
+   "kn_plc"
+  ]
+ },
+ "PMC13835446": {
+  "full": [
+   "th_ham_avulsion"
+  ],
+  "half": [
+   "th_ham_strain3",
+   "hp_avulsion_sitbone"
+  ]
+ },
+ "PMC13552143": {
+  "full": [
+   "nv_deep_gluteal",
+   "hp_deep_buttock"
+  ],
+  "half": [
+   "hp_hamstring_top",
+   "hp_ischiofemoral"
+  ]
+ },
+ "PMC11097943": {
+  "full": [],
+  "half": [
+   "th_dead_leg_bad",
+   "sn_acs"
+  ],
+  "missing": "Acute compartment syndrome of the thigh"
+ },
+ "PMC13062347": {
+  "full": [
+   "sn_calf_tear"
+  ],
+  "half": [
+   "sn_calf_strain",
+   "sn_soleus_strain",
+   "sn_plantaris",
+   "kn_gastroc"
+  ]
+ },
+ "PMC8500391": {
+  "full": [
+   "an_tibant_tendon"
+  ],
+  "half": [
+   "sn_tib_ant",
+   "ft_ext_tendon"
+  ]
+ },
+ "PMC13750469": {
+  "full": [
+   "an_tibpost_flat"
+  ],
+  "half": [
+   "an_tibpost",
+   "ft_flat_adult"
+  ]
+ },
+ "PMC13366247": {
+  "full": [
+   "an_imp_post"
+  ],
+  "half": []
+ },
+ "PMC13552030": {
+  "full": [
+   "sn_paes"
+  ],
+  "half": [
+   "sn_pad"
+  ]
+ },
+ "PMC13651762": {
+  "full": [
+   "sn_cecs_ant",
+   "sn_cecs_post"
+  ],
+  "half": []
+ },
+ "PMC13412154": {
+  "full": [
+   "an_peroneal_tear"
+  ],
+  "half": [
+   "an_peroneal",
+   "an_peroneal_slip"
+  ]
+ },
+ "PMC10536627": {
+  "full": [
+   "ft_accessory_nav"
+  ],
+  "half": [
+   "an_tibpost"
+  ]
+ },
+ "PMC11044192": {
+  "full": [
+   "an_sprain_mild",
+   "an_cai"
+  ],
+  "half": [
+   "an_sprain_severe",
+   "an_imp_soft"
+  ]
+ },
+ "PMC13624953": {
+  "full": [
+   "an_ach_rupture"
+  ],
+  "half": [
+   "an_ach_old_rupture",
+   "an_ach_partial"
+  ]
+ },
+ "PMC13847208": {
+  "full": [
+   "kn_quad_ten_tear"
+  ],
+  "half": [
+   "kn_pat_ten_tear"
+  ]
+ },
+ "PMC10921974": {
+  "full": [
+   "kn_loose"
+  ],
+  "half": [
+   "kn_oa_med",
+   "kn_oa_med_late",
+   "kn_oa_lat",
+   "kn_men_locked",
+   "kn_oa_pf"
+  ]
+ },
+ "PMC13412237": {
+  "full": [
+   "nv_fibular"
+  ],
+  "half": []
+ },
+ "PMC13741029": {
+  "full": [
+   "nv_fibular"
+  ],
+  "half": []
+ },
+ "PMC12352482": {
+  "full": [
+   "nv_deep_fibular"
+  ],
+  "half": [
+   "nv_sup_fibular"
+  ]
+ },
+ "PMC6154829": {
+  "full": [
+   "kn_baker_burst",
+   "sn_baker_burst"
+  ],
+  "half": [
+   "kn_baker"
+  ]
+ },
+ "PMC526763": {
+  "full": [
+   "sn_dvt",
+   "th_dvt"
+  ],
+  "half": [
+   "sn_svt"
+  ]
+ },
+ "PMC12579355": {
+  "full": [],
+  "half": [
+   "sn_tumour"
+  ],
+  "missing": "Malignant bone tumour of the foot or heel bone (chondrosarcoma of the calcaneus)"
+ },
+ "PMC12596947": {
+  "full": [],
+  "half": [],
+  "missing": "Foreign body or splinter in the sole of the foot"
+ },
+ "PMC12399844": {
+  "full": [
+   "kn_men_med_tear",
+   "kn_men_med_wear"
+  ],
+  "half": [
+   "kn_men_root",
+   "kn_men_locked"
+  ]
+ },
+ "PMC13792323": {
+  "full": [
+   "kn_oa_med",
+   "kn_oa_med_late"
+  ],
+  "half": [
+   "kn_oa_flare",
+   "kn_oa_pf",
+   "kn_oa_lat",
+   "gb_oa_many",
+   "kn_men_med_wear"
+  ]
+ },
+ "PMC13542709": {
+  "full": [
+   "kn_acl_new",
+   "kn_acl_old"
+  ],
+  "half": [
+   "kn_acl_part"
+  ]
+ },
+ "PMC13397978": {
+  "full": [
+   "kn_pat_disloc"
+  ],
+  "half": [
+   "kn_pat_unstable"
+  ]
+ },
+ "PMC13718293": {
+  "full": [],
+  "half": [
+   "ft_cuboid",
+   "ft_nav_stress",
+   "ft_fifth_jones"
+  ],
+  "missing": "Stress fracture of the cuboid bone"
+ },
+ "PMC10035271": {
+  "full": [
+   "nv_s1_root"
+  ],
+  "half": [
+   "nv_l5_root"
+  ]
+ },
+ "PMC11070185": {
+  "full": [
+   "nv_s1_root"
+  ],
+  "half": [
+   "nv_l5_root",
+   "lb_disc",
+   "th_from_back"
+  ]
+ },
+ "PMC10210293": {
+  "full": [
+   "hp_crack_hidden",
+   "hp_fracture"
+  ],
+  "half": [
+   "hp_neck_stress",
+   "hp_troch_break"
+  ]
+ },
+ "PMC6885805": {
+  "full": [
+   "th_quad_strain2"
+  ],
+  "half": [
+   "th_quad_strain1",
+   "th_rf_tendon",
+   "hp_flexor_strain"
+  ]
+ },
+ "PMC11981373": {
+  "full": [
+   "kn_ham_out"
+  ],
+  "half": []
+ },
+ "PMC13490137": {
+  "full": [
+   "an_tibpost"
+  ],
+  "half": [
+   "an_tibpost_flat"
+  ]
+ },
+ "PMC11811695": {
+  "full": [
+   "hp_bone_spread",
+   "gb_bone_mets"
+  ],
+  "half": []
+ },
+ "PMC12890343": {
+  "full": [
+   "gb_leukaemia"
+  ],
+  "half": [
+   "gb_lymphoma"
+  ]
+ },
+ "PMC9474269": {
+  "full": [
+   "nv_tarsal"
+  ],
+  "half": [
+   "nv_medial_plantar",
+   "nv_lat_plantar",
+   "nv_baxter",
+   "nv_med_heel"
+  ]
+ },
+ "PMC10748921": {
+  "full": [
+   "ft_freiberg"
+  ],
+  "half": [
+   "ft_metatarsalgia",
+   "ft_mt_stress"
+  ]
+ },
+ "PMC13646539": {
+  "full": [
+   "kn_osgood"
+  ],
+  "half": [
+   "kn_osgood_adult",
+   "kn_sinding",
+   "kn_fx_tubercle"
+  ]
+ },
+ "PMC12051653": {
+  "full": [
+   "nv_saphenous"
+  ],
+  "half": [
+   "nv_infrapatellar",
+   "nv_femoral"
+  ]
+ },
+ "PMC12422666": {
+  "full": [
+   "sn_tib_stress_ant"
+  ],
+  "half": [
+   "sn_tib_stress",
+   "sn_mtss"
+  ]
+ },
+ "PMC9793751": {
+  "full": [
+   "sn_tib_ant"
+  ],
+  "half": [
+   "an_tibant_rupture",
+   "an_tibant_tendon"
+  ]
+ },
+ "PMC9125947": {
+  "full": [
+   "ft_lisfranc"
+  ],
+  "half": []
+ },
+ "PMC12522052": {
+  "full": [
+   "th_bone_in_muscle"
+  ],
+  "half": [
+   "th_dead_leg_bad",
+   "th_dead_leg"
+  ]
+ },
+ "PMC10031377": {
+  "full": [
+   "ft_gout",
+   "kn_gout",
+   "gb_gout_many"
+  ],
+  "half": [
+   "an_gout",
+   "kn_cppd"
+  ]
+ },
+ "PMC13745603": {
+  "full": [
+   "nv_med_heel"
+  ],
+  "half": [
+   "nv_baxter",
+   "nv_tarsal"
+  ]
+ },
+ "PMC10252713": {
+  "full": [
+   "sn_pad"
+  ],
+  "half": [
+   "sn_ali",
+   "ft_rest_pain",
+   "gb_pelvis_artery"
+  ]
+ },
+ "PMC13581938": {
+  "full": [
+   "gb_necro"
+  ],
+  "half": [
+   "sn_cellulitis",
+   "gb_sepsis"
+  ]
+ },
+ "PMC13348602": {
+  "full": [
+   "kn_septic",
+   "gb_septic_joint"
+  ],
+  "half": [
+   "kn_burs_sept"
+  ]
+ },
+ "PMC9403697": {
+  "full": [
+   "hp_neck_stress"
+  ],
+  "half": [
+   "hp_crack_hidden",
+   "hp_fracture",
+   "th_fem_stress"
+  ]
+ },
+ "PMC13078661": {
+  "full": [
+   "nv_l4_root"
+  ],
+  "half": [
+   "nv_l3_root",
+   "nv_l5_root",
+   "lb_disc"
+  ]
+ },
+ "PMC13327651": {
+  "full": [
+   "nv_l2_root"
+  ],
+  "half": [
+   "nv_l3_root",
+   "nv_l1_root",
+   "lb_disc",
+   "lb_stenosis"
+  ]
+ },
+ "PMC13735405": {
+  "full": [
+   "lb_spondylolysis"
+  ],
+  "half": [
+   "lb_slip_old"
+  ]
+ },
+ "PMC13644300": {
+  "full": [
+   "lb_stenosis",
+   "lb_slip_wear"
+  ],
+  "half": [
+   "lb_slip_old"
+  ]
+ },
+ "PMC10462381": {
+  "full": [
+   "nv_cluneal"
+  ],
+  "half": []
+ },
+ "PMC10868490": {
+  "full": [
+   "up_ribstress"
+  ],
+  "half": [
+   "up_ribfrail",
+   "up_ribfrac"
+  ]
+ },
+ "PMC9520504": {
+  "full": [
+   "up_sliprib"
+  ],
+  "half": []
+ },
+ "PMC10440352": {
+  "full": [
+   "up_tietze"
+  ],
+  "half": [
+   "up_costo",
+   "up_ribbruise"
+  ]
+ },
+ "PMC10907986": {
+  "full": [],
+  "half": [
+   "nv_tx_root",
+   "nv_dorsal_scap"
+  ],
+  "missing": "Notalgia paresthetica (nerve itch beside the shoulder blade)"
+ },
+ "PMC10804748": {
+  "full": [
+   "be_strain"
+  ],
+  "half": [
+   "be_side"
+  ]
+ },
+ "PMC6884954": {
+  "full": [
+   "hp_adductor_rupture",
+   "hp_adductor_strain"
+  ],
+  "half": [
+   "hp_adductor_tendon",
+   "hp_inguinal",
+   "hp_groin_mix",
+   "hp_pubic"
+  ]
+ },
+ "PMC10547448": {
+  "full": [],
+  "half": [
+   "hp_adductor_strain"
+  ],
+  "missing": "Strain or tear of a deep hip rotator (obturator externus)"
+ },
+ "PMC9793256": {
+  "full": [
+   "hp_inguinal"
+  ],
+  "half": [
+   "be_groinhernia",
+   "hp_groin_mix",
+   "hp_pubic"
+  ]
+ },
+ "PMC13318187": {
+  "full": [
+   "hp_pubic_stress",
+   "hp_pubic"
+  ],
+  "half": [
+   "hp_ramus_break"
+  ]
+ },
+ "PMC9499158": {
+  "full": [],
+  "half": [
+   "hp_deep_buttock",
+   "nv_deep_gluteal",
+   "hp_sitbone_bursa"
+  ],
+  "missing": "Obturator internus bursitis or strain (deep hip rotator)"
+ },
+ "PMC11221341": {
+  "full": [
+   "hp_adductor_tendon",
+   "hp_adductor_strain"
+  ],
+  "half": [
+   "hp_adductor_rupture",
+   "hp_inguinal",
+   "hp_groin_mix",
+   "hp_pubic"
+  ]
+ },
+ "PMC10707014": {
+  "full": [
+   "hp_fai"
+  ],
+  "half": [
+   "hp_labrum",
+   "hp_subspine"
+  ]
+ },
+ "PMC11531089": {
+  "full": [
+   "hp_deep_buttock",
+   "nv_deep_gluteal"
+  ],
+  "half": [
+   "hp_glute_knots"
+  ]
+ },
+ "PMC12019084": {
+  "full": [
+   "hp_ischiofemoral"
+  ],
+  "half": [
+   "hp_deep_buttock",
+   "nv_deep_gluteal"
+  ]
+ },
+ "PMC11910112": {
+  "full": [
+   "hp_neck_stress"
+  ],
+  "half": [
+   "hp_crack_hidden",
+   "hp_fracture",
+   "th_fem_stress"
+  ]
+ },
+ "PMC12877701": {
+  "full": [
+   "lb_sacral_stress",
+   "lb_sacral_frail"
+  ],
+  "half": [
+   "lb_postbirth"
+  ]
+ },
+ "PMC4577311": {
+  "full": [
+   "lb_sacral_stress",
+   "lb_sacral_frail"
+  ],
+  "half": [
+   "nv_l5_root"
+  ]
+ },
+ "PMC13268618": {
+  "full": [
+   "lb_sacral_frail"
+  ],
+  "half": [
+   "lb_sacral_stress",
+   "hp_ramus_break"
+  ]
+ },
+ "PMC9979938": {
+  "full": [
+   "hp_avulsion_front"
+  ],
+  "half": [
+   "hp_growth_pull"
+  ]
+ },
+ "PMC12294765": {
+  "full": [],
+  "half": [
+   "lb_si",
+   "lb_facet"
+  ],
+  "missing": "Painful lumbosacral transitional vertebra (Bertolotti syndrome)"
+ },
+ "PMC7056333": {
+  "full": [],
+  "half": [
+   "nv_cluneal",
+   "lb_facet",
+   "up_facet"
+  ],
+  "missing": "Thoracolumbar junction syndrome (Maigne syndrome)"
+ },
+ "PMC12558745": {
+  "full": [
+   "lb_trig",
+   "lb_strain_ql",
+   "lb_strain_es"
+  ],
+  "half": [
+   "lb_acute",
+   "lb_repeat",
+   "lb_long"
+  ]
+ },
+ "PMC10729626": {
+  "full": [
+   "up_rhomboid"
+  ],
+  "half": []
+ },
+ "PMC6928675": {
+  "full": [
+   "hp_glute_tear"
+  ],
+  "half": [
+   "hp_gtps",
+   "hp_bursitis"
+  ]
+ },
+ "PMC13435302": {
+  "full": [
+   "hp_avn_early",
+   "hp_avn_late"
+  ],
+  "half": [
+   "hp_marrow_swelling",
+   "hp_perthes"
+  ]
+ },
+ "PMC13309084": {
+  "full": [
+   "hp_septic",
+   "hp_septic_child",
+   "gb_septic_joint"
+  ],
+  "half": []
+ },
+ "PMC11302394": {
+  "full": [
+   "gb_lung_clot"
+  ],
+  "half": []
+ },
+ "PMC13476709": {
+  "full": [],
+  "half": [],
+  "missing": "Benign bone tumour of the hip (osteoid osteoma)"
+ },
+ "PMC11902969": {
+  "full": [
+   "hp_slip",
+   "hp_slip_sudden"
+  ],
+  "half": [
+   "gb_lowthyroid"
+  ]
+ },
+ "PMC9643034": {
+  "full": [],
+  "half": [
+   "nv_cord_fast",
+   "nk_cord_sudden"
+  ],
+  "missing": "Spinal cord infarction (stroke of the spinal cord)"
+ },
+ "PMC12609735": {
+  "full": [
+   "up_dissect"
+  ],
+  "half": [
+   "lb_aorta"
+  ]
+ },
+ "PMC12125002": {
+  "full": [
+   "an_sever"
+  ],
+  "half": [
+   "an_ach_insert"
+  ]
+ },
+ "PMC12557585": {
+  "full": [
+   "kn_osgood"
+  ],
+  "half": [
+   "kn_burs_infra",
+   "kn_osgood_adult",
+   "kn_sinding",
+   "kn_fx_tubercle"
+  ]
+ },
+ "PMC12410119": {
+  "full": [],
+  "half": [
+   "ft_nav_stress",
+   "ft_accessory_nav"
+  ],
+  "missing": "Kohler disease (navicular bone losing its blood supply in a child)"
+ },
+ "PMC11604349": {
+  "full": [
+   "el_pulled"
+  ],
+  "half": []
+ },
+ "PMC11336839": {
+  "full": [
+   "hp_avulsion_front"
+  ],
+  "half": [
+   "hp_growth_pull",
+   "th_rf_tendon"
+  ]
+ },
+ "PMC13816512": {
+  "full": [
+   "kn_men_med_tear",
+   "kn_men_locked"
+  ],
+  "half": [
+   "kn_men_med_wear"
+  ]
+ },
+ "PMC10972649": {
+  "full": [
+   "ft_coalition"
+  ],
+  "half": []
+ },
+ "PMC13265683": {
+  "full": [
+   "el_ocd",
+   "el_loose_body"
+  ],
+  "half": [
+   "el_panner"
+  ]
+ },
+ "PMC12331197": {
+  "full": [
+   "kn_ocd"
+  ],
+  "half": [
+   "kn_cartilage",
+   "kn_loose"
+  ]
+ },
+ "PMC12885782": {
+  "full": [
+   "hp_symphysis_split"
+  ],
+  "half": [
+   "hp_symphysis_preg",
+   "lb_postbirth"
+  ]
+ },
+ "PMC13298401": {
+  "full": [
+   "hp_marrow_swelling"
+  ],
+  "half": [
+   "hp_avn_early"
+  ]
+ },
+ "PMC12859815": {
+  "full": [
+   "lb_axspa"
+  ],
+  "half": [
+   "gb_jia",
+   "up_axspa",
+   "gb_spa_periph",
+   "lb_si"
+  ]
+ },
+ "PMC12906391": {
+  "full": [
+   "lb_axspa"
+  ],
+  "half": [
+   "up_axspa",
+   "gb_spa_periph",
+   "lb_si"
+  ]
+ },
+ "PMC11320678": {
+  "full": [],
+  "half": [
+   "gb_gout_many",
+   "lb_facet"
+  ],
+  "missing": "Gout of the spine (facet joint gout)"
+ },
+ "PMC12603964": {
+  "full": [
+   "wr_cppd"
+  ],
+  "half": [
+   "wr_extensor_sheath",
+   "gb_gout_many"
+  ]
+ },
+ "PMC13844144": {
+  "full": [
+   "nk_crowned"
+  ],
+  "half": [
+   "gb_cppd_many"
+  ]
+ },
+ "PMC7667614": {
+  "full": [
+   "sh_fx_scapula"
+  ],
+  "half": [
+   "sh_replacement"
+  ]
+ },
+ "PMC13450194": {
+  "full": [
+   "sh_wing_trap",
+   "nv_accessory"
+  ],
+  "half": []
+ },
+ "PMC13290015": {
+  "full": [
+   "nv_meralgia"
+  ],
+  "half": []
+ },
+ "PMC10162351": {
+  "full": [
+   "lb_compress",
+   "up_compress"
+  ],
+  "half": [
+   "gb_osteoporosis"
+  ]
+ },
+ "PMC7868724": {
+  "full": [
+   "th_atypical"
+  ],
+  "half": [
+   "th_fem_stress",
+   "th_fem_break"
+  ]
+ },
+ "PMC12524096": {
+  "full": [
+   "up_ribstress"
+  ],
+  "half": [
+   "nk_first_rib",
+   "up_ribfrail",
+   "up_ribfrac"
+  ]
+ },
+ "PMC12009635": {
+  "full": [
+   "wr_trigger"
+  ],
+  "half": []
+ },
+ "PMC10279937": {
+  "full": [
+   "lb_aorta"
+  ],
+  "half": [
+   "up_dissect"
+  ]
+ },
+ "PMC13654623": {
+  "full": [
+   "nv_shingles"
+  ],
+  "half": [
+   "nv_c5_root",
+   "nv_shingles_early",
+   "nv_phn"
+  ]
+ },
+ "PMC12499950": {
+  "full": [
+   "gb_pancoast"
+  ],
+  "half": [
+   "nv_t1_root",
+   "nv_plexus_rays"
+  ]
+ },
+ "PMC13179641": {
+  "full": [
+   "lb_myeloma"
+  ],
+  "half": [
+   "sh_tumour_bone",
+   "gb_bone_mets",
+   "hp_bone_spread"
+  ]
+ },
+ "PMC6366376": {
+  "full": [
+   "gb_leukaemia"
+  ],
+  "half": [
+   "gb_lymphoma",
+   "lb_myeloma"
+  ]
+ },
+ "PMC13662665": {
+  "full": [],
+  "half": [
+   "gb_bleeding_joint"
+  ],
+  "missing": "Bleeding into the iliopsoas muscle (spontaneous muscle haematoma)"
+ },
+ "PMC8478257": {
+  "full": [
+   "nv_gbs"
+  ],
+  "half": [
+   "nv_cidp"
+  ]
+ },
+ "PMC13696942": {
+  "full": [
+   "hd_gca"
+  ],
+  "half": [
+   "gb_pmr"
+  ]
+ },
+ "PMC13222672": {
+  "full": [
+   "gb_heart_attack"
+  ],
+  "half": [
+   "gb_angina"
+  ]
+ },
+ "PMC12893026": {
+  "full": [],
+  "half": [
+   "hp_septic",
+   "lb_infect"
+  ],
+  "missing": "Psoas (iliopsoas) abscess"
+ },
+ "PMC13643888": {
+  "full": [
+   "nv_tos_vein"
+  ],
+  "half": [
+   "nv_tos",
+   "nv_tos_artery"
+  ]
+ },
+ "PMC10973742": {
+  "full": [
+   "sh_fx_scapula"
+  ],
+  "half": [
+   "sh_ac_sprain"
+  ]
+ },
+ "PMC9536398": {
+  "full": [
+   "sh_cuff_massive",
+   "sh_cuff_full_wear",
+   "sh_cuff_full_injury"
+  ],
+  "half": [
+   "sh_cuff_partial",
+   "sh_cuff_arthropathy"
+  ]
+ },
+ "PMC13248610": {
+  "full": [],
+  "half": [
+   "ft_fifth_base"
+  ],
+  "missing": "Painful accessory bone at the outer foot (os vesalianum)"
+ },
+ "PMC13166508": {
+  "full": [],
+  "half": [
+   "an_talus_process",
+   "an_ocd",
+   "an_medmal_stress",
+   "ft_nav_stress"
+  ],
+  "missing": "Stress fracture of the talus"
+ },
+ "PMC12208792": {
+  "full": [
+   "nv_l5_root"
+  ],
+  "half": [
+   "nv_l4_root",
+   "nv_s1_root",
+   "nv_l5_drop",
+   "lb_disc"
+  ]
+ },
+ "PMC11345493": {
+  "full": [
+   "hp_synovitis_child"
+  ],
+  "half": []
+ },
+ "PMC13496515": {
+  "full": [
+   "an_ach_drug"
+  ],
+  "half": [
+   "an_ach_mid",
+   "an_ach_early",
+   "an_ach_insert"
+  ]
+ },
+ "PMC12985805": {
+  "full": [
+   "wr_gymnast"
+  ],
+  "half": []
+ },
+ "PMC11179844": {
+  "full": [
+   "sh_little_league"
+  ],
+  "half": [
+   "sh_fx_hum_child",
+   "sh_thrower"
+  ]
+ }
+}

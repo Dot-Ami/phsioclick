@@ -1,0 +1,1464 @@
+[
+ {
+  "id": "gb_cracking",
+  "n": "Joints that crack but do not hurt",
+  "med": "Physiological joint cracking or crepitus",
+  "area": "whole",
+  "st": [
+   "jnt:finger_middle",
+   "jnt:knee",
+   "jnt:neck"
+  ],
+  "kind": "joint",
+  "freq": 10.0,
+  "who": {
+   "child": 0.4,
+   "teen": 1.3,
+   "young": 1.6,
+   "mid": 1.1,
+   "fifty": 0.8,
+   "old": 0.6
+  },
+  "risk": {
+   "wh.lifter": 1.2,
+   "wh.desk": 1.1
+  },
+  "where": {
+   "knuckles": 0.28,
+   "knees": 0.35,
+   "neck:back": 0.3,
+   "ankles": 0.12,
+   "lower-back": 0.2,
+   "deltoid-lateral": 0.15
+  },
+  "f": {
+   "sp.none": 0.5,
+   "sp.both": 0.6,
+   "sp.many": 0.5,
+   "sp.finger": 0.1,
+   "fe.click": 0.95,
+   "fe.nopain": 0.85,
+   "fe.grind": 0.3,
+   "fe.ache": 0.08,
+   "fe.sharp": 0.02,
+   "fe.catch": 0.03,
+   "fe.giveway": 0.02,
+   "fe.stiff": 0.15,
+   "fe.weak": 0.02,
+   "on.gradual": 0.4,
+   "on.fall": 0.01,
+   "on.load": 0.04,
+   "on.pop": 0.02,
+   "on.child": 0.15,
+   "ti.long": 0.85,
+   "ti.new": 0.06,
+   "ti.comesgoes": 0.75,
+   "ti.before": 0.7,
+   "ti.worsening": 0.03,
+   "ti.night": 0.005,
+   "ti.mornlong": 0.003,
+   "wo.squat": 0.3,
+   "wo.turnneck": 0.22,
+   "wo.press": 0.03,
+   "wo.nothing": 0.2,
+   "si.fullfree": 0.95,
+   "si.swell": 0.01,
+   "si.short": 0.02,
+   "si.resist": 0.02,
+   "si.limp": 0.005,
+   "ge.stress": 0.25
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "Gas bubbles in the joint fluid, or a tendon that slides over bone, make the sound. Cracking without pain, swelling or locking does not wear joints out.",
+  "time": [
+   0,
+   52
+  ],
+  "helps": [
+   [
+    "teach",
+    0.7,
+    "moderate"
+   ],
+   [
+    "watch",
+    0.7,
+    "moderate"
+   ],
+   [
+    "strong_slow",
+    0.15,
+    "expert"
+   ],
+   [
+    "aerobic",
+    0.1,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Stopping sport because of the sound",
+   "Cracking your neck hard again and again"
+  ],
+  "knock": [
+   [
+    "gb_anxiety_body",
+    "raises",
+    0.1,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "kn_noisy",
+   "gb_oa_many",
+   "gb_hypermobile"
+  ],
+  "src": [
+   [
+    "My grandchildren love to crack their knuckles. Won't they end up with arthritis someday because of the knuckle cracking?, 2008",
+    "https://pubmed.ncbi.nlm.nih.gov/19048646/"
+   ],
+   [
+    "Does it sound like a problem? Knee crepitus prevalence and self-reported frequency in runners with and without knee surgery and its association with knee osteoarthritis beliefs, 2026",
+    "https://pubmed.ncbi.nlm.nih.gov/42457514/"
+   ]
+  ]
+ },
+ {
+  "id": "gb_asymmetry",
+  "n": "One side bigger, higher or stronger",
+  "med": "Normal body asymmetry",
+  "area": "whole",
+  "st": [
+   "mus:descending_part_of_trapezius",
+   "mus:vastus_lateralis",
+   "mus:latissimus_dorsi"
+  ],
+  "kind": "muscle",
+  "freq": 7.0,
+  "who": {
+   "child": 0.5,
+   "teen": 1.8,
+   "young": 1.8,
+   "mid": 1.0,
+   "fifty": 0.7,
+   "old": 0.4
+  },
+  "risk": {
+   "wh.racket": 3.0,
+   "wh.thrower": 3.0,
+   "wh.lifter": 2.5,
+   "wh.dancer": 1.5,
+   "wh.climber": 1.5
+  },
+  "where": {
+   "trapezius": 0.35,
+   "chest-lower": 0.25,
+   "deltoid-lateral": 0.25,
+   "quad-vastus-lateralis": 0.2,
+   "back-lats": 0.2,
+   "biceps": 0.2,
+   "gluteal-maximus": 0.15
+  },
+  "f": {
+   "sp.none": 0.6,
+   "sp.both": 0.1,
+   "sp.finger": 0.03,
+   "fe.nopain": 0.88,
+   "fe.ache": 0.06,
+   "fe.sharp": 0.01,
+   "fe.weak": 0.15,
+   "fe.numb": 0.003,
+   "fe.tight": 0.15,
+   "fe.stiff": 0.08,
+   "on.gradual": 0.4,
+   "on.child": 0.3,
+   "on.fall": 0.02,
+   "on.load": 0.03,
+   "ti.long": 0.88,
+   "ti.new": 0.05,
+   "ti.worsening": 0.03,
+   "ti.night": 0.003,
+   "ti.constant": 0.3,
+   "ti.comesgoes": 0.05,
+   "wo.press": 0.02,
+   "wo.nothing": 0.6,
+   "si.shape": 0.45,
+   "si.wasted": 0.22,
+   "si.fullfree": 0.92,
+   "si.short": 0.08,
+   "si.swell": 0.01,
+   "si.resist": 0.02,
+   "si.wkgrip": 0.02,
+   "si.numbpatch": 0.002,
+   "si.jumpy": 0.01,
+   "ge.stress": 0.25
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "Almost nobody is the same left and right: the side you use more is often bigger, and shoulders seldom hang level. Without pain or real loss of strength it needs no repair.",
+  "time": [
+   0,
+   52
+  ],
+  "helps": [
+   [
+    "teach",
+    0.7,
+    "moderate"
+   ],
+   [
+    "watch",
+    0.6,
+    "moderate"
+   ],
+   [
+    "strong_slow",
+    0.25,
+    "expert"
+   ],
+   [
+    "stretch",
+    0.0,
+    "weak"
+   ],
+   [
+    "mobil_hands",
+    0.0,
+    "weak"
+   ],
+   [
+    "posture_vary",
+    0.05,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Paying for treatment to look perfectly even",
+   "Ignoring a muscle that keeps shrinking or gets clearly weaker"
+  ],
+  "knock": [
+   [
+    "gb_anxiety_body",
+    "raises",
+    0.1,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "up_scoli_teen",
+   "nv_accessory",
+   "gb_legdiff",
+   "nv_mnd"
+  ],
+  "src": [
+   [
+    "\"Sit Up Straight\": Time to Re-evaluate, 2019",
+    "https://pubmed.ncbi.nlm.nih.gov/31366294/"
+   ]
+  ]
+ },
+ {
+  "id": "gb_tight_feel",
+  "n": "Feels tight but moves all the way",
+  "med": "Sensation of stiffness without loss of range",
+  "area": "whole",
+  "st": [
+   "mus:semitendinosus",
+   "mus:descending_part_of_trapezius",
+   "mus:longissimus_thoracis",
+   "sys:pain"
+  ],
+  "kind": "muscle",
+  "freq": 24.0,
+  "who": {
+   "child": 0.1,
+   "teen": 0.9,
+   "young": 1.5,
+   "mid": 1.3,
+   "fifty": 0.9,
+   "old": 0.5
+  },
+  "risk": {
+   "wh.desk": 1.5,
+   "wh.runner": 1.3,
+   "wh.lifter": 1.3
+  },
+  "where": {
+   "hamstring-semitendinosus": 0.32,
+   "trapezius": 0.35,
+   "lower-back": 0.35,
+   "calves": 0.22,
+   "hipfront": 0.2,
+   "neck:back": 0.25
+  },
+  "f": {
+   "sp.none": 0.4,
+   "sp.both": 0.72,
+   "sp.many": 0.3,
+   "sp.wide": 0.55,
+   "sp.finger": 0.05,
+   "fe.tight": 0.97,
+   "fe.stiff": 0.55,
+   "fe.nopain": 0.45,
+   "fe.ache": 0.25,
+   "fe.sharp": 0.02,
+   "fe.weak": 0.05,
+   "fe.numb": 0.01,
+   "on.posture": 0.5,
+   "on.fall": 0.005,
+   "ti.long": 0.6,
+   "ti.comesgoes": 0.65,
+   "ti.before": 0.65,
+   "ti.warmsup": 0.72,
+   "ti.worsening": 0.03,
+   "ti.night": 0.005,
+   "ti.mornlong": 0.005,
+   "wo.sit": 0.45,
+   "wo.press": 0.15,
+   "be.stretch": 0.72,
+   "be.move": 0.75,
+   "be.heat": 0.5,
+   "be.press": 0.5,
+   "si.fullfree": 0.97,
+   "si.short": 0.02,
+   "si.stuck": 0.005,
+   "si.swell": 0.002,
+   "si.stretchhurt": 0.12,
+   "si.muscle": 0.65,
+   "si.resist": 0.05,
+   "ge.stress": 0.4
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "Tightness is a feeling the nerves make to protect or warn you, and it often does not match how far the muscle really moves. Strength and movement calm it more lastingly than stretching alone.",
+  "time": [
+   1,
+   12
+  ],
+  "helps": [
+   [
+    "strong_slow",
+    0.45,
+    "moderate"
+   ],
+   [
+    "stretch_loaded",
+    0.4,
+    "weak"
+   ],
+   [
+    "teach",
+    0.4,
+    "moderate"
+   ],
+   [
+    "habit",
+    0.3,
+    "weak"
+   ],
+   [
+    "stretch",
+    0.2,
+    "moderate"
+   ],
+   [
+    "aerobic",
+    0.25,
+    "weak"
+   ],
+   [
+    "press",
+    0.2,
+    "weak"
+   ],
+   [
+    "heat",
+    0.2,
+    "weak"
+   ],
+   [
+    "massage_hands",
+    0.2,
+    "weak"
+   ],
+   [
+    "manip",
+    0.05,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Stretching harder and harder each day"
+  ],
+  "knock": [
+   [
+    "gb_stress_tension",
+    "raises",
+    0.15,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "th_ham_tight",
+   "gb_stress_tension",
+   "gb_stillness",
+   "hp_flexor_tight"
+  ],
+  "src": [
+   [
+    "Feeling stiffness in the back: a protective perceptual inference in chronic back pain, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/28851924/"
+   ],
+   [
+    "Stretch for the treatment and prevention of contractures, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/28146605/"
+   ]
+  ]
+ },
+ {
+  "id": "gb_ageing_stiff",
+  "n": "Normal morning stiffness of getting older",
+  "med": "Age-related start-up stiffness",
+  "area": "whole",
+  "st": [
+   "jnt:lumbar",
+   "jnt:knee",
+   "jnt:ankle",
+   "fas:tendon_sheath"
+  ],
+  "kind": "joint",
+  "freq": 18.0,
+  "who": {
+   "child": 0.0,
+   "teen": 0.01,
+   "young": 0.1,
+   "mid": 0.8,
+   "fifty": 1.8,
+   "old": 2.2
+  },
+  "risk": {
+   "wh.inactive": 1.5,
+   "wh.manual": 1.2,
+   "ge.heavy": 1.2
+  },
+  "where": {
+   "lower-back": 0.5,
+   "knees": 0.3,
+   "ankles": 0.22,
+   "neck:back": 0.25,
+   "fingers": 0.15,
+   "feet": 0.2
+  },
+  "f": {
+   "sp.none": 0.15,
+   "sp.both": 0.82,
+   "sp.many": 0.6,
+   "sp.finger": 0.04,
+   "fe.stiff": 0.95,
+   "fe.ache": 0.3,
+   "fe.nopain": 0.45,
+   "fe.sharp": 0.02,
+   "fe.weak": 0.06,
+   "fe.numb": 0.01,
+   "fe.click": 0.22,
+   "fe.severe": 0.003,
+   "on.gradual": 0.9,
+   "on.sudden": 0.01,
+   "on.fall": 0.01,
+   "on.load": 0.05,
+   "ti.long": 0.9,
+   "ti.new": 0.02,
+   "ti.mornshort": 0.92,
+   "ti.mornlong": 0.01,
+   "ti.warmsup": 0.92,
+   "ti.night": 0.04,
+   "ti.worsening": 0.05,
+   "ti.constant": 0.01,
+   "wo.firststeps": 0.4,
+   "wo.risechair": 0.45,
+   "wo.press": 0.06,
+   "be.move": 0.92,
+   "be.heat": 0.5,
+   "be.antiinf": 0.06,
+   "si.swell": 0.02,
+   "si.warm": 0.003,
+   "si.fullfree": 0.6,
+   "si.short": 0.15,
+   "si.jointline": 0.1
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "Joint fluid and tendons need a few minutes of movement to get going, a bit longer each decade. Stiffness gone within half an hour and no swelling is part of normal ageing.",
+  "time": [
+   4,
+   26
+  ],
+  "helps": [
+   [
+    "aerobic",
+    0.4,
+    "moderate"
+   ],
+   [
+    "strong_slow",
+    0.45,
+    "moderate"
+   ],
+   [
+    "range",
+    0.35,
+    "weak"
+   ],
+   [
+    "walk",
+    0.35,
+    "moderate"
+   ],
+   [
+    "habit",
+    0.3,
+    "expert"
+   ],
+   [
+    "stretch",
+    0.2,
+    "weak"
+   ],
+   [
+    "heat",
+    0.2,
+    "weak"
+   ],
+   [
+    "teach",
+    0.3,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Doing less because you feel stiff"
+  ],
+  "knock": [
+   [
+    "gb_decond",
+    "raises",
+    0.15,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "gb_oa_many",
+   "gb_ra",
+   "lb_morning",
+   "gb_pmr"
+  ],
+  "src": []
+ },
+ {
+  "id": "gb_muscle_shake",
+  "n": "Muscles shake during hard effort",
+  "med": "Physiological tremor with fatigue",
+  "area": "whole",
+  "st": [
+   "mus:rectus_abdominis",
+   "mus:vastus_lateralis",
+   "mus:acromial_part_of_deltoid"
+  ],
+  "kind": "muscle",
+  "freq": 4.0,
+  "who": {
+   "child": 0.3,
+   "teen": 1.4,
+   "young": 1.8,
+   "mid": 1.2,
+   "fifty": 0.7,
+   "old": 0.4
+  },
+  "risk": {
+   "wh.lifter": 2.0,
+   "wh.dancer": 1.5,
+   "wh.inactive": 1.5
+  },
+  "where": {
+   "quad-rectus-femoris": 0.4,
+   "abs": 0.3,
+   "deltoid-lateral": 0.25,
+   "forearm": 0.15,
+   "calves": 0.15
+  },
+  "f": {
+   "sp.none": 0.3,
+   "sp.both": 0.85,
+   "sp.many": 0.3,
+   "fe.weak": 0.4,
+   "fe.nopain": 0.85,
+   "fe.burn": 0.2,
+   "fe.ache": 0.1,
+   "fe.sharp": 0.005,
+   "fe.numb": 0.003,
+   "fe.heavy": 0.35,
+   "on.load": 0.85,
+   "on.gradual": 0.1,
+   "on.sudden": 0.25,
+   "on.fall": 0.001,
+   "ti.minutes": 0.97,
+   "ti.new": 0.4,
+   "ti.comesgoes": 0.85,
+   "ti.before": 0.75,
+   "ti.worsewith": 0.82,
+   "ti.improving": 0.35,
+   "ti.night": 0.001,
+   "ti.constant": 0.002,
+   "wo.squat": 0.4,
+   "wo.lift": 0.45,
+   "wo.press": 0.01,
+   "be.rest": 0.97,
+   "si.jumpy": 0.5,
+   "si.fullfree": 0.98,
+   "si.muscle": 0.2,
+   "si.swell": 0.001,
+   "si.wasted": 0.005,
+   "ge.clumsy": 0.005,
+   "ge.unsteady": 0.005,
+   "ge.stress": 0.22,
+   "ge.tired": 0.08
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "When a muscle tires, its fibres fire in groups instead of smoothly, and you see it shake. It is a sign of effort, and it gets less as you get stronger.",
+  "time": [
+   0,
+   8
+  ],
+  "helps": [
+   [
+    "strong_slow",
+    0.5,
+    "moderate"
+   ],
+   [
+    "load_plan",
+    0.4,
+    "expert"
+   ],
+   [
+    "teach",
+    0.5,
+    "expert"
+   ],
+   [
+    "rest_short",
+    0.3,
+    "expert"
+   ],
+   [
+    "fuel",
+    0.15,
+    "expert"
+   ],
+   [
+    "watch",
+    0.4,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Heavy free weights over your face or chest while shaking"
+  ],
+  "knock": [
+   [
+    "gb_doms",
+    "raises",
+    0.2,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "nv_twitch",
+   "gb_anxiety_body",
+   "nv_parkinson"
+  ],
+  "src": []
+ },
+ {
+  "id": "gb_bendy_fine",
+  "n": "Naturally bendy, nothing wrong",
+  "med": "Asymptomatic joint hypermobility",
+  "area": "whole",
+  "st": [
+   "lig:capsules"
+  ],
+  "kind": "ligament",
+  "freq": 4.0,
+  "who": {
+   "child": 3.0,
+   "teen": 2.2,
+   "young": 1.6,
+   "mid": 0.7,
+   "fifty": 0.3,
+   "old": 0.1,
+   "f": 1.5
+  },
+  "risk": {
+   "wh.dancer": 8.0,
+   "ge.family": 1.5,
+   "wh.swimmer": 1.5
+  },
+  "where": {
+   "fingers": 0.25,
+   "elbow": 0.25,
+   "knees": 0.25,
+   "lower-back": 0.15,
+   "deltoid-lateral": 0.15
+  },
+  "f": {
+   "sp.none": 0.3,
+   "sp.both": 0.92,
+   "sp.many": 0.8,
+   "sp.moves": 0.03,
+   "fe.nopain": 0.93,
+   "fe.click": 0.4,
+   "fe.loose": 0.08,
+   "fe.giveway": 0.02,
+   "fe.ache": 0.05,
+   "fe.stiff": 0.02,
+   "fe.tight": 0.15,
+   "fe.weak": 0.03,
+   "on.child": 0.85,
+   "on.gradual": 0.06,
+   "on.fall": 0.003,
+   "on.load": 0.02,
+   "ti.long": 0.97,
+   "ti.new": 0.01,
+   "ti.nextday": 0.02,
+   "ti.comesgoes": 0.05,
+   "ti.night": 0.002,
+   "wo.press": 0.01,
+   "wo.nothing": 0.75,
+   "wo.stand": 0.02,
+   "si.hyper": 0.98,
+   "si.fullfree": 0.99,
+   "si.short": 0.002,
+   "si.swell": 0.003,
+   "si.resist": 0.02,
+   "ge.tired": 0.05,
+   "ge.dizzy": 0.03,
+   "ge.sleepbad": 0.12,
+   "ge.stress": 0.15
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "Some people are simply more flexible, and most of them never have trouble from it. Keep strong and enjoy it.",
+  "time": [
+   0,
+   52
+  ],
+  "helps": [
+   [
+    "strong_slow",
+    0.3,
+    "expert"
+   ],
+   [
+    "control",
+    0.25,
+    "expert"
+   ],
+   [
+    "teach",
+    0.5,
+    "expert"
+   ],
+   [
+    "watch",
+    0.7,
+    "expert"
+   ],
+   [
+    "stretch",
+    0.0,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Pushing joints beyond their end for show"
+  ],
+  "knock": [
+   [
+    "gb_hypermobile",
+    "raises",
+    0.1,
+    "weak"
+   ],
+   [
+    "an_sprain_mild",
+    "raises",
+    0.1,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "gb_hypermobile",
+   "gb_cracking"
+  ],
+  "src": []
+ },
+ {
+  "id": "gb_legdiff",
+  "n": "One leg a little longer",
+  "med": "Mild leg length difference",
+  "area": "hip",
+  "st": [
+   "bon:femur",
+   "bon:tibia"
+  ],
+  "kind": "bone",
+  "freq": 6.0,
+  "who": {
+   "child": 0.8,
+   "teen": 1.8,
+   "young": 1.2,
+   "mid": 1.0,
+   "fifty": 0.9,
+   "old": 0.8
+  },
+  "risk": {},
+  "where": {
+   "lower-back": 0.35,
+   "gluteal-medius": 0.25,
+   "hipfront": 0.12,
+   "knees": 0.15
+  },
+  "f": {
+   "sp.none": 0.5,
+   "sp.both": 0.05,
+   "sp.finger": 0.04,
+   "fe.nopain": 0.82,
+   "fe.ache": 0.15,
+   "fe.sharp": 0.01,
+   "fe.stiff": 0.06,
+   "fe.weak": 0.03,
+   "fe.tight": 0.15,
+   "on.child": 0.4,
+   "on.gradual": 0.35,
+   "on.fall": 0.06,
+   "on.load": 0.02,
+   "ti.long": 0.93,
+   "ti.new": 0.02,
+   "ti.worsening": 0.02,
+   "ti.night": 0.003,
+   "ti.endday": 0.1,
+   "wo.press": 0.03,
+   "wo.nothing": 0.6,
+   "wo.stand": 0.15,
+   "wo.walkfar": 0.1,
+   "si.legshort": 0.96,
+   "si.fullfree": 0.93,
+   "si.limp": 0.06,
+   "si.swell": 0.003,
+   "si.wkhipside": 0.03,
+   "si.hipturnin": 0.03,
+   "ge.stress": 0.2,
+   "ge.sleepbad": 0.12
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "Most people have legs that differ by up to about a centimetre, and the body copes without trouble. Bigger or new differences deserve a look.",
+  "time": [
+   0,
+   26
+  ],
+  "helps": [
+   [
+    "teach",
+    0.6,
+    "moderate"
+   ],
+   [
+    "watch",
+    0.7,
+    "moderate"
+   ],
+   [
+    "insole",
+    0.2,
+    "weak"
+   ],
+   [
+    "strong_slow",
+    0.15,
+    "expert"
+   ],
+   [
+    "manip",
+    0.0,
+    "weak"
+   ],
+   [
+    "stretch",
+    0.0,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Expensive lifts for a few millimetres without pain"
+  ],
+  "knock": [
+   [
+    "lb_repeat",
+    "raises",
+    0.05,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "gb_asymmetry",
+   "hp_oa_late",
+   "up_scoli_teen"
+  ],
+  "src": [
+   [
+    "Effects of Insoles on Gait Kinematics and Low Back Pain in Patients with Leg Length Inequality: A Systematic Review, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/37134059/"
+   ]
+  ]
+ },
+ {
+  "id": "gb_stillness",
+  "n": "Ache from sitting still too long",
+  "med": "Postural ache from sustained positions",
+  "area": "whole",
+  "st": [
+   "mus:longissimus_thoracis",
+   "mus:descending_part_of_trapezius",
+   "mus:gluteus_maximus"
+  ],
+  "kind": "muscle",
+  "freq": 22.0,
+  "who": {
+   "child": 0.2,
+   "teen": 1.1,
+   "young": 1.4,
+   "mid": 1.3,
+   "fifty": 0.9,
+   "old": 0.5
+  },
+  "risk": {
+   "wh.desk": 2.0,
+   "wh.driver": 2.0,
+   "wh.inactive": 1.4
+  },
+  "where": {
+   "lower-back": 0.52,
+   "neck:back": 0.35,
+   "trapezius": 0.38,
+   "trap-middle": 0.25,
+   "gluteal-maximus": 0.18
+  },
+  "f": {
+   "sp.none": 0.42,
+   "sp.both": 0.75,
+   "sp.wide": 0.55,
+   "sp.many": 0.25,
+   "sp.belowknee": 0.005,
+   "sp.belowelbow": 0.005,
+   "fe.ache": 0.72,
+   "fe.stiff": 0.72,
+   "fe.tight": 0.6,
+   "fe.sharp": 0.04,
+   "fe.numb": 0.05,
+   "on.posture": 0.95,
+   "on.load": 0.03,
+   "on.fall": 0.002,
+   "ti.minutes": 0.82,
+   "ti.comesgoes": 0.82,
+   "ti.before": 0.82,
+   "ti.endday": 0.55,
+   "ti.night": 0.01,
+   "ti.worsening": 0.03,
+   "ti.mornlong": 0.004,
+   "ti.nextday": 0.04,
+   "wo.sit": 0.92,
+   "wo.car": 0.2,
+   "wo.lift": 0.04,
+   "wo.press": 0.15,
+   "be.move": 0.95,
+   "be.standwalk": 0.85,
+   "be.stretch": 0.55,
+   "be.rest": 0.06,
+   "si.fullfree": 0.95,
+   "si.swell": 0.001,
+   "si.muscle": 0.55,
+   "si.resist": 0.04,
+   "ge.stress": 0.28
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "Tissues like change, and after an hour in one position they complain. No single posture is the right one; the next position is the best one.",
+  "time": [
+   0,
+   6
+  ],
+  "helps": [
+   [
+    "habit",
+    0.6,
+    "moderate"
+   ],
+   [
+    "posture_vary",
+    0.5,
+    "weak"
+   ],
+   [
+    "walk",
+    0.4,
+    "moderate"
+   ],
+   [
+    "strong_light",
+    0.4,
+    "moderate"
+   ],
+   [
+    "aerobic",
+    0.35,
+    "moderate"
+   ],
+   [
+    "setup",
+    0.15,
+    "weak"
+   ],
+   [
+    "teach",
+    0.3,
+    "moderate"
+   ],
+   [
+    "stretch",
+    0.2,
+    "weak"
+   ],
+   [
+    "brace",
+    0.0,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Forcing yourself to sit bolt upright all day"
+  ],
+  "knock": [
+   [
+    "lb_flex",
+    "raises",
+    0.15,
+    "weak"
+   ],
+   [
+    "nk_desk",
+    "raises",
+    0.15,
+    "weak"
+   ],
+   [
+    "gb_decond",
+    "raises",
+    0.2,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "gb_tight_feel",
+   "lb_flex",
+   "nk_desk",
+   "gb_stress_tension"
+  ],
+  "src": [
+   [
+    "\"Sit Up Straight\": Time to Re-evaluate, 2019",
+    "https://pubmed.ncbi.nlm.nih.gov/31366294/"
+   ]
+  ]
+ },
+ {
+  "id": "gb_scan_only",
+  "n": "A scan shows wear, but no pain",
+  "med": "Incidental age-related imaging finding",
+  "area": "whole",
+  "st": [
+   "dsc:lumbar",
+   "car:knee",
+   "ten:supraspinatus"
+  ],
+  "kind": "joint",
+  "freq": 5.0,
+  "who": {
+   "child": 0.02,
+   "teen": 0.1,
+   "young": 0.5,
+   "mid": 1.2,
+   "fifty": 1.7,
+   "old": 1.5
+  },
+  "risk": {
+   "wh.manual": 1.1
+  },
+  "where": {
+   "lower-back": 0.5,
+   "knees": 0.3,
+   "neck:back": 0.2,
+   "deltoid-lateral": 0.2,
+   "hipfront": 0.12
+  },
+  "f": {
+   "sp.none": 0.4,
+   "sp.many": 0.25,
+   "sp.both": 0.4,
+   "fe.nopain": 0.92,
+   "fe.ache": 0.06,
+   "fe.stiff": 0.15,
+   "fe.sharp": 0.01,
+   "fe.weak": 0.03,
+   "fe.click": 0.15,
+   "on.gradual": 0.15,
+   "on.fall": 0.05,
+   "on.load": 0.02,
+   "on.sudden": 0.02,
+   "ti.long": 0.5,
+   "ti.new": 0.2,
+   "ti.worsening": 0.01,
+   "ti.night": 0.003,
+   "ti.mornlong": 0.002,
+   "ti.mornshort": 0.12,
+   "wo.press": 0.03,
+   "wo.nothing": 0.75,
+   "wo.stairsdown": 0.02,
+   "wo.bend": 0.02,
+   "si.fullfree": 0.92,
+   "si.swell": 0.01,
+   "si.short": 0.05,
+   "si.jointline": 0.02,
+   "si.limp": 0.003,
+   "si.resist": 0.02,
+   "ge.stress": 0.3,
+   "ge.sleepbad": 0.15
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "Scans of healthy people often show thin discs, small tears and worn edges, like grey hair on the inside. A finding without pain usually needs movement, not treatment.",
+  "time": [
+   0,
+   26
+  ],
+  "helps": [
+   [
+    "teach",
+    0.6,
+    "moderate"
+   ],
+   [
+    "strong_slow",
+    0.3,
+    "moderate"
+   ],
+   [
+    "aerobic",
+    0.3,
+    "moderate"
+   ],
+   [
+    "watch",
+    0.7,
+    "moderate"
+   ],
+   [
+    "surgery",
+    -0.4,
+    "moderate"
+   ],
+   [
+    "injection",
+    -0.2,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Stopping sport because of the words in a report",
+   "Repeating the scan without new complaints"
+  ],
+  "knock": [
+   [
+    "gb_anxiety_body",
+    "raises",
+    0.3,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "gb_oa_many",
+   "gb_cracking",
+   "gb_ageing_stiff"
+  ],
+  "src": [
+   [
+    "Systematic literature review of imaging features of spinal degeneration in asymptomatic populations, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/25430861/"
+   ],
+   [
+    "Prevalence of knee osteoarthritis features on magnetic resonance imaging in asymptomatic uninjured adults: a systematic review and meta-analysis, 2019",
+    "https://pubmed.ncbi.nlm.nih.gov/29886437/"
+   ]
+  ]
+ },
+ {
+  "id": "gb_sleep_jerk",
+  "n": "Sudden jerk while falling asleep",
+  "med": "Hypnic jerk",
+  "area": "whole",
+  "st": [
+   "nrv:spinal_cord",
+   "sys:sleep"
+  ],
+  "kind": "muscle",
+  "freq": 2.0,
+  "who": {
+   "child": 0.8,
+   "teen": 1.3,
+   "young": 1.5,
+   "mid": 1.1,
+   "fifty": 0.8,
+   "old": 0.5
+  },
+  "risk": {
+   "wh.parent": 1.2
+  },
+  "where": {
+   "quad-rectus-femoris": 0.5,
+   "calves": 0.35,
+   "deltoid-lateral": 0.15,
+   "lower-back": 0.1
+  },
+  "f": {
+   "sp.none": 0.15,
+   "sp.both": 0.72,
+   "sp.wide": 0.7,
+   "fe.nopain": 0.95,
+   "fe.weak": 0.003,
+   "fe.ache": 0.02,
+   "fe.cramp": 0.02,
+   "fe.tingle": 0.02,
+   "fe.numb": 0.003,
+   "on.sudden": 0.85,
+   "on.gradual": 0.03,
+   "on.load": 0.03,
+   "on.fall": 0.001,
+   "ti.comesgoes": 0.97,
+   "ti.before": 0.92,
+   "ti.stress": 0.62,
+   "ti.long": 0.5,
+   "ti.worsening": 0.02,
+   "ti.minutes": 0.5,
+   "ti.constant": 0.001,
+   "wo.nothing": 0.7,
+   "wo.press": 0.002,
+   "si.jumpy": 0.72,
+   "si.fullfree": 0.99,
+   "si.wasted": 0.001,
+   "si.swell": 0.001,
+   "ge.sleepbad": 0.45,
+   "ge.stress": 0.5,
+   "ge.tired": 0.3,
+   "ge.unsteady": 0.002,
+   "ge.clumsy": 0.002
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "As the brain switches to sleep it sometimes sends one strong burst to the muscles, often with a feeling of falling. It is normal and more common when tired, stressed or after coffee.",
+  "time": [
+   0,
+   4
+  ],
+  "helps": [
+   [
+    "teach",
+    0.6,
+    "expert"
+   ],
+   [
+    "sleep",
+    0.3,
+    "expert"
+   ],
+   [
+    "relax",
+    0.2,
+    "expert"
+   ],
+   [
+    "watch",
+    0.8,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Late coffee and hard training just before bed"
+  ],
+  "knock": [
+   [
+    "gb_badsleep",
+    "raises",
+    0.05,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "nv_rls",
+   "nv_twitch",
+   "sn_cramp_night"
+  ],
+  "src": []
+ },
+ {
+  "id": "gb_convalesce",
+  "n": "Weak, achy weeks after a virus",
+  "med": "Normal convalescence",
+  "area": "whole",
+  "st": [
+   "sys:energy",
+   "sys:immune",
+   "mus:vastus_lateralis"
+  ],
+  "kind": "immune",
+  "freq": 9.0,
+  "who": {
+   "child": 0.5,
+   "teen": 0.9,
+   "young": 1.1,
+   "mid": 1.1,
+   "fifty": 1.0,
+   "old": 1.2
+  },
+  "risk": {
+   "wh.parent": 1.5
+  },
+  "where": {
+   "quad-rectus-femoris": 0.35,
+   "lower-back": 0.3,
+   "calves": 0.25,
+   "trapezius": 0.22,
+   "chest-lower": 0.12
+  },
+  "f": {
+   "sp.none": 0.1,
+   "sp.both": 0.85,
+   "sp.many": 0.5,
+   "sp.wide": 0.65,
+   "fe.heavy": 0.72,
+   "fe.weak": 0.6,
+   "fe.ache": 0.5,
+   "fe.sharp": 0.02,
+   "fe.tingle": 0.02,
+   "on.ill": 0.97,
+   "on.stopped": 0.4,
+   "on.gradual": 0.06,
+   "on.load": 0.02,
+   "ti.new": 0.3,
+   "ti.weeks": 0.68,
+   "ti.long": 0.01,
+   "ti.improving": 0.85,
+   "ti.worsening": 0.02,
+   "ti.nextday": 0.25,
+   "ti.constant": 0.08,
+   "ti.night": 0.05,
+   "wo.exert": 0.45,
+   "wo.stairsup": 0.4,
+   "wo.press": 0.08,
+   "be.rest": 0.6,
+   "si.swell": 0.003,
+   "si.fullfree": 0.95,
+   "ge.tired": 0.72,
+   "ge.fever": 0.02,
+   "ge.sleepbad": 0.25,
+   "ge.breathless": 0.15,
+   "ge.dizzy": 0.1,
+   "ge.stress": 0.18
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "After flu or COVID it is normal to be weak for two to six weeks. As long as each week is a bit better, build up slowly and trust it.",
+  "time": [
+   2,
+   6
+  ],
+  "helps": [
+   [
+    "load_plan",
+    0.6,
+    "moderate"
+   ],
+   [
+    "walk",
+    0.4,
+    "expert"
+   ],
+   [
+    "watch",
+    0.7,
+    "moderate"
+   ],
+   [
+    "sleep",
+    0.3,
+    "expert"
+   ],
+   [
+    "fuel",
+    0.3,
+    "expert"
+   ],
+   [
+    "strong_light",
+    0.3,
+    "expert"
+   ],
+   [
+    "interval",
+    -0.4,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "A race or a max test in the first weeks",
+   "Training with chest pain or a racing heart"
+  ],
+  "knock": [
+   [
+    "gb_decond",
+    "raises",
+    0.25,
+    "moderate"
+   ],
+   [
+    "gb_postviral",
+    "raises",
+    0.1,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "gb_postviral",
+   "gb_viral_ache",
+   "gb_decond"
+  ],
+  "src": [
+   [
+    "Safe Return to Exercise after COVID-19 Infection, 2021",
+    "https://pubmed.ncbi.nlm.nih.gov/34522401/"
+   ]
+  ]
+ }
+]

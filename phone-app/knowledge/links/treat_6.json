@@ -1,0 +1,2682 @@
+[
+ {
+  "way": "fuel",
+  "for": "healthy",
+  "where": "protein next to weight training",
+  "does": "muscle_growth",
+  "size": 0.22,
+  "unit": "d",
+  "lo": 0.14,
+  "hi": 0.3,
+  "vs": "sham",
+  "degree": "small",
+  "ev": "strong",
+  "good": 1,
+  "real": "0.22 (0.14 to 0.30) more muscle; about 0.3 kg, and 2.5 kg on the best lift; no extra gain above about 1.6 g per kg a day",
+  "conv": false,
+  "when": 10,
+  "lasts": null,
+  "dose": "1.2 to 1.6 g protein per kg body weight a day, spread over meals",
+  "best": "people who lift weights, most of all over 65",
+  "not": "kidney disease: ask a doctor first",
+  "say": "Enough protein helps weight training build a little more muscle.",
+  "src": [
+   [
+    "Systematic review and meta-analysis of protein intake to support muscle mass and function in healthy adults, 2022",
+    "https://pubmed.ncbi.nlm.nih.gov/35187864/"
+   ],
+   [
+    "A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults, 2018",
+    "https://pubmed.ncbi.nlm.nih.gov/28698222/"
+   ]
+  ]
+ },
+ {
+  "way": "fuel",
+  "for": "healthy",
+  "where": "eating enough while lifting",
+  "does": "muscle_growth",
+  "size": 0.57,
+  "unit": "d",
+  "lo": null,
+  "hi": null,
+  "vs": "other",
+  "degree": "medium",
+  "ev": "moderate",
+  "good": 1,
+  "real": "0.57 more muscle gain than with eating too little; strength gain was not clearly different (0.31)",
+  "conv": false,
+  "when": 8,
+  "lasts": null,
+  "dose": "when losing weight, stay within about 500 kcal a day under your need",
+  "best": "people who train hard or want to build muscle",
+  "not": null,
+  "say": "Eating much less than you need can stop muscle from growing, even when you train.",
+  "src": [
+   [
+    "Energy deficiency impairs resistance training gains in lean mass but not strength: A meta-analysis and meta-regression, 2022",
+    "https://pubmed.ncbi.nlm.nih.gov/34623696/"
+   ]
+  ]
+ },
+ {
+  "way": "sleep",
+  "for": "healthy",
+  "where": "enough sleep against a short night",
+  "does": "strength",
+  "size": 7.6,
+  "unit": "pct",
+  "lo": 3.1,
+  "hi": 11.9,
+  "vs": "other",
+  "degree": "small",
+  "ev": "moderate",
+  "good": 1,
+  "real": "7.6 percent worse performance after lost sleep (3.1 to 11.9); about 0.4 percent worse for each hour awake",
+  "conv": false,
+  "when": 0,
+  "lasts": 0.3,
+  "dose": "7 to 9 hours; train earlier in the day after a bad night",
+  "best": "people who train or compete",
+  "not": "testing your best after a bad night",
+  "say": "After a short night you can expect to perform a bit worse, later in the day most of all.",
+  "src": [
+   [
+    "Effects of Acute Sleep Loss on Physical Performance: A Systematic and Meta-Analytical Review, 2022",
+    "https://pubmed.ncbi.nlm.nih.gov/35708888/"
+   ]
+  ]
+ },
+ {
+  "way": "habit",
+  "for": "healthy",
+  "where": "getting up from sitting",
+  "does": "function",
+  "size": 0.54,
+  "unit": "d",
+  "lo": 0.37,
+  "hi": 0.7,
+  "vs": "other",
+  "degree": "medium",
+  "ev": "moderate",
+  "good": 1,
+  "real": "blood sugar after meals 0.54 lower (0.37 to 0.70) when sitting is broken up with short activity",
+  "conv": false,
+  "when": 0,
+  "lasts": 0.1,
+  "dose": "2 to 5 minutes of walking or easy squats every 20 to 60 minutes",
+  "best": "people who sit most of the day",
+  "not": null,
+  "say": "Getting up for a few minutes now and then keeps your blood sugar calmer.",
+  "src": [
+   [
+    "Effects of Interrupting Prolonged Sitting with Physical Activity Breaks on Blood Glucose, Insulin and Triacylglycerol Measures: A Systematic Review and Meta-analysis, 2020",
+    "https://pubmed.ncbi.nlm.nih.gov/31552570/"
+   ]
+  ]
+ },
+ {
+  "way": "habit",
+  "for": "healthy",
+  "where": "short breaks at work",
+  "does": "fatigue",
+  "size": 0.35,
+  "unit": "d",
+  "lo": null,
+  "hi": null,
+  "vs": "other",
+  "degree": "small",
+  "ev": "moderate",
+  "good": 1,
+  "real": "0.35 less tired and 0.36 more energy with breaks of up to 10 minutes; work output not clearly better (0.16)",
+  "conv": false,
+  "when": 0,
+  "lasts": 0.1,
+  "dose": "breaks of up to 10 minutes, several times a day",
+  "best": "desk workers and students",
+  "not": null,
+  "say": "Short breaks make you a little less tired without costing you work.",
+  "src": [
+   [
+    "\"Give me a break!\" A systematic review and meta-analysis on the efficacy of micro-breaks for increasing well-being and performance, 2022",
+    "https://pubmed.ncbi.nlm.nih.gov/36044424/"
+   ]
+  ]
+ },
+ {
+  "way": "habit",
+  "for": "back",
+  "where": "office workers, breaks with a change of position",
+  "does": "pain",
+  "size": null,
+  "unit": "d",
+  "lo": null,
+  "hi": null,
+  "vs": "other",
+  "degree": "small",
+  "ev": "weak",
+  "good": 1,
+  "real": "active breaks with a change of position may lower pain and discomfort; breaks did not harm work",
+  "conv": false,
+  "when": 4,
+  "lasts": null,
+  "dose": "stand up and move for a few minutes about every half hour",
+  "best": "back that aches after sitting",
+  "not": "-",
+  "say": "Getting up and changing position may ease a back that aches from sitting.",
+  "src": [
+   [
+    "The effects of breaks on low back pain, discomfort, and work productivity in office workers: A systematic review of randomized and non-randomized controlled trials, 2018",
+    "https://pubmed.ncbi.nlm.nih.gov/29409639/"
+   ]
+  ]
+ },
+ {
+  "way": "cold",
+  "for": "healthy",
+  "where": "ice bath after weight training",
+  "does": "strength",
+  "size": -0.23,
+  "unit": "d",
+  "lo": -0.45,
+  "hi": -0.01,
+  "vs": "no treatment",
+  "degree": "small",
+  "ev": "moderate",
+  "good": -1,
+  "real": "0.23 less strength gain (0.01 to 0.45) when cold baths follow weight training",
+  "conv": false,
+  "when": 8,
+  "lasts": null,
+  "dose": "skip it after strength sessions; keep it for busy match days",
+  "best": "-",
+  "not": "people who train to get stronger or bigger",
+  "say": "Cold baths right after weight training can take away part of your gains.",
+  "src": [
+   [
+    "Effects of post-exercise cold-water immersion on resistance training-induced gains in muscular strength: a meta-analysis, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/35068365/"
+   ]
+  ]
+ },
+ {
+  "way": "press",
+  "for": "healthy",
+  "where": "foam rolling before moving",
+  "does": "range",
+  "size": 0.74,
+  "unit": "d",
+  "lo": 0.42,
+  "hi": 1.01,
+  "vs": "no treatment",
+  "degree": "medium",
+  "ev": "moderate",
+  "good": 1,
+  "real": "0.74 (0.42 to 1.01) more range right after; no better than stretching (-0.02)",
+  "conv": false,
+  "when": 0,
+  "lasts": 0.1,
+  "dose": "1 to 2 minutes for each muscle",
+  "best": "people who feel tight before training",
+  "not": null,
+  "say": "Rolling gives you more range for a short while, about as much as stretching.",
+  "src": [
+   [
+    "Acute Effects of Foam Rolling on Range of Motion in Healthy Adults: A Systematic Review with Multilevel Meta-analysis, 2020",
+    "https://pubmed.ncbi.nlm.nih.gov/31628662/"
+   ]
+  ]
+ },
+ {
+  "way": "massage_hands",
+  "for": "healthy",
+  "where": "sport performance",
+  "does": "power",
+  "size": 0.0,
+  "unit": "d",
+  "lo": null,
+  "hi": null,
+  "vs": "no treatment",
+  "degree": "tiny",
+  "ev": "against",
+  "good": 0,
+  "real": "29 studies, 1,012 people: no gain in strength, jump, sprint, endurance or tiredness; a small gain in flexibility and soreness",
+  "conv": false,
+  "when": 0,
+  "lasts": null,
+  "dose": "-",
+  "best": "people who like it for comfort",
+  "not": "do not expect better performance",
+  "say": "Massage feels good and eases soreness a bit, but does not make you faster or stronger.",
+  "src": [
+   [
+    "Effect of sports massage on performance and recovery: a systematic review and meta-analysis, 2020",
+    "https://pubmed.ncbi.nlm.nih.gov/32426160/"
+   ]
+  ]
+ },
+ {
+  "way": "antiinf",
+  "for": "healthy",
+  "where": "high daily doses while training",
+  "does": "muscle_growth",
+  "size": -3.8,
+  "unit": "pct",
+  "lo": null,
+  "hi": null,
+  "vs": "other",
+  "degree": "medium",
+  "ev": "moderate",
+  "good": -1,
+  "real": "3.7 against 7.5 percent muscle growth in 8 weeks with 1,200 mg ibuprofen a day, against a low dose of aspirin",
+  "conv": false,
+  "when": 8,
+  "lasts": null,
+  "dose": "take them only when needed and for a few days",
+  "best": "-",
+  "not": "healthy young people who train for muscle",
+  "say": "High daily doses of anti-inflammatory tablets can halve muscle growth from training.",
+  "src": [
+   [
+    "High doses of anti-inflammatory drugs compromise muscle strength and hypertrophic adaptations to resistance training in young adults, 2018",
+    "https://pubmed.ncbi.nlm.nih.gov/28834248/"
+   ]
+  ]
+ },
+ {
+  "way": "strong_slow",
+  "for": "healthy",
+  "where": "low mood",
+  "does": "mood",
+  "size": 0.66,
+  "unit": "d",
+  "lo": 0.48,
+  "hi": 0.83,
+  "vs": "no treatment",
+  "degree": "medium",
+  "ev": "moderate",
+  "good": 1,
+  "real": "0.66 (0.48 to 0.83) fewer signs of low mood",
+  "conv": false,
+  "when": 10,
+  "lasts": null,
+  "dose": "2 or 3 days a week, any weight",
+  "best": "people who feel low",
+  "not": "dark thoughts: get help today, training alone is not enough",
+  "say": "Strength training often lifts mood.",
+  "src": [
+   [
+    "Association of Efficacy of Resistance Exercise Training With Depressive Symptoms: Meta-analysis and Meta-regression Analysis of Randomized Clinical Trials, 2018",
+    "https://pubmed.ncbi.nlm.nih.gov/29800984/"
+   ]
+  ]
+ },
+ {
+  "way": "pelvicfloor",
+  "for": "weak",
+  "where": "women who leak with coughing or jumping",
+  "does": "function",
+  "size": 8.38,
+  "unit": "rr",
+  "lo": 3.68,
+  "hi": 19.07,
+  "vs": "no treatment",
+  "degree": "large",
+  "ev": "strong",
+  "good": 1,
+  "real": "56 against 6 of 100 women were dry (8.4 times as many)",
+  "conv": false,
+  "when": 12,
+  "lasts": 52,
+  "dose": "3 sets of 8 to 12 squeezes of 6 to 8 seconds, most days, at least 3 months, checked once by a pelvic physio",
+  "best": "leaking with coughing, laughing, lifting or running",
+  "not": "pain in the pelvis or trouble emptying: see a pelvic physio first",
+  "say": "Pelvic floor training stops leaking for about half of women who leak with coughing or jumping.",
+  "src": [
+   [
+    "Pelvic floor muscle training versus no treatment, or inactive control treatments, for urinary incontinence in women, 2018",
+    "https://pubmed.ncbi.nlm.nih.gov/30288727/"
+   ]
+  ]
+ },
+ {
+  "way": "pelvicfloor",
+  "for": "healthy",
+  "where": "started in pregnancy",
+  "does": "injury_risk",
+  "size": 0.38,
+  "unit": "rr",
+  "lo": 0.2,
+  "hi": 0.72,
+  "vs": "usual care",
+  "degree": "large",
+  "ev": "moderate",
+  "good": 1,
+  "real": "62 percent less leaking late in pregnancy (0.38, 0.20 to 0.72), 29 percent less 3 to 6 months after birth (0.71)",
+  "conv": false,
+  "when": 12,
+  "lasts": 26,
+  "dose": "squeezes most days from early pregnancy",
+  "best": "pregnant women who do not leak yet",
+  "not": "a pregnancy where a doctor told you to rest",
+  "say": "Pelvic floor training early in pregnancy helps prevent leaking.",
+  "src": [
+   [
+    "Pelvic floor muscle training for preventing and treating urinary and faecal incontinence in antenatal and postnatal women, 2020",
+    "https://pubmed.ncbi.nlm.nih.gov/32378735/"
+   ]
+  ]
+ },
+ {
+  "way": "pelvicfloor",
+  "for": "weak",
+  "where": "sagging pelvic organs",
+  "does": "function",
+  "size": 0.28,
+  "unit": "d",
+  "lo": 0.08,
+  "hi": 0.47,
+  "vs": "usual care",
+  "degree": "small",
+  "ev": "moderate",
+  "good": 1,
+  "real": "1.5 points fewer complaints (0.5 to 2.6) at 12 months; turned into d with a spread of 5.5",
+  "conv": true,
+  "when": 26,
+  "lasts": 52,
+  "dose": "five one-to-one lessons over 16 weeks plus daily practice",
+  "best": "a feeling of heaviness or a bulge, mild to middle",
+  "not": "a bulge that stays outside: see a doctor",
+  "say": "Pelvic floor training can ease the heavy feeling of sagging pelvic organs.",
+  "src": [
+   [
+    "Individualised pelvic floor muscle training in women with pelvic organ prolapse (POPPY): a multicentre randomised controlled trial, 2014",
+    "https://pubmed.ncbi.nlm.nih.gov/24290404/"
+   ]
+  ]
+ },
+ {
+  "way": "pelvicfloor",
+  "for": "back",
+  "where": "added to usual back exercises",
+  "does": "pain",
+  "size": 1.26,
+  "unit": "d",
+  "lo": null,
+  "hi": null,
+  "vs": "other",
+  "degree": "small",
+  "ev": "weak",
+  "good": 1,
+  "real": "1.26 less pain, but the trials differ greatly (I2 88 percent) and are small",
+  "conv": false,
+  "when": 8,
+  "lasts": null,
+  "dose": "squeezes together with trunk exercises, 3 days a week",
+  "best": "back pain after birth or together with leaking",
+  "not": "not a first choice for everyone with back pain",
+  "say": "Pelvic floor training may ease some back pain, but the proof is thin.",
+  "src": [
+   [
+    "The effect of pelvic floor muscle-strengthening exercises on low back pain: a systematic review and meta-analysis on randomized clinical trials, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/36205811/"
+   ]
+  ]
+ },
+ {
+  "way": "pelvicfloor",
+  "for": "after operation",
+  "where": "men after prostate removal, extra devices",
+  "does": "function",
+  "size": 0.0,
+  "unit": "d",
+  "lo": null,
+  "hi": null,
+  "vs": "other",
+  "degree": "tiny",
+  "ev": "against",
+  "good": 0,
+  "real": "adding feedback or current to pelvic floor training did not clearly lower leaking (48 g a day less, 104 less to 9 more)",
+  "conv": false,
+  "when": 12,
+  "lasts": null,
+  "dose": "pelvic floor training by itself, from before the operation",
+  "best": "men who leak after prostate surgery",
+  "not": "costly devices as a first step",
+  "say": "After prostate surgery, plain pelvic floor training seems as good as training with devices.",
+  "src": [
+   [
+    "The added value of devices to pelvic floor muscle training in radical post-prostatectomy stress urinary incontinence: A systematic review with metanalysis, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/37768987/"
+   ]
+  ]
+ },
+ {
+  "way": "endur",
+  "for": "neck",
+  "where": "long-lasting neck pain in women",
+  "does": "strength",
+  "size": 22.0,
+  "unit": "pct",
+  "lo": null,
+  "hi": null,
+  "vs": "other",
+  "degree": "medium",
+  "ev": "moderate",
+  "good": 1,
+  "real": "neck strength up 16 to 29 percent with staying-power training against 69 to 110 percent with heavy holds; both groups had clearly less pain than controls after 1 year",
+  "conv": false,
+  "when": 52,
+  "lasts": 52,
+  "dose": "20 light head lifts, 3 sets, 3 days a week, plus shoulder work with dumbbells",
+  "best": "office workers with long-lasting neck pain",
+  "not": "arm weakness or numb hands: get checked first",
+  "say": "Light neck exercises kept up for a year can ease long-lasting neck pain, and heavier ones build more strength.",
+  "src": [
+   [
+    "Active neck muscle training in the treatment of chronic neck pain in women: a randomized controlled trial, 2003",
+    "https://pubmed.ncbi.nlm.nih.gov/12759322/"
+   ]
+  ]
+ },
+ {
+  "way": "endur",
+  "for": "healthy",
+  "where": "light weights with many repeats",
+  "does": "strength",
+  "size": -0.6,
+  "unit": "d",
+  "lo": null,
+  "hi": null,
+  "vs": "other",
+  "degree": "medium",
+  "ev": "strong",
+  "good": 0,
+  "real": "builds as much muscle as heavy weights but 0.60 less top strength",
+  "conv": false,
+  "when": 8,
+  "lasts": null,
+  "dose": "15 to 30 repeats, close to your limit, 2 or 3 days a week",
+  "best": "climbing, rowing, hiking and long days on your feet",
+  "not": "people whose main goal is lifting more once",
+  "say": "Many light repeats build muscle and staying power, but less top strength.",
+  "src": [
+   [
+    "Resistance Training Load Effects on Muscle Hypertrophy and Strength Gain: Systematic Review and Network Meta-analysis, 2021",
+    "https://pubmed.ncbi.nlm.nih.gov/33433148/"
+   ]
+  ]
+ },
+ {
+  "way": "endur",
+  "for": "back",
+  "where": "trunk endurance in women with back pain",
+  "does": "endurance",
+  "size": null,
+  "unit": "d",
+  "lo": null,
+  "hi": null,
+  "vs": "other",
+  "degree": "medium",
+  "ev": "weak",
+  "good": 1,
+  "real": "trunk training raised staying power and eased back pain; it did more than pelvic floor training alone",
+  "conv": false,
+  "when": 8,
+  "lasts": null,
+  "dose": "planks, bridges and back holds, 3 days a week",
+  "best": "a back that gets tired from standing or sitting",
+  "not": "leg weakness or trouble passing urine: see a doctor",
+  "say": "Training the staying power of your trunk can ease a tired, sore back.",
+  "src": [
+   [
+    "The effectiveness of pelvic floor muscle training on lumbar function and muscle performance in sedentary women with lower back pain: a randomized controlled trial, 2025",
+    "https://pubmed.ncbi.nlm.nih.gov/40108595/"
+   ]
+  ]
+ },
+ {
+  "way": "injection",
+  "for": "stiff",
+  "where": "frozen shoulder, first year",
+  "does": "pain",
+  "size": 0.45,
+  "unit": "d",
+  "lo": 0.23,
+  "hi": 0.68,
+  "vs": "no treatment",
+  "degree": "small",
+  "ev": "moderate",
+  "good": 1,
+  "real": "1.0 of 10 points less pain (0.5 to 1.5) in the short term; turned into d with a spread of 2.2",
+  "conv": true,
+  "when": 4,
+  "lasts": 12,
+  "dose": "one steroid injection into the joint, then home exercises",
+  "best": "painful frozen shoulder of less than a year",
+  "not": "sugar disease: blood sugar can rise for days",
+  "say": "A steroid injection early on can ease a painful frozen shoulder for some weeks.",
+  "src": [
+   [
+    "Comparison of Treatments for Frozen Shoulder: A Systematic Review and Meta-analysis, 2020",
+    "https://pubmed.ncbi.nlm.nih.gov/33326025/"
+   ]
+  ]
+ },
+ {
+  "way": "surgery",
+  "for": "stiff",
+  "where": "frozen shoulder, freeing the joint",
+  "does": "function",
+  "size": 0.3,
+  "unit": "d",
+  "lo": 0.07,
+  "hi": 0.54,
+  "vs": "other",
+  "degree": "small",
+  "ev": "strong",
+  "good": 1,
+  "real": "3.1 of 48 points better than physiotherapy at 1 year (0.7 to 5.4), too small to notice for most; more serious harms; turned into d with a spread of 10",
+  "conv": true,
+  "when": 52,
+  "lasts": null,
+  "dose": "only after months without progress",
+  "best": "a shoulder that stays stuck after an injection and exercises",
+  "not": "a first step",
+  "say": "After a year, surgery for a frozen shoulder is barely better than good physiotherapy.",
+  "src": [
+   [
+    "Management of adults with primary frozen shoulder in secondary care (UK FROST): a multicentre, pragmatic, three-arm, superiority randomised clinical trial, 2020",
+    "https://pubmed.ncbi.nlm.nih.gov/33010843/"
+   ]
+  ]
+ },
+ {
+  "way": "mobil_hands",
+  "for": "stiff",
+  "where": "frozen shoulder, hard stretching against gentle use",
+  "does": "function",
+  "size": -26.0,
+  "unit": "pct",
+  "lo": null,
+  "hi": null,
+  "vs": "other",
+  "degree": "medium",
+  "ev": "weak",
+  "good": -1,
+  "real": "89 of 100 reached good function with gentle use within pain limits, 63 of 100 with hard stretching after 2 years; not a random trial",
+  "conv": false,
+  "when": 104,
+  "lasts": null,
+  "dose": "gentle movement within the pain limit",
+  "best": "-",
+  "not": "forcing the shoulder in the painful phase",
+  "say": "A sore frozen shoulder may do better with gentle movement than with hard stretching.",
+  "src": [
+   [
+    "Gentle thawing of the frozen shoulder: a prospective study of supervised neglect versus intensive physical therapy in seventy-seven patients with frozen shoulder syndrome followed up for two years, 2004",
+    "https://pubmed.ncbi.nlm.nih.gov/15383804/"
+   ]
+  ]
+ },
+ {
+  "way": "mobil_hands",
+  "for": "stiff",
+  "where": "frozen shoulder, extra work on the shoulder blade",
+  "does": "range",
+  "size": 0.0,
+  "unit": "d",
+  "lo": null,
+  "hi": null,
+  "vs": "other",
+  "degree": "tiny",
+  "ev": "against",
+  "good": 0,
+  "real": "moving the shoulder blade by hand gave no clear extra range or pain relief",
+  "conv": false,
+  "when": 6,
+  "lasts": null,
+  "dose": "-",
+  "best": "-",
+  "not": "do not pay extra for it",
+  "say": "Hands-on work on the shoulder blade adds little for a frozen shoulder.",
+  "src": [
+   [
+    "Effectiveness of scapular mobilization in patients with primary adhesive capsulitis: A systematic review and meta-analysis, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/37266649/"
+   ]
+  ]
+ },
+ {
+  "way": "mobil_hands",
+  "for": "stiff",
+  "where": "stiff ankle after sprains",
+  "does": "range",
+  "size": 1.02,
+  "unit": "d",
+  "lo": 0.41,
+  "hi": 1.63,
+  "vs": "no treatment",
+  "degree": "large",
+  "ev": "moderate",
+  "good": 1,
+  "real": "1.02 (0.41 to 1.63) more ankle bend and 0.49 better balance; daily function not clearly better",
+  "conv": false,
+  "when": 3,
+  "lasts": null,
+  "dose": "a few sessions over 2 to 4 weeks, then own exercises",
+  "best": "an ankle that does not bend forward since a sprain",
+  "not": "a fresh break",
+  "say": "Hands-on ankle work can give back some bend after old sprains.",
+  "src": [
+   [
+    "Effect of Joint Mobilization in Individuals with Chronic Ankle Instability: A Systematic Review and Meta-Analysis, 2022",
+    "https://pubmed.ncbi.nlm.nih.gov/36135424/"
+   ]
+  ]
+ },
+ {
+  "way": "stretch",
+  "for": "stiff",
+  "where": "joints stuck by illness or long stillness",
+  "does": "range",
+  "size": 0.2,
+  "unit": "d",
+  "lo": 0.0,
+  "hi": 0.3,
+  "vs": "no treatment",
+  "degree": "small",
+  "ev": "against",
+  "good": 0,
+  "real": "about 1 to 2 degrees; too small to matter (high certainty)",
+  "conv": false,
+  "when": 4,
+  "lasts": null,
+  "dose": "-",
+  "best": "-",
+  "not": "do not rely on holding a stretch for joints that are truly stuck",
+  "say": "Holding a stretch hardly helps a joint that got stuck from illness or weeks without moving.",
+  "src": [
+   [
+    "Stretch for the treatment and prevention of contractures, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/28146605/"
+   ]
+  ]
+ },
+ {
+  "way": "range",
+  "for": "stiff",
+  "where": "stiff spine from inflammation",
+  "does": "pain",
+  "size": 0.95,
+  "unit": "d",
+  "lo": 0.27,
+  "hi": 1.64,
+  "vs": "no treatment",
+  "degree": "large",
+  "ev": "weak",
+  "good": 1,
+  "real": "2.1 of 10 points less pain (0.6 to 3.6) and 13 percent better function; turned into d with a spread of 2.2",
+  "conv": true,
+  "when": 12,
+  "lasts": null,
+  "dose": "daily movement and strength work, best in a group",
+  "best": "a stiff inflamed back, next to medicine",
+  "not": "instead of medicine",
+  "say": "Regular exercise eases pain and stiffness of an inflamed spine.",
+  "src": [
+   [
+    "Exercise programmes for ankylosing spondylitis, 2019",
+    "https://pubmed.ncbi.nlm.nih.gov/31578051/"
+   ]
+  ]
+ },
+ {
+  "way": "eccentric",
+  "for": "stiff",
+  "where": "short leg muscles",
+  "does": "range",
+  "size": null,
+  "unit": "d",
+  "lo": null,
+  "hi": null,
+  "vs": "no treatment",
+  "degree": "medium",
+  "ev": "moderate",
+  "good": 1,
+  "real": "all six trials found more range at the hip, knee or ankle after slow lowering work",
+  "conv": false,
+  "when": 6,
+  "lasts": null,
+  "dose": "slow lowering through the full range, 2 or 3 days a week, 6 weeks",
+  "best": "tight hamstrings or calves in active people",
+  "not": "a fresh tear",
+  "say": "Slow lowering exercises make tight leg muscles longer and stronger.",
+  "src": [
+   [
+    "The effects of eccentric training on lower limb flexibility: a systematic review, 2012",
+    "https://pubmed.ncbi.nlm.nih.gov/22522590/"
+   ]
+  ]
+ },
+ {
+  "way": "heat",
+  "for": "stiff",
+  "where": "warming up before stretching",
+  "does": "range",
+  "size": null,
+  "unit": "d",
+  "lo": null,
+  "hi": null,
+  "vs": "other",
+  "degree": "small",
+  "ev": "moderate",
+  "good": 1,
+  "real": "heat plus stretching gave more range than stretching alone",
+  "conv": false,
+  "when": 0,
+  "lasts": null,
+  "dose": "10 to 15 minutes warm, then stretch",
+  "best": "people who stretch cold and stiff muscles",
+  "not": "numb skin, fresh swelling",
+  "say": "Warming a muscle first makes stretching work a bit better.",
+  "src": [
+   [
+    "Do thermal agents affect range of movement and mechanical properties in soft tissues? A systematic review, 2013",
+    "https://pubmed.ncbi.nlm.nih.gov/22885279/"
+   ]
+  ]
+ },
+ {
+  "way": "brace",
+  "for": "stiff",
+  "where": "stiff elbow after an injury",
+  "does": "range",
+  "size": null,
+  "unit": "d",
+  "lo": null,
+  "hi": null,
+  "vs": "other",
+  "degree": "medium",
+  "ev": "moderate",
+  "good": 1,
+  "real": "47 to 49 degrees more movement after 12 months with a stretching splint; both kinds of splint worked the same; no group without a splint",
+  "conv": false,
+  "when": 26,
+  "lasts": 52,
+  "dose": "a few sessions a day for months, set by a hand therapist",
+  "best": "an elbow stuck after a break or operation",
+  "not": "bone growth in the joint",
+  "say": "A stretching splint may win back a lot of elbow movement within a year.",
+  "src": [
+   [
+    "A prospective randomized controlled trial of dynamic versus static progressive elbow splinting for posttraumatic elbow stiffness, 2012",
+    "https://pubmed.ncbi.nlm.nih.gov/22517385/"
+   ]
+  ]
+ },
+ {
+  "way": "strong_slow",
+  "for": "weak",
+  "where": "older adults",
+  "does": "strength",
+  "size": 0.84,
+  "unit": "d",
+  "lo": 0.67,
+  "hi": 1.0,
+  "vs": "no treatment",
+  "degree": "large",
+  "ev": "strong",
+  "good": 1,
+  "real": "0.84 (0.67 to 1.00) stronger; easier to rise from a chair (0.94)",
+  "conv": false,
+  "when": 12,
+  "lasts": null,
+  "dose": "2 or 3 days a week, 2 or 3 sets of 8 to 12, getting heavier",
+  "best": "anyone over 60",
+  "not": "chest pressure or a new break",
+  "say": "Weight training makes older people clearly stronger, and it becomes easier to stand up.",
+  "src": [
+   [
+    "Progressive resistance strength training for improving physical function in older adults, 2009",
+    "https://pubmed.ncbi.nlm.nih.gov/19588334/"
+   ]
+  ]
+ },
+ {
+  "way": "strong_slow",
+  "for": "weak",
+  "where": "very old and frail people",
+  "does": "strength",
+  "size": 113.0,
+  "unit": "pct",
+  "lo": null,
+  "hi": null,
+  "vs": "no treatment",
+  "degree": "large",
+  "ev": "moderate",
+  "good": 1,
+  "real": "113 percent stronger and 12 percent faster walking after 10 weeks at an average age of 87; extra drinks without training did nothing",
+  "conv": false,
+  "when": 10,
+  "lasts": null,
+  "dose": "3 days a week at 80 percent of the best lift, with a trainer",
+  "best": "frail people, also over 90",
+  "not": "alone, without guidance",
+  "say": "Even at 90, muscles can double in strength in ten weeks.",
+  "src": [
+   [
+    "Exercise training and nutritional supplementation for physical frailty in very elderly people, 1994",
+    "https://pubmed.ncbi.nlm.nih.gov/8190152/"
+   ]
+  ]
+ },
+ {
+  "way": "fuel",
+  "for": "weak",
+  "where": "older people, whey protein next to weights",
+  "does": "muscle_growth",
+  "size": 0.24,
+  "unit": "d",
+  "lo": 0.05,
+  "hi": 0.42,
+  "vs": "other",
+  "degree": "small",
+  "ev": "moderate",
+  "good": 1,
+  "real": "0.24 (0.05 to 0.42) more muscle than weights alone",
+  "conv": false,
+  "when": 12,
+  "lasts": null,
+  "dose": "20 to 30 g protein after training or with breakfast",
+  "best": "older people who eat little protein",
+  "not": "kidney disease: ask a doctor first",
+  "say": "Extra protein helps older people gain a little more from weight training.",
+  "src": [
+   [
+    "Effectiveness of Whey Protein Supplementation during Resistance Exercise Training on Skeletal Muscle Mass and Strength in Older People with Sarcopenia: A Systematic Review and Meta-Analysis, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/37571361/"
+   ]
+  ]
+ },
+ {
+  "way": "strong_light",
+  "for": "weak",
+  "where": "light weights with a tight cuff",
+  "does": "strength",
+  "size": 0.52,
+  "unit": "d",
+  "lo": 0.26,
+  "hi": 0.78,
+  "vs": "other",
+  "degree": "medium",
+  "ev": "moderate",
+  "good": 1,
+  "real": "0.52 (0.26 to 0.78) more strength than light weights without a cuff; heavy weights still do more",
+  "conv": false,
+  "when": 6,
+  "lasts": null,
+  "dose": "20 to 30 percent of your best, 30 then 15, 15, 15 repeats, with a trained person",
+  "best": "people who may not lift heavy yet",
+  "not": "clots, heart or vessel disease, pregnancy",
+  "say": "Light weights with a special cuff can build strength when heavy ones are not possible.",
+  "src": [
+   [
+    "Blood flow restriction training in clinical musculoskeletal rehabilitation: a systematic review and meta-analysis, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/28259850/"
+   ]
+  ]
+ },
+ {
+  "way": "strong_slow",
+  "for": "weak",
+  "where": "weak side after a stroke",
+  "does": "strength",
+  "size": 0.33,
+  "unit": "d",
+  "lo": 0.13,
+  "hi": 0.54,
+  "vs": "no treatment",
+  "degree": "small",
+  "ev": "moderate",
+  "good": 1,
+  "real": "0.33 (0.13 to 0.54) stronger, 0.32 better in daily activity, no more stiffness",
+  "conv": false,
+  "when": 8,
+  "lasts": null,
+  "dose": "2 or 3 days a week, getting heavier",
+  "best": "people with some movement left on the weak side",
+  "not": "the first days after a stroke without a therapist",
+  "say": "Strength training after a stroke helps and does not make muscles stiffer.",
+  "src": [
+   [
+    "Strengthening interventions increase strength and improve activity after stroke: a systematic review, 2006",
+    "https://pubmed.ncbi.nlm.nih.gov/17132118/"
+   ]
+  ]
+ },
+ {
+  "way": "strong_slow",
+  "for": "weak",
+  "where": "pain around the kneecap, hip and knee work",
+  "does": "function",
+  "size": 1.4,
+  "unit": "d",
+  "lo": 0.03,
+  "hi": 2.8,
+  "vs": "no treatment",
+  "degree": "large",
+  "ev": "moderate",
+  "good": 1,
+  "real": "1.4 better function and 3.3 of 10 less pain than no training; hip and knee together beat knee alone (1.5 points less pain)",
+  "conv": false,
+  "when": 6,
+  "lasts": null,
+  "dose": "hip and thigh exercises, 3 days a week, 6 weeks",
+  "best": "pain around the kneecap on stairs or with squats",
+  "not": "a locked or swollen knee",
+  "say": "Training hip and thigh together eases pain around the kneecap better than the thigh alone.",
+  "src": [
+   [
+    "Hip and Knee Strengthening Is More Effective Than Knee Strengthening Alone for Reducing Pain and Improving Activity in Individuals With Patellofemoral Pain: A Systematic Review With Meta-analysis, 2018",
+    "https://pubmed.ncbi.nlm.nih.gov/29034800/"
+   ]
+  ]
+ },
+ {
+  "way": "strong_light",
+  "for": "healthy",
+  "where": "foot muscles in runners",
+  "does": "injury_risk",
+  "size": 0.41,
+  "unit": "hr",
+  "lo": 0.28,
+  "hi": 0.51,
+  "vs": "no treatment",
+  "degree": "large",
+  "ev": "weak",
+  "good": 1,
+  "real": "runners without foot training were 2.42 times as likely to get hurt within a year (shown here the other way round)",
+  "conv": false,
+  "when": 26,
+  "lasts": 52,
+  "dose": "foot and ankle exercises 3 times a week for 8 weeks, then kept up at home",
+  "best": "people who run regularly",
+  "not": "a fresh foot injury",
+  "say": "Strong foot muscles may lower the chance of running injuries.",
+  "src": [
+   [
+    "Foot Core Training to Prevent Running-Related Injuries: A Survival Analysis of a Single-Blind, Randomized Controlled Trial, 2020",
+    "https://pubmed.ncbi.nlm.nih.gov/33156692/"
+   ]
+  ]
+ },
+ {
+  "way": "strong_slow",
+  "for": "bone",
+  "where": "heavy lifts and jumps after menopause, spine",
+  "does": "bone",
+  "size": 4.1,
+  "unit": "pct",
+  "lo": null,
+  "hi": null,
+  "vs": "other",
+  "degree": "large",
+  "ev": "moderate",
+  "good": 1,
+  "real": "spine bone up 2.9 percent against 1.2 percent loss with light home exercise in 8 months; at the hip 0.3 up against 1.9 down",
+  "conv": false,
+  "when": 35,
+  "lasts": null,
+  "dose": "2 days of 30 minutes a week, 5 sets of 5 heavy repeats with a coach, plus landings",
+  "best": "women with thin bones and a coach at hand",
+  "not": "a recent spine break, or without coaching",
+  "say": "Heavy lifting with good coaching can make thin bones stronger.",
+  "src": [
+   [
+    "High-Intensity Resistance and Impact Training Improves Bone Mineral Density and Physical Function in Postmenopausal Women With Osteopenia and Osteoporosis: The LIFTMOR Randomized Controlled Trial, 2018",
+    "https://pubmed.ncbi.nlm.nih.gov/28975661/"
+   ]
+  ]
+ },
+ {
+  "way": "strong_slow",
+  "for": "bone",
+  "where": "after menopause, all kinds of training",
+  "does": "bone",
+  "size": 3.2,
+  "unit": "pct",
+  "lo": 1.8,
+  "hi": 4.6,
+  "vs": "no treatment",
+  "degree": "medium",
+  "ev": "moderate",
+  "good": 1,
+  "real": "mixed training kept 3.2 percent more spine bone (1.8 to 4.6); leg strength work 1.0 percent more at the hip; breaks not clearly fewer (0.61, 0.23 to 1.64)",
+  "conv": false,
+  "when": 52,
+  "lasts": null,
+  "dose": "strength plus weight-bearing work, 2 or 3 days a week, for a year or longer",
+  "best": "women after menopause",
+  "not": "in place of medicine when bones are very thin",
+  "say": "A year of mixed strength training slows bone loss after menopause.",
+  "src": [
+   [
+    "Exercise for preventing and treating osteoporosis in postmenopausal women, 2011",
+    "https://pubmed.ncbi.nlm.nih.gov/21735380/"
+   ]
+  ]
+ },
+ {
+  "way": "power",
+  "for": "bone",
+  "where": "jumping before menopause, hip",
+  "does": "bone",
+  "size": 1.7,
+  "unit": "pct",
+  "lo": null,
+  "hi": null,
+  "vs": "no treatment",
+  "degree": "small",
+  "ev": "moderate",
+  "good": 1,
+  "real": "0.017 g/cm2 more bone at the hip, about 1.7 percent on a usual hip value; no clear gain at the spine",
+  "conv": true,
+  "when": 26,
+  "lasts": null,
+  "dose": "10 to 100 jumps a day, 3 to 7 days a week, for 6 months",
+  "best": "healthy women before menopause",
+  "not": "thin bones, leaking or sore joints: ask first",
+  "say": "Some daily jumps can make hip bones a little stronger in younger women.",
+  "src": [
+   [
+    "Efficiency of jumping exercise in improving bone mineral density among premenopausal women: a meta-analysis, 2014",
+    "https://pubmed.ncbi.nlm.nih.gov/24981245/"
+   ]
+  ]
+ },
+ {
+  "way": "walk",
+  "for": "bone",
+  "where": "walking alone after menopause",
+  "does": "bone",
+  "size": 0.0,
+  "unit": "pct",
+  "lo": null,
+  "hi": null,
+  "vs": "no treatment",
+  "degree": null,
+  "ev": "against",
+  "good": 0,
+  "real": "no clear gain at the spine or hip in all trials together; a small gain at the hip only after more than 6 months",
+  "conv": false,
+  "when": 52,
+  "lasts": null,
+  "dose": "-",
+  "best": "keep walking for heart, mood and legs",
+  "not": "do not count on it alone for bone",
+  "say": "Walking is good for you, but alone it does little for your bones.",
+  "src": [
+   [
+    "Effects of walking on the preservation of bone mineral density in perimenopausal and postmenopausal women: a systematic review and meta-analysis, 2013",
+    "https://pubmed.ncbi.nlm.nih.gov/24149921/"
+   ]
+  ]
+ },
+ {
+  "way": "fuel",
+  "for": "bone",
+  "where": "calcium or vitamin D pills, older people at home",
+  "does": "injury_risk",
+  "size": 1.21,
+  "unit": "rr",
+  "lo": 0.99,
+  "hi": 1.47,
+  "vs": "sham",
+  "degree": "tiny",
+  "ev": "against",
+  "good": 0,
+  "real": "no fewer hip breaks with vitamin D (1.21, 0.99 to 1.47) or calcium (1.53, 0.97 to 2.42)",
+  "conv": false,
+  "when": null,
+  "lasts": null,
+  "dose": "-",
+  "best": "people with a proven lack, on advice of a doctor",
+  "not": "as a way to prevent breaks in people without a lack",
+  "say": "Calcium or vitamin D pills do not prevent breaks in most older people living at home.",
+  "src": [
+   [
+    "Association Between Calcium or Vitamin D Supplementation and Fracture Incidence in Community-Dwelling Older Adults: A Systematic Review and Meta-analysis, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/29279934/"
+   ]
+  ]
+ },
+ {
+  "way": "fuel",
+  "for": "bone",
+  "where": "enough protein",
+  "does": "bone",
+  "size": 0.52,
+  "unit": "pct",
+  "lo": 0.06,
+  "hi": 0.97,
+  "vs": "other",
+  "degree": "tiny",
+  "ev": "weak",
+  "good": 1,
+  "real": "0.5 percent more spine bone with more protein (0.06 to 0.97); no change at the hip",
+  "conv": false,
+  "when": 52,
+  "lasts": null,
+  "dose": "about 1 to 1.2 g per kg a day",
+  "best": "older people who eat little",
+  "not": null,
+  "say": "Enough protein may help the spine keep a little more bone, and it does no harm to bones.",
+  "src": [
+   [
+    "Dietary protein and bone health: a systematic review and meta-analysis from the National Osteoporosis Foundation, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/28404575/"
+   ]
+  ]
+ },
+ {
+  "way": "medicine",
+  "for": "bone",
+  "where": "thin bones after menopause",
+  "does": "injury_risk",
+  "size": 0.55,
+  "unit": "rr",
+  "lo": 0.45,
+  "hi": 0.67,
+  "vs": "sham",
+  "degree": "medium",
+  "ev": "strong",
+  "good": 1,
+  "real": "45 percent fewer spine breaks (0.55, 0.45 to 0.67) and 53 percent fewer hip breaks in women who already have thin bones or a break",
+  "conv": false,
+  "when": 52,
+  "lasts": null,
+  "dose": "tablet once a week, on advice of a doctor",
+  "best": "women with thin bones or a break from a small fall",
+  "not": "kidney disease or trouble swallowing: tell the doctor",
+  "say": "Bone medicine can nearly halve spine breaks when bones are thin.",
+  "src": [
+   [
+    "Alendronate for the primary and secondary prevention of osteoporotic fractures in postmenopausal women, 2008",
+    "https://pubmed.ncbi.nlm.nih.gov/18253985/"
+   ]
+  ]
+ },
+ {
+  "way": "brace",
+  "for": "bone",
+  "where": "stress break of the shin",
+  "does": "return",
+  "size": null,
+  "unit": "d",
+  "lo": null,
+  "hi": null,
+  "vs": "other",
+  "degree": "medium",
+  "ev": "weak",
+  "good": 1,
+  "real": "33 days sooner back to full activity (23 to 44) with an air brace; three small, very different trials",
+  "conv": false,
+  "when": 6,
+  "lasts": null,
+  "dose": "air brace while walking, with a pause from running",
+  "best": "a stress break of the shin",
+  "not": "a break at the front of the shin or hip: see a doctor now",
+  "say": "An air brace may bring you back sooner from a stress break of the shin.",
+  "src": [
+   [
+    "Interventions for preventing and treating stress fractures and stress reactions of bone of the lower limbs in young adults, 2005",
+    "https://pubmed.ncbi.nlm.nih.gov/15846606/"
+   ]
+  ]
+ },
+ {
+  "way": "surgery",
+  "for": "bone",
+  "where": "cement in a broken vertebra",
+  "does": "pain",
+  "size": 0.27,
+  "unit": "d",
+  "lo": 0.09,
+  "hi": 0.45,
+  "vs": "sham",
+  "degree": "small",
+  "ev": "against",
+  "good": 0,
+  "real": "0.6 of 10 points less pain than a fake operation (0.2 to 1.0), below what people notice",
+  "conv": true,
+  "when": 4,
+  "lasts": null,
+  "dose": "-",
+  "best": "-",
+  "not": "most people with a recent spine break",
+  "say": "Cement in a broken vertebra helps little more than a fake operation.",
+  "src": [
+   [
+    "Percutaneous vertebroplasty for osteoporotic vertebral compression fracture, 2018",
+    "https://pubmed.ncbi.nlm.nih.gov/29618171/"
+   ]
+  ]
+ },
+ {
+  "way": "smoke_stop",
+  "for": "bone",
+  "where": "healing after a break",
+  "does": "recovery",
+  "size": 0.54,
+  "unit": "rr",
+  "lo": null,
+  "hi": null,
+  "vs": "other",
+  "degree": "medium",
+  "ev": "weak",
+  "good": 1,
+  "real": "smokers had 1.85 times the risk that a break did not heal and 2.1 times the risk of infection after the operation; shown here the other way round, seen in groups, not in trials",
+  "conv": false,
+  "when": 12,
+  "lasts": null,
+  "dose": "stop as early as possible",
+  "best": "smokers with a break or a planned operation",
+  "not": null,
+  "say": "Not smoking gives a broken bone a better chance to heal.",
+  "src": [
+   [
+    "Fracture, nonunion and postoperative infection risk in the smoking orthopaedic patient: a systematic review and meta-analysis, 2021",
+    "https://pubmed.ncbi.nlm.nih.gov/34909221/"
+   ]
+  ]
+ },
+ {
+  "way": "control",
+  "for": "bone",
+  "where": "fewer breaks from falls",
+  "does": "injury_risk",
+  "size": 0.39,
+  "unit": "rr",
+  "lo": 0.22,
+  "hi": 0.66,
+  "vs": "no treatment",
+  "degree": "large",
+  "ev": "moderate",
+  "good": 1,
+  "real": "61 percent fewer falls with a break (0.39, 0.22 to 0.66) with fall prevention exercise",
+  "conv": false,
+  "when": 26,
+  "lasts": 52,
+  "dose": "balance and leg strength, 3 hours a week",
+  "best": "older people who fell before or have thin bones",
+  "not": null,
+  "say": "Balance and leg training can prevent breaks by preventing falls.",
+  "src": [
+   [
+    "The effect of fall prevention exercise programmes on fall induced injuries in community dwelling older adults: systematic review and meta-analysis of randomised controlled trials, 2013",
+    "https://pubmed.ncbi.nlm.nih.gov/24169944/"
+   ]
+  ]
+ },
+ {
+  "way": "aerobic",
+  "for": "widespread pain",
+  "where": "fibromyalgia",
+  "does": "pain",
+  "size": 0.5,
+  "unit": "d",
+  "lo": 0.17,
+  "hi": 0.83,
+  "vs": "no treatment",
+  "degree": "medium",
+  "ev": "weak",
+  "good": 1,
+  "real": "11 of 100 points less pain (4 to 18), 8 points better quality of life; turned into d with a spread of 22",
+  "conv": true,
+  "when": 12,
+  "lasts": 24,
+  "dose": "2 or 3 days a week, start with 10 minutes, build up to 30",
+  "best": "people with pain all over who can start very gently",
+  "not": "a sudden big jump in activity",
+  "say": "Gentle cardio, built up slowly, can ease pain all over the body.",
+  "src": [
+   [
+    "Aerobic exercise training for adults with fibromyalgia, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/28636204/"
+   ]
+  ]
+ },
+ {
+  "way": "range",
+  "for": "widespread pain",
+  "where": "exercise in warm water",
+  "does": "pain",
+  "size": 0.3,
+  "unit": "d",
+  "lo": 0.11,
+  "hi": 0.49,
+  "vs": "no treatment",
+  "degree": "small",
+  "ev": "weak",
+  "good": 1,
+  "real": "6.6 of 100 points less pain (2.5 to 10.7), 18 points less stiffness; turned into d with a spread of 22",
+  "conv": true,
+  "when": 12,
+  "lasts": null,
+  "dose": "2 or 3 times a week in warm water",
+  "best": "people for whom exercise on land hurts too much",
+  "not": "open wounds or heart failure without advice",
+  "say": "Moving in warm water can ease stiffness and some of the pain.",
+  "src": [
+   [
+    "Aquatic exercise training for fibromyalgia, 2014",
+    "https://pubmed.ncbi.nlm.nih.gov/25350761/"
+   ]
+  ]
+ },
+ {
+  "way": "stretch",
+  "for": "widespread pain",
+  "where": "stretching against cardio",
+  "does": "pain",
+  "size": -0.21,
+  "unit": "d",
+  "lo": null,
+  "hi": null,
+  "vs": "other",
+  "degree": "small",
+  "ev": "weak",
+  "good": 0,
+  "real": "5 of 100 points more pain than with cardio, not a clear difference; very low certainty",
+  "conv": true,
+  "when": 12,
+  "lasts": null,
+  "dose": "as a gentle start only",
+  "best": "days when more is not possible",
+  "not": "as the only exercise",
+  "say": "For pain all over, stretching alone is no better than cardio, and maybe a bit worse.",
+  "src": [
+   [
+    "Flexibility exercise training for adults with fibromyalgia, 2019",
+    "https://pubmed.ncbi.nlm.nih.gov/31476271/"
+   ]
+  ]
+ },
+ {
+  "way": "range",
+  "for": "widespread pain",
+  "where": "tai chi against cardio",
+  "does": "function",
+  "size": 0.28,
+  "unit": "d",
+  "lo": 0.03,
+  "hi": 0.52,
+  "vs": "other",
+  "degree": "small",
+  "ev": "moderate",
+  "good": 1,
+  "real": "5.5 of 100 points better than cardio (0.6 to 10.4) at 24 weeks; turned into d with a spread of 20",
+  "conv": true,
+  "when": 24,
+  "lasts": 52,
+  "dose": "1 or 2 lessons a week for 24 weeks plus home practice",
+  "best": "people who like calm, flowing movement",
+  "not": null,
+  "say": "Tai chi can help at least as much as cardio for pain all over the body.",
+  "src": [
+   [
+    "Effect of tai chi versus aerobic exercise for fibromyalgia: comparative effectiveness randomized controlled trial, 2018",
+    "https://pubmed.ncbi.nlm.nih.gov/29563100/"
+   ]
+  ]
+ },
+ {
+  "way": "interval",
+  "for": "widespread pain",
+  "where": "hard intervals against steady cardio",
+  "does": "function",
+  "size": -0.05,
+  "unit": "d",
+  "lo": null,
+  "hi": null,
+  "vs": "other",
+  "degree": "tiny",
+  "ev": "against",
+  "good": 0,
+  "real": "no difference (1 of 100 points, -10 to 12); both were about 16 points better than no exercise",
+  "conv": true,
+  "when": 6,
+  "lasts": null,
+  "dose": "pick the kind you can keep up",
+  "best": "people who like short hard work",
+  "not": null,
+  "say": "For pain all over, hard intervals are no better than steady cardio; both help.",
+  "src": [
+   [
+    "Effectiveness of High-Intensity Interval Training vs Moderate-Intensity Continuous Training in Patients With Fibromyalgia: A Pilot Randomized Controlled Trial, 2020",
+    "https://pubmed.ncbi.nlm.nih.gov/32585169/"
+   ]
+  ]
+ },
+ {
+  "way": "talk",
+  "for": "widespread pain",
+  "where": "fibromyalgia",
+  "does": "pain",
+  "size": 0.29,
+  "unit": "d",
+  "lo": 0.17,
+  "hi": 0.49,
+  "vs": "other",
+  "degree": "small",
+  "ev": "moderate",
+  "good": 1,
+  "real": "0.29 less pain (0.17 to 0.49), 0.40 half a year later; 0.33 better mood",
+  "conv": false,
+  "when": 10,
+  "lasts": 26,
+  "dose": "about 10 weekly talks with homework",
+  "best": "people whose mood or fear makes pain worse",
+  "not": null,
+  "say": "Talking therapy can ease pain a little, and the gain often lasts.",
+  "src": [
+   [
+    "Cognitive behavioural therapies for fibromyalgia, 2013",
+    "https://pubmed.ncbi.nlm.nih.gov/24018611/"
+   ]
+  ]
+ },
+ {
+  "way": "talk",
+  "for": "widespread pain",
+  "where": "long-lasting pain, against another active treatment",
+  "does": "pain",
+  "size": 0.09,
+  "unit": "d",
+  "lo": 0.01,
+  "hi": 0.17,
+  "vs": "other",
+  "degree": "tiny",
+  "ev": "strong",
+  "good": 0,
+  "real": "0.09 less pain (0.01 to 0.17), 0.12 less trouble in daily life",
+  "conv": false,
+  "when": 10,
+  "lasts": null,
+  "dose": "about 10 talks",
+  "best": "coping and mood",
+  "not": "as a way to switch pain off",
+  "say": "Talking therapy helps you live with pain more than it lowers the pain itself.",
+  "src": [
+   [
+    "Psychological therapies for the management of chronic pain (excluding headache) in adults, 2020",
+    "https://pubmed.ncbi.nlm.nih.gov/32794606/"
+   ]
+  ]
+ },
+ {
+  "way": "teach",
+  "for": "widespread pain",
+  "where": "learning how pain works, next to other care",
+  "does": "pain",
+  "size": 1.05,
+  "unit": "d",
+  "lo": 0.7,
+  "hi": 1.4,
+  "vs": "other",
+  "degree": "medium",
+  "ev": "weak",
+  "good": 1,
+  "real": "1.05 less pain (0.70 to 1.40), but few and small trials; the true effect is likely smaller",
+  "conv": false,
+  "when": 8,
+  "lasts": 12,
+  "dose": "a few lessons together with exercise",
+  "best": "people who fear that movement does damage",
+  "not": "alone, without exercise",
+  "say": "Learning how pain works, together with exercise, can lower pain and worry.",
+  "src": [
+   [
+    "Efficacy of adding pain neuroscience education to a multimodal treatment in fibromyalgia: A systematic review and meta-analysis, 2022",
+    "https://pubmed.ncbi.nlm.nih.gov/35061337/"
+   ]
+  ]
+ },
+ {
+  "way": "sleep",
+  "for": "widespread pain",
+  "where": "sleep training for long-lasting pain",
+  "does": "pain",
+  "size": 0.2,
+  "unit": "d",
+  "lo": null,
+  "hi": null,
+  "vs": "other",
+  "degree": "small",
+  "ev": "moderate",
+  "good": 1,
+  "real": "0.20 less pain and 0.89 better sleep; about 58 of 100 do better on pain than without it",
+  "conv": false,
+  "when": 8,
+  "lasts": 26,
+  "dose": "4 to 8 lessons of sleep training (fixed rise time, less time awake in bed)",
+  "best": "people with pain who sleep badly",
+  "not": "sleep apnoea or epilepsy: ask a doctor first",
+  "say": "Better sleep habits help sleep a lot and pain a little.",
+  "src": [
+   [
+    "Cognitive behavioral therapy for insomnia in patients with chronic pain - A systematic review and meta-analysis of randomized controlled trials, 2021",
+    "https://pubmed.ncbi.nlm.nih.gov/33610967/"
+   ]
+  ]
+ },
+ {
+  "way": "massage_hands",
+  "for": "widespread pain",
+  "where": "five weeks or longer",
+  "does": "pain",
+  "size": 0.62,
+  "unit": "d",
+  "lo": 0.05,
+  "hi": 1.2,
+  "vs": "no treatment",
+  "degree": "medium",
+  "ev": "weak",
+  "good": 1,
+  "real": "0.62 less pain (0.05 to 1.20), 0.49 better mood; no clear effect on sleep",
+  "conv": false,
+  "when": 5,
+  "lasts": null,
+  "dose": "gentle massage 1 or 2 times a week for at least 5 weeks",
+  "best": "people who relax well with touch",
+  "not": "deep pressure that leaves you sore for days",
+  "say": "Gentle massage for some weeks can ease pain all over the body.",
+  "src": [
+   [
+    "Massage therapy for fibromyalgia: a systematic review and meta-analysis of randomized controlled trials, 2014",
+    "https://pubmed.ncbi.nlm.nih.gov/24586677/"
+   ]
+  ]
+ },
+ {
+  "way": "heat",
+  "for": "widespread pain",
+  "where": "warm baths",
+  "does": "pain",
+  "size": 0.42,
+  "unit": "d",
+  "lo": 0.24,
+  "hi": 0.61,
+  "vs": "no treatment",
+  "degree": "small",
+  "ev": "moderate",
+  "good": 1,
+  "real": "0.42 less pain (0.24 to 0.61)",
+  "conv": false,
+  "when": 3,
+  "lasts": 12,
+  "dose": "20 minutes in warm water, several times a week for 2 to 3 weeks",
+  "best": "people who feel better with warmth",
+  "not": "heart failure, open wounds or pregnancy without advice",
+  "say": "Warm baths can ease pain all over the body a bit.",
+  "src": [
+   [
+    "Therapeutic benefit of balneotherapy and hydrotherapy in the management of fibromyalgia syndrome: a qualitative systematic review and meta-analysis of randomized controlled trials, 2014",
+    "https://pubmed.ncbi.nlm.nih.gov/25000940/"
+   ]
+  ]
+ },
+ {
+  "way": "relax",
+  "for": "widespread pain",
+  "where": "mindfulness course",
+  "does": "pain",
+  "size": 0.23,
+  "unit": "d",
+  "lo": 0.01,
+  "hi": 0.46,
+  "vs": "usual care",
+  "degree": "small",
+  "ev": "weak",
+  "good": 1,
+  "real": "0.23 less pain (0.01 to 0.46) and 0.35 better quality of life",
+  "conv": false,
+  "when": 8,
+  "lasts": null,
+  "dose": "8 weekly lessons plus daily practice",
+  "best": "people with much stress",
+  "not": null,
+  "say": "Mindfulness may ease pain a little and help you feel better.",
+  "src": [
+   [
+    "A systematic review and meta-analysis of mindfulness-based stress reduction for the fibromyalgia syndrome, 2013",
+    "https://pubmed.ncbi.nlm.nih.gov/24290038/"
+   ]
+  ]
+ },
+ {
+  "way": "weight",
+  "for": "widespread pain",
+  "where": "people with a larger body",
+  "does": "function",
+  "size": null,
+  "unit": "d",
+  "lo": null,
+  "hi": null,
+  "vs": "no treatment",
+  "degree": "small",
+  "ev": "weak",
+  "good": 1,
+  "real": "one trial: better score for daily life, fewer sore spots, better mood and sleep after weight loss in 6 months",
+  "conv": false,
+  "when": 26,
+  "lasts": null,
+  "dose": "slow weight loss with a dietitian",
+  "best": "people in a larger body who want to lose weight",
+  "not": "people who eat too little already",
+  "say": "Losing some weight can make pain all over the body easier to live with.",
+  "src": [
+   [
+    "Effect of weight reduction on the quality of life in obese patients with fibromyalgia syndrome: a randomized controlled trial, 2012",
+    "https://pubmed.ncbi.nlm.nih.gov/22948223/"
+   ]
+  ]
+ },
+ {
+  "way": "medicine",
+  "for": "widespread pain",
+  "where": "pregabalin",
+  "does": "pain",
+  "size": 1.8,
+  "unit": "rr",
+  "lo": 1.4,
+  "hi": 2.1,
+  "vs": "sham",
+  "degree": "medium",
+  "ev": "strong",
+  "good": 1,
+  "real": "1.8 times as many people had half as much pain (1.4 to 2.1); that is about 1 extra person in 10",
+  "conv": false,
+  "when": 12,
+  "lasts": null,
+  "dose": "tablets from a doctor",
+  "best": "people who sleep badly from the pain",
+  "not": "dizziness, weight gain, driving",
+  "say": "Some people get clear relief from a nerve pain medicine, most do not.",
+  "src": [
+   [
+    "Pregabalin for pain in fibromyalgia in adults, 2016",
+    "https://pubmed.ncbi.nlm.nih.gov/27684492/"
+   ]
+  ]
+ },
+ {
+  "way": "antiinf",
+  "for": "widespread pain",
+  "where": "fibromyalgia",
+  "does": "pain",
+  "size": 0.0,
+  "unit": "d",
+  "lo": null,
+  "hi": null,
+  "vs": "sham",
+  "degree": "tiny",
+  "ev": "against",
+  "good": 0,
+  "real": "six trials, 292 people: no better than a fake pill",
+  "conv": false,
+  "when": 6,
+  "lasts": null,
+  "dose": "-",
+  "best": "-",
+  "not": "pain all over the body without swelling",
+  "say": "Anti-inflammatory tablets do not help pain all over the body.",
+  "src": [
+   [
+    "Oral nonsteroidal anti-inflammatory drugs for fibromyalgia in adults, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/28349517/"
+   ]
+  ]
+ },
+ {
+  "way": "control",
+  "for": "after injury",
+  "where": "after a sprained ankle, preventing the next one",
+  "does": "injury_risk",
+  "size": 0.64,
+  "unit": "rr",
+  "lo": 0.51,
+  "hi": 0.81,
+  "vs": "no treatment",
+  "degree": "medium",
+  "ev": "strong",
+  "good": 1,
+  "real": "36 percent fewer new sprains (0.64, 0.51 to 0.81)",
+  "conv": false,
+  "when": 8,
+  "lasts": 52,
+  "dose": "one-leg balance, 3 times a week, 10 minutes, at least 8 weeks",
+  "best": "anyone who sprained an ankle",
+  "not": "standing on it in the first days when it cannot take weight",
+  "say": "Balance practice after a sprain prevents about one in three new sprains.",
+  "src": [
+   [
+    "The effectiveness of proprioceptive training in preventing ankle sprains in sporting populations: a systematic review and meta-analysis, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/24831756/"
+   ]
+  ]
+ },
+ {
+  "way": "range",
+  "for": "after injury",
+  "where": "sprained ankle, moving in the first week",
+  "does": "function",
+  "size": null,
+  "unit": "d",
+  "lo": null,
+  "hi": null,
+  "vs": "other",
+  "degree": "small",
+  "ev": "moderate",
+  "good": 1,
+  "real": "5.3 of 80 points better leg function after 1 week and 4.9 after 2 weeks, and more walking",
+  "conv": false,
+  "when": 1,
+  "lasts": 2,
+  "dose": "gentle ankle circles and bends 3 times a day for 20 minutes from the first days",
+  "best": "a light or middle sprain",
+  "not": "a break, or no weight possible at all",
+  "say": "Moving a sprained ankle early gets you walking better within a week.",
+  "src": [
+   [
+    "Effect of accelerated rehabilitation on function after ankle sprain: randomised controlled trial, 2010",
+    "https://pubmed.ncbi.nlm.nih.gov/20457737/"
+   ]
+  ]
+ },
+ {
+  "way": "protect",
+  "for": "after injury",
+  "where": "sprained ankle, cast against early use",
+  "does": "return",
+  "size": 0.54,
+  "unit": "rr",
+  "lo": 0.35,
+  "hi": 0.82,
+  "vs": "other",
+  "degree": "medium",
+  "ev": "moderate",
+  "good": -1,
+  "real": "with early use 1.86 times as many people went back to sport (1.22 to 2.86; shown here the other way round), and work was possible 8 days sooner than with a cast",
+  "conv": false,
+  "when": 1,
+  "lasts": null,
+  "dose": "a few days at most, for a very bad sprain",
+  "best": "a very bad sprain that takes no weight",
+  "not": "most sprains",
+  "say": "Weeks in a cast are not better for most ankle sprains; early use is.",
+  "src": [
+   [
+    "Immobilisation and functional treatment for acute lateral ankle ligament injuries in adults, 2002",
+    "https://pubmed.ncbi.nlm.nih.gov/12137710/"
+   ]
+  ]
+ },
+ {
+  "way": "aerobic",
+  "for": "after injury",
+  "where": "concussion in young athletes",
+  "does": "return",
+  "size": 24.0,
+  "unit": "pct",
+  "lo": null,
+  "hi": null,
+  "vs": "other",
+  "degree": null,
+  "ev": "moderate",
+  "good": 1,
+  "real": "recovered in 13 days with light cardio against 17 days with stretching",
+  "conv": false,
+  "when": 2,
+  "lasts": null,
+  "dose": "20 minutes a day on a bike or treadmill below the level that brings on complaints, from about day 3",
+  "best": "teens with a sports concussion",
+  "not": "getting worse, vomiting, confusion: emergency care",
+  "say": "After a concussion, light cardio from the first week can speed up recovery.",
+  "src": [
+   [
+    "Early Subthreshold Aerobic Exercise for Sport-Related Concussion: A Randomized Clinical Trial, 2019",
+    "https://pubmed.ncbi.nlm.nih.gov/30715132/"
+   ]
+  ]
+ },
+ {
+  "way": "rest_short",
+  "for": "after injury",
+  "where": "strict rest after a concussion",
+  "does": "recovery",
+  "size": 0.0,
+  "unit": "d",
+  "lo": null,
+  "hi": null,
+  "vs": "usual care",
+  "degree": "tiny",
+  "ev": "against",
+  "good": 0,
+  "real": "five days of strict rest did not help and led to more reported complaints than 1 to 2 days",
+  "conv": false,
+  "when": 2,
+  "lasts": null,
+  "dose": "1 or 2 quiet days, then build up",
+  "best": "the first day or two",
+  "not": "more than 2 days in a dark room",
+  "say": "Long strict rest after a concussion does not help.",
+  "src": [
+   [
+    "Benefits of strict rest after acute concussion: a randomized controlled trial, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/25560444/"
+   ]
+  ]
+ },
+ {
+  "way": "surgery",
+  "for": "after injury",
+  "where": "torn front knee ligament, early operation or training first",
+  "does": "function",
+  "size": 0.01,
+  "unit": "d",
+  "lo": null,
+  "hi": null,
+  "vs": "other",
+  "degree": "tiny",
+  "ev": "strong",
+  "good": 0,
+  "real": "no difference at 2 years (0.2 of 100 points) or 5 years (2.0); half of the training group never needed the operation",
+  "conv": false,
+  "when": 104,
+  "lasts": 260,
+  "dose": "training first, operation later if the knee keeps giving way",
+  "best": "a knee that gives way again and again, or a stuck knee",
+  "not": "a rushed choice in the first weeks",
+  "say": "With a torn knee ligament, starting with training works as well for many as an early operation.",
+  "src": [
+   [
+    "Treatment for acute anterior cruciate ligament tear: five year outcome of randomised trial, 2013",
+    "https://pubmed.ncbi.nlm.nih.gov/23349407/"
+   ],
+   [
+    "A randomized trial of treatment for acute anterior cruciate ligament tears, 2010",
+    "https://pubmed.ncbi.nlm.nih.gov/20660401/"
+   ]
+  ]
+ },
+ {
+  "way": "surgery",
+  "for": "after injury",
+  "where": "worn meniscus tear, keyhole operation",
+  "does": "function",
+  "size": 0.05,
+  "unit": "d",
+  "lo": null,
+  "hi": null,
+  "vs": "other",
+  "degree": "tiny",
+  "ev": "against",
+  "good": 0,
+  "real": "no difference at 2 years (0.9 of 100 points, -4.3 to 6.1); exercise gave stronger thighs",
+  "conv": false,
+  "when": 104,
+  "lasts": null,
+  "dose": "12 weeks of training first",
+  "best": "a knee that is truly stuck",
+  "not": "most tears from wear in middle age",
+  "say": "For a worn meniscus, exercise works as well as an operation.",
+  "src": [
+   [
+    "Exercise therapy versus arthroscopic partial meniscectomy for degenerative meniscal tear in middle aged patients: randomised controlled trial with two year follow-up, 2016",
+    "https://pubmed.ncbi.nlm.nih.gov/27440192/"
+   ]
+  ]
+ },
+ {
+  "way": "surgery",
+  "for": "after injury",
+  "where": "torn Achilles tendon",
+  "does": "relapse",
+  "size": 0.43,
+  "unit": "rr",
+  "lo": 0.31,
+  "hi": 0.6,
+  "vs": "other",
+  "degree": "large",
+  "ev": "moderate",
+  "good": 1,
+  "real": "2.3 against 3.9 of 100 tore again (0.43); but more infections with an operation, and no clear difference when early movement was used",
+  "conv": false,
+  "when": 52,
+  "lasts": null,
+  "dose": "talk it over within days",
+  "best": "young, very active people",
+  "not": "smokers and people with diabetes heal worse",
+  "say": "An operation lowers the small chance of a second tear, but brings its own risks.",
+  "src": [
+   [
+    "Operative treatment versus nonoperative treatment of Achilles tendon ruptures: systematic review and meta-analysis, 2019",
+    "https://pubmed.ncbi.nlm.nih.gov/30617123/"
+   ]
+  ]
+ },
+ {
+  "way": "protect",
+  "for": "after injury",
+  "where": "torn Achilles tendon, cast or boot",
+  "does": "function",
+  "size": 0.07,
+  "unit": "d",
+  "lo": null,
+  "hi": null,
+  "vs": "other",
+  "degree": "tiny",
+  "ev": "strong",
+  "good": 0,
+  "real": "no difference at 9 months (74 against 73 of 100 points); again torn 6 against 5 of 100",
+  "conv": false,
+  "when": 39,
+  "lasts": null,
+  "dose": "a boot with early weight on the foot",
+  "best": "people treated without an operation",
+  "not": null,
+  "say": "A walking boot works as well as a plaster cast for a torn Achilles tendon.",
+  "src": [
+   [
+    "Plaster cast versus functional brace for non-surgical treatment of Achilles tendon rupture (UKSTAR): a multicentre randomised controlled trial and economic evaluation, 2020",
+    "https://pubmed.ncbi.nlm.nih.gov/32035553/"
+   ]
+  ]
+ },
+ {
+  "way": "teach",
+  "for": "after injury",
+  "where": "whiplash, one good advice talk or physio",
+  "does": "function",
+  "size": 0.0,
+  "unit": "d",
+  "lo": null,
+  "hi": null,
+  "vs": "other",
+  "degree": "tiny",
+  "ev": "strong",
+  "good": 0,
+  "real": "six physiotherapy sessions were 3.7 of 100 points better at 4 months, not at 8 or 12 months; stay active",
+  "conv": false,
+  "when": 17,
+  "lasts": null,
+  "dose": "one good talk: stay active, it settles in most people",
+  "best": "most people after a car crash",
+  "not": "numb or weak arms: get checked",
+  "say": "After whiplash, one good talk and staying active work about as well as a course of treatment in the long run.",
+  "src": [
+   [
+    "Emergency department treatments and physiotherapy for acute whiplash: a pragmatic, two-step, randomised controlled trial, 2013",
+    "https://pubmed.ncbi.nlm.nih.gov/23260167/"
+   ]
+  ]
+ },
+ {
+  "way": "surgery",
+  "for": "after injury",
+  "where": "first shoulder dislocation in young people",
+  "does": "relapse",
+  "size": 0.18,
+  "unit": "rr",
+  "lo": 0.1,
+  "hi": 0.33,
+  "vs": "other",
+  "degree": "large",
+  "ev": "moderate",
+  "good": 1,
+  "real": "82 percent fewer new dislocations than without repair (0.18, 0.10 to 0.33)",
+  "conv": false,
+  "when": 104,
+  "lasts": null,
+  "dose": "repair of the torn rim, then months of training",
+  "best": "people under 30 in contact or throwing sport",
+  "not": "older or less active people",
+  "say": "After a first dislocation, young athletes slip out again far less often with a repair.",
+  "src": [
+   [
+    "Anatomic Bankart repair compared with nonoperative treatment and/or arthroscopic lavage for first-time traumatic shoulder dislocation, 2012",
+    "https://pubmed.ncbi.nlm.nih.gov/22336435/"
+   ]
+  ]
+ },
+ {
+  "way": "protect",
+  "for": "after injury",
+  "where": "shoulder dislocation, one week or three weeks in a sling",
+  "does": "relapse",
+  "size": 0.9,
+  "unit": "rr",
+  "lo": null,
+  "hi": null,
+  "vs": "other",
+  "degree": "tiny",
+  "ev": "against",
+  "good": 0,
+  "real": "41 of 100 slipped again after a week or less in a sling, 37 of 100 after 3 weeks or more",
+  "conv": false,
+  "when": 52,
+  "lasts": null,
+  "dose": "a sling for up to a week for comfort",
+  "best": "the painful first days",
+  "not": "many weeks in a sling",
+  "say": "Wearing the sling longer does not keep the shoulder from slipping out again.",
+  "src": [
+   [
+    "Position and duration of immobilization after primary anterior shoulder dislocation: a systematic review and meta-analysis of the literature, 2010",
+    "https://pubmed.ncbi.nlm.nih.gov/21159993/"
+   ]
+  ]
+ },
+ {
+  "way": "strong_slow",
+  "for": "after injury",
+  "where": "arm in a cast, training the good hand",
+  "does": "strength",
+  "size": 47.0,
+  "unit": "pct",
+  "lo": null,
+  "hi": null,
+  "vs": "no treatment",
+  "degree": "medium",
+  "ev": "weak",
+  "good": 1,
+  "real": "grip on the broken side 17.3 against 11.8 kg at 12 weeks when the good hand was trained; in healthy people the other side gains 11.9 percent (9.1 to 14.8)",
+  "conv": false,
+  "when": 12,
+  "lasts": 26,
+  "dose": "hard grips with the good hand 3 days a week while in the cast",
+  "best": "anyone with one arm or leg in a cast",
+  "not": null,
+  "say": "Training the good side while the other is in a cast helps keep strength on both sides.",
+  "src": [
+   [
+    "Cross-education for improving strength and mobility after distal radius fractures: a randomized controlled trial, 2013",
+    "https://pubmed.ncbi.nlm.nih.gov/23529145/"
+   ],
+   [
+    "Cross-education of muscular strength following unilateral resistance training: a meta-analysis, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/28936703/"
+   ]
+  ]
+ },
+ {
+  "way": "surgery",
+  "for": "after injury",
+  "where": "broken upper arm at the shoulder",
+  "does": "function",
+  "size": 0.07,
+  "unit": "d",
+  "lo": null,
+  "hi": null,
+  "vs": "other",
+  "degree": "tiny",
+  "ev": "strong",
+  "good": 0,
+  "real": "no difference over 2 years (0.75 of 48 points, -1.3 to 2.8)",
+  "conv": false,
+  "when": 104,
+  "lasts": null,
+  "dose": "sling, then early exercises",
+  "best": "bad breaks with a dislocation",
+  "not": "most breaks in older people",
+  "say": "For most older people a broken shoulder heals as well without an operation.",
+  "src": [
+   [
+    "Surgical vs nonsurgical treatment of adults with displaced fractures of the proximal humerus: the PROFHER randomized clinical trial, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/25756440/"
+   ]
+  ]
+ },
+ {
+  "way": "protect",
+  "for": "after injury",
+  "where": "buckled wrist in children, bandage or splint",
+  "does": "pain",
+  "size": 0.0,
+  "unit": "d",
+  "lo": null,
+  "hi": null,
+  "vs": "other",
+  "degree": "tiny",
+  "ev": "strong",
+  "good": 1,
+  "real": "equal pain at 3 days and equal function at 6 weeks with a soft bandage or a splint (965 children)",
+  "conv": false,
+  "when": 1,
+  "lasts": null,
+  "dose": "a soft bandage as long as it feels good",
+  "best": "a buckle break seen on the X-ray",
+  "not": "a break all the way through",
+  "say": "A child with a buckled wrist needs only a soft bandage.",
+  "src": [
+   [
+    "Immobilisation of torus fractures of the wrist in children (FORCE): a randomised controlled equivalence trial in the UK, 2022",
+    "https://pubmed.ncbi.nlm.nih.gov/35780790/"
+   ]
+  ]
+ },
+ {
+  "way": "load_plan",
+  "for": "after operation",
+  "where": "new knee ligament, waiting 9 months before sport",
+  "does": "injury_risk",
+  "size": 0.15,
+  "unit": "hr",
+  "lo": 0.06,
+  "hi": 0.38,
+  "vs": "other",
+  "degree": "large",
+  "ev": "moderate",
+  "good": 1,
+  "real": "back before 9 months meant 6.7 times as many new tears (2.6 to 16.7); each month of waiting up to 9 months cut the risk by half; shown here the other way round",
+  "conv": false,
+  "when": 39,
+  "lasts": null,
+  "dose": "at least 9 months, and passing strength and hop tests",
+  "best": "young people in turning sports",
+  "not": "going back because it feels fine",
+  "say": "Waiting at least nine months before turning sports makes a new tear much less likely.",
+  "src": [
+   [
+    "Young Athletes Who Return to Sport Before 9 Months After Anterior Cruciate Ligament Reconstruction Have a Rate of New Injury 7 Times That of Those Who Delay Return, 2020",
+    "https://pubmed.ncbi.nlm.nih.gov/32005095/"
+   ],
+   [
+    "Simple decision rules can reduce reinjury risk by 84% after ACL reconstruction: the Delaware-Oslo ACL cohort study, 2016",
+    "https://pubmed.ncbi.nlm.nih.gov/27162233/"
+   ]
+  ]
+ },
+ {
+  "way": "strong_slow",
+  "for": "after operation",
+  "where": "new knee ligament, leg extension machine",
+  "does": "function",
+  "size": 0.0,
+  "unit": "d",
+  "lo": null,
+  "hi": null,
+  "vs": "other",
+  "degree": "tiny",
+  "ev": "moderate",
+  "good": 0,
+  "real": "no more looseness, strength or function difference between open and closed exercises, early or late",
+  "conv": false,
+  "when": 12,
+  "lasts": null,
+  "dose": "both kinds, light at first, on advice of your physio",
+  "best": "a weak thigh after the operation",
+  "not": "full range with heavy weight in the first weeks",
+  "say": "The leg extension machine does not seem to loosen a new knee ligament when built up with care.",
+  "src": [
+   [
+    "The Effect of Open- Versus Closed-Kinetic-Chain Exercises on Anterior Tibial Laxity, Strength, and Function Following Anterior Cruciate Ligament Reconstruction: A Systematic Review and Meta-analysis, 2018",
+    "https://pubmed.ncbi.nlm.nih.gov/29685058/"
+   ]
+  ]
+ },
+ {
+  "way": "brace",
+  "for": "after operation",
+  "where": "new knee ligament",
+  "does": "function",
+  "size": 0.0,
+  "unit": "d",
+  "lo": null,
+  "hi": null,
+  "vs": "no treatment",
+  "degree": "tiny",
+  "ev": "against",
+  "good": 0,
+  "real": "seven trials, 440 people: no gain in function, looseness, hop or pain with a brace",
+  "conv": false,
+  "when": 52,
+  "lasts": null,
+  "dose": "-",
+  "best": "some people feel safer with it in the first weeks",
+  "not": "do not count on it to protect the new ligament",
+  "say": "A brace after knee ligament surgery does not make the knee better or tighter.",
+  "src": [
+   [
+    "The effect of knee bracing on the knee function and stability following anterior cruciate ligament reconstruction: A systematic review and meta-analysis of randomized controlled trials, 2019",
+    "https://pubmed.ncbi.nlm.nih.gov/31279767/"
+   ]
+  ]
+ },
+ {
+  "way": "strong_light",
+  "for": "after operation",
+  "where": "new knee ligament, light weights with a cuff",
+  "does": "strength",
+  "size": 0.0,
+  "unit": "d",
+  "lo": null,
+  "hi": null,
+  "vs": "other",
+  "degree": "medium",
+  "ev": "moderate",
+  "good": 1,
+  "real": "strength up 104 percent with heavy and 106 percent with light cuffed training after 8 weeks; the cuff group had less knee pain and swelling",
+  "conv": false,
+  "when": 8,
+  "lasts": null,
+  "dose": "30 percent of your best with a cuff, 2 days a week, with a trained person",
+  "best": "a knee that cannot take heavy weight yet",
+  "not": "clots or vessel disease",
+  "say": "After knee ligament surgery, light training with a cuff can work as well as heavy weights.",
+  "src": [
+   [
+    "Comparing the Effectiveness of Blood Flow Restriction and Traditional Heavy Load Resistance Training in the Post-Surgery Rehabilitation of Anterior Cruciate Ligament Reconstruction Patients: A UK National Health Service Randomised Controlled Trial, 2019",
+    "https://pubmed.ncbi.nlm.nih.gov/31301034/"
+   ]
+  ]
+ },
+ {
+  "way": "strong_slow",
+  "for": "after operation",
+  "where": "new knee joint, exercise with a physio",
+  "does": "function",
+  "size": 0.37,
+  "unit": "d",
+  "lo": 0.12,
+  "hi": 0.62,
+  "vs": "no treatment",
+  "degree": "small",
+  "ev": "moderate",
+  "good": 1,
+  "real": "0.37 better function and 0.45 less pain at 3 to 4 months; home exercise worked as well as visits",
+  "conv": false,
+  "when": 12,
+  "lasts": 26,
+  "dose": "daily at first, then 2 or 3 days a week for 3 months",
+  "best": "everyone with a new knee",
+  "not": "a hot, red, swollen knee or fever: call the surgeon",
+  "say": "Exercise after a new knee helps, and doing it at home works as well.",
+  "src": [
+   [
+    "Effectiveness of physiotherapy exercise following total knee replacement: systematic review and meta-analysis, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/25886975/"
+   ]
+  ]
+ },
+ {
+  "way": "cold",
+  "for": "after operation",
+  "where": "new knee joint",
+  "does": "pain",
+  "size": 0.7,
+  "unit": "d",
+  "lo": 0.43,
+  "hi": 1.0,
+  "vs": "no treatment",
+  "degree": "medium",
+  "ev": "weak",
+  "good": 1,
+  "real": "1.6 of 10 points less pain on day 2 (1.0 to 2.3); turned into d with a spread of 2.3",
+  "conv": true,
+  "when": 0.3,
+  "lasts": null,
+  "dose": "20 minutes, several times a day, in the first days",
+  "best": "the first days after the operation",
+  "not": "numb skin or bad circulation",
+  "say": "Cold packs can ease pain in the first days after a new knee.",
+  "src": [
+   [
+    "Cryotherapy following total knee replacement, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/37706609/"
+   ]
+  ]
+ },
+ {
+  "way": "range",
+  "for": "after operation",
+  "where": "new knee joint, bending machine",
+  "does": "range",
+  "size": 0.13,
+  "unit": "d",
+  "lo": 0.0,
+  "hi": 0.33,
+  "vs": "no treatment",
+  "degree": "tiny",
+  "ev": "against",
+  "good": 0,
+  "real": "2 degrees more bend (0 to 5), too small to notice; turned into d with a spread of 15",
+  "conv": true,
+  "when": 2,
+  "lasts": null,
+  "dose": "-",
+  "best": "-",
+  "not": "not needed for a normal course",
+  "say": "A machine that bends your new knee adds next to nothing.",
+  "src": [
+   [
+    "Continuous passive motion following total knee arthroplasty in people with arthritis, 2014",
+    "https://pubmed.ncbi.nlm.nih.gov/24500904/"
+   ]
+  ]
+ },
+ {
+  "way": "strong_slow",
+  "for": "after operation",
+  "where": "training before a new knee",
+  "does": "function",
+  "size": 0.7,
+  "unit": "d",
+  "lo": 0.32,
+  "hi": 1.08,
+  "vs": "no treatment",
+  "degree": "medium",
+  "ev": "moderate",
+  "good": 1,
+  "real": "before the operation: 0.70 better function and 1.00 more strength; some of the gain is still there soon after",
+  "conv": false,
+  "when": 6,
+  "lasts": 12,
+  "dose": "4 to 8 weeks before the operation, 2 or 3 days a week",
+  "best": "people waiting for a new knee or hip",
+  "not": null,
+  "say": "Training before a knee operation makes the first weeks after it easier.",
+  "src": [
+   [
+    "Prehabilitation for Patients Undergoing Orthopedic Surgery: A Systematic Review and Meta-analysis, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/37052919/"
+   ]
+  ]
+ },
+ {
+  "way": "protect",
+  "for": "after operation",
+  "where": "new hip, rules against bending and crossing",
+  "does": "injury_risk",
+  "size": 0.67,
+  "unit": "rr",
+  "lo": null,
+  "hi": null,
+  "vs": "other",
+  "degree": "small",
+  "ev": "against",
+  "good": 0,
+  "real": "1.5 of 100 slipped out with strict rules, 1.0 of 100 without",
+  "conv": false,
+  "when": 12,
+  "lasts": null,
+  "dose": "follow your surgeon; ask if the rules are still needed",
+  "best": "people with a high risk of slipping out",
+  "not": "-",
+  "say": "Strict rules after a new hip do not seem to prevent it from slipping out.",
+  "src": [
+   [
+    "Do lifestyle restrictions and precautions prevent dislocation after total hip arthroplasty? A systematic review and meta-analysis of the literature, 2016",
+    "https://pubmed.ncbi.nlm.nih.gov/25834275/"
+   ]
+  ]
+ },
+ {
+  "way": "strong_slow",
+  "for": "after operation",
+  "where": "broken hip",
+  "does": "function",
+  "size": 0.35,
+  "unit": "d",
+  "lo": 0.12,
+  "hi": 0.58,
+  "vs": "no treatment",
+  "degree": "small",
+  "ev": "moderate",
+  "good": 1,
+  "real": "0.35 better at moving about; 0.58 more when strength training gets heavier over time",
+  "conv": false,
+  "when": 12,
+  "lasts": 26,
+  "dose": "getting heavier, 2 or 3 days a week, also after going home, for 3 months or longer",
+  "best": "older people after a broken hip",
+  "not": null,
+  "say": "After a broken hip, strength training that gets heavier brings back more walking.",
+  "src": [
+   [
+    "Structured exercise improves mobility after hip fracture: a meta-analysis with meta-regression, 2016",
+    "https://pubmed.ncbi.nlm.nih.gov/26036676/"
+   ]
+  ]
+ },
+ {
+  "way": "strong_slow",
+  "for": "after operation",
+  "where": "slipped disc operation",
+  "does": "pain",
+  "size": 0.9,
+  "unit": "d",
+  "lo": 0.24,
+  "hi": 1.55,
+  "vs": "no treatment",
+  "degree": "large",
+  "ev": "weak",
+  "good": 1,
+  "real": "0.90 less pain (0.24 to 1.55) and 0.67 better function with exercise started 4 to 6 weeks later; not more repeat operations",
+  "conv": false,
+  "when": 12,
+  "lasts": null,
+  "dose": "start 4 to 6 weeks after the operation, 2 or 3 days a week",
+  "best": "people with pain or fear of moving after the operation",
+  "not": "new weakness or trouble passing urine: emergency",
+  "say": "Exercise a few weeks after a disc operation can speed up recovery and is safe.",
+  "src": [
+   [
+    "Rehabilitation after lumbar disc surgery, 2014",
+    "https://pubmed.ncbi.nlm.nih.gov/24627325/"
+   ]
+  ]
+ },
+ {
+  "way": "range",
+  "for": "after operation",
+  "where": "repaired shoulder tendon, moving early or late",
+  "does": "relapse",
+  "size": 1.3,
+  "unit": "rr",
+  "lo": 0.74,
+  "hi": 2.3,
+  "vs": "other",
+  "degree": "small",
+  "ev": "moderate",
+  "good": 0,
+  "real": "torn again in 13.7 with early against 10.5 of 100 with late movement, no clear difference; for very large tears early movement was riskier",
+  "conv": false,
+  "when": 26,
+  "lasts": null,
+  "dose": "small repairs: gentle movement by others early; big repairs: wait 3 to 6 weeks",
+  "best": "small tears",
+  "not": "very large tears",
+  "say": "Moving early after a small shoulder tendon repair seems safe; big repairs should wait.",
+  "src": [
+   [
+    "Early Versus Delayed Passive Range of Motion After Rotator Cuff Repair: A Systematic Review and Meta-analysis, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/25296646/"
+   ]
+  ]
+ },
+ {
+  "way": "breathing",
+  "for": "after operation",
+  "where": "breathing muscle training before heart or belly surgery",
+  "does": "injury_risk",
+  "size": 0.45,
+  "unit": "rr",
+  "lo": 0.26,
+  "hi": 0.77,
+  "vs": "usual care",
+  "degree": "large",
+  "ev": "moderate",
+  "good": 1,
+  "real": "55 percent fewer lung infections (0.45, 0.26 to 0.77)",
+  "conv": false,
+  "when": 2,
+  "lasts": null,
+  "dose": "daily with a small breathing trainer for 2 or more weeks before the operation",
+  "best": "heart, chest or large belly operations",
+  "not": null,
+  "say": "Training your breathing muscles before a big operation can halve lung infections.",
+  "src": [
+   [
+    "Preoperative inspiratory muscle training for postoperative pulmonary complications in adults undergoing cardiac and major abdominal surgery, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/26436600/"
+   ]
+  ]
+ },
+ {
+  "way": "fuel",
+  "for": "after operation",
+  "where": "extra nutrition after a broken hip",
+  "does": "injury_risk",
+  "size": 0.71,
+  "unit": "rr",
+  "lo": 0.59,
+  "hi": 0.86,
+  "vs": "no treatment",
+  "degree": "small",
+  "ev": "weak",
+  "good": 1,
+  "real": "29 percent fewer complications (0.71, 0.59 to 0.86); no clear effect on survival",
+  "conv": false,
+  "when": 12,
+  "lasts": null,
+  "dose": "a nutrition drink each day next to meals",
+  "best": "older people who eat little after an operation",
+  "not": null,
+  "say": "Extra nutrition after a broken hip may prevent some complications.",
+  "src": [
+   [
+    "Nutritional supplementation for hip fracture aftercare in older people, 2016",
+    "https://pubmed.ncbi.nlm.nih.gov/27898998/"
+   ]
+  ]
+ },
+ {
+  "way": "fuel",
+  "for": "after operation",
+  "where": "amino acids around a new knee",
+  "does": "muscle_growth",
+  "size": 4.9,
+  "unit": "pct",
+  "lo": null,
+  "hi": null,
+  "vs": "sham",
+  "degree": "medium",
+  "ev": "moderate",
+  "good": 1,
+  "real": "thigh muscle shrank 8.5 against 13.4 percent; strength and function were not different",
+  "conv": false,
+  "when": 6,
+  "lasts": null,
+  "dose": "20 g essential amino acids twice a day from 1 week before to 6 weeks after",
+  "best": "older people with a new knee",
+  "not": "kidney disease: ask a doctor first",
+  "say": "Extra building blocks of protein around a knee operation can save some thigh muscle.",
+  "src": [
+   [
+    "Essential Amino Acid Supplementation Mitigates Muscle Atrophy After Total Knee Arthroplasty: A Randomized, Double-Blind, Placebo-Controlled Trial, 2018",
+    "https://pubmed.ncbi.nlm.nih.gov/30280129/"
+   ]
+  ]
+ },
+ {
+  "way": "brace",
+  "for": "after operation",
+  "where": "fused low back",
+  "does": "function",
+  "size": 0.0,
+  "unit": "d",
+  "lo": null,
+  "hi": null,
+  "vs": "no treatment",
+  "degree": "tiny",
+  "ev": "weak",
+  "good": 0,
+  "real": "same healing, pain and function with or without a brace after a small fusion operation",
+  "conv": false,
+  "when": 52,
+  "lasts": null,
+  "dose": "only if the surgeon asks for it",
+  "best": "-",
+  "not": "do not wear it for months without a reason",
+  "say": "A back brace after a small fusion operation may not be needed.",
+  "src": [
+   [
+    "Postoperative spinal orthosis may not be necessary for minimally invasive lumbar spine fusion surgery: a prospective randomized controlled trial, 2021",
+    "https://pubmed.ncbi.nlm.nih.gov/34253219/"
+   ]
+  ]
+ },
+ {
+  "way": "smoke_stop",
+  "for": "after operation",
+  "where": "help to stop before an operation",
+  "does": "recovery",
+  "size": 0.81,
+  "unit": "rr",
+  "lo": 0.62,
+  "hi": 1.06,
+  "vs": "usual care",
+  "degree": "small",
+  "ev": "weak",
+  "good": 1,
+  "real": "more people stopped (1.64 times); complications 19 percent fewer, but not certain (0.81, 0.62 to 1.06); very strong help 4 to 8 weeks before worked best in an older review",
+  "conv": false,
+  "when": 4,
+  "lasts": null,
+  "dose": "stop 4 to 8 weeks before, with nicotine patches and talks",
+  "best": "everyone who smokes and has a planned operation",
+  "not": null,
+  "say": "Stopping smoking some weeks before an operation may lower the chance of problems.",
+  "src": [
+   [
+    "Preoperative smoking cessation interventions: a systematic review and meta-analysis, 2025",
+    "https://pubmed.ncbi.nlm.nih.gov/39794839/"
+   ],
+   [
+    "Interventions for preoperative smoking cessation, 2014",
+    "https://pubmed.ncbi.nlm.nih.gov/24671929/"
+   ]
+  ]
+ },
+ {
+  "way": "power",
+  "for": "after operation",
+  "where": "new knee ligament, jump training",
+  "does": "function",
+  "size": 0.0,
+  "unit": "d",
+  "lo": null,
+  "hi": null,
+  "vs": "other",
+  "degree": "tiny",
+  "ev": "weak",
+  "good": 0,
+  "real": "hard and light jump training for 8 weeks gave the same gains in knee function, jump and strength in 24 people",
+  "conv": false,
+  "when": 8,
+  "lasts": null,
+  "dose": "start around month 4 when strength is good; begin light",
+  "best": "people going back to sport",
+  "not": "a swollen knee, or a weak thigh",
+  "say": "Jump training is part of the way back to sport after a knee ligament operation; light is as good as hard.",
+  "src": [
+   [
+    "Low- Versus High-Intensity Plyometric Exercise During Rehabilitation After Anterior Cruciate Ligament Reconstruction, 2016",
+    "https://pubmed.ncbi.nlm.nih.gov/26797700/"
+   ]
+  ]
+ }
+]

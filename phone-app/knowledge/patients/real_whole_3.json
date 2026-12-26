@@ -1,73 +1,10 @@
 [
  {
-  "id": "PMC10252713",
-  "title": "Physiotherapy Screening for Referral of a Patient with Peripheral Arterial Disease Masquerading as Sciatica: A Case Report",
-  "year": 2023,
-  "lic": "CC BY",
-  "area": "lower leg",
-  "age": 67,
-  "sex": "m",
-  "who": [
-   "wh.old",
-   "ge.diabetes",
-   "ge.smoke",
-   "wh.inactive"
-  ],
-  "where": {
-   "calves": 1,
-   "tibialis": 1,
-   "kneeback": 1,
-   "feet": 1
-  },
-  "side": "right",
-  "yes": [
-   "on.gradual",
-   "ti.long",
-   "ti.worsening",
-   "fe.burn",
-   "fe.tingle",
-   "wo.walk",
-   "si.pale",
-   "fe.cold",
-   "si.skin",
-   "sp.belowknee",
-   "sp.foottop",
-   "sp.backthigh",
-   "ge.diabetes",
-   "ge.smoke",
-   "ti.constant",
-   "si.legraise",
-   "si.slump"
-  ],
-  "no": [
-   "ti.night",
-   "fe.weak",
-   "si.wkfootup",
-   "on.fall"
-  ],
-  "text": "A sixty-seven-year-old man who smokes and has diabetes has had burning, tingling pain in his right leg for a year. It began behind the knee and spread down the shin to the toes. It moves about and changes in strength, and even at rest it is six out of ten. Walking makes it worse, so he does barely a thousand steps a day. He also has some low back pain, and was told his back was pinching the nerves in both legs; injections there helped the left leg but not the right. The skin on the right shin and foot has become thin and pale, and that foot feels colder than the other. He had heart surgery and a blood vessel repair before.",
-  "dx": "Blocked leg artery (peripheral artery disease with femoral artery occlusion)",
-  "accept": [
-   "peripheral arterial disease",
-   "femoral artery occlusion",
-   "limb ischemia",
-   "intermittent claudication",
-   "poor circulation in the leg"
-  ],
-  "group": "blood vessel problem of the leg",
-  "how": "Weak pulses and leg pressures, then Doppler ultrasound",
-  "urgent": 3,
-  "ordinary": false,
-  "first_wrong": "sciatica on both sides from the low back",
-  "fix": "He was sent to a vessel surgeon; he refused another operation and got medicines to open the vessels.",
-  "weeks": null
- },
- {
   "id": "PMC10279937",
   "title": "Abdominal aortic aneurysm presenting to the orthopedic clinic as posterior hip and low back pain",
   "year": 2023,
   "lic": "CC BY",
-  "area": "low back",
+  "area": "lowback",
   "age": 70,
   "sex": "m",
   "who": [
@@ -170,62 +107,6 @@
   "first_wrong": null,
   "fix": "Antiviral drip and two steroid courses; strength was normal after ten days and stayed normal at 26 days.",
   "weeks": 4
- },
- {
-  "id": "PMC11302394",
-  "title": "Pulmonary Embolism Presenting As Shoulder and Back Pain: A Case Report",
-  "year": 2024,
-  "lic": "CC BY",
-  "area": "shoulder",
-  "age": 70,
-  "sex": "f",
-  "who": [
-   "wh.old",
-   "wh.female"
-  ],
-  "where": {
-   "back-infraspinatus": 1,
-   "deltoid-posterior": 1,
-   "trap-middle": 1
-  },
-  "side": "left",
-  "yes": [
-   "ti.new",
-   "ti.worsening",
-   "fe.sharp",
-   "fe.severe",
-   "on.surgery",
-   "ge.clot",
-   "si.fullfree",
-   "be.nothing",
-   "on.sudden",
-   "wo.press"
-  ],
-  "no": [
-   "on.fall",
-   "ge.breathless",
-   "ge.fever",
-   "wo.breath",
-   "si.swell",
-   "sp.moves",
-   "si.bruise",
-   "wo.cough"
-  ],
-  "text": "A seventy-year-old woman has had sharp pain in the left shoulder and the left side of her upper back for three days, and since last night it is ten out of ten. She did not hurt herself. At first painkillers took the edge off; now even the highest dose does nothing and she cannot lie still. The shoulder looks normal and moves all the way. The back of her ribs is sore when pressed deeply. She is not short of breath, does not cough, has no fever, and breathing in does not stab. Her legs are not swollen. Two weeks ago she had keyhole surgery for a stomach hernia and went home after two days.",
-  "dx": "Pulmonary embolism with lung infarction",
-  "accept": [
-   "pulmonary embolism",
-   "blood clot in the lung",
-   "lung clot",
-   "pulmonary infarction"
-  ],
-  "group": "clot or lung problem felt in the shoulder and back",
-  "how": "CT of the lung vessels",
-  "urgent": 3,
-  "ordinary": false,
-  "first_wrong": "chest infection",
-  "fix": "Blood thinners, oxygen and antibiotics. She improved and went home on three months of blood thinner.",
-  "weeks": 12
  },
  {
   "id": "PMC12499950",
@@ -334,7 +215,7 @@
   "title": "Acute Lymphoblastic Leukemia Presenting Solely as Low Back Pain",
   "year": 2019,
   "lic": "CC BY",
-  "area": "low back",
+  "area": "lowback",
   "age": 23,
   "sex": "m",
   "who": [
@@ -441,7 +322,7 @@
   "title": "Guillain-Barré Syndrome Presenting as an Acute Back Pain",
   "year": 2021,
   "lic": "CC BY",
-  "area": "low back",
+  "area": "lowback",
   "age": 57,
   "sex": "m",
   "who": [
@@ -659,7 +540,7 @@
   "title": "Effort-Related Upper Extremity Deep Vein Thrombosis: A Case Series of Three Patients With Paget-Schröetter Syndrome Managed in Acute Care Settings",
   "year": 2026,
   "lic": "CC BY",
-  "area": "arm",
+  "area": "elbow",
   "age": 27,
   "sex": "m",
   "who": [

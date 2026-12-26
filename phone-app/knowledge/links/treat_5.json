@@ -1,0 +1,1114 @@
+[
+ {
+  "way": "strong_slow",
+  "for": "healthy",
+  "where": "strength, heavy against light weights",
+  "does": "strength",
+  "size": 0.6,
+  "unit": "d",
+  "lo": null,
+  "hi": null,
+  "vs": "other",
+  "degree": "medium",
+  "ev": "strong",
+  "good": 1,
+  "real": "heavy loads beat light loads by 0.60 to 0.63; middle loads beat light ones by 0.34 to 0.35 (28 studies, 747 adults)",
+  "conv": false,
+  "when": 8,
+  "lasts": null,
+  "dose": "weights you can lift 1 to 8 times, 2 or 3 sets, 2 or 3 days a week",
+  "best": "anyone who wants to lift, push or carry more",
+  "not": "learning a new lift: start lighter",
+  "say": "Heavier weights build more strength than light ones.",
+  "src": [
+   [
+    "Resistance Training Load Effects on Muscle Hypertrophy and Strength Gain: Systematic Review and Network Meta-analysis, 2021",
+    "https://pubmed.ncbi.nlm.nih.gov/33433148/"
+   ],
+   [
+    "Resistance training prescription for muscle strength and hypertrophy in healthy adults: a systematic review and Bayesian network meta-analysis, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/37414459/"
+   ]
+  ]
+ },
+ {
+  "way": "strong_light",
+  "for": "healthy",
+  "where": "muscle size, light against heavy weights",
+  "does": "muscle_growth",
+  "size": 0.0,
+  "unit": "d",
+  "lo": null,
+  "hi": null,
+  "vs": "other",
+  "degree": "tiny",
+  "ev": "against",
+  "good": 0,
+  "real": "no difference in muscle growth between light and heavy loads when sets are hard (p 0.11 to 0.47)",
+  "conv": false,
+  "when": 8,
+  "lasts": null,
+  "dose": "any weight you can lift about 6 to 30 times, until only a few repeats are left",
+  "best": "people who dislike or cannot use heavy weights",
+  "not": "people whose main goal is top strength",
+  "say": "For muscle size, light weights can work as well as heavy ones when the sets are hard.",
+  "src": [
+   [
+    "Resistance Training Load Effects on Muscle Hypertrophy and Strength Gain: Systematic Review and Network Meta-analysis, 2021",
+    "https://pubmed.ncbi.nlm.nih.gov/33433148/"
+   ],
+   [
+    "Strength and Hypertrophy Adaptations Between Low- vs. High-Load Resistance Training: A Systematic Review and Meta-analysis, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/28834797/"
+   ]
+  ]
+ },
+ {
+  "way": "strong_slow",
+  "for": "healthy",
+  "where": "muscle size, more against fewer sets a week",
+  "does": "muscle_growth",
+  "size": 0.24,
+  "unit": "d",
+  "lo": null,
+  "hi": null,
+  "vs": "other",
+  "degree": "small",
+  "ev": "moderate",
+  "good": 1,
+  "real": "more weekly sets gave 0.24 more growth (3.9 percent); each extra set added about 0.37 percent",
+  "conv": false,
+  "when": 10,
+  "lasts": null,
+  "dose": "about 10 hard sets a week for each muscle, built up slowly",
+  "best": "people who already train and want more size",
+  "not": "someone whose muscles stay sore for days",
+  "say": "More hard sets in a week usually give a bit more muscle.",
+  "src": [
+   [
+    "Dose-response relationship between weekly resistance training volume and increases in muscle mass: A systematic review and meta-analysis, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/27433992/"
+   ]
+  ]
+ },
+ {
+  "way": "strong_slow",
+  "for": "healthy",
+  "where": "muscle size, how many days a week",
+  "does": "muscle_growth",
+  "size": 0.0,
+  "unit": "d",
+  "lo": null,
+  "hi": null,
+  "vs": "other",
+  "degree": "tiny",
+  "ev": "against",
+  "good": 0,
+  "real": "no difference between training a muscle on more or fewer days when the total work is the same (25 studies)",
+  "conv": false,
+  "when": 8,
+  "lasts": null,
+  "dose": "split the weekly sets over the days that suit you",
+  "best": "busy people",
+  "not": null,
+  "say": "How many days you spread the work over hardly matters for muscle size.",
+  "src": [
+   [
+    "How many times per week should a muscle be trained to maximize muscle hypertrophy? A systematic review and meta-analysis of studies examining the effects of resistance training frequency, 2019",
+    "https://pubmed.ncbi.nlm.nih.gov/30558493/"
+   ]
+  ]
+ },
+ {
+  "way": "strong_slow",
+  "for": "healthy",
+  "where": "strength, how many days a week",
+  "does": "strength",
+  "size": 0.34,
+  "unit": "d",
+  "lo": null,
+  "hi": null,
+  "vs": "other",
+  "degree": "small",
+  "ev": "moderate",
+  "good": 1,
+  "real": "effect 0.74 with 1 day, 0.82 with 2, 0.93 with 3 and 1.08 with 4 or more days a week; part or all of this is simply more work",
+  "conv": false,
+  "when": 10,
+  "lasts": null,
+  "dose": "2 to 4 days a week for the lifts you want to improve",
+  "best": "people who want to get better at one lift",
+  "not": "older adults gained little from extra days",
+  "say": "Practising a lift on more days can make you a little stronger at it.",
+  "src": [
+   [
+    "Effect of Resistance Training Frequency on Gains in Muscular Strength: A Systematic Review and Meta-Analysis, 2018",
+    "https://pubmed.ncbi.nlm.nih.gov/29470825/"
+   ]
+  ]
+ },
+ {
+  "way": "strong_slow",
+  "for": "healthy",
+  "where": "going to complete failure",
+  "does": "strength",
+  "size": -0.09,
+  "unit": "d",
+  "lo": -0.22,
+  "hi": 0.05,
+  "vs": "other",
+  "degree": "tiny",
+  "ev": "against",
+  "good": 0,
+  "real": "strength -0.09 (-0.22 to 0.05), size 0.22 (-0.11 to 0.55): no clear gain from going to failure",
+  "conv": false,
+  "when": 8,
+  "lasts": null,
+  "dose": "stop with 1 to 3 repeats left",
+  "best": "most people, most sets",
+  "not": null,
+  "say": "You do not have to train until you cannot move the weight any more.",
+  "src": [
+   [
+    "Effects of resistance training performed to repetition failure or non-failure on muscular strength and hypertrophy: A systematic review and meta-analysis, 2022",
+    "https://pubmed.ncbi.nlm.nih.gov/33497853/"
+   ]
+  ]
+ },
+ {
+  "way": "strong_slow",
+  "for": "healthy",
+  "where": "rest between sets",
+  "does": "muscle_growth",
+  "size": 0.08,
+  "unit": "d",
+  "lo": null,
+  "hi": null,
+  "vs": "other",
+  "degree": "tiny",
+  "ev": "against",
+  "good": 0,
+  "real": "growth 0.48 (0.19 to 0.81) with short and 0.56 (0.24 to 0.86) with longer rests, so nearly the same",
+  "conv": false,
+  "when": 8,
+  "lasts": null,
+  "dose": "rest 1 to 3 minutes, longer for heavy lifts",
+  "best": "people short of time",
+  "not": null,
+  "say": "Short or long rests between sets make little difference for muscle size.",
+  "src": [
+   [
+    "Give it a rest: a systematic review with Bayesian meta-analysis on the effect of inter-set rest interval duration on muscle hypertrophy, 2024",
+    "https://pubmed.ncbi.nlm.nih.gov/39205815/"
+   ]
+  ]
+ },
+ {
+  "way": "strong_slow",
+  "for": "healthy",
+  "where": "the least that still works, trained men",
+  "does": "strength",
+  "size": null,
+  "unit": "d",
+  "lo": null,
+  "hi": null,
+  "vs": "no treatment",
+  "degree": "small",
+  "ev": "weak",
+  "good": 1,
+  "real": "one hard set of 6 to 12 repeats, 2 or 3 times a week, added about 12 kg to the best lift (8 to 16) in 8 to 12 weeks",
+  "conv": false,
+  "when": 10,
+  "lasts": null,
+  "dose": "1 hard set, 2 or 3 days a week",
+  "best": "busy people who already train",
+  "not": "people new to lifting were not studied here",
+  "say": "Even one hard set per lift can keep you getting stronger for a while.",
+  "src": [
+   [
+    "The Minimum Effective Training Dose Required to Increase 1RM Strength in Resistance-Trained Men: A Systematic Review and Meta-Analysis, 2020",
+    "https://pubmed.ncbi.nlm.nih.gov/31797219/"
+   ]
+  ]
+ },
+ {
+  "way": "strong_slow",
+  "for": "healthy",
+  "where": "keeping what you gained",
+  "does": "strength",
+  "size": 0.0,
+  "unit": "d",
+  "lo": null,
+  "hi": null,
+  "vs": "other",
+  "degree": "small",
+  "ev": "moderate",
+  "good": 1,
+  "real": "after 16 weeks of training, about a third of the work or less kept nearly all strength for 32 weeks; older adults needed more to keep muscle size",
+  "conv": false,
+  "when": 32,
+  "lasts": 32,
+  "dose": "1 day a week with the same weight",
+  "best": "holidays, busy spells, a busy sport season",
+  "not": "people over 60 may need 2 days to keep size",
+  "say": "You can keep most of your strength with far less training than it took to build it.",
+  "src": [
+   [
+    "Exercise dosing to retain resistance training adaptations in young and older adults, 2011",
+    "https://pubmed.ncbi.nlm.nih.gov/21131862/"
+   ]
+  ]
+ },
+ {
+  "way": "eccentric",
+  "for": "healthy",
+  "where": "muscle size, lowering against lifting",
+  "does": "muscle_growth",
+  "size": 0.25,
+  "unit": "d",
+  "lo": -0.03,
+  "hi": 0.52,
+  "vs": "other",
+  "degree": "small",
+  "ev": "weak",
+  "good": 0,
+  "real": "10.0 against 6.8 percent growth; difference 0.25 (-0.03 to 0.52), not certain",
+  "conv": false,
+  "when": 8,
+  "lasts": null,
+  "dose": "lower the weight slowly over 2 to 4 seconds",
+  "best": "people who train already",
+  "not": "the first week: slow lowering makes you very sore",
+  "say": "Lowering a weight with control counts at least as much as lifting it.",
+  "src": [
+   [
+    "Hypertrophic Effects of Concentric vs. Eccentric Muscle Actions: A Systematic Review and Meta-analysis, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/28486337/"
+   ]
+  ]
+ },
+ {
+  "way": "eccentric",
+  "for": "healthy",
+  "where": "older adults, against normal weight training",
+  "does": "strength",
+  "size": 0.27,
+  "unit": "d",
+  "lo": null,
+  "hi": null,
+  "vs": "other",
+  "degree": "small",
+  "ev": "moderate",
+  "good": 1,
+  "real": "0.27 more strength than normal weight training; no extra for function (0.12), power (0.20) or size (-0.03)",
+  "conv": false,
+  "when": 12,
+  "lasts": null,
+  "dose": "slow lowering, 2 or 3 days a week",
+  "best": "older adults who find lifting hard but lowering fine",
+  "not": null,
+  "say": "For older adults, slow lowering can build a little more strength than normal lifting.",
+  "src": [
+   [
+    "The effects of eccentric versus traditional resistance training on muscle strength, power, hypertrophy, and functional performance in older adults: A systematic review with multilevel meta-analysis of randomized controlled trials, 2026",
+    "https://pubmed.ncbi.nlm.nih.gov/41192799/"
+   ]
+  ]
+ },
+ {
+  "way": "hold",
+  "for": "healthy",
+  "where": "pushing without moving",
+  "does": "strength",
+  "size": null,
+  "unit": "d",
+  "lo": null,
+  "hi": null,
+  "vs": "no treatment",
+  "degree": "medium",
+  "ev": "weak",
+  "good": 1,
+  "real": "about 0.02 to 0.31 gain a week with fast hard pushes; holds in a stretched position grew more muscle (0.9 to 1.7 percent a week) than holds in a short position (0.1 to 0.8)",
+  "conv": false,
+  "when": 6,
+  "lasts": null,
+  "dose": "4 to 6 hard holds of 3 to 10 seconds, or longer lighter ones, 3 days a week",
+  "best": "days when moving the joint is sore",
+  "not": "top sport skills, which need movement too",
+  "say": "Pushing hard without moving can also build strength, most of all near the position you hold.",
+  "src": [
+   [
+    "Isometric training and long-term adaptations: Effects of muscle length, intensity, and intent: A systematic review, 2019",
+    "https://pubmed.ncbi.nlm.nih.gov/30580468/"
+   ]
+  ]
+ },
+ {
+  "way": "stretch_loaded",
+  "for": "healthy",
+  "where": "back of the thigh, sitting against lying leg curl",
+  "does": "muscle_growth",
+  "size": 5.0,
+  "unit": "pct",
+  "lo": null,
+  "hi": null,
+  "vs": "other",
+  "degree": "small",
+  "ev": "moderate",
+  "good": 1,
+  "real": "14 against 9 percent growth after 12 weeks when the muscle was trained in the long position",
+  "conv": false,
+  "when": 12,
+  "lasts": null,
+  "dose": "70 percent of your best, 5 sets of 10, 2 days a week, in the long position",
+  "best": "people who train for size",
+  "not": "a fresh muscle tear",
+  "say": "Training the back of the thigh while it is stretched can grow it more.",
+  "src": [
+   [
+    "Greater Hamstrings Muscle Hypertrophy but Similar Damage Protection after Training at Long versus Short Muscle Lengths, 2021",
+    "https://pubmed.ncbi.nlm.nih.gov/33009197/"
+   ]
+  ]
+ },
+ {
+  "way": "stretch_loaded",
+  "for": "healthy",
+  "where": "back of the upper arm, arm overhead",
+  "does": "muscle_growth",
+  "size": 0.54,
+  "unit": "d",
+  "lo": null,
+  "hi": null,
+  "vs": "other",
+  "degree": "medium",
+  "ev": "moderate",
+  "good": 1,
+  "real": "19.9 against 13.9 percent growth of the whole muscle (d 0.54) with the arm overhead",
+  "conv": false,
+  "when": 12,
+  "lasts": null,
+  "dose": "70 percent of your best, 5 sets of 10, 2 days a week",
+  "best": "people who train for size",
+  "not": "a shoulder that hurts overhead",
+  "say": "Pressing with the arm overhead can grow the back of the upper arm more than with the arm down.",
+  "src": [
+   [
+    "Triceps brachii hypertrophy is substantially greater after elbow extension training performed in the overhead versus neutral arm position, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/35819335/"
+   ]
+  ]
+ },
+ {
+  "way": "stretch_loaded",
+  "for": "healthy",
+  "where": "calf, only the stretched half of the movement",
+  "does": "muscle_growth",
+  "size": 8.5,
+  "unit": "pct",
+  "lo": null,
+  "hi": null,
+  "vs": "other",
+  "degree": "medium",
+  "ev": "moderate",
+  "good": 1,
+  "real": "15.2 percent growth with the stretched half, 6.7 with the full movement, 3.4 with the top half",
+  "conv": false,
+  "when": 8,
+  "lasts": null,
+  "dose": "calf raises in the bottom half, 3 days a week",
+  "best": "calves that do not want to grow",
+  "not": "a sore Achilles at the heel bone",
+  "say": "Calf raises done in the stretched half can grow the calf more than those at the top.",
+  "src": [
+   [
+    "Greater Gastrocnemius Muscle Hypertrophy After Partial Range of Motion Training Performed at Long Muscle Lengths, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/37015016/"
+   ]
+  ]
+ },
+ {
+  "way": "stretch_loaded",
+  "for": "healthy",
+  "where": "stretched half against full movement, trained people",
+  "does": "muscle_growth",
+  "size": 0.0,
+  "unit": "d",
+  "lo": null,
+  "hi": null,
+  "vs": "other",
+  "degree": "tiny",
+  "ev": "against",
+  "good": 0,
+  "real": "similar growth with stretched half repeats and full repeats in people who already train",
+  "conv": false,
+  "when": 8,
+  "lasts": null,
+  "dose": "either way, close to your limit",
+  "best": "people who like variety",
+  "not": null,
+  "say": "If you already train, full repeats and stretched half repeats seem to work the same.",
+  "src": [
+   [
+    "Lengthened partial repetitions elicit similar muscular adaptations as full range of motion repetitions during resistance training in trained individuals, 2025",
+    "https://pubmed.ncbi.nlm.nih.gov/39959841/"
+   ]
+  ]
+ },
+ {
+  "way": "stretch_loaded",
+  "for": "muscle",
+  "where": "hamstring strain, exercises in the long position",
+  "does": "return",
+  "size": 45.0,
+  "unit": "pct",
+  "lo": null,
+  "hi": null,
+  "vs": "other",
+  "degree": "large",
+  "ev": "moderate",
+  "good": 1,
+  "real": "28 against 51 days to full training with exercises that load the muscle while it is long",
+  "conv": false,
+  "when": 4,
+  "lasts": null,
+  "dose": "3 lengthening exercises, from about day 5, daily to every third day",
+  "best": "a torn hamstring in a footballer or sprinter",
+  "not": "the first days, or when it hurts during the exercise",
+  "say": "Exercises that load the hamstring while it is stretched can bring people back to sport sooner.",
+  "src": [
+   [
+    "Acute hamstring injuries in Swedish elite football: a prospective randomised controlled clinical trial comparing two rehabilitation protocols, 2013",
+    "https://pubmed.ncbi.nlm.nih.gov/23536466/"
+   ]
+  ]
+ },
+ {
+  "way": "strong_slow",
+  "for": "healthy",
+  "where": "range of movement",
+  "does": "range",
+  "size": 0.73,
+  "unit": "d",
+  "lo": null,
+  "hi": null,
+  "vs": "no treatment",
+  "degree": "medium",
+  "ev": "moderate",
+  "good": 1,
+  "real": "0.73 more range than no training; no gain with body weight only; same as stretching (0.08)",
+  "conv": false,
+  "when": 10,
+  "lasts": null,
+  "dose": "weights through the full range, 2 or 3 days a week",
+  "best": "people who want to be strong and supple but have little time",
+  "not": null,
+  "say": "Lifting weights through the full range makes you more flexible, about as much as stretching.",
+  "src": [
+   [
+    "Resistance Training Induces Improvements in Range of Motion: A Systematic Review and Meta-Analysis, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/36622555/"
+   ],
+   [
+    "Strength Training versus Stretching for Improving Range of Motion: A Systematic Review and Meta-Analysis, 2021",
+    "https://pubmed.ncbi.nlm.nih.gov/33917036/"
+   ]
+  ]
+ },
+ {
+  "way": "stretch",
+  "for": "healthy",
+  "where": "range of movement over weeks",
+  "does": "range",
+  "size": 1.0,
+  "unit": "d",
+  "lo": 0.84,
+  "hi": 1.17,
+  "vs": "no treatment",
+  "degree": "large",
+  "ev": "strong",
+  "good": 1,
+  "real": "1.00 (0.84 to 1.17) more range than no stretching; about 8 to 12 degrees at the back of the thigh",
+  "conv": false,
+  "when": 4,
+  "lasts": null,
+  "dose": "30 to 60 seconds for each muscle, most days, for at least 4 weeks",
+  "best": "people who need more range for sport or daily life",
+  "not": null,
+  "say": "Regular stretching clearly increases how far you can move.",
+  "src": [
+   [
+    "Chronic effects of stretching on range of motion with consideration of potential moderating variables: A systematic review with meta-analysis, 2024",
+    "https://pubmed.ncbi.nlm.nih.gov/37301370/"
+   ],
+   [
+    "Influence of static stretching on hamstring flexibility in healthy young adults: Systematic review and meta-analysis, 2016",
+    "https://pubmed.ncbi.nlm.nih.gov/27458757/"
+   ]
+  ]
+ },
+ {
+  "way": "stretch",
+  "for": "healthy",
+  "where": "strength from long stretching",
+  "does": "strength",
+  "size": 0.3,
+  "unit": "d",
+  "lo": null,
+  "hi": null,
+  "vs": "no treatment",
+  "degree": "small",
+  "ev": "moderate",
+  "good": 1,
+  "real": "0.30 more strength and 0.20 more size; only with long, frequent stretching",
+  "conv": false,
+  "when": 6,
+  "lasts": null,
+  "dose": "more than 15 minutes for one muscle, most days",
+  "best": "people who cannot train with weights for a while",
+  "not": "people short of time: weights work far better per minute",
+  "say": "Very long daily stretching can add a little strength, but weights do it much faster.",
+  "src": [
+   [
+    "Effects of Chronic Static Stretching on Maximal Strength and Muscle Hypertrophy: A Systematic Review and Meta-Analysis with Meta-Regression, 2024",
+    "https://pubmed.ncbi.nlm.nih.gov/38637473/"
+   ]
+  ]
+ },
+ {
+  "way": "stretch",
+  "for": "healthy",
+  "where": "before sport, holding 60 seconds or longer",
+  "does": "power",
+  "size": -4.6,
+  "unit": "pct",
+  "lo": null,
+  "hi": null,
+  "vs": "no treatment",
+  "degree": "small",
+  "ev": "strong",
+  "good": -1,
+  "real": "4.6 percent less strength and power right after holds of 60 seconds or more; only 1.1 percent less with shorter holds",
+  "conv": false,
+  "when": 0,
+  "lasts": 0,
+  "dose": "keep holds under 60 seconds and follow with moving warm-up",
+  "best": "-",
+  "not": "long still stretches just before jumping, sprinting or a heavy lift",
+  "say": "Long still stretches right before sport can make you a bit weaker for a short time.",
+  "src": [
+   [
+    "Acute effects of muscle stretching on physical performance, range of motion, and injury incidence in healthy active individuals: a systematic review, 2016",
+    "https://pubmed.ncbi.nlm.nih.gov/26642915/"
+   ]
+  ]
+ },
+ {
+  "way": "stretch",
+  "for": "healthy",
+  "where": "preventing sports injuries",
+  "does": "injury_risk",
+  "size": 0.96,
+  "unit": "rr",
+  "lo": 0.85,
+  "hi": 1.1,
+  "vs": "no treatment",
+  "degree": "tiny",
+  "ev": "against",
+  "good": 0,
+  "real": "risk ratio 0.96 (0.85 to 1.10): no protection",
+  "conv": false,
+  "when": null,
+  "lasts": null,
+  "dose": "-",
+  "best": "-",
+  "not": "do not count on it to keep you free from injury",
+  "say": "Stretching has not been shown to prevent sports injuries.",
+  "src": [
+   [
+    "The effectiveness of exercise interventions to prevent sports injuries: a systematic review and meta-analysis of randomised controlled trials, 2014",
+    "https://pubmed.ncbi.nlm.nih.gov/24100287/"
+   ]
+  ]
+ },
+ {
+  "way": "strong_slow",
+  "for": "healthy",
+  "where": "preventing sports injuries",
+  "does": "injury_risk",
+  "size": 0.34,
+  "unit": "rr",
+  "lo": 0.24,
+  "hi": 0.48,
+  "vs": "no treatment",
+  "degree": "large",
+  "ev": "strong",
+  "good": 1,
+  "real": "risk ratio 0.34 (0.24 to 0.48); 10 percent more training work cut the risk by a further 4 points",
+  "conv": false,
+  "when": 12,
+  "lasts": null,
+  "dose": "2 or 3 times a week, built up over months",
+  "best": "teens and young adults in team sport",
+  "not": null,
+  "say": "Strength training is one of the best ways to avoid sports injuries.",
+  "src": [
+   [
+    "Strength training as superior, dose-dependent and safe prevention of acute and overuse sports injuries: a systematic review, qualitative analysis and meta-analysis, 2018",
+    "https://pubmed.ncbi.nlm.nih.gov/30131332/"
+   ],
+   [
+    "The effectiveness of exercise interventions to prevent sports injuries: a systematic review and meta-analysis of randomised controlled trials, 2014",
+    "https://pubmed.ncbi.nlm.nih.gov/24100287/"
+   ]
+  ]
+ },
+ {
+  "way": "control",
+  "for": "healthy",
+  "where": "warm-up programme in football",
+  "does": "injury_risk",
+  "size": 0.61,
+  "unit": "rr",
+  "lo": 0.48,
+  "hi": 0.77,
+  "vs": "no treatment",
+  "degree": "medium",
+  "ev": "strong",
+  "good": 1,
+  "real": "39 percent fewer injuries with the 11+ warm-up (0.61, 0.48 to 0.77)",
+  "conv": false,
+  "when": 10,
+  "lasts": null,
+  "dose": "20 minutes of running, strength, balance and jumping, at least 2 times a week",
+  "best": "football players and other team sports",
+  "not": "teams that do it only now and then",
+  "say": "A 20 minute warm-up with balance, strength and jumps can cut football injuries by about a third.",
+  "src": [
+   [
+    "Effect of specific exercise-based football injury prevention programmes on the overall injury rate in football: a systematic review and meta-analysis of the FIFA 11 and 11+ programmes, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/28087568/"
+   ]
+  ]
+ },
+ {
+  "way": "control",
+  "for": "healthy",
+  "where": "preventing a torn front knee ligament",
+  "does": "injury_risk",
+  "size": 0.5,
+  "unit": "or",
+  "lo": 0.41,
+  "hi": 0.59,
+  "vs": "no treatment",
+  "degree": "large",
+  "ev": "strong",
+  "good": 1,
+  "real": "half as many ligament tears (0.50); two thirds fewer non-contact tears in women (0.33, 0.27 to 0.41)",
+  "conv": false,
+  "when": 10,
+  "lasts": null,
+  "dose": "landing, turning, balance and strength drills in the warm-up, all season",
+  "best": "girls and women in ball sports",
+  "not": null,
+  "say": "Landing and balance drills can halve the risk of a torn knee ligament.",
+  "src": [
+   [
+    "Meta-analysis of meta-analyses of anterior cruciate ligament injury reduction training programs, 2018",
+    "https://pubmed.ncbi.nlm.nih.gov/29737024/"
+   ]
+  ]
+ },
+ {
+  "way": "control",
+  "for": "healthy",
+  "where": "balance in young adults",
+  "does": "balance",
+  "size": 0.73,
+  "unit": "d",
+  "lo": null,
+  "hi": null,
+  "vs": "no treatment",
+  "degree": "medium",
+  "ev": "moderate",
+  "good": 1,
+  "real": "0.73 better at standing still, 0.92 better at reaching and moving in balance",
+  "conv": false,
+  "when": 11,
+  "lasts": null,
+  "dose": "3 times a week, 11 to 15 minutes, 4 exercises, 2 sets of 20 to 40 seconds, 11 to 12 weeks",
+  "best": "people who sprain ankles or play sport",
+  "not": null,
+  "say": "Short balance practice three times a week makes your balance clearly better.",
+  "src": [
+   [
+    "Dose-response relationships of balance training in healthy young adults: a systematic review and meta-analysis, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/25430598/"
+   ]
+  ]
+ },
+ {
+  "way": "control",
+  "for": "healthy",
+  "where": "balance in older adults",
+  "does": "balance",
+  "size": 0.51,
+  "unit": "d",
+  "lo": null,
+  "hi": null,
+  "vs": "no treatment",
+  "degree": "medium",
+  "ev": "moderate",
+  "good": 1,
+  "real": "0.51 better standing balance, 1.01 better at catching yourself",
+  "conv": false,
+  "when": 12,
+  "lasts": null,
+  "dose": "3 times a week, 30 to 45 minutes, 11 to 12 weeks",
+  "best": "older adults who feel unsteady",
+  "not": "alone without something to hold on to",
+  "say": "Balance practice helps older people stand steadier and catch themselves better.",
+  "src": [
+   [
+    "Effects of Balance Training on Balance Performance in Healthy Older Adults: A Systematic Review and Meta-analysis, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/26325622/"
+   ]
+  ]
+ },
+ {
+  "way": "control",
+  "for": "healthy",
+  "where": "falls in older adults",
+  "does": "injury_risk",
+  "size": 0.77,
+  "unit": "rr",
+  "lo": 0.71,
+  "hi": 0.83,
+  "vs": "no treatment",
+  "degree": "small",
+  "ev": "strong",
+  "good": 1,
+  "real": "23 percent fewer falls (0.77, 0.71 to 0.83; 59 trials, 12,981 people)",
+  "conv": false,
+  "when": 12,
+  "lasts": 52,
+  "dose": "balance and leg strength, about 3 hours a week, kept up",
+  "best": "people over 60, most of all after a fall",
+  "not": null,
+  "say": "Balance and leg exercises prevent about one in four falls in older people.",
+  "src": [
+   [
+    "Exercise for preventing falls in older people living in the community, 2019",
+    "https://pubmed.ncbi.nlm.nih.gov/30703272/"
+   ]
+  ]
+ },
+ {
+  "way": "power",
+  "for": "healthy",
+  "where": "jump height",
+  "does": "power",
+  "size": 0.88,
+  "unit": "d",
+  "lo": 0.64,
+  "hi": 1.11,
+  "vs": "no treatment",
+  "degree": "large",
+  "ev": "strong",
+  "good": 1,
+  "real": "8.7 percent higher jumps (7.0 to 10.4)",
+  "conv": false,
+  "when": 8,
+  "lasts": null,
+  "dose": "jump training 2 days a week, 50 to 100 landings, with rest days between",
+  "best": "jumpers, sprinters, team sport players",
+  "not": "a sore tendon or a new injury",
+  "say": "Jump training can lift your jump by about 9 percent in two months.",
+  "src": [
+   [
+    "Does plyometric training improve vertical jump height? A meta-analytical review, 2007",
+    "https://pubmed.ncbi.nlm.nih.gov/17347316/"
+   ]
+  ]
+ },
+ {
+  "way": "power",
+  "for": "healthy",
+  "where": "daily function in older adults, fast against slow lifting",
+  "does": "function",
+  "size": 0.3,
+  "unit": "d",
+  "lo": 0.05,
+  "hi": 0.54,
+  "vs": "other",
+  "degree": "small",
+  "ev": "weak",
+  "good": 1,
+  "real": "0.30 (0.05 to 0.54) better function than slow strength training",
+  "conv": false,
+  "when": 12,
+  "lasts": null,
+  "dose": "light to middle weights, push fast, lower slowly, 2 days a week",
+  "best": "older adults who want to climb stairs or stand up more easily",
+  "not": "a hot or very sore joint",
+  "say": "For older people, pushing a weight fast may help daily life more than pushing it slowly.",
+  "src": [
+   [
+    "Comparison of Power Training vs Traditional Strength Training on Physical Function in Older Adults: A Systematic Review and Meta-analysis, 2022",
+    "https://pubmed.ncbi.nlm.nih.gov/35544136/"
+   ]
+  ]
+ },
+ {
+  "way": "strong_slow",
+  "for": "healthy",
+  "where": "running economy",
+  "does": "endurance",
+  "size": 0.27,
+  "unit": "d",
+  "lo": null,
+  "hi": null,
+  "vs": "no treatment",
+  "degree": "small",
+  "ev": "moderate",
+  "good": 1,
+  "real": "less energy needed at the same pace: 0.27 with heavy weights, 0.43 with weights and jumps together, 0.31 with jumps at slower speeds",
+  "conv": false,
+  "when": 10,
+  "lasts": null,
+  "dose": "heavy leg work 1 to 3 days a week for 6 to 24 weeks",
+  "best": "people who run regularly",
+  "not": "the days just before a race",
+  "say": "Heavy leg training can help runners use less energy at the same pace.",
+  "src": [
+   [
+    "Effect of Strength Training Programs in Middle- and Long-Distance Runners' Economy at Different Running Speeds: A Systematic Review with Meta-analysis, 2024",
+    "https://pubmed.ncbi.nlm.nih.gov/38165636/"
+   ]
+  ]
+ },
+ {
+  "way": "aerobic",
+  "for": "healthy",
+  "where": "endurance fitness",
+  "does": "fitness",
+  "size": 0.65,
+  "unit": "d",
+  "lo": 0.47,
+  "hi": 0.84,
+  "vs": "no treatment",
+  "degree": "medium",
+  "ev": "strong",
+  "good": 1,
+  "real": "4.9 ml/kg/min more (3.5 to 6.3) than no exercise; turned into d with a spread of 7.5",
+  "conv": true,
+  "when": 8,
+  "lasts": null,
+  "dose": "3 to 5 days a week, 30 to 60 minutes at a pace where you can still talk",
+  "best": "almost everyone",
+  "not": "chest pressure or fainting with effort",
+  "say": "A few months of regular cardio clearly raises your fitness.",
+  "src": [
+   [
+    "Effectiveness of High-Intensity Interval Training (HIT) and Continuous Endurance Training for VO2max Improvements: A Systematic Review and Meta-Analysis of Controlled Trials, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/26243014/"
+   ]
+  ]
+ },
+ {
+  "way": "aerobic",
+  "for": "healthy",
+  "where": "endurance fitness over 60",
+  "does": "fitness",
+  "size": 0.64,
+  "unit": "d",
+  "lo": 0.56,
+  "hi": 0.73,
+  "vs": "no treatment",
+  "degree": "medium",
+  "ev": "strong",
+  "good": 1,
+  "real": "16 percent higher fitness, 3.8 ml/kg/min (3.2 to 4.3)",
+  "conv": false,
+  "when": 20,
+  "lasts": null,
+  "dose": "3 or more days a week, over 20 weeks, brisk pace",
+  "best": "older adults who hardly move now",
+  "not": "chest pressure or fainting with effort",
+  "say": "People over 60 can still raise their fitness by about a sixth.",
+  "src": [
+   [
+    "Controlled endurance exercise training and VO2max changes in older adults: a meta-analysis, 2005",
+    "https://pubmed.ncbi.nlm.nih.gov/16230876/"
+   ]
+  ]
+ },
+ {
+  "way": "interval",
+  "for": "healthy",
+  "where": "fitness, hard intervals against steady cardio",
+  "does": "fitness",
+  "size": 0.16,
+  "unit": "d",
+  "lo": 0.04,
+  "hi": 0.28,
+  "vs": "other",
+  "degree": "tiny",
+  "ev": "moderate",
+  "good": 1,
+  "real": "1.2 ml/kg/min more than steady cardio; both kinds work; turned into d with a spread of 7.5",
+  "conv": true,
+  "when": 8,
+  "lasts": null,
+  "dose": "4 times 4 minutes hard with 3 minutes easy between, 2 or 3 days a week",
+  "best": "people short of time who like to work hard",
+  "not": "new heart signs, or people who have not moved for years: start easy",
+  "say": "Hard intervals raise fitness a little more than steady cardio.",
+  "src": [
+   [
+    "Effectiveness of High-Intensity Interval Training (HIT) and Continuous Endurance Training for VO2max Improvements: A Systematic Review and Meta-Analysis of Controlled Trials, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/26243014/"
+   ]
+  ]
+ },
+ {
+  "way": "interval",
+  "for": "healthy",
+  "where": "very short all-out sprints",
+  "does": "fitness",
+  "size": 0.32,
+  "unit": "d",
+  "lo": 0.1,
+  "hi": 0.55,
+  "vs": "no treatment",
+  "degree": "small",
+  "ev": "moderate",
+  "good": 1,
+  "real": "0.32 (0.10 to 0.55) better fitness",
+  "conv": false,
+  "when": 4,
+  "lasts": null,
+  "dose": "4 to 6 sprints of 30 seconds with 4 minutes easy between, 3 days a week",
+  "best": "young healthy people",
+  "not": "heart disease, or no base of training",
+  "say": "Short all-out sprints can raise fitness in a few weeks.",
+  "src": [
+   [
+    "Sprint interval training effects on aerobic capacity: a systematic review and meta-analysis, 2014",
+    "https://pubmed.ncbi.nlm.nih.gov/24129784/"
+   ]
+  ]
+ },
+ {
+  "way": "interval",
+  "for": "healthy",
+  "where": "stairs as small bites of exercise",
+  "does": "fitness",
+  "size": 0.44,
+  "unit": "d",
+  "lo": null,
+  "hi": null,
+  "vs": "no treatment",
+  "degree": "small",
+  "ev": "weak",
+  "good": 1,
+  "real": "7 percent fitter (2.5 ml/kg/min, 1.2 to 3.7) with 3 fast stair climbs of 30 seconds spread over the day",
+  "conv": false,
+  "when": 6,
+  "lasts": null,
+  "dose": "3 times 30 seconds up the stairs, an hour or more apart, 3 days a week",
+  "best": "people who sit a lot and have no time",
+  "not": "knees that hurt on stairs",
+  "say": "Running up the stairs a few times a day can make you fitter.",
+  "src": [
+   [
+    "Exercise snacks are a time-efficient alternative to moderate-intensity continuous training for improving cardiorespiratory fitness but not maximal fat oxidation in inactive adults: a randomized controlled trial, 2024",
+    "https://pubmed.ncbi.nlm.nih.gov/38569204/"
+   ]
+  ]
+ },
+ {
+  "way": "interval",
+  "for": "healthy",
+  "where": "losing fat",
+  "does": "function",
+  "size": 0.13,
+  "unit": "d",
+  "lo": -0.21,
+  "hi": 0.47,
+  "vs": "no treatment",
+  "degree": "tiny",
+  "ev": "against",
+  "good": 0,
+  "real": "short interval programmes did not change body fat (0.13, -0.21 to 0.47) or muscle",
+  "conv": false,
+  "when": 8,
+  "lasts": null,
+  "dose": "-",
+  "best": "-",
+  "not": "do not count on short intervals alone to lose weight",
+  "say": "Short interval training makes you fitter but does not clearly make you leaner.",
+  "src": [
+   [
+    "The Effect of Low-Volume High-Intensity Interval Training on Body Composition and Cardiorespiratory Fitness: A Systematic Review and Meta-Analysis, 2019",
+    "https://pubmed.ncbi.nlm.nih.gov/31401727/"
+   ]
+  ]
+ },
+ {
+  "way": "walk",
+  "for": "healthy",
+  "where": "walking groups",
+  "does": "fitness",
+  "size": 0.35,
+  "unit": "d",
+  "lo": 0.22,
+  "hi": 0.49,
+  "vs": "no treatment",
+  "degree": "small",
+  "ev": "moderate",
+  "good": 1,
+  "real": "2.7 ml/kg/min fitter (1.7 to 3.7), blood pressure 3.7 points lower; turned into d with a spread of 7.5",
+  "conv": true,
+  "when": 12,
+  "lasts": null,
+  "dose": "brisk walks of 30 minutes or more, 3 days a week",
+  "best": "people who hardly move and like company",
+  "not": null,
+  "say": "Walking with a group makes people fitter and lowers blood pressure a little.",
+  "src": [
+   [
+    "Is there evidence that walking groups have health benefits? A systematic review and meta-analysis, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/25601182/"
+   ]
+  ]
+ },
+ {
+  "way": "aerobic",
+  "for": "healthy",
+  "where": "cardio next to weight training",
+  "does": "strength",
+  "size": -0.06,
+  "unit": "d",
+  "lo": -0.2,
+  "hi": 0.09,
+  "vs": "other",
+  "degree": "tiny",
+  "ev": "against",
+  "good": 0,
+  "real": "adding cardio did not harm strength (-0.06) or size (-0.01); only explosive strength suffered a little (-0.28)",
+  "conv": false,
+  "when": 10,
+  "lasts": null,
+  "dose": "keep hard cardio and explosive work apart by some hours",
+  "best": "people who want to be strong and fit",
+  "not": "top jumpers and sprinters in the same session",
+  "say": "Cardio does not take away your muscle or strength.",
+  "src": [
+   [
+    "Compatibility of Concurrent Aerobic and Strength Training for Skeletal Muscle Size and Function: An Updated Systematic Review and Meta-Analysis, 2022",
+    "https://pubmed.ncbi.nlm.nih.gov/34757594/"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,1673 @@
+[
+ {
+  "id": "g_football_ready",
+  "n": "Get ready for football season",
+  "group": "sport",
+  "scope": [
+   "mus:vastus_lateralis",
+   "mus:vastus_medialis",
+   "mus:vastus_intermedius",
+   "mus:rectus_femoris",
+   "mus:long_head_of_biceps_femoris",
+   "mus:short_head_of_biceps_femoris",
+   "mus:semitendinosus",
+   "mus:semimembranosus",
+   "mus:adductor_longus",
+   "mus:adductor_brevis",
+   "mus:adductor_magnus",
+   "mus:gracilis",
+   "mus:pectineus",
+   "mus:gluteus_maximus",
+   "mus:soleus",
+   "mus:medial_head_of_gastrocnemius",
+   "mus:lateral_head_of_gastrocnemius",
+   "jnt:knee",
+   "jnt:ankle"
+  ],
+  "for": "players of soccer at any level",
+  "needs": [
+   [
+    "a.base",
+    3,
+    0.7
+   ],
+   [
+    "a.anaerobic",
+    2,
+    0.7
+   ],
+   [
+    "s.kneeflex",
+    3,
+    0.8
+   ],
+   [
+    "s.hipadd",
+    3,
+    0.7
+   ],
+   [
+    "p.sprint",
+    2,
+    0.6
+   ],
+   [
+    "p.agility",
+    2,
+    0.6
+   ],
+   [
+    "k.land",
+    3,
+    0.6
+   ],
+   [
+    "t.impact",
+    2,
+    0.5
+   ]
+  ],
+  "sign": "A full match, and normal legs two days later",
+  "weeks": [
+   6,
+   14
+  ],
+  "path": [
+   {
+    "n": "Base",
+    "aim": "3 runs of 25 to 35 minutes, 2 strength days",
+    "weeks": 3,
+    "ex": [
+     "run",
+     "copenhagen",
+     "nordic_curl",
+     "single_leg_bridge",
+     "plank"
+    ]
+   },
+   {
+    "n": "Speed and turns",
+    "aim": "2 sessions of sprints and cuts, warm-up drills each time",
+    "weeks": 4,
+    "ex": [
+     "nordic_curl",
+     "copenhagen",
+     "lunge",
+     "skater_hop",
+     "single_leg_calf_raise"
+    ]
+   },
+   {
+    "n": "Match fit",
+    "aim": "Small games, one friendly, keep one strength day",
+    "weeks": 3,
+    "ex": [
+     "jump_squat",
+     "nordic_curl",
+     "side_plank",
+     "run"
+    ]
+   }
+  ],
+  "dose": "3 to 4 days a week, injury warm-up before every session",
+  "mistakes": [
+   "No sprinting until the first match",
+   "Dropping back-thigh and inner-thigh work once the season starts"
+  ],
+  "stirs": [
+   [
+    "cond:hamstring strain",
+    2
+   ],
+   [
+    "cond:adductor strain",
+    2
+   ],
+   [
+    "cond:lateral ankle sprain",
+    1.8
+   ],
+   [
+    "cond:anterior cruciate ligament tear",
+    1.6
+   ]
+  ],
+  "helps": [
+   "heart fitness",
+   "bone strength"
+  ],
+  "ev": "strong",
+  "src": [
+   [
+    "Effect of specific exercise-based football injury prevention programmes on the overall injury rate in football: a systematic review and meta-analysis of the FIFA 11 and 11+ programmes, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/28087568/"
+   ],
+   [
+    "Including the Nordic hamstring exercise in injury prevention programmes halves the rate of hamstring injuries: a systematic review and meta-analysis of 8459 athletes, 2019",
+    "https://pubmed.ncbi.nlm.nih.gov/30808663/"
+   ],
+   [
+    "The Adductor Strengthening Programme prevents groin problems among male football players: a cluster-randomised controlled trial, 2019",
+    "https://pubmed.ncbi.nlm.nih.gov/29891614/"
+   ],
+   [
+    "What exercise programme is the most appropriate to mitigate anterior cruciate ligament injury risk in football (soccer) players? A systematic review and network meta-analysis, 2024",
+    "https://pubmed.ncbi.nlm.nih.gov/38395699/"
+   ]
+  ]
+ },
+ {
+  "id": "g_basketball_ready",
+  "n": "Get ready for basketball",
+  "group": "sport",
+  "scope": [
+   "mus:vastus_lateralis",
+   "mus:vastus_medialis",
+   "mus:vastus_intermedius",
+   "mus:rectus_femoris",
+   "mus:gluteus_maximus",
+   "mus:soleus",
+   "mus:medial_head_of_gastrocnemius",
+   "mus:lateral_head_of_gastrocnemius",
+   "mus:tibialis_anterior",
+   "mus:tibialis_posterior",
+   "mus:fibularis_longus",
+   "mus:fibularis_brevis",
+   "jnt:knee",
+   "ten:patellar",
+   "ten:achilles"
+  ],
+  "for": "players of any level",
+  "needs": [
+   [
+    "p.jump",
+    3,
+    0.8
+   ],
+   [
+    "t.patellar",
+    3,
+    0.8
+   ],
+   [
+    "t.achilles",
+    2,
+    0.6
+   ],
+   [
+    "s.ankleside",
+    2,
+    0.6
+   ],
+   [
+    "k.land",
+    3,
+    0.7
+   ],
+   [
+    "a.anaerobic",
+    2,
+    0.6
+   ],
+   [
+    "p.agility",
+    2,
+    0.6
+   ]
+  ],
+  "sign": "Two games in a week without sore knees or ankles",
+  "weeks": [
+   6,
+   14
+  ],
+  "path": [
+   {
+    "n": "Strong legs",
+    "aim": "2 strength days, 3 sets of 8",
+    "weeks": 4,
+    "ex": [
+     "squat",
+     "split_squat",
+     "single_leg_calf_raise",
+     "band_walk",
+     "balance"
+    ]
+   },
+   {
+    "n": "Jump and land",
+    "aim": "40 to 80 landings, twice a week",
+    "weeks": 4,
+    "ex": [
+     "box_jump",
+     "jump_squat",
+     "skater_hop",
+     "pogo_hops"
+    ]
+   },
+   {
+    "n": "Court speed",
+    "aim": "Short sprints and slides, 2 practice games",
+    "weeks": 3,
+    "ex": [
+     "jump_squat",
+     "single_leg_deadlift",
+     "rope_skip",
+     "step_down"
+    ]
+   }
+  ],
+  "dose": "2 strength and 2 court days, a 10-minute warm-up with landings",
+  "mistakes": [
+   "Many jumps from day one",
+   "Old worn shoes",
+   "Playing through kneecap tendon pain above 3 of 10"
+  ],
+  "stirs": [
+   [
+    "cond:patellar tendinopathy",
+    2
+   ],
+   [
+    "cond:lateral ankle sprain",
+    2.2
+   ],
+   [
+    "cond:achilles tendinopathy",
+    1.4
+   ],
+   [
+    "cond:anterior cruciate ligament tear",
+    1.5
+   ]
+  ],
+  "helps": [
+   "leaping",
+   "heart fitness"
+  ],
+  "ev": "moderate",
+  "src": [
+   [
+    "A multicomponent neuromuscular warm-up program reduces lower-extremity injuries in trained basketball players: a cluster randomized controlled trial, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/36208619/"
+   ],
+   [
+    "The \"SHRed Injuries Basketball\" Neuromuscular Training Warm-up Program Reduces Ankle and Knee Injury Rates by 36% in Youth Basketball, 2022",
+    "https://pubmed.ncbi.nlm.nih.gov/34972488/"
+   ],
+   [
+    "Modifiable risk factors for patellar tendinopathy in athletes: a systematic review and meta-analysis, 2018",
+    "https://pubmed.ncbi.nlm.nih.gov/30054341/"
+   ]
+  ]
+ },
+ {
+  "id": "g_volleyball_ready",
+  "n": "Jump and hit all volleyball season",
+  "group": "sport",
+  "scope": [
+   "mus:vastus_lateralis",
+   "mus:vastus_medialis",
+   "mus:vastus_intermedius",
+   "mus:rectus_femoris",
+   "mus:soleus",
+   "mus:medial_head_of_gastrocnemius",
+   "mus:lateral_head_of_gastrocnemius",
+   "mus:gluteus_maximus",
+   "mus:supraspinatus",
+   "mus:infraspinatus",
+   "mus:teres_minor",
+   "mus:subscapularis",
+   "mus:serratus_anterior",
+   "mus:descending_part_of_trapezius",
+   "mus:transverse_part_of_trapezius",
+   "mus:ascending_part_of_trapezius",
+   "mus:rhomboid_major",
+   "mus:rhomboid_minor",
+   "ten:patellar"
+  ],
+  "for": "players of indoor or beach volleyball",
+  "needs": [
+   [
+    "p.jump",
+    3,
+    0.9
+   ],
+   [
+    "t.patellar",
+    3,
+    0.9
+   ],
+   [
+    "t.cufftendon",
+    3,
+    0.7
+   ],
+   [
+    "s.cuffout",
+    2,
+    0.6
+   ],
+   [
+    "s.scap",
+    2,
+    0.5
+   ],
+   [
+    "k.land",
+    3,
+    0.7
+   ],
+   [
+    "s.ankleside",
+    2,
+    0.4
+   ]
+  ],
+  "sign": "Three sessions a week with calm knees and a calm hitting shoulder",
+  "weeks": [
+   8,
+   16
+  ],
+  "path": [
+   {
+    "n": "Strength",
+    "aim": "Slow squats and shoulder turning, 3 sets of 8 to 12",
+    "weeks": 4,
+    "ex": [
+     "squat",
+     "step_down",
+     "band_turnout",
+     "prone_y",
+     "single_leg_calf_raise"
+    ]
+   },
+   {
+    "n": "Add jumps",
+    "aim": "30 to 60 jumps, 2 days, one day between",
+    "weeks": 4,
+    "ex": [
+     "jump_squat",
+     "box_jump",
+     "face_pull",
+     "push_up"
+    ]
+   },
+   {
+    "n": "Season",
+    "aim": "Count jumps, keep 1 or 2 short strength days",
+    "weeks": 4,
+    "ex": [
+     "split_squat",
+     "band_turnout",
+     "single_leg_deadlift",
+     "skater_hop"
+    ]
+   }
+  ],
+  "dose": "2 strength days, never raise jumps by a lot in one week",
+  "mistakes": [
+   "Extra jump training on top of long practice",
+   "Only front-of-shoulder work"
+  ],
+  "stirs": [
+   [
+    "cond:patellar tendinopathy",
+    2.4
+   ],
+   [
+    "cond:rotator cuff tendinopathy",
+    1.6
+   ],
+   [
+    "cond:lateral ankle sprain",
+    1.8
+   ],
+   [
+    "cond:low back pain",
+    1.2
+   ]
+  ],
+  "helps": [
+   "leaping power"
+  ],
+  "ev": "moderate",
+  "src": [
+   [
+    "Modifiable risk factors for patellar tendinopathy in athletes: a systematic review and meta-analysis, 2018",
+    "https://pubmed.ncbi.nlm.nih.gov/30054341/"
+   ],
+   [
+    "Effectiveness of progressive tendon-loading exercise therapy in patients with patellar tendinopathy: a randomised clinical trial, 2021",
+    "https://pubmed.ncbi.nlm.nih.gov/33219115/"
+   ],
+   [
+    "Preventing overuse shoulder injuries among throwing athletes: a cluster-randomised controlled trial in 660 elite handball players, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/27313171/"
+   ]
+  ]
+ },
+ {
+  "id": "g_tennis_ready",
+  "n": "Play tennis twice a week without pain",
+  "group": "sport",
+  "scope": [
+   "mus:supraspinatus",
+   "mus:infraspinatus",
+   "mus:teres_minor",
+   "mus:subscapularis",
+   "mus:serratus_anterior",
+   "mus:descending_part_of_trapezius",
+   "mus:transverse_part_of_trapezius",
+   "mus:ascending_part_of_trapezius",
+   "mus:rhomboid_major",
+   "mus:rhomboid_minor",
+   "mus:extensor_carpi_radialis_brevis",
+   "mus:extensor_carpi_radialis_longus",
+   "mus:flexor_carpi_radialis",
+   "mus:flexor_digitorum_profundus",
+   "mus:gluteus_maximus",
+   "mus:soleus",
+   "mus:medial_head_of_gastrocnemius",
+   "mus:lateral_head_of_gastrocnemius",
+   "jnt:elbow",
+   "jnt:glenohumeral"
+  ],
+  "for": "players of any age",
+  "needs": [
+   [
+    "t.elbowtendon",
+    3,
+    0.8
+   ],
+   [
+    "t.cufftendon",
+    3,
+    0.7
+   ],
+   [
+    "s.cuffout",
+    2,
+    0.6
+   ],
+   [
+    "s.wrist",
+    2,
+    0.6
+   ],
+   [
+    "m.thorrot",
+    2,
+    0.5
+   ],
+   [
+    "p.agility",
+    2,
+    0.6
+   ],
+   [
+    "s.calf",
+    2,
+    0.5
+   ],
+   [
+    "a.base",
+    2,
+    0.4
+   ]
+  ],
+  "sign": "Two matches a week for 6 weeks, elbow and shoulder calm",
+  "weeks": [
+   6,
+   14
+  ],
+  "path": [
+   {
+    "n": "Arm and leg base",
+    "aim": "2 days, 3 sets of 12 to 15",
+    "weeks": 4,
+    "ex": [
+     "band_turnout",
+     "wrist_lower",
+     "one_arm_row",
+     "split_squat",
+     "calf_raise"
+    ]
+   },
+   {
+    "n": "Turn and move",
+    "aim": "Add side steps and trunk turns, 1 hour of play twice",
+    "weeks": 4,
+    "ex": [
+     "side_lunge",
+     "pallof_press",
+     "skater_hop",
+     "open_book",
+     "wrist_curl_up"
+    ]
+   },
+   {
+    "n": "Serve and play",
+    "aim": "Add 10 to 15 serves a week",
+    "weeks": 4,
+    "ex": [
+     "face_pull",
+     "overhead_press",
+     "lunge",
+     "farmer_carry"
+    ]
+   }
+  ],
+  "dose": "2 short strength days, play on days between",
+  "mistakes": [
+   "A new racket, new strings and more play in one week",
+   "Late hits with a bent wrist"
+  ],
+  "stirs": [
+   [
+    "cond:tennis elbow",
+    2.2
+   ],
+   [
+    "cond:rotator cuff tendinopathy",
+    1.6
+   ],
+   [
+    "cond:calf strain",
+    1.6
+   ],
+   [
+    "cond:low back pain",
+    1.3
+   ]
+  ],
+  "helps": [
+   "heart and bones",
+   "fast feet in later life"
+  ],
+  "ev": "moderate",
+  "src": [
+   [
+    "Lateral Elbow Pain and Muscle Function Impairments, 2022",
+    "https://pubmed.ncbi.nlm.nih.gov/36453071/"
+   ],
+   [
+    "Preventing overuse shoulder injuries among throwing athletes: a cluster-randomised controlled trial in 660 elite handball players, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/27313171/"
+   ],
+   [
+    "Risk Factors of Overuse Shoulder Injuries in Overhead Athletes: A Systematic Review, 2020",
+    "https://pubmed.ncbi.nlm.nih.gov/32758080/"
+   ]
+  ]
+ },
+ {
+  "id": "g_tennis_serve",
+  "n": "Serve faster",
+  "group": "sport",
+  "scope": [
+   "mus:supraspinatus",
+   "mus:infraspinatus",
+   "mus:teres_minor",
+   "mus:subscapularis",
+   "mus:latissimus_dorsi",
+   "mus:teres_major",
+   "mus:long_head_of_triceps_brachii",
+   "mus:lateral_head_of_triceps_brachii",
+   "mus:medial_head_of_triceps_brachii",
+   "mus:rectus_abdominis",
+   "mus:external_abdominal_oblique",
+   "mus:internal_abdominal_oblique",
+   "mus:transversus_abdominis",
+   "mus:gluteus_maximus",
+   "mus:vastus_lateralis",
+   "mus:vastus_medialis",
+   "mus:vastus_intermedius",
+   "mus:rectus_femoris"
+  ],
+  "for": "tennis players with a clean serve and a calm shoulder",
+  "needs": [
+   [
+    "p.throw",
+    3,
+    1.0
+   ],
+   [
+    "s.cuffin",
+    3,
+    0.6
+   ],
+   [
+    "s.cuffout",
+    3,
+    0.7
+   ],
+   [
+    "m.shout",
+    2,
+    0.5
+   ],
+   [
+    "m.thorrot",
+    2,
+    0.5
+   ],
+   [
+    "p.jump",
+    2,
+    0.5
+   ],
+   [
+    "k.overhead",
+    3,
+    0.6
+   ]
+  ],
+  "sign": "Top speed up by about 5%, same accuracy",
+  "weeks": [
+   6,
+   14
+  ],
+  "path": [
+   {
+    "n": "Strong first",
+    "aim": "2 days, 3 sets of 8",
+    "weeks": 4,
+    "ex": [
+     "squat",
+     "bench_press",
+     "band_pulldown",
+     "band_turnout",
+     "plank"
+    ]
+   },
+   {
+    "n": "Fast",
+    "aim": "Quick reps with bands and light loads, 3 sets of 6",
+    "weeks": 4,
+    "ex": [
+     "jump_squat",
+     "band_turnout",
+     "push_up",
+     "kettlebell_swing",
+     "pallof_press"
+    ]
+   },
+   {
+    "n": "On court",
+    "aim": "30 to 50 full serves, 2 days a week",
+    "weeks": 3,
+    "ex": [
+     "face_pull",
+     "overhead_press",
+     "jump_squat",
+     "sleeper_stretch"
+    ]
+   }
+  ],
+  "dose": "2 gym days and 2 serve days, one day between hard serves",
+  "mistakes": [
+   "Only more serves",
+   "Forcing speed with the arm alone"
+  ],
+  "stirs": [
+   [
+    "cond:rotator cuff tendinopathy",
+    1.8
+   ],
+   [
+    "cond:low back pain",
+    1.4
+   ],
+   [
+    "cond:tennis elbow",
+    1.3
+   ],
+   [
+    "cond:shoulder labral tear",
+    1.3
+   ]
+  ],
+  "helps": [
+   "throwing and hitting in any sport"
+  ],
+  "ev": "moderate",
+  "src": [
+   [
+    "Comparative effects of exercise training on serve performance and upper-body power in tennis players: a systematic review and network meta-analysis, 2026",
+    "https://pubmed.ncbi.nlm.nih.gov/42730140/"
+   ],
+   [
+    "Enhancing Groundstrokes Velocity and Accuracy in Post-pubertal and Adult Tennis Players: A Systematic Review of Interventions, 2025",
+    "https://pubmed.ncbi.nlm.nih.gov/39976396/"
+   ],
+   [
+    "Effects of Six Weeks of Medicine Ball Training on Throwing Velocity, Throwing Precision, and Isokinetic Strength of Shoulder Rotators in Female Handball Players, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/26102258/"
+   ]
+  ]
+ },
+ {
+  "id": "g_padel_ready",
+  "n": "Play padel or pickleball without strains",
+  "group": "sport",
+  "scope": [
+   "mus:soleus",
+   "mus:medial_head_of_gastrocnemius",
+   "mus:lateral_head_of_gastrocnemius",
+   "mus:tibialis_anterior",
+   "mus:tibialis_posterior",
+   "mus:fibularis_longus",
+   "mus:fibularis_brevis",
+   "mus:extensor_carpi_radialis_brevis",
+   "mus:extensor_carpi_radialis_longus",
+   "mus:flexor_carpi_radialis",
+   "mus:flexor_digitorum_profundus",
+   "mus:supraspinatus",
+   "mus:infraspinatus",
+   "mus:teres_minor",
+   "mus:subscapularis",
+   "mus:gluteus_maximus"
+  ],
+  "for": "adults who took it up as a new sport",
+  "needs": [
+   [
+    "p.agility",
+    2,
+    0.7
+   ],
+   [
+    "s.calf",
+    2,
+    0.8
+   ],
+   [
+    "t.elbowtendon",
+    2,
+    0.8
+   ],
+   [
+    "t.achilles",
+    2,
+    0.6
+   ],
+   [
+    "b.moving",
+    2,
+    0.5
+   ],
+   [
+    "a.base",
+    2,
+    0.4
+   ]
+  ],
+  "sign": "Three games a week, no elbow or calf trouble",
+  "weeks": [
+   4,
+   12
+  ],
+  "path": [
+   {
+    "n": "Prepare",
+    "aim": "2 days, 3 sets of 12",
+    "weeks": 3,
+    "ex": [
+     "calf_raise",
+     "wrist_lower",
+     "band_turnout",
+     "step_up",
+     "balance"
+    ]
+   },
+   {
+    "n": "Quick feet",
+    "aim": "Side steps and short stops, 10 minutes, twice a week",
+    "weeks": 3,
+    "ex": [
+     "side_lunge",
+     "skater_hop",
+     "single_leg_calf_raise",
+     "wrist_curl_up"
+    ]
+   },
+   {
+    "n": "Play more",
+    "aim": "Go from 1 to 3 games over 4 weeks",
+    "weeks": 4,
+    "ex": [
+     "lunge",
+     "farmer_carry",
+     "face_pull",
+     "single_leg_calf_raise"
+    ]
+   }
+  ],
+  "dose": "2 short strength days, warm up 8 minutes before play",
+  "mistakes": [
+   "From zero to four games a week",
+   "Running backwards for lobs. Turn and run"
+  ],
+  "stirs": [
+   [
+    "cond:tennis elbow",
+    2
+   ],
+   [
+    "cond:calf strain",
+    1.8
+   ],
+   [
+    "cond:achilles tendinopathy",
+    1.5
+   ],
+   [
+    "cond:lateral ankle sprain",
+    1.4
+   ]
+  ],
+  "helps": [
+   "heart fitness",
+   "friends and mood"
+  ],
+  "ev": "weak",
+  "src": [
+   [
+    "Incidence, prevalence and nature of injuries in padel: a systematic review, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/37337550/"
+   ],
+   [
+    "Lateral Elbow Pain and Muscle Function Impairments, 2022",
+    "https://pubmed.ncbi.nlm.nih.gov/36453071/"
+   ]
+  ]
+ },
+ {
+  "id": "g_golf_18",
+  "n": "Walk 18 holes with a calm back",
+  "group": "sport",
+  "scope": [
+   "mus:iliocostalis_lumborum",
+   "mus:longissimus_thoracis",
+   "mus:multifidus_lumborum",
+   "mus:quadratus_lumborum",
+   "mus:gluteus_maximus",
+   "mus:rectus_abdominis",
+   "mus:external_abdominal_oblique",
+   "mus:internal_abdominal_oblique",
+   "mus:transversus_abdominis",
+   "jnt:thoracic",
+   "jnt:hip"
+  ],
+  "for": "golfers of any age",
+  "needs": [
+   [
+    "a.base",
+    2,
+    0.8
+   ],
+   [
+    "m.thorrot",
+    2,
+    0.8
+   ],
+   [
+    "m.hipin",
+    2,
+    0.5
+   ],
+   [
+    "s.trunkrot",
+    2,
+    0.7
+   ],
+   [
+    "s.hipext",
+    2,
+    0.5
+   ],
+   [
+    "e.trunk",
+    2,
+    0.5
+   ]
+  ],
+  "sign": "18 holes on foot, back no worse the next morning",
+  "weeks": [
+   6,
+   14
+  ],
+  "path": [
+   {
+    "n": "Loosen and wake up",
+    "aim": "10 minutes a day",
+    "weeks": 2,
+    "ex": [
+     "open_book",
+     "hip_90_90",
+     "cat_camel",
+     "glute_bridge",
+     "walk"
+    ]
+   },
+   {
+    "n": "Strong trunk and hips",
+    "aim": "2 days, 3 sets of 10",
+    "weeks": 4,
+    "ex": [
+     "pallof_press",
+     "deadlift",
+     "one_arm_row",
+     "side_plank",
+     "split_squat"
+    ]
+   },
+   {
+    "n": "Longer rounds",
+    "aim": "9 holes, then 14, then 18, with a trolley first",
+    "weeks": 4,
+    "ex": [
+     "suitcase_carry",
+     "single_leg_deadlift",
+     "walk",
+     "thread_needle"
+    ]
+   }
+  ],
+  "dose": "2 strength days, 10 warm-up swings from slow to full",
+  "mistakes": [
+   "First swing of the day at full speed",
+   "Carrying the bag on one shoulder"
+  ],
+  "stirs": [
+   [
+    "cond:low back pain",
+    1.6
+   ],
+   [
+    "cond:golfer's elbow",
+    1.5
+   ],
+   [
+    "cond:rotator cuff tendinopathy",
+    1.2
+   ]
+  ],
+  "helps": [
+   "daily steps",
+   "balance"
+  ],
+  "ev": "moderate",
+  "src": [
+   [
+    "Risk Factors Associated With Low Back Pain in Golfers: A Systematic Review and Meta-analysis, 2018",
+    "https://pubmed.ncbi.nlm.nih.gov/30130164/"
+   ],
+   [
+    "Biomechanical parameters of the golf swing associated with lower back pain: A systematic review, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/38446499/"
+   ],
+   [
+    "The effects of strength and conditioning interventions on golf performance: A systematic review, 2020",
+    "https://pubmed.ncbi.nlm.nih.gov/32723013/"
+   ]
+  ]
+ },
+ {
+  "id": "g_golf_distance",
+  "n": "Hit the golf ball further",
+  "group": "sport",
+  "scope": [
+   "mus:gluteus_maximus",
+   "mus:vastus_lateralis",
+   "mus:vastus_medialis",
+   "mus:vastus_intermedius",
+   "mus:rectus_femoris",
+   "mus:sternocostal_head_of_pectoralis_major",
+   "mus:clavicular_head_of_pectoralis_major",
+   "mus:latissimus_dorsi",
+   "mus:teres_major",
+   "mus:rectus_abdominis",
+   "mus:external_abdominal_oblique",
+   "mus:internal_abdominal_oblique",
+   "mus:transversus_abdominis"
+  ],
+  "for": "golfers with a steady swing and no back pain now",
+  "needs": [
+   [
+    "p.throw",
+    3,
+    0.9
+   ],
+   [
+    "s.hipext",
+    3,
+    0.7
+   ],
+   [
+    "p.jump",
+    2,
+    0.6
+   ],
+   [
+    "s.push",
+    2,
+    0.5
+   ],
+   [
+    "m.thorrot",
+    3,
+    0.6
+   ],
+   [
+    "s.trunkrot",
+    3,
+    0.6
+   ]
+  ],
+  "sign": "Club speed up by about 3 to 6%",
+  "weeks": [
+   8,
+   20
+  ],
+  "path": [
+   {
+    "n": "Strength",
+    "aim": "2 to 3 days, 3 sets of 6 to 8",
+    "weeks": 5,
+    "ex": [
+     "squat",
+     "deadlift",
+     "bench_press",
+     "inverted_row",
+     "pallof_press"
+    ]
+   },
+   {
+    "n": "Power",
+    "aim": "Fast reps, 4 sets of 4 to 5",
+    "weeks": 5,
+    "ex": [
+     "jump_squat",
+     "kettlebell_swing",
+     "push_up",
+     "skater_hop"
+    ]
+   },
+   {
+    "n": "Speed swings",
+    "aim": "15 to 20 fast swings, 2 days a week",
+    "weeks": 4,
+    "ex": [
+     "jump_squat",
+     "open_book",
+     "deadlift"
+    ]
+   }
+  ],
+  "dose": "2 gym days, 2 swing days, not the day before a match",
+  "mistakes": [
+   "Only stretching",
+   "Heavy lifts the evening before a round"
+  ],
+  "stirs": [
+   [
+    "cond:low back pain",
+    1.4
+   ],
+   [
+    "cond:golfer's elbow",
+    1.3
+   ],
+   [
+    "cond:rib stress injury",
+    1.2
+   ]
+  ],
+  "helps": [
+   "bones and power in later life"
+  ],
+  "ev": "moderate",
+  "src": [
+   [
+    "The effects of strength and conditioning interventions on golf performance: A systematic review, 2020",
+    "https://pubmed.ncbi.nlm.nih.gov/32723013/"
+   ],
+   [
+    "The correlations between physical attributes and golf clubhead speed: A systematic review with quantitative analyses, 2021",
+    "https://pubmed.ncbi.nlm.nih.gov/32981467/"
+   ]
+  ]
+ },
+ {
+  "id": "g_ski_ready",
+  "n": "Ski a full week with strong legs",
+  "group": "sport",
+  "scope": [
+   "mus:vastus_lateralis",
+   "mus:vastus_medialis",
+   "mus:vastus_intermedius",
+   "mus:rectus_femoris",
+   "mus:gluteus_maximus",
+   "mus:adductor_longus",
+   "mus:adductor_brevis",
+   "mus:adductor_magnus",
+   "mus:gracilis",
+   "mus:pectineus",
+   "mus:soleus",
+   "mus:medial_head_of_gastrocnemius",
+   "mus:lateral_head_of_gastrocnemius",
+   "jnt:knee"
+  ],
+  "for": "skiers and snowboarders",
+  "needs": [
+   [
+    "e.legs",
+    3,
+    0.9
+   ],
+   [
+    "s.kneeext",
+    3,
+    0.8
+   ],
+   [
+    "s.kneeflex",
+    2,
+    0.6
+   ],
+   [
+    "s.hipadd",
+    2,
+    0.4
+   ],
+   [
+    "b.moving",
+    2,
+    0.6
+   ],
+   [
+    "e.trunk",
+    2,
+    0.4
+   ],
+   [
+    "a.base",
+    2,
+    0.5
+   ]
+  ],
+  "sign": "Day 4 feels like day 1, no shaky legs on the last run",
+  "weeks": [
+   6,
+   14
+  ],
+  "path": [
+   {
+    "n": "Leg base",
+    "aim": "2 days, 3 sets of 10, plus 30 easy minutes twice",
+    "weeks": 4,
+    "ex": [
+     "squat",
+     "split_squat",
+     "single_leg_bridge",
+     "side_plank",
+     "walk"
+    ]
+   },
+   {
+    "n": "Burn and balance",
+    "aim": "Wall sits 4 times 60 seconds, slow lowers",
+    "weeks": 4,
+    "ex": [
+     "wall_sit",
+     "step_down",
+     "nordic_curl",
+     "skater_hop",
+     "balance"
+    ]
+   },
+   {
+    "n": "Ski-like",
+    "aim": "Side jumps and long sets, 40 seconds on, 40 off",
+    "weeks": 3,
+    "ex": [
+     "skater_hop",
+     "jump_squat",
+     "cossack_squat",
+     "mountain_climber"
+    ]
+   }
+  ],
+  "dose": "2 to 3 days a week, start 8 weeks before the trip",
+  "mistakes": [
+   "Starting one week before",
+   "A last run on tired legs. Many injuries come then"
+  ],
+  "stirs": [
+   [
+    "cond:anterior cruciate ligament tear",
+    2
+   ],
+   [
+    "cond:medial collateral ligament sprain",
+    2
+   ],
+   [
+    "cond:patellofemoral pain",
+    1.4
+   ],
+   [
+    "cond:low back pain",
+    1.2
+   ]
+  ],
+  "helps": [
+   "hiking downhill",
+   "stairs"
+  ],
+  "ev": "weak",
+  "src": [
+   [
+    "Multiple Intrinsic and Extrinsic Factors Increase the Risk of Anterior Cruciate Ligament Injury in Skiers: A Systematic Review, 2025",
+    "https://pubmed.ncbi.nlm.nih.gov/40744398/"
+   ],
+   [
+    "Alpine Skiing Injuries, 2019",
+    "https://pubmed.ncbi.nlm.nih.gov/30782106/"
+   ]
+  ]
+ },
+ {
+  "id": "g_climb_grade",
+  "n": "Climb one grade harder",
+  "group": "sport",
+  "scope": [
+   "mus:flexor_digitorum_profundus",
+   "mus:humero_ulnar_head_of_flexor_digitorum_superficialis",
+   "mus:flexor_pollicis_longus",
+   "mus:latissimus_dorsi",
+   "mus:teres_major",
+   "mus:long_head_of_biceps_brachii",
+   "mus:short_head_of_biceps_brachii",
+   "mus:brachialis",
+   "mus:serratus_anterior",
+   "mus:descending_part_of_trapezius",
+   "mus:transverse_part_of_trapezius",
+   "mus:ascending_part_of_trapezius",
+   "mus:rhomboid_major",
+   "mus:rhomboid_minor",
+   "mus:extensor_carpi_radialis_brevis",
+   "mus:extensor_carpi_radialis_longus",
+   "mus:flexor_carpi_radialis"
+  ],
+  "for": "climbers with a year or more of regular climbing",
+  "needs": [
+   [
+    "s.grip",
+    3,
+    1.0
+   ],
+   [
+    "s.pull",
+    3,
+    0.8
+   ],
+   [
+    "s.scap",
+    2,
+    0.5
+   ],
+   [
+    "s.hipflex",
+    2,
+    0.3
+   ],
+   [
+    "m.hipopen",
+    2,
+    0.4
+   ],
+   [
+    "e.arms",
+    2,
+    0.5
+   ],
+   [
+    "t.elbowtendon",
+    3,
+    0.6
+   ]
+  ],
+  "sign": "Two routes or problems of the next grade",
+  "weeks": [
+   8,
+   26
+  ],
+  "path": [
+   {
+    "n": "Pull and hold",
+    "aim": "2 climbs a week, 1 to 2 strength days",
+    "weeks": 4,
+    "ex": [
+     "pull_up",
+     "dead_hang",
+     "push_up",
+     "band_turnout",
+     "wrist_lower"
+    ]
+   },
+   {
+    "n": "Fingers",
+    "aim": "Hangs of 7 to 10 seconds on a comfortable edge, 5 to 6 sets, twice a week",
+    "weeks": 6,
+    "ex": [
+     "dead_hang",
+     "pull_up",
+     "face_pull",
+     "hollow_hold"
+    ]
+   },
+   {
+    "n": "On the wall",
+    "aim": "Project days with long rests, fewer hangs",
+    "weeks": 4,
+    "ex": [
+     "pull_up",
+     "leg_lower",
+     "dead_hang",
+     "wrist_extensor_stretch"
+    ]
+   }
+  ],
+  "dose": "3 days a week in all, 48 hours between finger days",
+  "mistakes": [
+   "Hangboard in the first year",
+   "Full crimps when tired",
+   "No pushing work"
+  ],
+  "stirs": [
+   [
+    "cond:finger pulley injury",
+    2.5
+   ],
+   [
+    "cond:golfer's elbow",
+    2
+   ],
+   [
+    "cond:subacromial shoulder pain",
+    1.5
+   ],
+   [
+    "cond:trigger finger",
+    1.2
+   ]
+  ],
+  "helps": [
+   "grip and back strength"
+  ],
+  "ev": "moderate",
+  "src": [
+   [
+    "Effects of climbing- and resistance-training on climbing-specific performance: a systematic review and meta-analysis, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/36636194/"
+   ],
+   [
+    "Risk factors and injury prevention strategies for overuse injuries in adult climbers: a systematic review, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/38162697/"
+   ]
+  ]
+ },
+ {
+  "id": "g_climb_first",
+  "n": "Climb my first full wall",
+  "group": "sport",
+  "scope": [
+   "mus:flexor_digitorum_profundus",
+   "mus:humero_ulnar_head_of_flexor_digitorum_superficialis",
+   "mus:flexor_pollicis_longus",
+   "mus:latissimus_dorsi",
+   "mus:teres_major",
+   "mus:soleus",
+   "mus:medial_head_of_gastrocnemius",
+   "mus:lateral_head_of_gastrocnemius",
+   "mus:gluteus_maximus"
+  ],
+  "for": "new climbers",
+  "needs": [
+   [
+    "s.grip",
+    2,
+    0.8
+   ],
+   [
+    "s.pull",
+    1,
+    0.6
+   ],
+   [
+    "b.single",
+    2,
+    0.5
+   ],
+   [
+    "m.hipopen",
+    1,
+    0.3
+   ],
+   [
+    "s.calf",
+    2,
+    0.3
+   ],
+   [
+    "s.scap",
+    1,
+    0.3
+   ]
+  ],
+  "sign": "An easy route to the top without a rest on the rope",
+  "weeks": [
+   3,
+   12
+  ],
+  "path": [
+   {
+    "n": "Ground work",
+    "aim": "2 days, 3 sets",
+    "weeks": 3,
+    "ex": [
+     "dead_hang",
+     "band_row",
+     "step_up",
+     "balance"
+    ]
+   },
+   {
+    "n": "Easy climbs",
+    "aim": "6 to 8 easy climbs, once or twice a week, push with the legs",
+    "weeks": 4,
+    "ex": [
+     "inverted_row",
+     "dead_hang",
+     "single_leg_calf_raise",
+     "push_up_incline"
+    ]
+   },
+   {
+    "n": "Full height",
+    "aim": "Longer routes, shake out one arm at a time",
+    "weeks": 3,
+    "ex": [
+     "band_pulldown",
+     "farmer_carry",
+     "cossack_squat"
+    ]
+   }
+  ],
+  "dose": "1 to 2 climbs a week, a rest day between",
+  "mistakes": [
+   "Gripping hard with bent arms all the way",
+   "Jumping off high boulders"
+  ],
+  "stirs": [
+   [
+    "cond:finger pulley injury",
+    1.3
+   ],
+   [
+    "cond:golfer's elbow",
+    1.4
+   ],
+   [
+    "cond:lateral ankle sprain",
+    1.3
+   ]
+  ],
+  "helps": [
+   "grip",
+   "courage and focus"
+  ],
+  "ev": "weak",
+  "src": [
+   [
+    "Effects of climbing- and resistance-training on climbing-specific performance: a systematic review and meta-analysis, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/36636194/"
+   ],
+   [
+    "Risk factors and injury prevention strategies for overuse injuries in adult climbers: a systematic review, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/38162697/"
+   ]
+  ]
+ },
+ {
+  "id": "g_swim_1km",
+  "n": "Swim 1 km without stopping",
+  "group": "sport",
+  "scope": [
+   "mus:latissimus_dorsi",
+   "mus:teres_major",
+   "mus:supraspinatus",
+   "mus:infraspinatus",
+   "mus:teres_minor",
+   "mus:subscapularis",
+   "mus:serratus_anterior",
+   "mus:descending_part_of_trapezius",
+   "mus:transverse_part_of_trapezius",
+   "mus:ascending_part_of_trapezius",
+   "mus:rhomboid_major",
+   "mus:rhomboid_minor",
+   "mus:gluteus_maximus",
+   "org:lungs"
+  ],
+  "for": "people who can swim 50 meters",
+  "needs": [
+   [
+    "a.base",
+    2,
+    0.9
+   ],
+   [
+    "e.arms",
+    2,
+    0.8
+   ],
+   [
+    "m.overhead",
+    2,
+    0.6
+   ],
+   [
+    "s.cuffout",
+    2,
+    0.5
+   ],
+   [
+    "s.breath",
+    1,
+    0.3
+   ],
+   [
+    "s.scap",
+    2,
+    0.4
+   ]
+  ],
+  "sign": "1,000 meters in one go, any stroke, relaxed breath",
+  "weeks": [
+   8,
+   20
+  ],
+  "path": [
+   {
+    "n": "Short bits",
+    "aim": "10 times 50 meters, 30 seconds rest, twice a week",
+    "weeks": 3,
+    "ex": [
+     "band_row",
+     "band_turnout",
+     "lat_stretch"
+    ]
+   },
+   {
+    "n": "Longer bits",
+    "aim": "5 times 100, then 4 times 200",
+    "weeks": 5,
+    "ex": [
+     "band_pulldown",
+     "prone_y",
+     "plank",
+     "wall_slide"
+    ]
+   },
+   {
+    "n": "One go",
+    "aim": "400, 600, 800, 1,000 meters over the weeks",
+    "weeks": 5,
+    "ex": [
+     "inverted_row",
+     "face_pull",
+     "hollow_hold"
+    ]
+   }
+  ],
+  "dose": "2 to 3 swims a week, 10 minutes of shoulder work twice",
+  "mistakes": [
+   "Starting too fast",
+   "Holding the breath under water. Breathe out all the time",
+   "Swimming alone in open water"
+  ],
+  "stirs": [
+   [
+    "cond:rotator cuff tendinopathy",
+    1.6
+   ],
+   [
+    "cond:subacromial shoulder pain",
+    1.6
+   ],
+   [
+    "cond:neck pain",
+    1.2
+   ]
+  ],
+  "helps": [
+   "heart fitness with calm joints"
+  ],
+  "ev": "weak",
+  "src": [
+   [
+    "An Updated Review of the Epidemiology of Swimming Injuries, 2021",
+    "https://pubmed.ncbi.nlm.nih.gov/33010194/"
+   ],
+   [
+    "Risk Factors of Overuse Shoulder Injuries in Overhead Athletes: A Systematic Review, 2020",
+    "https://pubmed.ncbi.nlm.nih.gov/32758080/"
+   ],
+   [
+    "World Health Organization 2020 guidelines on physical activity and sedentary behaviour, 2020",
+    "https://pubmed.ncbi.nlm.nih.gov/33239350/"
+   ]
+  ]
+ }
+]

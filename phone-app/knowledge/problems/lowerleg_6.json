@@ -1,1922 +1,1922 @@
 [
-{
-"id": "an_ach_partial",
-"n": "Partly torn Achilles tendon",
-"med": "Partial Achilles tendon tear",
-"area": "ankle",
-"st": [
-"ten:achilles"
-],
-"kind": "tendon",
-"freq": 6,
-"who": {
-"child": 0.01,
-"teen": 0.2,
-"young": 0.9,
-"mid": 1.7,
-"fifty": 1.3,
-"old": 0.7,
-"f": 0.6
-},
-"risk": {
-"wh.runner": 3.0,
-"wh.jumper": 2.5,
-"wh.racket": 2.0,
-"ge.antibiotic": 5.0,
-"ge.steroid": 3.0,
-"on.injection": 4.0
-},
-"where": {
-"achilles": 0.95,
-"heel": 0.1
-},
-"f": {
-"on.sudden": 0.48,
-"on.sprint": 0.38,
-"on.pop": 0.16,
-"on.load": 0.42,
-"on.gradual": 0.28,
-"on.fall": 0.02,
-"ti.new": 0.28,
-"ti.weeks": 0.42,
-"ti.long": 0.3,
-"ti.before": 0.58,
-"ti.warmsup": 0.14,
-"ti.worsewith": 0.56,
-"ti.mornshort": 0.56,
-"ti.nextday": 0.62,
-"sp.finger": 0.72,
-"sp.both": 0.03,
-"fe.sharp": 0.8,
-"fe.ache": 0.4,
-"fe.weak": 0.48,
-"fe.stiff": 0.4,
-"wo.tiptoe": 0.82,
-"wo.run": 0.92,
-"wo.jump": 0.88,
-"wo.walk": 0.58,
-"wo.stairsup": 0.62,
-"wo.press": 0.92,
-"wo.footup": 0.5,
-"si.tendon": 0.95,
-"si.swell": 0.4,
-"si.lump": 0.4,
-"si.dent": 0.09,
-"si.bruise": 0.11,
-"si.wkheelraise": 0.56,
-"si.limp": 0.42,
-"si.warm": 0.1
-},
-"tests": [],
-"urgent": 1,
-"why": "Some fibres of the tendon tore, often in a tendon that was sore before. It stings sharply when you push off.",
-"time": [
-12,
-30
-],
-"helps": [
-[
-"doctor",
-0.8,
-"expert"
-],
-[
-"protect",
-0.5,
-"weak"
-],
-[
-"insole",
-0.4,
-"expert"
-],
-[
-"strong_slow",
-0.6,
-"weak"
-],
-[
-"load_plan",
-0.6,
-"expert"
-],
-[
-"surgery",
-0.35,
-"weak"
-],
-[
-"load_less",
-0.5,
-"expert"
-],
-[
-"injection",
--0.3,
-"weak"
-]
-],
-"avoid": [
-"Jumping or sprinting on it",
-"Steroid injections into the tendon"
-],
-"knock": [
-[
-"an_ach_rupture",
-"raises",
-0.25,
-"weak"
-],
-[
-"mus:soleus",
-"weak",
-0.5,
-"moderate"
-]
-],
-"alike": [
-"an_ach_mid",
-"an_ach_rupture",
-"an_ach_paratenon"
-],
-"src": [
-[
-"Dutch multidisciplinary guideline on Achilles tendinopathy, 2021",
-"https://pubmed.ncbi.nlm.nih.gov/34187784/"
-]
-]
-},
-{
-"id": "an_ach_paratenon",
-"n": "Irritated sheath around the Achilles",
-"med": "Achilles paratendinopathy",
-"area": "ankle",
-"st": [
-"ten:achilles",
-"fas:paratenon"
-],
-"kind": "tendon",
-"freq": 11,
-"who": {
-"child": 0.05,
-"teen": 1.0,
-"young": 1.7,
-"mid": 1.2,
-"fifty": 0.7,
-"old": 0.3,
-"f": 0.9
-},
-"risk": {
-"wh.runner": 5.0,
-"wh.cyclist": 1.8,
-"wh.jumper": 1.3,
-"wh.inactive": 0.5
-},
-"where": {
-"achilles": 0.97,
-"calves": 0.08
-},
-"f": {
-"on.load": 0.78,
-"on.newgear": 0.26,
-"on.gradual": 0.4,
-"on.fall": 0.02,
-"on.pop": 0.0,
-"ti.new": 0.6,
-"ti.weeks": 0.33,
-"ti.long": 0.07,
-"ti.warmsup": 0.24,
-"ti.worsewith": 0.54,
-"ti.mornshort": 0.48,
-"ti.nextday": 0.58,
-"sp.finger": 0.12,
-"sp.wide": 0.56,
-"fe.burn": 0.36,
-"fe.ache": 0.48,
-"fe.stiff": 0.5,
-"fe.grind": 0.38,
-"fe.sharp": 0.24,
-"wo.run": 0.88,
-"wo.walk": 0.58,
-"wo.footup": 0.58,
-"wo.tiptoe": 0.6,
-"wo.stairsup": 0.48,
-"wo.tightshoes": 0.38,
-"wo.press": 0.88,
-"si.creak": 0.66,
-"si.swell": 0.6,
-"si.warm": 0.34,
-"si.red": 0.18,
-"si.lump": 0.05,
-"si.tendon": 0.9,
-"si.wkheelraise": 0.07,
-"si.limp": 0.28,
-"be.antiinf": 0.34
-},
-"tests": [],
-"urgent": 0,
-"why": "The thin sheath around the tendon is inflamed by rubbing. It can creak under your fingers and settles faster than the tendon itself.",
-"time": [
-2,
-8
-],
-"helps": [
-[
-"load_less",
-0.75,
-"expert"
-],
-[
-"rest_short",
-0.5,
-"expert"
-],
-[
-"antiinf",
-0.4,
-"weak"
-],
-[
-"cold",
-0.3,
-"expert"
-],
-[
-"insole",
-0.35,
-"expert"
-],
-[
-"shoes",
-0.4,
-"expert"
-],
-[
-"load_plan",
-0.5,
-"expert"
-],
-[
-"strong_slow",
-0.3,
-"expert"
-],
-[
-"injection",
-0.15,
-"weak"
-],
-[
-"massage_hands",
--0.1,
-"expert"
-]
-],
-"avoid": [
-"Running on while it creaks",
-"Hard heel tabs on shoes"
-],
-"knock": [
-[
-"an_ach_mid",
-"raises",
-0.3,
-"weak"
-]
-],
-"alike": [
-"an_ach_early",
-"an_ach_mid",
-"an_retrocalc"
-],
-"src": [
-[
-"Dutch multidisciplinary guideline on Achilles tendinopathy, 2021",
-"https://pubmed.ncbi.nlm.nih.gov/34187784/"
-]
-]
-},
-{
-"id": "an_ach_old_rupture",
-"n": "Old Achilles tear that was missed",
-"med": "Chronic Achilles tendon rupture",
-"area": "ankle",
-"st": [
-"ten:achilles",
-"mus:soleus"
-],
-"kind": "tendon",
-"freq": 3,
-"who": {
-"child": 0.0,
-"teen": 0.03,
-"young": 0.4,
-"mid": 1.0,
-"fifty": 1.6,
-"old": 2.2,
-"f": 0.5
-},
-"risk": {
-"ge.steroid": 5.0,
-"ge.antibiotic": 5.0,
-"ge.diabetes": 1.8
-},
-"where": {
-"achilles": 0.72,
-"calves": 0.4
-},
-"f": {
-"on.pop": 0.48,
-"on.sprint": 0.26,
-"on.twist": 0.18,
-"on.fall": 0.26,
-"on.sudden": 0.4,
-"on.gradual": 0.22,
-"on.load": 0.08,
-"ti.new": 0.03,
-"ti.weeks": 0.47,
-"ti.long": 0.5,
-"ti.improving": 0.09,
-"ti.warmsup": 0.05,
-"ti.mornshort": 0.12,
-"ti.night": 0.03,
-"ti.endday": 0.34,
-"fe.weak": 0.88,
-"fe.nopain": 0.36,
-"fe.ache": 0.4,
-"fe.sharp": 0.08,
-"fe.giveway": 0.28,
-"fe.stiff": 0.2,
-"sp.both": 0.02,
-"wo.tiptoe": 0.88,
-"wo.stairsup": 0.76,
-"wo.walkfar": 0.72,
-"wo.walk": 0.48,
-"wo.run": 0.8,
-"wo.press": 0.28,
-"si.wkheelraise": 0.97,
-"si.wasted": 0.68,
-"si.dent": 0.4,
-"si.limp": 0.78,
-"si.swell": 0.28,
-"si.shape": 0.4,
-"si.tendon": 0.38
-},
-"tests": [],
-"urgent": 1,
-"why": "The tendon tore weeks ago and healed too long or not at all, so the calf has lost its grip on the heel.",
-"time": [
-20,
-52
-],
-"helps": [
-[
-"doctor",
-0.95,
-"strong"
-],
-[
-"surgery",
-0.7,
-"moderate"
-],
-[
-"strong_slow",
-0.4,
-"weak"
-],
-[
-"brace",
-0.4,
-"expert"
-],
-[
-"insole",
-0.3,
-"expert"
-]
-],
-"avoid": [
-"Calling it an old sprain and waiting"
-],
-"knock": [
-[
-"mus:soleus",
-"weak",
-0.85,
-"strong"
-],
-[
-"mus:flexor_hallucis_longus",
-"overload",
-0.4,
-"moderate"
-],
-[
-"sys:balance",
-"weak",
-0.4,
-"weak"
-]
-],
-"alike": [
-"an_ach_mid",
-"S1 nerve root weakness",
-"sn_calf_tear"
-],
-"src": [
-[
-"Incidence, reason for treatment delay and outcome of chronic Achilles tendon rupture, 2026",
-"https://pubmed.ncbi.nlm.nih.gov/42067876/"
-],
-[
-"The clinical diagnosis of subcutaneous tear of the Achilles tendon, 174 patients, 1998",
-"https://pubmed.ncbi.nlm.nih.gov/9548122/"
-]
-]
-},
-{
-"id": "an_ach_drug",
-"n": "Achilles pain after a quinolone antibiotic",
-"med": "Fluoroquinolone-associated tendinopathy",
-"area": "ankle",
-"st": [
-"ten:achilles",
-"sys:medicine"
-],
-"kind": "tendon",
-"freq": 1,
-"who": {
-"child": 0.01,
-"teen": 0.05,
-"young": 0.3,
-"mid": 0.7,
-"fifty": 1.4,
-"old": 2.4
-},
-"risk": {
-"ge.antibiotic": 100.0,
-"ge.steroid": 5.0,
-"ge.diabetes": 1.4
-},
-"where": {
-"achilles": 0.94,
-"heel": 0.08
-},
-"f": {
-"on.sudden": 0.6,
-"on.gradual": 0.32,
-"on.load": 0.09,
-"on.ill": 0.44,
-"on.woke": 0.15,
-"on.newgear": 0.01,
-"on.fall": 0.01,
-"ti.new": 0.58,
-"ti.weeks": 0.36,
-"ti.long": 0.06,
-"ti.before": 0.06,
-"ti.warmsup": 0.24,
-"ti.mornshort": 0.5,
-"ti.night": 0.2,
-"ti.constant": 0.18,
-"ti.worsening": 0.36,
-"sp.both": 0.45,
-"sp.many": 0.22,
-"sp.finger": 0.28,
-"fe.sharp": 0.52,
-"fe.stiff": 0.48,
-"fe.weak": 0.28,
-"fe.burn": 0.16,
-"wo.walk": 0.66,
-"wo.tiptoe": 0.62,
-"wo.stairsup": 0.52,
-"wo.run": 0.62,
-"wo.firststeps": 0.56,
-"wo.press": 0.86,
-"si.tendon": 0.9,
-"si.swell": 0.52,
-"si.warm": 0.22,
-"si.red": 0.12,
-"si.wkheelraise": 0.26,
-"si.limp": 0.4
-},
-"tests": [],
-"urgent": 2,
-"why": "Some antibiotics can weaken tendons within days or weeks. The tendon can tear, so the medicine and the load need a check soon.",
-"time": [
-6,
-26
-],
-"helps": [
-[
-"doctor",
-0.95,
-"strong"
-],
-[
-"load_less",
-0.8,
-"expert"
-],
-[
-"protect",
-0.5,
-"expert"
-],
-[
-"insole",
-0.35,
-"expert"
-],
-[
-"strong_slow",
-0.5,
-"expert"
-],
-[
-"load_plan",
-0.6,
-"expert"
-],
-[
-"injection",
--0.6,
-"expert"
-]
-],
-"avoid": [
-"Heavy calf work or sprinting in the first weeks",
-"Stopping or changing the antibiotic without your doctor"
-],
-"knock": [
-[
-"an_ach_rupture",
-"raises",
-0.35,
-"moderate"
-],
-[
-"mus:soleus",
-"weak",
-0.3,
-"expert"
-]
-],
-"alike": [
-"an_ach_mid",
-"an_ach_early",
-"an_enthesitis"
-],
-"src": [
-[
-"Achilles tendon complications of fluoroquinolone treatment, meta-analysis, 2024",
-"https://pubmed.ncbi.nlm.nih.gov/38949172/"
-]
-]
-},
-{
-"id": "an_retrocalc",
-"n": "Inflamed bursa behind the heel",
-"med": "Retrocalcaneal bursitis",
-"area": "ankle",
-"st": [
-"bur:retrocalcaneal",
-"ten:achilles",
-"bon:calcaneus"
-],
-"kind": "bursa",
-"freq": 21,
-"who": {
-"child": 0.1,
-"teen": 0.8,
-"young": 1.0,
-"mid": 1.3,
-"fifty": 1.2,
-"old": 0.8,
-"f": 1.2
-},
-"risk": {
-"wh.runner": 2.2,
-"ge.heavy": 1.4,
-"ge.gout": 1.8,
-"ge.rash": 1.6
-},
-"where": {
-"heel": 0.72,
-"achilles": 0.52
-},
-"f": {
-"on.gradual": 0.68,
-"on.load": 0.46,
-"on.newgear": 0.28,
-"on.fall": 0.01,
-"on.pop": 0.0,
-"on.twist": 0.01,
-"ti.new": 0.16,
-"ti.weeks": 0.42,
-"ti.long": 0.42,
-"ti.mornshort": 0.52,
-"ti.worsewith": 0.44,
-"ti.nextday": 0.48,
-"sp.finger": 0.3,
-"sp.deep": 0.5,
-"fe.burn": 0.28,
-"fe.sharp": 0.22,
-"fe.throb": 0.2,
-"fe.pressure": 0.3,
-"wo.footup": 0.62,
-"wo.stairsup": 0.52,
-"wo.run": 0.6,
-"wo.walk": 0.42,
-"wo.firststeps": 0.48,
-"wo.tightshoes": 0.58,
-"wo.squat": 0.34,
-"wo.press": 0.78,
-"si.swell": 0.66,
-"si.warm": 0.38,
-"si.red": 0.3,
-"si.tendon": 0.28,
-"si.bony": 0.24,
-"si.lump": 0.14,
-"si.stretchhurt": 0.4,
-"be.shoesoff": 0.52,
-"be.antiinf": 0.36
-},
-"tests": [],
-"urgent": 0,
-"why": "The small cushion between the tendon and the heel bone is swollen from pressure or repeated bending of the ankle.",
-"time": [
-4,
-16
-],
-"helps": [
-[
-"insole",
-0.5,
-"expert"
-],
-[
-"shoes",
-0.55,
-"expert"
-],
-[
-"load_less",
-0.55,
-"expert"
-],
-[
-"antiinf",
-0.35,
-"weak"
-],
-[
-"cold",
-0.25,
-"expert"
-],
-[
-"load_plan",
-0.4,
-"expert"
-],
-[
-"strong_slow",
-0.35,
-"expert"
-],
-[
-"injection",
-0.25,
-"weak"
-],
-[
-"surgery",
-0.3,
-"weak"
-],
-[
-"stretch",
--0.2,
-"expert"
-]
-],
-"avoid": [
-"Stiff heel counters",
-"Heel drops below a step and deep calf stretches"
-],
-"knock": [
-[
-"an_ach_insert",
-"raises",
-0.3,
-"weak"
-]
-],
-"alike": [
-"an_ach_insert",
-"an_haglund",
-"an_enthesitis",
-"an_skin_bursa"
-],
-"src": [
-[
-"Dutch multidisciplinary guideline on Achilles tendinopathy, 2021",
-"https://pubmed.ncbi.nlm.nih.gov/34187784/"
-]
-]
-},
-{
-"id": "an_haglund",
-"n": "Bony bump at the back of the heel",
-"med": "Haglund deformity",
-"area": "ankle",
-"st": [
-"bon:calcaneus",
-"bur:retrocalcaneal",
-"ten:achilles"
-],
-"kind": "bone",
-"freq": 14,
-"who": {
-"child": 0.1,
-"teen": 1.4,
-"young": 1.5,
-"mid": 1.2,
-"fifty": 0.8,
-"old": 0.5,
-"f": 1.7
-},
-"risk": {
-"wh.runner": 1.4,
-"wh.stander": 1.2,
-"ge.family": 1.5
-},
-"where": {
-"heel": 0.92,
-"achilles": 0.26
-},
-"f": {
-"on.gradual": 0.9,
-"on.newgear": 0.34,
-"on.load": 0.14,
-"on.child": 0.05,
-"on.sudden": 0.01,
-"on.fall": 0.01,
-"on.twist": 0.0,
-"on.pop": 0.0,
-"ti.new": 0.03,
-"ti.weeks": 0.19,
-"ti.long": 0.78,
-"ti.comesgoes": 0.54,
-"ti.before": 0.6,
-"ti.night": 0.04,
-"ti.constant": 0.03,
-"sp.finger": 0.72,
-"sp.both": 0.5,
-"fe.burn": 0.32,
-"fe.sharp": 0.17,
-"fe.nopain": 0.13,
-"fe.stiff": 0.16,
-"wo.tightshoes": 0.9,
-"wo.walk": 0.34,
-"wo.run": 0.4,
-"wo.press": 0.76,
-"wo.footup": 0.24,
-"wo.firststeps": 0.28,
-"si.lump": 0.9,
-"si.bony": 0.84,
-"si.red": 0.44,
-"si.skin": 0.28,
-"si.swell": 0.4,
-"si.shape": 0.48,
-"si.wkheelraise": 0.02,
-"be.shoesoff": 0.86
-},
-"tests": [],
-"urgent": 0,
-"why": "The heel bone sticks out at the back, and stiff shoes rub on it. The bump stays, but the soreness can go.",
-"time": [
-3,
-20
-],
-"helps": [
-[
-"shoes",
-0.75,
-"expert"
-],
-[
-"insole",
-0.45,
-"expert"
-],
-[
-"load_less",
-0.3,
-"expert"
-],
-[
-"strong_slow",
-0.3,
-"expert"
-],
-[
-"cold",
-0.2,
-"expert"
-],
-[
-"antiinf",
-0.2,
-"expert"
-],
-[
-"surgery",
-0.5,
-"weak"
-],
-[
-"tape",
-0.2,
-"expert"
-]
-],
-"avoid": [
-"Stiff-backed or high-heeled shoes"
-],
-"knock": [
-[
-"an_retrocalc",
-"raises",
-0.4,
-"weak"
-],
-[
-"an_ach_insert",
-"raises",
-0.35,
-"weak"
-],
-[
-"an_skin_bursa",
-"raises",
-0.4,
-"expert"
-]
-],
-"alike": [
-"an_ach_insert",
-"an_retrocalc",
-"an_skin_bursa"
-],
-"src": []
-},
-{
-"id": "an_skin_bursa",
-"n": "Sore swelling under the heel skin",
-"med": "Superficial calcaneal bursitis (pump bump)",
-"area": "ankle",
-"st": [
-"bur:subcutaneous_calcaneal",
-"org:skin"
-],
-"kind": "bursa",
-"freq": 7,
-"who": {
-"child": 0.4,
-"teen": 1.8,
-"young": 1.6,
-"mid": 1.0,
-"fifty": 0.7,
-"old": 0.6,
-"f": 2.2
-},
-"risk": {
-"wh.dancer": 1.5,
-"wh.runner": 1.3,
-"wh.kicker": 1.6
-},
-"where": {
-"heel": 0.8,
-"achilles": 0.38
-},
-"f": {
-"on.newgear": 0.66,
-"on.load": 0.14,
-"on.fall": 0.01,
-"on.pop": 0.0,
-"on.twist": 0.0,
-"ti.new": 0.38,
-"ti.weeks": 0.42,
-"ti.long": 0.2,
-"ti.comesgoes": 0.3,
-"ti.improving": 0.34,
-"ti.warmsup": 0.07,
-"ti.mornshort": 0.08,
-"ti.night": 0.05,
-"ti.nextday": 0.2,
-"sp.finger": 0.76,
-"sp.deep": 0.05,
-"sp.both": 0.38,
-"fe.burn": 0.52,
-"fe.ache": 0.26,
-"fe.sharp": 0.22,
-"fe.stiff": 0.04,
-"wo.tightshoes": 0.94,
-"wo.press": 0.86,
-"wo.touch": 0.4,
-"wo.walk": 0.3,
-"wo.run": 0.3,
-"wo.footup": 0.09,
-"si.lump": 0.58,
-"si.red": 0.72,
-"si.swell": 0.66,
-"si.warm": 0.4,
-"si.skin": 0.48,
-"si.bony": 0.24,
-"si.tendon": 0.12,
-"be.shoesoff": 0.9
-},
-"tests": [],
-"urgent": 0,
-"why": "The back edge of a shoe rubs, and a small fluid cushion forms under the skin.",
-"time": [
-1,
-5
-],
-"helps": [
-[
-"shoes",
-0.85,
-"expert"
-],
-[
-"watch",
-0.3,
-"expert"
-],
-[
-"cold",
-0.25,
-"expert"
-],
-[
-"protect",
-0.1,
-"expert"
-],
-[
-"antiinf",
-0.2,
-"expert"
-],
-[
-"insole",
-0.2,
-"expert"
-]
-],
-"avoid": [
-"The same shoes again before it has settled"
-],
-"knock": [
-[
-"an_haglund",
-"raises",
-0.1,
-"expert"
-]
-],
-"alike": [
-"an_haglund",
-"an_retrocalc",
-"an_ach_insert"
-],
-"src": []
-},
-{
-"id": "an_sever",
-"n": "Heel pain in a growing child",
-"med": "Calcaneal apophysitis (Sever disease)",
-"area": "ankle",
-"st": [
-"bon:calcaneus",
-"ten:achilles",
-"sys:growth"
-],
-"kind": "growth",
-"freq": 9,
-"who": {
-"child": 20.0,
-"teen": 3.0,
-"young": 0.0,
-"mid": 0.0,
-"fifty": 0.0,
-"old": 0.0,
-"f": 0.7
-},
-"risk": {
-"wh.kicker": 3.0,
-"wh.jumper": 2.0,
-"wh.runner": 1.8,
-"wh.dancer": 1.8,
-"ge.heavy": 1.4
-},
-"where": {
-"heel": 0.95,
-"achilles": 0.08
-},
-"f": {
-"on.gradual": 0.76,
-"on.load": 0.58,
-"on.newgear": 0.14,
-"on.sudden": 0.06,
-"on.fall": 0.01,
-"on.twist": 0.0,
-"on.pop": 0.0,
-"ti.new": 0.1,
-"ti.weeks": 0.46,
-"ti.long": 0.44,
-"ti.comesgoes": 0.54,
-"ti.before": 0.46,
-"ti.warmsup": 0.2,
-"ti.back": 0.44,
-"ti.nextday": 0.4,
-"ti.minutes": 0.46,
-"ti.night": 0.01,
-"ti.constant": 0.01,
-"sp.finger": 0.46,
-"sp.both": 0.62,
-"fe.stiff": 0.18,
-"wo.run": 0.92,
-"wo.jump": 0.84,
-"wo.walk": 0.26,
-"wo.tiptoe": 0.16,
-"wo.footup": 0.26,
-"wo.press": 0.6,
-"wo.firststeps": 0.26,
-"si.heelsqueeze": 0.9,
-"si.bony": 0.62,
-"si.limp": 0.42,
-"si.swell": 0.04,
-"si.red": 0.01,
-"si.wkheelraise": 0.01,
-"be.rest": 0.88
-},
-"tests": [],
-"urgent": 0,
-"why": "The growth plate of the heel bone is sore from running and jumping while the child grows. It always settles, without lasting harm.",
-"time": [
-4,
-26
-],
-"helps": [
-[
-"load_less",
-0.6,
-"moderate"
-],
-[
-"insole",
-0.55,
-"moderate"
-],
-[
-"teach",
-0.4,
-"expert"
-],
-[
-"load_plan",
-0.5,
-"expert"
-],
-[
-"shoes",
-0.35,
-"expert"
-],
-[
-"stretch",
-0.2,
-"weak"
-],
-[
-"cold",
-0.2,
-"expert"
-],
-[
-"tape",
-0.2,
-"weak"
-],
-[
-"watch",
-0.4,
-"moderate"
-],
-[
-"shockwave",
--0.1,
-"expert"
-]
-],
-"avoid": [
-"Full bans on sport for months",
-"Hard, flat football boots with worn studs"
-],
-"knock": [
-[
-"mus:soleus",
-"tight",
-0.3,
-"weak"
-]
-],
-"alike": [
-"ft_plantar_fasc",
-"an_ach_insert",
-"ft_calc_stress",
-"Juvenile arthritis"
-],
-"src": [
-[
-"Conservative management of Sever's disease: a comprehensive review of treatment efficacy, 2025",
-"https://pubmed.ncbi.nlm.nih.gov/40861582/"
-],
-[
-"Risk factors and associated factors for calcaneal apophysitis (Sever's disease): a systematic review, 2023",
-"https://pubmed.ncbi.nlm.nih.gov/37280033/"
-]
-]
-},
-{
-"id": "an_enthesitis",
-"n": "Heel pain from an inflammatory disease",
-"med": "Achilles or heel enthesitis in spondyloarthritis",
-"area": "ankle",
-"st": [
-"ten:achilles",
-"bon:calcaneus",
-"fas:plantar",
-"sys:immune"
-],
-"kind": "immune",
-"freq": 9,
-"who": {
-"child": 0.2,
-"teen": 1.0,
-"young": 1.6,
-"mid": 1.4,
-"fifty": 0.8,
-"old": 0.4,
-"f": 0.85
-},
-"risk": {
-"ge.rash": 10.0,
-"ge.bowel": 7.0,
-"ge.eye": 10.0,
-"ge.family": 4.0
-},
-"where": {
-"heel": 0.74,
-"achilles": 0.46,
-"sole": 0.16
-},
-"f": {
-"on.gradual": 0.72,
-"on.ill": 0.1,
-"on.load": 0.09,
-"on.fall": 0.0,
-"on.twist": 0.0,
-"on.pop": 0.0,
-"ti.new": 0.05,
-"ti.weeks": 0.21,
-"ti.long": 0.74,
-"ti.comesgoes": 0.5,
-"ti.before": 0.48,
-"ti.mornlong": 0.6,
-"ti.warmsup": 0.56,
-"ti.night": 0.4,
-"sp.both": 0.56,
-"sp.many": 0.5,
-"fe.stiff": 0.74,
-"fe.ache": 0.68,
-"fe.sharp": 0.2,
-"fe.throb": 0.18,
-"wo.firststeps": 0.72,
-"wo.sit": 0.38,
-"wo.walk": 0.38,
-"wo.press": 0.78,
-"wo.run": 0.38,
-"wo.tightshoes": 0.24,
-"be.move": 0.5,
-"be.rest": 0.12,
-"be.antiinf": 0.64,
-"si.swell": 0.52,
-"si.warm": 0.3,
-"si.red": 0.16,
-"si.tendon": 0.48,
-"si.nail": 0.16,
-"ge.tired": 0.42
-},
-"tests": [],
-"urgent": 1,
-"why": "The immune system attacks the place where the tendon joins the bone. Often other joints, the back, the skin or the gut join in.",
-"time": [
-8,
-52
-],
-"helps": [
-[
-"medicine",
-0.8,
-"strong"
-],
-[
-"doctor",
-0.9,
-"strong"
-],
-[
-"antiinf",
-0.6,
-"strong"
-],
-[
-"aerobic",
-0.4,
-"moderate"
-],
-[
-"strong_slow",
-0.35,
-"weak"
-],
-[
-"insole",
-0.25,
-"expert"
-],
-[
-"shoes",
-0.25,
-"expert"
-],
-[
-"injection",
-0.15,
-"weak"
-]
-],
-"avoid": [
-"Treating it for months as an overuse problem"
-],
-"knock": [
-[
-"lb_axspa",
-"raises",
-0.3,
-"moderate"
-],
-[
-"ft_dactylitis",
-"raises",
-0.3,
-"moderate"
-],
-[
-"sys:sleep",
-"lessuse",
-0.3,
-"moderate"
-]
-],
-"alike": [
-"an_ach_insert",
-"ft_plantar_fasc",
-"an_retrocalc",
-"an_ach_drug"
-],
-"src": []
-},
-{
-"id": "an_imp_ant",
-"n": "Pinching at the front of the ankle",
-"med": "Anterior ankle impingement, bony",
-"area": "ankle",
-"st": [
-"jnt:talocrural",
-"bon:tibia",
-"bon:talus"
-],
-"kind": "joint",
-"freq": 26,
-"who": {
-"child": 0.05,
-"teen": 0.9,
-"young": 1.7,
-"mid": 1.2,
-"fifty": 0.8,
-"old": 0.4,
-"f": 0.7
-},
-"risk": {
-"wh.kicker": 4.0,
-"wh.dancer": 3.0,
-"wh.jumper": 1.8,
-"wh.lifter": 1.4,
-"wh.runner": 1.3
-},
-"where": {
-"anklefront": 0.94,
-"ankleout": 0.09,
-"anklein": 0.09
-},
-"f": {
-"on.gradual": 0.82,
-"on.twist": 0.1,
-"on.fall": 0.04,
-"on.sudden": 0.03,
-"on.pop": 0.0,
-"ti.new": 0.03,
-"ti.weeks": 0.21,
-"ti.long": 0.76,
-"ti.comesgoes": 0.38,
-"ti.before": 0.4,
-"ti.nextday": 0.44,
-"ti.warmsup": 0.24,
-"ti.night": 0.05,
-"ti.constant": 0.03,
-"ti.minutes": 0.46,
-"fe.sharp": 0.54,
-"fe.ache": 0.48,
-"fe.stiff": 0.58,
-"fe.catch": 0.24,
-"fe.click": 0.2,
-"wo.squat": 0.8,
-"wo.footup": 0.82,
-"wo.stairsdown": 0.66,
-"wo.stairsup": 0.46,
-"wo.run": 0.52,
-"wo.kick": 0.26,
-"wo.jump": 0.48,
-"wo.press": 0.58,
-"wo.uneven": 0.22,
-"si.stuck": 0.58,
-"si.short": 0.76,
-"si.jointline": 0.7,
-"si.swell": 0.32,
-"si.bony": 0.4,
-"si.tendon": 0.07
-},
-"tests": [],
-"urgent": 0,
-"why": "Small bone edges or thick tissue at the front of the ankle get pinched when the knee goes over the toes.",
-"time": [
-6,
-26
-],
-"helps": [
-[
-"insole",
-0.4,
-"expert"
-],
-[
-"load_less",
-0.45,
-"expert"
-],
-[
-"strong_slow",
-0.35,
-"expert"
-],
-[
-"control",
-0.3,
-"expert"
-],
-[
-"mobil_hands",
-0.15,
-"weak"
-],
-[
-"injection",
-0.25,
-"weak"
-],
-[
-"surgery",
-0.65,
-"moderate"
-],
-[
-"setup",
-0.3,
-"expert"
-],
-[
-"stretch",
--0.2,
-"expert"
-]
-],
-"avoid": [
-"Forcing the knee over the toes into the pinch"
-],
-"knock": [
-[
-"mus:soleus",
-"tight",
-0.2,
-"weak"
-],
-[
-"jnt:knee",
-"overload",
-0.15,
-"expert"
-],
-[
-"an_oa",
-"raises",
-0.2,
-"weak"
-]
-],
-"alike": [
-"an_oa",
-"an_imp_soft",
-"an_ocd",
-"an_tibant_tendon"
-],
-"src": [
-[
-"Systematic review of anterior ankle impingement: subtype-specific diagnosis and intervention, 2026",
-"https://pubmed.ncbi.nlm.nih.gov/42173479/"
-]
-]
-},
-{
-"id": "an_imp_soft",
-"n": "Pinched soft tissue after a sprain",
-"med": "Anterolateral ankle impingement",
-"area": "ankle",
-"st": [
-"jnt:talocrural",
-"lig:aitfl",
-"lig:atfl",
-"fas:synovium"
-],
-"kind": "joint",
-"freq": 15,
-"who": {
-"child": 0.1,
-"teen": 1.7,
-"young": 2.0,
-"mid": 1.1,
-"fifty": 0.5,
-"old": 0.2
-},
-"risk": {
-"wh.kicker": 2.0,
-"wh.jumper": 2.0,
-"wh.dancer": 1.6
-},
-"where": {
-"anklefront": 0.58,
-"ankleout": 0.62
-},
-"f": {
-"on.twist": 0.86,
-"on.gradual": 0.14,
-"on.pop": 0.1,
-"on.load": 0.05,
-"on.sudden": 0.03,
-"ti.new": 0.01,
-"ti.weeks": 0.34,
-"ti.long": 0.65,
-"ti.before": 0.5,
-"ti.improving": 0.08,
-"ti.nextday": 0.48,
-"ti.mornshort": 0.24,
-"ti.night": 0.04,
-"ti.constant": 0.03,
-"ti.minutes": 0.42,
-"sp.finger": 0.6,
-"sp.both": 0.01,
-"fe.sharp": 0.56,
-"fe.ache": 0.48,
-"fe.click": 0.34,
-"fe.catch": 0.3,
-"fe.giveway": 0.32,
-"wo.footup": 0.62,
-"wo.squat": 0.62,
-"wo.stairsup": 0.52,
-"wo.pivot": 0.62,
-"wo.run": 0.58,
-"wo.uneven": 0.5,
-"wo.oneleg": 0.44,
-"wo.press": 0.8,
-"si.swell": 0.44,
-"si.jointline": 0.76,
-"si.short": 0.38,
-"si.stuck": 0.18,
-"si.bruise": 0.01
-},
-"tests": [
-{
-"t": "Thumb pressure on the front outer joint line plus bending the foot up brings the pain",
-"x": "clinic",
-"sens": 0.948,
-"spec": 0.88,
-"src": 0
-}
-],
-"urgent": 0,
-"why": "After a sprain, thickened tissue can stay behind at the front outer corner of the ankle and get pinched.",
-"time": [
-6,
-24
-],
-"helps": [
-[
-"control",
-0.5,
-"weak"
-],
-[
-"strong_slow",
-0.4,
-"weak"
-],
-[
-"load_plan",
-0.4,
-"expert"
-],
-[
-"mobil_hands",
-0.3,
-"weak"
-],
-[
-"injection",
-0.3,
-"weak"
-],
-[
-"tape",
-0.2,
-"weak"
-],
-[
-"brace",
-0.25,
-"expert"
-],
-[
-"surgery",
-0.65,
-"moderate"
-]
-],
-"avoid": [
-"Repeated deep lunges into the pinch"
-],
-"knock": [
-[
-"an_cai",
-"raises",
-0.2,
-"weak"
-],
-[
-"mus:fibularis_longus",
-"weak",
-0.2,
-"weak"
-]
-],
-"alike": [
-"an_ocd",
-"an_cai",
-"an_sinus_tarsi",
-"an_imp_ant"
-],
-"src": [
-[
-"Synovial impingement in the ankle: a new physical sign, 2003",
-"https://pubmed.ncbi.nlm.nih.gov/12729103/"
-],
-[
-"Systematic review of anterior ankle impingement: subtype-specific diagnosis and intervention, 2026",
-"https://pubmed.ncbi.nlm.nih.gov/42173479/"
-]
-]
-},
-{
-"id": "an_imp_post",
-"n": "Pinching at the back of the ankle",
-"med": "Posterior ankle impingement, os trigonum",
-"area": "ankle",
-"st": [
-"jnt:talocrural",
-"bon:talus",
-"ten:flexor_hallucis_longus"
-],
-"kind": "joint",
-"freq": 12,
-"who": {
-"child": 0.3,
-"teen": 2.4,
-"young": 2.2,
-"mid": 0.8,
-"fifty": 0.4,
-"old": 0.2,
-"f": 1.2
-},
-"risk": {
-"wh.dancer": 12.0,
-"wh.kicker": 4.0,
-"wh.swimmer": 1.8,
-"wh.jumper": 1.6,
-"wh.runner": 1.3
-},
-"where": {
-"achilles": 0.48,
-"ankles": 0.26,
-"heel": 0.24,
-"ankleout": 0.2,
-"anklein": 0.16
-},
-"f": {
-"on.gradual": 0.68,
-"on.load": 0.46,
-"on.twist": 0.2,
-"on.stretchhard": 0.14,
-"on.fall": 0.04,
-"on.pop": 0.02,
-"ti.new": 0.08,
-"ti.weeks": 0.36,
-"ti.long": 0.56,
-"ti.nextday": 0.48,
-"ti.warmsup": 0.24,
-"ti.mornshort": 0.16,
-"ti.night": 0.04,
-"ti.constant": 0.03,
-"ti.minutes": 0.44,
-"ti.before": 0.42,
-"sp.deep": 0.72,
-"sp.finger": 0.2,
-"fe.sharp": 0.56,
-"fe.stiff": 0.28,
-"fe.catch": 0.17,
-"wo.tiptoe": 0.88,
-"wo.kick": 0.56,
-"wo.jump": 0.58,
-"wo.stairsdown": 0.44,
-"wo.run": 0.46,
-"wo.footup": 0.09,
-"wo.squat": 0.06,
-"si.short": 0.42,
-"si.stuck": 0.34,
-"si.tendon": 0.12,
-"si.swell": 0.18,
-"si.lump": 0.01,
-"si.wkheelraise": 0.09,
-"si.jointline": 0.4
-},
-"tests": [],
-"urgent": 0,
-"why": "Tissue or a small extra bone behind the ankle gets squeezed when the foot points down, as in ballet or kicking.",
-"time": [
-6,
-20
-],
-"helps": [
-[
-"load_less",
-0.6,
-"expert"
-],
-[
-"control",
-0.35,
-"expert"
-],
-[
-"strong_slow",
-0.4,
-"expert"
-],
-[
-"load_plan",
-0.45,
-"expert"
-],
-[
-"setup",
-0.35,
-"expert"
-],
-[
-"mobil_hands",
-0.2,
-"expert"
-],
-[
-"injection",
-0.35,
-"weak"
-],
-[
-"surgery",
-0.7,
-"moderate"
-],
-[
-"tape",
-0.3,
-"expert"
-]
-],
-"avoid": [
-"Forcing the point of the foot"
-],
-"knock": [
-[
-"ten:flexor_hallucis_longus",
-"overload",
-0.35,
-"moderate"
-],
-[
-"mus:soleus",
-"overload",
-0.15,
-"expert"
-]
-],
-"alike": [
-"an_fhl",
-"an_ach_mid",
-"an_retrocalc",
-"an_peroneal"
-],
-"src": [
-[
-"Postoperative results of posterior ankle impingement syndrome in athletes and its clinical features, 2026",
-"https://pubmed.ncbi.nlm.nih.gov/42004456/"
-]
-]
-},
-{
-"id": "an_ocd",
-"n": "Damaged cartilage inside the ankle",
-"med": "Osteochondral lesion of the talus",
-"area": "ankle",
-"st": [
-"car:talus",
-"bon:talus",
-"jnt:talocrural"
-],
-"kind": "cartilage",
-"freq": 16,
-"who": {
-"child": 0.3,
-"teen": 1.9,
-"young": 2.0,
-"mid": 1.2,
-"fifty": 0.5,
-"old": 0.2,
-"f": 0.85
-},
-"risk": {
-"wh.kicker": 1.8,
-"wh.jumper": 2.0,
-"wh.contact": 1.4
-},
-"where": {
-"ankles": 0.44,
-"anklefront": 0.4,
-"anklein": 0.32,
-"ankleout": 0.28
-},
-"f": {
-"on.twist": 0.72,
-"on.fall": 0.22,
-"on.gradual": 0.26,
-"on.pop": 0.14,
-"on.sudden": 0.05,
-"on.load": 0.09,
-"ti.new": 0.02,
-"ti.weeks": 0.27,
-"ti.long": 0.71,
-"ti.improving": 0.05,
-"ti.nextday": 0.58,
-"ti.worsewith": 0.62,
-"ti.warmsup": 0.07,
-"ti.endday": 0.36,
-"sp.deep": 0.84,
-"sp.finger": 0.14,
-"sp.both": 0.04,
-"fe.ache": 0.74,
-"fe.catch": 0.42,
-"fe.click": 0.34,
-"fe.giveway": 0.32,
-"fe.loose": 0.1,
-"wo.run": 0.74,
-"wo.jump": 0.72,
-"wo.walkfar": 0.64,
-"wo.walk": 0.44,
-"wo.uneven": 0.52,
-"wo.pivot": 0.54,
-"wo.footup": 0.26,
-"si.swell": 0.62,
-"si.swellslow": 0.36,
-"si.jointline": 0.48,
-"si.short": 0.36,
-"si.tendon": 0.02,
-"si.limp": 0.22
-},
-"tests": [],
-"urgent": 1,
-"why": "A small piece of cartilage and bone inside the ankle was damaged, often in a sprain that never fully healed.",
-"time": [
-12,
-40
-],
-"helps": [
-[
-"doctor",
-0.8,
-"expert"
-],
-[
-"protect",
-0.4,
-"weak"
-],
-[
-"load_less",
-0.55,
-"expert"
-],
-[
-"strong_slow",
-0.35,
-"expert"
-],
-[
-"control",
-0.35,
-"expert"
-],
-[
-"injection",
-0.2,
-"weak"
-],
-[
-"surgery",
-0.6,
-"moderate"
-],
-[
-"load_plan",
-0.4,
-"expert"
-]
-],
-"avoid": [
-"Running on it while it swells after each session"
-],
-"knock": [
-[
-"an_oa",
-"raises",
-0.3,
-"moderate"
-],
-[
-"mus:soleus",
-"weak",
-0.25,
-"weak"
-]
-],
-"alike": [
-"an_cai",
-"an_imp_soft",
-"an_oa",
-"an_sprain_severe"
-],
-"src": []
-}
+ {
+  "id": "an_ach_partial",
+  "n": "Partly torn Achilles tendon",
+  "med": "Partial Achilles tendon tear",
+  "area": "ankle",
+  "st": [
+   "ten:achilles"
+  ],
+  "kind": "tendon",
+  "freq": 6,
+  "who": {
+   "child": 0.01,
+   "teen": 0.2,
+   "young": 0.9,
+   "mid": 1.7,
+   "fifty": 1.3,
+   "old": 0.7,
+   "f": 0.6
+  },
+  "risk": {
+   "wh.runner": 3.0,
+   "wh.jumper": 2.5,
+   "wh.racket": 2.0,
+   "ge.antibiotic": 5.0,
+   "ge.steroid": 3.0,
+   "on.injection": 4.0
+  },
+  "where": {
+   "achilles": 0.95,
+   "heel": 0.1
+  },
+  "f": {
+   "on.sudden": 0.48,
+   "on.sprint": 0.38,
+   "on.pop": 0.16,
+   "on.load": 0.42,
+   "on.gradual": 0.28,
+   "on.fall": 0.02,
+   "ti.new": 0.28,
+   "ti.weeks": 0.42,
+   "ti.long": 0.3,
+   "ti.before": 0.58,
+   "ti.warmsup": 0.14,
+   "ti.worsewith": 0.56,
+   "ti.mornshort": 0.56,
+   "ti.nextday": 0.62,
+   "sp.finger": 0.72,
+   "sp.both": 0.03,
+   "fe.sharp": 0.8,
+   "fe.ache": 0.4,
+   "fe.weak": 0.48,
+   "fe.stiff": 0.4,
+   "wo.tiptoe": 0.82,
+   "wo.run": 0.92,
+   "wo.jump": 0.88,
+   "wo.walk": 0.58,
+   "wo.stairsup": 0.62,
+   "wo.press": 0.92,
+   "wo.footup": 0.5,
+   "si.tendon": 0.95,
+   "si.swell": 0.4,
+   "si.lump": 0.4,
+   "si.dent": 0.09,
+   "si.bruise": 0.11,
+   "si.wkheelraise": 0.56,
+   "si.limp": 0.42,
+   "si.warm": 0.1
+  },
+  "tests": [],
+  "urgent": 1,
+  "why": "Some fibres of the tendon tore, often in a tendon that was sore before. It stings sharply when you push off.",
+  "time": [
+   12,
+   30
+  ],
+  "helps": [
+   [
+    "doctor",
+    0.8,
+    "expert"
+   ],
+   [
+    "protect",
+    0.5,
+    "weak"
+   ],
+   [
+    "insole",
+    0.4,
+    "expert"
+   ],
+   [
+    "strong_slow",
+    0.6,
+    "weak"
+   ],
+   [
+    "load_plan",
+    0.6,
+    "expert"
+   ],
+   [
+    "surgery",
+    0.35,
+    "weak"
+   ],
+   [
+    "load_less",
+    0.5,
+    "expert"
+   ],
+   [
+    "injection",
+    -0.3,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Jumping or sprinting on it",
+   "Steroid injections into the tendon"
+  ],
+  "knock": [
+   [
+    "an_ach_rupture",
+    "raises",
+    0.25,
+    "weak"
+   ],
+   [
+    "mus:soleus",
+    "weak",
+    0.5,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "an_ach_mid",
+   "an_ach_rupture",
+   "an_ach_paratenon"
+  ],
+  "src": [
+   [
+    "Dutch multidisciplinary guideline on Achilles tendinopathy, 2021",
+    "https://pubmed.ncbi.nlm.nih.gov/34187784/"
+   ]
+  ]
+ },
+ {
+  "id": "an_ach_paratenon",
+  "n": "Irritated sheath around the Achilles",
+  "med": "Achilles paratendinopathy",
+  "area": "ankle",
+  "st": [
+   "ten:achilles",
+   "fas:paratenon"
+  ],
+  "kind": "tendon",
+  "freq": 11,
+  "who": {
+   "child": 0.05,
+   "teen": 1.0,
+   "young": 1.7,
+   "mid": 1.2,
+   "fifty": 0.7,
+   "old": 0.3,
+   "f": 0.9
+  },
+  "risk": {
+   "wh.runner": 5.0,
+   "wh.cyclist": 1.8,
+   "wh.jumper": 1.3,
+   "wh.inactive": 0.5
+  },
+  "where": {
+   "achilles": 0.97,
+   "calves": 0.08
+  },
+  "f": {
+   "on.load": 0.78,
+   "on.newgear": 0.26,
+   "on.gradual": 0.4,
+   "on.fall": 0.02,
+   "on.pop": 0.0,
+   "ti.new": 0.6,
+   "ti.weeks": 0.33,
+   "ti.long": 0.07,
+   "ti.warmsup": 0.24,
+   "ti.worsewith": 0.54,
+   "ti.mornshort": 0.48,
+   "ti.nextday": 0.58,
+   "sp.finger": 0.12,
+   "sp.wide": 0.56,
+   "fe.burn": 0.36,
+   "fe.ache": 0.48,
+   "fe.stiff": 0.5,
+   "fe.grind": 0.38,
+   "fe.sharp": 0.24,
+   "wo.run": 0.88,
+   "wo.walk": 0.58,
+   "wo.footup": 0.58,
+   "wo.tiptoe": 0.6,
+   "wo.stairsup": 0.48,
+   "wo.tightshoes": 0.38,
+   "wo.press": 0.88,
+   "si.creak": 0.66,
+   "si.swell": 0.6,
+   "si.warm": 0.34,
+   "si.red": 0.18,
+   "si.lump": 0.05,
+   "si.tendon": 0.9,
+   "si.wkheelraise": 0.07,
+   "si.limp": 0.28,
+   "be.antiinf": 0.34
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "The thin sheath around the tendon is inflamed by rubbing. It can creak under your fingers and settles faster than the tendon itself.",
+  "time": [
+   2,
+   8
+  ],
+  "helps": [
+   [
+    "load_less",
+    0.75,
+    "expert"
+   ],
+   [
+    "rest_short",
+    0.5,
+    "expert"
+   ],
+   [
+    "antiinf",
+    0.4,
+    "weak"
+   ],
+   [
+    "cold",
+    0.3,
+    "expert"
+   ],
+   [
+    "insole",
+    0.35,
+    "expert"
+   ],
+   [
+    "shoes",
+    0.4,
+    "expert"
+   ],
+   [
+    "load_plan",
+    0.5,
+    "expert"
+   ],
+   [
+    "strong_slow",
+    0.3,
+    "expert"
+   ],
+   [
+    "injection",
+    0.15,
+    "weak"
+   ],
+   [
+    "massage_hands",
+    -0.1,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Running on while it creaks",
+   "Hard heel tabs on shoes"
+  ],
+  "knock": [
+   [
+    "an_ach_mid",
+    "raises",
+    0.3,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "an_ach_early",
+   "an_ach_mid",
+   "an_retrocalc"
+  ],
+  "src": [
+   [
+    "Dutch multidisciplinary guideline on Achilles tendinopathy, 2021",
+    "https://pubmed.ncbi.nlm.nih.gov/34187784/"
+   ]
+  ]
+ },
+ {
+  "id": "an_ach_old_rupture",
+  "n": "Old Achilles tear that was missed",
+  "med": "Chronic Achilles tendon rupture",
+  "area": "ankle",
+  "st": [
+   "ten:achilles",
+   "mus:soleus"
+  ],
+  "kind": "tendon",
+  "freq": 3,
+  "who": {
+   "child": 0.0,
+   "teen": 0.03,
+   "young": 0.4,
+   "mid": 1.0,
+   "fifty": 1.6,
+   "old": 2.2,
+   "f": 0.5
+  },
+  "risk": {
+   "ge.steroid": 5.0,
+   "ge.antibiotic": 5.0,
+   "ge.diabetes": 1.8
+  },
+  "where": {
+   "achilles": 0.72,
+   "calves": 0.4
+  },
+  "f": {
+   "on.pop": 0.48,
+   "on.sprint": 0.26,
+   "on.twist": 0.18,
+   "on.fall": 0.26,
+   "on.sudden": 0.4,
+   "on.gradual": 0.22,
+   "on.load": 0.08,
+   "ti.new": 0.03,
+   "ti.weeks": 0.47,
+   "ti.long": 0.5,
+   "ti.improving": 0.09,
+   "ti.warmsup": 0.05,
+   "ti.mornshort": 0.12,
+   "ti.night": 0.03,
+   "ti.endday": 0.34,
+   "fe.weak": 0.88,
+   "fe.nopain": 0.36,
+   "fe.ache": 0.4,
+   "fe.sharp": 0.08,
+   "fe.giveway": 0.28,
+   "fe.stiff": 0.2,
+   "sp.both": 0.02,
+   "wo.tiptoe": 0.88,
+   "wo.stairsup": 0.76,
+   "wo.walkfar": 0.72,
+   "wo.walk": 0.48,
+   "wo.run": 0.8,
+   "wo.press": 0.28,
+   "si.wkheelraise": 0.97,
+   "si.wasted": 0.68,
+   "si.dent": 0.4,
+   "si.limp": 0.78,
+   "si.swell": 0.28,
+   "si.shape": 0.4,
+   "si.tendon": 0.38
+  },
+  "tests": [],
+  "urgent": 1,
+  "why": "The tendon tore weeks ago and healed too long or not at all, so the calf has lost its grip on the heel.",
+  "time": [
+   20,
+   52
+  ],
+  "helps": [
+   [
+    "doctor",
+    0.95,
+    "strong"
+   ],
+   [
+    "surgery",
+    0.7,
+    "moderate"
+   ],
+   [
+    "strong_slow",
+    0.4,
+    "weak"
+   ],
+   [
+    "brace",
+    0.4,
+    "expert"
+   ],
+   [
+    "insole",
+    0.3,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Calling it an old sprain and waiting"
+  ],
+  "knock": [
+   [
+    "mus:soleus",
+    "weak",
+    0.85,
+    "strong"
+   ],
+   [
+    "mus:flexor_hallucis_longus",
+    "overload",
+    0.4,
+    "moderate"
+   ],
+   [
+    "sys:balance",
+    "weak",
+    0.4,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "an_ach_mid",
+   "S1 nerve root weakness",
+   "sn_calf_tear"
+  ],
+  "src": [
+   [
+    "Incidence, reason for treatment delay and outcome of chronic Achilles tendon rupture, 2026",
+    "https://pubmed.ncbi.nlm.nih.gov/42067876/"
+   ],
+   [
+    "The clinical diagnosis of subcutaneous tear of the Achilles tendon, 174 patients, 1998",
+    "https://pubmed.ncbi.nlm.nih.gov/9548122/"
+   ]
+  ]
+ },
+ {
+  "id": "an_ach_drug",
+  "n": "Achilles pain after a quinolone antibiotic",
+  "med": "Fluoroquinolone-associated tendinopathy",
+  "area": "ankle",
+  "st": [
+   "ten:achilles",
+   "sys:medicine"
+  ],
+  "kind": "tendon",
+  "freq": 1,
+  "who": {
+   "child": 0.01,
+   "teen": 0.05,
+   "young": 0.3,
+   "mid": 0.7,
+   "fifty": 1.4,
+   "old": 2.4
+  },
+  "risk": {
+   "ge.antibiotic": 100.0,
+   "ge.steroid": 5.0,
+   "ge.diabetes": 1.4
+  },
+  "where": {
+   "achilles": 0.94,
+   "heel": 0.08
+  },
+  "f": {
+   "on.sudden": 0.6,
+   "on.gradual": 0.32,
+   "on.load": 0.09,
+   "on.ill": 0.44,
+   "on.woke": 0.15,
+   "on.newgear": 0.01,
+   "on.fall": 0.01,
+   "ti.new": 0.58,
+   "ti.weeks": 0.36,
+   "ti.long": 0.06,
+   "ti.before": 0.06,
+   "ti.warmsup": 0.24,
+   "ti.mornshort": 0.5,
+   "ti.night": 0.2,
+   "ti.constant": 0.18,
+   "ti.worsening": 0.36,
+   "sp.both": 0.45,
+   "sp.many": 0.22,
+   "sp.finger": 0.28,
+   "fe.sharp": 0.52,
+   "fe.stiff": 0.48,
+   "fe.weak": 0.28,
+   "fe.burn": 0.16,
+   "wo.walk": 0.66,
+   "wo.tiptoe": 0.62,
+   "wo.stairsup": 0.52,
+   "wo.run": 0.62,
+   "wo.firststeps": 0.56,
+   "wo.press": 0.86,
+   "si.tendon": 0.9,
+   "si.swell": 0.52,
+   "si.warm": 0.22,
+   "si.red": 0.12,
+   "si.wkheelraise": 0.26,
+   "si.limp": 0.4
+  },
+  "tests": [],
+  "urgent": 2,
+  "why": "Some antibiotics can weaken tendons within days or weeks. The tendon can tear, so the medicine and the load need a check soon.",
+  "time": [
+   6,
+   26
+  ],
+  "helps": [
+   [
+    "doctor",
+    0.95,
+    "strong"
+   ],
+   [
+    "load_less",
+    0.8,
+    "expert"
+   ],
+   [
+    "protect",
+    0.5,
+    "expert"
+   ],
+   [
+    "insole",
+    0.35,
+    "expert"
+   ],
+   [
+    "strong_slow",
+    0.5,
+    "expert"
+   ],
+   [
+    "load_plan",
+    0.6,
+    "expert"
+   ],
+   [
+    "injection",
+    -0.6,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Heavy calf work or sprinting in the first weeks",
+   "Stopping or changing the antibiotic without your doctor"
+  ],
+  "knock": [
+   [
+    "an_ach_rupture",
+    "raises",
+    0.35,
+    "moderate"
+   ],
+   [
+    "mus:soleus",
+    "weak",
+    0.3,
+    "expert"
+   ]
+  ],
+  "alike": [
+   "an_ach_mid",
+   "an_ach_early",
+   "an_enthesitis"
+  ],
+  "src": [
+   [
+    "Achilles tendon complications of fluoroquinolone treatment, meta-analysis, 2024",
+    "https://pubmed.ncbi.nlm.nih.gov/38949172/"
+   ]
+  ]
+ },
+ {
+  "id": "an_retrocalc",
+  "n": "Inflamed bursa behind the heel",
+  "med": "Retrocalcaneal bursitis",
+  "area": "ankle",
+  "st": [
+   "bur:retrocalcaneal",
+   "ten:achilles",
+   "bon:calcaneus"
+  ],
+  "kind": "bursa",
+  "freq": 21,
+  "who": {
+   "child": 0.1,
+   "teen": 0.8,
+   "young": 1.0,
+   "mid": 1.3,
+   "fifty": 1.2,
+   "old": 0.8,
+   "f": 1.2
+  },
+  "risk": {
+   "wh.runner": 2.2,
+   "ge.heavy": 1.4,
+   "ge.gout": 1.8,
+   "ge.rash": 1.6
+  },
+  "where": {
+   "heel": 0.72,
+   "achilles": 0.52
+  },
+  "f": {
+   "on.gradual": 0.68,
+   "on.load": 0.46,
+   "on.newgear": 0.28,
+   "on.fall": 0.01,
+   "on.pop": 0.0,
+   "on.twist": 0.01,
+   "ti.new": 0.16,
+   "ti.weeks": 0.42,
+   "ti.long": 0.42,
+   "ti.mornshort": 0.52,
+   "ti.worsewith": 0.44,
+   "ti.nextday": 0.48,
+   "sp.finger": 0.3,
+   "sp.deep": 0.5,
+   "fe.burn": 0.28,
+   "fe.sharp": 0.22,
+   "fe.throb": 0.2,
+   "fe.pressure": 0.3,
+   "wo.footup": 0.62,
+   "wo.stairsup": 0.52,
+   "wo.run": 0.6,
+   "wo.walk": 0.42,
+   "wo.firststeps": 0.48,
+   "wo.tightshoes": 0.58,
+   "wo.squat": 0.34,
+   "wo.press": 0.78,
+   "si.swell": 0.66,
+   "si.warm": 0.38,
+   "si.red": 0.3,
+   "si.tendon": 0.28,
+   "si.bony": 0.24,
+   "si.lump": 0.14,
+   "si.stretchhurt": 0.4,
+   "be.shoesoff": 0.52,
+   "be.antiinf": 0.36
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "The small cushion between the tendon and the heel bone is swollen from pressure or repeated bending of the ankle.",
+  "time": [
+   4,
+   16
+  ],
+  "helps": [
+   [
+    "insole",
+    0.5,
+    "expert"
+   ],
+   [
+    "shoes",
+    0.55,
+    "expert"
+   ],
+   [
+    "load_less",
+    0.55,
+    "expert"
+   ],
+   [
+    "antiinf",
+    0.35,
+    "weak"
+   ],
+   [
+    "cold",
+    0.25,
+    "expert"
+   ],
+   [
+    "load_plan",
+    0.4,
+    "expert"
+   ],
+   [
+    "strong_slow",
+    0.35,
+    "expert"
+   ],
+   [
+    "injection",
+    0.25,
+    "weak"
+   ],
+   [
+    "surgery",
+    0.3,
+    "weak"
+   ],
+   [
+    "stretch",
+    -0.2,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Stiff heel counters",
+   "Heel drops below a step and deep calf stretches"
+  ],
+  "knock": [
+   [
+    "an_ach_insert",
+    "raises",
+    0.3,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "an_ach_insert",
+   "an_haglund",
+   "an_enthesitis",
+   "an_skin_bursa"
+  ],
+  "src": [
+   [
+    "Dutch multidisciplinary guideline on Achilles tendinopathy, 2021",
+    "https://pubmed.ncbi.nlm.nih.gov/34187784/"
+   ]
+  ]
+ },
+ {
+  "id": "an_haglund",
+  "n": "Bony bump at the heel back",
+  "med": "Haglund deformity",
+  "area": "ankle",
+  "st": [
+   "bon:calcaneus",
+   "bur:retrocalcaneal",
+   "ten:achilles"
+  ],
+  "kind": "bone",
+  "freq": 14,
+  "who": {
+   "child": 0.1,
+   "teen": 1.4,
+   "young": 1.5,
+   "mid": 1.2,
+   "fifty": 0.8,
+   "old": 0.5,
+   "f": 1.7
+  },
+  "risk": {
+   "wh.runner": 1.4,
+   "wh.stander": 1.2,
+   "ge.family": 1.5
+  },
+  "where": {
+   "heel": 0.92,
+   "achilles": 0.26
+  },
+  "f": {
+   "on.gradual": 0.9,
+   "on.newgear": 0.34,
+   "on.load": 0.14,
+   "on.child": 0.05,
+   "on.sudden": 0.01,
+   "on.fall": 0.01,
+   "on.twist": 0.0,
+   "on.pop": 0.0,
+   "ti.new": 0.03,
+   "ti.weeks": 0.19,
+   "ti.long": 0.78,
+   "ti.comesgoes": 0.54,
+   "ti.before": 0.6,
+   "ti.night": 0.04,
+   "ti.constant": 0.03,
+   "sp.finger": 0.72,
+   "sp.both": 0.5,
+   "fe.burn": 0.32,
+   "fe.sharp": 0.17,
+   "fe.nopain": 0.13,
+   "fe.stiff": 0.16,
+   "wo.tightshoes": 0.9,
+   "wo.walk": 0.34,
+   "wo.run": 0.4,
+   "wo.press": 0.76,
+   "wo.footup": 0.24,
+   "wo.firststeps": 0.28,
+   "si.lump": 0.9,
+   "si.bony": 0.84,
+   "si.red": 0.44,
+   "si.skin": 0.28,
+   "si.swell": 0.4,
+   "si.shape": 0.48,
+   "si.wkheelraise": 0.02,
+   "be.shoesoff": 0.86
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "The heel bone sticks out at the back, and stiff shoes rub on it. The bump stays, but the soreness can go.",
+  "time": [
+   3,
+   20
+  ],
+  "helps": [
+   [
+    "shoes",
+    0.75,
+    "expert"
+   ],
+   [
+    "insole",
+    0.45,
+    "expert"
+   ],
+   [
+    "load_less",
+    0.3,
+    "expert"
+   ],
+   [
+    "strong_slow",
+    0.3,
+    "expert"
+   ],
+   [
+    "cold",
+    0.2,
+    "expert"
+   ],
+   [
+    "antiinf",
+    0.2,
+    "expert"
+   ],
+   [
+    "surgery",
+    0.5,
+    "weak"
+   ],
+   [
+    "tape",
+    0.2,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Stiff-backed or high-heeled shoes"
+  ],
+  "knock": [
+   [
+    "an_retrocalc",
+    "raises",
+    0.4,
+    "weak"
+   ],
+   [
+    "an_ach_insert",
+    "raises",
+    0.35,
+    "weak"
+   ],
+   [
+    "an_skin_bursa",
+    "raises",
+    0.4,
+    "expert"
+   ]
+  ],
+  "alike": [
+   "an_ach_insert",
+   "an_retrocalc",
+   "an_skin_bursa"
+  ],
+  "src": []
+ },
+ {
+  "id": "an_skin_bursa",
+  "n": "Sore swelling under the heel skin",
+  "med": "Superficial calcaneal bursitis (pump bump)",
+  "area": "ankle",
+  "st": [
+   "bur:subcutaneous_calcaneal",
+   "org:skin"
+  ],
+  "kind": "bursa",
+  "freq": 7,
+  "who": {
+   "child": 0.4,
+   "teen": 1.8,
+   "young": 1.6,
+   "mid": 1.0,
+   "fifty": 0.7,
+   "old": 0.6,
+   "f": 2.2
+  },
+  "risk": {
+   "wh.dancer": 1.5,
+   "wh.runner": 1.3,
+   "wh.kicker": 1.6
+  },
+  "where": {
+   "heel": 0.8,
+   "achilles": 0.38
+  },
+  "f": {
+   "on.newgear": 0.66,
+   "on.load": 0.14,
+   "on.fall": 0.01,
+   "on.pop": 0.0,
+   "on.twist": 0.0,
+   "ti.new": 0.38,
+   "ti.weeks": 0.42,
+   "ti.long": 0.2,
+   "ti.comesgoes": 0.3,
+   "ti.improving": 0.34,
+   "ti.warmsup": 0.07,
+   "ti.mornshort": 0.08,
+   "ti.night": 0.05,
+   "ti.nextday": 0.2,
+   "sp.finger": 0.76,
+   "sp.deep": 0.05,
+   "sp.both": 0.38,
+   "fe.burn": 0.52,
+   "fe.ache": 0.26,
+   "fe.sharp": 0.22,
+   "fe.stiff": 0.04,
+   "wo.tightshoes": 0.94,
+   "wo.press": 0.86,
+   "wo.touch": 0.4,
+   "wo.walk": 0.3,
+   "wo.run": 0.3,
+   "wo.footup": 0.09,
+   "si.lump": 0.58,
+   "si.red": 0.72,
+   "si.swell": 0.66,
+   "si.warm": 0.4,
+   "si.skin": 0.48,
+   "si.bony": 0.24,
+   "si.tendon": 0.12,
+   "be.shoesoff": 0.9
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "The back edge of a shoe rubs, and a small fluid cushion forms under the skin.",
+  "time": [
+   1,
+   5
+  ],
+  "helps": [
+   [
+    "shoes",
+    0.85,
+    "expert"
+   ],
+   [
+    "watch",
+    0.3,
+    "expert"
+   ],
+   [
+    "cold",
+    0.25,
+    "expert"
+   ],
+   [
+    "protect",
+    0.1,
+    "expert"
+   ],
+   [
+    "antiinf",
+    0.2,
+    "expert"
+   ],
+   [
+    "insole",
+    0.2,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "The same shoes again before it has settled"
+  ],
+  "knock": [
+   [
+    "an_haglund",
+    "raises",
+    0.1,
+    "expert"
+   ]
+  ],
+  "alike": [
+   "an_haglund",
+   "an_retrocalc",
+   "an_ach_insert"
+  ],
+  "src": []
+ },
+ {
+  "id": "an_sever",
+  "n": "Heel pain in a growing child",
+  "med": "Calcaneal apophysitis (Sever disease)",
+  "area": "ankle",
+  "st": [
+   "bon:calcaneus",
+   "ten:achilles",
+   "sys:growth"
+  ],
+  "kind": "growth",
+  "freq": 9,
+  "who": {
+   "child": 20.0,
+   "teen": 3.0,
+   "young": 0.0,
+   "mid": 0.0,
+   "fifty": 0.0,
+   "old": 0.0,
+   "f": 0.7
+  },
+  "risk": {
+   "wh.kicker": 3.0,
+   "wh.jumper": 2.0,
+   "wh.runner": 1.8,
+   "wh.dancer": 1.8,
+   "ge.heavy": 1.4
+  },
+  "where": {
+   "heel": 0.95,
+   "achilles": 0.08
+  },
+  "f": {
+   "on.gradual": 0.76,
+   "on.load": 0.58,
+   "on.newgear": 0.14,
+   "on.sudden": 0.06,
+   "on.fall": 0.01,
+   "on.twist": 0.0,
+   "on.pop": 0.0,
+   "ti.new": 0.1,
+   "ti.weeks": 0.46,
+   "ti.long": 0.44,
+   "ti.comesgoes": 0.54,
+   "ti.before": 0.46,
+   "ti.warmsup": 0.2,
+   "ti.back": 0.44,
+   "ti.nextday": 0.4,
+   "ti.minutes": 0.46,
+   "ti.night": 0.01,
+   "ti.constant": 0.01,
+   "sp.finger": 0.46,
+   "sp.both": 0.62,
+   "fe.stiff": 0.18,
+   "wo.run": 0.92,
+   "wo.jump": 0.84,
+   "wo.walk": 0.26,
+   "wo.tiptoe": 0.16,
+   "wo.footup": 0.26,
+   "wo.press": 0.6,
+   "wo.firststeps": 0.26,
+   "si.heelsqueeze": 0.9,
+   "si.bony": 0.62,
+   "si.limp": 0.42,
+   "si.swell": 0.04,
+   "si.red": 0.01,
+   "si.wkheelraise": 0.01,
+   "be.rest": 0.88
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "The growth plate of the heel bone is sore from running and jumping while the child grows. It always settles, without lasting harm.",
+  "time": [
+   4,
+   26
+  ],
+  "helps": [
+   [
+    "load_less",
+    0.6,
+    "moderate"
+   ],
+   [
+    "insole",
+    0.55,
+    "moderate"
+   ],
+   [
+    "teach",
+    0.4,
+    "expert"
+   ],
+   [
+    "load_plan",
+    0.5,
+    "expert"
+   ],
+   [
+    "shoes",
+    0.35,
+    "expert"
+   ],
+   [
+    "stretch",
+    0.2,
+    "weak"
+   ],
+   [
+    "cold",
+    0.2,
+    "expert"
+   ],
+   [
+    "tape",
+    0.2,
+    "weak"
+   ],
+   [
+    "watch",
+    0.4,
+    "moderate"
+   ],
+   [
+    "shockwave",
+    -0.1,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Full bans on sport for months",
+   "Hard, flat football boots with worn studs"
+  ],
+  "knock": [
+   [
+    "mus:soleus",
+    "tight",
+    0.3,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "ft_plantar_fasc",
+   "an_ach_insert",
+   "ft_calc_stress",
+   "Juvenile arthritis"
+  ],
+  "src": [
+   [
+    "Conservative management of Sever's disease: a comprehensive review of treatment efficacy, 2025",
+    "https://pubmed.ncbi.nlm.nih.gov/40861582/"
+   ],
+   [
+    "Risk factors and associated factors for calcaneal apophysitis (Sever's disease): a systematic review, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/37280033/"
+   ]
+  ]
+ },
+ {
+  "id": "an_enthesitis",
+  "n": "Heel pain from an inflammatory disease",
+  "med": "Achilles or heel enthesitis in spondyloarthritis",
+  "area": "ankle",
+  "st": [
+   "ten:achilles",
+   "bon:calcaneus",
+   "fas:plantar",
+   "sys:immune"
+  ],
+  "kind": "immune",
+  "freq": 9,
+  "who": {
+   "child": 0.2,
+   "teen": 1.0,
+   "young": 1.6,
+   "mid": 1.4,
+   "fifty": 0.8,
+   "old": 0.4,
+   "f": 0.85
+  },
+  "risk": {
+   "ge.rash": 10.0,
+   "ge.bowel": 7.0,
+   "ge.eye": 10.0,
+   "ge.family": 4.0
+  },
+  "where": {
+   "heel": 0.74,
+   "achilles": 0.46,
+   "sole": 0.16
+  },
+  "f": {
+   "on.gradual": 0.72,
+   "on.ill": 0.1,
+   "on.load": 0.09,
+   "on.fall": 0.0,
+   "on.twist": 0.0,
+   "on.pop": 0.0,
+   "ti.new": 0.05,
+   "ti.weeks": 0.21,
+   "ti.long": 0.74,
+   "ti.comesgoes": 0.5,
+   "ti.before": 0.48,
+   "ti.mornlong": 0.6,
+   "ti.warmsup": 0.56,
+   "ti.night": 0.4,
+   "sp.both": 0.56,
+   "sp.many": 0.5,
+   "fe.stiff": 0.74,
+   "fe.ache": 0.68,
+   "fe.sharp": 0.2,
+   "fe.throb": 0.18,
+   "wo.firststeps": 0.72,
+   "wo.sit": 0.38,
+   "wo.walk": 0.38,
+   "wo.press": 0.78,
+   "wo.run": 0.38,
+   "wo.tightshoes": 0.24,
+   "be.move": 0.5,
+   "be.rest": 0.12,
+   "be.antiinf": 0.64,
+   "si.swell": 0.52,
+   "si.warm": 0.3,
+   "si.red": 0.16,
+   "si.tendon": 0.48,
+   "si.nail": 0.16,
+   "ge.tired": 0.42
+  },
+  "tests": [],
+  "urgent": 1,
+  "why": "The immune system attacks the place where the tendon joins the bone. Often other joints, the back, the skin or the gut join in.",
+  "time": [
+   8,
+   52
+  ],
+  "helps": [
+   [
+    "medicine",
+    0.8,
+    "strong"
+   ],
+   [
+    "doctor",
+    0.9,
+    "strong"
+   ],
+   [
+    "antiinf",
+    0.6,
+    "strong"
+   ],
+   [
+    "aerobic",
+    0.4,
+    "moderate"
+   ],
+   [
+    "strong_slow",
+    0.35,
+    "weak"
+   ],
+   [
+    "insole",
+    0.25,
+    "expert"
+   ],
+   [
+    "shoes",
+    0.25,
+    "expert"
+   ],
+   [
+    "injection",
+    0.15,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Treating it for months as an overuse problem"
+  ],
+  "knock": [
+   [
+    "lb_axspa",
+    "raises",
+    0.3,
+    "moderate"
+   ],
+   [
+    "ft_dactylitis",
+    "raises",
+    0.3,
+    "moderate"
+   ],
+   [
+    "sys:sleep",
+    "lessuse",
+    0.3,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "an_ach_insert",
+   "ft_plantar_fasc",
+   "an_retrocalc",
+   "an_ach_drug"
+  ],
+  "src": []
+ },
+ {
+  "id": "an_imp_ant",
+  "n": "Pinching at the front of the ankle",
+  "med": "Anterior ankle impingement, bony",
+  "area": "ankle",
+  "st": [
+   "jnt:talocrural",
+   "bon:tibia",
+   "bon:talus"
+  ],
+  "kind": "joint",
+  "freq": 26,
+  "who": {
+   "child": 0.05,
+   "teen": 0.9,
+   "young": 1.7,
+   "mid": 1.2,
+   "fifty": 0.8,
+   "old": 0.4,
+   "f": 0.7
+  },
+  "risk": {
+   "wh.kicker": 4.0,
+   "wh.dancer": 3.0,
+   "wh.jumper": 1.8,
+   "wh.lifter": 1.4,
+   "wh.runner": 1.3
+  },
+  "where": {
+   "anklefront": 0.94,
+   "ankleout": 0.09,
+   "anklein": 0.09
+  },
+  "f": {
+   "on.gradual": 0.82,
+   "on.twist": 0.1,
+   "on.fall": 0.04,
+   "on.sudden": 0.03,
+   "on.pop": 0.0,
+   "ti.new": 0.03,
+   "ti.weeks": 0.21,
+   "ti.long": 0.76,
+   "ti.comesgoes": 0.38,
+   "ti.before": 0.4,
+   "ti.nextday": 0.44,
+   "ti.warmsup": 0.24,
+   "ti.night": 0.05,
+   "ti.constant": 0.03,
+   "ti.minutes": 0.46,
+   "fe.sharp": 0.54,
+   "fe.ache": 0.48,
+   "fe.stiff": 0.58,
+   "fe.catch": 0.24,
+   "fe.click": 0.2,
+   "wo.squat": 0.8,
+   "wo.footup": 0.82,
+   "wo.stairsdown": 0.66,
+   "wo.stairsup": 0.46,
+   "wo.run": 0.52,
+   "wo.kick": 0.26,
+   "wo.jump": 0.48,
+   "wo.press": 0.58,
+   "wo.uneven": 0.22,
+   "si.stuck": 0.58,
+   "si.short": 0.76,
+   "si.jointline": 0.7,
+   "si.swell": 0.32,
+   "si.bony": 0.4,
+   "si.tendon": 0.07
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "Small bone edges or thick tissue at the front of the ankle get pinched when the knee goes over the toes.",
+  "time": [
+   6,
+   26
+  ],
+  "helps": [
+   [
+    "insole",
+    0.4,
+    "expert"
+   ],
+   [
+    "load_less",
+    0.45,
+    "expert"
+   ],
+   [
+    "strong_slow",
+    0.35,
+    "expert"
+   ],
+   [
+    "control",
+    0.3,
+    "expert"
+   ],
+   [
+    "mobil_hands",
+    0.15,
+    "weak"
+   ],
+   [
+    "injection",
+    0.25,
+    "weak"
+   ],
+   [
+    "surgery",
+    0.65,
+    "moderate"
+   ],
+   [
+    "setup",
+    0.3,
+    "expert"
+   ],
+   [
+    "stretch",
+    -0.2,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Forcing the knee over the toes into the pinch"
+  ],
+  "knock": [
+   [
+    "mus:soleus",
+    "tight",
+    0.2,
+    "weak"
+   ],
+   [
+    "jnt:knee",
+    "overload",
+    0.15,
+    "expert"
+   ],
+   [
+    "an_oa",
+    "raises",
+    0.2,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "an_oa",
+   "an_imp_soft",
+   "an_ocd",
+   "an_tibant_tendon"
+  ],
+  "src": [
+   [
+    "Systematic review of anterior ankle impingement: subtype-specific diagnosis and intervention, 2026",
+    "https://pubmed.ncbi.nlm.nih.gov/42173479/"
+   ]
+  ]
+ },
+ {
+  "id": "an_imp_soft",
+  "n": "Pinched soft tissue after a sprain",
+  "med": "Anterolateral ankle impingement",
+  "area": "ankle",
+  "st": [
+   "jnt:talocrural",
+   "lig:aitfl",
+   "lig:atfl",
+   "fas:synovium"
+  ],
+  "kind": "joint",
+  "freq": 15,
+  "who": {
+   "child": 0.1,
+   "teen": 1.7,
+   "young": 2.0,
+   "mid": 1.1,
+   "fifty": 0.5,
+   "old": 0.2
+  },
+  "risk": {
+   "wh.kicker": 2.0,
+   "wh.jumper": 2.0,
+   "wh.dancer": 1.6
+  },
+  "where": {
+   "anklefront": 0.58,
+   "ankleout": 0.62
+  },
+  "f": {
+   "on.twist": 0.86,
+   "on.gradual": 0.14,
+   "on.pop": 0.1,
+   "on.load": 0.05,
+   "on.sudden": 0.03,
+   "ti.new": 0.01,
+   "ti.weeks": 0.34,
+   "ti.long": 0.65,
+   "ti.before": 0.5,
+   "ti.improving": 0.08,
+   "ti.nextday": 0.48,
+   "ti.mornshort": 0.24,
+   "ti.night": 0.04,
+   "ti.constant": 0.03,
+   "ti.minutes": 0.42,
+   "sp.finger": 0.6,
+   "sp.both": 0.01,
+   "fe.sharp": 0.56,
+   "fe.ache": 0.48,
+   "fe.click": 0.34,
+   "fe.catch": 0.3,
+   "fe.giveway": 0.32,
+   "wo.footup": 0.62,
+   "wo.squat": 0.62,
+   "wo.stairsup": 0.52,
+   "wo.pivot": 0.62,
+   "wo.run": 0.58,
+   "wo.uneven": 0.5,
+   "wo.oneleg": 0.44,
+   "wo.press": 0.8,
+   "si.swell": 0.44,
+   "si.jointline": 0.76,
+   "si.short": 0.38,
+   "si.stuck": 0.18,
+   "si.bruise": 0.01
+  },
+  "tests": [
+   {
+    "t": "Thumb pressure on the front outer joint line plus bending the foot up brings the pain",
+    "x": "clinic",
+    "sens": 0.948,
+    "spec": 0.88,
+    "src": 0
+   }
+  ],
+  "urgent": 0,
+  "why": "After a sprain, thickened tissue can stay behind at the front outer corner of the ankle and get pinched.",
+  "time": [
+   6,
+   24
+  ],
+  "helps": [
+   [
+    "control",
+    0.5,
+    "weak"
+   ],
+   [
+    "strong_slow",
+    0.4,
+    "weak"
+   ],
+   [
+    "load_plan",
+    0.4,
+    "expert"
+   ],
+   [
+    "mobil_hands",
+    0.3,
+    "weak"
+   ],
+   [
+    "injection",
+    0.3,
+    "weak"
+   ],
+   [
+    "tape",
+    0.2,
+    "weak"
+   ],
+   [
+    "brace",
+    0.25,
+    "expert"
+   ],
+   [
+    "surgery",
+    0.65,
+    "moderate"
+   ]
+  ],
+  "avoid": [
+   "Repeated deep lunges into the pinch"
+  ],
+  "knock": [
+   [
+    "an_cai",
+    "raises",
+    0.2,
+    "weak"
+   ],
+   [
+    "mus:fibularis_longus",
+    "weak",
+    0.2,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "an_ocd",
+   "an_cai",
+   "an_sinus_tarsi",
+   "an_imp_ant"
+  ],
+  "src": [
+   [
+    "Synovial impingement in the ankle: a new physical sign, 2003",
+    "https://pubmed.ncbi.nlm.nih.gov/12729103/"
+   ],
+   [
+    "Systematic review of anterior ankle impingement: subtype-specific diagnosis and intervention, 2026",
+    "https://pubmed.ncbi.nlm.nih.gov/42173479/"
+   ]
+  ]
+ },
+ {
+  "id": "an_imp_post",
+  "n": "Pinching at the back of the ankle",
+  "med": "Posterior ankle impingement, os trigonum",
+  "area": "ankle",
+  "st": [
+   "jnt:talocrural",
+   "bon:talus",
+   "ten:flexor_hallucis_longus"
+  ],
+  "kind": "joint",
+  "freq": 12,
+  "who": {
+   "child": 0.3,
+   "teen": 2.4,
+   "young": 2.2,
+   "mid": 0.8,
+   "fifty": 0.4,
+   "old": 0.2,
+   "f": 1.2
+  },
+  "risk": {
+   "wh.dancer": 12.0,
+   "wh.kicker": 4.0,
+   "wh.swimmer": 1.8,
+   "wh.jumper": 1.6,
+   "wh.runner": 1.3
+  },
+  "where": {
+   "achilles": 0.48,
+   "ankles": 0.26,
+   "heel": 0.24,
+   "ankleout": 0.2,
+   "anklein": 0.16
+  },
+  "f": {
+   "on.gradual": 0.68,
+   "on.load": 0.46,
+   "on.twist": 0.2,
+   "on.stretchhard": 0.14,
+   "on.fall": 0.04,
+   "on.pop": 0.02,
+   "ti.new": 0.08,
+   "ti.weeks": 0.36,
+   "ti.long": 0.56,
+   "ti.nextday": 0.48,
+   "ti.warmsup": 0.24,
+   "ti.mornshort": 0.16,
+   "ti.night": 0.04,
+   "ti.constant": 0.03,
+   "ti.minutes": 0.44,
+   "ti.before": 0.42,
+   "sp.deep": 0.72,
+   "sp.finger": 0.2,
+   "fe.sharp": 0.56,
+   "fe.stiff": 0.28,
+   "fe.catch": 0.17,
+   "wo.tiptoe": 0.88,
+   "wo.kick": 0.56,
+   "wo.jump": 0.58,
+   "wo.stairsdown": 0.44,
+   "wo.run": 0.46,
+   "wo.footup": 0.09,
+   "wo.squat": 0.06,
+   "si.short": 0.42,
+   "si.stuck": 0.34,
+   "si.tendon": 0.12,
+   "si.swell": 0.18,
+   "si.lump": 0.01,
+   "si.wkheelraise": 0.09,
+   "si.jointline": 0.4
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "Tissue or a small extra bone behind the ankle gets squeezed when the foot points down, as in ballet or kicking.",
+  "time": [
+   6,
+   20
+  ],
+  "helps": [
+   [
+    "load_less",
+    0.6,
+    "expert"
+   ],
+   [
+    "control",
+    0.35,
+    "expert"
+   ],
+   [
+    "strong_slow",
+    0.4,
+    "expert"
+   ],
+   [
+    "load_plan",
+    0.45,
+    "expert"
+   ],
+   [
+    "setup",
+    0.35,
+    "expert"
+   ],
+   [
+    "mobil_hands",
+    0.2,
+    "expert"
+   ],
+   [
+    "injection",
+    0.35,
+    "weak"
+   ],
+   [
+    "surgery",
+    0.7,
+    "moderate"
+   ],
+   [
+    "tape",
+    0.3,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Forcing the point of the foot"
+  ],
+  "knock": [
+   [
+    "ten:flexor_hallucis_longus",
+    "overload",
+    0.35,
+    "moderate"
+   ],
+   [
+    "mus:soleus",
+    "overload",
+    0.15,
+    "expert"
+   ]
+  ],
+  "alike": [
+   "an_fhl",
+   "an_ach_mid",
+   "an_retrocalc",
+   "an_peroneal"
+  ],
+  "src": [
+   [
+    "Postoperative results of posterior ankle impingement syndrome in athletes and its clinical features, 2026",
+    "https://pubmed.ncbi.nlm.nih.gov/42004456/"
+   ]
+  ]
+ },
+ {
+  "id": "an_ocd",
+  "n": "Damaged cartilage inside the ankle",
+  "med": "Osteochondral lesion of the talus",
+  "area": "ankle",
+  "st": [
+   "car:talus",
+   "bon:talus",
+   "jnt:talocrural"
+  ],
+  "kind": "cartilage",
+  "freq": 16,
+  "who": {
+   "child": 0.3,
+   "teen": 1.9,
+   "young": 2.0,
+   "mid": 1.2,
+   "fifty": 0.5,
+   "old": 0.2,
+   "f": 0.85
+  },
+  "risk": {
+   "wh.kicker": 1.8,
+   "wh.jumper": 2.0,
+   "wh.contact": 1.4
+  },
+  "where": {
+   "ankles": 0.44,
+   "anklefront": 0.4,
+   "anklein": 0.32,
+   "ankleout": 0.28
+  },
+  "f": {
+   "on.twist": 0.72,
+   "on.fall": 0.22,
+   "on.gradual": 0.26,
+   "on.pop": 0.14,
+   "on.sudden": 0.05,
+   "on.load": 0.09,
+   "ti.new": 0.02,
+   "ti.weeks": 0.27,
+   "ti.long": 0.71,
+   "ti.improving": 0.05,
+   "ti.nextday": 0.58,
+   "ti.worsewith": 0.62,
+   "ti.warmsup": 0.07,
+   "ti.endday": 0.36,
+   "sp.deep": 0.84,
+   "sp.finger": 0.14,
+   "sp.both": 0.04,
+   "fe.ache": 0.74,
+   "fe.catch": 0.42,
+   "fe.click": 0.34,
+   "fe.giveway": 0.32,
+   "fe.loose": 0.1,
+   "wo.run": 0.74,
+   "wo.jump": 0.72,
+   "wo.walkfar": 0.64,
+   "wo.walk": 0.44,
+   "wo.uneven": 0.52,
+   "wo.pivot": 0.54,
+   "wo.footup": 0.26,
+   "si.swell": 0.62,
+   "si.swellslow": 0.36,
+   "si.jointline": 0.48,
+   "si.short": 0.36,
+   "si.tendon": 0.02,
+   "si.limp": 0.22
+  },
+  "tests": [],
+  "urgent": 1,
+  "why": "A small piece of cartilage and bone inside the ankle was damaged, often in a sprain that never fully healed.",
+  "time": [
+   12,
+   40
+  ],
+  "helps": [
+   [
+    "doctor",
+    0.8,
+    "expert"
+   ],
+   [
+    "protect",
+    0.4,
+    "weak"
+   ],
+   [
+    "load_less",
+    0.55,
+    "expert"
+   ],
+   [
+    "strong_slow",
+    0.35,
+    "expert"
+   ],
+   [
+    "control",
+    0.35,
+    "expert"
+   ],
+   [
+    "injection",
+    0.2,
+    "weak"
+   ],
+   [
+    "surgery",
+    0.6,
+    "moderate"
+   ],
+   [
+    "load_plan",
+    0.4,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Running on it while it swells after each session"
+  ],
+  "knock": [
+   [
+    "an_oa",
+    "raises",
+    0.3,
+    "moderate"
+   ],
+   [
+    "mus:soleus",
+    "weak",
+    0.25,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "an_cai",
+   "an_imp_soft",
+   "an_oa",
+   "an_sprain_severe"
+  ],
+  "src": []
+ }
 ]
