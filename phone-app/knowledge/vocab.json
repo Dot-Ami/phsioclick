@@ -1,0 +1,1512 @@
+{
+"sp.none": {
+"t": "It stays in one place",
+"d": 0.55,
+"g": "sp"
+},
+"sp.finger": {
+"t": "One spot I can point to with a finger",
+"d": 0.4,
+"g": "sp"
+},
+"sp.wide": {
+"t": "A wide area, hard to point to",
+"d": 0.4,
+"g": "sp"
+},
+"sp.deep": {
+"t": "It feels deep inside, not on the surface",
+"d": 0.3,
+"g": "sp"
+},
+"sp.head": {
+"t": "It goes up into my head",
+"d": 0.05,
+"g": "sp"
+},
+"sp.jaw": {
+"t": "It goes to my jaw or ear",
+"d": 0.02,
+"g": "sp"
+},
+"sp.shoulderblade": {
+"t": "It goes to between or under my shoulder blade",
+"d": 0.06,
+"g": "sp"
+},
+"sp.shoulder": {
+"t": "It goes to the top or outside of the shoulder",
+"d": 0.08,
+"g": "sp"
+},
+"sp.upperarm": {
+"t": "It goes down the outside of my upper arm",
+"d": 0.07,
+"g": "sp"
+},
+"sp.belowelbow": {
+"t": "It goes down past the elbow",
+"d": 0.05,
+"g": "sp"
+},
+"sp.thumbside": {
+"t": "It reaches the thumb and first finger",
+"d": 0.03,
+"g": "sp"
+},
+"sp.middle": {
+"t": "It reaches the middle finger",
+"d": 0.03,
+"g": "sp"
+},
+"sp.littleside": {
+"t": "It reaches the ring and little finger",
+"d": 0.03,
+"g": "sp"
+},
+"sp.wholehand": {
+"t": "The whole hand",
+"d": 0.03,
+"g": "sp"
+},
+"sp.chest": {
+"t": "It goes to my chest",
+"d": 0.02,
+"g": "sp"
+},
+"sp.ribs": {
+"t": "It wraps around my ribs",
+"d": 0.02,
+"g": "sp"
+},
+"sp.belly": {
+"t": "It goes to my belly",
+"d": 0.01,
+"g": "sp"
+},
+"sp.buttock": {
+"t": "It goes into my buttock",
+"d": 0.08,
+"g": "sp"
+},
+"sp.groin": {
+"t": "It goes into my groin",
+"d": 0.06,
+"g": "sp"
+},
+"sp.outerthigh": {
+"t": "It goes down the outside of my thigh",
+"d": 0.05,
+"g": "sp"
+},
+"sp.frontthigh": {
+"t": "It goes down the front of my thigh",
+"d": 0.05,
+"g": "sp"
+},
+"sp.backthigh": {
+"t": "It goes down the back of my thigh",
+"d": 0.07,
+"g": "sp"
+},
+"sp.innerthigh": {
+"t": "It goes down the inside of my thigh",
+"d": 0.02,
+"g": "sp"
+},
+"sp.knee": {
+"t": "It goes to my knee",
+"d": 0.05,
+"g": "sp"
+},
+"sp.belowknee": {
+"t": "It goes down past the knee",
+"d": 0.05,
+"g": "sp"
+},
+"sp.shin": {
+"t": "It goes to the front or inside of the shin",
+"d": 0.03,
+"g": "sp"
+},
+"sp.calf": {
+"t": "It goes to the calf or outer lower leg",
+"d": 0.04,
+"g": "sp"
+},
+"sp.footouter": {
+"t": "It reaches the outer edge or sole of the foot",
+"d": 0.03,
+"g": "sp"
+},
+"sp.foottop": {
+"t": "It reaches the top of the foot or big toe",
+"d": 0.03,
+"g": "sp"
+},
+"sp.moves": {
+"t": "It moves around from place to place",
+"d": 0.05,
+"g": "sp"
+},
+"sp.both": {
+"t": "Both sides at once",
+"d": 0.15,
+"g": "sp"
+},
+"sp.many": {
+"t": "Several joints or body parts at once",
+"d": 0.1,
+"g": "sp"
+},
+"sp.stock": {
+"t": "Both hands or both feet, like gloves or socks",
+"d": 0.02,
+"g": "sp"
+},
+"fe.ache": {
+"t": "Aches",
+"d": 0.55,
+"g": "fe"
+},
+"fe.sharp": {
+"t": "Sharp",
+"d": 0.35,
+"g": "fe"
+},
+"fe.burn": {
+"t": "Burning",
+"d": 0.12,
+"g": "fe"
+},
+"fe.electric": {
+"t": "Electric shocks or shooting",
+"d": 0.08,
+"g": "fe"
+},
+"fe.tingle": {
+"t": "Tingling or pins and needles",
+"d": 0.12,
+"g": "fe"
+},
+"fe.numb": {
+"t": "Numb",
+"d": 0.08,
+"g": "fe"
+},
+"fe.throb": {
+"t": "Throbs or pulses",
+"d": 0.08,
+"g": "fe"
+},
+"fe.tight": {
+"t": "Tight",
+"d": 0.35,
+"g": "fe"
+},
+"fe.stiff": {
+"t": "Stiff",
+"d": 0.35,
+"g": "fe"
+},
+"fe.cramp": {
+"t": "Cramps",
+"d": 0.07,
+"g": "fe"
+},
+"fe.weak": {
+"t": "Weak",
+"d": 0.2,
+"g": "fe"
+},
+"fe.heavy": {
+"t": "Heavy or tired",
+"d": 0.1,
+"g": "fe"
+},
+"fe.knot": {
+"t": "A sore knot or band in the muscle",
+"d": 0.18,
+"g": "fe"
+},
+"fe.click": {
+"t": "Clicks or pops",
+"d": 0.15,
+"g": "fe"
+},
+"fe.grind": {
+"t": "Grinds or creaks",
+"d": 0.1,
+"g": "fe"
+},
+"fe.catch": {
+"t": "Catches or locks",
+"d": 0.06,
+"g": "fe"
+},
+"fe.giveway": {
+"t": "Gives way",
+"d": 0.07,
+"g": "fe"
+},
+"fe.loose": {
+"t": "Feels loose, slips or pops out",
+"d": 0.05,
+"g": "fe"
+},
+"fe.pressure": {
+"t": "Pressure or fullness",
+"d": 0.08,
+"g": "fe"
+},
+"fe.itch": {
+"t": "Itches",
+"d": 0.01,
+"g": "fe"
+},
+"fe.cold": {
+"t": "Feels cold",
+"d": 0.02,
+"g": "fe"
+},
+"fe.severe": {
+"t": "Very strong, 8 to 10 out of 10",
+"d": 0.1,
+"g": "fe"
+},
+"fe.nopain": {
+"t": "It does not hurt, it only feels wrong",
+"d": 0.05,
+"g": "fe"
+},
+"on.fall": {
+"t": "A fall, a blow or an accident",
+"d": 0.12,
+"g": "on"
+},
+"on.twist": {
+"t": "A twist, a landing or a sudden stop",
+"d": 0.07,
+"g": "on"
+},
+"on.lift": {
+"t": "One heavy lift, pull or throw",
+"d": 0.08,
+"g": "on"
+},
+"on.sprint": {
+"t": "Sprinting, jumping or kicking",
+"d": 0.03,
+"g": "on"
+},
+"on.pop": {
+"t": "I felt or heard a pop or a tear",
+"d": 0.05,
+"g": "on"
+},
+"on.stretchhard": {
+"t": "It was forced or stretched too far",
+"d": 0.03,
+"g": "on"
+},
+"on.load": {
+"t": "After doing more than usual",
+"d": 0.25,
+"g": "on"
+},
+"on.gradual": {
+"t": "Slowly, over weeks or months",
+"d": 0.45,
+"g": "on"
+},
+"on.sudden": {
+"t": "All at once, for no clear reason",
+"d": 0.12,
+"g": "on"
+},
+"on.woke": {
+"t": "I woke up with it",
+"d": 0.1,
+"g": "on"
+},
+"on.posture": {
+"t": "After long sitting or one position",
+"d": 0.15,
+"g": "on"
+},
+"on.newgear": {
+"t": "New shoes, bike, racket, desk or floor",
+"d": 0.05,
+"g": "on"
+},
+"on.repeat": {
+"t": "The same small movement many times",
+"d": 0.2,
+"g": "on"
+},
+"on.ill": {
+"t": "After an infection or illness",
+"d": 0.02,
+"g": "on"
+},
+"on.surgery": {
+"t": "After an operation",
+"d": 0.04,
+"g": "on"
+},
+"on.injection": {
+"t": "After an injection or vaccine",
+"d": 0.01,
+"g": "on"
+},
+"on.birth": {
+"t": "After pregnancy or birth",
+"d": 0.02,
+"g": "on"
+},
+"on.child": {
+"t": "Since childhood",
+"d": 0.02,
+"g": "on"
+},
+"on.stopped": {
+"t": "After weeks of rest, a cast or bed",
+"d": 0.03,
+"g": "on"
+},
+"ti.new": {
+"t": "Under 2 weeks",
+"d": 0.25,
+"g": "ti"
+},
+"ti.weeks": {
+"t": "2 weeks to 3 months",
+"d": 0.35,
+"g": "ti"
+},
+"ti.long": {
+"t": "More than 3 months",
+"d": 0.4,
+"g": "ti"
+},
+"ti.comesgoes": {
+"t": "Comes and goes in bouts",
+"d": 0.25,
+"g": "ti"
+},
+"ti.before": {
+"t": "I have had the same thing before",
+"d": 0.3,
+"g": "ti"
+},
+"ti.worsening": {
+"t": "Getting worse week by week",
+"d": 0.18,
+"g": "ti"
+},
+"ti.improving": {
+"t": "Getting better by itself",
+"d": 0.2,
+"g": "ti"
+},
+"ti.constant": {
+"t": "There all the time, whatever I do",
+"d": 0.1,
+"g": "ti"
+},
+"ti.night": {
+"t": "Wakes me at night",
+"d": 0.15,
+"g": "ti"
+},
+"ti.nightturn": {
+"t": "Wakes me when I roll or lie on it",
+"d": 0.15,
+"g": "ti"
+},
+"ti.mornshort": {
+"t": "Stiff in the morning, gone within half an hour",
+"d": 0.3,
+"g": "ti"
+},
+"ti.mornlong": {
+"t": "Stiff in the morning for an hour or more",
+"d": 0.06,
+"g": "ti"
+},
+"ti.warmsup": {
+"t": "Eases as I warm up",
+"d": 0.3,
+"g": "ti"
+},
+"ti.back": {
+"t": "Eases while active, then worse afterwards",
+"d": 0.2,
+"g": "ti"
+},
+"ti.worsewith": {
+"t": "Gets worse the longer I go on",
+"d": 0.3,
+"g": "ti"
+},
+"ti.nextday": {
+"t": "Still worse the next day after a lot of use",
+"d": 0.25,
+"g": "ti"
+},
+"ti.endday": {
+"t": "Worst at the end of the day",
+"d": 0.2,
+"g": "ti"
+},
+"ti.minutes": {
+"t": "Settles within minutes when I stop",
+"d": 0.35,
+"g": "ti"
+},
+"ti.distance": {
+"t": "Starts after about the same distance or time each time",
+"d": 0.08,
+"g": "ti"
+},
+"ti.weather": {
+"t": "Changes with cold or weather",
+"d": 0.12,
+"g": "ti"
+},
+"ti.cycle": {
+"t": "Follows my period",
+"d": 0.02,
+"g": "ti"
+},
+"ti.stress": {
+"t": "Worse in stressful weeks",
+"d": 0.2,
+"g": "ti"
+},
+"wo.overhead": {
+"t": "Reaching or lifting overhead",
+"d": 0.1,
+"g": "wo"
+},
+"wo.across": {
+"t": "Reaching across my body",
+"d": 0.06,
+"g": "wo"
+},
+"wo.behind": {
+"t": "Reaching behind my back",
+"d": 0.08,
+"g": "wo"
+},
+"wo.armout": {
+"t": "Holding my arm out to the side",
+"d": 0.08,
+"g": "wo"
+},
+"wo.push": {
+"t": "Pushing or pressing",
+"d": 0.08,
+"g": "wo"
+},
+"wo.pull": {
+"t": "Pulling",
+"d": 0.07,
+"g": "wo"
+},
+"wo.lift": {
+"t": "Lifting or carrying",
+"d": 0.22,
+"g": "wo"
+},
+"wo.throw": {
+"t": "Throwing or serving",
+"d": 0.02,
+"g": "wo"
+},
+"wo.hang": {
+"t": "Hanging or bracing on the arm",
+"d": 0.03,
+"g": "wo"
+},
+"wo.lieonit": {
+"t": "Lying on it",
+"d": 0.12,
+"g": "wo"
+},
+"wo.grip": {
+"t": "Gripping",
+"d": 0.08,
+"g": "wo"
+},
+"wo.pinch": {
+"t": "Pinching with thumb and finger",
+"d": 0.04,
+"g": "wo"
+},
+"wo.twistlid": {
+"t": "Twisting a lid or key",
+"d": 0.05,
+"g": "wo"
+},
+"wo.type": {
+"t": "Typing, mouse or phone",
+"d": 0.08,
+"g": "wo"
+},
+"wo.bendwrist": {
+"t": "Bending the wrist",
+"d": 0.05,
+"g": "wo"
+},
+"wo.bendelbow": {
+"t": "Keeping the elbow bent",
+"d": 0.03,
+"g": "wo"
+},
+"wo.straightelbow": {
+"t": "Straightening the elbow",
+"d": 0.02,
+"g": "wo"
+},
+"wo.fingerbend": {
+"t": "Bending a finger",
+"d": 0.03,
+"g": "wo"
+},
+"wo.turnneck": {
+"t": "Turning my head",
+"d": 0.08,
+"g": "wo"
+},
+"wo.lookup": {
+"t": "Looking up",
+"d": 0.06,
+"g": "wo"
+},
+"wo.lookdown": {
+"t": "Looking down for long",
+"d": 0.07,
+"g": "wo"
+},
+"wo.chew": {
+"t": "Chewing or opening my mouth wide",
+"d": 0.01,
+"g": "wo"
+},
+"wo.breath": {
+"t": "A deep breath",
+"d": 0.03,
+"g": "wo"
+},
+"wo.cough": {
+"t": "Coughing, sneezing or straining",
+"d": 0.05,
+"g": "wo"
+},
+"wo.twisttrunk": {
+"t": "Twisting my back",
+"d": 0.1,
+"g": "wo"
+},
+"wo.bend": {
+"t": "Bending forward",
+"d": 0.15,
+"g": "wo"
+},
+"wo.arch": {
+"t": "Leaning back",
+"d": 0.09,
+"g": "wo"
+},
+"wo.rollbed": {
+"t": "Rolling over in bed",
+"d": 0.09,
+"g": "wo"
+},
+"wo.sit": {
+"t": "Sitting for long",
+"d": 0.18,
+"g": "wo"
+},
+"wo.risechair": {
+"t": "Getting up from a chair",
+"d": 0.14,
+"g": "wo"
+},
+"wo.stand": {
+"t": "Standing for long",
+"d": 0.14,
+"g": "wo"
+},
+"wo.walk": {
+"t": "Walking",
+"d": 0.16,
+"g": "wo"
+},
+"wo.walkfar": {
+"t": "Walking far",
+"d": 0.12,
+"g": "wo"
+},
+"wo.firststeps": {
+"t": "The first steps in the morning or after sitting",
+"d": 0.08,
+"g": "wo"
+},
+"wo.run": {
+"t": "Running",
+"d": 0.1,
+"g": "wo"
+},
+"wo.sprint": {
+"t": "Sprinting",
+"d": 0.04,
+"g": "wo"
+},
+"wo.jump": {
+"t": "Jumping or landing",
+"d": 0.05,
+"g": "wo"
+},
+"wo.pivot": {
+"t": "Turning or cutting on one leg",
+"d": 0.05,
+"g": "wo"
+},
+"wo.kick": {
+"t": "Kicking",
+"d": 0.02,
+"g": "wo"
+},
+"wo.stairsup": {
+"t": "Going up stairs",
+"d": 0.12,
+"g": "wo"
+},
+"wo.stairsdown": {
+"t": "Going down stairs or hill",
+"d": 0.1,
+"g": "wo"
+},
+"wo.uneven": {
+"t": "Uneven ground",
+"d": 0.05,
+"g": "wo"
+},
+"wo.oneleg": {
+"t": "Standing on one leg",
+"d": 0.06,
+"g": "wo"
+},
+"wo.squat": {
+"t": "Squatting",
+"d": 0.12,
+"g": "wo"
+},
+"wo.kneel": {
+"t": "Kneeling",
+"d": 0.07,
+"g": "wo"
+},
+"wo.socks": {
+"t": "Putting on socks or shoes",
+"d": 0.07,
+"g": "wo"
+},
+"wo.car": {
+"t": "Getting in or out of a car",
+"d": 0.07,
+"g": "wo"
+},
+"wo.crosslegs": {
+"t": "Crossing my legs",
+"d": 0.05,
+"g": "wo"
+},
+"wo.openlegs": {
+"t": "Taking my leg out to the side",
+"d": 0.04,
+"g": "wo"
+},
+"wo.squeezelegs": {
+"t": "Squeezing my legs together",
+"d": 0.04,
+"g": "wo"
+},
+"wo.tiptoe": {
+"t": "Going up on my toes",
+"d": 0.06,
+"g": "wo"
+},
+"wo.footup": {
+"t": "Pulling my foot or toes up",
+"d": 0.04,
+"g": "wo"
+},
+"wo.bentsit": {
+"t": "Sitting with my knee bent",
+"d": 0.05,
+"g": "wo"
+},
+"wo.straightknee": {
+"t": "Straightening the knee fully",
+"d": 0.05,
+"g": "wo"
+},
+"wo.bendknee": {
+"t": "Bending the knee fully",
+"d": 0.07,
+"g": "wo"
+},
+"wo.situp": {
+"t": "Sitting up or tensing my belly",
+"d": 0.03,
+"g": "wo"
+},
+"wo.tightshoes": {
+"t": "Tight or hard shoes",
+"d": 0.03,
+"g": "wo"
+},
+"wo.touch": {
+"t": "Light touch on the skin",
+"d": 0.02,
+"g": "wo"
+},
+"wo.press": {
+"t": "Pressing on it",
+"d": 0.4,
+"g": "wo"
+},
+"wo.cold": {
+"t": "Cold",
+"d": 0.03,
+"g": "wo"
+},
+"wo.meals": {
+"t": "After eating",
+"d": 0.01,
+"g": "wo"
+},
+"wo.exert": {
+"t": "Any effort, like climbing stairs, even when I don't use the sore part",
+"d": 0.01,
+"g": "wo"
+},
+"wo.everything": {
+"t": "Every direction",
+"d": 0.08,
+"g": "wo"
+},
+"wo.nothing": {
+"t": "Nothing I do changes it",
+"d": 0.06,
+"g": "wo"
+},
+"be.rest": {
+"t": "Rest",
+"d": 0.45,
+"g": "be"
+},
+"be.move": {
+"t": "Moving around",
+"d": 0.3,
+"g": "be"
+},
+"be.sitbend": {
+"t": "Sitting or bending forward",
+"d": 0.08,
+"g": "be"
+},
+"be.standwalk": {
+"t": "Standing up or walking",
+"d": 0.1,
+"g": "be"
+},
+"be.lie": {
+"t": "Lying down",
+"d": 0.2,
+"g": "be"
+},
+"be.heat": {
+"t": "Heat",
+"d": 0.25,
+"g": "be"
+},
+"be.cold": {
+"t": "Cold",
+"d": 0.12,
+"g": "be"
+},
+"be.press": {
+"t": "Pressing or massaging it",
+"d": 0.2,
+"g": "be"
+},
+"be.stretch": {
+"t": "Stretching it",
+"d": 0.22,
+"g": "be"
+},
+"be.shake": {
+"t": "Shaking my hand",
+"d": 0.02,
+"g": "be"
+},
+"be.handhead": {
+"t": "Putting my hand on my head",
+"d": 0.01,
+"g": "be"
+},
+"be.support": {
+"t": "Holding it up, a sling or a brace",
+"d": 0.08,
+"g": "be"
+},
+"be.shoesoff": {
+"t": "Taking my shoes off or soft shoes",
+"d": 0.04,
+"g": "be"
+},
+"be.antiinf": {
+"t": "Anti-inflammatory tablets help a lot",
+"d": 0.2,
+"g": "be"
+},
+"be.nothing": {
+"t": "Nothing eases it",
+"d": 0.07,
+"g": "be"
+},
+"si.swell": {
+"t": "Swollen",
+"d": 0.12,
+"g": "si"
+},
+"si.swellfast": {
+"t": "Swelled up within two hours of the injury",
+"d": 0.02,
+"g": "si"
+},
+"si.swellslow": {
+"t": "Swelled up the next day or on and off",
+"d": 0.05,
+"g": "si"
+},
+"si.warm": {
+"t": "Warm to touch",
+"d": 0.05,
+"g": "si"
+},
+"si.red": {
+"t": "Red",
+"d": 0.03,
+"g": "si"
+},
+"si.bruise": {
+"t": "Bruise",
+"d": 0.05,
+"g": "si"
+},
+"si.lump": {
+"t": "A lump",
+"d": 0.03,
+"g": "si"
+},
+"si.dent": {
+"t": "A dent or gap",
+"d": 0.01,
+"g": "si"
+},
+"si.shape": {
+"t": "It looks a different shape",
+"d": 0.03,
+"g": "si"
+},
+"si.crooked": {
+"t": "A bone or finger points the wrong way",
+"d": 0.01,
+"g": "si"
+},
+"si.wasted": {
+"t": "The muscle looks smaller than the other side",
+"d": 0.04,
+"g": "si"
+},
+"si.jumpy": {
+"t": "The muscle twitches or flickers",
+"d": 0.03,
+"g": "si"
+},
+"si.stuck": {
+"t": "It stops at the same place even when someone else moves it",
+"d": 0.12,
+"g": "si"
+},
+"si.activeonly": {
+"t": "I can't move it far, but someone else can",
+"d": 0.06,
+"g": "si"
+},
+"si.fullfree": {
+"t": "It moves all the way, even if it hurts",
+"d": 0.45,
+"g": "si"
+},
+"si.short": {
+"t": "Clearly less range than the other side",
+"d": 0.25,
+"g": "si"
+},
+"si.bony": {
+"t": "Most sore on hard bone",
+"d": 0.12,
+"g": "si"
+},
+"si.tendon": {
+"t": "Most sore on a cord-like tendon",
+"d": 0.18,
+"g": "si"
+},
+"si.muscle": {
+"t": "Most sore in the muscle",
+"d": 0.35,
+"g": "si"
+},
+"si.jointline": {
+"t": "Most sore right on the joint",
+"d": 0.18,
+"g": "si"
+},
+"si.resist": {
+"t": "Hurts when I push that muscle against my hand",
+"d": 0.3,
+"g": "si"
+},
+"si.stretchhurt": {
+"t": "Hurts when that muscle is stretched",
+"d": 0.25,
+"g": "si"
+},
+"si.noload": {
+"t": "I can't put weight on it",
+"d": 0.03,
+"g": "si"
+},
+"si.limp": {
+"t": "I limp",
+"d": 0.1,
+"g": "si"
+},
+"si.pale": {
+"t": "Turns pale, blue or cold",
+"d": 0.01,
+"g": "si"
+},
+"si.vein": {
+"t": "Veins stand out",
+"d": 0.02,
+"g": "si"
+},
+"si.skin": {
+"t": "Rash, blisters or a skin change",
+"d": 0.02,
+"g": "si"
+},
+"si.nail": {
+"t": "Nail changes",
+"d": 0.01,
+"g": "si"
+},
+"si.creak": {
+"t": "I can feel it creak under my fingers",
+"d": 0.02,
+"g": "si"
+},
+"si.wkshoulder": {
+"t": "Can't lift my arm out to the side with normal strength",
+"d": 0.05,
+"g": "si"
+},
+"si.wkturnout": {
+"t": "Weak turning the forearm outward",
+"d": 0.05,
+"g": "si"
+},
+"si.wkbiceps": {
+"t": "Weak bending the elbow",
+"d": 0.02,
+"g": "si"
+},
+"si.wktriceps": {
+"t": "Weak straightening the elbow",
+"d": 0.02,
+"g": "si"
+},
+"si.wkwrist": {
+"t": "Weak lifting the wrist or fingers",
+"d": 0.03,
+"g": "si"
+},
+"si.wkgrip": {
+"t": "Weak grip, I drop things",
+"d": 0.06,
+"g": "si"
+},
+"si.wkpinch": {
+"t": "Weak pinch",
+"d": 0.03,
+"g": "si"
+},
+"si.wkspread": {
+"t": "Weak spreading my fingers",
+"d": 0.02,
+"g": "si"
+},
+"si.wingblade": {
+"t": "A shoulder blade sticks out",
+"d": 0.02,
+"g": "si"
+},
+"si.wkhipflex": {
+"t": "Weak lifting my knee up",
+"d": 0.03,
+"g": "si"
+},
+"si.wkhipside": {
+"t": "Hip drops or weak when I stand on that leg",
+"d": 0.06,
+"g": "si"
+},
+"si.wkquad": {
+"t": "Weak straightening the knee",
+"d": 0.04,
+"g": "si"
+},
+"si.wkham": {
+"t": "Weak pulling the heel back",
+"d": 0.02,
+"g": "si"
+},
+"si.wkfootup": {
+"t": "Weak lifting the foot, it slaps or trips",
+"d": 0.02,
+"g": "si"
+},
+"si.wkbigtoe": {
+"t": "Weak lifting the big toe",
+"d": 0.02,
+"g": "si"
+},
+"si.wkheelraise": {
+"t": "Can't do a single heel raise on that side",
+"d": 0.05,
+"g": "si"
+},
+"si.numbpatch": {
+"t": "A patch of skin feels dull",
+"d": 0.06,
+"g": "si"
+},
+"si.legraise": {
+"t": "Lifting the straight leg brings the leg pain",
+"d": 0.05,
+"g": "si"
+},
+"si.slump": {
+"t": "Slumping with the leg straight brings it on, lifting my head eases it",
+"d": 0.05,
+"g": "si"
+},
+"si.necktilt": {
+"t": "Tilting my neck to the sore side brings the arm pain",
+"d": 0.03,
+"g": "si"
+},
+"si.wristflex": {
+"t": "Bending my wrists for a minute brings the tingling",
+"d": 0.02,
+"g": "si"
+},
+"si.tapnerve": {
+"t": "Tapping a spot sends a tingle",
+"d": 0.03,
+"g": "si"
+},
+"si.heelsqueeze": {
+"t": "Squeezing the heel bone or shin bone hurts",
+"d": 0.02,
+"g": "si"
+},
+"si.flatfoot": {
+"t": "The arch has dropped",
+"d": 0.05,
+"g": "si"
+},
+"si.hipturnin": {
+"t": "The hip barely turns in",
+"d": 0.05,
+"g": "si"
+},
+"si.kneeloose": {
+"t": "The knee feels loose when pushed or twisted",
+"d": 0.03,
+"g": "si"
+},
+"si.hyper": {
+"t": "My joints bend further than other people's",
+"d": 0.06,
+"g": "si"
+},
+"si.legshort": {
+"t": "One leg looks shorter",
+"d": 0.03,
+"g": "si"
+},
+"si.hump": {
+"t": "A curve or hump in my back",
+"d": 0.04,
+"g": "si"
+},
+"ge.fever": {
+"t": "Fever, chills or feeling ill",
+"d": 0.01,
+"g": "ge"
+},
+"ge.weightloss": {
+"t": "Losing weight without trying",
+"d": 0.01,
+"g": "ge"
+},
+"ge.nightsweat": {
+"t": "Night sweats",
+"d": 0.01,
+"g": "ge"
+},
+"ge.tired": {
+"t": "Very tired for weeks",
+"d": 0.08,
+"g": "ge"
+},
+"ge.sleepbad": {
+"t": "Sleeping badly",
+"d": 0.25,
+"g": "ge"
+},
+"ge.stress": {
+"t": "A lot of stress or low mood",
+"d": 0.22,
+"g": "ge"
+},
+"ge.rash": {
+"t": "Psoriasis or a new rash",
+"d": 0.03,
+"g": "ge"
+},
+"ge.eye": {
+"t": "A red, painful eye, now or before",
+"d": 0.01,
+"g": "ge"
+},
+"ge.bowel": {
+"t": "Bowel disease or bloody stools",
+"d": 0.02,
+"g": "ge"
+},
+"ge.family": {
+"t": "A close relative with the same or an inflammatory joint disease",
+"d": 0.05,
+"g": "ge"
+},
+"ge.cancer": {
+"t": "Cancer now or before",
+"d": 0.03,
+"g": "ge"
+},
+"ge.diabetes": {
+"t": "Diabetes",
+"d": 0.08,
+"g": "ge"
+},
+"ge.thyroid": {
+"t": "Thyroid disease",
+"d": 0.05,
+"g": "ge"
+},
+"ge.gout": {
+"t": "Gout before",
+"d": 0.02,
+"g": "ge"
+},
+"ge.thinbones": {
+"t": "Thin bones or a break from a small fall",
+"d": 0.05,
+"g": "ge"
+},
+"ge.steroid": {
+"t": "Steroid tablets for months",
+"d": 0.02,
+"g": "ge"
+},
+"ge.statin": {
+"t": "Statin tablets",
+"d": 0.08,
+"g": "ge"
+},
+"ge.antibiotic": {
+"t": "A quinolone antibiotic in the last months",
+"d": 0.01,
+"g": "ge"
+},
+"ge.thinner": {
+"t": "Blood thinners",
+"d": 0.03,
+"g": "ge"
+},
+"ge.clot": {
+"t": "A clot before, or weeks of lying or a long trip",
+"d": 0.02,
+"g": "ge"
+},
+"ge.pregnant": {
+"t": "Pregnant",
+"d": 0.02,
+"g": "ge"
+},
+"ge.postbirth": {
+"t": "Gave birth in the last year",
+"d": 0.02,
+"g": "ge"
+},
+"ge.menopause": {
+"t": "Around or after menopause",
+"d": 0.12,
+"g": "ge"
+},
+"ge.heavy": {
+"t": "Living in a larger body",
+"d": 0.3,
+"g": "ge"
+},
+"ge.smoke": {
+"t": "Smoking",
+"d": 0.15,
+"g": "ge"
+},
+"ge.bladder": {
+"t": "New trouble passing or holding urine or stool",
+"d": 0.005,
+"g": "ge"
+},
+"ge.saddle": {
+"t": "Numb between the legs",
+"d": 0.005,
+"g": "ge"
+},
+"ge.unsteady": {
+"t": "Unsteady when walking",
+"d": 0.02,
+"g": "ge"
+},
+"ge.clumsy": {
+"t": "Clumsy hands, trouble with buttons",
+"d": 0.02,
+"g": "ge"
+},
+"ge.bothlegs": {
+"t": "Both legs weak or numb",
+"d": 0.01,
+"g": "ge"
+},
+"ge.dizzy": {
+"t": "Dizzy or faint",
+"d": 0.03,
+"g": "ge"
+},
+"ge.vision": {
+"t": "Double vision or sudden sight loss",
+"d": 0.003,
+"g": "ge"
+},
+"ge.headnew": {
+"t": "A new kind of headache",
+"d": 0.02,
+"g": "ge"
+},
+"ge.breathless": {
+"t": "Short of breath",
+"d": 0.01,
+"g": "ge"
+},
+"ge.chestpress": {
+"t": "Pressure in the chest",
+"d": 0.005,
+"g": "ge"
+},
+"ge.bellypain": {
+"t": "Belly pain",
+"d": 0.02,
+"g": "ge"
+},
+"ge.urine": {
+"t": "Burning or blood in the urine",
+"d": 0.01,
+"g": "ge"
+},
+"ge.badeating": {
+"t": "Eating much less than I need",
+"d": 0.02,
+"g": "ge"
+},
+"ge.missedperiods": {
+"t": "Periods have stopped",
+"d": 0.01,
+"g": "ge"
+},
+"wh.child": {
+"t": "Under 13",
+"d": 0.03,
+"g": "wh"
+},
+"wh.teen": {
+"t": "13 to 17",
+"d": 0.05,
+"g": "wh"
+},
+"wh.young": {
+"t": "18 to 34",
+"d": 0.25,
+"g": "wh"
+},
+"wh.mid": {
+"t": "35 to 49",
+"d": 0.25,
+"g": "wh"
+},
+"wh.fifty": {
+"t": "50 to 64",
+"d": 0.25,
+"g": "wh"
+},
+"wh.old": {
+"t": "65 or over",
+"d": 0.17,
+"g": "wh"
+},
+"wh.female": {
+"t": "Female body",
+"d": 0.52,
+"g": "wh"
+},
+"wh.runner": {
+"t": "Runs a lot",
+"d": 0.1,
+"g": "wh"
+},
+"wh.jumper": {
+"t": "Jumps a lot, like basketball or volleyball",
+"d": 0.05,
+"g": "wh"
+},
+"wh.thrower": {
+"t": "Throws, serves or plays overhead sport",
+"d": 0.05,
+"g": "wh"
+},
+"wh.swimmer": {
+"t": "Swims a lot",
+"d": 0.03,
+"g": "wh"
+},
+"wh.climber": {
+"t": "Climbs",
+"d": 0.02,
+"g": "wh"
+},
+"wh.lifter": {
+"t": "Lifts weights",
+"d": 0.15,
+"g": "wh"
+},
+"wh.cyclist": {
+"t": "Cycles a lot",
+"d": 0.06,
+"g": "wh"
+},
+"wh.racket": {
+"t": "Racket sport or golf",
+"d": 0.05,
+"g": "wh"
+},
+"wh.dancer": {
+"t": "Dances or does gymnastics",
+"d": 0.02,
+"g": "wh"
+},
+"wh.kicker": {
+"t": "Football, hockey or another cutting sport",
+"d": 0.07,
+"g": "wh"
+},
+"wh.contact": {
+"t": "Contact sport or martial arts",
+"d": 0.04,
+"g": "wh"
+},
+"wh.rower": {
+"t": "Rows",
+"d": 0.01,
+"g": "wh"
+},
+"wh.desk": {
+"t": "Desk work most of the day",
+"d": 0.4,
+"g": "wh"
+},
+"wh.manual": {
+"t": "Heavy manual work",
+"d": 0.15,
+"g": "wh"
+},
+"wh.kneeler": {
+"t": "Works on the knees",
+"d": 0.03,
+"g": "wh"
+},
+"wh.stander": {
+"t": "Stands all day",
+"d": 0.18,
+"g": "wh"
+},
+"wh.hands": {
+"t": "Hand work all day: tools, hair, music, cooking",
+"d": 0.15,
+"g": "wh"
+},
+"wh.vibrate": {
+"t": "Vibrating tools",
+"d": 0.03,
+"g": "wh"
+},
+"wh.driver": {
+"t": "Drives for a living",
+"d": 0.05,
+"g": "wh"
+},
+"wh.parent": {
+"t": "Lifts a baby or small child every day",
+"d": 0.05,
+"g": "wh"
+},
+"wh.inactive": {
+"t": "Hardly moves",
+"d": 0.25,
+"g": "wh"
+},
+"wh.wheelchair": {
+"t": "Uses a wheelchair or crutches",
+"d": 0.01,
+"g": "wh"
+}
+}

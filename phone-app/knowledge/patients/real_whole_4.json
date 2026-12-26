@@ -1,0 +1,612 @@
+[
+ {
+  "id": "PMC13735405",
+  "title": "Bony Union Following Platelet-Rich Plasma and Focused Extracorporeal Shock Wave Therapy for Delayed Union of Bilateral Lumbar Spondylolysis in an Adolescent Gymnast: A Case Report",
+  "year": 2026,
+  "lic": "CC BY",
+  "area": "low back",
+  "age": 16,
+  "sex": "m",
+  "who": [
+   "wh.teen",
+   "wh.dancer"
+  ],
+  "where": {
+   "spinelow": 1,
+   "lower-back": 1
+  },
+  "side": "both",
+  "yes": [
+   "ti.new",
+   "wo.arch",
+   "si.bony",
+   "on.repeat",
+   "on.load"
+  ],
+  "no": [
+   "on.fall",
+   "on.pop",
+   "sp.belowknee",
+   "fe.numb",
+   "fe.tingle",
+   "fe.weak",
+   "sp.buttock"
+  ],
+  "text": "A sixteen-year-old boy has done gymnastics since he was four and trains hard five days a week. Two weeks ago his low back began to hurt during practice. No single move or fall started it. Leaning back brings the pain on. When someone presses on the bones in the middle of his low back, one level is clearly sore. Nothing goes down his legs, and his legs feel and work as usual. He is healthy and takes no medicines.",
+  "dx": "Lumbar spondylolysis on both sides (stress fracture of the L4 vertebral arch)",
+  "accept": [
+   "spondylolysis",
+   "pars stress fracture",
+   "pars interarticularis defect",
+   "lumbar stress fracture"
+  ],
+  "group": "stress injury of the low back bone",
+  "how": "MRI with CT-like pictures",
+  "urgent": 1,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "Sport stopped and a rigid brace; pain eased but the bone was slow to join, so plasma injections and shock waves were added and the bone healed.",
+  "weeks": 36
+ },
+ {
+  "id": "PMC12949716",
+  "title": "Adhesive Capsulitis in a Postmenopausal Woman With Thyroid Dysfunction",
+  "year": 2026,
+  "lic": "CC BY",
+  "area": "shoulder",
+  "age": 50,
+  "sex": "f",
+  "who": [
+   "wh.fifty",
+   "wh.female",
+   "ge.menopause",
+   "ge.thyroid"
+  ],
+  "where": {
+   "deltoid-lateral": 1,
+   "deltoid-anterior": 1
+  },
+  "side": "left",
+  "yes": [
+   "on.gradual",
+   "ti.long",
+   "ti.worsening",
+   "fe.stiff",
+   "wo.overhead",
+   "wo.push",
+   "wo.behind",
+   "si.short",
+   "sp.upperarm",
+   "sp.head",
+   "ge.thyroid",
+   "ge.menopause",
+   "ge.stress",
+   "si.stuck"
+  ],
+  "no": [
+   "on.fall",
+   "ti.before",
+   "fe.numb",
+   "fe.tingle"
+  ],
+  "text": "A fifty-year-old woman has had a sore, stiff left shoulder for a year. It began quietly during her morning yoga and grew over six months. Now reaching up hurts a lot, push-ups are impossible, and she can hardly reach behind her back. The pain pulls up toward the neck and down the arm, but her hand feels normal. She did not injure it and never had shoulder trouble before. She takes tablets for a thyroid that no longer works, is past the menopause, and is an anxious person. Months of physiotherapy and an injection helped only for a short while. The arm also stops early when someone else moves it.",
+  "dx": "Frozen shoulder (adhesive capsulitis)",
+  "accept": [
+   "adhesive capsulitis",
+   "frozen shoulder",
+   "capsulitis of the shoulder"
+  ],
+  "group": "stiff painful shoulder joint",
+  "how": "Examination with MRI showing no tear, and relief after stretching the joint capsule with fluid",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "The joint was filled with fluid and medicine under ultrasound with a nerve block. Pain eased at once and movement slowly improved with physiotherapy.",
+  "weeks": null
+ },
+ {
+  "id": "PMC10973742",
+  "title": "Shoulder Pain in a Pediatric Throwing Athlete",
+  "year": 2024,
+  "lic": "CC BY",
+  "area": "shoulder",
+  "age": 12,
+  "sex": "f",
+  "who": [
+   "wh.child",
+   "wh.female",
+   "wh.thrower"
+  ],
+  "where": {
+   "acjoint": 1,
+   "deltoid-lateral": 1,
+   "armpit": 1
+  },
+  "side": "right",
+  "yes": [
+   "on.sudden",
+   "ti.weeks",
+   "wo.throw",
+   "si.swell",
+   "si.bony",
+   "si.short",
+   "wo.armout",
+   "wo.behind",
+   "si.wkshoulder"
+  ],
+  "no": [
+   "on.fall",
+   "si.red",
+   "si.bruise",
+   "si.numbpatch",
+   "ti.before",
+   "fe.loose",
+   "si.shape",
+   "wo.bendelbow"
+  ],
+  "text": "A twelve-year-old softball player threw a ball hard with her right arm three weeks ago, using only the arm and hardly turning her body. Right away the shoulder hurt and swelled. Since then it is sore on the bone at the outer top edge of the shoulder and also under the arm. Lifting the arm to the side and taking it backwards hurt most, and even when someone else moves it, it does not go far. It is still a little puffy but not red or bruised. Heat, ice and tablets have not cured it. Her hand feels normal. She never hurt this shoulder before.",
+  "dx": "Avulsion fracture of the tip of the acromion",
+  "accept": [
+   "acromion avulsion fracture",
+   "acromial apophysis avulsion",
+   "acromion fracture",
+   "acromial apophysiolysis"
+  ],
+  "group": "growth plate or bone injury of the shoulder from throwing",
+  "how": "X-ray, with healing on later X-rays",
+  "urgent": 1,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "Sling, no throwing, gentle exercises. Pain was gone at four weeks, full movement at seven weeks, then a throwing plan.",
+  "weeks": 7
+ },
+ {
+  "id": "PMC9536398",
+  "title": "Posterior Shoulder Pain and Muscle Wasting in an Older Adult",
+  "year": 2022,
+  "lic": "CC BY",
+  "area": "shoulder",
+  "age": 75,
+  "sex": "m",
+  "who": [
+   "wh.old"
+  ],
+  "where": {
+   "deltoid-posterior": 1,
+   "back-infraspinatus": 1
+  },
+  "side": "left",
+  "yes": [
+   "on.lift",
+   "on.pop",
+   "ti.weeks",
+   "ti.constant",
+   "ti.endday",
+   "si.wasted",
+   "si.wkturnout",
+   "si.fullfree"
+  ],
+  "no": [
+   "fe.numb",
+   "fe.tingle",
+   "fe.loose",
+   "si.wingblade",
+   "be.rest",
+   "be.antiinf",
+   "si.wkshoulder"
+  ],
+  "text": "A seventy-five-year-old man tried to lift a washing machine two months ago and felt a painful pop at the back of his left shoulder. Since then it hurts there all the time, and more as the day goes on. Ice, heat, rest and tablets do little. He can still lift the arm nearly as high as the other one in every direction, but turning the forearm outward against a push is clearly weak. Looking in the mirror, there is a hollow just below the bony ridge of the left shoulder blade. His hand is not numb and the shoulder does not slip.",
+  "dx": "Massive rotator cuff tear (supraspinatus and infraspinatus)",
+  "accept": [
+   "rotator cuff tear",
+   "infraspinatus tear",
+   "supraspinatus tear",
+   "massive cuff rupture"
+  ],
+  "group": "rotator cuff problem",
+  "how": "MRI",
+  "urgent": 1,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "Eight months of exercises did not restore it, so the joint was replaced with a reverse prosthesis; painless and strong two years later.",
+  "weeks": 44
+ },
+ {
+  "id": "PMC13248610",
+  "title": "A Rare Pediatric Cause of Lateral Foot Pain: Symptomatic Os Vesalianum Pedis Requiring Excision and Peroneus Brevis Repair",
+  "year": 2026,
+  "lic": "CC BY-NC",
+  "area": "foot",
+  "age": 12,
+  "sex": "f",
+  "who": [
+   "wh.child",
+   "wh.female"
+  ],
+  "where": {
+   "footside": 1
+  },
+  "side": "left",
+  "yes": [
+   "on.fall",
+   "fe.sharp",
+   "sp.finger",
+   "si.bony",
+   "ti.weeks",
+   "wo.run",
+   "wo.walk"
+  ],
+  "no": [
+   "si.crooked",
+   "fe.numb"
+  ],
+  "text": "A twelve-year-old girl swung her leg in excitement and hit the outer side of her left foot on a table. It was not a hard knock, but the pain stayed. She was told that a bone was cracked and got a boot and crutches. The pain is sharp and sits on one spot, on the knobbly bone halfway along the outer edge of the foot. Weeks later she needs no more tablets and gets about better, but that spot still hurts, and running is out of the question, even after six weeks without putting weight on it. The rest of the foot is fine.",
+  "dx": "Painful extra bone at the outer foot (os vesalianum)",
+  "accept": [
+   "os vesalianum",
+   "symptomatic os vesalianum pedis",
+   "accessory ossicle at the fifth metatarsal",
+   "accessory bone of the foot"
+  ],
+  "group": "extra bone or tendon attachment trouble at the outer foot",
+  "how": "X-ray of both feet, MRI and operation",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": "broken fifth metatarsal bone",
+  "fix": "The extra bone was taken out and the tendon fixed back. At three months she was pain-free, and still well at nine months.",
+  "weeks": 39
+ },
+ {
+  "id": "PMC13166508",
+  "title": "Stress fracture of the neck of talus in an adolescent female with hypothyroidism: a case report of an unusual cause of ankle pain",
+  "year": 2026,
+  "lic": "CC BY",
+  "area": "ankle",
+  "age": 18,
+  "sex": "f",
+  "who": [
+   "wh.young",
+   "wh.female",
+   "wh.runner",
+   "ge.thyroid"
+  ],
+  "where": {
+   "anklefront": 1,
+   "anklein": 1
+  },
+  "side": "right",
+  "yes": [
+   "on.load",
+   "ti.long",
+   "on.gradual",
+   "fe.ache",
+   "wo.run",
+   "wo.walk",
+   "wo.stairsdown",
+   "be.rest",
+   "si.swell",
+   "si.limp",
+   "si.fullfree",
+   "sp.foottop",
+   "ge.thyroid"
+  ],
+  "no": [
+   "on.twist",
+   "on.fall",
+   "ti.before",
+   "ge.missedperiods"
+  ],
+  "text": "An eighteen-year-old woman is training to join the army. She used to run less than a mile; then it became about six miles every day. Since then, for five months, the front inner side of her right ankle has ached, up to seven out of ten, sometimes into the middle of the foot. It came on slowly, without a twist. Running and walking downhill are worst, and she cannot go down stairs; rest helps. There is some swelling and it is sore to press. The ankle moves fully, but she limps. She takes thyroid tablets, and years ago she broke a small bone in a foot. Her periods are regular.",
+  "dx": "Stress fracture of the talus (neck)",
+  "accept": [
+   "talar stress fracture",
+   "stress fracture of the ankle bone",
+   "bone stress injury of the talus"
+  ],
+  "group": "stress fracture around the ankle",
+  "how": "MRI after a normal X-ray",
+  "urgent": 1,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "Six weeks without weight on the foot, then step-by-step loading; pain 2 out of 10 and back to normal activities after about eight weeks.",
+  "weeks": 8
+ },
+ {
+  "id": "PMC12208792",
+  "title": "Lumbar Disc Herniation during Pregnancy: A Case Report and Literature Review",
+  "year": 2025,
+  "lic": "open access",
+  "area": "low back",
+  "age": 35,
+  "sex": "f",
+  "who": [
+   "wh.mid",
+   "wh.female",
+   "ge.pregnant"
+  ],
+  "where": {
+   "lower-back": 1,
+   "hamstring-biceps-femoris": 1,
+   "calves": 1
+  },
+  "side": "right",
+  "yes": [
+   "ge.pregnant",
+   "ti.weeks",
+   "sp.belowknee",
+   "ti.worsening",
+   "be.nothing",
+   "on.gradual"
+  ],
+  "no": [
+   "on.fall",
+   "ti.improving"
+  ],
+  "text": "A thirty-five-year-old woman is about four months pregnant. When she was seven weeks along, her low back began to hurt, and the pain also runs down her right leg to below the knee. That was two months ago. Only mild painkillers are allowed now, and they hardly help. She was told to rest, even stayed in bed in hospital, but the leg pain does not let up and keeps her from normal life. She did not fall.",
+  "dx": "Lumbar disc herniation at L4/5 with pain down the leg",
+  "accept": [
+   "lumbar disc herniation",
+   "slipped disc",
+   "sciatica from a herniated disc",
+   "lumbar radiculopathy"
+  ],
+  "group": "nerve root pinched in the low back",
+  "how": "MRI, twice, and operation",
+  "urgent": 2,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "Injections did not help, so the disc piece was removed under the microscope during the pregnancy. The leg pain went and the baby was born healthy five months later.",
+  "weeks": null
+ },
+ {
+  "id": "PMC11345493",
+  "title": "A toddler with transient synovitis and COVID‐19 infection",
+  "year": 2024,
+  "lic": "CC BY-NC-ND",
+  "area": "hip",
+  "age": 1,
+  "sex": "f",
+  "who": [
+   "wh.child",
+   "wh.female"
+  ],
+  "where": {
+   "groin": 1,
+   "quad-rectus-femoris": 1
+  },
+  "side": "right",
+  "yes": [
+   "ti.new",
+   "on.sudden",
+   "si.noload",
+   "si.limp",
+   "si.short",
+   "wo.openlegs",
+   "wo.walk",
+   "on.ill"
+  ],
+  "no": [
+   "si.red",
+   "si.swell",
+   "ge.rash",
+   "on.fall",
+   "ti.long"
+  ],
+  "text": "A fifteen-month-old girl suddenly will not walk. She crawls instead, and when she stands she limps on the right leg and cries. The day before it began she had three routine jabs in her thighs. She felt warm three days ago, though nobody measured it, and she eats less. Her father has a cold. She did not fall. Her knees, ankles and feet can be moved freely and there is no redness or swelling anywhere. Moving the right hip hurts her, and it does not open out to the side as far as the left. Apart from the leg she looks well and alert.",
+  "dx": "Transient synovitis of the hip",
+  "accept": [
+   "toxic synovitis",
+   "irritable hip",
+   "transient synovitis"
+  ],
+  "group": "short-lived hip joint irritation after a virus",
+  "how": "Ultrasound showing fluid, normal blood tests and quick recovery",
+  "urgent": 2,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "Ibuprofen and watching closely; she walked better the next day.",
+  "weeks": 0
+ },
+ {
+  "id": "PMC13496515",
+  "title": "Testosterone Therapy in a Patient With Fluoroquinolone-Associated Tendinopathy: A Case Report of Rapid-Onset Achilles Injury Following Ciprofloxacin",
+  "year": 2026,
+  "lic": "CC BY",
+  "area": "ankle",
+  "age": 35,
+  "sex": "m",
+  "who": [
+   "wh.mid",
+   "ge.antibiotic"
+  ],
+  "where": {
+   "achilles": 1
+  },
+  "side": "both",
+  "yes": [
+   "on.sudden",
+   "ti.new",
+   "ge.antibiotic",
+   "sp.both",
+   "sp.many",
+   "fe.severe",
+   "wo.walk",
+   "si.tendon",
+   "wo.footup",
+   "si.noload",
+   "ge.urine"
+  ],
+  "no": [
+   "ti.before",
+   "ge.diabetes",
+   "ge.smoke",
+   "ge.steroid",
+   "ge.statin",
+   "on.load",
+   "on.pop",
+   "ge.heavy"
+  ],
+  "text": "A healthy man in his thirties got burning when passing urine and was given one antibiotic, then another. After the second tablet of the new one his knees, ankles and several other places began to ache. A few hours after the third tablet a fierce pain hit the thick cord above his right heel, and soon the left one too. Every movement of the feet hurts and he can hardly put weight on them; he needs a wheelchair to get around and cannot drive. He had not run or trained more than usual, felt no snap, and never had trouble there before. He has no diabetes and does not smoke.",
+  "dx": "Achilles tendinopathy caused by a quinolone drug (ciprofloxacin)",
+  "accept": [
+   "fluoroquinolone-associated tendinopathy",
+   "Achilles tendinopathy",
+   "Achilles tendinitis",
+   "drug-induced tendinopathy"
+  ],
+  "group": "Achilles tendon trouble",
+  "how": "Examination, the timing with the drug, and recovery after stopping it",
+  "urgent": 2,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "The antibiotic was stopped; pain and walking improved over several weeks and the tendons did not tear.",
+  "weeks": 6
+ },
+ {
+  "id": "PMC12985805",
+  "title": "MRI Diagnosis of Gymnast’s Wrist (Distal Radial Physeal Stress Injury)",
+  "year": 2026,
+  "lic": "CC BY",
+  "area": "wrist",
+  "age": 16,
+  "sex": "m",
+  "who": [
+   "wh.teen",
+   "wh.dancer"
+  ],
+  "where": {
+   "wristthumb": 1,
+   "wrist": 1
+  },
+  "side": null,
+  "yes": [
+   "on.gradual",
+   "ti.weeks",
+   "ti.worsening",
+   "wo.hang",
+   "wo.push",
+   "on.repeat",
+   "si.bony",
+   "si.fullfree",
+   "wo.press"
+  ],
+  "no": [
+   "on.fall",
+   "si.swell",
+   "si.crooked",
+   "si.short",
+   "fe.numb"
+  ],
+  "text": "A sixteen-year-old boy trains on rings, bars and floor at the highest level. For several weeks one wrist has been hurting more and more. There was no fall. The more he trains, the worse it gets, above all in exercises where he carries his weight on his hands. Pressing on the end of the forearm bone just before the wrist, on the thumb side, is sore. There is no swelling, the wrist looks normal and moves all the way, and his fingers feel fine.",
+  "dx": "Gymnast's wrist (stress injury of the growth plate of the radius)",
+  "accept": [
+   "distal radial physeal stress injury",
+   "distal radius epiphysiolysis",
+   "growth plate stress injury of the wrist",
+   "wrist stress fracture"
+  ],
+  "group": "growth plate overuse injury of the wrist",
+  "how": "MRI",
+  "urgent": 1,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "No weight on the hands for a time, changed training and physiotherapy; it settled step by step.",
+  "weeks": null
+ },
+ {
+  "id": "PMC11179844",
+  "title": "Extracorporeal Shock Wave Therapy and the Handstand-Position Radiography for Proximal Humeral Epiphysiolysis in Elite Gymnasts: A Report of Two Cases",
+  "year": 2024,
+  "lic": "CC BY",
+  "area": "shoulder",
+  "age": 13,
+  "sex": "m",
+  "who": [
+   "wh.teen",
+   "wh.dancer"
+  ],
+  "where": {
+   "deltoid-lateral": 1
+  },
+  "side": "left",
+  "yes": [
+   "ti.long",
+   "on.gradual",
+   "wo.push",
+   "wo.hang",
+   "wo.overhead",
+   "si.bony",
+   "fe.severe",
+   "on.repeat"
+  ],
+  "no": [
+   "on.fall"
+  ],
+  "text": "A thirteen-year-old gymnast who wants to make the national team has had pain in his left shoulder for three months. It hurts whenever he carries his weight on his arms, in handstands and on the pommel horse, and then it can be ten out of ten. The sore spot is on the bone on the outer side, at the top of the upper arm. There was no fall. As long as he keeps weight off the arm he can go on with other training.",
+  "dx": "Proximal humeral epiphysiolysis (stress injury of the growth plate of the upper arm)",
+  "accept": [
+   "little league shoulder",
+   "proximal humeral physeal stress injury",
+   "growth plate injury of the shoulder",
+   "humeral epiphysiolysis"
+  ],
+  "group": "growth plate overuse injury of the shoulder",
+  "how": "X-ray compared with the other side, CT and MRI",
+  "urgent": 1,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "No weight on the arm and four sessions of shock waves. Weight-bearing again after two months; pain fell from 10 to 1 and he was selected for the team.",
+  "weeks": 13
+ },
+ {
+  "id": "PMC13412237",
+  "title": "Weight Drop-Foot Drop: A Case Series of Peroneal Nerve Palsy from Leg Crossing after Tirzepatide-Mediated Weight Loss",
+  "year": 2026,
+  "lic": "CC BY-NC",
+  "area": "lower leg",
+  "age": 55,
+  "sex": "m",
+  "who": [
+   "wh.fifty",
+   "ge.diabetes"
+  ],
+  "where": {
+   "shinouter": 1,
+   "ankles": 1
+  },
+  "side": "left",
+  "yes": [
+   "fe.weak",
+   "si.wkfootup",
+   "fe.nopain",
+   "on.sudden",
+   "ti.weeks",
+   "ge.diabetes",
+   "ti.constant",
+   "wo.crosslegs"
+  ],
+  "no": [
+   "on.fall",
+   "sp.belowknee",
+   "fe.numb",
+   "fe.tingle",
+   "si.wkhipside",
+   "wo.sit"
+  ],
+  "text": "A fifty-five-year-old man with diabetes has not been able to lift his left foot properly for three weeks. The foot slaps and he also cannot turn it outward with force. Nothing hurts, there is no back pain, and he did not notice any numbness. He did not hurt the leg. In the last five months he lost fifty pounds with a weekly injection and started hard training after years of hardly moving. He always sits with his left leg crossed over the right. His hip on that side feels strong.",
+  "dx": "Foot drop from the peroneal nerve pinched at the knee (leg crossing after fast weight loss)",
+  "accept": [
+   "common peroneal nerve palsy",
+   "peroneal neuropathy at the fibular head",
+   "fibular nerve palsy",
+   "compression of the peroneal nerve"
+  ],
+  "group": "pinched nerve causing foot drop",
+  "how": "Nerve tests, ultrasound of the nerve and a normal back MRI",
+  "urgent": 2,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "He crossed his legs far less, had physiotherapy and wore an ankle brace; all gone after about four months.",
+  "weeks": 17
+ }
+]

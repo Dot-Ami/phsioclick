@@ -1,0 +1,2016 @@
+[
+ {
+  "id": "sh_delt_front_strain",
+  "n": "Strained front shoulder muscle",
+  "med": "Anterior deltoid strain",
+  "area": "shoulder",
+  "st": [
+   "mus:clavicular_part_of_deltoid"
+  ],
+  "kind": "muscle",
+  "freq": 4,
+  "who": {
+   "child": 0.15,
+   "teen": 1.4,
+   "young": 1.9,
+   "mid": 1.05,
+   "fifty": 0.55,
+   "old": 0.35,
+   "f": 0.65
+  },
+  "risk": {
+   "wh.lifter": 3.5,
+   "wh.contact": 1.6,
+   "wh.manual": 1.6,
+   "wh.swimmer": 1.3
+  },
+  "where": {
+   "deltoid-anterior": 0.94,
+   "chest-upper": 0.15,
+   "biceps": 0.12
+  },
+  "f": {
+   "on.gradual": 0.15,
+   "on.load": 0.66,
+   "on.lift": 0.32,
+   "on.fall": 0.08,
+   "on.sudden": 0.1,
+   "ti.new": 0.72,
+   "ti.weeks": 0.23,
+   "ti.long": 0.05,
+   "ti.improving": 0.62,
+   "ti.nightturn": 0.22,
+   "ti.night": 0.06,
+   "ti.minutes": 0.4,
+   "ti.nextday": 0.55,
+   "sp.none": 0.74,
+   "sp.belowelbow": 0.01,
+   "fe.ache": 0.66,
+   "fe.tight": 0.42,
+   "fe.click": 0.04,
+   "wo.push": 0.8,
+   "wo.overhead": 0.6,
+   "wo.lift": 0.56,
+   "wo.across": 0.3,
+   "wo.behind": 0.42,
+   "wo.armout": 0.3,
+   "wo.lieonit": 0.32,
+   "si.fullfree": 0.82,
+   "si.stuck": 0.01,
+   "si.short": 0.14,
+   "si.activeonly": 0.05,
+   "si.wkshoulder": 0.08,
+   "si.muscle": 0.85,
+   "si.tendon": 0.06,
+   "si.resist": 0.84,
+   "si.stretchhurt": 0.7,
+   "si.bruise": 0.06
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "Some fibres of the front shoulder muscle were pulled or overworked, mostly by pressing or a lift that was too heavy. Muscle heals fast when you keep it moving lightly.",
+  "time": [
+   1,
+   5
+  ],
+  "helps": [
+   [
+    "load_less",
+    0.5,
+    "expert"
+   ],
+   [
+    "range",
+    0.35,
+    "expert"
+   ],
+   [
+    "strong_light",
+    0.4,
+    "weak"
+   ],
+   [
+    "strong_slow",
+    0.45,
+    "weak"
+   ],
+   [
+    "load_plan",
+    0.5,
+    "expert"
+   ],
+   [
+    "hold",
+    0.25,
+    "expert"
+   ],
+   [
+    "heat",
+    0.15,
+    "weak"
+   ],
+   [
+    "press",
+    0.15,
+    "weak"
+   ],
+   [
+    "cold",
+    0.1,
+    "weak"
+   ],
+   [
+    "teach",
+    0.3,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Pressing to failure in the first two weeks",
+   "Hard stretching in the first days"
+  ],
+  "knock": [
+   [
+    "mus:clavicular_part_of_deltoid",
+    "weak",
+    0.3,
+    "expert"
+   ],
+   [
+    "mus:clavicular_head_of_pectoralis_major",
+    "overload",
+    0.2,
+    "expert"
+   ],
+   [
+    "ten:supraspinatus",
+    "overload",
+    0.1,
+    "expert"
+   ]
+  ],
+  "alike": [
+   "sh_biceps_tendon",
+   "sh_lifter",
+   "sh_pec_strain"
+  ],
+  "src": []
+ },
+ {
+  "id": "sh_delt_side_strain",
+  "n": "Strained side shoulder muscle",
+  "med": "Middle deltoid strain",
+  "area": "shoulder",
+  "st": [
+   "mus:acromial_part_of_deltoid"
+  ],
+  "kind": "muscle",
+  "freq": 3,
+  "who": {
+   "child": 0.15,
+   "teen": 1.3,
+   "young": 1.8,
+   "mid": 1.1,
+   "fifty": 0.6,
+   "old": 0.4,
+   "f": 0.75
+  },
+  "risk": {
+   "wh.lifter": 3.5,
+   "wh.manual": 1.7,
+   "on.injection": 2.0,
+   "wh.contact": 1.4
+  },
+  "where": {
+   "deltoid-lateral": 0.95,
+   "trapezius": 0.08
+  },
+  "f": {
+   "on.gradual": 0.16,
+   "on.load": 0.72,
+   "on.lift": 0.2,
+   "on.fall": 0.12,
+   "on.sudden": 0.08,
+   "ti.new": 0.74,
+   "ti.weeks": 0.22,
+   "ti.long": 0.04,
+   "ti.improving": 0.64,
+   "ti.nightturn": 0.28,
+   "ti.night": 0.05,
+   "ti.nextday": 0.6,
+   "sp.none": 0.8,
+   "sp.belowelbow": 0.01,
+   "fe.ache": 0.72,
+   "fe.heavy": 0.35,
+   "fe.sharp": 0.22,
+   "fe.click": 0.03,
+   "wo.armout": 0.84,
+   "wo.overhead": 0.66,
+   "wo.push": 0.4,
+   "wo.lift": 0.5,
+   "wo.behind": 0.16,
+   "wo.across": 0.3,
+   "wo.lieonit": 0.42,
+   "wo.press": 0.82,
+   "si.fullfree": 0.86,
+   "si.stuck": 0.01,
+   "si.short": 0.08,
+   "si.activeonly": 0.06,
+   "si.wkshoulder": 0.15,
+   "si.muscle": 0.88,
+   "si.tendon": 0.03,
+   "si.resist": 0.82,
+   "si.bruise": 0.08
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "The muscle that caps the shoulder was pulled or worked harder than it was used to. The soreness sits in the meat of the muscle and fades within a few weeks.",
+  "time": [
+   1,
+   4
+  ],
+  "helps": [
+   [
+    "load_less",
+    0.5,
+    "expert"
+   ],
+   [
+    "range",
+    0.35,
+    "expert"
+   ],
+   [
+    "strong_light",
+    0.4,
+    "weak"
+   ],
+   [
+    "strong_slow",
+    0.45,
+    "weak"
+   ],
+   [
+    "load_plan",
+    0.5,
+    "expert"
+   ],
+   [
+    "heat",
+    0.15,
+    "weak"
+   ],
+   [
+    "press",
+    0.15,
+    "weak"
+   ],
+   [
+    "cold",
+    0.1,
+    "weak"
+   ],
+   [
+    "teach",
+    0.3,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Heavy side raises until lifting the arm is easy again"
+  ],
+  "knock": [
+   [
+    "mus:acromial_part_of_deltoid",
+    "weak",
+    0.3,
+    "expert"
+   ],
+   [
+    "ten:supraspinatus",
+    "overload",
+    0.2,
+    "expert"
+   ],
+   [
+    "mus:descending_part_of_trapezius",
+    "overload",
+    0.15,
+    "expert"
+   ]
+  ],
+  "alike": [
+   "sh_cuff_tendon",
+   "sh_bursitis",
+   "sh_delt_front_strain"
+  ],
+  "src": []
+ },
+ {
+  "id": "sh_delt_back_strain",
+  "n": "Strained back shoulder muscle",
+  "med": "Posterior deltoid strain",
+  "area": "shoulder",
+  "st": [
+   "mus:scapular_spinal_part_of_deltoid"
+  ],
+  "kind": "muscle",
+  "freq": 3,
+  "who": {
+   "child": 0.15,
+   "teen": 1.3,
+   "young": 1.8,
+   "mid": 1.1,
+   "fifty": 0.6,
+   "old": 0.4,
+   "f": 0.75
+  },
+  "risk": {
+   "wh.lifter": 3.0,
+   "wh.rower": 3.0,
+   "wh.climber": 2.5,
+   "wh.swimmer": 1.8,
+   "wh.manual": 1.5
+  },
+  "where": {
+   "deltoid-posterior": 0.95,
+   "back-infraspinatus": 0.15,
+   "triceps": 0.08
+  },
+  "f": {
+   "on.gradual": 0.18,
+   "on.load": 0.68,
+   "on.lift": 0.28,
+   "on.fall": 0.06,
+   "ti.new": 0.7,
+   "ti.weeks": 0.25,
+   "ti.long": 0.05,
+   "ti.improving": 0.62,
+   "ti.nightturn": 0.22,
+   "ti.night": 0.05,
+   "ti.nextday": 0.56,
+   "sp.none": 0.78,
+   "sp.belowelbow": 0.01,
+   "fe.ache": 0.7,
+   "fe.tight": 0.45,
+   "fe.knot": 0.25,
+   "wo.pull": 0.76,
+   "wo.across": 0.5,
+   "wo.overhead": 0.25,
+   "wo.behind": 0.32,
+   "wo.armout": 0.3,
+   "wo.lift": 0.42,
+   "wo.throw": 0.08,
+   "wo.lieonit": 0.28,
+   "wo.press": 0.8,
+   "si.fullfree": 0.86,
+   "si.stuck": 0.01,
+   "si.short": 0.08,
+   "si.activeonly": 0.03,
+   "si.wkshoulder": 0.06,
+   "si.wkturnout": 0.1,
+   "si.muscle": 0.88,
+   "si.tendon": 0.05,
+   "si.resist": 0.8,
+   "si.stretchhurt": 0.68
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "The muscle at the back of the shoulder was pulled or overworked by rowing, pulling or slowing the arm down. It heals well with light work.",
+  "time": [
+   1,
+   5
+  ],
+  "helps": [
+   [
+    "load_less",
+    0.5,
+    "expert"
+   ],
+   [
+    "range",
+    0.35,
+    "expert"
+   ],
+   [
+    "strong_light",
+    0.4,
+    "weak"
+   ],
+   [
+    "strong_slow",
+    0.45,
+    "weak"
+   ],
+   [
+    "load_plan",
+    0.5,
+    "expert"
+   ],
+   [
+    "heat",
+    0.15,
+    "weak"
+   ],
+   [
+    "press",
+    0.2,
+    "weak"
+   ],
+   [
+    "cold",
+    0.1,
+    "weak"
+   ],
+   [
+    "stretch",
+    0.1,
+    "expert"
+   ],
+   [
+    "teach",
+    0.3,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Fast, jerky pulls in the first two weeks"
+  ],
+  "knock": [
+   [
+    "mus:scapular_spinal_part_of_deltoid",
+    "weak",
+    0.3,
+    "expert"
+   ],
+   [
+    "mus:infraspinatus",
+    "overload",
+    0.2,
+    "expert"
+   ],
+   [
+    "mus:teres_major",
+    "overload",
+    0.15,
+    "expert"
+   ]
+  ],
+  "alike": [
+   "sh_infraspinatus_tendon",
+   "sh_trigger_points",
+   "sh_teres_strain"
+  ],
+  "src": [
+   [
+    "Traumatic rupture of the posterior deltoid tendon during weight lifting: a case report and review of literature, 2021",
+    "https://pubmed.ncbi.nlm.nih.gov/34466228/"
+   ]
+  ]
+ },
+ {
+  "id": "sh_pec_strain",
+  "n": "Strained chest muscle near the shoulder",
+  "med": "Pectoralis major strain, grade I to II",
+  "area": "shoulder",
+  "st": [
+   "mus:sternocostal_head_of_pectoralis_major",
+   "mus:clavicular_head_of_pectoralis_major"
+  ],
+  "kind": "muscle",
+  "freq": 5,
+  "who": {
+   "child": 0.05,
+   "teen": 1.2,
+   "young": 2.1,
+   "mid": 1.15,
+   "fifty": 0.4,
+   "old": 0.2,
+   "f": 0.4
+  },
+  "risk": {
+   "wh.lifter": 5.0,
+   "wh.contact": 2.2,
+   "wh.manual": 1.5,
+   "wh.climber": 1.3
+  },
+  "where": {
+   "chest-upper": 0.8,
+   "armpit": 0.5,
+   "deltoid-anterior": 0.35,
+   "chest-lower": 0.25
+  },
+  "f": {
+   "on.gradual": 0.14,
+   "on.lift": 0.42,
+   "on.load": 0.52,
+   "on.stretchhard": 0.14,
+   "on.pop": 0.12,
+   "on.fall": 0.05,
+   "ti.new": 0.7,
+   "ti.weeks": 0.26,
+   "ti.long": 0.04,
+   "ti.improving": 0.62,
+   "ti.nightturn": 0.22,
+   "ti.night": 0.06,
+   "ti.minutes": 0.4,
+   "sp.none": 0.7,
+   "sp.belowelbow": 0.01,
+   "fe.sharp": 0.48,
+   "fe.tight": 0.55,
+   "fe.cramp": 0.1,
+   "wo.push": 0.92,
+   "wo.across": 0.68,
+   "wo.overhead": 0.3,
+   "wo.armout": 0.32,
+   "wo.behind": 0.32,
+   "wo.breath": 0.16,
+   "wo.cough": 0.16,
+   "wo.lieonit": 0.26,
+   "si.fullfree": 0.8,
+   "si.stuck": 0.01,
+   "si.short": 0.15,
+   "si.activeonly": 0.03,
+   "si.wkshoulder": 0.02,
+   "si.muscle": 0.86,
+   "si.resist": 0.88,
+   "si.stretchhurt": 0.82,
+   "si.bruise": 0.14
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "Some fibres of the big chest muscle tore a little, usually low in a bench press. It heals in weeks when you load it again in small steps.",
+  "time": [
+   2,
+   8
+  ],
+  "helps": [
+   [
+    "load_less",
+    0.5,
+    "expert"
+   ],
+   [
+    "strong_light",
+    0.4,
+    "expert"
+   ],
+   [
+    "strong_slow",
+    0.5,
+    "expert"
+   ],
+   [
+    "load_plan",
+    0.55,
+    "expert"
+   ],
+   [
+    "hold",
+    0.3,
+    "expert"
+   ],
+   [
+    "range",
+    0.3,
+    "expert"
+   ],
+   [
+    "cold",
+    0.1,
+    "weak"
+   ],
+   [
+    "heat",
+    0.1,
+    "weak"
+   ],
+   [
+    "press",
+    0.1,
+    "weak"
+   ],
+   [
+    "teach",
+    0.3,
+    "expert"
+   ],
+   [
+    "stretch_loaded",
+    0.25,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Bench press to the chest and dips until pushing is pain free",
+   "Calling it a strain when the chest feels tight on effort, like walking uphill"
+  ],
+  "knock": [
+   [
+    "mus:sternocostal_head_of_pectoralis_major",
+    "weak",
+    0.35,
+    "expert"
+   ],
+   [
+    "mus:clavicular_part_of_deltoid",
+    "overload",
+    0.25,
+    "expert"
+   ],
+   [
+    "sh_pec_rupture",
+    "raises",
+    0.05,
+    "expert"
+   ]
+  ],
+  "alike": [
+   "sh_pec_rupture",
+   "sh_lifter",
+   "Rib or costochondral pain",
+   "sh_ref_heart"
+  ],
+  "src": [
+   [
+    "Magnetic resonance imaging of pectoralis major injuries: a radiologist's essential guide, 2025",
+    "https://pubmed.ncbi.nlm.nih.gov/40772985/"
+   ]
+  ]
+ },
+ {
+  "id": "sh_pec_rupture",
+  "n": "Chest muscle torn off the arm",
+  "med": "Pectoralis major rupture",
+  "area": "shoulder",
+  "st": [
+   "ten:sternocostal_head_of_pectoralis_major",
+   "mus:sternocostal_head_of_pectoralis_major"
+  ],
+  "kind": "muscle",
+  "freq": 0.8,
+  "who": {
+   "child": 0.0,
+   "teen": 0.3,
+   "young": 2.2,
+   "mid": 1.6,
+   "fifty": 0.2,
+   "old": 0.1,
+   "f": 0.05
+  },
+  "risk": {
+   "wh.lifter": 9.0,
+   "wh.contact": 4.0,
+   "ge.steroid": 2.0
+  },
+  "where": {
+   "armpit": 0.72,
+   "chest-upper": 0.7,
+   "deltoid-anterior": 0.4,
+   "biceps": 0.3
+  },
+  "f": {
+   "on.gradual": 0.01,
+   "on.lift": 0.85,
+   "on.pop": 0.82,
+   "on.stretchhard": 0.2,
+   "on.load": 0.1,
+   "on.fall": 0.08,
+   "ti.new": 0.68,
+   "ti.weeks": 0.24,
+   "ti.long": 0.08,
+   "ti.improving": 0.3,
+   "ti.constant": 0.3,
+   "ti.nightturn": 0.55,
+   "ti.night": 0.35,
+   "sp.upperarm": 0.22,
+   "fe.sharp": 0.8,
+   "fe.severe": 0.58,
+   "fe.weak": 0.76,
+   "wo.push": 0.95,
+   "wo.across": 0.85,
+   "wo.overhead": 0.52,
+   "wo.armout": 0.52,
+   "wo.behind": 0.4,
+   "wo.lift": 0.7,
+   "wo.lieonit": 0.5,
+   "si.fullfree": 0.45,
+   "si.stuck": 0.02,
+   "si.short": 0.42,
+   "si.activeonly": 0.12,
+   "si.wkshoulder": 0.08,
+   "si.bruise": 0.88,
+   "si.shape": 0.82,
+   "si.dent": 0.7,
+   "si.swell": 0.62,
+   "si.muscle": 0.55,
+   "si.resist": 0.88
+  },
+  "tests": [],
+  "urgent": 2,
+  "why": "The big chest muscle has torn away from the upper arm, nearly always in a heavy bench press. Active people get much more strength back when it is sewn on early.",
+  "time": [
+   16,
+   30
+  ],
+  "helps": [
+   [
+    "doctor",
+    0.9,
+    "expert"
+   ],
+   [
+    "surgery",
+    0.75,
+    "moderate"
+   ],
+   [
+    "brace",
+    0.4,
+    "expert"
+   ],
+   [
+    "painkill",
+    0.25,
+    "expert"
+   ],
+   [
+    "range",
+    0.25,
+    "expert"
+   ],
+   [
+    "strong_slow",
+    0.3,
+    "expert"
+   ],
+   [
+    "cold",
+    0.15,
+    "expert"
+   ],
+   [
+    "load_plan",
+    0.4,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Waiting for the bruise to fade before you are seen",
+   "Pressing of any kind"
+  ],
+  "knock": [
+   [
+    "mus:sternocostal_head_of_pectoralis_major",
+    "weak",
+    0.7,
+    "moderate"
+   ],
+   [
+    "mus:clavicular_part_of_deltoid",
+    "overload",
+    0.35,
+    "expert"
+   ],
+   [
+    "mus:subscapularis",
+    "overload",
+    0.2,
+    "expert"
+   ]
+  ],
+  "alike": [
+   "sh_pec_strain",
+   "sh_biceps_rupture",
+   "sh_subscap_tear"
+  ],
+  "src": [
+   [
+    "Magnetic resonance imaging of pectoralis major injuries: a radiologist's essential guide, 2025",
+    "https://pubmed.ncbi.nlm.nih.gov/40772985/"
+   ]
+  ]
+ },
+ {
+  "id": "sh_lat_strain",
+  "n": "Strained big back muscle near the armpit",
+  "med": "Latissimus dorsi strain or tendon tear",
+  "area": "shoulder",
+  "st": [
+   "mus:latissimus_dorsi",
+   "ten:latissimus_dorsi"
+  ],
+  "kind": "muscle",
+  "freq": 3,
+  "who": {
+   "child": 0.05,
+   "teen": 1.6,
+   "young": 2.0,
+   "mid": 1.1,
+   "fifty": 0.4,
+   "old": 0.2,
+   "f": 0.5
+  },
+  "risk": {
+   "wh.thrower": 5.0,
+   "wh.climber": 5.0,
+   "wh.lifter": 2.5,
+   "wh.rower": 3.0,
+   "wh.swimmer": 2.0
+  },
+  "where": {
+   "back-lats": 0.7,
+   "armpit": 0.5,
+   "back-teres-major": 0.5,
+   "deltoid-posterior": 0.2
+  },
+  "f": {
+   "on.gradual": 0.2,
+   "on.load": 0.45,
+   "on.lift": 0.42,
+   "on.pop": 0.2,
+   "on.stretchhard": 0.15,
+   "on.fall": 0.04,
+   "ti.new": 0.6,
+   "ti.long": 0.08,
+   "ti.improving": 0.55,
+   "ti.nightturn": 0.25,
+   "ti.night": 0.06,
+   "sp.upperarm": 0.16,
+   "fe.ache": 0.62,
+   "fe.sharp": 0.48,
+   "fe.tight": 0.55,
+   "fe.cramp": 0.15,
+   "wo.pull": 0.88,
+   "wo.overhead": 0.56,
+   "wo.throw": 0.4,
+   "wo.hang": 0.56,
+   "wo.push": 0.15,
+   "wo.behind": 0.22,
+   "wo.armout": 0.15,
+   "wo.breath": 0.16,
+   "wo.twisttrunk": 0.28,
+   "wo.lieonit": 0.28,
+   "si.fullfree": 0.82,
+   "si.stuck": 0.01,
+   "si.short": 0.15,
+   "si.activeonly": 0.02,
+   "si.wkshoulder": 0.02,
+   "si.muscle": 0.8,
+   "si.bruise": 0.16,
+   "si.resist": 0.84,
+   "si.stretchhurt": 0.8
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "The broad back muscle that pulls the arm down was torn a little near the armpit. It mostly happens in hard throws, pull-ups and dynamic climbing moves.",
+  "time": [
+   3,
+   14
+  ],
+  "helps": [
+   [
+    "load_less",
+    0.5,
+    "expert"
+   ],
+   [
+    "strong_light",
+    0.4,
+    "expert"
+   ],
+   [
+    "strong_slow",
+    0.5,
+    "expert"
+   ],
+   [
+    "load_plan",
+    0.55,
+    "expert"
+   ],
+   [
+    "range",
+    0.3,
+    "expert"
+   ],
+   [
+    "hold",
+    0.25,
+    "expert"
+   ],
+   [
+    "cold",
+    0.1,
+    "weak"
+   ],
+   [
+    "press",
+    0.1,
+    "expert"
+   ],
+   [
+    "doctor",
+    0.3,
+    "expert"
+   ],
+   [
+    "surgery",
+    0.05,
+    "weak"
+   ],
+   [
+    "teach",
+    0.3,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Explosive pull-ups, campus moves and full throws until pulling is pain free"
+  ],
+  "knock": [
+   [
+    "mus:latissimus_dorsi",
+    "weak",
+    0.4,
+    "expert"
+   ],
+   [
+    "mus:teres_major",
+    "overload",
+    0.3,
+    "expert"
+   ],
+   [
+    "mus:external_abdominal_oblique",
+    "overload",
+    0.1,
+    "expert"
+   ]
+  ],
+  "alike": [
+   "sh_teres_strain",
+   "Rib or intercostal strain",
+   "sh_delt_back_strain",
+   "sh_ref_lung"
+  ],
+  "src": [
+   [
+    "Sonographic findings of latissimus dorsi and teres major injuries in overhead athletes: a pictorial review, 2025",
+    "https://pubmed.ncbi.nlm.nih.gov/41102133/"
+   ]
+  ]
+ },
+ {
+  "id": "sh_teres_strain",
+  "n": "Strained muscle below the shoulder blade",
+  "med": "Teres major strain",
+  "area": "shoulder",
+  "st": [
+   "mus:teres_major"
+  ],
+  "kind": "muscle",
+  "freq": 1.2,
+  "who": {
+   "child": 0.05,
+   "teen": 1.9,
+   "young": 2.1,
+   "mid": 1.0,
+   "fifty": 0.35,
+   "old": 0.15,
+   "f": 0.4
+  },
+  "risk": {
+   "wh.thrower": 9.0,
+   "wh.climber": 4.0,
+   "wh.lifter": 1.8,
+   "wh.swimmer": 1.8,
+   "wh.racket": 2.0
+  },
+  "where": {
+   "back-teres-major": 0.9,
+   "deltoid-posterior": 0.4,
+   "armpit": 0.3
+  },
+  "f": {
+   "on.gradual": 0.22,
+   "on.load": 0.4,
+   "on.lift": 0.36,
+   "on.pop": 0.2,
+   "on.sudden": 0.2,
+   "on.fall": 0.03,
+   "ti.new": 0.6,
+   "ti.long": 0.07,
+   "ti.improving": 0.55,
+   "ti.nightturn": 0.22,
+   "ti.night": 0.05,
+   "ti.minutes": 0.5,
+   "sp.finger": 0.5,
+   "sp.none": 0.74,
+   "sp.upperarm": 0.16,
+   "fe.sharp": 0.52,
+   "fe.tight": 0.5,
+   "wo.throw": 0.72,
+   "wo.pull": 0.72,
+   "wo.overhead": 0.5,
+   "wo.hang": 0.36,
+   "wo.behind": 0.28,
+   "wo.across": 0.25,
+   "wo.armout": 0.14,
+   "wo.lieonit": 0.3,
+   "si.fullfree": 0.84,
+   "si.stuck": 0.01,
+   "si.short": 0.12,
+   "si.activeonly": 0.02,
+   "si.wkshoulder": 0.02,
+   "si.wkturnout": 0.03,
+   "si.muscle": 0.88,
+   "si.resist": 0.8,
+   "si.stretchhurt": 0.72,
+   "si.bruise": 0.1
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "The short, thick muscle from the lower shoulder blade to the arm was torn a little, mostly in throwing. Rest from throwing and slow strength work bring it back.",
+  "time": [
+   3,
+   12
+  ],
+  "helps": [
+   [
+    "load_less",
+    0.5,
+    "expert"
+   ],
+   [
+    "strong_light",
+    0.4,
+    "expert"
+   ],
+   [
+    "strong_slow",
+    0.5,
+    "expert"
+   ],
+   [
+    "load_plan",
+    0.6,
+    "expert"
+   ],
+   [
+    "range",
+    0.3,
+    "expert"
+   ],
+   [
+    "hold",
+    0.25,
+    "expert"
+   ],
+   [
+    "press",
+    0.1,
+    "expert"
+   ],
+   [
+    "teach",
+    0.3,
+    "expert"
+   ],
+   [
+    "surgery",
+    0.0,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Full-speed throwing in the first month"
+  ],
+  "knock": [
+   [
+    "mus:teres_major",
+    "weak",
+    0.4,
+    "expert"
+   ],
+   [
+    "mus:latissimus_dorsi",
+    "overload",
+    0.3,
+    "expert"
+   ],
+   [
+    "mus:infraspinatus",
+    "overload",
+    0.2,
+    "expert"
+   ]
+  ],
+  "alike": [
+   "sh_lat_strain",
+   "sh_infraspinatus_tendon",
+   "sh_delt_back_strain"
+  ],
+  "src": [
+   [
+    "Sonographic findings of latissimus dorsi and teres major injuries in overhead athletes: a pictorial review, 2025",
+    "https://pubmed.ncbi.nlm.nih.gov/41102133/"
+   ]
+  ]
+ },
+ {
+  "id": "sh_trigger_points",
+  "n": "Sore knots in the shoulder muscles",
+  "med": "Myofascial pain of the shoulder girdle",
+  "area": "shoulder",
+  "st": [
+   "mus:infraspinatus",
+   "mus:descending_part_of_trapezius",
+   "mus:acromial_part_of_deltoid"
+  ],
+  "kind": "pain-system",
+  "freq": 36,
+  "who": {
+   "child": 0.1,
+   "teen": 0.7,
+   "young": 1.2,
+   "mid": 1.25,
+   "fifty": 1.0,
+   "old": 0.65,
+   "f": 1.2
+  },
+  "risk": {
+   "wh.desk": 1.5,
+   "wh.hands": 1.4,
+   "wh.driver": 1.3,
+   "wh.inactive": 1.2
+  },
+  "where": {
+   "back-infraspinatus": 0.5,
+   "trapezius": 0.5,
+   "deltoid-posterior": 0.35,
+   "deltoid-lateral": 0.3,
+   "trap-middle": 0.25
+  },
+  "f": {
+   "on.gradual": 0.6,
+   "on.posture": 0.45,
+   "on.fall": 0.03,
+   "on.sudden": 0.06,
+   "ti.long": 0.52,
+   "ti.new": 0.15,
+   "ti.comesgoes": 0.56,
+   "ti.stress": 0.52,
+   "ti.endday": 0.46,
+   "ti.nightturn": 0.28,
+   "ti.night": 0.1,
+   "ti.minutes": 0.25,
+   "sp.upperarm": 0.3,
+   "sp.belowelbow": 0.12,
+   "sp.both": 0.3,
+   "fe.ache": 0.75,
+   "fe.knot": 0.82,
+   "fe.tight": 0.7,
+   "fe.burn": 0.2,
+   "fe.weak": 0.1,
+   "wo.overhead": 0.3,
+   "wo.behind": 0.25,
+   "wo.lieonit": 0.35,
+   "wo.press": 0.88,
+   "wo.type": 0.32,
+   "si.fullfree": 0.84,
+   "si.stuck": 0.01,
+   "si.short": 0.08,
+   "si.activeonly": 0.02,
+   "si.wkshoulder": 0.03,
+   "si.muscle": 0.92,
+   "si.tendon": 0.06,
+   "be.press": 0.74,
+   "be.heat": 0.56,
+   "be.move": 0.5
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "Some spots in the shoulder muscles are tender and tense, and pressing them brings the familiar ache. Why such spots form is not proven, but they respond to movement, strength and calm.",
+  "time": [
+   2,
+   16
+  ],
+  "helps": [
+   [
+    "strong_slow",
+    0.4,
+    "weak"
+   ],
+   [
+    "aerobic",
+    0.3,
+    "weak"
+   ],
+   [
+    "press",
+    0.25,
+    "weak"
+   ],
+   [
+    "massage_hands",
+    0.25,
+    "weak"
+   ],
+   [
+    "needle",
+    0.25,
+    "weak"
+   ],
+   [
+    "heat",
+    0.2,
+    "weak"
+   ],
+   [
+    "habit",
+    0.3,
+    "weak"
+   ],
+   [
+    "posture_vary",
+    0.3,
+    "weak"
+   ],
+   [
+    "teach",
+    0.35,
+    "expert"
+   ],
+   [
+    "relax",
+    0.25,
+    "weak"
+   ],
+   [
+    "sleep",
+    0.25,
+    "expert"
+   ],
+   [
+    "stretch",
+    0.15,
+    "weak"
+   ],
+   [
+    "setup",
+    0.2,
+    "weak"
+   ],
+   [
+    "injection",
+    0.1,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Pressing so hard that it bruises",
+   "Relying on massage alone month after month"
+  ],
+  "knock": [
+   [
+    "mus:infraspinatus",
+    "sore",
+    0.3,
+    "weak"
+   ],
+   [
+    "mus:descending_part_of_trapezius",
+    "tight",
+    0.3,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "sh_infraspinatus_tendon",
+   "sh_ref_neck",
+   "sh_cuff_tendon",
+   "sh_blade_control"
+  ],
+  "src": [
+   [
+    "Effects of trigger point dry needling for nontraumatic shoulder pain of musculoskeletal origin: a systematic review and meta-analysis, 2021",
+    "https://pubmed.ncbi.nlm.nih.gov/33340405/"
+   ],
+   [
+    "Effectiveness of trigger point manual therapy for rotator cuff related shoulder pain: a systematic review and meta-analysis, 2025",
+    "https://pubmed.ncbi.nlm.nih.gov/39189423/"
+   ]
+  ]
+ },
+ {
+  "id": "sh_blade_snap",
+  "n": "Grinding or snapping shoulder blade",
+  "med": "Snapping scapula syndrome, scapulothoracic bursitis",
+  "area": "shoulder",
+  "st": [
+   "bur:scapulothoracic",
+   "bon:scapula",
+   "mus:serratus_anterior"
+  ],
+  "kind": "bursa",
+  "freq": 5,
+  "who": {
+   "child": 0.2,
+   "teen": 1.5,
+   "young": 1.9,
+   "mid": 1.0,
+   "fifty": 0.55,
+   "old": 0.3,
+   "f": 1.1
+  },
+  "risk": {
+   "wh.swimmer": 2.5,
+   "wh.thrower": 2.0,
+   "wh.lifter": 1.5,
+   "wh.dancer": 1.6,
+   "wh.desk": 1.2
+  },
+  "where": {
+   "trap-middle": 0.72,
+   "back-infraspinatus": 0.45,
+   "trap-lower": 0.25,
+   "back-teres-major": 0.15
+  },
+  "f": {
+   "on.gradual": 0.74,
+   "on.repeat": 0.35,
+   "on.fall": 0.1,
+   "ti.new": 0.06,
+   "ti.long": 0.82,
+   "ti.comesgoes": 0.4,
+   "ti.nightturn": 0.22,
+   "ti.night": 0.06,
+   "ti.minutes": 0.5,
+   "ti.endday": 0.3,
+   "sp.none": 0.58,
+   "sp.upperarm": 0.04,
+   "sp.belowelbow": 0.01,
+   "fe.click": 0.82,
+   "fe.grind": 0.8,
+   "fe.ache": 0.62,
+   "fe.nopain": 0.2,
+   "fe.weak": 0.1,
+   "wo.overhead": 0.58,
+   "wo.armout": 0.32,
+   "wo.behind": 0.26,
+   "wo.push": 0.28,
+   "wo.pull": 0.3,
+   "wo.lieonit": 0.22,
+   "wo.press": 0.5,
+   "si.fullfree": 0.9,
+   "si.stuck": 0.01,
+   "si.short": 0.04,
+   "si.activeonly": 0.01,
+   "si.wkshoulder": 0.02,
+   "si.creak": 0.62,
+   "si.wingblade": 0.16,
+   "si.bony": 0.36,
+   "si.lump": 0.06,
+   "si.hump": 0.1
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "The shoulder blade rubs or snaps over the ribs when it slides. Noise without pain is normal, and noise with pain often eases when the muscles around the blade get stronger.",
+  "time": [
+   8,
+   40
+  ],
+  "helps": [
+   [
+    "strong_slow",
+    0.4,
+    "weak"
+   ],
+   [
+    "endur",
+    0.35,
+    "expert"
+   ],
+   [
+    "control",
+    0.25,
+    "expert"
+   ],
+   [
+    "load_plan",
+    0.4,
+    "expert"
+   ],
+   [
+    "teach",
+    0.45,
+    "expert"
+   ],
+   [
+    "injection",
+    0.3,
+    "weak"
+   ],
+   [
+    "antiinf",
+    0.2,
+    "expert"
+   ],
+   [
+    "press",
+    0.1,
+    "expert"
+   ],
+   [
+    "habit",
+    0.2,
+    "expert"
+   ],
+   [
+    "surgery",
+    0.35,
+    "weak"
+   ],
+   [
+    "stretch",
+    0.1,
+    "expert"
+   ],
+   [
+    "tape",
+    0.05,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Making it snap over and over"
+  ],
+  "knock": [
+   [
+    "mus:serratus_anterior",
+    "weak",
+    0.25,
+    "weak"
+   ],
+   [
+    "mus:ascending_part_of_trapezius",
+    "weak",
+    0.25,
+    "weak"
+   ],
+   [
+    "mus:rhomboid_major",
+    "sore",
+    0.3,
+    "expert"
+   ]
+  ],
+  "alike": [
+   "sh_blade_control",
+   "Rib or upper back joint pain",
+   "sh_trigger_points"
+  ],
+  "src": [
+   [
+    "Snapping scapula syndrome: a systematic review of treatment options and outcomes, 2026",
+    "https://pubmed.ncbi.nlm.nih.gov/42229780/"
+   ]
+  ]
+ },
+ {
+  "id": "sh_wing_serratus",
+  "n": "Winging shoulder blade, side muscle asleep",
+  "med": "Long thoracic nerve palsy, medial scapular winging",
+  "area": "shoulder",
+  "st": [
+   "nrv:long_thoracic",
+   "mus:serratus_anterior"
+  ],
+  "kind": "nerve",
+  "freq": 2,
+  "who": {
+   "child": 0.1,
+   "teen": 1.0,
+   "young": 1.7,
+   "mid": 1.35,
+   "fifty": 0.7,
+   "old": 0.35,
+   "f": 0.65
+  },
+  "risk": {
+   "wh.lifter": 1.8,
+   "wh.manual": 1.6,
+   "wh.contact": 1.6,
+   "wh.racket": 1.8,
+   "on.surgery": 3.0
+  },
+  "where": {
+   "back-infraspinatus": 0.5,
+   "trap-middle": 0.45,
+   "deltoid-lateral": 0.3,
+   "trapezius": 0.3,
+   "back-lats": 0.15
+  },
+  "f": {
+   "on.gradual": 0.35,
+   "on.sudden": 0.3,
+   "on.load": 0.25,
+   "on.ill": 0.15,
+   "on.lift": 0.14,
+   "on.fall": 0.1,
+   "ti.new": 0.12,
+   "ti.weeks": 0.42,
+   "ti.long": 0.48,
+   "ti.improving": 0.25,
+   "ti.nightturn": 0.35,
+   "ti.night": 0.25,
+   "ti.minutes": 0.3,
+   "fe.ache": 0.55,
+   "fe.weak": 0.78,
+   "fe.heavy": 0.42,
+   "fe.nopain": 0.22,
+   "fe.tingle": 0.06,
+   "fe.numb": 0.03,
+   "fe.burn": 0.15,
+   "wo.overhead": 0.85,
+   "wo.armout": 0.5,
+   "wo.push": 0.72,
+   "wo.behind": 0.18,
+   "wo.lieonit": 0.28,
+   "wo.lift": 0.5,
+   "si.fullfree": 0.35,
+   "si.stuck": 0.01,
+   "si.short": 0.5,
+   "si.activeonly": 0.56,
+   "si.wkshoulder": 0.38,
+   "si.wkturnout": 0.05,
+   "si.wingblade": 0.92,
+   "si.shape": 0.3,
+   "si.resist": 0.15
+  },
+  "tests": [],
+  "urgent": 1,
+  "why": "The nerve that feeds the muscle holding your shoulder blade to the ribs is not working well, so the blade lifts off when you push. Many recover within one to two years, but not everybody fully.",
+  "time": [
+   26,
+   104
+  ],
+  "helps": [
+   [
+    "watch",
+    0.5,
+    "weak"
+   ],
+   [
+    "range",
+    0.35,
+    "expert"
+   ],
+   [
+    "strong_light",
+    0.3,
+    "expert"
+   ],
+   [
+    "teach",
+    0.4,
+    "expert"
+   ],
+   [
+    "doctor",
+    0.7,
+    "expert"
+   ],
+   [
+    "brace",
+    0.15,
+    "weak"
+   ],
+   [
+    "setup",
+    0.2,
+    "expert"
+   ],
+   [
+    "surgery",
+    0.4,
+    "weak"
+   ],
+   [
+    "load_plan",
+    0.3,
+    "expert"
+   ],
+   [
+    "nerve_glide",
+    0.05,
+    "expert"
+   ],
+   [
+    "manip",
+    0.0,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Heavy pressing and heavy backpacks while the blade sticks out"
+  ],
+  "knock": [
+   [
+    "mus:serratus_anterior",
+    "weak",
+    0.85,
+    "strong"
+   ],
+   [
+    "mus:descending_part_of_trapezius",
+    "overload",
+    0.5,
+    "weak"
+   ],
+   [
+    "mus:rhomboid_major",
+    "overload",
+    0.3,
+    "weak"
+   ],
+   [
+    "ten:supraspinatus",
+    "overload",
+    0.3,
+    "weak"
+   ],
+   [
+    "jnt:glenohumeral",
+    "stiff",
+    0.2,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "sh_wing_trap",
+   "sh_blade_control",
+   "Parsonage-Turner syndrome",
+   "sh_cuff_full_wear"
+  ],
+  "src": [
+   [
+    "Treatment of neurogenic scapular winging: a systematic review on outcomes after nonsurgical management and tendon transfer surgery, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/36252782/"
+   ],
+   [
+    "Consensus-based diagnostic criteria for Parsonage-Turner syndrome/neuralgic amyotrophy: a modified Delphi study, 2026",
+    "https://pubmed.ncbi.nlm.nih.gov/43074746/"
+   ]
+  ]
+ },
+ {
+  "id": "sh_wing_trap",
+  "n": "Drooping shoulder after neck surgery or injury",
+  "med": "Spinal accessory nerve palsy, lateral scapular winging",
+  "area": "shoulder",
+  "st": [
+   "nrv:accessory",
+   "mus:descending_part_of_trapezius",
+   "mus:transverse_part_of_trapezius"
+  ],
+  "kind": "nerve",
+  "freq": 0.8,
+  "who": {
+   "child": 0.1,
+   "teen": 0.4,
+   "young": 0.8,
+   "mid": 1.1,
+   "fifty": 1.4,
+   "old": 1.4,
+   "f": 0.9
+  },
+  "risk": {
+   "ge.cancer": 12.0,
+   "wh.contact": 1.6
+  },
+  "where": {
+   "trapezius": 0.75,
+   "trap-middle": 0.4,
+   "neck:back": 0.3,
+   "deltoid-lateral": 0.3
+  },
+  "f": {
+   "on.gradual": 0.16,
+   "on.surgery": 0.66,
+   "on.fall": 0.14,
+   "on.stretchhard": 0.08,
+   "on.sudden": 0.1,
+   "on.load": 0.03,
+   "ti.new": 0.12,
+   "ti.weeks": 0.4,
+   "ti.long": 0.48,
+   "ti.improving": 0.25,
+   "ti.nightturn": 0.35,
+   "ti.night": 0.25,
+   "ti.endday": 0.42,
+   "fe.ache": 0.75,
+   "fe.weak": 0.78,
+   "fe.heavy": 0.72,
+   "fe.tight": 0.4,
+   "fe.tingle": 0.08,
+   "wo.overhead": 0.82,
+   "wo.armout": 0.88,
+   "wo.lift": 0.72,
+   "wo.push": 0.3,
+   "wo.behind": 0.22,
+   "wo.lieonit": 0.3,
+   "si.fullfree": 0.32,
+   "si.stuck": 0.03,
+   "si.short": 0.55,
+   "si.activeonly": 0.58,
+   "si.wkshoulder": 0.72,
+   "si.wkturnout": 0.06,
+   "si.wingblade": 0.56,
+   "si.shape": 0.66,
+   "si.wasted": 0.66,
+   "be.support": 0.56
+  },
+  "tests": [],
+  "urgent": 1,
+  "why": "The nerve to the big muscle on top of the shoulder was hurt, so the shoulder hangs and tires. It should be looked at early, because a cut nerve can be repaired best in the first months.",
+  "time": [
+   26,
+   104
+  ],
+  "helps": [
+   [
+    "doctor",
+    0.85,
+    "expert"
+   ],
+   [
+    "surgery",
+    0.45,
+    "weak"
+   ],
+   [
+    "strong_light",
+    0.4,
+    "weak"
+   ],
+   [
+    "strong_slow",
+    0.4,
+    "moderate"
+   ],
+   [
+    "range",
+    0.35,
+    "moderate"
+   ],
+   [
+    "brace",
+    0.2,
+    "weak"
+   ],
+   [
+    "teach",
+    0.35,
+    "expert"
+   ],
+   [
+    "setup",
+    0.25,
+    "expert"
+   ],
+   [
+    "watch",
+    0.2,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Heavy bags hanging from that arm"
+  ],
+  "knock": [
+   [
+    "mus:descending_part_of_trapezius",
+    "weak",
+    0.85,
+    "strong"
+   ],
+   [
+    "mus:transverse_part_of_trapezius",
+    "weak",
+    0.7,
+    "strong"
+   ],
+   [
+    "mus:levator_scapulae",
+    "overload",
+    0.5,
+    "weak"
+   ],
+   [
+    "jnt:glenohumeral",
+    "stiff",
+    0.4,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "sh_wing_serratus",
+   "sh_ref_neck",
+   "sh_cuff_full_wear"
+  ],
+  "src": [
+   [
+    "Rehabilitation of spinal accessory nerve injury and shoulder dysfunction following neck dissection: a narrative review, 2026",
+    "https://pubmed.ncbi.nlm.nih.gov/42924661/"
+   ],
+   [
+    "Treatment of neurogenic scapular winging: a systematic review on outcomes after nonsurgical management and tendon transfer surgery, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/36252782/"
+   ]
+  ]
+ },
+ {
+  "id": "sh_blade_control",
+  "n": "Tired, poorly steered shoulder blade",
+  "med": "Scapular dyskinesis with shoulder girdle pain",
+  "area": "shoulder",
+  "st": [
+   "mus:serratus_anterior",
+   "mus:ascending_part_of_trapezius",
+   "jnt:scapulothoracic"
+  ],
+  "kind": "muscle",
+  "freq": 12,
+  "who": {
+   "child": 0.2,
+   "teen": 1.6,
+   "young": 1.7,
+   "mid": 1.05,
+   "fifty": 0.65,
+   "old": 0.4,
+   "f": 1.05
+  },
+  "risk": {
+   "wh.swimmer": 2.5,
+   "wh.thrower": 2.2,
+   "wh.racket": 1.6,
+   "wh.desk": 1.3,
+   "wh.lifter": 1.4,
+   "wh.inactive": 1.2
+  },
+  "where": {
+   "trap-middle": 0.5,
+   "trapezius": 0.5,
+   "deltoid-anterior": 0.25,
+   "deltoid-lateral": 0.3,
+   "back-infraspinatus": 0.25
+  },
+  "f": {
+   "on.gradual": 0.78,
+   "on.repeat": 0.35,
+   "on.load": 0.32,
+   "on.posture": 0.3,
+   "on.fall": 0.04,
+   "on.sudden": 0.03,
+   "ti.new": 0.06,
+   "ti.long": 0.68,
+   "ti.comesgoes": 0.4,
+   "ti.endday": 0.5,
+   "ti.worsewith": 0.55,
+   "ti.nightturn": 0.22,
+   "ti.night": 0.05,
+   "ti.minutes": 0.5,
+   "sp.wide": 0.52,
+   "sp.upperarm": 0.06,
+   "fe.ache": 0.72,
+   "fe.heavy": 0.56,
+   "fe.tight": 0.5,
+   "fe.click": 0.25,
+   "fe.weak": 0.32,
+   "wo.overhead": 0.66,
+   "wo.armout": 0.5,
+   "wo.push": 0.3,
+   "wo.behind": 0.15,
+   "wo.lieonit": 0.22,
+   "si.fullfree": 0.92,
+   "si.stuck": 0.01,
+   "si.short": 0.03,
+   "si.activeonly": 0.01,
+   "si.wkshoulder": 0.04,
+   "si.wingblade": 0.4,
+   "si.muscle": 0.56,
+   "si.tendon": 0.06
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "The muscles that guide the shoulder blade tire early, so the blade moves less smoothly when you lift the arm. An uneven blade is common in people without pain, so it is a clue and not a verdict.",
+  "time": [
+   6,
+   20
+  ],
+  "helps": [
+   [
+    "strong_slow",
+    0.4,
+    "moderate"
+   ],
+   [
+    "endur",
+    0.4,
+    "weak"
+   ],
+   [
+    "control",
+    0.2,
+    "weak"
+   ],
+   [
+    "load_plan",
+    0.45,
+    "expert"
+   ],
+   [
+    "teach",
+    0.35,
+    "expert"
+   ],
+   [
+    "habit",
+    0.2,
+    "weak"
+   ],
+   [
+    "tape",
+    0.05,
+    "weak"
+   ],
+   [
+    "posture_vary",
+    0.15,
+    "weak"
+   ],
+   [
+    "stretch",
+    0.1,
+    "weak"
+   ],
+   [
+    "press",
+    0.1,
+    "weak"
+   ],
+   [
+    "brace",
+    0.0,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Pulling the shoulder blades back all day"
+  ],
+  "knock": [
+   [
+    "mus:serratus_anterior",
+    "weak",
+    0.35,
+    "weak"
+   ],
+   [
+    "mus:ascending_part_of_trapezius",
+    "weak",
+    0.35,
+    "weak"
+   ],
+   [
+    "mus:descending_part_of_trapezius",
+    "overload",
+    0.35,
+    "weak"
+   ],
+   [
+    "sh_cuff_tendon",
+    "raises",
+    0.2,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "sh_trigger_points",
+   "sh_wing_serratus",
+   "sh_cuff_tendon",
+   "sh_instab_multi"
+  ],
+  "src": [
+   [
+    "Scapular dyskinesis increases the risk of future shoulder pain by 43% in asymptomatic athletes: a systematic review and meta-analysis, 2018",
+    "https://pubmed.ncbi.nlm.nih.gov/28735288/"
+   ],
+   [
+    "Effects of scapular-focused movement-based exercises on sports performance of athletes with scapular dyskinesis: a systematic review, 2026",
+    "https://pubmed.ncbi.nlm.nih.gov/41961840/"
+   ]
+  ]
+ }
+]

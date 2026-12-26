@@ -1,0 +1,2469 @@
+[
+{
+"id": "an_sprain_mild",
+"n": "Ankle sprain, mild to moderate",
+"med": "Lateral ankle sprain, anterior talofibular ligament, grade 1 to 2",
+"area": "ankle",
+"st": [
+"lig:atfl",
+"lig:cfl",
+"jnt:talocrural"
+],
+"kind": "ligament",
+"freq": 185,
+"who": {
+"child": 1.0,
+"teen": 2.6,
+"young": 1.7,
+"mid": 0.9,
+"fifty": 0.6,
+"old": 0.35,
+"f": 1.05
+},
+"risk": {
+"wh.jumper": 2.8,
+"wh.kicker": 2.0,
+"wh.dancer": 1.6,
+"wh.racket": 1.4,
+"wh.contact": 1.3
+},
+"where": {
+"ankleout": 0.9,
+"anklefront": 0.2,
+"footside": 0.09,
+"ankles": 0.08
+},
+"f": {
+"on.twist": 0.88,
+"on.fall": 0.22,
+"on.pop": 0.26,
+"on.gradual": 0.01,
+"on.sudden": 0.03,
+"on.load": 0.02,
+"ti.new": 0.68,
+"ti.weeks": 0.27,
+"ti.long": 0.05,
+"ti.before": 0.45,
+"ti.improving": 0.66,
+"ti.worsening": 0.02,
+"ti.night": 0.11,
+"ti.endday": 0.28,
+"sp.finger": 0.34,
+"sp.both": 0.01,
+"fe.sharp": 0.42,
+"fe.stiff": 0.46,
+"fe.loose": 0.09,
+"fe.giveway": 0.14,
+"wo.uneven": 0.68,
+"wo.pivot": 0.62,
+"wo.walk": 0.5,
+"wo.run": 0.62,
+"wo.stairsdown": 0.48,
+"wo.press": 0.76,
+"si.swell": 0.72,
+"si.swellfast": 0.3,
+"si.bruise": 0.46,
+"si.bony": 0.1,
+"si.jointline": 0.38,
+"si.limp": 0.45,
+"si.noload": 0.08,
+"be.support": 0.48,
+"be.cold": 0.28
+},
+"tests": [],
+"urgent": 0,
+"why": "The ankle rolled inwards and stretched or partly tore the ligaments on the outside.",
+"time": [
+2,
+8
+],
+"helps": [
+[
+"control",
+0.75,
+"strong"
+],
+[
+"strong_slow",
+0.5,
+"moderate"
+],
+[
+"brace",
+0.65,
+"strong"
+],
+[
+"range",
+0.45,
+"moderate"
+],
+[
+"walk",
+0.5,
+"strong"
+],
+[
+"mobil_hands",
+0.35,
+"moderate"
+],
+[
+"load_plan",
+0.5,
+"expert"
+],
+[
+"antiinf",
+0.3,
+"strong"
+],
+[
+"cold",
+0.2,
+"weak"
+],
+[
+"tape",
+0.35,
+"moderate"
+],
+[
+"manip",
+0.15,
+"weak"
+],
+[
+"rest_short",
+0.15,
+"weak"
+]
+],
+"avoid": [
+"Weeks without putting weight on it",
+"Going back to sport without balance training"
+],
+"knock": [
+[
+"an_cai",
+"raises",
+0.4,
+"strong"
+],
+[
+"mus:fibularis_longus",
+"weak",
+0.3,
+"moderate"
+],
+[
+"jnt:talocrural",
+"stiff",
+0.35,
+"moderate"
+],
+[
+"mus:gluteus_medius",
+"weak",
+0.1,
+"weak"
+]
+],
+"alike": [
+"an_sprain_severe",
+"an_fracture",
+"an_sprain_high",
+"an_peroneal"
+],
+"src": [
+[
+"Ankle stability and movement coordination impairments: lateral ankle ligament sprains, revision 2021",
+"https://pubmed.ncbi.nlm.nih.gov/33789434/"
+],
+[
+"Diagnosis, treatment and prevention of ankle sprains: evidence-based clinical guideline, 2018",
+"https://pubmed.ncbi.nlm.nih.gov/29514819/"
+],
+[
+"Accuracy of Ottawa ankle rules to exclude fractures of the ankle and mid-foot, systematic review, 2003",
+"https://pubmed.ncbi.nlm.nih.gov/12595378/"
+]
+]
+},
+{
+"id": "an_sprain_severe",
+"n": "Ankle sprain with torn outer ligaments",
+"med": "Lateral ankle sprain, grade 3, talofibular and calcaneofibular ligaments",
+"area": "ankle",
+"st": [
+"lig:atfl",
+"lig:cfl",
+"lig:ptfl",
+"jnt:talocrural",
+"jnt:subtalar"
+],
+"kind": "ligament",
+"freq": 42,
+"who": {
+"child": 0.4,
+"teen": 2.2,
+"young": 1.9,
+"mid": 0.9,
+"fifty": 0.6,
+"old": 0.4
+},
+"risk": {
+"wh.jumper": 3.0,
+"wh.kicker": 2.2,
+"wh.contact": 1.6,
+"wh.dancer": 1.5
+},
+"where": {
+"ankleout": 0.92,
+"anklefront": 0.26,
+"anklein": 0.16,
+"footside": 0.12
+},
+"f": {
+"on.twist": 0.92,
+"on.fall": 0.3,
+"on.pop": 0.58,
+"on.gradual": 0.0,
+"on.sudden": 0.02,
+"ti.new": 0.72,
+"ti.weeks": 0.24,
+"ti.long": 0.04,
+"ti.before": 0.48,
+"ti.improving": 0.48,
+"ti.constant": 0.32,
+"ti.night": 0.34,
+"ti.warmsup": 0.08,
+"fe.severe": 0.34,
+"fe.sharp": 0.55,
+"fe.loose": 0.38,
+"fe.giveway": 0.38,
+"fe.throb": 0.28,
+"sp.wide": 0.52,
+"sp.finger": 0.12,
+"sp.both": 0.0,
+"wo.walk": 0.88,
+"wo.uneven": 0.74,
+"wo.pivot": 0.78,
+"wo.everything": 0.28,
+"wo.press": 0.88,
+"si.swell": 0.95,
+"si.swellfast": 0.72,
+"si.bruise": 0.9,
+"si.short": 0.6,
+"si.noload": 0.38,
+"si.limp": 0.9,
+"si.bony": 0.18,
+"si.wkheelraise": 0.48,
+"be.support": 0.66
+},
+"tests": [],
+"urgent": 2,
+"why": "The outer ankle ligaments tore through. It swells and bruises fast, and a broken bone has to be ruled out.",
+"time": [
+6,
+16
+],
+"helps": [
+[
+"protect",
+0.45,
+"moderate"
+],
+[
+"brace",
+0.7,
+"strong"
+],
+[
+"control",
+0.75,
+"strong"
+],
+[
+"strong_slow",
+0.55,
+"moderate"
+],
+[
+"range",
+0.45,
+"moderate"
+],
+[
+"load_plan",
+0.55,
+"expert"
+],
+[
+"doctor",
+0.6,
+"strong"
+],
+[
+"surgery",
+0.15,
+"moderate"
+],
+[
+"antiinf",
+0.25,
+"strong"
+],
+[
+"cold",
+0.2,
+"weak"
+]
+],
+"avoid": [
+"More than about 10 days in a cast without a reason",
+"Sport before single leg balance is steady"
+],
+"knock": [
+[
+"an_cai",
+"raises",
+0.5,
+"strong"
+],
+[
+"an_ocd",
+"raises",
+0.2,
+"moderate"
+],
+[
+"mus:fibularis_longus",
+"weak",
+0.4,
+"moderate"
+],
+[
+"mus:soleus",
+"lessuse",
+0.35,
+"moderate"
+]
+],
+"alike": [
+"an_fracture",
+"an_sprain_mild",
+"an_sprain_high",
+"an_ocd"
+],
+"src": [
+[
+"Ankle stability and movement coordination impairments: lateral ankle ligament sprains, revision 2021",
+"https://pubmed.ncbi.nlm.nih.gov/33789434/"
+],
+[
+"Diagnosis, treatment and prevention of ankle sprains: evidence-based clinical guideline, 2018",
+"https://pubmed.ncbi.nlm.nih.gov/29514819/"
+],
+[
+"Accuracy of Ottawa ankle rules to exclude fractures of the ankle and mid-foot, systematic review, 2003",
+"https://pubmed.ncbi.nlm.nih.gov/12595378/"
+]
+]
+},
+{
+"id": "an_sprain_medial",
+"n": "Sprain of the inner ankle",
+"med": "Deltoid ligament sprain",
+"area": "ankle",
+"st": [
+"lig:deltoid",
+"lig:spring",
+"jnt:talocrural"
+],
+"kind": "ligament",
+"freq": 16,
+"who": {
+"child": 0.5,
+"teen": 1.8,
+"young": 1.7,
+"mid": 0.9,
+"fifty": 0.7,
+"old": 0.5,
+"f": 0.8
+},
+"risk": {
+"wh.kicker": 2.6,
+"wh.contact": 2.0,
+"wh.jumper": 1.8,
+"wh.dancer": 1.5
+},
+"where": {
+"anklein": 0.92,
+"anklefront": 0.14,
+"arch": 0.06
+},
+"f": {
+"on.twist": 0.86,
+"on.fall": 0.24,
+"on.pop": 0.26,
+"on.gradual": 0.03,
+"on.sudden": 0.03,
+"ti.new": 0.62,
+"ti.weeks": 0.3,
+"ti.long": 0.08,
+"ti.before": 0.2,
+"ti.improving": 0.52,
+"ti.night": 0.12,
+"sp.finger": 0.38,
+"sp.both": 0.01,
+"fe.sharp": 0.46,
+"fe.stiff": 0.42,
+"fe.giveway": 0.14,
+"wo.uneven": 0.58,
+"wo.pivot": 0.72,
+"wo.walk": 0.58,
+"wo.run": 0.66,
+"wo.press": 0.82,
+"wo.kick": 0.24,
+"si.swell": 0.66,
+"si.swellfast": 0.28,
+"si.bruise": 0.48,
+"si.jointline": 0.42,
+"si.tendon": 0.07,
+"si.limp": 0.52,
+"si.noload": 0.12,
+"si.flatfoot": 0.08,
+"si.wkheelraise": 0.18,
+"be.support": 0.46
+},
+"tests": [],
+"urgent": 1,
+"why": "The foot was forced outwards and the strong ligament on the inside was stretched. It heals more slowly than an outer sprain.",
+"time": [
+4,
+14
+],
+"helps": [
+[
+"brace",
+0.55,
+"moderate"
+],
+[
+"control",
+0.6,
+"moderate"
+],
+[
+"strong_slow",
+0.5,
+"moderate"
+],
+[
+"protect",
+0.35,
+"expert"
+],
+[
+"range",
+0.35,
+"expert"
+],
+[
+"load_plan",
+0.5,
+"expert"
+],
+[
+"doctor",
+0.4,
+"expert"
+],
+[
+"insole",
+0.2,
+"expert"
+]
+],
+"avoid": [
+"Kicking with the inside of the foot too early"
+],
+"knock": [
+[
+"mus:tibialis_posterior",
+"overload",
+0.3,
+"expert"
+],
+[
+"jnt:talocrural",
+"unstable",
+0.25,
+"weak"
+]
+],
+"alike": [
+"an_fracture",
+"an_sprain_high",
+"an_tibpost",
+"an_sprain_mild"
+],
+"src": [
+[
+"Diagnosis, treatment and prevention of ankle sprains: evidence-based clinical guideline, 2018",
+"https://pubmed.ncbi.nlm.nih.gov/29514819/"
+],
+[
+"Accuracy of Ottawa ankle rules to exclude fractures of the ankle and mid-foot, systematic review, 2003",
+"https://pubmed.ncbi.nlm.nih.gov/12595378/"
+]
+]
+},
+{
+"id": "an_sprain_high",
+"n": "High ankle sprain",
+"med": "Syndesmosis injury",
+"area": "ankle",
+"st": [
+"lig:aitfl",
+"lig:syndesmosis",
+"jnt:distal_tibiofibular"
+],
+"kind": "ligament",
+"freq": 17,
+"who": {
+"child": 0.2,
+"teen": 1.7,
+"young": 2.2,
+"mid": 0.8,
+"fifty": 0.5,
+"old": 0.2,
+"f": 0.6
+},
+"risk": {
+"wh.contact": 3.5,
+"wh.kicker": 3.0,
+"wh.jumper": 1.3
+},
+"where": {
+"anklefront": 0.62,
+"ankleout": 0.42,
+"shinouter": 0.3
+},
+"f": {
+"on.twist": 0.86,
+"on.fall": 0.3,
+"on.pop": 0.3,
+"on.gradual": 0.01,
+"on.sudden": 0.02,
+"ti.new": 0.54,
+"ti.weeks": 0.38,
+"ti.long": 0.08,
+"ti.before": 0.12,
+"ti.improving": 0.34,
+"ti.nextday": 0.46,
+"ti.warmsup": 0.08,
+"fe.sharp": 0.56,
+"fe.severe": 0.28,
+"sp.shin": 0.32,
+"sp.finger": 0.26,
+"sp.both": 0.0,
+"wo.pivot": 0.86,
+"wo.footup": 0.74,
+"wo.stairsup": 0.62,
+"wo.stairsdown": 0.6,
+"wo.walk": 0.78,
+"wo.run": 0.84,
+"wo.jump": 0.84,
+"wo.squat": 0.52,
+"wo.press": 0.8,
+"si.swell": 0.46,
+"si.swellfast": 0.22,
+"si.bruise": 0.3,
+"si.heelsqueeze": 0.3,
+"si.short": 0.52,
+"si.limp": 0.74,
+"si.noload": 0.26,
+"si.wkheelraise": 0.46,
+"be.support": 0.42
+},
+"tests": [
+{
+"t": "Turning the foot out and up brings the pain (dorsiflexion external rotation test)",
+"x": "partner",
+"sens": 0.71,
+"spec": 0.63,
+"src": 0
+},
+{
+"t": "Squeezing the two shin bones together at mid calf hurts at the ankle",
+"x": "partner",
+"sens": 0.26,
+"spec": 0.88,
+"src": 0
+}
+],
+"urgent": 2,
+"why": "The ligament that holds the two shin bones together above the ankle was strained, often when the foot turned outwards. It takes longer than a normal sprain.",
+"time": [
+6,
+16
+],
+"helps": [
+[
+"protect",
+0.6,
+"moderate"
+],
+[
+"doctor",
+0.75,
+"expert"
+],
+[
+"control",
+0.5,
+"moderate"
+],
+[
+"strong_slow",
+0.5,
+"moderate"
+],
+[
+"load_plan",
+0.55,
+"expert"
+],
+[
+"brace",
+0.35,
+"weak"
+],
+[
+"surgery",
+0.45,
+"moderate"
+],
+[
+"tape",
+0.15,
+"weak"
+]
+],
+"avoid": [
+"Twisting and pivoting in the first weeks",
+"Treating it like a normal sprain"
+],
+"knock": [
+[
+"an_cai",
+"raises",
+0.2,
+"weak"
+],
+[
+"an_oa",
+"raises",
+0.2,
+"weak"
+],
+[
+"mus:soleus",
+"weak",
+0.35,
+"moderate"
+]
+],
+"alike": [
+"an_sprain_mild",
+"an_fracture",
+"an_sprain_severe",
+"an_imp_ant"
+],
+"src": [
+[
+"Diagnostic accuracy of clinical tests for ankle syndesmosis injury, 2015",
+"https://pubmed.ncbi.nlm.nih.gov/24255766/"
+],
+[
+"Return-to-sport rate and time in elite athletes after ankle syndesmosis injuries, meta-analysis, 2025",
+"https://pubmed.ncbi.nlm.nih.gov/41476226/"
+],
+[
+"Diagnosis, treatment and prevention of ankle sprains: evidence-based clinical guideline, 2018",
+"https://pubmed.ncbi.nlm.nih.gov/29514819/"
+]
+]
+},
+{
+"id": "an_cai",
+"n": "Ankle that keeps giving way",
+"med": "Chronic ankle instability",
+"area": "ankle",
+"st": [
+"lig:atfl",
+"jnt:talocrural",
+"mus:fibularis_longus",
+"mus:fibularis_brevis"
+],
+"kind": "ligament",
+"freq": 82,
+"who": {
+"child": 0.2,
+"teen": 1.7,
+"young": 1.8,
+"mid": 1.0,
+"fifty": 0.6,
+"old": 0.3,
+"f": 1.25
+},
+"risk": {
+"wh.jumper": 2.6,
+"wh.kicker": 2.0,
+"wh.dancer": 2.0,
+"wh.racket": 1.3
+},
+"where": {
+"ankleout": 0.78,
+"anklefront": 0.24,
+"ankles": 0.2
+},
+"f": {
+"on.twist": 0.72,
+"on.gradual": 0.22,
+"on.fall": 0.1,
+"on.sudden": 0.03,
+"on.pop": 0.08,
+"ti.new": 0.05,
+"ti.weeks": 0.1,
+"ti.long": 0.85,
+"ti.before": 0.9,
+"ti.comesgoes": 0.76,
+"ti.improving": 0.07,
+"ti.night": 0.03,
+"ti.constant": 0.02,
+"ti.nextday": 0.34,
+"fe.giveway": 0.86,
+"fe.loose": 0.62,
+"fe.weak": 0.42,
+"fe.nopain": 0.26,
+"fe.sharp": 0.2,
+"fe.click": 0.22,
+"fe.ache": 0.36,
+"sp.both": 0.16,
+"wo.uneven": 0.88,
+"wo.pivot": 0.74,
+"wo.jump": 0.58,
+"wo.oneleg": 0.5,
+"wo.run": 0.46,
+"wo.stairsdown": 0.34,
+"wo.press": 0.32,
+"si.swell": 0.24,
+"si.bruise": 0.03,
+"si.hyper": 0.18,
+"si.fullfree": 0.62,
+"si.limp": 0.06,
+"be.support": 0.58
+},
+"tests": [],
+"urgent": 0,
+"why": "After an earlier sprain the ankle lost quick control and sometimes stability, so it rolls again and again.",
+"time": [
+6,
+14
+],
+"helps": [
+[
+"control",
+0.8,
+"strong"
+],
+[
+"strong_slow",
+0.6,
+"moderate"
+],
+[
+"brace",
+0.6,
+"strong"
+],
+[
+"tape",
+0.3,
+"moderate"
+],
+[
+"power",
+0.4,
+"expert"
+],
+[
+"load_plan",
+0.4,
+"expert"
+],
+[
+"mobil_hands",
+0.3,
+"moderate"
+],
+[
+"insole",
+0.1,
+"weak"
+],
+[
+"surgery",
+0.4,
+"moderate"
+],
+[
+"manip",
+0.1,
+"weak"
+]
+],
+"avoid": [
+"Stopping balance training as soon as it feels fine",
+"Rough ground without a brace early on"
+],
+"knock": [
+[
+"an_ocd",
+"raises",
+0.2,
+"moderate"
+],
+[
+"an_oa",
+"raises",
+0.25,
+"moderate"
+],
+[
+"mus:fibularis_longus",
+"weak",
+0.35,
+"moderate"
+],
+[
+"mus:gluteus_medius",
+"weak",
+0.2,
+"weak"
+],
+[
+"an_sprain_mild",
+"raises",
+0.6,
+"strong"
+]
+],
+"alike": [
+"an_sprain_mild",
+"an_ocd",
+"an_sinus_tarsi",
+"an_peroneal_slip"
+],
+"src": [
+[
+"Exercise therapy for chronic ankle instability: which modality for which deficit? Meta-analysis, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/41771785/"
+],
+[
+"Ankle stability and movement coordination impairments: lateral ankle ligament sprains, revision 2021",
+"https://pubmed.ncbi.nlm.nih.gov/33789434/"
+],
+[
+"Diagnosis, treatment and prevention of ankle sprains: evidence-based clinical guideline, 2018",
+"https://pubmed.ncbi.nlm.nih.gov/29514819/"
+]
+]
+},
+{
+"id": "an_ach_mid",
+"n": "Long-standing sore Achilles, middle part",
+"med": "Midportion Achilles tendinopathy",
+"area": "ankle",
+"st": [
+"ten:achilles",
+"mus:soleus",
+"mus:medial_head_of_gastrocnemius"
+],
+"kind": "tendon",
+"freq": 112,
+"who": {
+"child": 0.01,
+"teen": 0.25,
+"young": 0.7,
+"mid": 1.6,
+"fifty": 1.6,
+"old": 0.7,
+"f": 0.85
+},
+"risk": {
+"wh.runner": 3.5,
+"wh.racket": 1.6,
+"wh.jumper": 1.6,
+"ge.antibiotic": 4.0,
+"ge.steroid": 1.8,
+"ge.diabetes": 1.4,
+"ge.heavy": 1.3,
+"ge.menopause": 1.2,
+"wh.inactive": 0.9
+},
+"where": {
+"achilles": 0.96,
+"calves": 0.07,
+"heel": 0.06
+},
+"f": {
+"on.gradual": 0.82,
+"on.load": 0.5,
+"on.sudden": 0.05,
+"on.pop": 0.0,
+"on.fall": 0.01,
+"on.twist": 0.01,
+"on.newgear": 0.1,
+"ti.new": 0.04,
+"ti.weeks": 0.26,
+"ti.long": 0.7,
+"ti.before": 0.52,
+"ti.warmsup": 0.74,
+"ti.back": 0.55,
+"ti.mornshort": 0.78,
+"ti.nextday": 0.58,
+"ti.night": 0.05,
+"ti.constant": 0.03,
+"sp.both": 0.26,
+"sp.none": 0.88,
+"fe.stiff": 0.74,
+"fe.sharp": 0.26,
+"wo.firststeps": 0.74,
+"wo.run": 0.76,
+"wo.jump": 0.62,
+"wo.tiptoe": 0.58,
+"wo.stairsup": 0.42,
+"wo.walk": 0.26,
+"wo.press": 0.86,
+"wo.tightshoes": 0.1,
+"wo.footup": 0.26,
+"si.tendon": 0.95,
+"si.lump": 0.46,
+"si.bony": 0.03,
+"si.creak": 0.05,
+"si.wkheelraise": 0.22
+},
+"tests": [
+{
+"t": "Pinching the tendon 2 to 6 cm above the heel hurts",
+"x": "self",
+"sens": 0.64,
+"spec": 0.81,
+"src": 1
+},
+{
+"t": "The sore spot moves with the tendon when the foot moves (arc sign)",
+"x": "clinic",
+"sens": 0.42,
+"spec": 0.88,
+"src": 1
+}
+],
+"urgent": 0,
+"why": "The big tendon above the heel took more load than it could adapt to. It got thicker and sore, but it can get strong again.",
+"time": [
+12,
+40
+],
+"helps": [
+[
+"strong_slow",
+0.7,
+"strong"
+],
+[
+"eccentric",
+0.65,
+"strong"
+],
+[
+"load_plan",
+0.6,
+"moderate"
+],
+[
+"teach",
+0.4,
+"moderate"
+],
+[
+"load_less",
+0.35,
+"moderate"
+],
+[
+"insole",
+0.2,
+"moderate"
+],
+[
+"hold",
+0.3,
+"weak"
+],
+[
+"shockwave",
+0,
+"against"
+],
+[
+"injection",
+0.25,
+"weak"
+],
+[
+"antiinf",
+0.1,
+"weak"
+],
+[
+"night_splint",
+0,
+"against"
+],
+[
+"massage_hands",
+0.1,
+"weak"
+],
+[
+"power",
+0.4,
+"expert"
+]
+],
+"avoid": [
+"Full rest for weeks",
+"Injections straight into the tendon",
+"Fast jumps from one sharp load to the next in a flare"
+],
+"knock": [
+[
+"mus:soleus",
+"weak",
+0.4,
+"moderate"
+],
+[
+"mus:medial_head_of_gastrocnemius",
+"weak",
+0.35,
+"moderate"
+],
+[
+"an_ach_rupture",
+"raises",
+0.08,
+"weak"
+],
+[
+"fas:plantar",
+"overload",
+0.1,
+"weak"
+]
+],
+"alike": [
+"an_ach_insert",
+"an_ach_paratenon",
+"an_ach_partial",
+"an_imp_post"
+],
+"src": [
+[
+"Achilles pain, stiffness, and muscle power deficits: midportion Achilles tendinopathy, revision 2024",
+"https://pubmed.ncbi.nlm.nih.gov/39741455/"
+],
+[
+"The utility of clinical measures for the diagnosis of Achilles tendon injuries, meta-analysis, 2014",
+"https://pubmed.ncbi.nlm.nih.gov/25243736/"
+],
+[
+"Corticosteroid injection vs placebo added to exercise therapy for Achilles tendinopathy, trial, 2022",
+"https://pubmed.ncbi.nlm.nih.gov/35816306/"
+]
+]
+},
+{
+"id": "an_ach_early",
+"n": "Freshly irritated Achilles tendon",
+"med": "Reactive Achilles tendinopathy",
+"area": "ankle",
+"st": [
+"ten:achilles"
+],
+"kind": "tendon",
+"freq": 40,
+"who": {
+"child": 0.03,
+"teen": 0.7,
+"young": 1.4,
+"mid": 1.3,
+"fifty": 0.9,
+"old": 0.4,
+"f": 0.85
+},
+"risk": {
+"wh.runner": 3.8,
+"wh.jumper": 2.2,
+"wh.dancer": 2.0,
+"wh.racket": 1.6,
+"ge.antibiotic": 6.0,
+"wh.inactive": 1.1
+},
+"where": {
+"achilles": 0.95,
+"calves": 0.09,
+"heel": 0.07
+},
+"f": {
+"on.load": 0.86,
+"on.gradual": 0.4,
+"on.pop": 0.0,
+"on.fall": 0.01,
+"on.newgear": 0.18,
+"on.twist": 0.01,
+"ti.new": 0.58,
+"ti.weeks": 0.4,
+"ti.long": 0.02,
+"ti.warmsup": 0.54,
+"ti.mornshort": 0.64,
+"ti.nextday": 0.62,
+"ti.back": 0.46,
+"ti.night": 0.09,
+"ti.worsewith": 0.38,
+"sp.finger": 0.34,
+"sp.wide": 0.24,
+"sp.both": 0.26,
+"fe.stiff": 0.58,
+"fe.sharp": 0.28,
+"wo.run": 0.84,
+"wo.jump": 0.74,
+"wo.tiptoe": 0.54,
+"wo.walk": 0.38,
+"wo.firststeps": 0.58,
+"wo.press": 0.82,
+"wo.footup": 0.34,
+"si.tendon": 0.9,
+"si.lump": 0.12,
+"si.swell": 0.3,
+"si.warm": 0.1,
+"si.creak": 0.09,
+"si.wkheelraise": 0.1,
+"si.limp": 0.18,
+"be.rest": 0.72
+},
+"tests": [],
+"urgent": 0,
+"why": "The tendon reacts to a sudden jump in running or jumping. Calming the load down early usually settles it well.",
+"time": [
+3,
+10
+],
+"helps": [
+[
+"load_less",
+0.75,
+"moderate"
+],
+[
+"load_plan",
+0.65,
+"moderate"
+],
+[
+"hold",
+0.4,
+"weak"
+],
+[
+"strong_slow",
+0.55,
+"moderate"
+],
+[
+"insole",
+0.3,
+"weak"
+],
+[
+"cold",
+0.15,
+"weak"
+],
+[
+"antiinf",
+0.15,
+"weak"
+],
+[
+"teach",
+0.4,
+"moderate"
+],
+[
+"stretch",
+-0.1,
+"weak"
+]
+],
+"avoid": [
+"Long stretching of a hot tendon",
+"More hill runs and jumps in the same week"
+],
+"knock": [
+[
+"an_ach_mid",
+"raises",
+0.3,
+"weak"
+],
+[
+"mus:soleus",
+"overload",
+0.2,
+"expert"
+]
+],
+"alike": [
+"an_ach_mid",
+"an_ach_paratenon",
+"an_retrocalc",
+"sn_soleus_strain"
+],
+"src": [
+[
+"Dutch multidisciplinary guideline on Achilles tendinopathy, 2021",
+"https://pubmed.ncbi.nlm.nih.gov/34187784/"
+],
+[
+"Which treatment is most effective for patients with Achilles tendinopathy? Living review of 29 trials, 2021",
+"https://pubmed.ncbi.nlm.nih.gov/32522732/"
+]
+]
+},
+{
+"id": "an_ach_insert",
+"n": "Sore Achilles where it meets the heel",
+"med": "Insertional Achilles tendinopathy",
+"area": "ankle",
+"st": [
+"ten:achilles",
+"bon:calcaneus",
+"bur:retrocalcaneal"
+],
+"kind": "tendon",
+"freq": 68,
+"who": {
+"child": 0.02,
+"teen": 0.25,
+"young": 0.55,
+"mid": 1.4,
+"fifty": 1.7,
+"old": 1.1,
+"f": 0.95
+},
+"risk": {
+"ge.heavy": 2.0,
+"wh.runner": 1.6,
+"wh.stander": 1.4,
+"ge.diabetes": 1.5,
+"ge.antibiotic": 3.0,
+"ge.steroid": 1.6
+},
+"where": {
+"heel": 0.66,
+"achilles": 0.62
+},
+"f": {
+"on.gradual": 0.86,
+"on.load": 0.32,
+"on.sudden": 0.04,
+"on.pop": 0.0,
+"on.newgear": 0.16,
+"on.fall": 0.01,
+"on.twist": 0.01,
+"ti.new": 0.03,
+"ti.weeks": 0.22,
+"ti.long": 0.75,
+"ti.before": 0.4,
+"ti.warmsup": 0.64,
+"ti.mornshort": 0.74,
+"ti.back": 0.52,
+"ti.nextday": 0.56,
+"ti.night": 0.06,
+"sp.finger": 0.54,
+"sp.both": 0.32,
+"fe.stiff": 0.64,
+"wo.firststeps": 0.76,
+"wo.stairsup": 0.54,
+"wo.footup": 0.58,
+"wo.squat": 0.28,
+"wo.run": 0.58,
+"wo.jump": 0.48,
+"wo.tiptoe": 0.4,
+"wo.walk": 0.4,
+"wo.tightshoes": 0.5,
+"wo.press": 0.86,
+"si.tendon": 0.64,
+"si.bony": 0.6,
+"si.lump": 0.54,
+"si.swell": 0.26,
+"si.wkheelraise": 0.18,
+"be.shoesoff": 0.44
+},
+"tests": [],
+"urgent": 0,
+"why": "The tendon is sore right where it joins the heel bone. Pulling the foot far up presses the tendon against the bone and keeps it going.",
+"time": [
+12,
+52
+],
+"helps": [
+[
+"strong_slow",
+0.6,
+"moderate"
+],
+[
+"insole",
+0.4,
+"weak"
+],
+[
+"load_plan",
+0.5,
+"expert"
+],
+[
+"shoes",
+0.45,
+"expert"
+],
+[
+"load_less",
+0.4,
+"expert"
+],
+[
+"eccentric",
+0.4,
+"weak"
+],
+[
+"massage_hands",
+0.25,
+"weak"
+],
+[
+"shockwave",
+0,
+"against"
+],
+[
+"stretch",
+-0.15,
+"expert"
+],
+[
+"injection",
+0.05,
+"weak"
+],
+[
+"surgery",
+0.4,
+"weak"
+],
+[
+"night_splint",
+0,
+"against"
+]
+],
+"avoid": [
+"Heel drops below the step",
+"Hard calf stretching",
+"Stiff heel counters"
+],
+"knock": [
+[
+"mus:soleus",
+"weak",
+0.35,
+"moderate"
+],
+[
+"an_retrocalc",
+"raises",
+0.3,
+"weak"
+],
+[
+"jnt:talocrural",
+"stiff",
+0.15,
+"weak"
+]
+],
+"alike": [
+"an_retrocalc",
+"an_haglund",
+"an_ach_mid",
+"an_enthesitis"
+],
+"src": [
+[
+"Shockwave therapy for midportion and insertional Achilles tendinopathy, systematic review with meta-analysis, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/42063301/"
+],
+[
+"Comparative short-term effectiveness of non-surgical treatments for insertional Achilles tendinopathy, network meta-analysis, 2023",
+"https://pubmed.ncbi.nlm.nih.gov/36750789/"
+],
+[
+"Efficacy of heel lifts for insertional Achilles tendinopathy (LIFTIT), feasibility trial, 2024",
+"https://pubmed.ncbi.nlm.nih.gov/39702889/"
+]
+]
+},
+{
+"id": "an_ach_rupture",
+"n": "Torn Achilles tendon",
+"med": "Acute Achilles tendon rupture",
+"area": "ankle",
+"st": [
+"ten:achilles"
+],
+"kind": "tendon",
+"freq": 15,
+"who": {
+"child": 0.01,
+"teen": 0.1,
+"young": 0.9,
+"mid": 1.8,
+"fifty": 1.2,
+"old": 0.7,
+"f": 0.35
+},
+"risk": {
+"wh.racket": 4.0,
+"wh.jumper": 2.5,
+"wh.kicker": 2.0,
+"ge.antibiotic": 6.0,
+"ge.steroid": 4.0,
+"on.injection": 3.0
+},
+"where": {
+"achilles": 0.88,
+"calves": 0.26,
+"heel": 0.08
+},
+"f": {
+"on.sprint": 0.66,
+"on.twist": 0.16,
+"on.pop": 0.82,
+"on.gradual": 0.01,
+"on.sudden": 0.34,
+"on.load": 0.08,
+"ti.new": 0.84,
+"ti.weeks": 0.12,
+"ti.long": 0.04,
+"ti.before": 0.06,
+"ti.improving": 0.34,
+"ti.warmsup": 0.03,
+"ti.mornshort": 0.14,
+"fe.sharp": 0.68,
+"fe.weak": 0.78,
+"fe.giveway": 0.26,
+"fe.nopain": 0.12,
+"fe.severe": 0.34,
+"sp.finger": 0.3,
+"sp.both": 0.0,
+"wo.tiptoe": 0.9,
+"wo.walk": 0.84,
+"wo.run": 0.95,
+"wo.stairsup": 0.8,
+"wo.press": 0.66,
+"si.wkheelraise": 0.96,
+"si.dent": 0.62,
+"si.swell": 0.66,
+"si.bruise": 0.46,
+"si.limp": 0.9,
+"si.tendon": 0.74,
+"si.noload": 0.26,
+"si.shape": 0.26,
+"si.resist": 0.48,
+"si.muscle": 0.18
+},
+"tests": [
+{
+"t": "Lying face down, squeezing the calf does not move the foot",
+"x": "partner",
+"sens": 0.96,
+"spec": 0.93,
+"src": 0
+},
+{
+"t": "Lying face down with bent knee, the foot hangs lower than the other (Matles)",
+"x": "partner",
+"sens": 0.88,
+"spec": 0.85,
+"src": 0
+},
+{
+"t": "A gap can be felt in the tendon",
+"x": "self",
+"sens": 0.73,
+"spec": 0.89,
+"src": 0
+}
+],
+"urgent": 2,
+"why": "The big tendon above the heel tore, often with a bang like a kick from behind. Pushing off becomes weak or impossible.",
+"time": [
+16,
+40
+],
+"helps": [
+[
+"doctor",
+0.95,
+"strong"
+],
+[
+"protect",
+0.85,
+"strong"
+],
+[
+"strong_slow",
+0.7,
+"moderate"
+],
+[
+"surgery",
+0.7,
+"strong"
+],
+[
+"load_plan",
+0.7,
+"moderate"
+],
+[
+"insole",
+0.4,
+"moderate"
+],
+[
+"power",
+0.35,
+"expert"
+]
+],
+"avoid": [
+"Waiting because you can still walk",
+"Stretching the calf in the first months"
+],
+"knock": [
+[
+"mus:soleus",
+"weak",
+0.7,
+"strong"
+],
+[
+"mus:medial_head_of_gastrocnemius",
+"weak",
+0.7,
+"strong"
+],
+[
+"mus:flexor_hallucis_longus",
+"overload",
+0.3,
+"moderate"
+],
+[
+"sn_dvt",
+"raises",
+0.2,
+"moderate"
+]
+],
+"alike": [
+"sn_calf_tear",
+"an_ach_partial",
+"an_sprain_mild",
+"an_ach_old_rupture"
+],
+"src": [
+[
+"The clinical diagnosis of subcutaneous tear of the Achilles tendon, 174 patients, 1998",
+"https://pubmed.ncbi.nlm.nih.gov/9548122/"
+],
+[
+"Nonoperative or surgical treatment of acute Achilles' tendon rupture, 2022",
+"https://pubmed.ncbi.nlm.nih.gov/35417636/"
+]
+]
+},
+{
+"id": "an_fracture",
+"n": "Broken ankle",
+"med": "Malleolar fracture of the ankle",
+"area": "ankle",
+"st": [
+"bon:fibula",
+"bon:tibia",
+"jnt:talocrural"
+],
+"kind": "bone",
+"freq": 26,
+"who": {
+"child": 0.8,
+"teen": 1.2,
+"young": 0.9,
+"mid": 0.9,
+"fifty": 1.2,
+"old": 1.4,
+"f": 1.2
+},
+"risk": {
+"ge.thinbones": 2.5,
+"ge.steroid": 1.6,
+"ge.heavy": 1.4,
+"ge.smoke": 1.3,
+"wh.contact": 1.4
+},
+"where": {
+"ankleout": 0.72,
+"anklein": 0.4,
+"ankles": 0.24,
+"anklefront": 0.14
+},
+"f": {
+"on.fall": 0.72,
+"on.twist": 0.66,
+"on.pop": 0.42,
+"on.gradual": 0.01,
+"on.sudden": 0.01,
+"on.load": 0.01,
+"ti.new": 0.86,
+"ti.weeks": 0.12,
+"ti.long": 0.02,
+"ti.constant": 0.56,
+"ti.improving": 0.14,
+"ti.night": 0.54,
+"ti.before": 0.06,
+"ti.warmsup": 0.02,
+"fe.severe": 0.62,
+"fe.sharp": 0.62,
+"fe.throb": 0.42,
+"sp.finger": 0.28,
+"sp.both": 0.01,
+"wo.walk": 0.94,
+"wo.everything": 0.58,
+"wo.press": 0.94,
+"wo.uneven": 0.34,
+"si.noload": 0.74,
+"si.swell": 0.95,
+"si.swellfast": 0.74,
+"si.bruise": 0.8,
+"si.bony": 0.86,
+"si.crooked": 0.22,
+"si.shape": 0.32,
+"si.limp": 0.88,
+"si.short": 0.74,
+"be.rest": 0.48,
+"be.support": 0.48
+},
+"tests": [],
+"urgent": 3,
+"why": "One or more of the ankle bones broke. If you could not take four steps or the bone itself is very sore, it needs an X-ray today.",
+"time": [
+12,
+40
+],
+"helps": [
+[
+"emergency",
+0.95,
+"strong"
+],
+[
+"protect",
+0.9,
+"strong"
+],
+[
+"surgery",
+0.6,
+"strong"
+],
+[
+"range",
+0.45,
+"moderate"
+],
+[
+"strong_slow",
+0.45,
+"weak"
+],
+[
+"control",
+0.4,
+"expert"
+],
+[
+"mobil_hands",
+0,
+"against"
+],
+[
+"walk",
+0.4,
+"moderate"
+],
+[
+"fuel",
+0.2,
+"weak"
+]
+],
+"avoid": [
+"Walking on it before an X-ray",
+"Smoking while the bone heals"
+],
+"knock": [
+[
+"an_stiff",
+"raises",
+0.6,
+"strong"
+],
+[
+"mus:soleus",
+"lessuse",
+0.6,
+"strong"
+],
+[
+"an_oa",
+"raises",
+0.3,
+"moderate"
+],
+[
+"sn_dvt",
+"raises",
+0.15,
+"moderate"
+]
+],
+"alike": [
+"an_sprain_severe",
+"an_sprain_high",
+"an_sprain_medial",
+"an_growthplate"
+],
+"src": [
+[
+"Accuracy of Ottawa ankle rules to exclude fractures of the ankle and mid-foot, systematic review, 2003",
+"https://pubmed.ncbi.nlm.nih.gov/12595378/"
+],
+[
+"Rehabilitation for ankle fractures in adults, Cochrane 2024",
+"https://pubmed.ncbi.nlm.nih.gov/39312389/"
+]
+]
+},
+{
+"id": "an_oa",
+"n": "Worn ankle joint",
+"med": "Ankle osteoarthritis",
+"area": "ankle",
+"st": [
+"jnt:talocrural",
+"car:talus",
+"car:tibia"
+],
+"kind": "joint",
+"freq": 36,
+"who": {
+"child": 0.005,
+"teen": 0.02,
+"young": 0.25,
+"mid": 0.9,
+"fifty": 1.7,
+"old": 2.2,
+"f": 0.95
+},
+"risk": {
+"ge.heavy": 1.9,
+"wh.kicker": 1.5,
+"wh.manual": 1.3
+},
+"where": {
+"anklefront": 0.62,
+"ankles": 0.42,
+"ankleout": 0.2,
+"anklein": 0.2
+},
+"f": {
+"on.gradual": 0.9,
+"on.sudden": 0.03,
+"on.pop": 0.0,
+"on.load": 0.12,
+"ti.new": 0.02,
+"ti.weeks": 0.09,
+"ti.long": 0.89,
+"ti.before": 0.44,
+"ti.warmsup": 0.44,
+"ti.mornshort": 0.66,
+"ti.worsewith": 0.56,
+"ti.endday": 0.44,
+"ti.weather": 0.3,
+"ti.comesgoes": 0.36,
+"ti.improving": 0.04,
+"sp.deep": 0.58,
+"sp.finger": 0.14,
+"fe.stiff": 0.82,
+"fe.ache": 0.8,
+"fe.grind": 0.34,
+"fe.sharp": 0.2,
+"fe.giveway": 0.16,
+"wo.firststeps": 0.52,
+"wo.walkfar": 0.78,
+"wo.walk": 0.58,
+"wo.uneven": 0.54,
+"wo.stairsdown": 0.52,
+"wo.squat": 0.34,
+"si.short": 0.76,
+"si.stuck": 0.52,
+"si.jointline": 0.66,
+"si.swell": 0.48,
+"si.shape": 0.22,
+"si.wasted": 0.18,
+"si.limp": 0.38
+},
+"tests": [],
+"urgent": 1,
+"why": "The smooth lining of the ankle has thinned, most often years after a break or bad sprains. Movement and strength still help.",
+"time": [
+8,
+52
+],
+"helps": [
+[
+"strong_slow",
+0.4,
+"weak"
+],
+[
+"aerobic",
+0.35,
+"weak"
+],
+[
+"brace",
+0.35,
+"weak"
+],
+[
+"shoes",
+0.35,
+"weak"
+],
+[
+"weight",
+0.3,
+"weak"
+],
+[
+"injection",
+0.15,
+"weak"
+],
+[
+"painkill",
+0.2,
+"weak"
+],
+[
+"antiinf",
+0.35,
+"moderate"
+],
+[
+"insole",
+0.15,
+"expert"
+],
+[
+"surgery",
+0.6,
+"moderate"
+],
+[
+"range",
+0.25,
+"expert"
+]
+],
+"avoid": [
+"Platelet injections, they did no better than salt water in a good trial"
+],
+"knock": [
+[
+"mus:soleus",
+"weak",
+0.4,
+"moderate"
+],
+[
+"jnt:subtalar",
+"overload",
+0.3,
+"weak"
+],
+[
+"jnt:midfoot",
+"overload",
+0.2,
+"weak"
+]
+],
+"alike": [
+"an_imp_ant",
+"an_ocd",
+"an_stiff",
+"an_subtalar_oa"
+],
+"src": [
+[
+"Platelet-rich plasma injections for the treatment of ankle osteoarthritis, trial, 2023",
+"https://pubmed.ncbi.nlm.nih.gov/37417359/"
+]
+]
+},
+{
+"id": "an_tibpost",
+"n": "Sore tendon at the inner ankle",
+"med": "Tibialis posterior tendinopathy, stage 1",
+"area": "ankle",
+"st": [
+"ten:tibialis_posterior",
+"mus:tibialis_posterior"
+],
+"kind": "tendon",
+"freq": 34,
+"who": {
+"child": 0.05,
+"teen": 0.5,
+"young": 0.8,
+"mid": 1.3,
+"fifty": 1.5,
+"old": 1.0,
+"f": 1.9
+},
+"risk": {
+"ge.heavy": 1.8,
+"ge.diabetes": 1.4,
+"wh.runner": 1.6,
+"wh.stander": 1.7,
+"wh.dancer": 1.8,
+"ge.menopause": 1.3
+},
+"where": {
+"anklein": 0.88,
+"arch": 0.36,
+"shininner": 0.14
+},
+"f": {
+"on.gradual": 0.76,
+"on.load": 0.42,
+"on.fall": 0.02,
+"on.sudden": 0.05,
+"on.pop": 0.01,
+"on.newgear": 0.11,
+"ti.new": 0.1,
+"ti.weeks": 0.4,
+"ti.long": 0.5,
+"ti.worsewith": 0.58,
+"ti.nextday": 0.48,
+"ti.endday": 0.4,
+"ti.mornshort": 0.42,
+"ti.night": 0.07,
+"sp.finger": 0.26,
+"fe.ache": 0.74,
+"fe.sharp": 0.24,
+"fe.tingle": 0.04,
+"fe.numb": 0.02,
+"wo.walkfar": 0.68,
+"wo.stand": 0.58,
+"wo.walk": 0.48,
+"wo.run": 0.64,
+"wo.tiptoe": 0.54,
+"wo.uneven": 0.44,
+"wo.oneleg": 0.38,
+"wo.firststeps": 0.36,
+"wo.press": 0.8,
+"si.tendon": 0.8,
+"si.swell": 0.42,
+"si.flatfoot": 0.3,
+"si.resist": 0.58,
+"si.wkheelraise": 0.24,
+"be.support": 0.42,
+"be.shoesoff": 0.1
+},
+"tests": [],
+"urgent": 1,
+"why": "The tendon that holds up the arch is overloaded. Early strength work and support can stop it from getting worse.",
+"time": [
+8,
+26
+],
+"helps": [
+[
+"strong_slow",
+0.65,
+"moderate"
+],
+[
+"insole",
+0.55,
+"moderate"
+],
+[
+"load_less",
+0.5,
+"expert"
+],
+[
+"brace",
+0.45,
+"weak"
+],
+[
+"load_plan",
+0.5,
+"expert"
+],
+[
+"eccentric",
+0.5,
+"moderate"
+],
+[
+"shoes",
+0.4,
+"expert"
+],
+[
+"stretch",
+0.25,
+"weak"
+],
+[
+"injection",
+-0.2,
+"expert"
+],
+[
+"doctor",
+0.4,
+"expert"
+]
+],
+"avoid": [
+"Long walks in flat, soft shoes",
+"Steroid injections next to the tendon"
+],
+"knock": [
+[
+"an_tibpost_flat",
+"raises",
+0.3,
+"weak"
+],
+[
+"fas:plantar",
+"overload",
+0.2,
+"weak"
+],
+[
+"mus:flexor_hallucis_longus",
+"overload",
+0.2,
+"weak"
+]
+],
+"alike": [
+"an_tibpost_flat",
+"Tarsal tunnel syndrome",
+"ft_accessory_nav",
+"an_fhl"
+],
+"src": [
+[
+"Nonsurgical management of posterior tibial tendon dysfunction with orthoses and resistive exercise, trial, 2009",
+"https://pubmed.ncbi.nlm.nih.gov/19022863/"
+],
+[
+"Exercise for posterior tibial tendon dysfunction: a systematic review, 2018",
+"https://pubmed.ncbi.nlm.nih.gov/30271611/"
+]
+]
+},
+{
+"id": "an_tibpost_flat",
+"n": "Arch that is dropping in an adult",
+"med": "Progressive collapsing foot, tibialis posterior dysfunction stage 2 or later",
+"area": "ankle",
+"st": [
+"ten:tibialis_posterior",
+"lig:spring",
+"jnt:talonavicular",
+"jnt:subtalar"
+],
+"kind": "tendon",
+"freq": 23,
+"who": {
+"child": 0.01,
+"teen": 0.02,
+"young": 0.2,
+"mid": 0.9,
+"fifty": 1.7,
+"old": 1.9,
+"f": 2.4
+},
+"risk": {
+"ge.heavy": 2.4,
+"ge.diabetes": 1.8,
+"ge.steroid": 1.6,
+"wh.stander": 1.4
+},
+"where": {
+"anklein": 0.72,
+"arch": 0.42,
+"ankleout": 0.28
+},
+"f": {
+"on.gradual": 0.9,
+"on.sudden": 0.02,
+"on.fall": 0.02,
+"on.pop": 0.02,
+"on.load": 0.12,
+"ti.new": 0.01,
+"ti.weeks": 0.09,
+"ti.long": 0.9,
+"ti.worsewith": 0.66,
+"ti.endday": 0.58,
+"ti.worsening": 0.26,
+"ti.improving": 0.03,
+"ti.mornshort": 0.36,
+"ti.warmsup": 0.14,
+"sp.wide": 0.52,
+"sp.finger": 0.1,
+"sp.both": 0.22,
+"fe.ache": 0.8,
+"fe.weak": 0.48,
+"fe.heavy": 0.24,
+"fe.sharp": 0.14,
+"wo.walkfar": 0.84,
+"wo.stand": 0.72,
+"wo.walk": 0.66,
+"wo.tiptoe": 0.72,
+"wo.uneven": 0.64,
+"wo.stairsup": 0.44,
+"wo.oneleg": 0.6,
+"si.flatfoot": 0.94,
+"si.shape": 0.66,
+"si.wkheelraise": 0.78,
+"si.swell": 0.48,
+"si.tendon": 0.48,
+"si.limp": 0.38,
+"be.support": 0.52
+},
+"tests": [],
+"urgent": 1,
+"why": "The tendon and ligaments under the arch have stretched, so the heel tips and the arch sinks. Support matters as much as strength.",
+"time": [
+16,
+52
+],
+"helps": [
+[
+"insole",
+0.6,
+"moderate"
+],
+[
+"brace",
+0.6,
+"moderate"
+],
+[
+"strong_slow",
+0.5,
+"moderate"
+],
+[
+"shoes",
+0.5,
+"expert"
+],
+[
+"doctor",
+0.7,
+"expert"
+],
+[
+"weight",
+0.3,
+"weak"
+],
+[
+"surgery",
+0.55,
+"moderate"
+],
+[
+"stretch",
+0.2,
+"weak"
+],
+[
+"injection",
+-0.3,
+"expert"
+]
+],
+"avoid": [
+"Barefoot walking on hard floors for long",
+"Waiting while the shape changes"
+],
+"knock": [
+[
+"jnt:subtalar",
+"stiff",
+0.4,
+"moderate"
+],
+[
+"an_oa",
+"raises",
+0.2,
+"weak"
+],
+[
+"mus:soleus",
+"tight",
+0.35,
+"weak"
+],
+[
+"ft_bunion",
+"raises",
+0.15,
+"weak"
+],
+[
+"jnt:knee",
+"overload",
+0.1,
+"weak"
+]
+],
+"alike": [
+"an_tibpost",
+"ft_flat_adult",
+"ft_midfoot_oa",
+"ft_charcot"
+],
+"src": [
+[
+"Exercise for posterior tibial tendon dysfunction: a systematic review, 2018",
+"https://pubmed.ncbi.nlm.nih.gov/30271611/"
+],
+[
+"Nonsurgical management of posterior tibial tendon dysfunction with orthoses and resistive exercise, trial, 2009",
+"https://pubmed.ncbi.nlm.nih.gov/19022863/"
+],
+[
+"Exercise therapy on adult flexible flatfoot: a network meta-analysis of trials, 2024",
+"https://pubmed.ncbi.nlm.nih.gov/39261538/"
+]
+]
+},
+{
+"id": "an_peroneal",
+"n": "Sore tendons at the outer ankle",
+"med": "Peroneal tendinopathy",
+"area": "ankle",
+"st": [
+"ten:fibularis_longus",
+"ten:fibularis_brevis",
+"mus:fibularis_longus"
+],
+"kind": "tendon",
+"freq": 34,
+"who": {
+"child": 0.05,
+"teen": 0.9,
+"young": 1.2,
+"mid": 1.2,
+"fifty": 1.0,
+"old": 0.7
+},
+"risk": {
+"wh.runner": 2.0,
+"wh.dancer": 2.0,
+"wh.kicker": 1.6,
+"wh.jumper": 1.3
+},
+"where": {
+"ankleout": 0.82,
+"footside": 0.38,
+"shinouter": 0.2
+},
+"f": {
+"on.gradual": 0.6,
+"on.twist": 0.26,
+"on.load": 0.5,
+"on.fall": 0.03,
+"on.sudden": 0.05,
+"on.newgear": 0.14,
+"ti.new": 0.14,
+"ti.weeks": 0.42,
+"ti.long": 0.44,
+"ti.warmsup": 0.42,
+"ti.nextday": 0.5,
+"ti.worsewith": 0.46,
+"ti.mornshort": 0.38,
+"ti.night": 0.05,
+"ti.improving": 0.14,
+"sp.finger": 0.24,
+"sp.both": 0.07,
+"fe.ache": 0.68,
+"fe.sharp": 0.26,
+"fe.giveway": 0.14,
+"fe.tight": 0.28,
+"wo.uneven": 0.66,
+"wo.run": 0.66,
+"wo.pivot": 0.52,
+"wo.walkfar": 0.46,
+"wo.tiptoe": 0.42,
+"wo.stand": 0.26,
+"wo.press": 0.8,
+"si.tendon": 0.82,
+"si.swell": 0.32,
+"si.bruise": 0.02,
+"si.resist": 0.66,
+"si.stretchhurt": 0.56,
+"si.jointline": 0.1,
+"be.support": 0.34
+},
+"tests": [],
+"urgent": 0,
+"why": "The two tendons that run behind the outer ankle bone are irritated by load, uneven ground or an old sprain.",
+"time": [
+6,
+20
+],
+"helps": [
+[
+"strong_slow",
+0.6,
+"weak"
+],
+[
+"control",
+0.45,
+"weak"
+],
+[
+"load_less",
+0.5,
+"expert"
+],
+[
+"load_plan",
+0.5,
+"expert"
+],
+[
+"brace",
+0.35,
+"expert"
+],
+[
+"insole",
+0.3,
+"weak"
+],
+[
+"shoes",
+0.35,
+"expert"
+],
+[
+"tape",
+0.2,
+"expert"
+],
+[
+"injection",
+0.1,
+"weak"
+],
+[
+"mobil_hands",
+0.15,
+"weak"
+]
+],
+"avoid": [
+"Running on sloped roads during a flare"
+],
+"knock": [
+[
+"mus:fibularis_longus",
+"weak",
+0.35,
+"weak"
+],
+[
+"an_cai",
+"raises",
+0.15,
+"weak"
+]
+],
+"alike": [
+"an_sprain_mild",
+"an_peroneal_tear",
+"an_cai",
+"an_sinus_tarsi"
+],
+"src": []
+}
+]

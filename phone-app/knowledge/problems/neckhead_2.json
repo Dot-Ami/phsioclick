@@ -1,0 +1,1799 @@
+[
+ {
+  "id": "nk_suboccipital",
+  "n": "Sore muscles at the skull base",
+  "med": "Suboccipital myofascial pain",
+  "area": "neck",
+  "st": [
+   "mus:rectus_posterior_major_capitis",
+   "mus:obliquus_inferior_capitis",
+   "mus:rectus_posterior_minor_capitis",
+   "mus:obliquus_superior_capitis"
+  ],
+  "kind": "muscle",
+  "freq": 14,
+  "who": {
+   "child": 0.1,
+   "teen": 0.8,
+   "young": 1.25,
+   "mid": 1.25,
+   "fifty": 1.0,
+   "old": 0.5,
+   "f": 1.25
+  },
+  "risk": {
+   "wh.desk": 1.5,
+   "wh.cyclist": 1.6
+  },
+  "where": {
+   "skullbase": 0.95,
+   "neck:back": 0.34,
+   "head": 0.24,
+   "temple": 0.12
+  },
+  "f": {
+   "wo.press": 0.8,
+   "wo.lookdown": 0.58,
+   "wo.lookup": 0.32,
+   "wo.turnneck": 0.45,
+   "wo.type": 0.36,
+   "wo.sit": 0.42,
+   "wo.exert": 0.03,
+   "si.muscle": 0.76,
+   "si.short": 0.22,
+   "si.stuck": 0.05,
+   "si.fullfree": 0.56,
+   "sp.head": 0.62,
+   "sp.both": 0.62,
+   "sp.finger": 0.36,
+   "sp.shoulderblade": 0.05,
+   "sp.belowelbow": 0.01,
+   "fe.tight": 0.74,
+   "fe.ache": 0.66,
+   "fe.knot": 0.45,
+   "fe.pressure": 0.32,
+   "fe.throb": 0.1,
+   "fe.electric": 0.04,
+   "fe.severe": 0.05,
+   "on.posture": 0.5,
+   "on.gradual": 0.55,
+   "on.fall": 0.08,
+   "ti.long": 0.52,
+   "ti.endday": 0.46,
+   "ti.stress": 0.45,
+   "be.press": 0.68,
+   "be.heat": 0.45,
+   "be.move": 0.4,
+   "ge.dizzy": 0.08,
+   "ge.headnew": 0.04
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "The small muscles under the skull hold the head up while you look at a screen or poke the chin forward. They get sore and can spread an ache over the head.",
+  "time": [
+   3,
+   12
+  ],
+  "helps": [
+   [
+    "strong_slow",
+    0.35,
+    "weak"
+   ],
+   [
+    "control",
+    0.4,
+    "weak"
+   ],
+   [
+    "range",
+    0.3,
+    "weak"
+   ],
+   [
+    "press",
+    0.25,
+    "weak"
+   ],
+   [
+    "massage_hands",
+    0.2,
+    "weak"
+   ],
+   [
+    "mobil_hands",
+    0.25,
+    "weak"
+   ],
+   [
+    "habit",
+    0.3,
+    "weak"
+   ],
+   [
+    "heat",
+    0.2,
+    "weak"
+   ],
+   [
+    "needle",
+    0.15,
+    "weak"
+   ],
+   [
+    "setup",
+    0.12,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Hard thrusts to the top of the neck"
+  ],
+  "knock": [
+   [
+    "hd_tension_some",
+    "raises",
+    0.3,
+    "moderate"
+   ],
+   [
+    "hd_neck",
+    "raises",
+    0.25,
+    "weak"
+   ],
+   [
+    "mus:longus_capitis",
+    "weak",
+    0.35,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "hd_neck",
+   "hd_tension_some",
+   "Occipital neuralgia",
+   "nk_vertebral_tear"
+  ],
+  "src": [
+   [
+    "Neck Pain: Revision 2017, clinical practice guidelines, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/28666405/"
+   ],
+   [
+    "Exercises for mechanical neck disorders, Cochrane review, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/25629215/"
+   ]
+  ]
+ },
+ {
+  "id": "nk_deep_weak",
+  "n": "Neck that tires quickly",
+  "med": "Neck pain with movement coordination impairment (weak deep neck muscles)",
+  "area": "neck",
+  "st": [
+   "mus:longus_colli",
+   "mus:longus_capitis",
+   "mus:multifidus_colli",
+   "mus:semispinalis_colli"
+  ],
+  "kind": "muscle",
+  "freq": 15,
+  "who": {
+   "child": 0.1,
+   "teen": 0.8,
+   "young": 1.3,
+   "mid": 1.2,
+   "fifty": 0.9,
+   "old": 0.7,
+   "f": 1.35
+  },
+  "risk": {
+   "wh.inactive": 1.6,
+   "wh.desk": 1.4
+  },
+  "where": {
+   "neck:back": 0.75,
+   "neck:front": 0.3,
+   "trapezius": 0.35,
+   "skullbase": 0.28
+  },
+  "f": {
+   "fe.heavy": 0.72,
+   "fe.weak": 0.6,
+   "fe.ache": 0.6,
+   "fe.tight": 0.42,
+   "fe.sharp": 0.12,
+   "fe.click": 0.35,
+   "fe.loose": 0.16,
+   "fe.tingle": 0.06,
+   "wo.lookdown": 0.56,
+   "wo.sit": 0.58,
+   "wo.situp": 0.35,
+   "wo.turnneck": 0.3,
+   "wo.lookup": 0.36,
+   "wo.lift": 0.38,
+   "wo.press": 0.25,
+   "si.fullfree": 0.8,
+   "si.short": 0.1,
+   "si.stuck": 0.01,
+   "si.hyper": 0.25,
+   "sp.head": 0.28,
+   "sp.both": 0.66,
+   "sp.wide": 0.6,
+   "on.fall": 0.22,
+   "on.gradual": 0.6,
+   "on.woke": 0.02,
+   "ti.worsewith": 0.82,
+   "ti.endday": 0.66,
+   "ti.long": 0.75,
+   "ti.minutes": 0.5,
+   "ti.new": 0.05,
+   "be.lie": 0.7,
+   "be.support": 0.42,
+   "be.rest": 0.62,
+   "ge.dizzy": 0.1
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "The deep muscles that steady the neck give up early, so the bigger outer muscles take over and ache. This responds well to patient training.",
+  "time": [
+   6,
+   16
+  ],
+  "helps": [
+   [
+    "control",
+    0.55,
+    "moderate"
+   ],
+   [
+    "endur",
+    0.5,
+    "moderate"
+   ],
+   [
+    "strong_slow",
+    0.5,
+    "moderate"
+   ],
+   [
+    "hold",
+    0.4,
+    "weak"
+   ],
+   [
+    "teach",
+    0.25,
+    "expert"
+   ],
+   [
+    "mobil_hands",
+    0.15,
+    "weak"
+   ],
+   [
+    "stretch",
+    0.05,
+    "weak"
+   ],
+   [
+    "brace",
+    -0.25,
+    "expert"
+   ],
+   [
+    "habit",
+    0.25,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Hard stretching of a neck that is already very mobile"
+  ],
+  "knock": [
+   [
+    "mus:sternocleidomastoid",
+    "overload",
+    0.5,
+    "moderate"
+   ],
+   [
+    "mus:scalenus_anterior",
+    "overload",
+    0.45,
+    "moderate"
+   ],
+   [
+    "mus:descending_part_of_trapezius",
+    "overload",
+    0.35,
+    "weak"
+   ],
+   [
+    "hd_neck",
+    "raises",
+    0.25,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "nk_ordinary_long",
+   "nk_whip_long",
+   "nk_upper_loose",
+   "nk_desk"
+  ],
+  "src": [
+   [
+    "The effect of craniocervical flexor exercise on chronic neck pain, meta-analysis, 2026",
+    "https://pubmed.ncbi.nlm.nih.gov/42348285/"
+   ],
+   [
+    "Neck Pain: Revision 2017, clinical practice guidelines, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/28666405/"
+   ],
+   [
+    "Exercises for mechanical neck disorders, Cochrane review, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/25629215/"
+   ]
+  ]
+ },
+ {
+  "id": "nk_scm",
+  "n": "Sore front-side neck cord",
+  "med": "Sternocleidomastoid myofascial pain",
+  "area": "neck",
+  "st": [
+   "mus:sternocleidomastoid"
+  ],
+  "kind": "muscle",
+  "freq": 8,
+  "who": {
+   "child": 0.2,
+   "teen": 0.9,
+   "young": 1.4,
+   "mid": 1.2,
+   "fifty": 0.8,
+   "old": 0.4,
+   "f": 1.15
+  },
+  "risk": {
+   "wh.swimmer": 1.6,
+   "wh.contact": 1.5
+  },
+  "where": {
+   "neck:front": 0.9,
+   "skullbase": 0.2,
+   "temple": 0.14,
+   "jaw": 0.12,
+   "collarbone": 0.12
+  },
+  "f": {
+   "si.muscle": 0.86,
+   "si.stretchhurt": 0.55,
+   "si.resist": 0.55,
+   "si.lump": 0.07,
+   "si.swell": 0.05,
+   "si.fullfree": 0.55,
+   "si.short": 0.26,
+   "si.jointline": 0.03,
+   "wo.press": 0.86,
+   "wo.turnneck": 0.66,
+   "wo.lookup": 0.4,
+   "wo.lookdown": 0.14,
+   "wo.situp": 0.35,
+   "wo.rollbed": 0.26,
+   "wo.chew": 0.05,
+   "wo.nothing": 0.02,
+   "sp.head": 0.36,
+   "sp.jaw": 0.24,
+   "sp.both": 0.14,
+   "sp.belowelbow": 0.01,
+   "fe.tight": 0.66,
+   "fe.ache": 0.6,
+   "fe.knot": 0.45,
+   "fe.throb": 0.06,
+   "fe.severe": 0.04,
+   "on.load": 0.3,
+   "on.woke": 0.18,
+   "on.ill": 0.05,
+   "on.fall": 0.12,
+   "ti.new": 0.36,
+   "ti.constant": 0.04,
+   "ge.fever": 0.01,
+   "ge.dizzy": 0.1,
+   "ge.headnew": 0.06
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "The strap that turns the head is sore from holding, coughing, sit-ups or a quick turn. It hurts when you squeeze it or lift your head off a pillow.",
+  "time": [
+   2,
+   8
+  ],
+  "helps": [
+   [
+    "range",
+    0.35,
+    "weak"
+   ],
+   [
+    "strong_light",
+    0.4,
+    "weak"
+   ],
+   [
+    "control",
+    0.35,
+    "weak"
+   ],
+   [
+    "press",
+    0.2,
+    "weak"
+   ],
+   [
+    "heat",
+    0.2,
+    "expert"
+   ],
+   [
+    "load_less",
+    0.35,
+    "expert"
+   ],
+   [
+    "needle",
+    0.05,
+    "weak"
+   ],
+   [
+    "stretch",
+    0.15,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Deep pressing on the front of the neck, where the artery runs"
+  ],
+  "knock": [
+   [
+    "mus:scalenus_anterior",
+    "overload",
+    0.3,
+    "weak"
+   ],
+   [
+    "hd_neck",
+    "raises",
+    0.15,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "nk_gland",
+   "nk_carotid_tear",
+   "hd_jaw_muscle",
+   "nk_scalene"
+  ],
+  "src": [
+   [
+    "Neck Pain: Revision 2017, clinical practice guidelines, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/28666405/"
+   ]
+  ]
+ },
+ {
+  "id": "nk_splenius",
+  "n": "Sore head-turning muscle",
+  "med": "Splenius capitis and cervicis myofascial pain",
+  "area": "neck",
+  "st": [
+   "mus:splenius_capitis",
+   "mus:splenius_colli",
+   "mus:semispinalis_colli"
+  ],
+  "kind": "muscle",
+  "freq": 8,
+  "who": {
+   "child": 0.1,
+   "teen": 0.8,
+   "young": 1.3,
+   "mid": 1.2,
+   "fifty": 0.95,
+   "old": 0.5
+  },
+  "risk": {
+   "wh.driver": 1.5,
+   "wh.cyclist": 1.5,
+   "wh.hands": 1.4
+  },
+  "where": {
+   "neck:back": 0.86,
+   "skullbase": 0.4,
+   "head": 0.18,
+   "trap-upper": 0.24
+  },
+  "f": {
+   "si.muscle": 0.84,
+   "si.stretchhurt": 0.62,
+   "si.resist": 0.45,
+   "si.jointline": 0.07,
+   "si.short": 0.32,
+   "si.stuck": 0.04,
+   "si.fullfree": 0.5,
+   "wo.turnneck": 0.72,
+   "wo.lookdown": 0.52,
+   "wo.lookup": 0.26,
+   "wo.press": 0.82,
+   "wo.sit": 0.35,
+   "wo.lift": 0.15,
+   "sp.head": 0.42,
+   "sp.shoulderblade": 0.08,
+   "sp.finger": 0.42,
+   "sp.both": 0.22,
+   "sp.belowelbow": 0.01,
+   "fe.tight": 0.66,
+   "fe.ache": 0.66,
+   "fe.knot": 0.55,
+   "fe.sharp": 0.24,
+   "fe.stiff": 0.42,
+   "on.posture": 0.46,
+   "on.woke": 0.22,
+   "on.gradual": 0.4,
+   "on.fall": 0.08,
+   "ti.weeks": 0.42,
+   "ti.long": 0.26,
+   "be.press": 0.58,
+   "be.heat": 0.5,
+   "be.stretch": 0.36
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "The muscle that turns the head to its own side got overworked, for example by a screen placed off to one side.",
+  "time": [
+   2,
+   8
+  ],
+  "helps": [
+   [
+    "strong_slow",
+    0.4,
+    "weak"
+   ],
+   [
+    "range",
+    0.4,
+    "weak"
+   ],
+   [
+    "press",
+    0.2,
+    "weak"
+   ],
+   [
+    "massage_hands",
+    0.18,
+    "weak"
+   ],
+   [
+    "needle",
+    0.18,
+    "weak"
+   ],
+   [
+    "heat",
+    0.22,
+    "weak"
+   ],
+   [
+    "setup",
+    0.15,
+    "expert"
+   ],
+   [
+    "posture_vary",
+    0.25,
+    "expert"
+   ],
+   [
+    "stretch",
+    0.12,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Working for hours with the head turned to one side"
+  ],
+  "knock": [
+   [
+    "jnt:cervical_facet",
+    "stiff",
+    0.25,
+    "weak"
+   ],
+   [
+    "mus:levator_scapulae",
+    "overload",
+    0.25,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "nk_levator",
+   "nk_facet",
+   "nk_suboccipital"
+  ],
+  "src": [
+   [
+    "Dry needling versus physical modalities for trigger points in neck pain, meta-analysis, 2025",
+    "https://pubmed.ncbi.nlm.nih.gov/41316611/"
+   ]
+  ]
+ },
+ {
+  "id": "nk_scalene",
+  "n": "Sore side-of-neck muscle",
+  "med": "Scalene myofascial pain",
+  "area": "neck",
+  "st": [
+   "mus:scalenus_anterior",
+   "mus:scalenus_medius",
+   "mus:scalenus_posterior"
+  ],
+  "kind": "muscle",
+  "freq": 8,
+  "who": {
+   "child": 0.05,
+   "teen": 0.7,
+   "young": 1.3,
+   "mid": 1.3,
+   "fifty": 0.9,
+   "old": 0.5,
+   "f": 1.2
+  },
+  "risk": {
+   "wh.swimmer": 1.5,
+   "wh.manual": 1.3,
+   "wh.lifter": 1.3
+  },
+  "where": {
+   "neck:front": 0.76,
+   "trapezius": 0.35,
+   "collarbone": 0.22,
+   "chest-upper": 0.18,
+   "back-infraspinatus": 0.12
+  },
+  "f": {
+   "si.muscle": 0.74,
+   "si.stretchhurt": 0.6,
+   "si.resist": 0.3,
+   "si.fullfree": 0.54,
+   "si.short": 0.24,
+   "si.numbpatch": 0.04,
+   "si.necktilt": 0.08,
+   "wo.press": 0.8,
+   "wo.turnneck": 0.42,
+   "wo.lookup": 0.36,
+   "wo.lift": 0.45,
+   "wo.overhead": 0.26,
+   "wo.breath": 0.16,
+   "wo.cough": 0.15,
+   "sp.upperarm": 0.36,
+   "sp.chest": 0.26,
+   "sp.shoulderblade": 0.32,
+   "sp.belowelbow": 0.2,
+   "sp.thumbside": 0.14,
+   "sp.head": 0.04,
+   "sp.both": 0.14,
+   "fe.tight": 0.62,
+   "fe.ache": 0.64,
+   "fe.tingle": 0.24,
+   "fe.numb": 0.07,
+   "fe.knot": 0.4,
+   "fe.heavy": 0.24,
+   "on.gradual": 0.46,
+   "on.load": 0.34,
+   "on.fall": 0.12,
+   "ti.long": 0.42,
+   "be.press": 0.36,
+   "be.support": 0.26,
+   "be.handhead": 0.08
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "The muscles on the side of the neck that also lift the top ribs are sore. The arm nerves pass between them, so the arm can ache a little too.",
+  "time": [
+   3,
+   14
+  ],
+  "helps": [
+   [
+    "strong_light",
+    0.35,
+    "weak"
+   ],
+   [
+    "range",
+    0.3,
+    "weak"
+   ],
+   [
+    "breathing",
+    0.25,
+    "weak"
+   ],
+   [
+    "stretch",
+    0.2,
+    "weak"
+   ],
+   [
+    "load_less",
+    0.35,
+    "expert"
+   ],
+   [
+    "heat",
+    0.15,
+    "expert"
+   ],
+   [
+    "massage_hands",
+    0.15,
+    "weak"
+   ],
+   [
+    "needle",
+    0.02,
+    "expert"
+   ],
+   [
+    "control",
+    0.3,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Heavy bags hanging from the sore side",
+   "Hard pressing above the collarbone"
+  ],
+  "knock": [
+   [
+    "nk_first_rib",
+    "raises",
+    0.2,
+    "expert"
+   ],
+   [
+    "nrv:brachial_plexus",
+    "sore",
+    0.2,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "Thoracic outlet syndrome",
+   "Cervical nerve root pain C6",
+   "nk_first_rib",
+   "nk_scm"
+  ],
+  "src": [
+   [
+    "Neck Pain: Revision 2017, clinical practice guidelines, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/28666405/"
+   ]
+  ]
+ },
+ {
+  "id": "nk_strain",
+  "n": "Pulled neck muscle",
+  "med": "Acute cervical muscle strain",
+  "area": "neck",
+  "st": [
+   "mus:splenius_capitis",
+   "mus:semispinalis_colli",
+   "mus:sternocleidomastoid",
+   "mus:descending_part_of_trapezius"
+  ],
+  "kind": "muscle",
+  "freq": 20,
+  "who": {
+   "child": 0.4,
+   "teen": 1.7,
+   "young": 1.8,
+   "mid": 1.0,
+   "fifty": 0.6,
+   "old": 0.25,
+   "f": 0.8
+  },
+  "risk": {
+   "wh.lifter": 2.0,
+   "wh.contact": 3.0,
+   "wh.manual": 1.6,
+   "wh.climber": 1.4
+  },
+  "where": {
+   "neck:back": 0.75,
+   "trapezius": 0.45,
+   "neck:front": 0.18,
+   "trap-upper": 0.25
+  },
+  "f": {
+   "on.lift": 0.52,
+   "on.twist": 0.26,
+   "on.load": 0.42,
+   "on.fall": 0.18,
+   "on.pop": 0.12,
+   "on.gradual": 0.04,
+   "on.woke": 0.08,
+   "on.posture": 0.03,
+   "si.muscle": 0.84,
+   "si.resist": 0.72,
+   "si.stretchhurt": 0.7,
+   "si.jointline": 0.08,
+   "si.bony": 0.03,
+   "si.short": 0.45,
+   "si.fullfree": 0.34,
+   "si.bruise": 0.03,
+   "wo.turnneck": 0.76,
+   "wo.lift": 0.55,
+   "wo.press": 0.75,
+   "wo.lookdown": 0.42,
+   "wo.lookup": 0.38,
+   "wo.push": 0.24,
+   "sp.head": 0.1,
+   "sp.none": 0.62,
+   "sp.both": 0.14,
+   "sp.belowelbow": 0.02,
+   "fe.sharp": 0.48,
+   "fe.tight": 0.56,
+   "fe.stiff": 0.5,
+   "fe.tingle": 0.02,
+   "ti.new": 0.78,
+   "ti.long": 0.02,
+   "ti.improving": 0.55,
+   "be.rest": 0.6,
+   "be.heat": 0.4
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "One hard effort or quick turn overstretched some muscle fibres. They heal well when you keep the neck moving and add load step by step.",
+  "time": [
+   1,
+   5
+  ],
+  "helps": [
+   [
+    "load_less",
+    0.45,
+    "expert"
+   ],
+   [
+    "range",
+    0.4,
+    "weak"
+   ],
+   [
+    "strong_light",
+    0.4,
+    "weak"
+   ],
+   [
+    "load_plan",
+    0.45,
+    "expert"
+   ],
+   [
+    "heat",
+    0.2,
+    "weak"
+   ],
+   [
+    "cold",
+    0.1,
+    "weak"
+   ],
+   [
+    "antiinf",
+    0.2,
+    "weak"
+   ],
+   [
+    "watch",
+    0.55,
+    "expert"
+   ],
+   [
+    "massage_hands",
+    0.1,
+    "weak"
+   ],
+   [
+    "brace",
+    -0.1,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Going straight back to max lifts or tackles"
+  ],
+  "knock": [
+   [
+    "mus:descending_part_of_trapezius",
+    "tight",
+    0.35,
+    "weak"
+   ],
+   [
+    "nk_ordinary_new",
+    "raises",
+    0.1,
+    "expert"
+   ]
+  ],
+  "alike": [
+   "nk_ordinary_new",
+   "nk_whip_new",
+   "nk_wry",
+   "nk_fracture"
+  ],
+  "src": [
+   [
+    "Neck Pain: Revision 2017, clinical practice guidelines, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/28666405/"
+   ]
+  ]
+ },
+ {
+  "id": "nk_first_rib",
+  "n": "Stiff or sore top rib",
+  "med": "First rib dysfunction",
+  "area": "neck",
+  "st": [
+   "jnt:first_costovertebral",
+   "bon:rib_1",
+   "mus:scalenus_anterior",
+   "mus:scalenus_medius"
+  ],
+  "kind": "joint",
+  "freq": 8,
+  "who": {
+   "child": 0.05,
+   "teen": 0.8,
+   "young": 1.5,
+   "mid": 1.2,
+   "fifty": 0.8,
+   "old": 0.4,
+   "f": 1.1
+  },
+  "risk": {
+   "wh.swimmer": 2.0,
+   "wh.thrower": 1.6,
+   "wh.rower": 2.0,
+   "wh.lifter": 1.4
+  },
+  "where": {
+   "trapezius": 0.72,
+   "neck:front": 0.36,
+   "collarbone": 0.32,
+   "neck:back": 0.36,
+   "trap-upper": 0.3
+  },
+  "f": {
+   "wo.breath": 0.38,
+   "wo.cough": 0.24,
+   "wo.turnneck": 0.52,
+   "wo.overhead": 0.5,
+   "wo.lift": 0.42,
+   "wo.lookup": 0.24,
+   "wo.press": 0.78,
+   "wo.lieonit": 0.26,
+   "si.bony": 0.4,
+   "si.jointline": 0.3,
+   "si.muscle": 0.36,
+   "si.short": 0.42,
+   "si.fullfree": 0.4,
+   "si.stuck": 0.14,
+   "sp.shoulder": 0.32,
+   "sp.upperarm": 0.2,
+   "sp.belowelbow": 0.12,
+   "sp.shoulderblade": 0.28,
+   "sp.chest": 0.16,
+   "sp.head": 0.08,
+   "sp.both": 0.06,
+   "fe.sharp": 0.42,
+   "fe.ache": 0.62,
+   "fe.tight": 0.42,
+   "fe.tingle": 0.18,
+   "on.load": 0.32,
+   "on.gradual": 0.4,
+   "on.lift": 0.22,
+   "on.fall": 0.16,
+   "ti.weeks": 0.42,
+   "ti.long": 0.42,
+   "be.stretch": 0.24
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "The joint of the top rib, deep under the top of the shoulder, seems stiff or sore. Therapists see it often, but tests for it are not well proven.",
+  "time": [
+   2,
+   12
+  ],
+  "helps": [
+   [
+    "mobil_hands",
+    0.25,
+    "weak"
+   ],
+   [
+    "mobil_self",
+    0.2,
+    "expert"
+   ],
+   [
+    "manip",
+    0.1,
+    "weak"
+   ],
+   [
+    "range",
+    0.3,
+    "expert"
+   ],
+   [
+    "breathing",
+    0.2,
+    "expert"
+   ],
+   [
+    "strong_slow",
+    0.35,
+    "expert"
+   ],
+   [
+    "load_less",
+    0.35,
+    "expert"
+   ],
+   [
+    "massage_hands",
+    0.1,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Heavy shrugs and overhead lifts while a deep breath hurts"
+  ],
+  "knock": [
+   [
+    "mus:scalenus_medius",
+    "tight",
+    0.4,
+    "weak"
+   ],
+   [
+    "jnt:cervicothoracic",
+    "stiff",
+    0.35,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "nk_trapezius",
+   "nk_scalene",
+   "Stress fracture of the first rib",
+   "Thoracic outlet syndrome"
+  ],
+  "src": [
+   [
+    "First rib dysfunction in patients with neck and shoulder pain, Delphi study, 2021",
+    "https://pubmed.ncbi.nlm.nih.gov/32956019/"
+   ]
+  ]
+ },
+ {
+  "id": "nk_inflam",
+  "n": "Inflamed neck joints from rheumatic disease",
+  "med": "Neck involvement in rheumatoid arthritis or axial spondyloarthritis",
+  "area": "neck",
+  "st": [
+   "jnt:atlantoaxial",
+   "jnt:cervical_facet",
+   "sys:immune"
+  ],
+  "kind": "immune",
+  "freq": 4,
+  "who": {
+   "child": 0.1,
+   "teen": 0.4,
+   "young": 1.2,
+   "mid": 1.3,
+   "fifty": 1.2,
+   "old": 0.6,
+   "f": 1.1
+  },
+  "risk": {
+   "ge.family": 4,
+   "ge.rash": 4,
+   "ge.eye": 6,
+   "ge.bowel": 4,
+   "ge.smoke": 1.6,
+   "ge.steroid": 5
+  },
+  "where": {
+   "neck:back": 0.8,
+   "skullbase": 0.45,
+   "trapezius": 0.2,
+   "lower-back": 0.2
+  },
+  "f": {
+   "ti.mornlong": 0.68,
+   "ti.mornshort": 0.15,
+   "ti.night": 0.52,
+   "ti.warmsup": 0.62,
+   "ti.long": 0.9,
+   "ti.new": 0.02,
+   "ti.comesgoes": 0.5,
+   "be.move": 0.68,
+   "be.rest": 0.12,
+   "be.antiinf": 0.62,
+   "be.heat": 0.36,
+   "sp.many": 0.72,
+   "sp.both": 0.66,
+   "sp.head": 0.36,
+   "sp.belowelbow": 0.06,
+   "si.short": 0.6,
+   "si.stuck": 0.4,
+   "si.fullfree": 0.2,
+   "si.swell": 0.3,
+   "si.muscle": 0.16,
+   "wo.turnneck": 0.68,
+   "wo.lookup": 0.46,
+   "wo.lookdown": 0.24,
+   "fe.stiff": 0.88,
+   "fe.ache": 0.7,
+   "fe.grind": 0.24,
+   "on.gradual": 0.85,
+   "on.fall": 0.01,
+   "on.posture": 0.05,
+   "ge.tired": 0.58,
+   "ge.sleepbad": 0.48
+  },
+  "tests": [],
+  "urgent": 1,
+  "why": "The body's defence system inflames the joints, also in the neck. Long morning stiffness that eases with moving is the hint, and medicine can calm the cause.",
+  "time": [
+   8,
+   52
+  ],
+  "helps": [
+   [
+    "medicine",
+    0.8,
+    "strong"
+   ],
+   [
+    "doctor",
+    0.8,
+    "strong"
+   ],
+   [
+    "range",
+    0.4,
+    "moderate"
+   ],
+   [
+    "strong_slow",
+    0.4,
+    "moderate"
+   ],
+   [
+    "aerobic",
+    0.4,
+    "moderate"
+   ],
+   [
+    "antiinf",
+    0.5,
+    "strong"
+   ],
+   [
+    "heat",
+    0.2,
+    "weak"
+   ],
+   [
+    "manip",
+    -0.7,
+    "expert"
+   ],
+   [
+    "smoke_stop",
+    0.3,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Any thrust to the neck",
+   "Long bed rest"
+  ],
+  "knock": [
+   [
+    "nk_upper_loose",
+    "raises",
+    0.3,
+    "moderate"
+   ],
+   [
+    "jnt:cervical_facet",
+    "stiff",
+    0.6,
+    "strong"
+   ],
+   [
+    "jnt:thoracic_spine",
+    "stiff",
+    0.4,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "nk_worn",
+   "nk_ordinary_long",
+   "Polymyalgia rheumatica",
+   "nk_crowned"
+  ],
+  "src": [
+   [
+    "ASAS-EULAR recommendations for the management of axial spondyloarthritis, 2022 update",
+    "https://pubmed.ncbi.nlm.nih.gov/36270658/"
+   ],
+   [
+    "Rheumatoid arthritis in the cervical spine, updated review, 2026",
+    "https://pubmed.ncbi.nlm.nih.gov/42292559/"
+   ]
+  ]
+ },
+ {
+  "id": "nk_dystonia",
+  "n": "Neck that pulls to one side",
+  "med": "Cervical dystonia (spasmodic torticollis)",
+  "area": "neck",
+  "st": [
+   "mus:sternocleidomastoid",
+   "mus:splenius_capitis",
+   "mus:descending_part_of_trapezius",
+   "sys:nervous"
+  ],
+  "kind": "nerve",
+  "freq": 2.5,
+  "who": {
+   "child": 0.05,
+   "teen": 0.15,
+   "young": 0.5,
+   "mid": 1.5,
+   "fifty": 1.7,
+   "old": 0.9,
+   "f": 1.3
+  },
+  "risk": {
+   "ge.family": 2.5
+  },
+  "where": {
+   "neck:back": 0.7,
+   "neck:front": 0.45,
+   "trapezius": 0.35,
+   "head": 0.12
+  },
+  "f": {
+   "si.shape": 0.55,
+   "si.jumpy": 0.62,
+   "si.muscle": 0.45,
+   "si.short": 0.32,
+   "si.stuck": 0.06,
+   "si.activeonly": 0.35,
+   "si.fullfree": 0.25,
+   "fe.tight": 0.72,
+   "fe.cramp": 0.5,
+   "fe.ache": 0.6,
+   "fe.sharp": 0.14,
+   "fe.nopain": 0.2,
+   "fe.weak": 0.2,
+   "on.gradual": 0.86,
+   "on.woke": 0.02,
+   "on.sudden": 0.06,
+   "on.fall": 0.06,
+   "ti.long": 0.93,
+   "ti.new": 0.01,
+   "ti.stress": 0.66,
+   "ti.worsening": 0.36,
+   "ti.constant": 0.4,
+   "ti.mornshort": 0.05,
+   "wo.turnneck": 0.4,
+   "wo.walk": 0.32,
+   "wo.stand": 0.3,
+   "wo.press": 0.25,
+   "be.lie": 0.56,
+   "be.support": 0.32,
+   "be.stretch": 0.08,
+   "sp.both": 0.16,
+   "sp.belowelbow": 0.03
+  },
+  "tests": [],
+  "urgent": 1,
+  "why": "The brain sends too much signal to some neck muscles, so the head turns, tilts or shakes by itself. Lightly touching the chin often calms it for a moment.",
+  "time": [
+   4,
+   104
+  ],
+  "helps": [
+   [
+    "doctor",
+    0.8,
+    "strong"
+   ],
+   [
+    "injection",
+    0.75,
+    "moderate"
+   ],
+   [
+    "control",
+    0.2,
+    "weak"
+   ],
+   [
+    "range",
+    0.15,
+    "weak"
+   ],
+   [
+    "relax",
+    0.15,
+    "weak"
+   ],
+   [
+    "talk",
+    0.15,
+    "weak"
+   ],
+   [
+    "medicine",
+    0.1,
+    "weak"
+   ],
+   [
+    "brace",
+    0.0,
+    "expert"
+   ],
+   [
+    "manip",
+    -0.2,
+    "expert"
+   ],
+   [
+    "surgery",
+    0.3,
+    "moderate"
+   ]
+  ],
+  "avoid": [
+   "Forcing the head straight against the pull"
+  ],
+  "knock": [
+   [
+    "mus:splenius_capitis",
+    "overload",
+    0.6,
+    "moderate"
+   ],
+   [
+    "jnt:cervical_facet",
+    "stiff",
+    0.4,
+    "moderate"
+   ],
+   [
+    "mus:sternocleidomastoid",
+    "overload",
+    0.6,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "nk_wry",
+   "nk_ordinary_long",
+   "Head tremor"
+  ],
+  "src": [
+   [
+    "Botulinum toxin type A therapy for cervical dystonia, Cochrane review, 2020",
+    "https://pubmed.ncbi.nlm.nih.gov/33180963/"
+   ],
+   [
+    "Physiotherapy for isolated cervical dystonia, meta-analysis, 2024",
+    "https://pubmed.ncbi.nlm.nih.gov/38302911/"
+   ]
+  ]
+ },
+ {
+  "id": "nk_gland",
+  "n": "Swollen, sore gland in the neck",
+  "med": "Reactive cervical lymphadenopathy",
+  "area": "neck",
+  "st": [
+   "org:cervical_lymph_node",
+   "sys:immune"
+  ],
+  "kind": "infection",
+  "freq": 12,
+  "who": {
+   "child": 6,
+   "teen": 3,
+   "young": 1.4,
+   "mid": 0.6,
+   "fifty": 0.35,
+   "old": 0.25
+  },
+  "risk": {},
+  "where": {
+   "neck:front": 0.86,
+   "jaw": 0.24,
+   "throat": 0.3,
+   "skullbase": 0.08
+  },
+  "f": {
+   "si.lump": 0.93,
+   "si.swell": 0.55,
+   "si.warm": 0.14,
+   "si.red": 0.06,
+   "si.muscle": 0.1,
+   "si.fullfree": 0.7,
+   "si.short": 0.12,
+   "si.stretchhurt": 0.12,
+   "wo.press": 0.88,
+   "wo.turnneck": 0.24,
+   "wo.chew": 0.16,
+   "wo.lift": 0.02,
+   "wo.lookdown": 0.06,
+   "on.ill": 0.78,
+   "on.gradual": 0.12,
+   "on.sudden": 0.15,
+   "on.fall": 0.0,
+   "on.posture": 0.0,
+   "ti.new": 0.74,
+   "ti.weeks": 0.23,
+   "ti.long": 0.03,
+   "ti.improving": 0.5,
+   "ti.worsening": 0.1,
+   "ge.fever": 0.45,
+   "ge.tired": 0.24,
+   "ge.weightloss": 0.02,
+   "ge.nightsweat": 0.03,
+   "sp.both": 0.36,
+   "sp.jaw": 0.16,
+   "sp.head": 0.06,
+   "fe.ache": 0.5,
+   "fe.tight": 0.08
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "A gland swells while it fights a cold, a sore throat or a bad tooth. A sore, movable lump that shrinks within two to three weeks is the usual course.",
+  "time": [
+   1,
+   4
+  ],
+  "helps": [
+   [
+    "watch",
+    0.8,
+    "expert"
+   ],
+   [
+    "painkill",
+    0.25,
+    "expert"
+   ],
+   [
+    "heat",
+    0.1,
+    "expert"
+   ],
+   [
+    "doctor",
+    0.3,
+    "expert"
+   ],
+   [
+    "press",
+    -0.2,
+    "expert"
+   ],
+   [
+    "medicine",
+    0.1,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Squeezing or massaging the lump",
+   "Waiting longer than three weeks if it stays or grows"
+  ],
+  "knock": [
+   [
+    "mus:sternocleidomastoid",
+    "sore",
+    0.2,
+    "expert"
+   ]
+  ],
+  "alike": [
+   "nk_lump",
+   "nk_scm",
+   "nk_thyroid"
+  ],
+  "src": [
+   [
+    "Clinical Practice Guideline: Evaluation of the Neck Mass in Adults, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/28891406/"
+   ]
+  ]
+ },
+ {
+  "id": "nk_thyroid",
+  "n": "Sore, inflamed thyroid after a virus",
+  "med": "Subacute (de Quervain) thyroiditis",
+  "area": "neck",
+  "st": [
+   "org:thyroid"
+  ],
+  "kind": "organ",
+  "freq": 1,
+  "who": {
+   "child": 0.02,
+   "teen": 0.1,
+   "young": 0.9,
+   "mid": 1.9,
+   "fifty": 1.0,
+   "old": 0.3,
+   "f": 1.55
+  },
+  "risk": {
+   "ge.thyroid": 1.3,
+   "ge.family": 1.3
+  },
+  "where": {
+   "throat": 0.85,
+   "neck:front": 0.66,
+   "jaw": 0.26
+  },
+  "f": {
+   "wo.press": 0.92,
+   "wo.turnneck": 0.22,
+   "wo.lookup": 0.2,
+   "wo.chew": 0.1,
+   "wo.exert": 0.14,
+   "si.swell": 0.46,
+   "si.lump": 0.32,
+   "si.fullfree": 0.7,
+   "si.muscle": 0.05,
+   "si.short": 0.06,
+   "sp.jaw": 0.56,
+   "sp.both": 0.55,
+   "sp.moves": 0.36,
+   "sp.head": 0.2,
+   "sp.belowelbow": 0.0,
+   "on.ill": 0.58,
+   "on.gradual": 0.35,
+   "on.fall": 0.0,
+   "on.woke": 0.05,
+   "ti.new": 0.3,
+   "ti.weeks": 0.62,
+   "ti.long": 0.08,
+   "ti.constant": 0.4,
+   "ge.fever": 0.46,
+   "ge.tired": 0.66,
+   "ge.weightloss": 0.35,
+   "ge.nightsweat": 0.2,
+   "ge.sleepbad": 0.35,
+   "fe.ache": 0.7,
+   "fe.tight": 0.1,
+   "be.antiinf": 0.5
+  },
+  "tests": [],
+  "urgent": 2,
+  "why": "The gland at the front of the throat is inflamed, often weeks after a cold. It leaks hormone, so you can feel hot, shaky and worn out.",
+  "time": [
+   4,
+   16
+  ],
+  "helps": [
+   [
+    "doctor",
+    0.8,
+    "expert"
+   ],
+   [
+    "medicine",
+    0.7,
+    "moderate"
+   ],
+   [
+    "antiinf",
+    0.45,
+    "moderate"
+   ],
+   [
+    "watch",
+    0.4,
+    "expert"
+   ],
+   [
+    "press",
+    -0.4,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Massaging the front of the neck",
+   "Hard training while the heart races"
+  ],
+  "knock": [
+   [
+    "sys:hormone",
+    "overload",
+    0.5,
+    "moderate"
+   ],
+   [
+    "org:heart",
+    "overload",
+    0.2,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "nk_gland",
+   "nk_longus_calc",
+   "nk_lump"
+  ],
+  "src": [
+   [
+    "Clinical features associated with subacute thyroiditis in patients with thyrotoxicosis, 2026",
+    "https://pubmed.ncbi.nlm.nih.gov/42994755/"
+   ]
+  ]
+ },
+ {
+  "id": "nk_baby_tilt",
+  "n": "Baby who always tilts the head",
+  "med": "Congenital muscular torticollis",
+  "area": "neck",
+  "st": [
+   "mus:sternocleidomastoid"
+  ],
+  "kind": "growth",
+  "freq": 2,
+  "who": {
+   "child": 20,
+   "teen": 0.0,
+   "young": 0.0,
+   "mid": 0.0,
+   "fifty": 0.0,
+   "old": 0.0
+  },
+  "risk": {},
+  "where": {
+   "neck:front": 0.68,
+   "neck:back": 0.35
+  },
+  "f": {
+   "on.child": 0.9,
+   "on.woke": 0.02,
+   "on.fall": 0.0,
+   "on.sudden": 0.03,
+   "on.ill": 0.02,
+   "fe.nopain": 0.82,
+   "fe.tight": 0.6,
+   "fe.severe": 0.01,
+   "fe.sharp": 0.01,
+   "si.shape": 0.62,
+   "si.short": 0.86,
+   "si.stuck": 0.46,
+   "si.lump": 0.32,
+   "si.fullfree": 0.06,
+   "si.activeonly": 0.2,
+   "si.muscle": 0.2,
+   "wo.turnneck": 0.4,
+   "wo.press": 0.08,
+   "ti.new": 0.06,
+   "ti.weeks": 0.55,
+   "ti.long": 0.4,
+   "ti.constant": 0.6,
+   "ti.worsening": 0.1,
+   "sp.both": 0.02,
+   "ge.fever": 0.01
+  },
+  "tests": [],
+  "urgent": 1,
+  "why": "One neck strap is shorter from around birth, so the head tilts one way and turns the other. The earlier gentle work starts, the shorter it takes.",
+  "time": [
+   8,
+   40
+  ],
+  "helps": [
+   [
+    "doctor",
+    0.7,
+    "strong"
+   ],
+   [
+    "stretch",
+    0.75,
+    "strong"
+   ],
+   [
+    "strong_light",
+    0.45,
+    "moderate"
+   ],
+   [
+    "habit",
+    0.5,
+    "moderate"
+   ],
+   [
+    "teach",
+    0.5,
+    "moderate"
+   ],
+   [
+    "mobil_hands",
+    0.1,
+    "weak"
+   ],
+   [
+    "surgery",
+    0.15,
+    "weak"
+   ],
+   [
+    "manip",
+    -0.6,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Thrusts or forceful stretching",
+   "Waiting to see if it passes after two months"
+  ],
+  "knock": [
+   [
+    "bon:skull",
+    "overload",
+    0.4,
+    "moderate"
+   ],
+   [
+    "mus:sternocleidomastoid",
+    "weak",
+    0.4,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "nk_child_lock",
+   "Squint that makes a child tilt the head",
+   "Bone difference of the neck from birth"
+  ],
+  "src": [
+   [
+    "Physical Therapy Management of Congenital Muscular Torticollis, clinical practice guideline, 2024",
+    "https://pubmed.ncbi.nlm.nih.gov/39356257/"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,2073 @@
+[
+ {
+  "id": "sh_subscap_tear",
+  "n": "Torn tendon deep in the front shoulder",
+  "med": "Subscapularis tendon tear",
+  "area": "shoulder",
+  "st": [
+   "ten:subscapularis",
+   "ten:long_head_of_biceps_brachii"
+  ],
+  "kind": "tendon",
+  "freq": 5,
+  "who": {
+   "child": 0.0,
+   "teen": 0.15,
+   "young": 0.5,
+   "mid": 1.15,
+   "fifty": 1.7,
+   "old": 1.2,
+   "f": 0.6
+  },
+  "risk": {
+   "wh.manual": 1.7,
+   "wh.contact": 1.6,
+   "ge.smoke": 1.4,
+   "wh.lifter": 1.3
+  },
+  "where": {
+   "deltoid-anterior": 0.85,
+   "armpit": 0.2,
+   "biceps": 0.25,
+   "deltoid-lateral": 0.25
+  },
+  "f": {
+   "on.gradual": 0.35,
+   "on.fall": 0.42,
+   "on.stretchhard": 0.28,
+   "on.lift": 0.22,
+   "on.pop": 0.26,
+   "ti.new": 0.18,
+   "ti.long": 0.52,
+   "ti.improving": 0.08,
+   "ti.nightturn": 0.62,
+   "ti.night": 0.46,
+   "sp.deep": 0.5,
+   "sp.upperarm": 0.2,
+   "fe.ache": 0.65,
+   "fe.sharp": 0.5,
+   "fe.weak": 0.66,
+   "fe.click": 0.3,
+   "wo.overhead": 0.68,
+   "wo.behind": 0.82,
+   "wo.across": 0.56,
+   "wo.push": 0.66,
+   "wo.armout": 0.4,
+   "wo.lift": 0.58,
+   "wo.lieonit": 0.56,
+   "si.fullfree": 0.5,
+   "si.stuck": 0.03,
+   "si.short": 0.35,
+   "si.activeonly": 0.3,
+   "si.wkshoulder": 0.28,
+   "si.wkturnout": 0.1,
+   "si.resist": 0.62,
+   "si.tendon": 0.36,
+   "si.wasted": 0.06,
+   "si.bruise": 0.1
+  },
+  "tests": [
+   {
+    "t": "Hand on the other shoulder, elbow up: someone can lift the hand off",
+    "x": "partner",
+    "sens": 0.6,
+    "spec": 0.917,
+    "src": 0
+   }
+  ],
+  "urgent": 1,
+  "why": "The deep tendon at the front of the shoulder, which turns the arm inward, has torn. Tucking in a shirt and pushing with the hand at the belly get weak, and the biceps cord may slip as well.",
+  "time": [
+   12,
+   48
+  ],
+  "helps": [
+   [
+    "strong_slow",
+    0.4,
+    "weak"
+   ],
+   [
+    "range",
+    0.25,
+    "expert"
+   ],
+   [
+    "load_plan",
+    0.35,
+    "expert"
+   ],
+   [
+    "teach",
+    0.35,
+    "expert"
+   ],
+   [
+    "injection",
+    0.15,
+    "weak"
+   ],
+   [
+    "surgery",
+    0.45,
+    "weak"
+   ],
+   [
+    "doctor",
+    0.6,
+    "expert"
+   ],
+   [
+    "antiinf",
+    0.2,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Sudden pulls that throw the arm out and back",
+   "Waiting for months after an accident if tucking in a shirt has become impossible"
+  ],
+  "knock": [
+   [
+    "mus:subscapularis",
+    "weak",
+    0.7,
+    "moderate"
+   ],
+   [
+    "ten:long_head_of_biceps_brachii",
+    "unstable",
+    0.45,
+    "moderate"
+   ],
+   [
+    "mus:sternocostal_head_of_pectoralis_major",
+    "overload",
+    0.3,
+    "weak"
+   ],
+   [
+    "sh_cuff_massive",
+    "raises",
+    0.15,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "sh_subscap_tendon",
+   "sh_biceps_tendon",
+   "sh_cuff_full_injury",
+   "sh_pec_rupture"
+  ],
+  "src": [
+   [
+    "The bear-hug test: a new and sensitive test for diagnosing a subscapularis tear, 2006",
+    "https://pubmed.ncbi.nlm.nih.gov/17027405/"
+   ],
+   [
+    "Surgery for rotator cuff tears, Cochrane review, 2019",
+    "https://pubmed.ncbi.nlm.nih.gov/31813166/"
+   ]
+  ]
+ },
+ {
+  "id": "sh_stiff_after_op",
+  "n": "Stiff shoulder after an operation",
+  "med": "Postoperative shoulder stiffness",
+  "area": "shoulder",
+  "st": [
+   "jnt:glenohumeral",
+   "ten:supraspinatus"
+  ],
+  "kind": "joint",
+  "freq": 8,
+  "who": {
+   "child": 0.0,
+   "teen": 0.3,
+   "young": 0.55,
+   "mid": 1.3,
+   "fifty": 1.7,
+   "old": 0.85,
+   "f": 1.1
+  },
+  "risk": {
+   "ge.diabetes": 2.0,
+   "ge.thyroid": 1.5
+  },
+  "where": {
+   "deltoid-lateral": 0.6,
+   "deltoid-anterior": 0.6,
+   "deltoid-posterior": 0.25
+  },
+  "f": {
+   "on.gradual": 0.3,
+   "on.surgery": 0.95,
+   "on.stopped": 0.42,
+   "on.fall": 0.08,
+   "on.load": 0.01,
+   "ti.new": 0.04,
+   "ti.weeks": 0.4,
+   "ti.long": 0.56,
+   "ti.worsening": 0.1,
+   "ti.improving": 0.46,
+   "ti.nightturn": 0.6,
+   "ti.night": 0.42,
+   "ti.constant": 0.12,
+   "ti.mornshort": 0.45,
+   "ti.warmsup": 0.4,
+   "sp.upperarm": 0.3,
+   "fe.ache": 0.65,
+   "fe.stiff": 0.9,
+   "fe.weak": 0.55,
+   "fe.tight": 0.55,
+   "wo.overhead": 0.92,
+   "wo.behind": 0.92,
+   "wo.lieonit": 0.6,
+   "wo.everything": 0.25,
+   "si.fullfree": 0.03,
+   "si.stuck": 0.7,
+   "si.short": 0.95,
+   "si.activeonly": 0.25,
+   "si.wkshoulder": 0.5,
+   "si.wkturnout": 0.3,
+   "si.wasted": 0.28,
+   "be.heat": 0.32
+  },
+  "tests": [],
+  "urgent": 1,
+  "why": "After an operation and weeks in a sling the bag around the joint has tightened. It happens to about one in eight people after a tendon repair, and most loosen within a year.",
+  "time": [
+   12,
+   52
+  ],
+  "helps": [
+   [
+    "range",
+    0.5,
+    "moderate"
+   ],
+   [
+    "stretch",
+    0.4,
+    "weak"
+   ],
+   [
+    "mobil_hands",
+    0.35,
+    "weak"
+   ],
+   [
+    "mobil_self",
+    0.4,
+    "weak"
+   ],
+   [
+    "teach",
+    0.35,
+    "expert"
+   ],
+   [
+    "injection",
+    0.3,
+    "weak"
+   ],
+   [
+    "heat",
+    0.2,
+    "expert"
+   ],
+   [
+    "strong_light",
+    0.3,
+    "expert"
+   ],
+   [
+    "doctor",
+    0.5,
+    "expert"
+   ],
+   [
+    "surgery",
+    0.25,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Doing more or less than the surgeon allowed in the first weeks",
+   "Pulling the arm up hard before the repair has healed"
+  ],
+  "knock": [
+   [
+    "jnt:glenohumeral",
+    "stiff",
+    0.75,
+    "moderate"
+   ],
+   [
+    "mus:supraspinatus",
+    "weak",
+    0.4,
+    "moderate"
+   ],
+   [
+    "mus:descending_part_of_trapezius",
+    "overload",
+    0.4,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "sh_frozen_stiff",
+   "sh_cuff_retear",
+   "sh_stiff_after_injury",
+   "sh_replacement"
+  ],
+  "src": [
+   [
+    "Risk factors for shoulder stiffness after rotator cuff repair: a systematic review and meta-analysis, 2026",
+    "https://pubmed.ncbi.nlm.nih.gov/41731320/"
+   ]
+  ]
+ },
+ {
+  "id": "sh_stiff_after_injury",
+  "n": "Stiff shoulder after a sling or break",
+  "med": "Post-traumatic shoulder stiffness",
+  "area": "shoulder",
+  "st": [
+   "jnt:glenohumeral"
+  ],
+  "kind": "joint",
+  "freq": 10,
+  "who": {
+   "child": 0.02,
+   "teen": 0.2,
+   "young": 0.4,
+   "mid": 1.0,
+   "fifty": 1.6,
+   "old": 1.75,
+   "f": 1.15
+  },
+  "risk": {
+   "ge.diabetes": 2.0,
+   "ge.thinbones": 2.5,
+   "ge.thyroid": 1.4
+  },
+  "where": {
+   "deltoid-lateral": 0.6,
+   "deltoid-anterior": 0.55,
+   "deltoid-posterior": 0.3,
+   "biceps": 0.15
+  },
+  "f": {
+   "on.gradual": 0.12,
+   "on.fall": 0.86,
+   "on.stopped": 0.66,
+   "on.surgery": 0.1,
+   "on.load": 0.01,
+   "ti.new": 0.02,
+   "ti.weeks": 0.55,
+   "ti.long": 0.43,
+   "ti.worsening": 0.06,
+   "ti.improving": 0.56,
+   "ti.nightturn": 0.55,
+   "ti.night": 0.32,
+   "ti.constant": 0.1,
+   "ti.mornshort": 0.42,
+   "ti.warmsup": 0.42,
+   "sp.upperarm": 0.28,
+   "fe.ache": 0.62,
+   "fe.stiff": 0.92,
+   "fe.weak": 0.6,
+   "fe.tight": 0.5,
+   "wo.overhead": 0.92,
+   "wo.behind": 0.9,
+   "wo.lieonit": 0.52,
+   "wo.everything": 0.2,
+   "si.fullfree": 0.03,
+   "si.stuck": 0.68,
+   "si.short": 0.95,
+   "si.activeonly": 0.22,
+   "si.wkshoulder": 0.52,
+   "si.wkturnout": 0.22,
+   "si.wasted": 0.3,
+   "si.bruise": 0.1,
+   "be.heat": 0.32
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "Weeks of holding the arm still after a fall or a break have made the joint stiff and the muscles weak. It gives way to patient daily movement.",
+  "time": [
+   8,
+   40
+  ],
+  "helps": [
+   [
+    "range",
+    0.5,
+    "moderate"
+   ],
+   [
+    "stretch",
+    0.4,
+    "weak"
+   ],
+   [
+    "mobil_self",
+    0.4,
+    "weak"
+   ],
+   [
+    "mobil_hands",
+    0.3,
+    "weak"
+   ],
+   [
+    "strong_light",
+    0.4,
+    "weak"
+   ],
+   [
+    "strong_slow",
+    0.4,
+    "weak"
+   ],
+   [
+    "teach",
+    0.35,
+    "expert"
+   ],
+   [
+    "heat",
+    0.2,
+    "expert"
+   ],
+   [
+    "load_plan",
+    0.3,
+    "expert"
+   ],
+   [
+    "injection",
+    0.2,
+    "weak"
+   ],
+   [
+    "surgery",
+    0.2,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Staying in the sling longer than told",
+   "Skipping days because it is stiff"
+  ],
+  "knock": [
+   [
+    "jnt:glenohumeral",
+    "stiff",
+    0.7,
+    "moderate"
+   ],
+   [
+    "mus:supraspinatus",
+    "weak",
+    0.4,
+    "weak"
+   ],
+   [
+    "mus:acromial_part_of_deltoid",
+    "weak",
+    0.4,
+    "weak"
+   ],
+   [
+    "mus:descending_part_of_trapezius",
+    "overload",
+    0.4,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "sh_frozen_stiff",
+   "sh_arthritis",
+   "sh_cuff_full_injury",
+   "sh_posterior_locked"
+  ],
+  "src": [
+   [
+    "Interventions for treating proximal humeral fractures in adults, Cochrane review, 2022",
+    "https://pubmed.ncbi.nlm.nih.gov/35727196/"
+   ],
+   [
+    "Shoulder pain and mobility deficits: adhesive capsulitis, clinical practice guideline, 2013",
+    "https://pubmed.ncbi.nlm.nih.gov/23636125/"
+   ]
+  ]
+ },
+ {
+  "id": "sh_breast_op",
+  "n": "Tight shoulder after breast cancer treatment",
+  "med": "Shoulder dysfunction after breast or armpit surgery and radiotherapy, axillary cording",
+  "area": "shoulder",
+  "st": [
+   "mus:sternocostal_head_of_pectoralis_major",
+   "mus:pectoralis_minor",
+   "jnt:glenohumeral"
+  ],
+  "kind": "fascia",
+  "freq": 5,
+  "who": {
+   "child": 0.0,
+   "teen": 0.0,
+   "young": 0.3,
+   "mid": 1.2,
+   "fifty": 1.6,
+   "old": 1.4,
+   "f": 1.91
+  },
+  "risk": {
+   "ge.cancer": 25.0
+  },
+  "where": {
+   "armpit": 0.7,
+   "chest-upper": 0.6,
+   "deltoid-anterior": 0.4,
+   "back-infraspinatus": 0.15
+  },
+  "f": {
+   "on.gradual": 0.42,
+   "on.surgery": 0.92,
+   "on.stopped": 0.22,
+   "on.fall": 0.01,
+   "on.load": 0.02,
+   "ti.new": 0.05,
+   "ti.weeks": 0.42,
+   "ti.long": 0.53,
+   "ti.improving": 0.42,
+   "ti.nightturn": 0.32,
+   "ti.night": 0.15,
+   "ti.mornshort": 0.42,
+   "sp.chest": 0.3,
+   "sp.upperarm": 0.3,
+   "sp.belowelbow": 0.22,
+   "fe.tight": 0.92,
+   "fe.ache": 0.5,
+   "fe.numb": 0.55,
+   "fe.burn": 0.28,
+   "fe.stiff": 0.6,
+   "fe.heavy": 0.35,
+   "fe.weak": 0.35,
+   "wo.overhead": 0.92,
+   "wo.armout": 0.8,
+   "wo.behind": 0.4,
+   "wo.lieonit": 0.4,
+   "si.fullfree": 0.15,
+   "si.stuck": 0.35,
+   "si.short": 0.86,
+   "si.activeonly": 0.1,
+   "si.wkshoulder": 0.15,
+   "si.numbpatch": 0.62,
+   "si.stretchhurt": 0.8,
+   "si.swell": 0.26
+  },
+  "tests": [],
+  "urgent": 1,
+  "why": "Scar, treatment and weeks of guarding have left the chest and armpit tight, so the arm no longer reaches up. Guided exercise from early on clearly helps and does not cause arm swelling.",
+  "time": [
+   8,
+   40
+  ],
+  "helps": [
+   [
+    "range",
+    0.55,
+    "strong"
+   ],
+   [
+    "strong_light",
+    0.45,
+    "strong"
+   ],
+   [
+    "strong_slow",
+    0.4,
+    "moderate"
+   ],
+   [
+    "stretch",
+    0.4,
+    "moderate"
+   ],
+   [
+    "massage_hands",
+    0.2,
+    "weak"
+   ],
+   [
+    "teach",
+    0.4,
+    "moderate"
+   ],
+   [
+    "aerobic",
+    0.3,
+    "moderate"
+   ],
+   [
+    "doctor",
+    0.4,
+    "expert"
+   ],
+   [
+    "mobil_hands",
+    0.15,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Waiting for the tightness to go by itself",
+   "Ignoring a new swelling or a red, hot arm"
+  ],
+  "knock": [
+   [
+    "mus:pectoralis_minor",
+    "tight",
+    0.5,
+    "moderate"
+   ],
+   [
+    "mus:sternocostal_head_of_pectoralis_major",
+    "tight",
+    0.55,
+    "moderate"
+   ],
+   [
+    "mus:serratus_anterior",
+    "weak",
+    0.3,
+    "weak"
+   ],
+   [
+    "sh_frozen_early",
+    "raises",
+    0.2,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "sh_frozen_stiff",
+   "sh_stiff_after_op",
+   "Lymphoedema of the arm",
+   "sh_tumour_bone"
+  ],
+  "src": [
+   [
+    "Exercise versus usual care after non-reconstructive breast cancer surgery (UK PROSPER): randomised controlled trial, 2021",
+    "https://pubmed.ncbi.nlm.nih.gov/34759002/"
+   ],
+   [
+    "Exercise interventions for upper-limb dysfunction due to breast cancer treatment, Cochrane review, 2010",
+    "https://pubmed.ncbi.nlm.nih.gov/20556760/"
+   ]
+  ]
+ },
+ {
+  "id": "sh_replacement",
+  "n": "Sore shoulder after a joint replacement",
+  "med": "Painful shoulder arthroplasty, including loosening or low-grade infection",
+  "area": "shoulder",
+  "st": [
+   "jnt:glenohumeral",
+   "bon:acromion"
+  ],
+  "kind": "joint",
+  "freq": 1.5,
+  "who": {
+   "child": 0.0,
+   "teen": 0.0,
+   "young": 0.02,
+   "mid": 0.15,
+   "fifty": 0.95,
+   "old": 4.2,
+   "f": 1.2
+  },
+  "risk": {
+   "ge.diabetes": 1.6,
+   "ge.steroid": 2.0,
+   "ge.thinbones": 1.6
+  },
+  "where": {
+   "deltoid-lateral": 0.6,
+   "deltoid-anterior": 0.55,
+   "acjoint": 0.25,
+   "deltoid-posterior": 0.25
+  },
+  "f": {
+   "on.gradual": 0.56,
+   "on.surgery": 0.72,
+   "on.sudden": 0.16,
+   "on.fall": 0.12,
+   "on.pop": 0.05,
+   "ti.new": 0.1,
+   "ti.long": 0.7,
+   "ti.worsening": 0.4,
+   "ti.improving": 0.12,
+   "ti.nightturn": 0.5,
+   "ti.night": 0.4,
+   "ti.constant": 0.3,
+   "ti.mornshort": 0.35,
+   "fe.ache": 0.75,
+   "fe.stiff": 0.5,
+   "fe.weak": 0.6,
+   "fe.sharp": 0.35,
+   "fe.click": 0.25,
+   "wo.overhead": 0.85,
+   "wo.armout": 0.7,
+   "wo.behind": 0.85,
+   "wo.lift": 0.66,
+   "wo.lieonit": 0.5,
+   "si.fullfree": 0.08,
+   "si.stuck": 0.32,
+   "si.short": 0.85,
+   "si.activeonly": 0.3,
+   "si.wkshoulder": 0.5,
+   "si.wkturnout": 0.5,
+   "si.bony": 0.35,
+   "si.warm": 0.1,
+   "si.swell": 0.14,
+   "ge.fever": 0.05
+  },
+  "tests": [],
+  "urgent": 2,
+  "why": "A replaced shoulder that starts to hurt again needs a look: a loose part, a small crack in the bone above, or slow germs can be behind it. Slow germs often give no fever at all.",
+  "time": [
+   8,
+   52
+  ],
+  "helps": [
+   [
+    "doctor",
+    0.95,
+    "expert"
+   ],
+   [
+    "range",
+    0.25,
+    "expert"
+   ],
+   [
+    "strong_light",
+    0.3,
+    "expert"
+   ],
+   [
+    "painkill",
+    0.2,
+    "expert"
+   ],
+   [
+    "surgery",
+    0.4,
+    "weak"
+   ],
+   [
+    "teach",
+    0.25,
+    "expert"
+   ],
+   [
+    "medicine",
+    0.4,
+    "weak"
+   ],
+   [
+    "injection",
+    -0.6,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "An injection into the joint before germs have been ruled out",
+   "Pushing up hard from a chair with that arm"
+  ],
+  "knock": [
+   [
+    "mus:acromial_part_of_deltoid",
+    "overload",
+    0.5,
+    "weak"
+   ],
+   [
+    "jnt:glenohumeral",
+    "stiff",
+    0.4,
+    "weak"
+   ],
+   [
+    "mus:infraspinatus",
+    "weak",
+    0.4,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "sh_stiff_after_op",
+   "sh_septic",
+   "sh_ref_neck"
+  ],
+  "src": [
+   [
+    "Implant sonication supporting the diagnosis of low-grade periprosthetic joint infection following reverse shoulder arthroplasty: a case report, 2026",
+    "https://pubmed.ncbi.nlm.nih.gov/43095456/"
+   ],
+   [
+    "Can we accelerate rehabilitation following reverse shoulder arthroplasty? A systematic review, 2024",
+    "https://pubmed.ncbi.nlm.nih.gov/38655406/"
+   ]
+  ]
+ },
+ {
+  "id": "sh_vaccine",
+  "n": "Shoulder pain that stays after a jab",
+  "med": "Shoulder injury related to vaccine administration (SIRVA)",
+  "area": "shoulder",
+  "st": [
+   "bur:subacromial",
+   "ten:supraspinatus",
+   "jnt:glenohumeral"
+  ],
+  "kind": "bursa",
+  "freq": 2.5,
+  "who": {
+   "child": 0.1,
+   "teen": 0.5,
+   "young": 0.9,
+   "mid": 1.25,
+   "fifty": 1.25,
+   "old": 1.05,
+   "f": 1.45
+  },
+  "risk": {},
+  "where": {
+   "deltoid-lateral": 0.92,
+   "deltoid-anterior": 0.2,
+   "biceps": 0.1
+  },
+  "f": {
+   "on.gradual": 0.06,
+   "on.injection": 0.97,
+   "on.sudden": 0.3,
+   "on.fall": 0.01,
+   "on.load": 0.02,
+   "ti.new": 0.35,
+   "ti.weeks": 0.42,
+   "ti.long": 0.23,
+   "ti.improving": 0.35,
+   "ti.nightturn": 0.68,
+   "ti.night": 0.42,
+   "ti.constant": 0.28,
+   "sp.upperarm": 0.4,
+   "sp.belowelbow": 0.04,
+   "fe.ache": 0.75,
+   "fe.sharp": 0.42,
+   "fe.weak": 0.35,
+   "fe.stiff": 0.42,
+   "wo.overhead": 0.85,
+   "wo.armout": 0.84,
+   "wo.behind": 0.55,
+   "wo.lieonit": 0.75,
+   "si.fullfree": 0.42,
+   "si.stuck": 0.16,
+   "si.short": 0.5,
+   "si.activeonly": 0.22,
+   "si.wkshoulder": 0.15,
+   "si.warm": 0.14,
+   "si.swell": 0.16,
+   "si.muscle": 0.45,
+   "be.antiinf": 0.4
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "After a jab that went in high, the cushion or the bag of the shoulder can get inflamed. Normal soreness is gone in three days, while this lasts longer but mostly settles.",
+  "time": [
+   3,
+   26
+  ],
+  "helps": [
+   [
+    "range",
+    0.35,
+    "expert"
+   ],
+   [
+    "antiinf",
+    0.35,
+    "weak"
+   ],
+   [
+    "load_less",
+    0.35,
+    "expert"
+   ],
+   [
+    "strong_slow",
+    0.35,
+    "weak"
+   ],
+   [
+    "load_plan",
+    0.35,
+    "expert"
+   ],
+   [
+    "injection",
+    0.3,
+    "weak"
+   ],
+   [
+    "watch",
+    0.4,
+    "weak"
+   ],
+   [
+    "teach",
+    0.35,
+    "expert"
+   ],
+   [
+    "doctor",
+    0.3,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Skipping later vaccines because of it: ask for the jab lower in the muscle or in the other arm"
+  ],
+  "knock": [
+   [
+    "jnt:glenohumeral",
+    "stiff",
+    0.3,
+    "weak"
+   ],
+   [
+    "mus:acromial_part_of_deltoid",
+    "sore",
+    0.3,
+    "weak"
+   ],
+   [
+    "sh_frozen_early",
+    "raises",
+    0.25,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "sh_bursitis",
+   "sh_frozen_early",
+   "sh_cuff_tendon",
+   "Parsonage-Turner syndrome"
+  ],
+  "src": [
+   [
+    "Common characteristics of shoulder injury related to vaccine administration following COVID-19 vaccination: a comprehensive systematic review, 2024",
+    "https://pubmed.ncbi.nlm.nih.gov/37660886/"
+   ]
+  ]
+ },
+ {
+  "id": "sh_swimmer",
+  "n": "Swimmer shoulder",
+  "med": "Swimming-related shoulder pain, load-related cuff and biceps overload",
+  "area": "shoulder",
+  "st": [
+   "ten:supraspinatus",
+   "ten:long_head_of_biceps_brachii",
+   "mus:serratus_anterior",
+   "mus:subscapularis"
+  ],
+  "kind": "tendon",
+  "freq": 6,
+  "who": {
+   "child": 1.2,
+   "teen": 5.0,
+   "young": 1.8,
+   "mid": 0.5,
+   "fifty": 0.3,
+   "old": 0.2,
+   "f": 1.15
+  },
+  "risk": {
+   "wh.swimmer": 45.0
+  },
+  "where": {
+   "deltoid-anterior": 0.72,
+   "deltoid-lateral": 0.4,
+   "deltoid-posterior": 0.2,
+   "trapezius": 0.2
+  },
+  "f": {
+   "on.gradual": 0.78,
+   "on.load": 0.68,
+   "on.repeat": 0.62,
+   "on.fall": 0.01,
+   "on.sudden": 0.04,
+   "ti.new": 0.14,
+   "ti.long": 0.46,
+   "ti.before": 0.52,
+   "ti.distance": 0.48,
+   "ti.worsewith": 0.72,
+   "ti.nextday": 0.42,
+   "ti.nightturn": 0.32,
+   "ti.night": 0.08,
+   "ti.warmsup": 0.32,
+   "ti.minutes": 0.55,
+   "sp.both": 0.36,
+   "sp.belowelbow": 0.02,
+   "fe.ache": 0.75,
+   "fe.heavy": 0.42,
+   "fe.sharp": 0.34,
+   "fe.click": 0.32,
+   "fe.loose": 0.16,
+   "fe.weak": 0.24,
+   "wo.overhead": 0.82,
+   "wo.behind": 0.26,
+   "wo.lieonit": 0.4,
+   "wo.pull": 0.62,
+   "wo.push": 0.24,
+   "si.fullfree": 0.92,
+   "si.stuck": 0.01,
+   "si.short": 0.06,
+   "si.activeonly": 0.01,
+   "si.wkshoulder": 0.05,
+   "si.hyper": 0.36,
+   "si.resist": 0.52
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "Thousands of arm strokes have tired the muscles that steady the shoulder, and the tendons take the rest. A steady training load and stronger, more enduring shoulder muscles are the best bet.",
+  "time": [
+   3,
+   14
+  ],
+  "helps": [
+   [
+    "load_plan",
+    0.6,
+    "weak"
+   ],
+   [
+    "endur",
+    0.5,
+    "weak"
+   ],
+   [
+    "strong_slow",
+    0.45,
+    "weak"
+   ],
+   [
+    "load_less",
+    0.5,
+    "expert"
+   ],
+   [
+    "teach",
+    0.35,
+    "expert"
+   ],
+   [
+    "control",
+    0.25,
+    "expert"
+   ],
+   [
+    "setup",
+    0.3,
+    "expert"
+   ],
+   [
+    "stretch",
+    0.05,
+    "weak"
+   ],
+   [
+    "tape",
+    0.05,
+    "weak"
+   ],
+   [
+    "press",
+    0.1,
+    "expert"
+   ],
+   [
+    "antiinf",
+    0.15,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Hand paddles and sudden jumps in distance",
+   "Stretching a shoulder that is already loose"
+  ],
+  "knock": [
+   [
+    "mus:serratus_anterior",
+    "overload",
+    0.4,
+    "weak"
+   ],
+   [
+    "mus:infraspinatus",
+    "weak",
+    0.4,
+    "moderate"
+   ],
+   [
+    "mus:subscapularis",
+    "overload",
+    0.35,
+    "weak"
+   ],
+   [
+    "ten:long_head_of_biceps_brachii",
+    "overload",
+    0.35,
+    "weak"
+   ],
+   [
+    "sh_instab_multi",
+    "raises",
+    0.1,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "sh_instab_multi",
+   "sh_cuff_tendon",
+   "sh_biceps_tendon",
+   "sh_blade_control"
+  ],
+  "src": [
+   [
+    "Shoulder pain and injury risk factors in competitive swimmers: a systematic review, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/37515375/"
+   ],
+   [
+    "Identifying evidence-practice gaps for shoulder injury risk factors in competitive swimmers, 2024",
+    "https://pubmed.ncbi.nlm.nih.gov/39103199/"
+   ]
+  ]
+ },
+ {
+  "id": "sh_thrower",
+  "n": "Thrower shoulder",
+  "med": "Internal impingement, painful throwing shoulder with internal rotation loss",
+  "area": "shoulder",
+  "st": [
+   "ten:infraspinatus",
+   "car:glenoid_labrum",
+   "lig:posterior_glenohumeral_capsule"
+  ],
+  "kind": "tendon",
+  "freq": 6,
+  "who": {
+   "child": 0.5,
+   "teen": 3.4,
+   "young": 2.2,
+   "mid": 0.7,
+   "fifty": 0.3,
+   "old": 0.08,
+   "f": 0.7
+  },
+  "risk": {
+   "wh.thrower": 35.0,
+   "wh.racket": 5.0
+  },
+  "where": {
+   "deltoid-posterior": 0.72,
+   "deltoid-anterior": 0.35,
+   "deltoid-lateral": 0.25,
+   "back-infraspinatus": 0.2
+  },
+  "f": {
+   "on.gradual": 0.72,
+   "on.load": 0.6,
+   "on.repeat": 0.58,
+   "on.fall": 0.02,
+   "ti.new": 0.12,
+   "ti.long": 0.55,
+   "ti.before": 0.5,
+   "ti.worsewith": 0.52,
+   "ti.nextday": 0.55,
+   "ti.warmsup": 0.42,
+   "ti.minutes": 0.58,
+   "ti.nightturn": 0.22,
+   "ti.night": 0.06,
+   "sp.deep": 0.62,
+   "fe.ache": 0.68,
+   "fe.sharp": 0.56,
+   "fe.click": 0.32,
+   "fe.heavy": 0.32,
+   "fe.weak": 0.3,
+   "fe.loose": 0.14,
+   "wo.throw": 0.95,
+   "wo.overhead": 0.62,
+   "wo.behind": 0.46,
+   "wo.across": 0.36,
+   "wo.lift": 0.12,
+   "wo.lieonit": 0.28,
+   "wo.push": 0.14,
+   "si.fullfree": 0.7,
+   "si.stuck": 0.06,
+   "si.short": 0.34,
+   "si.activeonly": 0.01,
+   "si.wkshoulder": 0.03,
+   "si.wkturnout": 0.2,
+   "si.hyper": 0.2,
+   "si.stretchhurt": 0.42
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "In the wound-up throwing position the tendon and the rim at the back of the shoulder get pinched, and hard throws add up. It needs a smarter throwing plan more than a scan.",
+  "time": [
+   6,
+   26
+  ],
+  "helps": [
+   [
+    "load_plan",
+    0.6,
+    "weak"
+   ],
+   [
+    "load_less",
+    0.5,
+    "expert"
+   ],
+   [
+    "strong_slow",
+    0.5,
+    "moderate"
+   ],
+   [
+    "stretch",
+    0.3,
+    "moderate"
+   ],
+   [
+    "power",
+    0.25,
+    "expert"
+   ],
+   [
+    "endur",
+    0.3,
+    "expert"
+   ],
+   [
+    "teach",
+    0.4,
+    "expert"
+   ],
+   [
+    "eccentric",
+    0.3,
+    "expert"
+   ],
+   [
+    "surgery",
+    0.1,
+    "weak"
+   ],
+   [
+    "antiinf",
+    0.15,
+    "expert"
+   ],
+   [
+    "tape",
+    0.05,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Throwing hard on tired or painful days",
+   "Stretching the arm further back"
+  ],
+  "knock": [
+   [
+    "mus:infraspinatus",
+    "weak",
+    0.4,
+    "moderate"
+   ],
+   [
+    "jnt:glenohumeral",
+    "stiff",
+    0.3,
+    "moderate"
+   ],
+   [
+    "mus:subscapularis",
+    "overload",
+    0.25,
+    "weak"
+   ],
+   [
+    "sh_slap",
+    "raises",
+    0.3,
+    "weak"
+   ],
+   [
+    "mus:serratus_anterior",
+    "overload",
+    0.3,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "sh_slap",
+   "sh_infraspinatus_tendon",
+   "sh_little_league",
+   "sh_instab_front"
+  ],
+  "src": [
+   [
+    "Internal impingement: a review on a common cause of shoulder pain in throwers, 2010",
+    "https://pubmed.ncbi.nlm.nih.gov/20631459/"
+   ],
+   [
+    "Role of stretching interventions in enhancing the shoulder range of motion in overhead athletes with glenohumeral internal rotation deficit: a systematic review and meta-analysis, 2025",
+    "https://pubmed.ncbi.nlm.nih.gov/40843660/"
+   ]
+  ]
+ },
+ {
+  "id": "sh_lifter",
+  "n": "Pressing shoulder in the gym",
+  "med": "Weight-training related anterior shoulder pain",
+  "area": "shoulder",
+  "st": [
+   "ten:supraspinatus",
+   "ten:long_head_of_biceps_brachii",
+   "ten:subscapularis"
+  ],
+  "kind": "tendon",
+  "freq": 14,
+  "who": {
+   "child": 0.0,
+   "teen": 1.6,
+   "young": 2.2,
+   "mid": 1.15,
+   "fifty": 0.5,
+   "old": 0.12,
+   "f": 0.5
+  },
+  "risk": {
+   "wh.lifter": 12.0
+  },
+  "where": {
+   "deltoid-anterior": 0.82,
+   "deltoid-lateral": 0.3,
+   "acjoint": 0.12,
+   "armpit": 0.12
+  },
+  "f": {
+   "on.gradual": 0.72,
+   "on.load": 0.74,
+   "on.lift": 0.12,
+   "on.repeat": 0.35,
+   "on.fall": 0.02,
+   "on.sudden": 0.04,
+   "ti.new": 0.18,
+   "ti.before": 0.48,
+   "ti.warmsup": 0.55,
+   "ti.nextday": 0.46,
+   "ti.minutes": 0.56,
+   "ti.nightturn": 0.3,
+   "ti.night": 0.06,
+   "sp.upperarm": 0.15,
+   "sp.belowelbow": 0.02,
+   "fe.ache": 0.68,
+   "fe.sharp": 0.52,
+   "fe.click": 0.3,
+   "fe.weak": 0.15,
+   "wo.push": 0.93,
+   "wo.overhead": 0.72,
+   "wo.pull": 0.16,
+   "wo.behind": 0.42,
+   "wo.across": 0.2,
+   "wo.armout": 0.4,
+   "wo.lift": 0.56,
+   "wo.lieonit": 0.36,
+   "si.fullfree": 0.88,
+   "si.stuck": 0.01,
+   "si.short": 0.1,
+   "si.activeonly": 0.01,
+   "si.wkshoulder": 0.03,
+   "si.resist": 0.62,
+   "si.jointline": 0.1,
+   "si.tendon": 0.32
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "The front of the shoulder has had more pressing than it was ready for. You rarely have to stop training: change the angle, the depth and the load, and build up again.",
+  "time": [
+   3,
+   14
+  ],
+  "helps": [
+   [
+    "load_plan",
+    0.65,
+    "weak"
+   ],
+   [
+    "load_less",
+    0.5,
+    "expert"
+   ],
+   [
+    "strong_slow",
+    0.5,
+    "weak"
+   ],
+   [
+    "teach",
+    0.4,
+    "expert"
+   ],
+   [
+    "setup",
+    0.35,
+    "expert"
+   ],
+   [
+    "hold",
+    0.25,
+    "expert"
+   ],
+   [
+    "range",
+    0.2,
+    "weak"
+   ],
+   [
+    "press",
+    0.1,
+    "expert"
+   ],
+   [
+    "antiinf",
+    0.15,
+    "expert"
+   ],
+   [
+    "tape",
+    0.05,
+    "weak"
+   ],
+   [
+    "rest_short",
+    0.15,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Grinding out painful bench reps",
+   "Behind the neck press and upright rows while it is sore"
+  ],
+  "knock": [
+   [
+    "mus:clavicular_part_of_deltoid",
+    "overload",
+    0.4,
+    "weak"
+   ],
+   [
+    "mus:infraspinatus",
+    "weak",
+    0.3,
+    "weak"
+   ],
+   [
+    "mus:ascending_part_of_trapezius",
+    "weak",
+    0.25,
+    "weak"
+   ],
+   [
+    "sh_ac_osteolysis",
+    "raises",
+    0.15,
+    "weak"
+   ],
+   [
+    "sh_biceps_tendon",
+    "raises",
+    0.25,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "sh_biceps_tendon",
+   "sh_ac_osteolysis",
+   "sh_cuff_tendon",
+   "sh_delt_front_strain"
+  ],
+  "src": [
+   [
+    "Shoulder joint and muscle characteristics among weight-training participants with and without impingement syndrome, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/27390859/"
+   ],
+   [
+    "Ultrasound-based assessment of shoulder soft tissue alterations in young adults performing upper limb weight training, 2026",
+    "https://pubmed.ncbi.nlm.nih.gov/41562741/"
+   ]
+  ]
+ },
+ {
+  "id": "sh_climber",
+  "n": "Climber shoulder",
+  "med": "Climbing-related shoulder overload",
+  "area": "shoulder",
+  "st": [
+   "ten:supraspinatus",
+   "ten:long_head_of_biceps_brachii",
+   "car:glenoid_labrum",
+   "mus:latissimus_dorsi"
+  ],
+  "kind": "tendon",
+  "freq": 3,
+  "who": {
+   "child": 0.2,
+   "teen": 1.6,
+   "young": 2.5,
+   "mid": 1.05,
+   "fifty": 0.3,
+   "old": 0.05,
+   "f": 0.75
+  },
+  "risk": {
+   "wh.climber": 60.0
+  },
+  "where": {
+   "deltoid-anterior": 0.55,
+   "deltoid-lateral": 0.45,
+   "deltoid-posterior": 0.35,
+   "armpit": 0.15
+  },
+  "f": {
+   "on.gradual": 0.64,
+   "on.load": 0.66,
+   "on.repeat": 0.3,
+   "on.lift": 0.18,
+   "on.pop": 0.1,
+   "on.fall": 0.1,
+   "ti.new": 0.18,
+   "ti.before": 0.45,
+   "ti.warmsup": 0.46,
+   "ti.nextday": 0.52,
+   "ti.worsewith": 0.4,
+   "ti.minutes": 0.5,
+   "ti.nightturn": 0.34,
+   "ti.night": 0.08,
+   "sp.deep": 0.45,
+   "fe.ache": 0.7,
+   "fe.sharp": 0.5,
+   "fe.click": 0.32,
+   "fe.loose": 0.15,
+   "fe.weak": 0.25,
+   "wo.hang": 0.84,
+   "wo.pull": 0.84,
+   "wo.overhead": 0.82,
+   "wo.push": 0.22,
+   "wo.behind": 0.32,
+   "wo.armout": 0.52,
+   "wo.across": 0.28,
+   "wo.lieonit": 0.32,
+   "si.fullfree": 0.86,
+   "si.stuck": 0.01,
+   "si.short": 0.1,
+   "si.activeonly": 0.02,
+   "si.wkshoulder": 0.05,
+   "si.wkturnout": 0.12,
+   "si.resist": 0.58
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "Hanging, locking off and big moves have asked more of the shoulder than it was ready for. Pushing and turning-out strength and a slower build-up usually sort it out.",
+  "time": [
+   4,
+   20
+  ],
+  "helps": [
+   [
+    "load_plan",
+    0.6,
+    "expert"
+   ],
+   [
+    "load_less",
+    0.5,
+    "expert"
+   ],
+   [
+    "strong_slow",
+    0.5,
+    "weak"
+   ],
+   [
+    "control",
+    0.25,
+    "expert"
+   ],
+   [
+    "endur",
+    0.3,
+    "expert"
+   ],
+   [
+    "teach",
+    0.35,
+    "expert"
+   ],
+   [
+    "hold",
+    0.25,
+    "expert"
+   ],
+   [
+    "stretch",
+    0.05,
+    "expert"
+   ],
+   [
+    "tape",
+    0.05,
+    "expert"
+   ],
+   [
+    "antiinf",
+    0.1,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Hanging loose in the joint with straight arms while it hurts",
+   "Board and campus sessions back to back"
+  ],
+  "knock": [
+   [
+    "mus:latissimus_dorsi",
+    "overload",
+    0.4,
+    "weak"
+   ],
+   [
+    "mus:infraspinatus",
+    "weak",
+    0.3,
+    "weak"
+   ],
+   [
+    "ten:long_head_of_biceps_brachii",
+    "overload",
+    0.35,
+    "weak"
+   ],
+   [
+    "sh_slap",
+    "raises",
+    0.15,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "sh_slap",
+   "sh_cuff_tendon",
+   "sh_lat_strain",
+   "sh_biceps_tendon"
+  ],
+  "src": [
+   [
+    "Musculoskeletal injuries in rock climbing: a scoping review, 2026",
+    "https://pubmed.ncbi.nlm.nih.gov/41710651/"
+   ]
+  ]
+ },
+ {
+  "id": "sh_wheelchair",
+  "n": "Shoulder worn by wheels or crutches",
+  "med": "Shoulder overuse in wheelchair and crutch users",
+  "area": "shoulder",
+  "st": [
+   "ten:supraspinatus",
+   "jnt:acromioclavicular",
+   "jnt:glenohumeral"
+  ],
+  "kind": "tendon",
+  "freq": 3,
+  "who": {
+   "child": 0.1,
+   "teen": 0.4,
+   "young": 0.7,
+   "mid": 1.1,
+   "fifty": 1.4,
+   "old": 1.3,
+   "f": 1.0
+  },
+  "risk": {
+   "wh.wheelchair": 110.0,
+   "ge.heavy": 1.4
+  },
+  "where": {
+   "deltoid-lateral": 0.6,
+   "deltoid-anterior": 0.6,
+   "acjoint": 0.25,
+   "deltoid-posterior": 0.2
+  },
+  "f": {
+   "on.gradual": 0.82,
+   "on.load": 0.42,
+   "on.repeat": 0.62,
+   "on.fall": 0.06,
+   "on.sudden": 0.03,
+   "ti.new": 0.06,
+   "ti.long": 0.76,
+   "ti.before": 0.5,
+   "ti.endday": 0.52,
+   "ti.worsewith": 0.5,
+   "ti.nextday": 0.5,
+   "ti.nightturn": 0.6,
+   "ti.night": 0.32,
+   "ti.minutes": 0.22,
+   "sp.both": 0.56,
+   "sp.belowelbow": 0.1,
+   "fe.ache": 0.78,
+   "fe.sharp": 0.4,
+   "fe.heavy": 0.3,
+   "fe.weak": 0.42,
+   "fe.grind": 0.2,
+   "wo.push": 0.84,
+   "wo.overhead": 0.84,
+   "wo.risechair": 0.6,
+   "wo.behind": 0.4,
+   "wo.lift": 0.5,
+   "wo.lieonit": 0.62,
+   "si.fullfree": 0.56,
+   "si.stuck": 0.06,
+   "si.short": 0.35,
+   "si.activeonly": 0.08,
+   "si.wkshoulder": 0.25,
+   "si.wkturnout": 0.16,
+   "si.resist": 0.55
+  },
+  "tests": [],
+  "urgent": 1,
+  "why": "Your shoulders do the work of your legs, thousands of times a day, and hardly get a rest. Longer, softer pushes, a better chair set-up and strong shoulder muscles take load away.",
+  "time": [
+   8,
+   40
+  ],
+  "helps": [
+   [
+    "setup",
+    0.5,
+    "weak"
+   ],
+   [
+    "strong_slow",
+    0.5,
+    "moderate"
+   ],
+   [
+    "endur",
+    0.35,
+    "weak"
+   ],
+   [
+    "load_less",
+    0.35,
+    "expert"
+   ],
+   [
+    "teach",
+    0.4,
+    "expert"
+   ],
+   [
+    "weight",
+    0.2,
+    "weak"
+   ],
+   [
+    "range",
+    0.2,
+    "weak"
+   ],
+   [
+    "stretch",
+    0.2,
+    "weak"
+   ],
+   [
+    "doctor",
+    0.3,
+    "expert"
+   ],
+   [
+    "injection",
+    0.15,
+    "weak"
+   ],
+   [
+    "habit",
+    0.3,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Transfers with the arm far away from the body",
+   "Reaching overhead from the chair again and again"
+  ],
+  "knock": [
+   [
+    "ten:supraspinatus",
+    "overload",
+    0.6,
+    "moderate"
+   ],
+   [
+    "mus:infraspinatus",
+    "weak",
+    0.4,
+    "moderate"
+   ],
+   [
+    "jnt:acromioclavicular",
+    "overload",
+    0.35,
+    "moderate"
+   ],
+   [
+    "sh_cuff_full_wear",
+    "raises",
+    0.4,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "sh_cuff_tendon",
+   "sh_cuff_full_wear",
+   "sh_ac_arthritis"
+  ],
+  "src": [
+   [
+    "Exploring the biomechanical link between wheelchair propulsion, shoulder injury and shoulder pain: a scoping review, 2025",
+    "https://pubmed.ncbi.nlm.nih.gov/40250244/"
+   ]
+  ]
+ },
+ {
+  "id": "sh_stroke",
+  "n": "Painful shoulder after a stroke",
+  "med": "Hemiplegic shoulder pain, with or without subluxation",
+  "area": "shoulder",
+  "st": [
+   "jnt:glenohumeral",
+   "mus:supraspinatus",
+   "mus:subscapularis"
+  ],
+  "kind": "nerve",
+  "freq": 7,
+  "who": {
+   "child": 0.0,
+   "teen": 0.02,
+   "young": 0.1,
+   "mid": 0.4,
+   "fifty": 1.35,
+   "old": 3.1,
+   "f": 1.0
+  },
+  "risk": {
+   "ge.diabetes": 1.8,
+   "ge.smoke": 1.5,
+   "ge.thinner": 6.0
+  },
+  "where": {
+   "deltoid-lateral": 0.6,
+   "deltoid-anterior": 0.66,
+   "biceps": 0.25,
+   "deltoid-posterior": 0.2
+  },
+  "f": {
+   "on.gradual": 0.6,
+   "on.sudden": 0.2,
+   "on.fall": 0.05,
+   "on.stretchhard": 0.1,
+   "on.load": 0.01,
+   "ti.new": 0.1,
+   "ti.weeks": 0.45,
+   "ti.long": 0.45,
+   "ti.nightturn": 0.56,
+   "ti.night": 0.4,
+   "ti.constant": 0.16,
+   "sp.upperarm": 0.4,
+   "fe.ache": 0.65,
+   "fe.stiff": 0.56,
+   "fe.weak": 0.92,
+   "fe.heavy": 0.72,
+   "fe.numb": 0.32,
+   "wo.overhead": 0.82,
+   "wo.behind": 0.6,
+   "wo.everything": 0.3,
+   "wo.lieonit": 0.56,
+   "si.fullfree": 0.08,
+   "si.stuck": 0.36,
+   "si.short": 0.86,
+   "si.activeonly": 0.72,
+   "si.wkshoulder": 0.88,
+   "si.wkturnout": 0.72,
+   "si.wkgrip": 0.74,
+   "si.wkwrist": 0.64,
+   "si.wkbiceps": 0.55,
+   "si.dent": 0.32,
+   "si.wasted": 0.4,
+   "si.numbpatch": 0.4,
+   "ge.clumsy": 0.75,
+   "ge.unsteady": 0.7
+  },
+  "tests": [],
+  "urgent": 1,
+  "why": "After a stroke the weak muscles no longer hold the ball snugly in its socket, and stiff ones pull it inward. How the arm is supported and moved all day makes a big difference.",
+  "time": [
+   8,
+   52
+  ],
+  "helps": [
+   [
+    "teach",
+    0.45,
+    "moderate"
+   ],
+   [
+    "range",
+    0.35,
+    "moderate"
+   ],
+   [
+    "brace",
+    0.25,
+    "weak"
+   ],
+   [
+    "setup",
+    0.4,
+    "moderate"
+   ],
+   [
+    "medicine",
+    0.35,
+    "moderate"
+   ],
+   [
+    "injection",
+    0.25,
+    "weak"
+   ],
+   [
+    "strong_light",
+    0.3,
+    "weak"
+   ],
+   [
+    "tape",
+    0.15,
+    "weak"
+   ],
+   [
+    "massage_hands",
+    0.1,
+    "weak"
+   ],
+   [
+    "doctor",
+    0.6,
+    "expert"
+   ],
+   [
+    "painkill",
+    0.2,
+    "expert"
+   ],
+   [
+    "needle",
+    0.15,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Pulling on the weak arm to help someone up",
+   "Overhead pulleys",
+   "Taking new, sudden weakness for shoulder trouble: that is an emergency"
+  ],
+  "knock": [
+   [
+    "jnt:glenohumeral",
+    "unstable",
+    0.5,
+    "moderate"
+   ],
+   [
+    "jnt:glenohumeral",
+    "stiff",
+    0.5,
+    "moderate"
+   ],
+   [
+    "mus:subscapularis",
+    "tight",
+    0.45,
+    "moderate"
+   ],
+   [
+    "mus:supraspinatus",
+    "weak",
+    0.7,
+    "strong"
+   ],
+   [
+    "sh_frozen_early",
+    "raises",
+    0.3,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "sh_frozen_early",
+   "sh_cuff_massive",
+   "Complex regional pain syndrome",
+   "Brachial plexus injury"
+  ],
+  "src": [
+   [
+    "Guidelines for adult stroke rehabilitation and recovery, American Heart Association/American Stroke Association, 2016",
+    "https://pubmed.ncbi.nlm.nih.gov/27145936/"
+   ],
+   [
+    "Efficacy of neuromuscular electrical stimulation for hemiplegic shoulder pain: a systematic review and meta-analysis, 2026",
+    "https://pubmed.ncbi.nlm.nih.gov/42131890/"
+   ],
+   [
+    "Efficacy of physical modalities for hemiplegic shoulder pain after stroke: a systematic review, 2026",
+    "https://pubmed.ncbi.nlm.nih.gov/42226090/"
+   ]
+  ]
+ }
+]

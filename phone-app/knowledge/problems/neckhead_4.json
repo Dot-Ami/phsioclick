@@ -1,0 +1,1951 @@
+[
+ {
+  "id": "hd_tension_some",
+  "n": "Tension headache now and then",
+  "med": "Episodic tension-type headache",
+  "area": "head",
+  "st": [
+   "mus:temporalis",
+   "mus:descending_part_of_trapezius",
+   "mus:rectus_posterior_major_capitis",
+   "sys:pain"
+  ],
+  "kind": "pain-system",
+  "freq": 190,
+  "who": {
+   "child": 0.5,
+   "teen": 1.0,
+   "young": 1.2,
+   "mid": 1.15,
+   "fifty": 0.95,
+   "old": 0.6,
+   "f": 1.1
+  },
+  "risk": {
+   "wh.desk": 1.2,
+   "wh.inactive": 1.2
+  },
+  "where": {
+   "forehead": 0.56,
+   "temple": 0.52,
+   "head": 0.45,
+   "skullbase": 0.36,
+   "neck:back": 0.2
+  },
+  "f": {
+   "sp.both": 0.8,
+   "sp.head": 0.4,
+   "sp.wide": 0.56,
+   "sp.jaw": 0.04,
+   "fe.pressure": 0.66,
+   "fe.tight": 0.66,
+   "fe.ache": 0.6,
+   "fe.throb": 0.12,
+   "fe.sharp": 0.07,
+   "fe.heavy": 0.24,
+   "fe.severe": 0.03,
+   "fe.stiff": 0.14,
+   "wo.exert": 0.05,
+   "wo.lookdown": 0.2,
+   "wo.turnneck": 0.12,
+   "wo.press": 0.36,
+   "wo.bend": 0.06,
+   "wo.chew": 0.05,
+   "on.gradual": 0.44,
+   "on.posture": 0.32,
+   "on.sudden": 0.05,
+   "on.ill": 0.03,
+   "ti.comesgoes": 0.76,
+   "ti.before": 0.76,
+   "ti.stress": 0.6,
+   "ti.endday": 0.5,
+   "ti.constant": 0.05,
+   "ti.night": 0.03,
+   "ti.cycle": 0.06,
+   "be.move": 0.42,
+   "be.rest": 0.42,
+   "be.lie": 0.24,
+   "be.press": 0.36,
+   "si.fullfree": 0.72,
+   "ge.stress": 0.46,
+   "ge.headnew": 0.06
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "A dull band around the head, often after stress, poor sleep or long sitting. It is harmless and does not come from a damaged neck.",
+  "time": [
+   1,
+   4
+  ],
+  "helps": [
+   [
+    "painkill",
+    0.45,
+    "strong"
+   ],
+   [
+    "antiinf",
+    0.5,
+    "strong"
+   ],
+   [
+    "relax",
+    0.4,
+    "moderate"
+   ],
+   [
+    "aerobic",
+    0.35,
+    "weak"
+   ],
+   [
+    "strong_light",
+    0.35,
+    "weak"
+   ],
+   [
+    "sleep",
+    0.3,
+    "weak"
+   ],
+   [
+    "needle",
+    0.35,
+    "moderate"
+   ],
+   [
+    "walk",
+    0.25,
+    "expert"
+   ],
+   [
+    "mobil_hands",
+    0.2,
+    "weak"
+   ],
+   [
+    "manip",
+    0.1,
+    "weak"
+   ],
+   [
+    "massage_hands",
+    0.2,
+    "weak"
+   ],
+   [
+    "heat",
+    0.15,
+    "weak"
+   ],
+   [
+    "injection",
+    0.0,
+    "against"
+   ]
+  ],
+  "avoid": [
+   "Painkillers on more than 10 to 14 days a month"
+  ],
+  "knock": [
+   [
+    "mus:temporalis",
+    "sore",
+    0.35,
+    "moderate"
+   ],
+   [
+    "mus:descending_part_of_trapezius",
+    "sore",
+    0.35,
+    "moderate"
+   ],
+   [
+    "hd_tension_daily",
+    "raises",
+    0.1,
+    "moderate"
+   ],
+   [
+    "hd_overuse",
+    "raises",
+    0.1,
+    "strong"
+   ]
+  ],
+  "alike": [
+   "hd_migraine",
+   "hd_neck",
+   "hd_eye_strain",
+   "hd_jaw_headache"
+  ],
+  "src": [
+   [
+    "EFNS guideline on the treatment of tension-type headache, 2010",
+    "https://pubmed.ncbi.nlm.nih.gov/20482606/"
+   ],
+   [
+    "Acupuncture for the prevention of tension-type headache, Cochrane review, 2016",
+    "https://pubmed.ncbi.nlm.nih.gov/27092807/"
+   ],
+   [
+    "Paracetamol for episodic tension-type headache, Cochrane review, 2016",
+    "https://pubmed.ncbi.nlm.nih.gov/27306653/"
+   ]
+  ]
+ },
+ {
+  "id": "hd_tension_daily",
+  "n": "Tension headache on most days",
+  "med": "Chronic tension-type headache",
+  "area": "head",
+  "st": [
+   "mus:temporalis",
+   "mus:descending_part_of_trapezius",
+   "mus:rectus_posterior_major_capitis",
+   "sys:pain"
+  ],
+  "kind": "pain-system",
+  "freq": 42,
+  "who": {
+   "child": 0.1,
+   "teen": 0.6,
+   "young": 1.0,
+   "mid": 1.25,
+   "fifty": 1.2,
+   "old": 0.7,
+   "f": 1.3
+  },
+  "risk": {
+   "wh.inactive": 1.4
+  },
+  "where": {
+   "head": 0.56,
+   "forehead": 0.56,
+   "temple": 0.52,
+   "skullbase": 0.46,
+   "neck:back": 0.36
+  },
+  "f": {
+   "sp.both": 0.86,
+   "sp.head": 0.42,
+   "sp.wide": 0.7,
+   "fe.pressure": 0.72,
+   "fe.tight": 0.66,
+   "fe.ache": 0.66,
+   "fe.throb": 0.14,
+   "fe.heavy": 0.36,
+   "fe.severe": 0.07,
+   "fe.stiff": 0.24,
+   "wo.exert": 0.09,
+   "wo.nothing": 0.32,
+   "wo.turnneck": 0.18,
+   "wo.press": 0.52,
+   "wo.bend": 0.07,
+   "on.gradual": 0.68,
+   "on.posture": 0.2,
+   "on.sudden": 0.03,
+   "ti.long": 0.97,
+   "ti.new": 0.0,
+   "ti.constant": 0.52,
+   "ti.comesgoes": 0.24,
+   "ti.stress": 0.62,
+   "ti.endday": 0.46,
+   "ti.night": 0.08,
+   "ti.cycle": 0.05,
+   "be.move": 0.32,
+   "be.rest": 0.24,
+   "be.nothing": 0.26,
+   "be.antiinf": 0.08,
+   "be.lie": 0.16,
+   "ge.stress": 0.6,
+   "ge.sleepbad": 0.56,
+   "ge.tired": 0.42
+  },
+  "tests": [],
+  "urgent": 1,
+  "why": "Headaches on 15 or more days a month keep the pain system on alert, so ordinary tension already hurts. It needs a longer plan than a pill.",
+  "time": [
+   8,
+   52
+  ],
+  "helps": [
+   [
+    "doctor",
+    0.4,
+    "moderate"
+   ],
+   [
+    "medicine",
+    0.4,
+    "strong"
+   ],
+   [
+    "relax",
+    0.35,
+    "moderate"
+   ],
+   [
+    "talk",
+    0.35,
+    "moderate"
+   ],
+   [
+    "strong_light",
+    0.35,
+    "weak"
+   ],
+   [
+    "aerobic",
+    0.35,
+    "weak"
+   ],
+   [
+    "needle",
+    0.3,
+    "moderate"
+   ],
+   [
+    "sleep",
+    0.35,
+    "weak"
+   ],
+   [
+    "mobil_hands",
+    0.25,
+    "weak"
+   ],
+   [
+    "painkill",
+    0.1,
+    "moderate"
+   ],
+   [
+    "manip",
+    0.05,
+    "weak"
+   ],
+   [
+    "injection",
+    0.0,
+    "against"
+   ]
+  ],
+  "avoid": [
+   "Daily painkillers",
+   "Codeine or triptans for this headache"
+  ],
+  "knock": [
+   [
+    "sys:sleep",
+    "overload",
+    0.4,
+    "moderate"
+   ],
+   [
+    "mus:temporalis",
+    "sore",
+    0.5,
+    "moderate"
+   ],
+   [
+    "mus:descending_part_of_trapezius",
+    "sore",
+    0.5,
+    "moderate"
+   ],
+   [
+    "hd_overuse",
+    "raises",
+    0.3,
+    "strong"
+   ]
+  ],
+  "alike": [
+   "hd_overuse",
+   "hd_migraine_daily",
+   "hd_neck",
+   "hd_tension_some"
+  ],
+  "src": [
+   [
+    "EFNS guideline on the treatment of tension-type headache, 2010",
+    "https://pubmed.ncbi.nlm.nih.gov/20482606/"
+   ],
+   [
+    "Acupuncture for the prevention of tension-type headache, Cochrane review, 2016",
+    "https://pubmed.ncbi.nlm.nih.gov/27092807/"
+   ],
+   [
+    "Physiotherapy approaches in chronic tension-type headache, meta-analysis, 2025",
+    "https://pubmed.ncbi.nlm.nih.gov/40129422/"
+   ]
+  ]
+ },
+ {
+  "id": "hd_migraine",
+  "n": "Migraine",
+  "med": "Episodic migraine without aura",
+  "area": "head",
+  "st": [
+   "nrv:trigeminal",
+   "sys:nervous"
+  ],
+  "kind": "nerve",
+  "freq": 205,
+  "who": {
+   "child": 0.5,
+   "teen": 1.0,
+   "young": 1.45,
+   "mid": 1.45,
+   "fifty": 0.75,
+   "old": 0.2,
+   "f": 1.46
+  },
+  "risk": {
+   "ge.family": 4,
+   "ge.heavy": 1.2
+  },
+  "where": {
+   "temple": 0.62,
+   "forehead": 0.58,
+   "head": 0.36,
+   "skullbase": 0.26,
+   "neck:back": 0.22
+  },
+  "f": {
+   "sp.both": 0.34,
+   "sp.head": 0.36,
+   "sp.jaw": 0.06,
+   "fe.throb": 0.72,
+   "fe.severe": 0.6,
+   "fe.pressure": 0.24,
+   "fe.tight": 0.14,
+   "fe.sharp": 0.22,
+   "fe.ache": 0.36,
+   "fe.nopain": 0.0,
+   "wo.exert": 0.6,
+   "wo.bend": 0.36,
+   "wo.stairsup": 0.32,
+   "wo.turnneck": 0.14,
+   "wo.lookdown": 0.1,
+   "wo.press": 0.15,
+   "wo.touch": 0.14,
+   "on.woke": 0.32,
+   "on.sudden": 0.14,
+   "on.posture": 0.06,
+   "on.gradual": 0.32,
+   "ti.comesgoes": 0.92,
+   "ti.before": 0.88,
+   "ti.cycle": 0.32,
+   "ti.stress": 0.46,
+   "ti.minutes": 0.01,
+   "ti.constant": 0.04,
+   "be.rest": 0.78,
+   "be.lie": 0.74,
+   "be.move": 0.03,
+   "be.cold": 0.32,
+   "be.press": 0.16,
+   "si.fullfree": 0.74,
+   "ge.dizzy": 0.15,
+   "ge.vision": 0.004,
+   "ge.headnew": 0.06
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "Migraine is a brain that reacts strongly to change. Attacks last hours to days, throb, get worse with effort and often bring neck ache, sickness and trouble with light.",
+  "time": [
+   1,
+   12
+  ],
+  "helps": [
+   [
+    "medicine",
+    0.7,
+    "strong"
+   ],
+   [
+    "antiinf",
+    0.45,
+    "strong"
+   ],
+   [
+    "painkill",
+    0.25,
+    "moderate"
+   ],
+   [
+    "aerobic",
+    0.4,
+    "moderate"
+   ],
+   [
+    "strong_slow",
+    0.35,
+    "weak"
+   ],
+   [
+    "sleep",
+    0.35,
+    "weak"
+   ],
+   [
+    "relax",
+    0.35,
+    "moderate"
+   ],
+   [
+    "talk",
+    0.3,
+    "moderate"
+   ],
+   [
+    "needle",
+    0.3,
+    "moderate"
+   ],
+   [
+    "mobil_hands",
+    0.1,
+    "weak"
+   ],
+   [
+    "manip",
+    0.03,
+    "moderate"
+   ],
+   [
+    "teach",
+    0.3,
+    "moderate"
+   ],
+   [
+    "doctor",
+    0.3,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Hard training during an attack",
+   "Attack medicine on 10 or more days a month"
+  ],
+  "knock": [
+   [
+    "mus:rectus_posterior_major_capitis",
+    "sore",
+    0.45,
+    "moderate"
+   ],
+   [
+    "mus:descending_part_of_trapezius",
+    "sore",
+    0.35,
+    "moderate"
+   ],
+   [
+    "hd_overuse",
+    "raises",
+    0.2,
+    "strong"
+   ],
+   [
+    "hd_vest_migraine",
+    "raises",
+    0.15,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "hd_tension_some",
+   "hd_neck",
+   "hd_sinus",
+   "hd_cluster"
+  ],
+  "src": [
+   [
+    "Prevalence of neck pain in migraine, meta-analysis, 2022",
+    "https://pubmed.ncbi.nlm.nih.gov/35166137/"
+   ],
+   [
+    "Efficacy of various exercise interventions for migraine, network meta-analysis, 2024",
+    "https://pubmed.ncbi.nlm.nih.gov/38597252/"
+   ],
+   [
+    "Acupuncture for the prevention of episodic migraine, Cochrane review, 2016",
+    "https://pubmed.ncbi.nlm.nih.gov/27351677/"
+   ]
+  ]
+ },
+ {
+  "id": "hd_migraine_aura",
+  "n": "Migraine with warning signs before it",
+  "med": "Migraine with aura",
+  "area": "head",
+  "st": [
+   "nrv:trigeminal",
+   "sys:nervous"
+  ],
+  "kind": "nerve",
+  "freq": 40,
+  "who": {
+   "child": 0.4,
+   "teen": 1.0,
+   "young": 1.45,
+   "mid": 1.3,
+   "fifty": 0.8,
+   "old": 0.4,
+   "f": 1.4
+  },
+  "risk": {
+   "ge.family": 4
+  },
+  "where": {
+   "temple": 0.58,
+   "forehead": 0.6,
+   "head": 0.36,
+   "skullbase": 0.2
+  },
+  "f": {
+   "ge.vision": 0.2,
+   "fe.tingle": 0.36,
+   "fe.numb": 0.24,
+   "fe.weak": 0.08,
+   "sp.thumbside": 0.14,
+   "sp.wholehand": 0.14,
+   "sp.both": 0.32,
+   "sp.head": 0.32,
+   "fe.throb": 0.68,
+   "fe.severe": 0.54,
+   "fe.pressure": 0.22,
+   "fe.tight": 0.1,
+   "fe.nopain": 0.09,
+   "wo.exert": 0.52,
+   "wo.bend": 0.3,
+   "wo.turnneck": 0.09,
+   "wo.press": 0.12,
+   "on.sudden": 0.3,
+   "on.gradual": 0.24,
+   "on.posture": 0.04,
+   "ti.comesgoes": 0.93,
+   "ti.before": 0.86,
+   "ti.cycle": 0.16,
+   "ti.stress": 0.42,
+   "ti.minutes": 0.03,
+   "be.rest": 0.76,
+   "be.lie": 0.7,
+   "be.move": 0.03,
+   "ge.dizzy": 0.24,
+   "ge.unsteady": 0.06,
+   "ge.clumsy": 0.07,
+   "ge.headnew": 0.1
+  },
+  "tests": [],
+  "urgent": 1,
+  "why": "A slow wave of changed brain activity brings zigzags, blind spots or tingling for up to an hour, then often the headache. The first time ever needs a doctor to be sure it is not a stroke.",
+  "time": [
+   1,
+   12
+  ],
+  "helps": [
+   [
+    "medicine",
+    0.65,
+    "strong"
+   ],
+   [
+    "antiinf",
+    0.4,
+    "strong"
+   ],
+   [
+    "doctor",
+    0.5,
+    "expert"
+   ],
+   [
+    "aerobic",
+    0.35,
+    "weak"
+   ],
+   [
+    "sleep",
+    0.3,
+    "weak"
+   ],
+   [
+    "relax",
+    0.3,
+    "moderate"
+   ],
+   [
+    "needle",
+    0.25,
+    "weak"
+   ],
+   [
+    "smoke_stop",
+    0.3,
+    "moderate"
+   ],
+   [
+    "manip",
+    0.0,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Birth control pills with oestrogen without asking a doctor",
+   "Smoking"
+  ],
+  "knock": [
+   [
+    "hd_stroke",
+    "raises",
+    0.1,
+    "moderate"
+   ],
+   [
+    "hd_overuse",
+    "raises",
+    0.15,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "hd_migraine",
+   "hd_stroke",
+   "hd_vest_migraine"
+  ],
+  "src": [
+   [
+    "Efficacy of various exercise interventions for migraine, network meta-analysis, 2024",
+    "https://pubmed.ncbi.nlm.nih.gov/38597252/"
+   ],
+   [
+    "Acupuncture for the prevention of episodic migraine, Cochrane review, 2016",
+    "https://pubmed.ncbi.nlm.nih.gov/27351677/"
+   ]
+  ]
+ },
+ {
+  "id": "hd_migraine_daily",
+  "n": "Migraine on most days",
+  "med": "Chronic migraine",
+  "area": "head",
+  "st": [
+   "nrv:trigeminal",
+   "sys:nervous",
+   "mus:rectus_posterior_major_capitis"
+  ],
+  "kind": "nerve",
+  "freq": 33,
+  "who": {
+   "child": 0.05,
+   "teen": 0.6,
+   "young": 1.1,
+   "mid": 1.6,
+   "fifty": 1.1,
+   "old": 0.3,
+   "f": 1.5
+  },
+  "risk": {
+   "ge.family": 3.5,
+   "ge.heavy": 1.6
+  },
+  "where": {
+   "temple": 0.6,
+   "forehead": 0.56,
+   "head": 0.5,
+   "skullbase": 0.44,
+   "neck:back": 0.46
+  },
+  "f": {
+   "ti.long": 0.98,
+   "ti.new": 0.0,
+   "ti.constant": 0.4,
+   "ti.comesgoes": 0.56,
+   "ti.before": 0.62,
+   "ti.cycle": 0.3,
+   "ti.stress": 0.58,
+   "ti.worsening": 0.24,
+   "fe.throb": 0.6,
+   "fe.severe": 0.62,
+   "fe.pressure": 0.42,
+   "fe.tight": 0.32,
+   "fe.stiff": 0.3,
+   "sp.both": 0.52,
+   "sp.head": 0.44,
+   "wo.exert": 0.6,
+   "wo.bend": 0.36,
+   "wo.touch": 0.32,
+   "wo.turnneck": 0.24,
+   "wo.press": 0.32,
+   "on.gradual": 0.6,
+   "on.woke": 0.4,
+   "be.rest": 0.62,
+   "be.lie": 0.64,
+   "be.move": 0.03,
+   "be.antiinf": 0.12,
+   "be.nothing": 0.2,
+   "ge.sleepbad": 0.6,
+   "ge.stress": 0.56,
+   "ge.tired": 0.6,
+   "ge.dizzy": 0.25
+  },
+  "tests": [],
+  "urgent": 1,
+  "why": "Migraine that comes on 15 or more days a month has made the brain extra sensitive. Preventive treatment and steady habits help more than another painkiller.",
+  "time": [
+   12,
+   104
+  ],
+  "helps": [
+   [
+    "doctor",
+    0.7,
+    "strong"
+   ],
+   [
+    "medicine",
+    0.65,
+    "strong"
+   ],
+   [
+    "injection",
+    0.45,
+    "strong"
+   ],
+   [
+    "aerobic",
+    0.35,
+    "weak"
+   ],
+   [
+    "sleep",
+    0.4,
+    "weak"
+   ],
+   [
+    "talk",
+    0.35,
+    "moderate"
+   ],
+   [
+    "relax",
+    0.3,
+    "moderate"
+   ],
+   [
+    "needle",
+    0.25,
+    "weak"
+   ],
+   [
+    "weight",
+    0.25,
+    "weak"
+   ],
+   [
+    "mobil_hands",
+    0.1,
+    "weak"
+   ],
+   [
+    "painkill",
+    -0.2,
+    "moderate"
+   ]
+  ],
+  "avoid": [
+   "Attack pills or painkillers on 10 or more days a month"
+  ],
+  "knock": [
+   [
+    "hd_overuse",
+    "raises",
+    0.5,
+    "strong"
+   ],
+   [
+    "sys:sleep",
+    "overload",
+    0.5,
+    "moderate"
+   ],
+   [
+    "nk_ordinary_long",
+    "raises",
+    0.35,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "hd_overuse",
+   "hd_tension_daily",
+   "hd_migraine",
+   "hd_neck"
+  ],
+  "src": [
+   [
+    "Prevalence of neck pain in migraine, meta-analysis, 2022",
+    "https://pubmed.ncbi.nlm.nih.gov/35166137/"
+   ],
+   [
+    "Efficacy of various exercise interventions for migraine, network meta-analysis, 2024",
+    "https://pubmed.ncbi.nlm.nih.gov/38597252/"
+   ],
+   [
+    "Comparison of 3 treatment strategies for medication overuse headache, randomized trial, 2020",
+    "https://pubmed.ncbi.nlm.nih.gov/32453406/"
+   ]
+  ]
+ },
+ {
+  "id": "hd_neck",
+  "n": "Headache that comes from the neck",
+  "med": "Cervicogenic headache",
+  "area": "head",
+  "st": [
+   "jnt:atlantoaxial",
+   "jnt:c2c3_facet",
+   "nrv:c2",
+   "nrv:c3",
+   "mus:longus_capitis"
+  ],
+  "kind": "joint",
+  "freq": 45,
+  "who": {
+   "child": 0.1,
+   "teen": 0.5,
+   "young": 0.95,
+   "mid": 1.25,
+   "fifty": 1.2,
+   "old": 0.9,
+   "f": 1.2
+  },
+  "risk": {
+   "wh.desk": 1.2,
+   "wh.contact": 1.4
+  },
+  "where": {
+   "skullbase": 0.72,
+   "neck:back": 0.56,
+   "forehead": 0.36,
+   "temple": 0.32,
+   "head": 0.3
+  },
+  "f": {
+   "wo.turnneck": 0.78,
+   "wo.lookup": 0.5,
+   "wo.lookdown": 0.56,
+   "wo.press": 0.66,
+   "wo.sit": 0.4,
+   "wo.exert": 0.05,
+   "wo.bend": 0.08,
+   "sp.head": 0.82,
+   "sp.both": 0.14,
+   "sp.shoulder": 0.18,
+   "sp.belowelbow": 0.03,
+   "si.short": 0.7,
+   "si.stuck": 0.3,
+   "si.fullfree": 0.18,
+   "si.muscle": 0.42,
+   "si.jointline": 0.36,
+   "fe.ache": 0.72,
+   "fe.stiff": 0.62,
+   "fe.tight": 0.42,
+   "fe.throb": 0.14,
+   "fe.pressure": 0.26,
+   "fe.severe": 0.12,
+   "on.fall": 0.24,
+   "on.posture": 0.46,
+   "on.gradual": 0.52,
+   "ti.long": 0.7,
+   "ti.comesgoes": 0.52,
+   "ti.cycle": 0.03,
+   "ti.minutes": 0.12,
+   "be.press": 0.4,
+   "be.lie": 0.34,
+   "be.move": 0.3,
+   "be.antiinf": 0.14,
+   "ge.dizzy": 0.12
+  },
+  "tests": [
+   {
+    "t": "Flexion-rotation test: chin on chest, then turn; clearly less turn to one side",
+    "x": "partner",
+    "sens": 0.91,
+    "spec": 0.9,
+    "src": 0
+   }
+  ],
+  "urgent": 0,
+  "why": "Stiff, sore joints at the top of the neck share nerves with the head, so the pain climbs up on one side. The neck hurts first and moving it sets off the headache.",
+  "time": [
+   4,
+   16
+  ],
+  "helps": [
+   [
+    "strong_light",
+    0.5,
+    "moderate"
+   ],
+   [
+    "control",
+    0.5,
+    "moderate"
+   ],
+   [
+    "mobil_hands",
+    0.45,
+    "moderate"
+   ],
+   [
+    "manip",
+    0.4,
+    "moderate"
+   ],
+   [
+    "mobil_self",
+    0.45,
+    "moderate"
+   ],
+   [
+    "strong_slow",
+    0.4,
+    "weak"
+   ],
+   [
+    "needle",
+    0.15,
+    "weak"
+   ],
+   [
+    "massage_hands",
+    0.15,
+    "weak"
+   ],
+   [
+    "painkill",
+    0.1,
+    "weak"
+   ],
+   [
+    "habit",
+    0.2,
+    "expert"
+   ],
+   [
+    "injection",
+    0.15,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Long spells looking down or up while it is stirred up"
+  ],
+  "knock": [
+   [
+    "mus:longus_capitis",
+    "weak",
+    0.5,
+    "moderate"
+   ],
+   [
+    "jnt:atlantoaxial",
+    "stiff",
+    0.6,
+    "moderate"
+   ],
+   [
+    "mus:sternocleidomastoid",
+    "overload",
+    0.35,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "hd_migraine",
+   "hd_tension_some",
+   "nk_suboccipital",
+   "Occipital neuralgia"
+  ],
+  "src": [
+   [
+    "Diagnostic validity of the cervical flexion-rotation test in C1/2-related cervicogenic headache, 2007",
+    "https://pubmed.ncbi.nlm.nih.gov/17112768/"
+   ],
+   [
+    "Randomized trial of exercise and manipulative therapy for cervicogenic headache, 2002",
+    "https://pubmed.ncbi.nlm.nih.gov/12221344/"
+   ],
+   [
+    "Neck Pain: Revision 2017, clinical practice guidelines, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/28666405/"
+   ]
+  ]
+ },
+ {
+  "id": "hd_overuse",
+  "n": "Headache from too many painkillers",
+  "med": "Medication overuse headache",
+  "area": "head",
+  "st": [
+   "sys:pain",
+   "nrv:trigeminal"
+  ],
+  "kind": "pain-system",
+  "freq": 30,
+  "who": {
+   "child": 0.02,
+   "teen": 0.3,
+   "young": 0.8,
+   "mid": 1.6,
+   "fifty": 1.3,
+   "old": 0.6,
+   "f": 1.5
+  },
+  "risk": {
+   "ge.smoke": 1.4,
+   "wh.inactive": 1.4
+  },
+  "where": {
+   "head": 0.62,
+   "forehead": 0.58,
+   "temple": 0.48,
+   "skullbase": 0.3,
+   "neck:back": 0.26
+  },
+  "f": {
+   "ti.long": 0.98,
+   "ti.new": 0.0,
+   "ti.constant": 0.62,
+   "ti.comesgoes": 0.2,
+   "ti.worsening": 0.4,
+   "ti.improving": 0.01,
+   "ti.stress": 0.36,
+   "ti.cycle": 0.08,
+   "on.woke": 0.56,
+   "on.gradual": 0.76,
+   "on.posture": 0.06,
+   "be.nothing": 0.32,
+   "be.antiinf": 0.36,
+   "be.move": 0.08,
+   "be.rest": 0.3,
+   "be.lie": 0.26,
+   "be.press": 0.08,
+   "wo.nothing": 0.42,
+   "wo.exert": 0.25,
+   "wo.turnneck": 0.12,
+   "wo.press": 0.2,
+   "fe.ache": 0.62,
+   "fe.pressure": 0.56,
+   "fe.throb": 0.32,
+   "fe.tight": 0.36,
+   "fe.severe": 0.28,
+   "sp.both": 0.68,
+   "sp.wide": 0.6,
+   "ge.sleepbad": 0.6,
+   "ge.stress": 0.52,
+   "ge.tired": 0.56,
+   "ge.headnew": 0.04
+  },
+  "tests": [],
+  "urgent": 1,
+  "why": "Taking pain or migraine pills on 10 to 15 days a month or more, for over three months, can keep a headache going. Most people get better once they cut down with a plan.",
+  "time": [
+   4,
+   26
+  ],
+  "helps": [
+   [
+    "doctor",
+    0.7,
+    "strong"
+   ],
+   [
+    "load_less",
+    0.7,
+    "strong"
+   ],
+   [
+    "medicine",
+    0.55,
+    "strong"
+   ],
+   [
+    "teach",
+    0.6,
+    "strong"
+   ],
+   [
+    "talk",
+    0.25,
+    "weak"
+   ],
+   [
+    "aerobic",
+    0.25,
+    "weak"
+   ],
+   [
+    "sleep",
+    0.25,
+    "weak"
+   ],
+   [
+    "relax",
+    0.2,
+    "weak"
+   ],
+   [
+    "painkill",
+    -0.8,
+    "strong"
+   ],
+   [
+    "antiinf",
+    -0.6,
+    "strong"
+   ],
+   [
+    "needle",
+    0.1,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "More of the same painkiller",
+   "Stopping strong opioid or sleep pills suddenly without a doctor"
+  ],
+  "knock": [
+   [
+    "hd_migraine_daily",
+    "raises",
+    0.4,
+    "strong"
+   ],
+   [
+    "hd_tension_daily",
+    "raises",
+    0.35,
+    "strong"
+   ],
+   [
+    "org:stomach",
+    "sore",
+    0.15,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "hd_tension_daily",
+   "hd_migraine_daily",
+   "hd_neck"
+  ],
+  "src": [
+   [
+    "Comparison of 3 treatment strategies for medication overuse headache, randomized trial, 2020",
+    "https://pubmed.ncbi.nlm.nih.gov/32453406/"
+   ],
+   [
+    "Medication-overuse headache: causes, consequences and management, 2021",
+    "https://pubmed.ncbi.nlm.nih.gov/34351471/"
+   ]
+  ]
+ },
+ {
+  "id": "hd_cluster",
+  "n": "Cluster headache around one eye",
+  "med": "Cluster headache",
+  "area": "head",
+  "st": [
+   "nrv:trigeminal",
+   "nrv:autonomic"
+  ],
+  "kind": "nerve",
+  "freq": 2.5,
+  "who": {
+   "child": 0.05,
+   "teen": 0.4,
+   "young": 1.5,
+   "mid": 1.5,
+   "fifty": 0.8,
+   "old": 0.3,
+   "f": 0.5
+  },
+  "risk": {
+   "ge.smoke": 3,
+   "ge.family": 2.5
+  },
+  "where": {
+   "forehead": 0.88,
+   "temple": 0.6,
+   "jaw": 0.12,
+   "head": 0.12
+  },
+  "f": {
+   "fe.severe": 0.95,
+   "fe.sharp": 0.72,
+   "fe.burn": 0.3,
+   "fe.throb": 0.26,
+   "fe.tight": 0.04,
+   "fe.pressure": 0.16,
+   "fe.ache": 0.14,
+   "sp.both": 0.02,
+   "sp.finger": 0.45,
+   "sp.wide": 0.08,
+   "sp.jaw": 0.24,
+   "ge.eye": 0.62,
+   "ge.headnew": 0.15,
+   "ge.vision": 0.01,
+   "on.sudden": 0.7,
+   "on.gradual": 0.04,
+   "on.posture": 0.01,
+   "on.woke": 0.52,
+   "ti.night": 0.72,
+   "ti.comesgoes": 0.93,
+   "ti.before": 0.74,
+   "ti.constant": 0.03,
+   "ti.stress": 0.12,
+   "ti.cycle": 0.01,
+   "be.move": 0.36,
+   "be.rest": 0.04,
+   "be.lie": 0.02,
+   "be.nothing": 0.42,
+   "be.antiinf": 0.05,
+   "wo.exert": 0.05,
+   "wo.turnneck": 0.03,
+   "wo.nothing": 0.4
+  },
+  "tests": [],
+  "urgent": 2,
+  "why": "A clock-like nerve attack of one of the worst pains known, around one eye, 15 minutes to 3 hours long, often at the same time of night for weeks. Real treatment exists, ordinary painkillers are too slow.",
+  "time": [
+   4,
+   12
+  ],
+  "helps": [
+   [
+    "doctor",
+    0.95,
+    "strong"
+   ],
+   [
+    "medicine",
+    0.8,
+    "strong"
+   ],
+   [
+    "injection",
+    0.45,
+    "moderate"
+   ],
+   [
+    "painkill",
+    0.0,
+    "against"
+   ],
+   [
+    "smoke_stop",
+    0.1,
+    "weak"
+   ],
+   [
+    "mobil_hands",
+    0.0,
+    "expert"
+   ],
+   [
+    "relax",
+    0.05,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Alcohol during a cluster period"
+  ],
+  "knock": [
+   [
+    "sys:sleep",
+    "overload",
+    0.6,
+    "moderate"
+   ],
+   [
+    "sys:mood",
+    "overload",
+    0.5,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "hd_migraine",
+   "hd_glaucoma",
+   "Trigeminal neuralgia",
+   "nk_carotid_tear"
+  ],
+  "src": [
+   [
+    "European Academy of Neurology guidelines on the treatment of cluster headache, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/37515405/"
+   ],
+   [
+    "Cluster headache: update on clinical features and treatment, 2024",
+    "https://pubmed.ncbi.nlm.nih.gov/38524268/"
+   ]
+  ]
+ },
+ {
+  "id": "hd_jaw_headache",
+  "n": "Headache from sore chewing muscles",
+  "med": "Headache attributed to temporomandibular disorder",
+  "area": "head",
+  "st": [
+   "mus:temporalis",
+   "mus:superficial_part_of_masseter"
+  ],
+  "kind": "muscle",
+  "freq": 20,
+  "who": {
+   "child": 0.2,
+   "teen": 0.9,
+   "young": 1.4,
+   "mid": 1.25,
+   "fifty": 0.8,
+   "old": 0.4,
+   "f": 1.45
+  },
+  "risk": {},
+  "where": {
+   "temple": 0.9,
+   "jaw": 0.56,
+   "forehead": 0.12
+  },
+  "f": {
+   "wo.chew": 0.76,
+   "wo.press": 0.82,
+   "wo.exert": 0.06,
+   "wo.turnneck": 0.12,
+   "wo.lookdown": 0.06,
+   "si.muscle": 0.76,
+   "si.short": 0.14,
+   "si.jointline": 0.12,
+   "si.fullfree": 0.55,
+   "sp.jaw": 0.66,
+   "sp.head": 0.36,
+   "sp.both": 0.56,
+   "fe.ache": 0.72,
+   "fe.tight": 0.56,
+   "fe.pressure": 0.34,
+   "fe.throb": 0.14,
+   "fe.click": 0.36,
+   "fe.heavy": 0.18,
+   "fe.severe": 0.06,
+   "on.woke": 0.52,
+   "on.gradual": 0.56,
+   "on.posture": 0.06,
+   "ti.stress": 0.62,
+   "ti.mornshort": 0.52,
+   "ti.comesgoes": 0.62,
+   "ti.long": 0.56,
+   "be.press": 0.42,
+   "be.heat": 0.45,
+   "be.move": 0.06,
+   "ge.stress": 0.52,
+   "ge.sleepbad": 0.42,
+   "ge.headnew": 0.04
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "The fan-shaped chewing muscle at the temple is overworked by clenching or grinding. The headache changes when you chew or press on it.",
+  "time": [
+   4,
+   16
+  ],
+  "helps": [
+   [
+    "teach",
+    0.4,
+    "strong"
+   ],
+   [
+    "relax",
+    0.35,
+    "moderate"
+   ],
+   [
+    "talk",
+    0.4,
+    "strong"
+   ],
+   [
+    "range",
+    0.4,
+    "strong"
+   ],
+   [
+    "mobil_hands",
+    0.4,
+    "moderate"
+   ],
+   [
+    "press",
+    0.35,
+    "moderate"
+   ],
+   [
+    "load_less",
+    0.35,
+    "expert"
+   ],
+   [
+    "night_splint",
+    0.1,
+    "weak"
+   ],
+   [
+    "heat",
+    0.2,
+    "weak"
+   ],
+   [
+    "needle",
+    0.25,
+    "weak"
+   ],
+   [
+    "injection",
+    0.05,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Gum chewing",
+   "Grinding down teeth to fix the bite"
+  ],
+  "knock": [
+   [
+    "mus:superficial_part_of_masseter",
+    "overload",
+    0.5,
+    "moderate"
+   ],
+   [
+    "hd_tension_some",
+    "raises",
+    0.25,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "hd_tension_some",
+   "hd_jaw_muscle",
+   "hd_gca",
+   "hd_migraine"
+  ],
+  "src": [
+   [
+    "Management of chronic pain associated with temporomandibular disorders, BMJ guideline, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/38101929/"
+   ],
+   [
+    "Diagnostic Criteria for Temporomandibular Disorders (DC/TMD), 2014",
+    "https://pubmed.ncbi.nlm.nih.gov/24482784/"
+   ]
+  ]
+ },
+ {
+  "id": "hd_exertion",
+  "n": "Headache during hard effort",
+  "med": "Primary exercise headache",
+  "area": "head",
+  "st": [
+   "ves:brain_veins"
+  ],
+  "kind": "vessel",
+  "freq": 2,
+  "who": {
+   "child": 0.3,
+   "teen": 1.8,
+   "young": 2.0,
+   "mid": 1.0,
+   "fifty": 0.4,
+   "old": 0.05,
+   "f": 0.8
+  },
+  "risk": {
+   "wh.lifter": 3,
+   "wh.runner": 1.8,
+   "wh.rower": 2
+  },
+  "where": {
+   "head": 0.62,
+   "skullbase": 0.46,
+   "temple": 0.26,
+   "forehead": 0.26
+  },
+  "f": {
+   "wo.exert": 0.86,
+   "wo.lift": 0.56,
+   "wo.run": 0.46,
+   "wo.sprint": 0.42,
+   "wo.cough": 0.16,
+   "wo.press": 0.03,
+   "wo.turnneck": 0.05,
+   "wo.lookdown": 0.02,
+   "wo.sit": 0.01,
+   "fe.throb": 0.8,
+   "fe.severe": 0.46,
+   "fe.tight": 0.07,
+   "fe.pressure": 0.26,
+   "sp.both": 0.66,
+   "sp.head": 0.36,
+   "on.lift": 0.36,
+   "on.sudden": 0.42,
+   "on.load": 0.3,
+   "on.gradual": 0.08,
+   "on.posture": 0.0,
+   "ti.minutes": 0.3,
+   "ti.comesgoes": 0.72,
+   "ti.before": 0.46,
+   "ti.new": 0.42,
+   "ti.night": 0.01,
+   "ti.stress": 0.04,
+   "be.rest": 0.85,
+   "be.move": 0.0,
+   "si.short": 0.03,
+   "ge.headnew": 0.46
+  },
+  "tests": [],
+  "urgent": 2,
+  "why": "Some people get a throbbing head only during or right after hard effort. It is usually harmless, but the very first one must be checked, because a bleed can start the same way.",
+  "time": [
+   4,
+   26
+  ],
+  "helps": [
+   [
+    "doctor",
+    0.85,
+    "expert"
+   ],
+   [
+    "load_less",
+    0.5,
+    "weak"
+   ],
+   [
+    "load_plan",
+    0.4,
+    "expert"
+   ],
+   [
+    "breathing",
+    0.25,
+    "expert"
+   ],
+   [
+    "medicine",
+    0.55,
+    "weak"
+   ],
+   [
+    "watch",
+    0.3,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Max lifts with held breath until a doctor has cleared you"
+  ],
+  "knock": [
+   [
+    "sys:fitness",
+    "lessuse",
+    0.35,
+    "expert"
+   ]
+  ],
+  "alike": [
+   "hd_sah",
+   "hd_migraine",
+   "hd_neck"
+  ],
+  "src": [
+   [
+    "Primary exertional headache: updates in the literature, 2013",
+    "https://pubmed.ncbi.nlm.nih.gov/23606018/"
+   ],
+   [
+    "Red and orange flags for secondary headaches, SNNOOP10 list, 2019",
+    "https://pubmed.ncbi.nlm.nih.gov/30587518/"
+   ]
+  ]
+ },
+ {
+  "id": "hd_eye_strain",
+  "n": "Tired eyes and forehead ache",
+  "med": "Asthenopia (eye strain, also from screens)",
+  "area": "head",
+  "st": [
+   "org:eye"
+  ],
+  "kind": "organ",
+  "freq": 20,
+  "who": {
+   "child": 0.6,
+   "teen": 1.2,
+   "young": 1.2,
+   "mid": 1.45,
+   "fifty": 0.8,
+   "old": 0.25,
+   "f": 1.15
+  },
+  "risk": {
+   "wh.desk": 2.0,
+   "wh.hands": 1.2
+  },
+  "where": {
+   "forehead": 0.92,
+   "temple": 0.26,
+   "head": 0.08
+  },
+  "f": {
+   "wo.type": 0.76,
+   "wo.sit": 0.32,
+   "wo.lookdown": 0.24,
+   "wo.turnneck": 0.02,
+   "wo.press": 0.08,
+   "wo.exert": 0.02,
+   "wo.chew": 0.01,
+   "wo.car": 0.02,
+   "on.posture": 0.46,
+   "on.gradual": 0.48,
+   "on.newgear": 0.14,
+   "on.repeat": 0.16,
+   "on.sudden": 0.02,
+   "on.woke": 0.01,
+   "ti.endday": 0.72,
+   "ti.worsewith": 0.72,
+   "ti.minutes": 0.46,
+   "ti.night": 0.01,
+   "ti.stress": 0.22,
+   "ti.comesgoes": 0.6,
+   "fe.heavy": 0.56,
+   "fe.pressure": 0.44,
+   "fe.ache": 0.56,
+   "fe.burn": 0.42,
+   "fe.tight": 0.16,
+   "fe.throb": 0.06,
+   "fe.severe": 0.01,
+   "sp.both": 0.82,
+   "sp.head": 0.14,
+   "be.rest": 0.82,
+   "be.move": 0.36,
+   "ge.eye": 0.16,
+   "ge.vision": 0.01,
+   "si.fullfree": 0.76
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "Hours of close focus with little blinking tire and dry the eyes, and the forehead aches along. An eye test for the right glasses solves more than special screen glasses.",
+  "time": [
+   1,
+   6
+  ],
+  "helps": [
+   [
+    "doctor",
+    0.5,
+    "expert"
+   ],
+   [
+    "habit",
+    0.45,
+    "weak"
+   ],
+   [
+    "setup",
+    0.3,
+    "weak"
+   ],
+   [
+    "rest_short",
+    0.25,
+    "weak"
+   ],
+   [
+    "sleep",
+    0.15,
+    "expert"
+   ],
+   [
+    "strong_light",
+    0.05,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Buying blue-light glasses for this, they do not seem to help"
+  ],
+  "knock": [
+   [
+    "nk_desk",
+    "raises",
+    0.25,
+    "weak"
+   ],
+   [
+    "hd_tension_some",
+    "raises",
+    0.2,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "hd_tension_some",
+   "hd_migraine",
+   "hd_sinus"
+  ],
+  "src": [
+   [
+    "Blue-light filtering spectacle lenses, Cochrane review, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/37593770/"
+   ],
+   [
+    "Global prevalence and risk factors of digital eye strain, meta-analysis, 2026",
+    "https://pubmed.ncbi.nlm.nih.gov/43024191/"
+   ]
+  ]
+ },
+ {
+  "id": "hd_sinus",
+  "n": "Face pain from blocked, inflamed sinuses",
+  "med": "Acute rhinosinusitis",
+  "area": "head",
+  "st": [
+   "org:sinus"
+  ],
+  "kind": "infection",
+  "freq": 18,
+  "who": {
+   "child": 0.4,
+   "teen": 0.8,
+   "young": 1.2,
+   "mid": 1.25,
+   "fifty": 1.0,
+   "old": 0.6,
+   "f": 1.2
+  },
+  "risk": {
+   "ge.smoke": 1.6
+  },
+  "where": {
+   "forehead": 0.86,
+   "temple": 0.12,
+   "jaw": 0.16
+  },
+  "f": {
+   "on.ill": 0.86,
+   "on.gradual": 0.24,
+   "on.posture": 0.0,
+   "on.fall": 0.0,
+   "on.sudden": 0.04,
+   "wo.bend": 0.7,
+   "wo.press": 0.56,
+   "wo.cough": 0.26,
+   "wo.chew": 0.12,
+   "wo.exert": 0.12,
+   "wo.turnneck": 0.03,
+   "fe.pressure": 0.86,
+   "fe.ache": 0.56,
+   "fe.throb": 0.24,
+   "fe.heavy": 0.36,
+   "fe.tight": 0.09,
+   "fe.severe": 0.08,
+   "sp.both": 0.62,
+   "sp.jaw": 0.24,
+   "ti.new": 0.76,
+   "ti.weeks": 0.2,
+   "ti.long": 0.04,
+   "ti.constant": 0.42,
+   "ti.comesgoes": 0.12,
+   "ti.stress": 0.02,
+   "ti.improving": 0.46,
+   "ti.mornshort": 0.24,
+   "ge.fever": 0.36,
+   "ge.tired": 0.3,
+   "ge.headnew": 0.32,
+   "be.heat": 0.3,
+   "si.swell": 0.12
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "After a cold, the hollow spaces in the face stay blocked and press. Without a blocked or runny nose, forehead pain is far more often migraine.",
+  "time": [
+   1,
+   4
+  ],
+  "helps": [
+   [
+    "watch",
+    0.7,
+    "strong"
+   ],
+   [
+    "painkill",
+    0.4,
+    "moderate"
+   ],
+   [
+    "antiinf",
+    0.4,
+    "moderate"
+   ],
+   [
+    "medicine",
+    0.3,
+    "moderate"
+   ],
+   [
+    "heat",
+    0.1,
+    "weak"
+   ],
+   [
+    "doctor",
+    0.25,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Antibiotics in the first ten days without a doctor's reason"
+  ],
+  "knock": [
+   [
+    "sys:sleep",
+    "overload",
+    0.2,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "hd_migraine",
+   "hd_tooth",
+   "hd_tension_some",
+   "hd_cluster"
+  ],
+  "src": [
+   [
+    "European Position Paper on Rhinosinusitis and Nasal Polyps, 2020",
+    "https://pubmed.ncbi.nlm.nih.gov/32077450/"
+   ],
+   [
+    "Sinus headache, migraine or sinusitis, 2024",
+    "https://pubmed.ncbi.nlm.nih.gov/39737581/"
+   ]
+  ]
+ }
+]

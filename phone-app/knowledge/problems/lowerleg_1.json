@@ -1,0 +1,2159 @@
+[
+{
+"id": "sn_mtss",
+"n": "Shin splints",
+"med": "Medial tibial stress syndrome",
+"area": "shin",
+"st": [
+"bon:tibia",
+"mus:soleus",
+"mus:tibialis_posterior",
+"fas:deep_crural"
+],
+"kind": "bone",
+"freq": 95,
+"who": {
+"child": 0.3,
+"teen": 2.6,
+"young": 1.7,
+"mid": 0.8,
+"fifty": 0.35,
+"old": 0.1,
+"f": 1.25
+},
+"risk": {
+"wh.runner": 5.0,
+"wh.dancer": 3.0,
+"wh.jumper": 1.8,
+"wh.kicker": 1.6,
+"wh.inactive": 0.5,
+"ge.heavy": 1.2
+},
+"where": {
+"shininner": 0.85,
+"tibialis": 0.32,
+"calves": 0.06
+},
+"f": {
+"on.gradual": 0.7,
+"on.load": 0.6,
+"on.fall": 0.02,
+"on.twist": 0.03,
+"on.pop": 0.01,
+"on.newgear": 0.14,
+"on.sudden": 0.06,
+"ti.new": 0.22,
+"ti.weeks": 0.47,
+"ti.long": 0.31,
+"ti.before": 0.5,
+"ti.warmsup": 0.45,
+"ti.back": 0.4,
+"ti.worsewith": 0.42,
+"ti.nextday": 0.4,
+"ti.minutes": 0.42,
+"ti.night": 0.04,
+"ti.constant": 0.04,
+"sp.finger": 0.14,
+"sp.wide": 0.48,
+"sp.both": 0.5,
+"fe.ache": 0.75,
+"fe.numb": 0.02,
+"fe.tingle": 0.03,
+"wo.run": 0.92,
+"wo.jump": 0.58,
+"wo.tiptoe": 0.18,
+"wo.press": 0.88,
+"si.bony": 0.7,
+"si.muscle": 0.25,
+"si.swell": 0.07,
+"si.heelsqueeze": 0.2,
+"si.flatfoot": 0.14,
+"si.limp": 0.05,
+"be.rest": 0.84
+},
+"tests": [],
+"urgent": 0,
+"why": "The inner edge of the shin bone and the tissue on it are sore because running and jumping grew faster than the bone could adapt.",
+"time": [
+5,
+20
+],
+"helps": [
+[
+"load_less",
+0.6,
+"expert"
+],
+[
+"load_plan",
+0.5,
+"weak"
+],
+[
+"strong_slow",
+0.35,
+"weak"
+],
+[
+"insole",
+0.3,
+"weak"
+],
+[
+"shockwave",
+0.25,
+"weak"
+],
+[
+"shoes",
+0.2,
+"weak"
+],
+[
+"cold",
+0.15,
+"expert"
+],
+[
+"press",
+0.1,
+"weak"
+]
+],
+"avoid": [
+"Running through pain that gets stronger during the run",
+"Adding distance and speed in the same week"
+],
+"knock": [
+[
+"sn_tib_stress",
+"raises",
+0.2,
+"weak"
+],
+[
+"mus:soleus",
+"sore",
+0.3,
+"weak"
+]
+],
+"alike": [
+"sn_tib_stress",
+"sn_cecs_post",
+"sn_cecs_ant",
+"sn_soleus_strain"
+],
+"src": [
+[
+"Medial tibial stress syndrome can be diagnosed reliably using history and physical examination, 2018",
+"https://pubmed.ncbi.nlm.nih.gov/28179260/"
+],
+[
+"Medial tibial stress syndrome in novice and recreational runners: a systematic review, 2020",
+"https://pubmed.ncbi.nlm.nih.gov/33066291/"
+]
+]
+},
+{
+"id": "sn_tib_stress",
+"n": "Stress injury of the inner shin bone",
+"med": "Posteromedial tibial stress fracture",
+"area": "shin",
+"st": [
+"bon:tibia"
+],
+"kind": "bone",
+"freq": 14,
+"who": {
+"child": 0.3,
+"teen": 1.9,
+"young": 1.9,
+"mid": 0.8,
+"fifty": 0.4,
+"old": 0.3,
+"f": 1.7
+},
+"risk": {
+"wh.runner": 6.0,
+"wh.dancer": 4.0,
+"wh.jumper": 2.0,
+"ge.badeating": 5.0,
+"ge.missedperiods": 6.0,
+"ge.thinbones": 3.0,
+"wh.inactive": 0.4
+},
+"where": {
+"shininner": 0.72,
+"tibialis": 0.38
+},
+"f": {
+"on.gradual": 0.58,
+"on.load": 0.66,
+"on.fall": 0.03,
+"on.twist": 0.03,
+"on.sudden": 0.14,
+"ti.new": 0.24,
+"ti.weeks": 0.58,
+"ti.long": 0.18,
+"ti.before": 0.18,
+"ti.warmsup": 0.07,
+"ti.back": 0.13,
+"ti.worsewith": 0.74,
+"ti.nextday": 0.58,
+"ti.minutes": 0.2,
+"ti.night": 0.26,
+"ti.constant": 0.13,
+"ti.worsening": 0.5,
+"sp.finger": 0.66,
+"sp.wide": 0.14,
+"sp.both": 0.07,
+"fe.ache": 0.62,
+"fe.sharp": 0.48,
+"fe.tight": 0.07,
+"wo.run": 0.94,
+"wo.jump": 0.82,
+"wo.walk": 0.58,
+"wo.oneleg": 0.35,
+"wo.press": 0.91,
+"si.bony": 0.86,
+"si.muscle": 0.05,
+"si.swell": 0.22,
+"si.heelsqueeze": 0.44,
+"si.limp": 0.38,
+"be.rest": 0.88,
+"be.stretch": 0.04
+},
+"tests": [
+{
+"t": "Bending the shin bone over an edge brings the pain (fulcrum test)",
+"x": "clinic",
+"sens": 0.457,
+"spec": 0.844,
+"src": 0
+}
+],
+"urgent": 1,
+"why": "The shin bone got more load than it could repair in time, and a small area of it is now weakened.",
+"time": [
+8,
+16
+],
+"helps": [
+[
+"load_less",
+0.8,
+"moderate"
+],
+[
+"load_plan",
+0.65,
+"moderate"
+],
+[
+"protect",
+0.5,
+"expert"
+],
+[
+"fuel",
+0.6,
+"moderate"
+],
+[
+"doctor",
+0.7,
+"expert"
+],
+[
+"strong_slow",
+0.3,
+"expert"
+],
+[
+"sleep",
+0.25,
+"weak"
+],
+[
+"shockwave",
+0.1,
+"weak"
+]
+],
+"avoid": [
+"Running or jumping through the pain",
+"Hopping to test it every day"
+],
+"knock": [
+[
+"mus:soleus",
+"lessuse",
+0.3,
+"weak"
+],
+[
+"mus:gluteus_medius",
+"lessuse",
+0.15,
+"expert"
+]
+],
+"alike": [
+"sn_mtss",
+"sn_tib_stress_ant",
+"sn_cecs_post"
+],
+"src": [
+[
+"Prospective assessment of clinical tests used to evaluate tibial stress fracture, 2022",
+"https://pubmed.ncbi.nlm.nih.gov/36147792/"
+],
+[
+"The natural history of bone stress injuries in athletes: from inception to resolution, 2025",
+"https://pubmed.ncbi.nlm.nih.gov/40721688/"
+]
+]
+},
+{
+"id": "sn_calf_strain",
+"n": "Pulled calf muscle, mild",
+"med": "Gastrocnemius strain, grade 1",
+"area": "shin",
+"st": [
+"mus:medial_head_of_gastrocnemius",
+"mus:lateral_head_of_gastrocnemius"
+],
+"kind": "muscle",
+"freq": 105,
+"who": {
+"child": 0.05,
+"teen": 0.4,
+"young": 0.9,
+"mid": 1.5,
+"fifty": 1.2,
+"old": 0.5,
+"f": 0.8
+},
+"risk": {
+"wh.runner": 2.0,
+"wh.racket": 2.5,
+"wh.kicker": 2.2,
+"wh.jumper": 1.5,
+"wh.inactive": 0.8
+},
+"where": {
+"calves": 0.93,
+"kneeback": 0.07,
+"achilles": 0.04
+},
+"f": {
+"on.gradual": 0.07,
+"on.sprint": 0.45,
+"on.load": 0.4,
+"on.sudden": 0.28,
+"on.pop": 0.18,
+"on.fall": 0.03,
+"on.woke": 0.03,
+"ti.new": 0.7,
+"ti.weeks": 0.25,
+"ti.long": 0.05,
+"ti.improving": 0.45,
+"ti.night": 0.05,
+"ti.warmsup": 0.18,
+"ti.nextday": 0.4,
+"sp.both": 0.01,
+"fe.sharp": 0.55,
+"fe.tight": 0.58,
+"fe.ache": 0.45,
+"fe.cramp": 0.22,
+"fe.tingle": 0.02,
+"wo.run": 0.8,
+"wo.sprint": 0.78,
+"wo.jump": 0.65,
+"wo.tiptoe": 0.72,
+"wo.walk": 0.45,
+"wo.stairsup": 0.45,
+"wo.footup": 0.45,
+"wo.press": 0.8,
+"si.muscle": 0.88,
+"si.resist": 0.78,
+"si.stretchhurt": 0.68,
+"si.bruise": 0.12,
+"si.limp": 0.35,
+"si.wkheelraise": 0.18,
+"be.rest": 0.75
+},
+"tests": [],
+"urgent": 0,
+"why": "Some fibres of the outer calf muscle were stretched past what they could take, often when pushing off fast.",
+"time": [
+2,
+5
+],
+"helps": [
+[
+"strong_slow",
+0.7,
+"moderate"
+],
+[
+"load_plan",
+0.7,
+"moderate"
+],
+[
+"rest_short",
+0.35,
+"expert"
+],
+[
+"insole",
+0.3,
+"expert"
+],
+[
+"walk",
+0.3,
+"expert"
+],
+[
+"cold",
+0.15,
+"weak"
+],
+[
+"massage_hands",
+0.15,
+"weak"
+],
+[
+"power",
+0.4,
+"expert"
+]
+],
+"avoid": [
+"Hard stretching in the first days",
+"Sprinting before single heel raises are free of pain"
+],
+"knock": [
+[
+"mus:soleus",
+"overload",
+0.3,
+"weak"
+],
+[
+"sn_calf_recur",
+"raises",
+0.35,
+"moderate"
+]
+],
+"alike": [
+"sn_soleus_strain",
+"sn_calf_tear",
+"sn_dvt",
+"sn_doms"
+],
+"src": [
+[
+"Return to play and recurrence after calf muscle strain injuries in elite Australian football players, 2020",
+"https://pubmed.ncbi.nlm.nih.gov/33030961/"
+],
+[
+"Calf muscle strain injuries in sport: a systematic review of risk factors for injury, 2017",
+"https://pubmed.ncbi.nlm.nih.gov/28259848/"
+]
+]
+},
+{
+"id": "sn_calf_tear",
+"n": "Torn calf muscle",
+"med": "Medial gastrocnemius tear, grade 2 to 3 (tennis leg)",
+"area": "shin",
+"st": [
+"mus:medial_head_of_gastrocnemius",
+"fas:gastrocnemius_aponeurosis"
+],
+"kind": "muscle",
+"freq": 48,
+"who": {
+"child": 0.02,
+"teen": 0.2,
+"young": 0.6,
+"mid": 1.7,
+"fifty": 1.5,
+"old": 0.6,
+"f": 0.75
+},
+"risk": {
+"wh.racket": 4.0,
+"wh.runner": 1.6,
+"wh.kicker": 2.0,
+"wh.jumper": 1.6
+},
+"where": {
+"calves": 0.95,
+"kneeback": 0.08
+},
+"f": {
+"on.gradual": 0.02,
+"on.sprint": 0.58,
+"on.twist": 0.18,
+"on.sudden": 0.3,
+"on.pop": 0.68,
+"on.woke": 0.0,
+"ti.new": 0.74,
+"ti.weeks": 0.22,
+"ti.long": 0.04,
+"ti.improving": 0.48,
+"ti.constant": 0.2,
+"ti.warmsup": 0.05,
+"sp.both": 0.0,
+"fe.sharp": 0.78,
+"fe.severe": 0.4,
+"fe.weak": 0.42,
+"fe.giveway": 0.14,
+"wo.run": 0.92,
+"wo.tiptoe": 0.9,
+"wo.walk": 0.85,
+"wo.stairsup": 0.75,
+"wo.footup": 0.68,
+"wo.press": 0.85,
+"si.muscle": 0.92,
+"si.resist": 0.88,
+"si.stretchhurt": 0.82,
+"si.bruise": 0.62,
+"si.swell": 0.6,
+"si.swellfast": 0.18,
+"si.dent": 0.24,
+"si.limp": 0.85,
+"si.noload": 0.18,
+"si.wkheelraise": 0.8,
+"si.warm": 0.14,
+"be.rest": 0.78
+},
+"tests": [],
+"urgent": 1,
+"why": "Part of the inner calf muscle tore where it joins its tendon sheet. It can bleed inside, so the leg swells and bruises.",
+"time": [
+6,
+14
+],
+"helps": [
+[
+"strong_slow",
+0.7,
+"moderate"
+],
+[
+"load_plan",
+0.7,
+"moderate"
+],
+[
+"protect",
+0.4,
+"expert"
+],
+[
+"insole",
+0.4,
+"expert"
+],
+[
+"brace",
+0.3,
+"weak"
+],
+[
+"rest_short",
+0.3,
+"expert"
+],
+[
+"doctor",
+0.4,
+"expert"
+],
+[
+"surgery",
+0.05,
+"weak"
+],
+[
+"massage_hands",
+-0.2,
+"expert"
+]
+],
+"avoid": [
+"Deep massage in the first two weeks",
+"Hard stretching early",
+"Running before the heel raise is back"
+],
+"knock": [
+[
+"mus:soleus",
+"overload",
+0.4,
+"weak"
+],
+[
+"sn_dvt",
+"raises",
+0.1,
+"weak"
+],
+[
+"sn_calf_recur",
+"raises",
+0.35,
+"moderate"
+],
+[
+"ten:achilles",
+"overload",
+0.15,
+"expert"
+]
+],
+"alike": [
+"an_ach_rupture",
+"sn_calf_strain",
+"sn_dvt",
+"sn_plantaris"
+],
+"src": [
+[
+"Return to play and recurrence after calf muscle strain injuries in elite Australian football players, 2020",
+"https://pubmed.ncbi.nlm.nih.gov/33030961/"
+],
+[
+"Calf muscle strain injuries in sport: a systematic review of risk factors for injury, 2017",
+"https://pubmed.ncbi.nlm.nih.gov/28259848/"
+]
+]
+},
+{
+"id": "sn_soleus_strain",
+"n": "Strained deep calf muscle",
+"med": "Soleus strain",
+"area": "shin",
+"st": [
+"mus:soleus"
+],
+"kind": "muscle",
+"freq": 62,
+"who": {
+"child": 0.05,
+"teen": 0.4,
+"young": 1.0,
+"mid": 1.5,
+"fifty": 1.2,
+"old": 0.4,
+"f": 0.75
+},
+"risk": {
+"wh.runner": 4.5,
+"wh.kicker": 1.6,
+"wh.racket": 1.2,
+"wh.inactive": 0.4
+},
+"where": {
+"calves": 0.84,
+"achilles": 0.12,
+"shininner": 0.1,
+"shinouter": 0.08
+},
+"f": {
+"on.sprint": 0.12,
+"on.load": 0.58,
+"on.fall": 0.01,
+"ti.new": 0.48,
+"ti.weeks": 0.4,
+"ti.long": 0.12,
+"ti.before": 0.48,
+"ti.improving": 0.28,
+"ti.warmsup": 0.2,
+"ti.back": 0.32,
+"ti.worsewith": 0.52,
+"ti.nextday": 0.48,
+"ti.distance": 0.22,
+"ti.night": 0.04,
+"ti.constant": 0.04,
+"sp.finger": 0.22,
+"sp.deep": 0.62,
+"sp.both": 0.04,
+"fe.tight": 0.78,
+"fe.sharp": 0.14,
+"fe.cramp": 0.22,
+"wo.run": 0.9,
+"wo.sprint": 0.32,
+"wo.jump": 0.4,
+"wo.tiptoe": 0.48,
+"wo.walk": 0.26,
+"wo.stairsup": 0.38,
+"wo.footup": 0.32,
+"wo.press": 0.7,
+"si.muscle": 0.8,
+"si.resist": 0.58,
+"si.stretchhurt": 0.5,
+"si.swell": 0.05,
+"si.wkheelraise": 0.14,
+"be.rest": 0.75
+},
+"tests": [],
+"urgent": 0,
+"why": "The deep calf muscle that carries most of the load in running is strained. It often comes on as tightness rather than a snap.",
+"time": [
+2,
+7
+],
+"helps": [
+[
+"strong_slow",
+0.7,
+"moderate"
+],
+[
+"load_plan",
+0.75,
+"moderate"
+],
+[
+"endur",
+0.5,
+"expert"
+],
+[
+"load_less",
+0.5,
+"expert"
+],
+[
+"massage_hands",
+0.15,
+"weak"
+],
+[
+"insole",
+0.2,
+"expert"
+],
+[
+"press",
+0.15,
+"weak"
+]
+],
+"avoid": [
+"Running on because it only feels tight",
+"Only stretching it"
+],
+"knock": [
+[
+"sn_calf_recur",
+"raises",
+0.35,
+"moderate"
+],
+[
+"ten:achilles",
+"overload",
+0.25,
+"expert"
+],
+[
+"mus:medial_head_of_gastrocnemius",
+"overload",
+0.2,
+"expert"
+]
+],
+"alike": [
+"sn_calf_strain",
+"sn_calf_tight",
+"sn_dvt",
+"sn_cecs_post"
+],
+"src": [
+[
+"Return to play and recurrence after calf muscle strain injuries in elite Australian football players, 2020",
+"https://pubmed.ncbi.nlm.nih.gov/33030961/"
+],
+[
+"Calf muscle strain injuries in sport: a systematic review of risk factors for injury, 2017",
+"https://pubmed.ncbi.nlm.nih.gov/28259848/"
+]
+]
+},
+{
+"id": "sn_calf_recur",
+"n": "Calf strain that keeps coming back",
+"med": "Recurrent calf muscle strain injury",
+"area": "shin",
+"st": [
+"mus:soleus",
+"mus:medial_head_of_gastrocnemius"
+],
+"kind": "muscle",
+"freq": 26,
+"who": {
+"child": 0.01,
+"teen": 0.2,
+"young": 0.8,
+"mid": 1.7,
+"fifty": 1.3,
+"old": 0.3,
+"f": 0.6
+},
+"risk": {
+"wh.runner": 5.0,
+"wh.kicker": 2.5,
+"wh.racket": 2.0,
+"wh.inactive": 0.3
+},
+"where": {
+"calves": 0.92,
+"achilles": 0.08
+},
+"f": {
+"on.gradual": 0.22,
+"on.sprint": 0.28,
+"on.load": 0.52,
+"on.sudden": 0.28,
+"on.pop": 0.1,
+"on.fall": 0.01,
+"ti.new": 0.38,
+"ti.weeks": 0.22,
+"ti.long": 0.4,
+"ti.before": 0.97,
+"ti.comesgoes": 0.72,
+"ti.improving": 0.34,
+"ti.distance": 0.26,
+"ti.night": 0.03,
+"ti.constant": 0.02,
+"ti.nextday": 0.42,
+"sp.finger": 0.36,
+"sp.both": 0.05,
+"fe.tight": 0.72,
+"fe.cramp": 0.24,
+"fe.weak": 0.34,
+"wo.run": 0.95,
+"wo.sprint": 0.66,
+"wo.jump": 0.48,
+"wo.tiptoe": 0.46,
+"wo.walk": 0.2,
+"wo.press": 0.64,
+"si.muscle": 0.86,
+"si.resist": 0.54,
+"si.stretchhurt": 0.44,
+"si.swell": 0.04,
+"si.bruise": 0.04,
+"si.wkheelraise": 0.3,
+"si.wasted": 0.18,
+"be.rest": 0.74
+},
+"tests": [],
+"urgent": 0,
+"why": "An earlier strain healed, but the calf did not get back the strength and staying power that running asks for.",
+"time": [
+6,
+16
+],
+"helps": [
+[
+"strong_slow",
+0.75,
+"moderate"
+],
+[
+"load_plan",
+0.75,
+"moderate"
+],
+[
+"endur",
+0.6,
+"expert"
+],
+[
+"power",
+0.5,
+"expert"
+],
+[
+"massage_hands",
+0.15,
+"weak"
+],
+[
+"teach",
+0.3,
+"expert"
+],
+[
+"insole",
+0.1,
+"expert"
+],
+[
+"stretch",
+0.1,
+"weak"
+]
+],
+"avoid": [
+"Returning by the calendar instead of by strength",
+"Stopping calf work when the pain is gone"
+],
+"knock": [
+[
+"ten:achilles",
+"overload",
+0.3,
+"weak"
+],
+[
+"mus:soleus",
+"weak",
+0.4,
+"moderate"
+]
+],
+"alike": [
+"sn_soleus_strain",
+"sn_calf_tight",
+"Sciatica from the S1 nerve root",
+"sn_paes"
+],
+"src": [
+[
+"What is a recurrence? Recurrent calf muscle strain injuries in elite Australian football players, 2025",
+"https://pubmed.ncbi.nlm.nih.gov/40919406/"
+],
+[
+"Return to play and recurrence after calf muscle strain injuries in elite Australian football players, 2020",
+"https://pubmed.ncbi.nlm.nih.gov/33030961/"
+],
+[
+"Calf muscle strain injuries in sport: a systematic review of risk factors for injury, 2017",
+"https://pubmed.ncbi.nlm.nih.gov/28259848/"
+]
+]
+},
+{
+"id": "sn_cramp_night",
+"n": "Night cramps in the calf",
+"med": "Nocturnal leg cramps",
+"area": "shin",
+"st": [
+"mus:medial_head_of_gastrocnemius",
+"mus:soleus",
+"mus:flexor_digitorum_brevis"
+],
+"kind": "muscle",
+"freq": 110,
+"who": {
+"child": 0.15,
+"teen": 0.3,
+"young": 0.4,
+"mid": 0.8,
+"fifty": 1.4,
+"old": 2.2,
+"f": 1.2
+},
+"risk": {
+"ge.pregnant": 4.0,
+"ge.statin": 1.3,
+"ge.diabetes": 1.5,
+"wh.inactive": 1.3,
+"wh.runner": 1.2
+},
+"where": {
+"calves": 0.88,
+"sole": 0.14,
+"toes": 0.06
+},
+"f": {
+"on.gradual": 0.3,
+"on.sudden": 0.45,
+"on.woke": 0.55,
+"on.load": 0.1,
+"on.fall": 0.01,
+"on.twist": 0.01,
+"ti.new": 0.1,
+"ti.weeks": 0.22,
+"ti.long": 0.68,
+"ti.comesgoes": 0.82,
+"ti.before": 0.78,
+"ti.night": 0.92,
+"ti.constant": 0.01,
+"ti.worsewith": 0.04,
+"ti.warmsup": 0.08,
+"ti.nextday": 0.14,
+"sp.both": 0.4,
+"sp.finger": 0.12,
+"fe.cramp": 0.97,
+"fe.tight": 0.52,
+"fe.severe": 0.52,
+"fe.knot": 0.4,
+"fe.stiff": 0.14,
+"wo.walk": 0.05,
+"wo.press": 0.15,
+"wo.nothing": 0.22,
+"be.stretch": 0.76,
+"be.move": 0.58,
+"be.standwalk": 0.6,
+"be.press": 0.48,
+"be.rest": 0.1,
+"si.muscle": 0.62,
+"si.swell": 0.03,
+"si.limp": 0.03,
+"ge.sleepbad": 0.42
+},
+"tests": [],
+"urgent": 0,
+"why": "The calf nerve fires by itself and the muscle locks for a moment, mostly at night. It is painful but harmless in most people.",
+"time": [
+4,
+26
+],
+"helps": [
+[
+"stretch",
+0.45,
+"moderate"
+],
+[
+"strong_light",
+0.25,
+"weak"
+],
+[
+"walk",
+0.2,
+"weak"
+],
+[
+"habit",
+0.2,
+"expert"
+],
+[
+"heat",
+0.2,
+"weak"
+],
+[
+"press",
+0.2,
+"expert"
+],
+[
+"doctor",
+0.2,
+"expert"
+],
+[
+"medicine",
+0.2,
+"weak"
+]
+],
+"avoid": [
+"Quinine without a doctor, it can harm the blood and heart"
+],
+"knock": [
+[
+"mus:medial_head_of_gastrocnemius",
+"sore",
+0.3,
+"weak"
+],
+[
+"sys:sleep",
+"lessuse",
+0.3,
+"moderate"
+]
+],
+"alike": [
+"sn_pad",
+"sn_dvt",
+"sn_vein_insuff",
+"Restless legs syndrome"
+],
+"src": [
+[
+"Stretching before sleep reduces the frequency and severity of nocturnal leg cramps in older adults, trial, 2012",
+"https://pubmed.ncbi.nlm.nih.gov/22341378/"
+],
+[
+"Magnesium for skeletal muscle cramps, Cochrane 2020",
+"https://pubmed.ncbi.nlm.nih.gov/32956536/"
+],
+[
+"Nocturnal leg cramps: prevalence and associations, 2017",
+"https://pubmed.ncbi.nlm.nih.gov/28586374/"
+]
+]
+},
+{
+"id": "sn_doms",
+"n": "Sore calves after unusual exercise",
+"med": "Delayed onset muscle soreness of the calf",
+"area": "shin",
+"st": [
+"mus:medial_head_of_gastrocnemius",
+"mus:soleus"
+],
+"kind": "muscle",
+"freq": 38,
+"who": {
+"child": 0.3,
+"teen": 0.9,
+"young": 1.5,
+"mid": 1.2,
+"fifty": 0.8,
+"old": 0.4
+},
+"risk": {
+"wh.inactive": 1.5,
+"wh.runner": 1.2
+},
+"where": {
+"calves": 0.92,
+"tibialis": 0.1
+},
+"f": {
+"on.load": 0.88,
+"on.gradual": 0.18,
+"on.woke": 0.38,
+"on.sprint": 0.14,
+"on.fall": 0.0,
+"on.sudden": 0.04,
+"ti.new": 0.97,
+"ti.weeks": 0.03,
+"ti.long": 0.0,
+"ti.improving": 0.72,
+"ti.before": 0.48,
+"ti.warmsup": 0.66,
+"ti.night": 0.05,
+"ti.mornshort": 0.58,
+"sp.both": 0.85,
+"sp.wide": 0.82,
+"sp.finger": 0.04,
+"fe.ache": 0.8,
+"fe.stiff": 0.72,
+"fe.tight": 0.66,
+"fe.sharp": 0.06,
+"fe.heavy": 0.3,
+"wo.stairsdown": 0.7,
+"wo.stairsup": 0.48,
+"wo.walk": 0.58,
+"wo.tiptoe": 0.6,
+"wo.run": 0.6,
+"wo.press": 0.82,
+"wo.footup": 0.52,
+"si.muscle": 0.92,
+"si.stretchhurt": 0.75,
+"si.resist": 0.6,
+"si.bruise": 0.0,
+"be.move": 0.62,
+"be.heat": 0.4
+},
+"tests": [],
+"urgent": 0,
+"why": "New or hard work, above all downhill or lowering work, makes muscles sore for a few days. That is part of adapting.",
+"time": [
+0.4,
+1
+],
+"helps": [
+[
+"watch",
+0.85,
+"strong"
+],
+[
+"walk",
+0.35,
+"weak"
+],
+[
+"massage_hands",
+0.35,
+"moderate"
+],
+[
+"press",
+0.3,
+"moderate"
+],
+[
+"cold",
+0.25,
+"weak"
+],
+[
+"stretch",
+0.0,
+"against"
+],
+[
+"load_plan",
+0.5,
+"moderate"
+],
+[
+"antiinf",
+0.1,
+"weak"
+]
+],
+"avoid": [
+"Another very hard session while the calves are stiff",
+"Ignoring dark urine with very swollen, weak muscles"
+],
+"knock": [
+[
+"mus:soleus",
+"weak",
+0.25,
+"moderate"
+],
+[
+"mus:medial_head_of_gastrocnemius",
+"stiff",
+0.4,
+"moderate"
+]
+],
+"alike": [
+"sn_calf_strain",
+"sn_calf_tight",
+"sn_dvt"
+],
+"src": [
+[
+"Massage alleviates delayed onset muscle soreness after strenuous exercise, meta-analysis, 2017",
+"https://pubmed.ncbi.nlm.nih.gov/29021762/"
+]
+]
+},
+{
+"id": "sn_calf_tight",
+"n": "Tight, sore calf with tender knots",
+"med": "Myofascial pain of the calf, trigger points",
+"area": "shin",
+"st": [
+"mus:medial_head_of_gastrocnemius",
+"mus:soleus",
+"mus:lateral_head_of_gastrocnemius"
+],
+"kind": "muscle",
+"freq": 66,
+"who": {
+"child": 0.1,
+"teen": 0.6,
+"young": 1.1,
+"mid": 1.3,
+"fifty": 1.1,
+"old": 0.7
+},
+"risk": {
+"wh.runner": 2.2,
+"wh.stander": 1.6,
+"wh.desk": 1.1,
+"wh.dancer": 1.6
+},
+"where": {
+"calves": 0.9,
+"achilles": 0.08,
+"heel": 0.05
+},
+"f": {
+"on.gradual": 0.66,
+"on.pop": 0.01,
+"on.fall": 0.02,
+"on.sudden": 0.05,
+"ti.new": 0.14,
+"ti.weeks": 0.34,
+"ti.long": 0.52,
+"ti.comesgoes": 0.46,
+"ti.before": 0.48,
+"ti.warmsup": 0.44,
+"ti.night": 0.06,
+"ti.endday": 0.28,
+"ti.constant": 0.06,
+"sp.both": 0.4,
+"sp.finger": 0.3,
+"fe.tight": 0.86,
+"fe.knot": 0.72,
+"fe.sharp": 0.1,
+"fe.cramp": 0.26,
+"fe.heavy": 0.2,
+"fe.weak": 0.06,
+"wo.run": 0.36,
+"wo.stand": 0.26,
+"wo.tiptoe": 0.2,
+"wo.press": 0.82,
+"wo.footup": 0.36,
+"si.muscle": 0.9,
+"si.stretchhurt": 0.38,
+"si.resist": 0.22,
+"si.swell": 0.03,
+"si.fullfree": 0.58,
+"be.press": 0.62,
+"be.stretch": 0.58,
+"be.heat": 0.48,
+"be.move": 0.4
+},
+"tests": [],
+"urgent": 0,
+"why": "The calf feels tight and has tender spots. What exactly these spots are is still debated, but movement and strength usually calm them.",
+"time": [
+2,
+10
+],
+"helps": [
+[
+"strong_slow",
+0.5,
+"weak"
+],
+[
+"stretch",
+0.3,
+"weak"
+],
+[
+"press",
+0.3,
+"weak"
+],
+[
+"massage_hands",
+0.3,
+"weak"
+],
+[
+"needle",
+0.2,
+"weak"
+],
+[
+"heat",
+0.25,
+"weak"
+],
+[
+"walk",
+0.3,
+"expert"
+],
+[
+"load_plan",
+0.3,
+"expert"
+]
+],
+"avoid": [
+"Pressing so hard that it bruises"
+],
+"knock": [
+[
+"jnt:talocrural",
+"stiff",
+0.2,
+"weak"
+],
+[
+"fas:plantar",
+"overload",
+0.15,
+"weak"
+],
+[
+"ten:achilles",
+"overload",
+0.1,
+"expert"
+]
+],
+"alike": [
+"sn_soleus_strain",
+"sn_calf_recur",
+"Sciatica from the S1 nerve root",
+"sn_vein_insuff"
+],
+"src": []
+},
+{
+"id": "sn_vein_insuff",
+"n": "Tired, heavy legs from weak veins",
+"med": "Chronic venous insufficiency, varicose veins",
+"area": "shin",
+"st": [
+"ves:great_saphenous",
+"ves:small_saphenous",
+"ves:deep_calf_veins"
+],
+"kind": "vessel",
+"freq": 105,
+"who": {
+"child": 0.01,
+"teen": 0.05,
+"young": 0.4,
+"mid": 0.9,
+"fifty": 1.5,
+"old": 2.0,
+"f": 1.5
+},
+"risk": {
+"wh.stander": 2.5,
+"ge.heavy": 1.7,
+"ge.pregnant": 3.5,
+"ge.clot": 4.0,
+"ge.family": 1.5,
+"wh.inactive": 1.4
+},
+"where": {
+"calves": 0.62,
+"shininner": 0.24,
+"ankles": 0.22,
+"anklein": 0.16,
+"tibialis": 0.1
+},
+"f": {
+"on.gradual": 0.84,
+"on.sudden": 0.03,
+"on.fall": 0.01,
+"on.pop": 0.0,
+"on.load": 0.03,
+"on.twist": 0.0,
+"ti.new": 0.04,
+"ti.weeks": 0.14,
+"ti.long": 0.82,
+"ti.endday": 0.8,
+"ti.mornshort": 0.06,
+"ti.warmsup": 0.14,
+"ti.worsening": 0.08,
+"sp.both": 0.58,
+"sp.wide": 0.72,
+"sp.finger": 0.06,
+"fe.heavy": 0.84,
+"fe.pressure": 0.34,
+"fe.throb": 0.2,
+"fe.itch": 0.24,
+"fe.cramp": 0.32,
+"fe.sharp": 0.04,
+"wo.stand": 0.82,
+"wo.sit": 0.48,
+"wo.press": 0.18,
+"be.lie": 0.74,
+"be.move": 0.52,
+"be.cold": 0.22,
+"be.support": 0.34,
+"si.vein": 0.72,
+"si.swell": 0.58,
+"si.skin": 0.26,
+"si.muscle": 0.14,
+"si.resist": 0.04,
+"si.limp": 0.02
+},
+"tests": [],
+"urgent": 0,
+"why": "The valves in the leg veins close badly, so blood pools when you stand or sit. Legs feel heavy and swell towards the evening.",
+"time": [
+4,
+52
+],
+"helps": [
+[
+"brace",
+0.55,
+"moderate"
+],
+[
+"walk",
+0.4,
+"weak"
+],
+[
+"habit",
+0.4,
+"expert"
+],
+[
+"strong_light",
+0.25,
+"weak"
+],
+[
+"weight",
+0.3,
+"weak"
+],
+[
+"surgery",
+0.6,
+"strong"
+],
+[
+"doctor",
+0.3,
+"expert"
+]
+],
+"avoid": [
+"Standing still for hours without moving the calves",
+"Compression stockings before a check when the foot is cold or pale"
+],
+"knock": [
+[
+"sn_vein_ulcer",
+"raises",
+0.15,
+"moderate"
+],
+[
+"sn_svt",
+"raises",
+0.3,
+"moderate"
+],
+[
+"sn_cramp_night",
+"raises",
+0.3,
+"weak"
+],
+[
+"jnt:talocrural",
+"stiff",
+0.2,
+"weak"
+]
+],
+"alike": [
+"sn_dvt",
+"sn_oedema",
+"sn_pad",
+"sn_calf_tight"
+],
+"src": [
+[
+"Physical exercise for the treatment of non-ulcerated chronic venous insufficiency, Cochrane 2023",
+"https://pubmed.ncbi.nlm.nih.gov/37314059/"
+]
+]
+},
+{
+"id": "sn_dvt",
+"n": "Blood clot in the calf vein",
+"med": "Deep vein thrombosis of the leg",
+"area": "shin",
+"st": [
+"ves:deep_calf_veins",
+"ves:popliteal"
+],
+"kind": "vessel",
+"freq": 22,
+"who": {
+"child": 0.01,
+"teen": 0.1,
+"young": 0.5,
+"mid": 0.8,
+"fifty": 1.3,
+"old": 2.2
+},
+"risk": {
+"ge.clot": 9.0,
+"ge.cancer": 6.0,
+"ge.pregnant": 5.0,
+"ge.postbirth": 5.0,
+"on.surgery": 9.0,
+"on.stopped": 8.0,
+"ge.heavy": 1.6,
+"ge.smoke": 1.2,
+"ge.thinner": 0.4,
+"on.birth": 5.0
+},
+"where": {
+"calves": 0.86,
+"kneeback": 0.16,
+"ankles": 0.1
+},
+"f": {
+"on.sudden": 0.32,
+"on.load": 0.04,
+"ti.new": 0.78,
+"ti.weeks": 0.18,
+"ti.long": 0.04,
+"ti.constant": 0.44,
+"ti.worsening": 0.56,
+"ti.improving": 0.06,
+"ti.night": 0.3,
+"ti.warmsup": 0.04,
+"ti.before": 0.14,
+"ti.comesgoes": 0.06,
+"ti.minutes": 0.1,
+"sp.both": 0.03,
+"sp.wide": 0.62,
+"sp.finger": 0.14,
+"sp.deep": 0.46,
+"fe.throb": 0.28,
+"fe.cramp": 0.32,
+"fe.heavy": 0.42,
+"fe.pressure": 0.28,
+"fe.sharp": 0.14,
+"wo.walk": 0.5,
+"wo.stand": 0.44,
+"wo.press": 0.62,
+"wo.footup": 0.34,
+"wo.tiptoe": 0.28,
+"si.swell": 0.8,
+"si.warm": 0.48,
+"si.red": 0.36,
+"si.vein": 0.24,
+"si.muscle": 0.48,
+"si.resist": 0.18,
+"ge.breathless": 0.09,
+"ge.fever": 0.06
+},
+"tests": [],
+"urgent": 3,
+"why": "A clot blocks a deep vein in the leg, so blood backs up and the leg swells. A piece can travel to the lungs, so it must be checked the same day.",
+"time": [
+12,
+26
+],
+"helps": [
+[
+"emergency",
+0.95,
+"strong"
+],
+[
+"medicine",
+0.95,
+"strong"
+],
+[
+"walk",
+0.3,
+"moderate"
+],
+[
+"brace",
+0.15,
+"weak"
+],
+[
+"massage_hands",
+-0.6,
+"expert"
+],
+[
+"press",
+-0.6,
+"expert"
+]
+],
+"avoid": [
+"Massage or rolling the calf",
+"Waiting to see if a one-sided swollen calf settles",
+"Long travel before it is checked"
+],
+"knock": [
+[
+"sn_vein_insuff",
+"raises",
+0.35,
+"strong"
+],
+[
+"org:lung",
+"raises",
+0.3,
+"strong"
+]
+],
+"alike": [
+"sn_calf_strain",
+"sn_calf_tear",
+"sn_cellulitis",
+"sn_baker_burst"
+],
+"src": [
+[
+"Exclusion of deep vein thrombosis using the Wells rule, individual patient data meta-analysis, 2014",
+"https://pubmed.ncbi.nlm.nih.gov/24615063/"
+]
+]
+},
+{
+"id": "sn_pad",
+"n": "Calf pain from narrowed leg arteries",
+"med": "Intermittent claudication, peripheral artery disease",
+"area": "shin",
+"st": [
+"ves:femoral_artery",
+"ves:popliteal_artery"
+],
+"kind": "vessel",
+"freq": 34,
+"who": {
+"child": 0.005,
+"teen": 0.01,
+"young": 0.03,
+"mid": 0.3,
+"fifty": 1.4,
+"old": 3.0,
+"f": 0.7
+},
+"risk": {
+"ge.smoke": 4.5,
+"ge.diabetes": 3.0,
+"ge.statin": 2.0,
+"wh.runner": 0.3
+},
+"where": {
+"calves": 0.9,
+"sole": 0.07,
+"shinouter": 0.05
+},
+"f": {
+"on.gradual": 0.82,
+"on.load": 0.03,
+"on.fall": 0.0,
+"on.pop": 0.0,
+"on.woke": 0.01,
+"ti.new": 0.03,
+"ti.weeks": 0.17,
+"ti.long": 0.8,
+"ti.distance": 0.84,
+"ti.minutes": 0.88,
+"ti.worsewith": 0.72,
+"ti.warmsup": 0.04,
+"ti.nextday": 0.03,
+"ti.mornshort": 0.05,
+"ti.constant": 0.03,
+"sp.both": 0.36,
+"sp.finger": 0.06,
+"sp.wide": 0.62,
+"fe.cramp": 0.62,
+"fe.heavy": 0.36,
+"fe.cold": 0.32,
+"fe.sharp": 0.07,
+"wo.walk": 0.84,
+"wo.walkfar": 0.94,
+"wo.stairsup": 0.72,
+"wo.run": 0.5,
+"wo.stand": 0.05,
+"wo.press": 0.07,
+"wo.tiptoe": 0.14,
+"be.rest": 0.92,
+"si.pale": 0.28,
+"si.skin": 0.14,
+"si.nail": 0.16,
+"si.stretchhurt": 0.04,
+"si.resist": 0.04
+},
+"tests": [],
+"urgent": 1,
+"why": "Fatty narrowing of the leg arteries lets too little blood through when the calf works, so it cramps after a certain distance and stops with rest.",
+"time": [
+12,
+26
+],
+"helps": [
+[
+"walk",
+0.75,
+"strong"
+],
+[
+"aerobic",
+0.6,
+"strong"
+],
+[
+"smoke_stop",
+0.7,
+"strong"
+],
+[
+"medicine",
+0.7,
+"strong"
+],
+[
+"doctor",
+0.8,
+"strong"
+],
+[
+"strong_light",
+0.35,
+"moderate"
+],
+[
+"surgery",
+0.5,
+"moderate"
+],
+[
+"weight",
+0.2,
+"weak"
+]
+],
+"avoid": [
+"Tight compression stockings before the blood flow is measured",
+"Walking barefoot when feeling in the feet is poor"
+],
+"knock": [
+[
+"mus:soleus",
+"weak",
+0.4,
+"moderate"
+],
+[
+"mus:tibialis_anterior",
+"lessuse",
+0.3,
+"weak"
+],
+[
+"sys:heart",
+"raises",
+0.5,
+"strong"
+],
+[
+"ft_rest_pain",
+"raises",
+0.12,
+"moderate"
+]
+],
+"alike": [
+"Lumbar spinal stenosis with leg pain when walking",
+"sn_cecs_post",
+"sn_cramp_night",
+"sn_vein_insuff"
+],
+"src": [
+[
+"Exercise for intermittent claudication, Cochrane 2017",
+"https://pubmed.ncbi.nlm.nih.gov/29278423/"
+],
+[
+"Lower extremity peripheral artery disease without chronic limb-threatening ischemia: a review, 2021",
+"https://pubmed.ncbi.nlm.nih.gov/34061140/"
+]
+]
+},
+{
+"id": "sn_cecs_ant",
+"n": "Exercise pressure pain, front of the shin",
+"med": "Chronic exertional compartment syndrome, anterior and lateral",
+"area": "shin",
+"st": [
+"mus:tibialis_anterior",
+"mus:extensor_digitorum_longus",
+"mus:fibularis_longus",
+"nrv:deep_fibular",
+"nrv:superficial_fibular"
+],
+"kind": "muscle",
+"freq": 11,
+"who": {
+"child": 0.1,
+"teen": 1.9,
+"young": 2.3,
+"mid": 0.7,
+"fifty": 0.2,
+"old": 0.05
+},
+"risk": {
+"wh.runner": 5.0,
+"wh.kicker": 2.5,
+"wh.dancer": 1.5,
+"wh.inactive": 0.2,
+"ge.diabetes": 1.5
+},
+"where": {
+"tibialis": 0.68,
+"shinouter": 0.56
+},
+"f": {
+"on.gradual": 0.8,
+"on.fall": 0.02,
+"on.sudden": 0.05,
+"on.pop": 0.0,
+"ti.new": 0.04,
+"ti.weeks": 0.2,
+"ti.long": 0.76,
+"ti.distance": 0.88,
+"ti.minutes": 0.74,
+"ti.worsewith": 0.92,
+"ti.warmsup": 0.02,
+"ti.nextday": 0.08,
+"ti.night": 0.01,
+"ti.constant": 0.01,
+"ti.mornshort": 0.03,
+"sp.both": 0.8,
+"sp.finger": 0.05,
+"sp.wide": 0.6,
+"sp.foottop": 0.2,
+"fe.tight": 0.78,
+"fe.pressure": 0.78,
+"fe.cramp": 0.4,
+"fe.numb": 0.32,
+"fe.tingle": 0.28,
+"wo.run": 0.95,
+"wo.walkfar": 0.4,
+"wo.jump": 0.4,
+"wo.footup": 0.24,
+"wo.press": 0.12,
+"si.muscle": 0.48,
+"si.bony": 0.05,
+"si.lump": 0.14,
+"si.wkfootup": 0.22,
+"si.resist": 0.1,
+"be.rest": 0.95
+},
+"tests": [],
+"urgent": 1,
+"why": "The muscles at the front of the shin swell during exercise in a tight sleeve. Pressure builds after the same time each run and fades with rest.",
+"time": [
+8,
+30
+],
+"helps": [
+[
+"load_less",
+0.5,
+"expert"
+],
+[
+"setup",
+0.2,
+"expert"
+],
+[
+"load_plan",
+0.4,
+"weak"
+],
+[
+"surgery",
+0.65,
+"moderate"
+],
+[
+"doctor",
+0.5,
+"expert"
+],
+[
+"shoes",
+0.2,
+"weak"
+],
+[
+"injection",
+0.2,
+"weak"
+],
+[
+"massage_hands",
+0.1,
+"weak"
+],
+[
+"stretch",
+0.05,
+"weak"
+]
+],
+"avoid": [
+"Pushing on when the foot gets numb or slaps",
+"Ignoring pain that does not fade within an hour after stopping"
+],
+"knock": [
+[
+"nrv:deep_fibular",
+"numb",
+0.25,
+"weak"
+],
+[
+"mus:tibialis_anterior",
+"weak",
+0.25,
+"weak"
+]
+],
+"alike": [
+"sn_mtss",
+"sn_cecs_post",
+"sn_tib_ant",
+"Entrapment of the superficial fibular nerve"
+],
+"src": [
+[
+"Outcomes of fasciotomy versus conservative management for chronic exertional compartment syndrome, meta-analysis, 2024",
+"https://pubmed.ncbi.nlm.nih.gov/39759644/"
+],
+[
+"Chronic exertional compartment syndrome resolved with running gait retraining, case report, 2023",
+"https://pubmed.ncbi.nlm.nih.gov/37418562/"
+]
+]
+},
+{
+"id": "sn_acs",
+"n": "Dangerous pressure in the lower leg",
+"med": "Acute compartment syndrome of the leg",
+"area": "shin",
+"st": [
+"mus:tibialis_anterior",
+"mus:extensor_hallucis_longus",
+"nrv:deep_fibular",
+"ves:anterior_tibial"
+],
+"kind": "muscle",
+"freq": 0.4,
+"who": {
+"child": 0.4,
+"teen": 1.8,
+"young": 2.2,
+"mid": 1.0,
+"fifty": 0.5,
+"old": 0.3,
+"f": 0.3
+},
+"risk": {
+"wh.contact": 2.5,
+"wh.kicker": 2.0,
+"ge.thinner": 2.5,
+"on.surgery": 3.0
+},
+"where": {
+"tibialis": 0.7,
+"shinouter": 0.45,
+"calves": 0.32
+},
+"f": {
+"on.fall": 0.72,
+"on.load": 0.14,
+"on.twist": 0.12,
+"on.gradual": 0.03,
+"on.sudden": 0.14,
+"ti.new": 0.97,
+"ti.weeks": 0.02,
+"ti.long": 0.01,
+"ti.constant": 0.82,
+"ti.worsening": 0.78,
+"ti.improving": 0.01,
+"ti.night": 0.72,
+"ti.minutes": 0.01,
+"fe.severe": 0.88,
+"fe.pressure": 0.74,
+"fe.tight": 0.78,
+"fe.numb": 0.5,
+"fe.tingle": 0.5,
+"fe.weak": 0.44,
+"fe.burn": 0.3,
+"sp.both": 0.03,
+"sp.foottop": 0.3,
+"wo.footup": 0.82,
+"wo.press": 0.8,
+"wo.everything": 0.5,
+"wo.walk": 0.78,
+"si.stretchhurt": 0.84,
+"si.swell": 0.82,
+"si.wkfootup": 0.42,
+"si.wkbigtoe": 0.4,
+"si.noload": 0.66,
+"si.pale": 0.12,
+"si.bruise": 0.34,
+"be.rest": 0.03,
+"be.nothing": 0.78
+},
+"tests": [],
+"urgent": 3,
+"why": "Swelling inside a tight muscle sleeve cuts off the blood supply. Muscle can die within hours, so this is an emergency.",
+"time": [
+12,
+52
+],
+"helps": [
+[
+"emergency",
+1.0,
+"strong"
+],
+[
+"surgery",
+0.95,
+"strong"
+],
+[
+"cold",
+-0.2,
+"expert"
+],
+[
+"brace",
+-0.6,
+"expert"
+],
+[
+"press",
+-0.8,
+"expert"
+]
+],
+"avoid": [
+"Bandaging it tightly",
+"Lifting it high above the heart",
+"Waiting for the morning"
+],
+"knock": [
+[
+"mus:tibialis_anterior",
+"weak",
+0.5,
+"moderate"
+],
+[
+"nrv:deep_fibular",
+"numb",
+0.5,
+"moderate"
+]
+],
+"alike": [
+"sn_contusion",
+"sn_tibfib_fx",
+"sn_dvt",
+"sn_cecs_ant"
+],
+"src": [
+[
+"Risk factors for acute compartment syndrome in tibial fractures: a systematic review, 2023",
+"https://pubmed.ncbi.nlm.nih.gov/38038381/"
+]
+]
+}
+]

@@ -1,0 +1,644 @@
+[
+ {
+  "id": "PMC13412154",
+  "title": "Conservative Treatment Including Focused Extracorporeal Shockwave Therapy as a First-Line Treatment for Isolated Peroneus Longus Tendon Tear in a Professional Football Player Shows Excellent Clinical and Radiological Outcomes: A Case Report",
+  "year": 2026,
+  "lic": "CC BY",
+  "area": "ankle",
+  "age": 28,
+  "sex": "m",
+  "who": [
+   "wh.kicker"
+  ],
+  "where": {
+   "ankleout": 1,
+   "footside": 1
+  },
+  "side": "right",
+  "yes": [
+   "on.twist",
+   "ti.new",
+   "si.swell",
+   "si.tendon",
+   "wo.press",
+   "si.resist",
+   "wo.tiptoe",
+   "wo.walk",
+   "si.limp",
+   "ti.before"
+  ],
+  "no": [
+   "si.bruise",
+   "on.pop",
+   "fe.numb",
+   "fe.click",
+   "ti.long"
+  ],
+  "text": "A professional footballer in his late twenties rolled his right foot inward with the toes pointing down during a match, with nobody touching him. The outer ankle and the outer edge of the sole hurt at once, and three days later it is still puffy and he needs crutches. He had small sprains before, but always recovered. This time the sore line runs behind the outer ankle bone and under the outer edge of the foot by the little toe side, not in front of the ankle bone. Pushing the foot down and out against a hand hurts. There is no bruise and nothing snaps over the bone. His heels lean inward when he stands.",
+  "dx": "Lengthwise tear of the peroneus longus tendon",
+  "accept": [
+   "peroneal tendon tear",
+   "peroneus longus tear",
+   "peroneal tendon injury",
+   "fibularis longus tear"
+  ],
+  "group": "tendon injury on the outer ankle",
+  "how": "ultrasound and MRI",
+  "urgent": 1,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "A short time in a cast, shockwave treatment, insoles and strengthening; training again at 8 weeks, first match at 12 weeks.",
+  "weeks": 12
+ },
+ {
+  "id": "PMC10536627",
+  "title": "Is the Small Ossicle of Type 1 Accessory Navicular a Cause of Foot Pain?-A Case Report",
+  "year": 2023,
+  "lic": "CC BY",
+  "area": "foot",
+  "age": 15,
+  "sex": "f",
+  "who": [
+   "wh.kicker"
+  ],
+  "where": {
+   "arch": 1,
+   "anklein": 1,
+   "footside": 1
+  },
+  "side": "left",
+  "yes": [
+   "ti.long",
+   "wo.stand",
+   "wo.walk",
+   "wo.run",
+   "wo.press",
+   "si.bony",
+   "sp.finger"
+  ],
+  "no": [
+   "si.flatfoot",
+   "on.fall",
+   "be.support"
+  ],
+  "text": "A 15-year-old girl has played football for three years and has had pain on the inner side of the left foot for over a year. The sore place is a hard bony point on the inner edge, a little in front of and below the inner ankle. It hurts when she puts weight on the foot, and she can do everyday things but hardly any sport. Pressing the bony point is just the pain. Her arch is not flat. Insoles, tablets and physiotherapy for more than a year helped only partly.",
+  "dx": "Painful accessory navicular bone with a prominent navicular",
+  "accept": [
+   "accessory navicular syndrome",
+   "symptomatic accessory navicular",
+   "os tibiale externum",
+   "prominent navicular tuberosity"
+  ],
+  "group": "pain at a bony point on the inner side of the foot",
+  "how": "CT, MRI and operation",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "The bony point was trimmed; sport again at four months and no pain at a year.",
+  "weeks": 17
+ },
+ {
+  "id": "PMC11044192",
+  "title": "Integrated Rehabilitation Approach Utilizing Swiss Ball Training, Mulligan Taping, and Mobilization With Movement for Simultaneous Management of Sacroiliac Joint Dysfunction and Lateral Ankle Sprain in a Badminton Athlete: A Case Study",
+  "year": 2024,
+  "lic": "CC BY",
+  "area": "ankle",
+  "age": 19,
+  "sex": "f",
+  "who": [
+   "wh.racket"
+  ],
+  "where": {
+   "ankleout": 1
+  },
+  "side": "right",
+  "yes": [
+   "on.twist",
+   "ti.weeks",
+   "ti.before",
+   "si.swell",
+   "wo.press",
+   "wo.walk",
+   "be.rest",
+   "si.short",
+   "fe.severe",
+   "si.stretchhurt"
+  ],
+  "no": [
+   "si.noload",
+   "si.shape",
+   "be.support",
+   "be.heat"
+  ],
+  "text": "A 19-year-old badminton player turned her right ankle over while playing. The outer side hurt straight away. She rested a week, went back to play and did exactly the same thing again, this time with much more pain and swelling. Hot water made it swell more and she found it hard to walk. It has now been over two months, with a brace for a month and then ultrasound treatment, and it is still puffy around the outer ankle bone. It hurts 8 out of 10 when she is active and 3 at rest. Turning the sole inward with the toes down is the worst. The ankle is stiffer and weaker than the other.",
+  "dx": "Lateral ankle sprain (front outer ligament) that has not recovered",
+  "accept": [
+   "anterior talofibular ligament sprain",
+   "ankle sprain",
+   "chronic ankle instability",
+   "ATFL injury"
+  ],
+  "group": "ligament injury of the outer ankle",
+  "how": "physical exam and an X-ray without a break",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "Taping, movement treatment, strength and balance training; movement, strength and pain improved.",
+  "weeks": 6
+ },
+ {
+  "id": "PMC13624953",
+  "title": "Achilles Tendon Rupture Following Extracorporeal Shockwave Therapy for Chronic Tendinopathy Despite Symptomatic Resolution: A Case Report",
+  "year": 2026,
+  "lic": "CC BY",
+  "area": "calf",
+  "age": 61,
+  "sex": "m",
+  "who": [
+   "ge.rash",
+   "wh.runner"
+  ],
+  "where": {
+   "achilles": 1
+  },
+  "side": "right",
+  "yes": [
+   "on.sudden",
+   "ti.new",
+   "si.swell",
+   "si.bruise",
+   "fe.giveway",
+   "si.dent",
+   "si.limp",
+   "wo.tiptoe",
+   "si.wkheelraise",
+   "si.tendon",
+   "wo.walk"
+  ],
+  "no": [
+   "on.pop",
+   "ge.antibiotic",
+   "ge.steroid",
+   "ge.statin",
+   "ge.diabetes",
+   "ge.smoke"
+  ],
+  "text": "A 61-year-old active man with a skin and joint condition had trouble for ten years with a thick, sore cord at the back of his right heel. Half a year ago a course of shock treatment took the pain away completely and he went back to sport. A few days ago he simply stepped down off a kerb and felt the back of the ankle give way. He did not hear a snap. It swelled and bruised at once, he cannot walk normally or push off, and he can feel a gap in the cord with his fingers. When his calf is squeezed the foot does not move.",
+  "dx": "Achilles tendon rupture",
+  "accept": [
+   "ruptured Achilles tendon",
+   "Achilles tear",
+   "torn Achilles tendon"
+  ],
+  "group": "torn tendon at the back of the ankle",
+  "how": "physical exam and ultrasound",
+  "urgent": 2,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "Boot treatment without surgery and physiotherapy; the tendon joined but it stayed painful and weak for months.",
+  "weeks": 30
+ },
+ {
+  "id": "PMC13847208",
+  "title": "When both knees give way: simultaneous bilateral quadriceps tendon rupture after a low-energy trauma, a case report from Tanzania",
+  "year": 2026,
+  "lic": "CC BY-NC-SA",
+  "area": "knee",
+  "age": 52,
+  "sex": "f",
+  "who": [
+   "ge.heavy",
+   "wh.lifter",
+   "wh.desk"
+  ],
+  "where": {
+   "quad-vastus-medialis": 1,
+   "knees": 1
+  },
+  "side": "both",
+  "yes": [
+   "on.twist",
+   "ti.new",
+   "sp.both",
+   "fe.severe",
+   "si.noload",
+   "si.swell",
+   "si.dent",
+   "wo.press",
+   "si.wkquad",
+   "si.activeonly",
+   "wo.stairsdown"
+  ],
+  "no": [
+   "ge.steroid",
+   "ge.antibiotic",
+   "ge.smoke",
+   "fe.numb",
+   "on.gradual"
+  ],
+  "text": "A 52-year-old accountant with a larger body, who goes to the gym every day, twisted both knees while going down airport stairs today. Both knees hurt badly at once and she could not get up again; she needs a wheelchair. The knees are swelling up. Just above each kneecap it is very sore and she can feel a hollow. She cannot straighten either knee by herself or lift either leg off the bed with the knee straight. Feeling in the feet is normal. She takes no medicines.",
+  "dx": "Rupture of the quadriceps tendon in both knees",
+  "accept": [
+   "bilateral quadriceps tendon rupture",
+   "torn quadriceps tendon",
+   "extensor mechanism rupture"
+  ],
+  "group": "the tendon that straightens the knee has torn",
+  "how": "MRI and operation",
+  "urgent": 2,
+  "ordinary": false,
+  "first_wrong": null,
+  "fix": "Both tendons were sewn back in two operations; walking with crutches at first and back to normal days within months.",
+  "weeks": 26
+ },
+ {
+  "id": "PMC10921974",
+  "title": "Double Trouble: A Case Report of a Locked Knee Due to a Loose Body and a Degenerative Osteophyte",
+  "year": 2024,
+  "lic": "CC BY",
+  "area": "knee",
+  "age": 61,
+  "sex": "m",
+  "who": [
+   "wh.racket",
+   "wh.desk"
+  ],
+  "where": {
+   "knees": 1,
+   "kneein": 1
+  },
+  "side": "left",
+  "yes": [
+   "ti.long",
+   "ti.comesgoes",
+   "ti.worsening",
+   "fe.catch",
+   "wo.straightknee",
+   "si.stuck",
+   "si.short",
+   "si.swell",
+   "si.jointline",
+   "si.limp",
+   "wo.press",
+   "be.rest"
+  ],
+  "no": [
+   "on.fall",
+   "on.twist",
+   "fe.giveway",
+   "si.kneeloose",
+   "si.wasted",
+   "wo.bendknee"
+  ],
+  "text": "A 61-year-old office worker who plays tennis has had spells for three years when his left knee gets stuck. It catches during a movement and then will not straighten. After a rest, or some wiggling with his hands, it frees itself. In the last four months it happens more often and takes longer to come loose. Now he walks with the knee slightly bent; the last bit of straightening is missing and when someone pushes there it stops hard and hurts. The knee is swollen and the inner joint line is sore. Bending is full. It never gives way, and he never hurt it.",
+  "dx": "Locked knee from a loose body and a bone spur in an arthritic joint",
+  "accept": [
+   "loose body in the knee",
+   "knee joint mouse",
+   "intra-articular loose body with osteoarthritis"
+  ],
+  "group": "something loose inside the knee joint",
+  "how": "X-ray, MRI and keyhole surgery",
+  "urgent": 1,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "The loose piece and the spur were removed by keyhole surgery; the knee moved fully at two weeks and never locked again.",
+  "weeks": 12
+ },
+ {
+  "id": "PMC13412237",
+  "title": "Weight Drop-Foot Drop: A Case Series of Peroneal Nerve Palsy from Leg Crossing after Tirzepatide-Mediated Weight Loss",
+  "year": 2026,
+  "lic": "CC BY-NC",
+  "area": "shin",
+  "age": 55,
+  "sex": "m",
+  "who": [
+   "ge.diabetes"
+  ],
+  "where": {
+   "shinouter": 1,
+   "foottop": 1
+  },
+  "side": "left",
+  "yes": [
+   "fe.nopain",
+   "fe.weak",
+   "si.wkfootup",
+   "si.wkbigtoe",
+   "wo.crosslegs",
+   "ti.weeks"
+  ],
+  "no": [
+   "on.fall",
+   "wo.bend",
+   "si.wkhipside",
+   "fe.tingle",
+   "si.numbpatch",
+   "ge.bothlegs",
+   "si.wkheelraise"
+  ],
+  "text": "A 55-year-old man with diabetes started a weight loss injection and a hard exercise plan and lost about 23 kilos in five months. Three weeks ago his left foot became weak and has stayed weak. He cannot pull the foot up or turn it outward, and it slaps when he walks. There was no accident, no back pain and no pain down the leg, and he has not noticed new numbness. He can still go up on his toes and hold his hips level. He always sits with the left leg crossed over the right.",
+  "dx": "Common peroneal nerve palsy at the fibular head from leg crossing after weight loss",
+  "accept": [
+   "peroneal neuropathy",
+   "fibular nerve palsy",
+   "foot drop from peroneal nerve compression",
+   "slimmer's palsy"
+  ],
+  "group": "squeezed nerve with a dropped foot",
+  "how": "nerve tests, nerve ultrasound and a clear back scan",
+  "urgent": 1,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "No more leg crossing, an ankle brace and physiotherapy; the foot was normal again after about four months.",
+  "weeks": 17
+ },
+ {
+  "id": "PMC13741029",
+  "title": "Unusual Presentation: Foot Drop, Fabella Bone, Squatting Position - What Relationship?",
+  "year": 2026,
+  "lic": "CC BY-NC",
+  "area": "knee",
+  "age": 42,
+  "sex": "m",
+  "who": [
+   "wh.manual",
+   "wh.kneeler"
+  ],
+  "where": {
+   "kneeback": 1,
+   "kneeout": 1,
+   "foottop": 1
+  },
+  "side": "right",
+  "yes": [
+   "on.gradual",
+   "ti.long",
+   "ti.worsening",
+   "fe.click",
+   "fe.numb",
+   "si.numbpatch",
+   "si.wkfootup",
+   "si.wkbigtoe",
+   "wo.squat",
+   "on.posture"
+  ],
+  "no": [
+   "on.fall",
+   "si.lump",
+   "si.tapnerve",
+   "si.kneeloose",
+   "be.antiinf"
+  ],
+  "text": "A 42-year-old sheet metal worker began a new job half a year ago where he squats for hours. Little by little something started to snap at the back outer side of his right knee, and the top of the right foot went numb. Now he has to lift that knee high when he walks because the foot hangs down, and he cannot pull up the foot or the toes. The longer he works squatting, the worse it gets. He can feel no lump at the knee and it is steady. Painkillers and physiotherapy have not helped, and there was no accident.",
+  "dx": "Common peroneal nerve compression at the knee by the fabella and long working in a crouch",
+  "accept": [
+   "fabella syndrome",
+   "peroneal nerve entrapment",
+   "common fibular neuropathy",
+   "foot drop from the peroneal nerve"
+  ],
+  "group": "squeezed nerve at the outer knee",
+  "how": "nerve tests, X-ray, MRI and operation",
+  "urgent": 1,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "The nerve was freed and the small extra bone removed; the foot was back to normal at six months. He now uses a stool.",
+  "weeks": 26
+ },
+ {
+  "id": "PMC12352482",
+  "title": "Rare Entrapment of the Deep Peroneal Nerve by a Ganglion Cyst at the Ankle",
+  "year": 2025,
+  "lic": "CC BY",
+  "area": "ankle",
+  "age": 56,
+  "sex": "f",
+  "who": [],
+  "where": {
+   "anklefront": 1,
+   "foottop": 1
+  },
+  "side": "left",
+  "yes": [
+   "on.gradual",
+   "ti.long",
+   "ti.worsening",
+   "ti.constant",
+   "fe.electric",
+   "si.lump",
+   "si.tapnerve",
+   "sp.foottop"
+  ],
+  "no": [
+   "on.fall",
+   "fe.numb",
+   "si.wkfootup",
+   "si.numbpatch",
+   "ti.comesgoes"
+  ],
+  "text": "A 56-year-old woman has had electric shocks over the top of her left foot for six months, and they have grown stronger until they are there all the time. Three months after they began she found a lump at the front outer side of the ankle. It is firm, about as big as a hazelnut with three small bulges, and hardly moves. Tapping on it sends a shock into the foot. She has not lost any feeling or strength, and there was no injury.",
+  "dx": "Ganglion cyst at the ankle pressing on the deep peroneal nerve",
+  "accept": [
+   "anterior tarsal tunnel syndrome",
+   "deep peroneal nerve entrapment",
+   "ankle ganglion with nerve compression"
+  ],
+  "group": "squeezed nerve at the front of the ankle",
+  "how": "MRI, operation and tissue test",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "The cyst was cut out and the nerve freed; the shocks stopped straight after the operation.",
+  "weeks": 4
+ },
+ {
+  "id": "PMC6154829",
+  "title": "Pseudothrombophlebitis syndrome in a rheumatoid arthritis patient with swollen calf and persistent itching: a case report",
+  "year": 2018,
+  "lic": "CC BY",
+  "area": "calf",
+  "age": 47,
+  "sex": "m",
+  "who": [],
+  "where": {
+   "calves": 1,
+   "kneeback": 1
+  },
+  "side": "right",
+  "yes": [
+   "si.swell",
+   "si.red",
+   "fe.itch",
+   "wo.press",
+   "si.stretchhurt",
+   "wo.footup",
+   "si.short",
+   "fe.severe",
+   "sp.many"
+  ],
+  "no": [
+   "on.fall",
+   "sp.both"
+  ],
+  "text": "A 47-year-old man with a joint disease that has already stiffened his elbow and swollen his wrist now has a painful, swollen, red right calf, 8 out of 10. The skin over it keeps itching. Pulling the foot up hurts in the calf. The right knee is full of fluid and does not bend as far as it should, while the left knee is not swollen. He has not hurt the leg.",
+  "dx": "Ruptured Baker's cyst (it looks like a clot)",
+  "accept": [
+   "popliteal cyst rupture",
+   "pseudothrombophlebitis",
+   "burst Baker's cyst"
+  ],
+  "group": "swollen calf from the knee joint or a clot",
+  "how": "ultrasound with open veins and a lot of fluid between the calf muscles",
+  "urgent": 2,
+  "ordinary": true,
+  "first_wrong": "suspected deep vein thrombosis",
+  "fix": "The fluid was drawn off twice and the knee was injected; much better at a month and no pain at three months.",
+  "weeks": 12
+ },
+ {
+  "id": "PMC526763",
+  "title": "Traumatic deep vein thrombosis in a soccer player: A case study",
+  "year": 2004,
+  "lic": "CC BY",
+  "area": "calf",
+  "age": 42,
+  "sex": "m",
+  "who": [
+   "wh.kicker"
+  ],
+  "where": {
+   "calves": 1,
+   "kneeback": 1
+  },
+  "side": "right",
+  "yes": [
+   "on.fall",
+   "ti.new",
+   "ti.worsening",
+   "si.swell",
+   "si.bruise",
+   "si.lump",
+   "wo.walk",
+   "wo.press",
+   "fe.severe",
+   "si.muscle"
+  ],
+  "no": [
+   "on.pop",
+   "ge.clot",
+   "sp.both"
+  ],
+  "text": "A 42-year-old former semi-professional footballer was tackled hard on the back of the right lower leg ten days ago. There was no pop or tear and he finished the match with only slight discomfort. On the third day the knee and calf became very painful when he walked. A doctor called it a soft tissue injury. The calf is now extremely sore to press and clearly thicker than the other one, about 3 cm around. The knee is a little swollen, and behind it there is a bruise and a lump. Nobody in his family has had clots and he has been up and about.",
+  "dx": "Deep vein thrombosis of the leg after a blow",
+  "accept": [
+   "DVT",
+   "blood clot in the leg",
+   "popliteal and femoral vein thrombosis"
+  ],
+  "group": "blood clot in a leg vein",
+  "how": "ultrasound of the veins, done twice, and a blood test",
+  "urgent": 3,
+  "ordinary": false,
+  "first_wrong": "soft tissue injury",
+  "fix": "Blood thinners for months; the clot was treated and he later had keyhole surgery for the old knee trouble.",
+  "weeks": 26
+ },
+ {
+  "id": "PMC12579355",
+  "title": "Misdiagnosis of Calcaneal Chondrosarcoma as Plantar Fasciitis: A Case Report",
+  "year": 2025,
+  "lic": "CC BY",
+  "area": "foot",
+  "age": 79,
+  "sex": "f",
+  "who": [
+   "ge.smoke"
+  ],
+  "where": {
+   "heel": 1
+  },
+  "side": "right",
+  "yes": [
+   "ti.long",
+   "ti.worsening",
+   "si.swell",
+   "si.red",
+   "wo.press",
+   "si.bony",
+   "wo.tightshoes"
+  ],
+  "no": [
+   "si.short",
+   "si.pale",
+   "be.antiinf",
+   "si.numbpatch"
+  ],
+  "text": "A 79-year-old woman who smokes a little has had pain in her right heel for two years. She was told it was an ordinary strain under the heel and had injections in the foot, but it never went away. Now the back half of the foot is swollen and red from the heel to the middle, pressing there is sore, and she cannot get a shoe on because of the pain. The ankle itself still moves normally and the feeling in the foot is normal. She has worn-out joints and two new hips, and takes regular pain medicine.",
+  "dx": "Chondrosarcoma of the heel bone",
+  "accept": [
+   "bone cancer of the calcaneus",
+   "calcaneal chondrosarcoma",
+   "malignant bone tumour of the heel",
+   "bone tumour of the heel"
+  ],
+  "group": "tumour in the heel bone",
+  "how": "X-ray, MRI and tissue test",
+  "urgent": 2,
+  "ordinary": false,
+  "first_wrong": "plantar fasciitis",
+  "fix": "The lower leg was removed; no return and no spread a year later.",
+  "weeks": null
+ },
+ {
+  "id": "PMC12596947",
+  "title": "Superficial plantar foreign body mimicking plantar fasciitis: A case report",
+  "year": 2025,
+  "lic": "CC BY",
+  "area": "foot",
+  "age": 55,
+  "sex": "m",
+  "who": [],
+  "where": {
+   "ballfoot": 1,
+   "sole": 1,
+   "footside": 1
+  },
+  "side": "left",
+  "yes": [
+   "on.fall",
+   "ti.new",
+   "fe.sharp",
+   "sp.finger",
+   "wo.walk",
+   "wo.stand",
+   "be.rest",
+   "ti.minutes",
+   "ti.before",
+   "si.skin"
+  ],
+  "no": [
+   "si.swell",
+   "wo.firststeps",
+   "ti.night",
+   "wo.press",
+   "si.lump",
+   "ti.constant"
+  ],
+  "text": "A 55-year-old man was climbing a mountain two weeks ago when he came down hard on a pointed rock with his left foot. There was a sharp stab that soon faded. Since then every step gives a pinprick under the outer front of the foot, sometimes spreading across the sole. The moment he lifts the foot or rests, the pain is gone. He has had heel pain before that went away with rest, but this is further forward. Two weeks of staying at home changed nothing. There is no swelling and pressing with a finger is not sore. Under a good light there is a tiny flat black dot in the skin.",
+  "dx": "Small foreign body (metal splinter) in the skin of the sole",
+  "accept": [
+   "foreign body in the foot",
+   "splinter in the foot",
+   "retained foreign body of the sole"
+  ],
+  "group": "something stuck in the skin of the foot",
+  "how": "the splinter was found and taken out, and the pain stopped",
+  "urgent": 1,
+  "ordinary": true,
+  "first_wrong": "plantar fasciitis",
+  "fix": "A 2 mm bent piece of steel was lifted out with a clean needle.",
+  "weeks": 1
+ }
+]

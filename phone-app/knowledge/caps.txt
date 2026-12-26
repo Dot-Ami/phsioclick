@@ -1,0 +1,84 @@
+# id | what the body can do | the everyday test for it (idea)
+s.hipext|Hip push, strength (glutes, hamstrings)|single-leg bridge count, deadlift against body weight
+s.hipflex|Knee lift, strength|
+s.hipabd|Side of the hip, strength|side-lying leg raise, side plank with top leg
+s.hipadd|Inner thigh, strength|squeeze or Copenhagen hold
+s.hiprot|Hip turning, strength|
+s.kneeext|Knee straightening, strength (front thigh)|sit-to-stand in 30 s, single-leg squat to box
+s.kneeflex|Knee bending, strength (back thigh)|single-leg bridge on a chair
+s.calf|Calf strength|single-leg heel raises
+s.shin|Toe-up strength (shin)|
+s.footarch|Foot arch strength|short foot hold
+s.ankleside|Ankle side strength|
+s.trunkext|Back, staying power and strength|Sorensen hold
+s.trunkflex|Front of the trunk|plank, curl-ups
+s.trunkside|Side of the trunk|side plank
+s.trunkrot|Resisting a twist|
+s.neck|Neck strength|chin-tuck lift hold
+s.push|Pushing away (chest, triceps)|push-ups, bench press against body weight
+s.press|Pushing overhead|
+s.row|Pulling toward you|row
+s.pull|Pulling down or up|pull-ups, dead hang
+s.shabd|Lifting the arm to the side|
+s.cuffout|Turning the arm out (rotator cuff)|
+s.cuffin|Turning the arm in|
+s.scap|Shoulder blade control and strength|
+s.elbflex|Elbow bending (biceps)|
+s.elbext|Elbow straightening (triceps)|
+s.grip|Grip|grip meter, dead hang
+s.wrist|Wrist strength|
+s.breath|Breathing muscles|
+s.pelvicfloor|Pelvic floor|
+m.hipflex|Hip bend range|knee to chest
+m.hipext|Hip straightening range|Thomas test
+m.hipin|Hip turning in|
+m.hipout|Hip turning out|
+m.hipopen|Legs apart range|side split distance
+m.hamstring|Back-of-thigh length|straight-leg raise, sit and reach
+m.quad|Front-of-thigh length|heel to buttock
+m.kneebend|Full knee bend|
+m.ankle|Ankle bend (knee over toes)|knee-to-wall distance
+m.bigtoe|Big toe up|
+m.lumbar|Low back range|fingertips to floor
+m.thorext|Upper back straightening|
+m.thorrot|Upper back turning|seated turn
+m.neckturn|Neck turning|
+m.overhead|Arms overhead|arms to wall lying or standing
+m.shin|Arm turning in, hand up the back|
+m.shout|Arm turning out|
+m.chestopen|Arm back, chest open|
+m.wrist|Wrist bend back|palms on table
+m.jaw|Mouth opening|
+p.jump|Leaping power|standing long jump, vertical jump
+p.sprint|Sprinting speed|
+p.throw|Throwing and hitting power|
+p.lift|Whole-body lifting power|
+p.agility|Changing direction|
+e.legs|Leg staying power|wall sit, step test
+e.arms|Arm staying power|
+e.trunk|Trunk staying power|
+e.carry|Carrying|farmer carry
+a.base|Easy cardio base|6-minute walk, 2-mile time
+a.max|Top cardio (VO2max)|12-minute run, resting pulse
+a.anaerobic|Hard efforts of 1 to 3 minutes|
+b.single|Standing on one leg|single-leg stand, eyes open and closed
+b.moving|Balance while moving|reach test
+t.impact|Handling impact|hops
+t.achilles|Achilles tendon capacity|
+t.patellar|Kneecap tendon capacity|
+t.hamtendon|Hamstring tendon capacity|
+t.cufftendon|Shoulder tendon capacity|
+t.elbowtendon|Elbow tendon capacity|
+t.spine|Back load capacity|
+t.bone|Bone load capacity|
+k.hinge|Hip hinge skill|
+k.squat|Squat skill|
+k.run|Running skill|
+k.land|Landing skill|
+k.overhead|Overhead lifting skill|
+k.breathbrace|Breathing and bracing|
+c.muscle|Muscle mass|
+c.fat|Body fat|
+r.sleep|Sleep|
+r.fuel|Enough food and protein|
+r.stress|Calm nervous system|

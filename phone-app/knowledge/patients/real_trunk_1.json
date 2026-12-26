@@ -1,0 +1,584 @@
+[
+ {
+  "id": "PMC13078661",
+  "title": "Utility of Ultrasound-Based Dynamic Assessment in Physical Therapy for Far-Lateral Lumbar Disc Herniation: A Case Report",
+  "year": 2026,
+  "lic": "CC BY",
+  "area": "back",
+  "age": 55,
+  "sex": "f",
+  "who": [
+   "wh.hands"
+  ],
+  "where": {
+   "quad-rectus-femoris": 1,
+   "lower-back": 0.4
+  },
+  "side": "left",
+  "yes": [
+   "fe.severe",
+   "ti.weeks",
+   "sp.frontthigh",
+   "wo.walk",
+   "wo.stand",
+   "si.wkquad",
+   "si.wkhipflex",
+   "si.wkfootup",
+   "si.numbpatch",
+   "fe.weak",
+   "fe.numb",
+   "si.short",
+   "si.stretchhurt"
+  ],
+  "no": [
+   "on.fall",
+   "on.lift"
+  ],
+  "text": "A cook in her fifties has had pain down the front of the left thigh for three weeks. Nothing set it off that she can name. She rates it ten out of ten. She can walk only about 100 metres with a cane, cannot stay standing for more than five minutes and has had to stop work. The left leg is a little weak when she straightens the knee, lifts the thigh or pulls the foot up. The skin on the inner side of her lower leg feels duller than on the right. Lying on her front and having the knee bent and the thigh lifted backwards brings on the thigh pain, and the hip does not go back as far as it should.",
+  "dx": "Far-lateral L4/5 lumbar disc herniation pressing on the left L4 nerve root",
+  "accept": [
+   "L4 radiculopathy",
+   "lumbar disc herniation",
+   "slipped disc with femoral nerve pain",
+   "lumbar radiculopathy"
+  ],
+  "group": "pinched nerve in the low back",
+  "how": "MRI, matching reflex and sensation loss, and full recovery over months",
+  "urgent": 1,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "No surgery. Hip and trunk exercise, a corset and tablets, then ultrasound-guided work to free the nerve against the psoas. All pain gone and no relapse at one year, although the disc looked the same.",
+  "weeks": 26
+ },
+ {
+  "id": "PMC13327651",
+  "title": "Upper lumbar disc herniation presenting as chronic right lower abdominal pain in a patient with multilevel lumbar degeneration: a case report",
+  "year": 2026,
+  "lic": "CC BY",
+  "area": "belly",
+  "age": 65,
+  "sex": "f",
+  "who": [],
+  "where": {
+   "lowbelly": 1,
+   "flank": 0.5,
+   "lower-back": 0.5
+  },
+  "side": "right",
+  "yes": [
+   "ti.long",
+   "ti.worsening",
+   "ti.before",
+   "wo.press",
+   "sp.belly",
+   "sp.both",
+   "si.legraise",
+   "si.numbpatch",
+   "ge.bellypain"
+  ],
+  "no": [],
+  "text": "A 65-year-old woman has had pain in the right lower belly on and off for more than five years. Belly, bladder and women's health checks at several hospitals found nothing. When she traces it with her hand it begins in the right low back, comes round the side and ends low in the belly, where it is sore to press. For the last three months it has been worse, and she now also has low back pain and pain running down the left leg. Lifting the straight left leg brings the leg pain on early, and part of that leg feels less when touched. Her strength is nearly normal.",
+  "dx": "Upper lumbar (L2/3) disc herniation with referred pain to the lower belly",
+  "accept": [
+   "L2-L3 disc herniation",
+   "upper lumbar radiculopathy",
+   "lumbar radiculopathy referred to the abdomen",
+   "lumbar disc herniation with stenosis"
+  ],
+  "group": "pinched nerve in the low back",
+  "how": "MRI, a numbing injection at the L2/3 nerve root and relief after disc surgery",
+  "urgent": 1,
+  "ordinary": true,
+  "first_wrong": "a bowel, bladder or gynaecological problem",
+  "fix": "Keyhole removal of the L2/3 disc ended the belly pain. A second operation at L4/5 settled the left leg. No belly pain during a year of follow-up.",
+  "weeks": 52
+ },
+ {
+  "id": "PMC13735405",
+  "title": "Bony Union Following Platelet-Rich Plasma and Focused Extracorporeal Shock Wave Therapy for Delayed Union of Bilateral Lumbar Spondylolysis in an Adolescent Gymnast: A Case Report",
+  "year": 2026,
+  "lic": "CC BY",
+  "area": "back",
+  "age": 16,
+  "sex": "m",
+  "who": [
+   "wh.dancer"
+  ],
+  "where": {
+   "spinelow": 1,
+   "lower-back": 0.7
+  },
+  "side": "both",
+  "yes": [
+   "ti.new",
+   "wo.arch",
+   "wo.press",
+   "si.bony"
+  ],
+  "no": [
+   "on.fall",
+   "sp.belowknee",
+   "sp.backthigh",
+   "si.wkfootup",
+   "fe.numb",
+   "fe.tingle",
+   "si.numbpatch"
+  ],
+  "text": "A 16-year-old boy who has done gymnastics for twelve years and trains five days a week has had low back pain for about two weeks. It came on during practice, but there was no fall or single bad landing. It is sore when someone presses on the bone low in the middle of his back, and leaning backwards hurts. Nothing goes down the legs. His legs feel and work normally. He takes no regular medicine and has no known bone trouble.",
+  "dx": "Bilateral L4 spondylolysis (stress fracture of the pars)",
+  "accept": [
+   "pars stress fracture",
+   "lumbar stress fracture",
+   "pars interarticularis defect",
+   "spondylolysis"
+  ],
+  "group": "stress fracture of the low back",
+  "how": "MRI and CT",
+  "urgent": 1,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "Sport stopped and a rigid brace. After three months it had not healed, so platelet injections and shock waves were added. The bone joined by five months and he went back to full training without pain.",
+  "weeks": 22
+ },
+ {
+  "id": "PMC13644300",
+  "title": "Conservative Care for L3/L4 Spondylolisthesis With Severe Stenosis in the Setting of L5 Sacralization",
+  "year": 2026,
+  "lic": "CC BY",
+  "area": "back",
+  "age": 69,
+  "sex": "f",
+  "who": [
+   "wh.stander"
+  ],
+  "where": {
+   "lower-back": 1,
+   "quad-vastus-lateralis": 0.5
+  },
+  "side": "both",
+  "yes": [
+   "ti.long",
+   "ti.worsening",
+   "ti.constant",
+   "fe.ache",
+   "fe.numb",
+   "sp.outerthigh",
+   "sp.both",
+   "wo.risechair",
+   "wo.stand",
+   "wo.arch",
+   "si.limp",
+   "si.slump",
+   "si.legraise",
+   "si.numbpatch",
+   "si.short",
+   "ge.bothlegs"
+  ],
+  "no": [],
+  "text": "A 69-year-old restaurant worker who used to compete in judo has had low back pain for years, and it has flared lately. It is a constant ache of about eight out of ten. Both outer thighs feel numb and pulled tight. Getting up from a chair, standing for long and leaning back make it worse. She walks with a guarded limp and her back moves less than it should. Slumping forward with a straight leg, or lifting either straight leg, brings on the leg feelings. The skin at the front of the right thigh and knee feels dull.",
+  "dx": "Lumbar spinal stenosis with L3/4 spondylolisthesis",
+  "accept": [
+   "lumbar spondylolisthesis",
+   "degenerative spondylolisthesis",
+   "neurogenic claudication",
+   "spinal canal narrowing"
+  ],
+  "group": "worn low back with squeezed nerves",
+  "how": "MRI and standing X-ray",
+  "urgent": 1,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "Nine months of hands-on care, flexion-distraction, shock waves and trunk and buttock exercises. Pain and walking improved clearly without an operation.",
+  "weeks": 39
+ },
+ {
+  "id": "PMC10462381",
+  "title": "Superior Cluneal Nerve Entrapment as a Cause of Low Back Pain Refractory to Sacroiliac Joint Fusion: A Case Report",
+  "year": 2023,
+  "lic": "CC BY",
+  "area": "back",
+  "age": 61,
+  "sex": "f",
+  "who": [
+   "ge.diabetes",
+   "ge.stress",
+   "ge.heavy"
+  ],
+  "where": {
+   "lower-back": 1,
+   "gluteal-maximus": 0.6
+  },
+  "side": "left",
+  "yes": [
+   "ti.long",
+   "ti.constant",
+   "fe.ache",
+   "fe.sharp",
+   "fe.burn",
+   "fe.severe",
+   "sp.buttock",
+   "wo.stand",
+   "wo.walk",
+   "wo.arch",
+   "wo.twisttrunk",
+   "wo.press",
+   "be.rest",
+   "si.bony"
+  ],
+  "no": [
+   "ge.bladder",
+   "ge.fever",
+   "si.numbpatch"
+  ],
+  "text": "A 61-year-old homemaker has had left low back pain for just over a year. It is there all the time, aching and stabbing, about eight out of ten, and the worst point is on the rim of the pelvis at the back. A burning pain spreads from there into the left buttock. House work, standing, walking, leaning back and twisting make it worse; rest helps. She already had an operation to fix the joint between the spine and the pelvis on that side, and it hardly helped. Injections deeper in the back gave only part relief. Passing urine is normal, she has no fever, and feeling in her legs is normal.",
+  "dx": "Superior cluneal nerve entrapment",
+  "accept": [
+   "cluneal neuralgia",
+   "cluneal nerve entrapment",
+   "trapped nerve over the iliac crest"
+  ],
+  "group": "nerve trapped at the back of the pelvis",
+  "how": "A numbing injection of the nerve took away all pain for 72 hours",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": "sacroiliac joint pain, treated with a joint fusion",
+  "fix": "Heat treatment (radiofrequency) of the nerve took the pain from eight to zero.",
+  "weeks": 60
+ },
+ {
+  "id": "PMC10868490",
+  "title": "Rib stress fracture in a female athlete caused by bouncing the barbell in bench press exercise: A case report",
+  "year": 2024,
+  "lic": "CC BY-NC",
+  "area": "chest",
+  "age": 24,
+  "sex": "f",
+  "who": [
+   "wh.runner",
+   "wh.lifter",
+   "ge.missedperiods"
+  ],
+  "where": {
+   "ribs": 1,
+   "chest-lower": 0.7
+  },
+  "side": "right",
+  "yes": [
+   "on.load",
+   "on.gradual",
+   "ti.weeks",
+   "ti.worsening",
+   "wo.cough",
+   "wo.push",
+   "wo.jump",
+   "wo.bend",
+   "ge.missedperiods"
+  ],
+  "no": [
+   "on.fall",
+   "sp.finger"
+  ],
+  "text": "A 24-year-old national-level sprinter had been resting a sore Achilles tendon, so she did much more upper-body work: bench press three times a week instead of once, letting the bar bounce on her chest. About two weeks into that, a vague soreness began at the front of the right chest. It has grown week by week over the last weeks while she kept pressing. Sneezing, jumping and bending the trunk forward hurt. She cannot find one exact sore point with her fingers. Her periods had been absent for three months before this, and she had a broken bone in her foot from training the year before.",
+  "dx": "Stress fracture of the right fifth rib",
+  "accept": [
+   "rib stress fracture",
+   "rib fracture",
+   "fatigue fracture of the rib"
+  ],
+  "group": "rib bone injury",
+  "how": "CT scan showing the break and new bone",
+  "urgent": 1,
+  "ordinary": true,
+  "first_wrong": "chest X-ray and heart trace were normal, so she was told to go on",
+  "fix": "Bench press stopped, light training kept. Jogging from week three, light pressing from week five, full training at six weeks. No relapse in two years.",
+  "weeks": 6
+ },
+ {
+  "id": "PMC9520504",
+  "title": "Slipping rib syndrome presentation in a young woman",
+  "year": 2022,
+  "lic": "CC BY-NC-ND",
+  "area": "chest",
+  "age": 43,
+  "sex": "f",
+  "who": [
+   "wh.manual"
+  ],
+  "where": {
+   "ribs": 1,
+   "obliques": 0.5
+  },
+  "side": "right",
+  "yes": [
+   "ti.long",
+   "wo.lift",
+   "wo.press",
+   "fe.click",
+   "fe.grind",
+   "fe.loose",
+   "fe.sharp",
+   "ge.bellypain",
+   "be.nothing",
+   "si.bony"
+  ],
+  "no": [],
+  "text": "A 43-year-old woman who works on a farm has had pain at the edge of the right lower ribs, felt also at the top of the belly, for three years. Heavy lifting brings it on. She often feels a painful pop there, with clicking and grinding, as if something moves. Scans of the belly and even a keyhole look inside found nothing wrong. Pain tablets, muscle relaxants and nerve injections have not solved it. The lowest ribs on the right are sore when pressed.",
+  "dx": "Slipping rib syndrome",
+  "accept": [
+   "slipped rib",
+   "hypermobile lower rib",
+   "Cyriax syndrome",
+   "rib subluxation"
+  ],
+  "group": "rib and chest wall problem",
+  "how": "Ultrasound while straining showed the 11th rib sliding under the 10th and brought on her pain",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": "gallbladder or gynaecological disease",
+  "fix": "She chose an operation to fix the rib, but was not seen again, so the result is not known.",
+  "weeks": null
+ },
+ {
+  "id": "PMC10440352",
+  "title": "Post-traumatic Tietze syndrome as an occupational accident: A case report study",
+  "year": 2023,
+  "lic": "CC BY-NC-ND",
+  "area": "chest",
+  "age": 35,
+  "sex": "m",
+  "who": [
+   "wh.manual"
+  ],
+  "where": {
+   "breastbone": 1,
+   "chest-upper": 0.6
+  },
+  "side": "left",
+  "yes": [
+   "on.fall",
+   "ti.long",
+   "wo.breath",
+   "wo.press",
+   "si.swell",
+   "fe.sharp",
+   "si.jointline",
+   "ti.comesgoes",
+   "ti.before"
+  ],
+  "no": [
+   "si.red",
+   "si.warm",
+   "si.short"
+  ],
+  "text": "A 35-year-old quarry worker was hit on the left front of the chest twice at work, first by a metal bar and later by the forks of a truck. A year after the second blow he still has pain beside the breastbone, high on the left. Deep breaths and moving the left arm set it off, though the arm moves fully. There is a swelling at the joint near the breastbone, very sharp to press, but not hot or red. It flares suddenly when he works hard.",
+  "dx": "Tietze syndrome after a chest blow",
+  "accept": [
+   "Tietze's syndrome",
+   "costochondritis",
+   "costosternal joint inflammation",
+   "costochondral inflammation"
+  ],
+  "group": "sore rib and breastbone joints",
+  "how": "Examination with visible swelling and CT of the rib cartilage",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "Anti-inflammatory tablets, pain tablets and a steroid injection helped partly. Sudden pain still came with heavy work after two months.",
+  "weeks": null
+ },
+ {
+  "id": "PMC10907986",
+  "title": "Notalgia Paresthetica Responding Positively to Chiropractic Spinal Manipulation: A Case Report",
+  "year": 2024,
+  "lic": "CC BY",
+  "area": "upback",
+  "age": 54,
+  "sex": "f",
+  "who": [
+   "wh.lifter",
+   "ge.tired"
+  ],
+  "where": {
+   "trap-middle": 1,
+   "back-infraspinatus": 0.6,
+   "trap-upper": 0.4
+  },
+  "side": "right",
+  "yes": [
+   "ti.long",
+   "ti.constant",
+   "fe.itch",
+   "wo.nothing",
+   "be.nothing",
+   "fe.tight",
+   "fe.nopain",
+   "ge.eye",
+   "ge.tired"
+  ],
+  "no": [
+   "si.skin",
+   "ge.diabetes",
+   "fe.numb",
+   "si.wkgrip"
+  ],
+  "text": "A 54-year-old woman who trains five times a week has had an itch beside the right shoulder blade for six years. It is always there, about four out of ten, and nothing she does makes it better or worse. Creams have not helped and there is no rash to see. Her neck and upper back also feel tight, mostly on the right. Arms and hands are strong and feel normal. She never had shingles and has no diabetes. In the last half year she also had an eye inflammation, and she often feels tired.",
+  "dx": "Notalgia paresthetica",
+  "accept": [
+   "neuropathic itch of the upper back",
+   "thoracic dorsal nerve irritation",
+   "nerve itch by the shoulder blade"
+  ],
+  "group": "irritated nerve in the upper back",
+  "how": "Diagnosed by a skin specialist, normal skin and blood tests, quick response to spine treatment",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "Two sessions of spinal manipulation and muscle release took the itch away, and it was still gone a month later.",
+  "weeks": 4
+ },
+ {
+  "id": "PMC10804748",
+  "title": "An insidious rectus abdominis muscle injury in an elite volleyball player: a case report",
+  "year": 2024,
+  "lic": "CC BY",
+  "area": "belly",
+  "age": 21,
+  "sex": "f",
+  "who": [
+   "wh.jumper",
+   "wh.thrower"
+  ],
+  "where": {
+   "abs": 1
+  },
+  "side": "left",
+  "yes": [
+   "ti.weeks",
+   "fe.ache",
+   "wo.press",
+   "si.muscle",
+   "si.stretchhurt",
+   "si.resist",
+   "ti.worsewith",
+   "wo.situp"
+  ],
+  "no": [
+   "wo.walk",
+   "wo.run",
+   "on.pop",
+   "si.bruise",
+   "ti.before"
+  ],
+  "text": "A 21-year-old international volleyball spiker noticed a sore spot high on the left side of the belly, just beside the middle, during matches. It was mild, so she kept playing with fewer attacks. After some weeks it has not gone, and it shows most when she plays for long. Tensing the belly and stretching it are uncomfortable. Pressing there is a little sore. Walking, running and daily life do not hurt at all, and she has never had a muscle injury before.",
+  "dx": "Partial tear of the left rectus abdominis muscle",
+  "accept": [
+   "rectus abdominis strain",
+   "abdominal muscle tear",
+   "abdominal muscle strain"
+  ],
+  "group": "belly muscle injury",
+  "how": "Ultrasound showed the tear and a pocket of blood",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": "a minor soreness she could play on with",
+  "fix": "Four weeks off matches with stepped training. Ultrasound showed good healing and she finished the season.",
+  "weeks": 4
+ },
+ {
+  "id": "PMC6884954",
+  "title": "Athletic pubalgia misdiagnosed as lumbar radiculopathy - A case report",
+  "year": 2019,
+  "lic": "CC BY-NC-SA",
+  "area": "hip",
+  "age": 47,
+  "sex": "m",
+  "who": [],
+  "where": {
+   "groin": 1,
+   "adductors": 0.8,
+   "lower-back": 0.5,
+   "gluteal-medius": 0.4
+  },
+  "side": "left",
+  "yes": [
+   "ti.long",
+   "wo.sit",
+   "wo.risechair",
+   "sp.innerthigh",
+   "sp.groin",
+   "fe.severe",
+   "wo.press",
+   "si.legraise",
+   "wo.openlegs",
+   "si.short"
+  ],
+  "no": [],
+  "text": "A 47-year-old man has had pain in the left groin, side of the hip and low back that gets worse with sitting and when he stands up from a chair. Two years ago he had back surgery for it, with several repairs afterwards, and the pain on the inside of his left thigh is still as strong as before. The inner thigh is sore when pressed. Taking the leg out to the side is sore, and lifting the straight leg hurts. The hip is stiff and moves only a little over half of normal.",
+  "dx": "Adductor muscle tear at the pubic bone (athletic pubalgia)",
+  "accept": [
+   "adductor tear",
+   "athletic pubalgia",
+   "adductor strain",
+   "sports hernia",
+   "groin strain"
+  ],
+  "group": "groin muscle and tendon injury",
+  "how": "MRI of the hip, and relief after the tendon was sewn back",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": "lumbar disc herniation and stenosis, operated without benefit",
+  "fix": "The adductor was surgically reattached and the pain went away at once and stayed away.",
+  "weeks": 104
+ },
+ {
+  "id": "PMC10547448",
+  "title": "An Unlikely Cause of Groin Pain: Obturator Externus Tear in a Professional Soccer Player",
+  "year": 2023,
+  "lic": "CC BY",
+  "area": "hip",
+  "age": 32,
+  "sex": "m",
+  "who": [
+   "wh.kicker"
+  ],
+  "where": {
+   "groin": 1,
+   "gluteal-maximus": 0.7,
+   "sitbone": 0.4
+  },
+  "side": "left",
+  "yes": [
+   "ti.new",
+   "on.twist",
+   "fe.severe",
+   "sp.buttock",
+   "sp.deep",
+   "si.resist",
+   "si.stretchhurt",
+   "wo.pivot"
+  ],
+  "no": [
+   "fe.numb",
+   "fe.weak",
+   "si.bruise",
+   "si.swell",
+   "si.limp",
+   "sp.backthigh",
+   "wo.squeezelegs"
+  ],
+  "text": "A 32-year-old professional footballer cut fast to one side in training with his weight on a bent left leg, so the hip was twisted inwards under load. He felt instant pain in the groin and buttock, eight out of ten, and had to stop. There is no bruise or swelling and he can walk without a limp. Nothing tingles or runs down the leg. Squeezing the legs together and the usual hamstring tests are fine. Turning the thigh outwards against a hand hurts, and so does having it turned inwards. It is a bit sore at the sit bone.",
+  "dx": "Tear of the left obturator externus muscle",
+  "accept": [
+   "obturator externus strain",
+   "deep hip rotator tear",
+   "deep hip rotator strain"
+  ],
+  "group": "groin or deep hip muscle injury",
+  "how": "MRI showed a 10 cm tear",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "Rest, then stepped strengthening of the hip and trunk. Back in professional matches after 23 days, no re-injury in a year.",
+  "weeks": 3.3
+ }
+]

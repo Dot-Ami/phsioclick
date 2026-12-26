@@ -1,0 +1,1106 @@
+[
+{
+"way": "strong_slow",
+"for": "arthritis",
+"where": "knee arthritis",
+"does": "pain",
+"size": 0.38,
+"unit": "d",
+"lo": 0.23,
+"hi": 0.54,
+"vs": "no treatment",
+"degree": "small",
+"ev": "strong",
+"good": 1,
+"real": "strength training alone 0.38 (0.23 to 0.54); all land exercise 0.49 (0.39 to 0.59)",
+"conv": false,
+"when": 8.0,
+"lasts": 26.0,
+"dose": "leg strength work 2 to 3 times a week, 8 weeks or more",
+"best": "sore, stiff knees over 45",
+"not": "a hot, very swollen knee",
+"say": "Leg strength work can take a clear bit off knee arthritis pain, about as much as tablets do, without the side effects.",
+"src": [
+[
+"Strength training alone, exercise therapy alone, and exercise therapy with passive manual mobilisation each reduce pain and disability in people with knee osteoarthritis: a systematic review, 2011",
+"https://pubmed.ncbi.nlm.nih.gov/21402325/"
+],
+[
+"Exercise for osteoarthritis of the knee, 2015",
+"https://pubmed.ncbi.nlm.nih.gov/25569281/"
+]
+]
+},
+{
+"way": "strong_slow",
+"for": "arthritis",
+"where": "knee arthritis",
+"does": "function",
+"size": 0.52,
+"unit": "d",
+"lo": 0.39,
+"hi": 0.64,
+"vs": "no treatment",
+"degree": "medium",
+"ev": "moderate",
+"good": 1,
+"real": "SMD 0.52 (0.39 to 0.64) for function right after the programme",
+"conv": false,
+"when": 8.0,
+"lasts": 26.0,
+"dose": "supervised or home exercise, 2 to 3 times a week",
+"best": "people who find stairs and chairs hard",
+"not": null,
+"say": "Exercise often makes stairs and chairs easier with a worn knee, and part of that lasts for months.",
+"src": [
+[
+"Exercise for osteoarthritis of the knee, 2015",
+"https://pubmed.ncbi.nlm.nih.gov/25569281/"
+]
+]
+},
+{
+"way": "strong_slow",
+"for": "arthritis",
+"where": "knee arthritis, very heavy against lighter",
+"does": "pain",
+"size": 0.0,
+"unit": "d",
+"lo": null,
+"hi": null,
+"vs": "other",
+"degree": "tiny",
+"ev": "against",
+"good": 0,
+"real": "0.2 points of 20 apart from the control group and 0.7 from the light group, both not clear",
+"conv": false,
+"when": 78.0,
+"lasts": null,
+"dose": "very heavy leg training (75 to 90 percent) against light (30 to 40 percent), 18 months",
+"best": "-",
+"not": null,
+"say": "Going very heavy is not better for knee arthritis pain than training light, so pick what you can keep up.",
+"src": [
+[
+"Effect of High-Intensity Strength Training on Knee Pain and Knee Joint Compressive Forces Among Adults With Knee Osteoarthritis: The START Randomized Clinical Trial, 2021",
+"https://pubmed.ncbi.nlm.nih.gov/33591346/"
+]
+]
+},
+{
+"way": "strong_slow",
+"for": "arthritis",
+"where": "hip arthritis",
+"does": "pain",
+"size": 0.38,
+"unit": "d",
+"lo": 0.2,
+"hi": 0.55,
+"vs": "no treatment",
+"degree": "small",
+"ev": "strong",
+"good": 1,
+"real": "SMD 0.38 (0.20 to 0.55), about 8 of 100 points",
+"conv": false,
+"when": 8.0,
+"lasts": 26.0,
+"dose": "land exercise with hip and thigh strength, 8 to 12 weeks",
+"best": "stiff sore hip over 50",
+"not": null,
+"say": "Exercise can ease hip arthritis pain a little to moderately.",
+"src": [
+[
+"Exercise for osteoarthritis of the hip, 2014",
+"https://pubmed.ncbi.nlm.nih.gov/24756895/"
+]
+]
+},
+{
+"way": "aerobic",
+"for": "arthritis",
+"where": "knee or hip arthritis",
+"does": "pain",
+"size": 1.11,
+"unit": "d",
+"lo": 0.69,
+"hi": 1.54,
+"vs": "no treatment",
+"degree": "large",
+"ev": "moderate",
+"good": 1,
+"real": "network result 1.11 (0.69 to 1.54); an older review found 0.67 for cardio and 0.62 for strength",
+"conv": false,
+"when": 8.0,
+"lasts": null,
+"dose": "walking, cycling or water work, 3 times a week or more, 8 weeks or more",
+"best": "people who like moving more than lifting",
+"not": "pain that stays higher the next day",
+"say": "Easy cardio is among the best kinds of exercise for arthritis pain.",
+"src": [
+[
+"Relative Efficacy of Different Exercises for Pain, Function, Performance and Quality of Life in Knee and Hip Osteoarthritis: Systematic Review and Network Meta-Analysis, 2019",
+"https://pubmed.ncbi.nlm.nih.gov/30830561/"
+],
+[
+"Impact of exercise type and dose on pain and disability in knee osteoarthritis: a systematic review and meta-regression analysis of randomized controlled trials, 2014",
+"https://pubmed.ncbi.nlm.nih.gov/24574223/"
+]
+]
+},
+{
+"way": "range",
+"for": "arthritis",
+"where": "knee arthritis, tai chi",
+"does": "pain",
+"size": 1.4,
+"unit": "d",
+"lo": 0.63,
+"hi": 2.17,
+"vs": "other",
+"degree": "large",
+"ev": "weak",
+"good": 1,
+"real": "SMD 1.40 (0.63 to 2.17) in 13 trials that differ a lot",
+"conv": false,
+"when": 12.0,
+"lasts": null,
+"dose": "tai chi 2 to 3 times a week for 12 weeks",
+"best": "people who like slow whole-body movement",
+"not": null,
+"say": "Tai chi can ease a sore knee and is kind to it, though the studies are small and mixed.",
+"src": [
+[
+"The effect of Tai Chi on knee osteoarthritis: A systematic review and meta-analyses of 13 randomized controlled trials, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/41773616/"
+],
+[
+"Relative Efficacy of Different Exercises for Pain, Function, Performance and Quality of Life in Knee and Hip Osteoarthritis: Systematic Review and Network Meta-Analysis, 2019",
+"https://pubmed.ncbi.nlm.nih.gov/30830561/"
+]
+]
+},
+{
+"way": "range",
+"for": "arthritis",
+"where": "hand arthritis",
+"does": "pain",
+"size": 0.27,
+"unit": "d",
+"lo": 0.07,
+"hi": 0.47,
+"vs": "no treatment",
+"degree": "small",
+"ev": "weak",
+"good": 1,
+"real": "SMD 0.27 (0.07 to 0.47), about half a point of 10",
+"conv": false,
+"when": 8.0,
+"lasts": null,
+"dose": "finger and grip exercises 3 times a week",
+"best": "sore finger joints without heat or long morning stiffness",
+"not": null,
+"say": "Hand exercises may ease sore finger joints a little.",
+"src": [
+[
+"Exercise for hand osteoarthritis, 2017",
+"https://pubmed.ncbi.nlm.nih.gov/28141914/"
+]
+]
+},
+{
+"way": "weight",
+"for": "arthritis",
+"where": "knee arthritis with a heavier body, with exercise",
+"does": "pain",
+"size": 0.37,
+"unit": "d",
+"lo": 0.04,
+"hi": 0.69,
+"vs": "usual care",
+"degree": "small",
+"ev": "moderate",
+"good": 1,
+"real": "SMD 0.37 (0.04 to 0.69); clear relief needs about 7 percent weight loss",
+"conv": false,
+"when": 26.0,
+"lasts": null,
+"dose": "eating less plus exercise, aiming at 7 to 10 percent of body weight",
+"best": "people with extra weight and sore knees",
+"not": "people of normal or low weight",
+"say": "Losing weight together with exercise can ease knee pain more than either alone.",
+"src": [
+[
+"Diet-induced weight loss alone or combined with exercise in overweight or obese people with knee osteoarthritis: A systematic review and meta-analysis, 2019",
+"https://pubmed.ncbi.nlm.nih.gov/30072112/"
+],
+[
+"Comparison of weight loss interventions in overweight and obese adults with knee osteoarthritis: A systematic review and network meta-analysis of randomized trials, 2025",
+"https://pubmed.ncbi.nlm.nih.gov/39233046/"
+]
+]
+},
+{
+"way": "weight",
+"for": "arthritis",
+"where": "knee arthritis, diet alone",
+"does": "pain",
+"size": 0.13,
+"unit": "d",
+"lo": -0.1,
+"hi": 0.37,
+"vs": "usual care",
+"degree": "tiny",
+"ev": "against",
+"good": 0,
+"real": "SMD 0.13 (0.10 worse to 0.37 better)",
+"conv": false,
+"when": 26.0,
+"lasts": null,
+"dose": "eating less without exercise",
+"best": "-",
+"not": null,
+"say": "Dieting without exercise did not clearly ease knee pain, though it did help daily function.",
+"src": [
+[
+"Diet-induced weight loss alone or combined with exercise in overweight or obese people with knee osteoarthritis: A systematic review and meta-analysis, 2019",
+"https://pubmed.ncbi.nlm.nih.gov/30072112/"
+]
+]
+},
+{
+"way": "medicine",
+"for": "arthritis",
+"where": "knee arthritis with obesity",
+"does": "pain",
+"size": 0.55,
+"unit": "d",
+"lo": null,
+"hi": null,
+"vs": "sham",
+"degree": "medium",
+"ev": "moderate",
+"good": 1,
+"real": "pain fell 41.7 points against 27.5 with placebo on a 100-point scale",
+"conv": true,
+"when": 68.0,
+"lasts": null,
+"dose": "weekly semaglutide by prescription with diet and activity advice, 68 weeks",
+"best": "people with obesity and a painful knee, after a doctor has checked them",
+"not": "pregnancy, past pancreatitis, some thyroid cancers",
+"say": "A weight-loss medicine from a doctor can ease knee pain in people with obesity.",
+"src": [
+[
+"Once-Weekly Semaglutide in Persons with Obesity and Knee Osteoarthritis, 2024",
+"https://pubmed.ncbi.nlm.nih.gov/39476339/"
+]
+]
+},
+{
+"way": "medicine",
+"for": "arthritis",
+"where": "rheumatoid arthritis",
+"does": "function",
+"size": 3.0,
+"unit": "rr",
+"lo": 1.5,
+"hi": 6.0,
+"vs": "sham",
+"degree": "large",
+"ev": "strong",
+"good": 1,
+"real": "3 times as many people reached a big improvement with methotrexate",
+"conv": false,
+"when": 12.0,
+"lasts": 52.0,
+"dose": "weekly methotrexate or another disease medicine from a rheumatologist, started early",
+"best": "several swollen joints with long morning stiffness",
+"not": "pregnancy, liver disease",
+"say": "In rheumatoid arthritis, medicine that calms the immune system protects the joints; exercise alone does not.",
+"src": [
+[
+"Methotrexate for treating rheumatoid arthritis, 2014",
+"https://pubmed.ncbi.nlm.nih.gov/24916606/"
+],
+[
+"2016 update of the EULAR recommendations for the management of early arthritis, 2017",
+"https://pubmed.ncbi.nlm.nih.gov/27979873/"
+]
+]
+},
+{
+"way": "medicine",
+"for": "arthritis",
+"where": "knee or hip arthritis, glucosamine",
+"does": "pain",
+"size": 0.18,
+"unit": "d",
+"lo": 0.05,
+"hi": 0.32,
+"vs": "sham",
+"degree": "tiny",
+"ev": "against",
+"good": 0,
+"real": "0.4 of 10 points better (0.1 to 0.7), below what people notice",
+"conv": true,
+"when": 12.0,
+"lasts": null,
+"dose": "glucosamine or chondroitin tablets daily",
+"best": "-",
+"not": "people who take blood thinners should ask first",
+"say": "Glucosamine made no difference that people would notice.",
+"src": [
+[
+"Effects of glucosamine, chondroitin, or placebo in patients with osteoarthritis of hip or knee: network meta-analysis, 2010",
+"https://pubmed.ncbi.nlm.nih.gov/20847017/"
+]
+]
+},
+{
+"way": "doctor",
+"for": "arthritis",
+"where": "new swollen joints",
+"does": "function",
+"size": null,
+"unit": "d",
+"lo": null,
+"hi": null,
+"vs": "usual care",
+"degree": "medium",
+"ev": "moderate",
+"good": 1,
+"real": "European guideline: be seen within 6 weeks, start medicine within 3 months; no single pooled number",
+"conv": false,
+"when": 6.0,
+"lasts": null,
+"dose": "see a joint doctor within 6 weeks of the first swelling, medicine within 3 months",
+"best": "any joint that stays swollen or stiff in the morning for over half an hour",
+"not": null,
+"say": "Swelling in more than one joint is a reason to see a doctor within weeks, because early medicine works better.",
+"src": [
+[
+"2016 update of the EULAR recommendations for the management of early arthritis, 2017",
+"https://pubmed.ncbi.nlm.nih.gov/27979873/"
+],
+[
+"Methotrexate for treating rheumatoid arthritis, 2014",
+"https://pubmed.ncbi.nlm.nih.gov/24916606/"
+]
+]
+},
+{
+"way": "antiinf",
+"for": "arthritis",
+"where": "knee arthritis, gel",
+"does": "pain",
+"size": 1.2,
+"unit": "rr",
+"lo": 1.12,
+"hi": 1.29,
+"vs": "sham",
+"degree": "small",
+"ev": "moderate",
+"good": 1,
+"real": "about 60 against 50 percent had much less pain (1 extra person helped per 10); the ratio and its interval are worked out from that",
+"conv": false,
+"when": 2.0,
+"lasts": 12.0,
+"dose": "diclofenac gel 3 to 4 times a day for up to 12 weeks",
+"best": "one or two sore joints near the skin (knee, hand)",
+"not": "broken skin, allergy to these medicines",
+"say": "An anti-inflammatory gel can ease a sore knee or hand with few side effects.",
+"src": [
+[
+"Topical NSAIDs for chronic musculoskeletal pain in adults, 2016",
+"https://pubmed.ncbi.nlm.nih.gov/27103611/"
+],
+[
+"Effectiveness and safety of non-steroidal anti-inflammatory drugs and opioid treatment for knee and hip osteoarthritis: network meta-analysis, 2021",
+"https://pubmed.ncbi.nlm.nih.gov/34642179/"
+]
+]
+},
+{
+"way": "painkill",
+"for": "arthritis",
+"where": "knee or hip arthritis",
+"does": "pain",
+"size": 0.17,
+"unit": "d",
+"lo": 0.09,
+"hi": 0.25,
+"vs": "sham",
+"degree": "tiny",
+"ev": "against",
+"good": 0,
+"real": "3.7 of 100 points (1.9 to 5.5), high quality, too small to notice",
+"conv": true,
+"when": 2.0,
+"lasts": null,
+"dose": "paracetamol up to 4 g a day",
+"best": "people who cannot take anything else",
+"not": "liver disease, heavy drinking",
+"say": "Paracetamol does very little for arthritis pain.",
+"src": [
+[
+"Efficacy and safety of paracetamol for spinal pain and osteoarthritis: systematic review and meta-analysis of randomised placebo controlled trials, 2015",
+"https://pubmed.ncbi.nlm.nih.gov/25828856/"
+]
+]
+},
+{
+"way": "injection",
+"for": "arthritis",
+"where": "knee arthritis, steroid",
+"does": "pain",
+"size": 0.4,
+"unit": "d",
+"lo": 0.22,
+"hi": 0.58,
+"vs": "sham",
+"degree": "small",
+"ev": "weak",
+"good": 1,
+"real": "SMD 0.40 (0.22 to 0.58), smaller in better studies, gone by 6 months",
+"conv": false,
+"when": 2.0,
+"lasts": 12.0,
+"dose": "one steroid injection",
+"best": "a flare with swelling that blocks exercise",
+"not": "infection, planned joint replacement within 3 months",
+"say": "A steroid injection can calm a knee flare for some weeks; by six months nothing is left of it.",
+"src": [
+[
+"Intra-articular corticosteroid for knee osteoarthritis, 2015",
+"https://pubmed.ncbi.nlm.nih.gov/26490760/"
+]
+]
+},
+{
+"way": "injection",
+"for": "arthritis",
+"where": "knee arthritis, steroid every 3 months for 2 years",
+"does": "pain",
+"size": -0.15,
+"unit": "d",
+"lo": -0.42,
+"hi": 0.08,
+"vs": "sham",
+"degree": "tiny",
+"ev": "against",
+"good": 0,
+"real": "pain fell 1.2 against 1.9 of 20 points with salt water (0.6 apart, 1.6 worse to 0.3 better)",
+"conv": true,
+"when": 104.0,
+"lasts": null,
+"dose": "repeated steroid injections",
+"best": "-",
+"not": "most people",
+"say": "Repeated steroid injections did not ease knee pain in the long run and thinned the cartilage a little more.",
+"src": [
+[
+"Effect of Intra-articular Triamcinolone vs Saline on Knee Cartilage Volume and Pain in Patients With Knee Osteoarthritis: A Randomized Clinical Trial, 2017",
+"https://pubmed.ncbi.nlm.nih.gov/28510679/"
+]
+]
+},
+{
+"way": "injection",
+"for": "arthritis",
+"where": "knee arthritis, gel (hyaluronic acid)",
+"does": "pain",
+"size": 0.08,
+"unit": "d",
+"lo": 0.02,
+"hi": 0.15,
+"vs": "sham",
+"degree": "tiny",
+"ev": "against",
+"good": 0,
+"real": "SMD 0.08 (0.02 to 0.15) in the 24 large trials, high certainty",
+"conv": false,
+"when": 12.0,
+"lasts": null,
+"dose": "a course of gel injections",
+"best": "-",
+"not": "most people",
+"say": "Gel injections in the knee hardly beat salt water.",
+"src": [
+[
+"Viscosupplementation for knee osteoarthritis: systematic review and meta-analysis, 2022",
+"https://pubmed.ncbi.nlm.nih.gov/36333100/"
+]
+]
+},
+{
+"way": "surgery",
+"for": "arthritis",
+"where": "advanced knee arthritis, new knee",
+"does": "function",
+"size": 0.88,
+"unit": "d",
+"lo": 0.55,
+"hi": 1.2,
+"vs": "other",
+"degree": "large",
+"ev": "strong",
+"good": 1,
+"real": "15.8 points more (10.0 to 21.5) on a 0 to 100 score; serious events 24 against 6",
+"conv": true,
+"when": 12.0,
+"lasts": 520.0,
+"dose": "knee replacement plus rehab against 12 weeks of non-surgical care",
+"best": "bad pain at night and short walking distance after months of good exercise",
+"not": "people who have not tried exercise first",
+"say": "For a badly worn knee, a new joint helps more than exercise alone, but it carries more serious risks; three in four people could wait at least a year.",
+"src": [
+[
+"A Randomized, Controlled Trial of Total Knee Replacement, 2015",
+"https://pubmed.ncbi.nlm.nih.gov/26488691/"
+]
+]
+},
+{
+"way": "surgery",
+"for": "arthritis",
+"where": "knee arthritis, keyhole cleaning",
+"does": "pain",
+"size": 0.21,
+"unit": "d",
+"lo": 0.0,
+"hi": 0.41,
+"vs": "sham",
+"degree": "tiny",
+"ev": "against",
+"good": 0,
+"real": "4.6 of 100 points better (0.02 to 9), too small to matter; no gain in function",
+"conv": true,
+"when": 12.0,
+"lasts": null,
+"dose": "keyhole washing, shaving or trimming a worn meniscus",
+"best": "a knee that is truly stuck needs its own look",
+"not": "nearly everyone with a worn knee",
+"say": "Keyhole surgery for a worn knee works no better than a pretend operation.",
+"src": [
+[
+"Arthroscopic surgery for degenerative knee disease (osteoarthritis including degenerative meniscal tears), 2022",
+"https://pubmed.ncbi.nlm.nih.gov/35238404/"
+],
+[
+"Arthroscopic surgery for degenerative knee: systematic review and meta-analysis of benefits and harms, 2015",
+"https://pubmed.ncbi.nlm.nih.gov/26080045/"
+]
+]
+},
+{
+"way": "mobil_hands",
+"for": "arthritis",
+"where": "knee or hip arthritis, added to exercise",
+"does": "pain",
+"size": 0.0,
+"unit": "d",
+"lo": null,
+"hi": null,
+"vs": "other",
+"degree": "tiny",
+"ev": "against",
+"good": 0,
+"real": "high certainty of no added benefit in the long term; low certainty of a short-term gain",
+"conv": false,
+"when": 52.0,
+"lasts": null,
+"dose": "hands-on joint work added to exercise",
+"best": "people who want short relief in the first weeks",
+"not": null,
+"say": "Hands-on work can help a stiff knee at first, but added to exercise it changes nothing in the long run.",
+"src": [
+[
+"The Benefits of Adding Manual Therapy to Exercise Therapy for Improving Pain and Function in Patients With Knee or Hip Osteoarthritis: A Systematic Review With Meta-analysis, 2022",
+"https://pubmed.ncbi.nlm.nih.gov/35881705/"
+]
+]
+},
+{
+"way": "needle",
+"for": "arthritis",
+"where": "knee or hip arthritis",
+"does": "pain",
+"size": 0.28,
+"unit": "d",
+"lo": 0.11,
+"hi": 0.45,
+"vs": "sham",
+"degree": "small",
+"ev": "moderate",
+"good": 1,
+"real": "SMD 0.28 (0.11 to 0.45) against fake needling, about 0.9 of 20 points",
+"conv": false,
+"when": 8.0,
+"lasts": null,
+"dose": "acupuncture, 6 to 12 sessions",
+"best": "people who like it and can afford it",
+"not": "blood thinners or a bleeding disorder should ask first",
+"say": "Acupuncture beats fake needles by a small step that most people would not notice.",
+"src": [
+[
+"Acupuncture for peripheral joint osteoarthritis, 2010",
+"https://pubmed.ncbi.nlm.nih.gov/20091527/"
+]
+]
+},
+{
+"way": "insole",
+"for": "arthritis",
+"where": "knee arthritis, wedge insoles",
+"does": "pain",
+"size": 0.0,
+"unit": "d",
+"lo": null,
+"hi": null,
+"vs": "sham",
+"degree": "tiny",
+"ev": "against",
+"good": 0,
+"real": "0.47 against any control, but no clear difference against flat insoles",
+"conv": false,
+"when": 12.0,
+"lasts": null,
+"dose": "a wedge under the outer edge of the foot",
+"best": "-",
+"not": null,
+"say": "Wedge insoles do not ease knee arthritis when compared with flat ones.",
+"src": [
+[
+"Lateral wedge insoles as a conservative treatment for pain in patients with medial knee osteoarthritis: a meta-analysis, 2013",
+"https://pubmed.ncbi.nlm.nih.gov/23989797/"
+]
+]
+},
+{
+"way": "brace",
+"for": "arthritis",
+"where": "knee arthritis",
+"does": "pain",
+"size": 0.0,
+"unit": "d",
+"lo": null,
+"hi": null,
+"vs": "no treatment",
+"degree": "tiny",
+"ev": "weak",
+"good": 0,
+"real": "low quality evidence, no clear effect on pain",
+"conv": false,
+"when": 6.0,
+"lasts": null,
+"dose": "unloading brace or sleeve worn in the day",
+"best": "a knee that feels shaky and is worn on one side",
+"not": "skin or vein trouble in the leg",
+"say": "A knee brace has little proof for pain, but some people feel steadier in one.",
+"src": [
+[
+"Braces and orthoses for treating osteoarthritis of the knee, 2015",
+"https://pubmed.ncbi.nlm.nih.gov/25773267/"
+]
+]
+},
+{
+"way": "night_splint",
+"for": "arthritis",
+"where": "thumb base arthritis",
+"does": "pain",
+"size": null,
+"unit": "d",
+"lo": null,
+"hi": null,
+"vs": "other",
+"degree": "small",
+"ev": "weak",
+"good": 1,
+"real": "network ranking only, evidence unclear",
+"conv": false,
+"when": 6.0,
+"lasts": null,
+"dose": "a long thumb splint worn at night or for heavy tasks",
+"best": "sore base of the thumb with pinching",
+"not": null,
+"say": "A thumb splint may calm a sore thumb base; a long firm one ranked best for pain.",
+"src": [
+[
+"Comparative Effectiveness of Orthoses for Thumb Osteoarthritis: A Systematic Review and Network Meta-analysis, 2021",
+"https://pubmed.ncbi.nlm.nih.gov/32668206/"
+]
+]
+},
+{
+"way": "shoes",
+"for": "arthritis",
+"where": "knee arthritis",
+"does": "pain",
+"size": 0.24,
+"unit": "d",
+"lo": 0.05,
+"hi": 0.44,
+"vs": "other",
+"degree": "small",
+"ev": "moderate",
+"good": 1,
+"real": "1.1 points better (0.5 to 1.8) on an 11-point scale; one later trial found no clear difference",
+"conv": true,
+"when": 26.0,
+"lasts": null,
+"dose": "stable supportive shoes against flat flexible shoes, 6 hours a day for 6 months",
+"best": "worn inner side of the knee",
+"not": null,
+"say": "Stable, supportive shoes eased knee pain a little more than thin, bendy ones.",
+"src": [
+[
+"The Effect of Flat Flexible Versus Stable Supportive Shoes on Knee Osteoarthritis Symptoms : A Randomized Trial, 2021",
+"https://pubmed.ncbi.nlm.nih.gov/33428439/"
+]
+]
+},
+{
+"way": "cold",
+"for": "arthritis",
+"where": "knee arthritis",
+"does": "pain",
+"size": 0.0,
+"unit": "d",
+"lo": null,
+"hi": null,
+"vs": "usual care",
+"degree": "tiny",
+"ev": "weak",
+"good": 0,
+"real": "three small trials, no clear pain effect",
+"conv": false,
+"when": 3.0,
+"lasts": null,
+"dose": "ice packs 3 times a week for 3 weeks",
+"best": "a knee that is warm and puffy after use",
+"not": "poor feeling or blood flow in the leg",
+"say": "Ice packs did not clearly ease knee arthritis pain, but may take down swelling.",
+"src": [
+[
+"Thermotherapy for treatment of osteoarthritis, 2003",
+"https://pubmed.ncbi.nlm.nih.gov/14584019/"
+]
+]
+},
+{
+"way": "heat",
+"for": "arthritis",
+"where": "hand arthritis",
+"does": "pain",
+"size": 0.6,
+"unit": "d",
+"lo": null,
+"hi": null,
+"vs": "no treatment",
+"degree": "small",
+"ev": "weak",
+"good": 1,
+"real": "SMD 0.60 for pain and 0.43 for grip strength, right after a course; warm wax or mud did best",
+"conv": false,
+"when": 2.0,
+"lasts": null,
+"dose": "warm wax, mud or heated gloves, several times a week",
+"best": "stiff fingers in the morning",
+"not": "hot swollen joints, poor feeling in the hands",
+"say": "Warmth can ease sore, stiff fingers for a while and help the grip, but it does not change the joint.",
+"src": [
+[
+"The short-term efficacy of heat therapy for osteoarthritis of the hands: a systematic review and meta-analysis, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/42572834/"
+]
+]
+},
+{
+"way": "strong_slow",
+"for": "muscle",
+"where": "hamstring strain",
+"does": "return",
+"size": 45.0,
+"unit": "pct",
+"lo": null,
+"hi": null,
+"vs": "other",
+"degree": "large",
+"ev": "moderate",
+"good": 1,
+"real": "28 against 51 days to full training",
+"conv": false,
+"when": 4.0,
+"lasts": 52.0,
+"dose": "lengthening exercises (extender, diver, glider) from day 5 against usual exercises",
+"best": "a pulled hamstring in runners and ball players",
+"not": "a tear with a gap or a loud pop near the sitting bone",
+"say": "Early exercises that load the hamstring while it is long got football players back sooner.",
+"src": [
+[
+"Acute hamstring injuries in Swedish elite football: a prospective randomised controlled clinical trial comparing two rehabilitation protocols, 2013",
+"https://pubmed.ncbi.nlm.nih.gov/23536466/"
+]
+]
+},
+{
+"way": "eccentric",
+"for": "muscle",
+"where": "hamstring strain, prevention",
+"does": "injury_risk",
+"size": 0.49,
+"unit": "rr",
+"lo": 0.32,
+"hi": 0.74,
+"vs": "no treatment",
+"degree": "large",
+"ev": "strong",
+"good": 1,
+"real": "risk ratio 0.49 (0.32 to 0.74)",
+"conv": false,
+"when": 10.0,
+"lasts": 52.0,
+"dose": "Nordic hamstring lowers, 1 to 3 sets of 5 to 12, once or twice a week all season",
+"best": "sprinting and kicking sports",
+"not": null,
+"say": "Nordic hamstring lowers about halve the number of hamstring injuries.",
+"src": [
+[
+"Including the Nordic hamstring exercise in injury prevention programmes halves the rate of hamstring injuries: a systematic review and meta-analysis of 8459 athletes, 2019",
+"https://pubmed.ncbi.nlm.nih.gov/30808663/"
+]
+]
+},
+{
+"way": "strong_slow",
+"for": "muscle",
+"where": "groin strain, prevention",
+"does": "injury_risk",
+"size": 0.59,
+"unit": "or",
+"lo": 0.4,
+"hi": 0.86,
+"vs": "no treatment",
+"degree": "medium",
+"ev": "moderate",
+"good": 1,
+"real": "OR 0.59 (0.40 to 0.86)",
+"conv": false,
+"when": 8.0,
+"lasts": 40.0,
+"dose": "Copenhagen side holds, up to 3 sets of 12 to 15, once a week in season",
+"best": "football, hockey",
+"not": null,
+"say": "One hard inner-thigh exercise a week can cut groin trouble in ball players by about four in ten.",
+"src": [
+[
+"The Adductor Strengthening Programme prevents groin problems among male football players: a cluster-randomised controlled trial, 2019",
+"https://pubmed.ncbi.nlm.nih.gov/29891614/"
+]
+]
+},
+{
+"way": "load_plan",
+"for": "muscle",
+"where": "muscle strain, start on day 2",
+"does": "return",
+"size": 25.0,
+"unit": "pct",
+"lo": null,
+"hi": null,
+"vs": "other",
+"degree": "medium",
+"ev": "moderate",
+"good": 1,
+"real": "about 62 days with a start on day 2 against 83 days with a start on day 9",
+"conv": false,
+"when": 9.0,
+"lasts": 52.0,
+"dose": "careful daily loading from day 2 against waiting until day 9, 3 to 4 months",
+"best": "thigh and calf tears in sport",
+"not": "a full tear that may need surgery",
+"say": "Starting gentle loading two days after a muscle tear can shorten the way back by about three weeks.",
+"src": [
+[
+"Early versus Delayed Rehabilitation after Acute Muscle Injury, 2017",
+"https://pubmed.ncbi.nlm.nih.gov/28953439/"
+]
+]
+},
+{
+"way": "massage_hands",
+"for": "muscle",
+"where": "soreness after exercise",
+"does": "pain",
+"size": 1.13,
+"unit": "d",
+"lo": 0.44,
+"hi": 1.82,
+"vs": "no treatment",
+"degree": "small",
+"ev": "moderate",
+"good": 1,
+"real": "13 percent less soreness, SMD 1.13 (0.44 to 1.82), trials differ a lot; no gain in strength, jumps or sprints",
+"conv": false,
+"when": 0.1,
+"lasts": 0.4,
+"dose": "5 to 15 minutes within a few hours of exercise",
+"best": "tired sore legs after a hard day",
+"not": "a fresh bruise or suspected clot",
+"say": "Massage can take a little off muscle soreness the next days, but it does not bring strength back faster.",
+"src": [
+[
+"Effect of sports massage on performance and recovery: a systematic review and meta-analysis, 2020",
+"https://pubmed.ncbi.nlm.nih.gov/32426160/"
+]
+]
+},
+{
+"way": "stretch",
+"for": "muscle",
+"where": "soreness after exercise",
+"does": "pain",
+"size": 0.04,
+"unit": "d",
+"lo": -0.12,
+"hi": 0.2,
+"vs": "no treatment",
+"degree": "tiny",
+"ev": "against",
+"good": 0,
+"real": "0.9 of 100 mm less soreness at 24 hours (2.6 worse to 4.4 better)",
+"conv": true,
+"when": 0.1,
+"lasts": null,
+"dose": "stretching before or after exercise",
+"best": "-",
+"not": null,
+"say": "Stretching does not prevent muscle soreness.",
+"src": [
+[
+"Effects of stretching before and after exercising on muscle soreness and risk of injury: systematic review, 2002",
+"https://pubmed.ncbi.nlm.nih.gov/12202327/"
+],
+[
+"The Effectiveness of Post-exercise Stretching in Short-Term and Delayed Recovery of Strength, Range of Motion and Delayed Onset Muscle Soreness: A Systematic Review and Meta-Analysis of Randomized Controlled Trials, 2021",
+"https://pubmed.ncbi.nlm.nih.gov/34025459/"
+]
+]
+},
+{
+"way": "cold",
+"for": "muscle",
+"where": "soreness after exercise",
+"does": "pain",
+"size": 0.55,
+"unit": "d",
+"lo": 0.27,
+"hi": 0.84,
+"vs": "no treatment",
+"degree": "medium",
+"ev": "moderate",
+"good": 1,
+"real": "SMD 0.55 (0.27 to 0.84) at 24 hours",
+"conv": false,
+"when": 0.1,
+"lasts": 0.6,
+"dose": "10 to 15 minutes in water of 10 to 15 degrees after exercise",
+"best": "two events close together",
+"not": "heart disease; people who train for size or strength",
+"say": "A cold bath can ease soreness over the next days, but regular use can blunt strength gains.",
+"src": [
+[
+"Cold-water immersion (cryotherapy) for preventing and treating muscle soreness after exercise, 2012",
+"https://pubmed.ncbi.nlm.nih.gov/22336838/"
+]
+]
+},
+{
+"way": "heat",
+"for": "muscle",
+"where": "soreness after exercise",
+"does": "pain",
+"size": 1.17,
+"unit": "d",
+"lo": 0.09,
+"hi": 2.62,
+"vs": "no treatment",
+"degree": "medium",
+"ev": "weak",
+"good": 1,
+"real": "SMD 1.17 (0.09 to 2.62) within 24 hours, wide range",
+"conv": false,
+"when": 0.1,
+"lasts": 0.4,
+"dose": "heat wrap or hot pack within an hour of exercise",
+"best": "people who dislike cold",
+"not": "fresh swelling or bruise",
+"say": "Heat can ease muscle soreness about as well as cold.",
+"src": [
+[
+"Heat and cold therapy reduce pain in patients with delayed onset muscle soreness: A systematic review and meta-analysis of 32 randomized controlled trials, 2021",
+"https://pubmed.ncbi.nlm.nih.gov/33493991/"
+]
+]
+},
+{
+"way": "press",
+"for": "muscle",
+"where": "soreness after exercise",
+"does": "pain",
+"size": 0.47,
+"unit": "d",
+"lo": null,
+"hi": null,
+"vs": "no treatment",
+"degree": "small",
+"ev": "moderate",
+"good": 1,
+"real": "g 0.47, 6 percent less soreness",
+"conv": false,
+"when": 0.1,
+"lasts": 0.4,
+"dose": "foam rolling for 10 to 20 minutes after exercise",
+"best": "people who want something they can do at home",
+"not": null,
+"say": "Foam rolling after exercise can make sore muscles feel a bit better.",
+"src": [
+[
+"A Meta-Analysis of the Effects of Foam Rolling on Performance and Recovery, 2019",
+"https://pubmed.ncbi.nlm.nih.gov/31024339/"
+]
+]
+},
+{
+"way": "injection",
+"for": "muscle",
+"where": "hamstring strain, own blood plasma",
+"does": "return",
+"size": 0.0,
+"unit": "pct",
+"lo": null,
+"hi": null,
+"vs": "sham",
+"degree": "tiny",
+"ev": "against",
+"good": 0,
+"real": "no difference against salt water in blinded trials; a 2026 review of six mixed trials found about 8 days less, low certainty",
+"conv": false,
+"when": 6.0,
+"lasts": null,
+"dose": "one to three plasma injections",
+"best": "-",
+"not": "people who hope to skip rehab",
+"say": "In the better studies plasma injections did not get people with hamstring tears back faster; newer mixed trials disagree.",
+"src": [
+[
+"Is Platelet-Rich Plasma (PRP) Effective in the Treatment of Acute Muscle Injuries? A Systematic Review and Meta-Analysis, 2018",
+"https://pubmed.ncbi.nlm.nih.gov/29363053/"
+],
+[
+"Effects of percutaneous platelet-rich plasma injection on return-to-play after acute hamstring muscle injury: a systematic review and meta-analysis, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/41708276/"
+]
+]
+}
+]

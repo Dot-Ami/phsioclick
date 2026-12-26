@@ -1,0 +1,56 @@
+# id | what it is, plain
+strong_slow|Slow strength work, getting heavier over weeks
+strong_light|Light strength work, many repeats
+hold|Push and hold without moving
+eccentric|Slow lowering under load
+power|Fast or jumping work, late in the plan
+control|Balance and control practice
+endur|Building staying power in the muscle
+range|Gentle movement through the full range
+stretch|Stretching held for 30 seconds or more
+stretch_loaded|Strength work in the long position
+mobil_self|Self-mobilising a stiff joint
+mobil_hands|Hands-on joint work by a trained person
+manip|A quick thrust by a trained person
+press|Pressing, rolling or massage
+massage_hands|Massage by a trained person
+needle|Dry needling or acupuncture
+nerve_glide|Sliding a nerve gently
+direction|Repeated movements in the one direction that eases it
+traction|Gentle pulling apart
+load_less|Do less of what stirs it up, not nothing
+load_plan|Build the sore activity back step by step
+rest_short|A few days of rest
+protect|Boot, cast, crutches or no weight for a while
+brace|Brace, splint, sleeve or belt
+night_splint|A splint for the night
+tape|Tape
+insole|Insole or heel lift
+shoes|Different shoes
+heat|Heat
+cold|Cold
+walk|Walking
+aerobic|Cardio at an easy to brisk pace
+interval|Hard cardio intervals
+breathing|Slow breathing or breathing muscle training
+relax|Relaxation or stress work
+sleep|Better sleep
+weight|Losing weight
+fuel|Eating enough, enough protein
+smoke_stop|Stopping smoking
+setup|Changing the desk, bike, bed or tool
+habit|Changing position often
+teach|Knowing what it is and that movement is safe
+talk|Talking therapy for pain
+posture_vary|Varying posture through the day
+pelvicfloor|Pelvic floor training
+vestibular|Balance-organ exercises
+painkill|Simple painkillers, ask a pharmacist
+antiinf|Anti-inflammatory gel or tablets, ask a pharmacist
+injection|Injection by a doctor
+shockwave|Shockwave by a trained person
+medicine|Medicine from a doctor for the cause
+surgery|Operation
+watch|Wait and see, it settles by itself
+doctor|See a doctor or physio first
+emergency|Emergency care now

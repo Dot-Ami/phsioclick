@@ -1,0 +1,553 @@
+[
+ {
+  "a": "s.hipabd",
+  "b": "cond:patellofemoral pain",
+  "sign": -1,
+  "size": 0.0,
+  "unit": "or",
+  "real": "Studies that followed people over time found no link between hip strength at the start and later kneecap pain; people who already hurt are weaker",
+  "degree": "tiny",
+  "kind": "review",
+  "ev": "against",
+  "delay": 26.0,
+  "both": false,
+  "say": "Weak hips are common once the front of the knee hurts, but they do not seem to start it.",
+  "src": [
+   [
+    "Is hip strength a risk factor for patellofemoral pain? A systematic review and meta-analysis, 2014",
+    "https://pubmed.ncbi.nlm.nih.gov/24687010/"
+   ]
+  ],
+  "myth": "Weak hips cause runner's knee"
+ },
+ {
+  "a": "s.hipabd",
+  "b": "cond:ankle sprain",
+  "sign": -1,
+  "size": 0.52,
+  "unit": "d",
+  "real": "Male athletes who later sprained an ankle had 0.52 SD less side-of-hip strength",
+  "degree": "medium",
+  "kind": "review",
+  "ev": "moderate",
+  "delay": 26.0,
+  "both": false,
+  "say": "Strong side-of-hip muscles go along with fewer ankle sprains.",
+  "src": [
+   [
+    "Intrinsic Risk Factors for Ankle Sprain Differ Between Male and Female Athletes: A Systematic Review and Meta-Analysis, 2022",
+    "https://pubmed.ncbi.nlm.nih.gov/36399159/"
+   ],
+   [
+    "Hip Abductor Muscle Strength Deficit as a Risk Factor for Inversion Ankle Sprain in Male College Soccer Players: A Prospective Cohort Study, 2021",
+    "https://pubmed.ncbi.nlm.nih.gov/34377718/"
+   ]
+  ]
+ },
+ {
+  "a": "b.moving",
+  "b": "cond:ankle sprain",
+  "sign": -1,
+  "size": 0.48,
+  "unit": "d",
+  "real": "Athletes who later sprained an ankle were 0.22 to 0.48 SD worse at balance while moving",
+  "degree": "small",
+  "kind": "review",
+  "ev": "moderate",
+  "delay": 26.0,
+  "both": false,
+  "say": "Better balance goes along with fewer ankle sprains, and balance can be trained.",
+  "src": [
+   [
+    "Intrinsic Risk Factors for Ankle Sprain Differ Between Male and Female Athletes: A Systematic Review and Meta-Analysis, 2022",
+    "https://pubmed.ncbi.nlm.nih.gov/36399159/"
+   ]
+  ]
+ },
+ {
+  "a": "s.kneeext",
+  "b": "cond:knee osteoarthritis",
+  "sign": -1,
+  "size": 1.65,
+  "unit": "or",
+  "real": "Weak front thighs raised the odds of later painful knee arthritis 1.65 times (cohorts of 2.5 to 14 years)",
+  "degree": "small",
+  "kind": "review",
+  "ev": "moderate",
+  "delay": 300.0,
+  "both": true,
+  "say": "Strong front thighs can protect the knee over the years.",
+  "src": [
+   [
+    "Knee extensor muscle weakness is a risk factor for development of knee osteoarthritis. A systematic review and meta-analysis, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/25450853/"
+   ],
+   [
+    "Knee extensor muscle weakness is a risk factor for the development of knee osteoarthritis: an updated systematic review and meta-analysis including 46 819 men and women, 2022",
+    "https://pubmed.ncbi.nlm.nih.gov/34916210/"
+   ]
+  ]
+ },
+ {
+  "a": "s.kneeext",
+  "b": "cond:anterior cruciate ligament reinjury",
+  "sign": -1,
+  "size": 0.16,
+  "unit": "hr",
+  "real": "Passing strength and hop tests before going back to sport: re-injury rate 0.16 of those who failed (5.6% against 38.2%), a small study",
+  "degree": "large",
+  "kind": "cohort",
+  "ev": "weak",
+  "delay": 52.0,
+  "both": false,
+  "say": "After a knee ligament operation, getting the thigh strong again before sport can protect the knee.",
+  "src": [
+   [
+    "Simple decision rules can reduce reinjury risk by 84% after ACL reconstruction: the Delaware-Oslo ACL cohort study, 2016",
+    "https://pubmed.ncbi.nlm.nih.gov/27162233/"
+   ]
+  ]
+ },
+ {
+  "a": "strong_slow",
+  "b": "jnt:knee",
+  "sign": 1,
+  "size": 0.6,
+  "unit": "d",
+  "real": "Side-of-hip strengthening eased knee arthritis pain by 0.60 SD and function by 0.75",
+  "degree": "medium",
+  "kind": "review",
+  "ev": "moderate",
+  "delay": 8.0,
+  "both": false,
+  "say": "Training the hip can ease a sore knee, even though the hip does not hurt.",
+  "src": [
+   [
+    "Hip abductor strengthening in patients diagnosed with knee osteoarthritis - a systematic review and meta-analysis, 2022",
+    "https://pubmed.ncbi.nlm.nih.gov/35768802/"
+   ]
+  ]
+ },
+ {
+  "a": "s.footarch",
+  "b": "cond:running-related injury",
+  "sign": -1,
+  "size": 2.42,
+  "unit": "rr",
+  "real": "118 runners: without foot strength training an injury was 2.42 times as likely in a year",
+  "degree": "medium",
+  "kind": "trial",
+  "ev": "weak",
+  "delay": 34.0,
+  "both": false,
+  "say": "Training the small foot muscles for some months may halve running injuries. One study so far.",
+  "src": [
+   [
+    "Foot Core Training to Prevent Running-Related Injuries: A Survival Analysis of a Single-Blind, Randomized Controlled Trial, 2020",
+    "https://pubmed.ncbi.nlm.nih.gov/33156692/"
+   ]
+  ]
+ },
+ {
+  "a": "s.cuffout",
+  "b": "cond:shoulder injury in throwers",
+  "sign": -1,
+  "size": 2.37,
+  "unit": "hr",
+  "real": "Teen handball girls with weak shoulder turning were hurt 2.37 times as often; no clear link in boys",
+  "degree": "medium",
+  "kind": "cohort",
+  "ev": "weak",
+  "delay": 30.0,
+  "both": false,
+  "say": "A strong cuff can help protect a throwing shoulder.",
+  "src": [
+   [
+    "Preseason Clinical Shoulder Test Results and Shoulder Injury Rate in Adolescent Elite Handball Players: A Prospective Study, 2020",
+    "https://pubmed.ncbi.nlm.nih.gov/31775554/"
+   ]
+  ]
+ },
+ {
+  "a": "s.scap",
+  "b": "cond:shoulder pain",
+  "sign": -1,
+  "size": 1.43,
+  "unit": "rr",
+  "real": "Athletes whose shoulder blade moved unevenly got shoulder pain 1.43 times as often; a later review found 1.07 and no clear effect",
+  "degree": "small",
+  "kind": "review",
+  "ev": "weak",
+  "delay": 52.0,
+  "both": false,
+  "say": "Uneven shoulder blade movement may matter a little for athletes. It is also very common in healthy shoulders.",
+  "src": [
+   [
+    "Scapular dyskinesis increases the risk of future shoulder pain by 43% in asymptomatic athletes: a systematic review and meta-analysis, 2018",
+    "https://pubmed.ncbi.nlm.nih.gov/28735288/"
+   ],
+   [
+    "Scapular Dyskinesis Is Not an Isolated Risk Factor for Shoulder Injury in Athletes: A Systematic Review and Meta-analysis, 2021",
+    "https://pubmed.ncbi.nlm.nih.gov/33211975/"
+   ]
+  ]
+ },
+ {
+  "a": "s.grip",
+  "b": "cond:early death",
+  "sign": -1,
+  "size": 1.41,
+  "unit": "hr",
+  "real": "Weakest against strongest grip: 1.41 times the rate of death from any cause and 1.63 from heart disease",
+  "degree": "small",
+  "kind": "review",
+  "ev": "strong",
+  "delay": 520.0,
+  "both": false,
+  "say": "Grip is a mirror of whole-body strength. Training the whole body counts, not squeezing a ball.",
+  "src": [
+   [
+    "Association of Grip Strength With Risk of All-Cause Mortality, Cardiovascular Diseases, and Cancer in Community-Dwelling Populations: A Meta-analysis of Prospective Cohort Studies, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/28549705/"
+   ]
+  ]
+ },
+ {
+  "a": "c.muscle",
+  "b": "cond:early death",
+  "sign": -1,
+  "size": 0.8,
+  "unit": "hr",
+  "real": "Older adults in the highest quarter of muscle for their height died at 0.80 times the rate of the lowest",
+  "degree": "small",
+  "kind": "cohort",
+  "ev": "moderate",
+  "delay": 520.0,
+  "both": false,
+  "say": "More muscle for your size goes along with a longer life.",
+  "src": [
+   [
+    "Muscle mass index as a predictor of longevity in older adults, 2014",
+    "https://pubmed.ncbi.nlm.nih.gov/24561114/"
+   ]
+  ]
+ },
+ {
+  "a": "strong_slow",
+  "b": "cond:early death",
+  "sign": -1,
+  "size": 0.85,
+  "unit": "rr",
+  "real": "People who do muscle strengthening had 10 to 17% fewer deaths and big diseases, best at 30 to 60 minutes a week",
+  "degree": "small",
+  "kind": "review",
+  "ev": "moderate",
+  "delay": 520.0,
+  "both": false,
+  "say": "Half an hour to an hour of strength work a week goes along with a longer life.",
+  "src": [
+   [
+    "Muscle-strengthening activities are associated with lower risk and mortality in major non-communicable diseases: a systematic review and meta-analysis of cohort studies, 2022",
+    "https://pubmed.ncbi.nlm.nih.gov/35228201/"
+   ]
+  ]
+ },
+ {
+  "a": "s.footarch",
+  "b": "cond:falls",
+  "sign": -1,
+  "size": 0.94,
+  "unit": "or",
+  "real": "Each step more toe grip strength went with 0.94 times the odds of a fall within a year in people over 65",
+  "degree": "tiny",
+  "kind": "cohort",
+  "ev": "weak",
+  "delay": 52.0,
+  "both": false,
+  "say": "Strong toes go along with fewer falls later in life.",
+  "src": [
+   [
+    "Toe Grip Strength Shows Stronger Associations with Falls than Knee Extension or Hand Grip in Older Adults: A 1-year Prospective Cohort Study, 2026",
+    "https://pubmed.ncbi.nlm.nih.gov/41923824/"
+   ]
+  ]
+ },
+ {
+  "a": "strong_slow",
+  "b": "cond:falls",
+  "sign": -1,
+  "size": 0.77,
+  "unit": "rr",
+  "real": "Exercise, mostly balance and strength, cut falls by 23% in older people at home (rate 0.77)",
+  "degree": "small",
+  "kind": "review",
+  "ev": "strong",
+  "delay": 26.0,
+  "both": false,
+  "say": "Balance and leg strength work is one of the best ways to prevent falls.",
+  "src": [
+   [
+    "Exercise for preventing falls in older people living in the community: an abridged Cochrane systematic review, 2020",
+    "https://pubmed.ncbi.nlm.nih.gov/31792067/"
+   ]
+  ]
+ },
+ {
+  "a": "m.ankle",
+  "b": "jnt:knee",
+  "sign": -1,
+  "size": 0.65,
+  "unit": "d",
+  "real": "People whose knee drops inward had 0.65 SD less ankle bend",
+  "degree": "medium",
+  "kind": "review",
+  "ev": "weak",
+  "delay": 0.01,
+  "both": false,
+  "say": "A stiff ankle can make the knee drift inward when you squat or land.",
+  "src": [
+   [
+    "The association of ankle dorsiflexion and dynamic knee valgus: A systematic review and meta-analysis, 2018",
+    "https://pubmed.ncbi.nlm.nih.gov/28974358/"
+   ]
+  ]
+ },
+ {
+  "a": "m.thorext",
+  "b": "cond:shoulder pain",
+  "sign": -1,
+  "size": 0.0,
+  "unit": "d",
+  "real": "Moderate evidence: people with and without shoulder pain have the same upper back curve",
+  "degree": "tiny",
+  "kind": "review",
+  "ev": "against",
+  "delay": 52.0,
+  "both": false,
+  "say": "A rounded upper back does not seem to cause shoulder pain.",
+  "src": [
+   [
+    "Is thoracic spine posture associated with shoulder pain, range of motion and function? A systematic review, 2016",
+    "https://pubmed.ncbi.nlm.nih.gov/27475532/"
+   ]
+  ],
+  "myth": "A rounded upper back causes shoulder pain"
+ },
+ {
+  "a": "m.bigtoe",
+  "b": "fas:plantar",
+  "sign": -1,
+  "size": 34.0,
+  "unit": "pct",
+  "real": "A stiff, worn big toe joint raised the force under the big toe by 34% while walking",
+  "degree": "small",
+  "kind": "cross",
+  "ev": "weak",
+  "delay": 520.0,
+  "both": false,
+  "say": "A stiff big toe changes how load passes through the foot.",
+  "src": [
+   [
+    "Plantar pressure distribution in older people with osteoarthritis of the first metatarsophalangeal joint (hallux limitus/rigidus), 2008",
+    "https://pubmed.ncbi.nlm.nih.gov/18634037/"
+   ]
+  ]
+ },
+ {
+  "a": "m.hamstring",
+  "b": "cond:low back pain",
+  "sign": -1,
+  "size": 0.96,
+  "unit": "or",
+  "real": "Each step more hamstring range: 0.96 times the odds of later back pain",
+  "degree": "tiny",
+  "kind": "review",
+  "ev": "weak",
+  "delay": 52.0,
+  "both": false,
+  "say": "Stiff back-of-thigh muscles have at most a very small link with later back pain.",
+  "src": [
+   [
+    "Restriction in lateral bending range of motion, lumbar lordosis, and hamstring flexibility predicts the development of low back pain: a systematic review of prospective cohort studies, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/28476110/"
+   ]
+  ]
+ },
+ {
+  "a": "m.lumbar",
+  "b": "cond:low back pain",
+  "sign": -1,
+  "size": 0.41,
+  "unit": "or",
+  "real": "More side bending range at the start went with 0.41 times the odds of later back pain",
+  "degree": "medium",
+  "kind": "review",
+  "ev": "weak",
+  "delay": 52.0,
+  "both": false,
+  "say": "A back that bends well to the side goes along with less back pain later.",
+  "src": [
+   [
+    "Restriction in lateral bending range of motion, lumbar lordosis, and hamstring flexibility predicts the development of low back pain: a systematic review of prospective cohort studies, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/28476110/"
+   ]
+  ]
+ },
+ {
+  "a": "s.hipabd",
+  "b": "cond:anterior cruciate ligament injury",
+  "sign": -1,
+  "size": 1.12,
+  "unit": "or",
+  "real": "Each 1% of body weight less side-of-hip strength: 1.12 times the odds of a knee ligament tear, 1.23 for turning out; a Japanese study found the opposite",
+  "degree": "small",
+  "kind": "cohort",
+  "ev": "weak",
+  "delay": 52.0,
+  "both": false,
+  "say": "Strong hips may help protect the knee ligament, but studies disagree. Landing practice matters too.",
+  "src": [
+   [
+    "Hip Muscle Strength Predicts Noncontact Anterior Cruciate Ligament Injury in Male and Female Athletes: A Prospective Study, 2016",
+    "https://pubmed.ncbi.nlm.nih.gov/26646514/"
+   ],
+   [
+    "Greater body mass index and hip abduction muscle strength predict noncontact anterior cruciate ligament injury in female Japanese high school basketball players, 2018",
+    "https://pubmed.ncbi.nlm.nih.gov/29511816/"
+   ]
+  ]
+ },
+ {
+  "a": "s.hiprot",
+  "b": "cond:anterior cruciate ligament injury",
+  "sign": -1,
+  "size": 1.23,
+  "unit": "or",
+  "real": "Each 1% of body weight less strength turning the hip out: 1.23 times the odds of a knee ligament tear in 501 athletes",
+  "degree": "small",
+  "kind": "cohort",
+  "ev": "weak",
+  "delay": 52.0,
+  "both": false,
+  "say": "Hips that can turn out with force may help keep the knee in line when you land.",
+  "src": [
+   [
+    "Hip Muscle Strength Predicts Noncontact Anterior Cruciate Ligament Injury in Male and Female Athletes: A Prospective Study, 2016",
+    "https://pubmed.ncbi.nlm.nih.gov/26646514/"
+   ]
+  ]
+ },
+ {
+  "a": "k.breathbrace",
+  "b": "cond:knee injury",
+  "sign": -1,
+  "size": 2.9,
+  "unit": "or",
+  "real": "Women athletes: each degree worse at finding their trunk position went with 2.9 times the odds of a knee injury",
+  "degree": "large",
+  "kind": "cohort",
+  "ev": "weak",
+  "delay": 52.0,
+  "both": false,
+  "say": "Good control of the trunk may help protect the knees, mostly shown in women athletes.",
+  "src": [
+   [
+    "The effects of core proprioception on knee injury: a prospective biomechanical-epidemiological study, 2007",
+    "https://pubmed.ncbi.nlm.nih.gov/17267766/"
+   ],
+   [
+    "Deficits in neuromuscular control of the trunk predict knee injury risk: a prospective biomechanical-epidemiologic study, 2007",
+    "https://pubmed.ncbi.nlm.nih.gov/17468378/"
+   ]
+  ]
+ },
+ {
+  "a": "s.trunkside",
+  "b": "cond:arm injury in throwers",
+  "sign": -1,
+  "size": 3.0,
+  "unit": "rr",
+  "real": "Baseball pitchers with the least steady pelvis were 3.0 times as likely to miss 30 days or more; a later study found no difference",
+  "degree": "medium",
+  "kind": "cohort",
+  "ev": "weak",
+  "delay": 26.0,
+  "both": false,
+  "say": "A steady trunk and pelvis may help spare a throwing arm. Studies do not all agree.",
+  "src": [
+   [
+    "Lumbopelvic control and days missed because of injury in professional baseball pitchers, 2014",
+    "https://pubmed.ncbi.nlm.nih.gov/25159541/"
+   ],
+   [
+    "Lumbopelvic Control and the Development of Upper Extremity Injury in Professional Baseball Pitchers, 2021",
+    "https://pubmed.ncbi.nlm.nih.gov/33591795/"
+   ]
+  ]
+ },
+ {
+  "a": "m.ankle",
+  "b": "cond:patellar tendinopathy",
+  "sign": -1,
+  "size": 10.0,
+  "unit": "rr",
+  "real": "75 young basketball players: ankle bend under 36.5 degrees gave a 19 to 29% chance of a sore kneecap tendon in a year, above it about 2%",
+  "degree": "large",
+  "kind": "cohort",
+  "ev": "weak",
+  "delay": 52.0,
+  "both": false,
+  "say": "A stiff ankle may put more work on the kneecap tendon when you jump.",
+  "src": [
+   [
+    "Low range of ankle dorsiflexion predisposes for patellar tendinopathy in junior elite basketball players: a 1-year prospective study, 2011",
+    "https://pubmed.ncbi.nlm.nih.gov/21917610/"
+   ],
+   [
+    "Reduced ankle dorsiflexion range may increase the risk of patellar tendon injury among volleyball players, 2006",
+    "https://pubmed.ncbi.nlm.nih.gov/16672192/"
+   ]
+  ]
+ },
+ {
+  "a": "m.shout",
+  "b": "cond:shoulder injury in throwers",
+  "sign": -1,
+  "size": 2.2,
+  "unit": "rr",
+  "real": "Pitchers whose throwing arm turned out less than 5 degrees further than the other were 2.2 times as likely to get a shoulder injury",
+  "degree": "medium",
+  "kind": "cohort",
+  "ev": "weak",
+  "delay": 26.0,
+  "both": false,
+  "say": "A throwing shoulder needs enough outward turning. Losing it can be a warning sign.",
+  "src": [
+   [
+    "Deficits in Glenohumeral Passive Range of Motion Increase Risk of Shoulder Injury in Professional Baseball Pitchers: A Prospective Study, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/26272516/"
+   ]
+  ]
+ },
+ {
+  "a": "m.shin",
+  "b": "cond:shoulder injury in throwers",
+  "sign": -1,
+  "size": 0.0,
+  "unit": "rr",
+  "real": "In 296 professional pitchers less inward turning was not linked to shoulder injury; in high school players results were mixed",
+  "degree": "tiny",
+  "kind": "cohort",
+  "ev": "against",
+  "delay": 26.0,
+  "both": false,
+  "say": "Less inward turning in a throwing arm is mostly a normal change, not a sign of trouble by itself.",
+  "src": [
+   [
+    "Deficits in Glenohumeral Passive Range of Motion Increase Risk of Shoulder Injury in Professional Baseball Pitchers: A Prospective Study, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/26272516/"
+   ]
+  ],
+  "myth": "Less inward turning always means a shoulder at risk"
+ }
+]

@@ -1,0 +1,1974 @@
+[
+{
+"id": "g_grip_strong",
+"n": "Get a stronger grip",
+"group": "strength",
+"scope": [
+"mus:flexor_digitorum_profundus",
+"mus:humero_ulnar_head_of_flexor_digitorum_superficialis",
+"mus:radial_head_of_flexor_digitorum_superficialis",
+"mus:flexor_carpi_radialis",
+"mus:humeral_head_of_flexor_carpi_ulnaris",
+"mus:opponens_pollicis",
+"mus:abductor_pollicis_brevis",
+"mus:oblique_head_of_adductor_pollicis",
+"mus:dorsal_interossei_hand",
+"mus:palmar_interossei",
+"mus:lumbrical_hand"
+],
+"for": "anyone, very useful after 50",
+"needs": [
+[
+"s.grip",
+3,
+1.0
+],
+[
+"s.wrist",
+2,
+0.5
+],
+[
+"e.arms",
+1,
+0.2
+]
+],
+"sign": "Jars open without a trick and my grip test is a level higher",
+"weeks": [
+6,
+24
+],
+"path": [
+{
+"n": "Squeeze and hold",
+"aim": "3 holds of 20 seconds, both hands",
+"weeks": 2,
+"ex": [
+"dead_hang",
+"farmer_carry"
+]
+},
+{
+"n": "Carry",
+"aim": "4 carries of 30 meters",
+"weeks": 4,
+"ex": [
+"farmer_carry",
+"suitcase_carry",
+"wrist_curl_up"
+]
+},
+{
+"n": "Heavy",
+"aim": "4 carries of 20 meters and 3 hangs to near the limit",
+"weeks": 4,
+"ex": [
+"farmer_carry",
+"dead_hang",
+"wrist_lower"
+]
+}
+],
+"dose": "2 to 3 times a week, 6 to 9 hard holds",
+"mistakes": [
+"Only squeezing and never opening the hand",
+"Grip work every day with a sore elbow",
+"Judging health by one number"
+],
+"stirs": [
+[
+"cond:golfer's elbow",
+1.6
+],
+[
+"cond:tennis elbow",
+1.4
+],
+[
+"cond:trigger finger",
+1.5
+],
+[
+"cond:thumb base osteoarthritis",
+1.3
+]
+],
+"helps": [
+"deadlift and pull-ups",
+"jars, bags and tools",
+"tennis and golf"
+],
+"ev": "moderate",
+"src": [
+[
+"Prognostic value of grip strength: findings from the Prospective Urban Rural Epidemiology (PURE) study, 2015",
+"https://pubmed.ncbi.nlm.nih.gov/25982160/"
+],
+[
+"American College of Sports Medicine Position Stand. Resistance Training Prescription for Muscle Function, Hypertrophy, and Physical Performance in Healthy Adults: An Overview of Reviews, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/41843416/"
+]
+]
+},
+{
+"id": "g_wrist_strong",
+"n": "Make my wrists strong and steady",
+"group": "strength",
+"scope": [
+"mus:flexor_digitorum_profundus",
+"mus:humero_ulnar_head_of_flexor_digitorum_superficialis",
+"mus:radial_head_of_flexor_digitorum_superficialis",
+"mus:flexor_carpi_radialis",
+"mus:humeral_head_of_flexor_carpi_ulnaris",
+"mus:extensor_carpi_radialis_longus",
+"mus:extensor_carpi_radialis_brevis",
+"mus:extensor_digitorum",
+"mus:humeral_head_of_extensor_carpi_ulnaris"
+],
+"for": "people who press, type, cook, play music or fall on their hands",
+"needs": [
+[
+"s.wrist",
+3,
+1.0
+],
+[
+"m.wrist",
+2,
+0.5
+],
+[
+"s.grip",
+2,
+0.4
+]
+],
+"sign": "15 slow wrist curls each way with 3 to 5 kg, no pain when I lean on my hands",
+"weeks": [
+6,
+20
+],
+"path": [
+{
+"n": "Hold",
+"aim": "3 holds of 30 seconds each way",
+"weeks": 2,
+"ex": [
+"wrist_hold",
+"wrist_flexor_stretch"
+]
+},
+{
+"n": "Lower",
+"aim": "3 sets of 12 slow",
+"weeks": 4,
+"ex": [
+"wrist_lower",
+"wrist_curl_up"
+]
+},
+{
+"n": "Lean",
+"aim": "3 sets of 20 seconds on straight arms",
+"weeks": 3,
+"ex": [
+"plank",
+"down_dog",
+"push_up_incline"
+]
+}
+],
+"dose": "3 times a week, 2 to 3 sets",
+"mistakes": [
+"Bouncing into the end of the bend",
+"Big jump into handstands",
+"Skipping the lifting side"
+],
+"stirs": [
+[
+"cond:tennis elbow",
+1.3
+],
+[
+"cond:wrist sprain or overload",
+1.3
+],
+[
+"cond:de quervain tenosynovitis",
+1.2
+]
+],
+"helps": [
+"push-ups and handstand",
+"racket sports",
+"long typing days"
+],
+"ev": "moderate",
+"src": [
+[
+"Lateral Elbow Pain and Muscle Function Impairments, 2022",
+"https://pubmed.ncbi.nlm.nih.gov/36453071/"
+],
+[
+"American College of Sports Medicine Position Stand. Resistance Training Prescription for Muscle Function, Hypertrophy, and Physical Performance in Healthy Adults: An Overview of Reviews, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/41843416/"
+]
+]
+},
+{
+"id": "g_neck_strong",
+"n": "Make my neck strong",
+"group": "strength",
+"scope": [
+"mus:longus_capitis",
+"mus:longus_colli",
+"mus:sternocleidomastoid",
+"mus:splenius_capitis",
+"mus:splenius_colli",
+"mus:semispinalis_colli",
+"mus:multifidus_colli",
+"mus:scalenus_anterior",
+"mus:scalenus_medius",
+"mus:scalenus_posterior",
+"mus:levator_scapulae"
+],
+"for": "desk workers, contact sport and riders, not with arm tingling",
+"needs": [
+[
+"s.neck",
+3,
+1.0
+],
+[
+"s.scap",
+2,
+0.5
+],
+[
+"m.neckturn",
+1,
+0.3
+]
+],
+"sign": "Head lift hold of 30 seconds lying down and hard pushes in 4 directions without pain",
+"weeks": [
+6,
+24
+],
+"path": [
+{
+"n": "Nod",
+"aim": "10 nods held 10 seconds",
+"weeks": 2,
+"ex": [
+"chin_tuck",
+"head_turns"
+]
+},
+{
+"n": "Push",
+"aim": "3 holds of 10 seconds in 4 directions against the hand",
+"weeks": 4,
+"ex": [
+"chin_tuck",
+"band_row"
+]
+},
+{
+"n": "Load",
+"aim": "3 sets of 10 shrugs and head lifts, slow",
+"weeks": 5,
+"ex": [
+"shrug",
+"face_pull",
+"chin_tuck"
+]
+}
+],
+"dose": "3 times a week, 10 to 15 minutes",
+"mistakes": [
+"Bridging on the head",
+"Jutting the chin",
+"Starting hard after a recent whiplash"
+],
+"stirs": [
+[
+"cond:neck pain",
+1.3
+],
+[
+"cond:tension-type headache",
+1.3
+],
+[
+"cond:cervical radiculopathy",
+1.2
+]
+],
+"helps": [
+"fewer sore desk days",
+"heading, tackling, helmets"
+],
+"ev": "moderate",
+"src": [
+[
+"A Systematic Review of Strength and Conditioning Protocols for Improving Neck Strength and Reducing Concussion Incidence and Impact Injury Risk in Collision Sports; Is There Evidence?, 2021",
+"https://pubmed.ncbi.nlm.nih.gov/33462169/"
+],
+[
+"The influence of exercise on pain, disability and quality of life in office workers with chronic neck pain: A systematic review and meta-analysis, 2024",
+"https://pubmed.ncbi.nlm.nih.gov/38219373/"
+],
+[
+"Neck Pain: Revision 2017, 2017",
+"https://pubmed.ncbi.nlm.nih.gov/28666405/"
+]
+]
+},
+{
+"id": "g_cuff_strong",
+"n": "Build strong shoulder turners",
+"group": "strength",
+"scope": [
+"mus:supraspinatus",
+"mus:infraspinatus",
+"mus:teres_minor",
+"mus:subscapularis",
+"mus:scapular_spinal_part_of_deltoid"
+],
+"for": "throwers, swimmers, lifters and anyone with a shoulder that gets sore",
+"needs": [
+[
+"s.cuffout",
+3,
+1.0
+],
+[
+"s.cuffin",
+2,
+0.4
+],
+[
+"s.scap",
+2,
+0.6
+],
+[
+"m.shin",
+2,
+0.2
+]
+],
+"sign": "3 sets of 15 band turn-outs with elbow at the side and at shoulder height, no pain",
+"weeks": [
+6,
+20
+],
+"path": [
+{
+"n": "Hold",
+"aim": "5 holds of 30 seconds",
+"weeks": 2,
+"ex": [
+"band_turnout",
+"stick_turnout"
+]
+},
+{
+"n": "At the side",
+"aim": "3 sets of 15",
+"weeks": 4,
+"ex": [
+"band_turnout",
+"prone_t"
+]
+},
+{
+"n": "Arm up",
+"aim": "3 sets of 12 with the elbow at shoulder height",
+"weeks": 4,
+"ex": [
+"band_turnout",
+"face_pull",
+"prone_y"
+]
+}
+],
+"dose": "2 to 3 times a week, slow both ways",
+"mistakes": [
+"Going so heavy that the elbow drifts",
+"Doing them before heavy pressing until tired",
+"Only this and no pressing or pulling"
+],
+"stirs": [
+[
+"cond:rotator cuff tendinopathy",
+1.2
+],
+[
+"cond:biceps tendinopathy",
+1.1
+]
+],
+"helps": [
+"throwing and serving",
+"bench and overhead press"
+],
+"ev": "moderate",
+"src": [
+[
+"Rotator Cuff Tendinopathy Diagnosis, Nonsurgical Medical Care, and Rehabilitation: A Clinical Practice Guideline, 2025",
+"https://pubmed.ncbi.nlm.nih.gov/40165544/"
+],
+[
+"Preventing overuse shoulder injuries among throwing athletes: a cluster-randomised controlled trial in 660 elite handball players, 2017",
+"https://pubmed.ncbi.nlm.nih.gov/27313171/"
+]
+]
+},
+{
+"id": "g_scap_strong",
+"n": "Get steady shoulder blades",
+"group": "strength",
+"scope": [
+"mus:serratus_anterior",
+"mus:ascending_part_of_trapezius",
+"mus:rhomboid_major",
+"mus:rhomboid_minor",
+"mus:transverse_part_of_trapezius"
+],
+"for": "people with a blade that sticks out or tires, and all overhead sports",
+"needs": [
+[
+"s.scap",
+3,
+1.0
+],
+[
+"e.arms",
+2,
+0.4
+],
+[
+"m.overhead",
+2,
+0.3
+]
+],
+"sign": "15 slow wall slides and 15 rows with both blades moving alike",
+"weeks": [
+6,
+16
+],
+"path": [
+{
+"n": "Find them",
+"aim": "3 sets of 10 slow",
+"weeks": 2,
+"ex": [
+"wall_slide",
+"band_row",
+"wall_press"
+]
+},
+{
+"n": "Load",
+"aim": "3 sets of 12",
+"weeks": 4,
+"ex": [
+"prone_y",
+"prone_t",
+"push_up"
+]
+},
+{
+"n": "Overhead",
+"aim": "3 sets of 8",
+"weeks": 4,
+"ex": [
+"overhead_press",
+"face_pull",
+"pike_push_up"
+]
+}
+],
+"dose": "3 times a week, 3 sets",
+"mistakes": [
+"Pinning the blades back all day",
+"Shrugging in every rep",
+"Forgetting to let them move forward"
+],
+"stirs": [
+[
+"cond:neck pain",
+1.1
+],
+[
+"cond:subacromial shoulder pain",
+1.1
+]
+],
+"helps": [
+"overhead lifts",
+"swimming",
+"desk posture that lasts"
+],
+"ev": "moderate",
+"src": [
+[
+"Rotator Cuff Tendinopathy Diagnosis, Nonsurgical Medical Care, and Rehabilitation: A Clinical Practice Guideline, 2025",
+"https://pubmed.ncbi.nlm.nih.gov/40165544/"
+]
+]
+},
+{
+"id": "g_nordic_full",
+"n": "Do a full Nordic lower",
+"group": "strength",
+"scope": [
+"mus:long_head_of_biceps_femoris",
+"mus:short_head_of_biceps_femoris",
+"mus:semimembranosus",
+"mus:semitendinosus"
+],
+"for": "runners, football players and lifters without a fresh hamstring injury",
+"needs": [
+[
+"s.kneeflex",
+4,
+1.0
+],
+[
+"s.hipext",
+3,
+0.4
+],
+[
+"t.hamtendon",
+3,
+0.4
+]
+],
+"sign": "Lower from kneeling to the floor in 5 seconds under control",
+"weeks": [
+10,
+52
+],
+"path": [
+{
+"n": "Bridge and slide",
+"aim": "3 sets of 8",
+"weeks": 3,
+"ex": [
+"single_leg_bridge",
+"hamstring_slide"
+]
+},
+{
+"n": "Short lowers",
+"aim": "2 to 3 sets of 4 to 5, hands catch",
+"weeks": 4,
+"ex": [
+"nordic_curl",
+"romanian_deadlift"
+]
+},
+{
+"n": "Longer lowers",
+"aim": "3 sets of 6 to 8 over a session",
+"weeks": 6,
+"ex": [
+"nordic_curl",
+"hamstring_slide"
+]
+}
+],
+"dose": "Once or twice a week, 2 to 3 sets, keep it up all season",
+"mistakes": [
+"Starting with 3 x 10 in week one",
+"Bending at the hips",
+"Doing it the day before a match"
+],
+"stirs": [
+[
+"cond:hamstring strain",
+1.2
+],
+[
+"cond:proximal hamstring tendinopathy",
+1.4
+],
+[
+"cond:nocturnal leg cramps",
+1.2
+]
+],
+"helps": [
+"sprinting",
+"fewer hamstring strains in the season"
+],
+"ev": "strong",
+"src": [
+[
+"Including the Nordic hamstring exercise in injury prevention programmes halves the rate of hamstring injuries: a systematic review and meta-analysis of 8459 athletes, 2019",
+"https://pubmed.ncbi.nlm.nih.gov/30808663/"
+],
+[
+"Hamstring Strain Injury in Athletes, 2022",
+"https://pubmed.ncbi.nlm.nih.gov/35164536/"
+]
+]
+},
+{
+"id": "g_calf_25",
+"n": "Do 25 single-leg heel raises",
+"group": "strength",
+"scope": [
+"mus:medial_head_of_gastrocnemius",
+"mus:lateral_head_of_gastrocnemius",
+"mus:soleus"
+],
+"for": "runners, walkers, dancers and anyone after an ankle or Achilles problem",
+"needs": [
+[
+"s.calf",
+3,
+1.0
+],
+[
+"t.achilles",
+2,
+0.6
+],
+[
+"m.ankle",
+1,
+0.3
+],
+[
+"b.single",
+1,
+0.3
+]
+],
+"sign": "25 full-height raises on each leg, one every 2 seconds",
+"weeks": [
+6,
+24
+],
+"path": [
+{
+"n": "Two legs",
+"aim": "3 sets of 20",
+"weeks": 2,
+"ex": [
+"calf_raise",
+"heel_hold"
+]
+},
+{
+"n": "One leg",
+"aim": "3 sets of 10 to 12",
+"weeks": 4,
+"ex": [
+"single_leg_calf_raise",
+"calf_raise"
+]
+},
+{
+"n": "Heavy and deep",
+"aim": "4 sets of 8 off a step with a bag",
+"weeks": 5,
+"ex": [
+"single_leg_calf_raise",
+"seated_calf_raise"
+]
+}
+],
+"dose": "3 times a week, 3 to 4 sets, full height",
+"mistakes": [
+"Leaning on the wall",
+"Half height at the end",
+"Doubling the load after a rest"
+],
+"stirs": [
+[
+"cond:achilles tendinopathy",
+1.4
+],
+[
+"cond:calf strain",
+1.3
+],
+[
+"cond:plantar heel pain",
+1.2
+]
+],
+"helps": [
+"running and hopping",
+"safer steps and curbs"
+],
+"ev": "moderate",
+"src": [
+[
+"American College of Sports Medicine Position Stand. Resistance Training Prescription for Muscle Function, Hypertrophy, and Physical Performance in Healthy Adults: An Overview of Reviews, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/41843416/"
+],
+[
+"Achilles Pain, Stiffness, and Muscle Power Deficits: Midportion Achilles Tendinopathy Revision - 2024, 2024",
+"https://pubmed.ncbi.nlm.nih.gov/39611662/"
+]
+]
+},
+{
+"id": "g_sidehip_strong",
+"n": "Get strong sides of the hips",
+"group": "strength",
+"scope": [
+"mus:gluteus_medius",
+"mus:gluteus_minimus",
+"mus:tensor_fasciae_latae",
+"mus:iliotibial_tract"
+],
+"for": "runners, older adults and people whose hip drops or knee falls in",
+"needs": [
+[
+"s.hipabd",
+3,
+1.0
+],
+[
+"s.trunkside",
+2,
+0.4
+],
+[
+"b.single",
+2,
+0.4
+]
+],
+"sign": "Side plank with the top leg up for 20 seconds, level hips on one leg",
+"weeks": [
+6,
+20
+],
+"path": [
+{
+"n": "On the side",
+"aim": "3 sets of 15",
+"weeks": 3,
+"ex": [
+"side_leg_raise",
+"clamshell"
+]
+},
+{
+"n": "Standing",
+"aim": "3 sets of 15 steps",
+"weeks": 3,
+"ex": [
+"band_walk",
+"step_up",
+"balance"
+]
+},
+{
+"n": "Loaded",
+"aim": "3 sets of 8 a leg",
+"weeks": 4,
+"ex": [
+"single_leg_deadlift",
+"side_plank",
+"rear_foot_split_squat"
+]
+}
+],
+"dose": "2 to 3 times a week, 3 sets a side",
+"mistakes": [
+"Rolling the hip back",
+"Bands only for months",
+"Lying on a sore hip"
+],
+"stirs": [
+[
+"cond:gluteal tendinopathy",
+1.3
+],
+[
+"cond:iliotibial band syndrome",
+1.1
+]
+],
+"helps": [
+"running form",
+"one-leg balance",
+"stairs"
+],
+"ev": "moderate",
+"src": [
+[
+"Gluteal muscle activation during common therapeutic exercises, 2009",
+"https://pubmed.ncbi.nlm.nih.gov/19574661/"
+],
+[
+"Best practice guide for patellofemoral pain based on synthesis of a systematic review, the patient voice and expert clinical reasoning, 2024",
+"https://pubmed.ncbi.nlm.nih.gov/39401870/"
+]
+]
+},
+{
+"id": "g_adductor_strong",
+"n": "Get strong inner thighs",
+"group": "strength",
+"scope": [
+"mus:adductor_magnus",
+"mus:adductor_longus",
+"mus:adductor_brevis",
+"mus:gracilis",
+"mus:pectineus"
+],
+"for": "football, hockey, skating, riding, and after a groin strain",
+"needs": [
+[
+"s.hipadd",
+3,
+1.0
+],
+[
+"s.trunkside",
+2,
+0.4
+],
+[
+"m.hipopen",
+2,
+0.3
+]
+],
+"sign": "10 full Copenhagen lifts a side",
+"weeks": [
+6,
+20
+],
+"path": [
+{
+"n": "Squeeze",
+"aim": "5 holds of 10 seconds with a ball",
+"weeks": 2,
+"ex": [
+"pillow_squeeze",
+"thigh_squeeze"
+]
+},
+{
+"n": "Short lever",
+"aim": "3 sets of 8, knee on the bench",
+"weeks": 4,
+"ex": [
+"copenhagen",
+"side_lunge"
+]
+},
+{
+"n": "Long lever",
+"aim": "3 sets of 8 to 12, foot on the bench",
+"weeks": 4,
+"ex": [
+"copenhagen",
+"cossack_squat"
+]
+}
+],
+"dose": "2 to 3 times a week before the season, once a week during it",
+"mistakes": [
+"Starting with the long lever",
+"Doing them hard two days before a match",
+"Ignoring pubic bone pain"
+],
+"stirs": [
+[
+"cond:adductor strain",
+1.3
+],
+[
+"cond:pubic related groin pain",
+1.4
+]
+],
+"helps": [
+"cutting and kicking",
+"side splits",
+"steady knees"
+],
+"ev": "strong",
+"src": [
+[
+"The Adductor Strengthening Programme prevents groin problems among male football players: a cluster-randomised controlled trial, 2019",
+"https://pubmed.ncbi.nlm.nih.gov/29891614/"
+],
+[
+"Strength effects of the Copenhagen adduction exercise vs an adductor squeeze exercise in male football players - A randomized controlled trial, 2025",
+"https://pubmed.ncbi.nlm.nih.gov/39444266/"
+]
+]
+},
+{
+"id": "g_hipflexor_strong",
+"n": "Lift my knees with strength",
+"group": "strength",
+"scope": [
+"mus:iliacus",
+"mus:psoas_major",
+"mus:rectus_femoris",
+"mus:sartorius"
+],
+"for": "sprinters, kickers, dancers, and older adults who trip",
+"needs": [
+[
+"s.hipflex",
+3,
+1.0
+],
+[
+"e.trunk",
+2,
+0.4
+],
+[
+"m.hipext",
+2,
+0.3
+]
+],
+"sign": "Stand on one leg and hold the knee above hip height for 30 seconds",
+"weeks": [
+6,
+16
+],
+"path": [
+{
+"n": "March",
+"aim": "3 sets of 20 slow",
+"weeks": 2,
+"ex": [
+"standing_march",
+"dead_bug"
+]
+},
+{
+"n": "Band",
+"aim": "3 sets of 10",
+"weeks": 4,
+"ex": [
+"standing_march",
+"leg_lower"
+]
+},
+{
+"n": "Fast",
+"aim": "4 sets of 15 seconds",
+"weeks": 3,
+"ex": [
+"high_knees",
+"mountain_climber",
+"leg_lower"
+]
+}
+],
+"dose": "2 to 3 times a week",
+"mistakes": [
+"Leaning back",
+"Training them only by sitting up",
+"Pushing through a pinch in the groin"
+],
+"stirs": [
+[
+"cond:iliopsoas related groin pain",
+1.5
+],
+[
+"cond:femoroacetabular impingement syndrome",
+1.4
+],
+[
+"cond:low back pain",
+1.1
+]
+],
+"helps": [
+"sprinting",
+"kicking",
+"clearing curbs"
+],
+"ev": "expert",
+"src": [
+[
+"American College of Sports Medicine Position Stand. Resistance Training Prescription for Muscle Function, Hypertrophy, and Physical Performance in Healthy Adults: An Overview of Reviews, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/41843416/"
+]
+]
+},
+{
+"id": "g_shin_strong",
+"n": "Get strong shins",
+"group": "strength",
+"scope": [
+"mus:tibialis_anterior",
+"mus:extensor_digitorum_longus",
+"mus:extensor_hallucis_longus"
+],
+"for": "new runners, hikers and people whose feet slap or trip",
+"needs": [
+[
+"s.shin",
+3,
+1.0
+],
+[
+"s.ankleside",
+2,
+0.3
+],
+[
+"m.ankle",
+1,
+0.3
+]
+],
+"sign": "25 toe raises with the back on a wall, heels one foot length away",
+"weeks": [
+4,
+12
+],
+"path": [
+{
+"n": "Sit and tap",
+"aim": "3 sets of 25",
+"weeks": 1,
+"ex": [
+"toe_raise"
+]
+},
+{
+"n": "Wall",
+"aim": "3 sets of 15",
+"weeks": 3,
+"ex": [
+"toe_raise",
+"heel_hold"
+]
+},
+{
+"n": "Long and heavy",
+"aim": "3 sets of 25 or with weight",
+"weeks": 4,
+"ex": [
+"toe_raise",
+"calf_raise",
+"walk"
+]
+}
+],
+"dose": "3 to 4 times a week",
+"mistakes": [
+"Only shins and no calves",
+"Running through one sore spot on the bone"
+],
+"stirs": [
+[
+"cond:chronic exertional compartment syndrome",
+1.2
+],
+[
+"cond:medial tibial stress syndrome",
+1.1
+]
+],
+"helps": [
+"downhill walking",
+"fewer trips",
+"braking when I run"
+],
+"ev": "expert",
+"src": []
+},
+{
+"id": "g_ankle_strong",
+"n": "Make my ankles strong from every side",
+"group": "strength",
+"scope": [
+"mus:fibularis_longus",
+"mus:fibularis_brevis",
+"mus:tibialis_posterior",
+"mus:medial_head_of_gastrocnemius",
+"mus:lateral_head_of_gastrocnemius",
+"mus:soleus"
+],
+"for": "people who sprain often and those who play on uneven ground",
+"needs": [
+[
+"s.ankleside",
+3,
+1.0
+],
+[
+"b.single",
+3,
+0.7
+],
+[
+"s.calf",
+2,
+0.5
+],
+[
+"b.moving",
+2,
+0.4
+]
+],
+"sign": "30 seconds on one leg with closed eyes and 20 quick side hops without a wobble",
+"weeks": [
+6,
+16
+],
+"path": [
+{
+"n": "Steady",
+"aim": "3 times 45 seconds on one leg",
+"weeks": 2,
+"ex": [
+"balance",
+"calf_raise"
+]
+},
+{
+"n": "Loaded",
+"aim": "3 sets of 12",
+"weeks": 4,
+"ex": [
+"single_leg_calf_raise",
+"band_walk",
+"step_down"
+]
+},
+{
+"n": "Hop",
+"aim": "3 sets of 10 each way",
+"weeks": 4,
+"ex": [
+"skater_hop",
+"pogo_hops",
+"balance"
+]
+}
+],
+"dose": "3 times a week, 10 to 15 minutes, all season",
+"mistakes": [
+"Only a wobble board and no strength",
+"Stopping when it feels fine"
+],
+"stirs": [
+[
+"cond:lateral ankle sprain",
+1.2
+],
+[
+"cond:peroneal tendinopathy",
+1.3
+],
+[
+"cond:tibialis posterior tendinopathy",
+1.2
+]
+],
+"helps": [
+"trail running, court sport, heels",
+"fewer sprains"
+],
+"ev": "strong",
+"src": [
+[
+"Diagnosis, treatment and prevention of ankle sprains: update of an evidence-based clinical guideline, 2018",
+"https://pubmed.ncbi.nlm.nih.gov/29514819/"
+],
+[
+"Ankle Stability and Movement Coordination Impairments: Lateral Ankle Ligament Sprains Revision 2021, 2021",
+"https://pubmed.ncbi.nlm.nih.gov/33789434/"
+]
+]
+},
+{
+"id": "g_foot_strong",
+"n": "Build strong feet",
+"group": "strength",
+"scope": [
+"mus:abductor_hallucis",
+"mus:flexor_digitorum_brevis",
+"mus:medial_head_of_flexor_hallucis_brevis",
+"mus:lateral_head_of_flexor_hallucis_brevis",
+"mus:quadratus_plantae",
+"mus:flexor_hallucis_longus",
+"mus:tibialis_posterior"
+],
+"for": "runners, dancers, barefoot fans and people with tired arches",
+"needs": [
+[
+"s.footarch",
+3,
+1.0
+],
+[
+"s.calf",
+2,
+0.5
+],
+[
+"m.bigtoe",
+2,
+0.4
+],
+[
+"b.single",
+2,
+0.4
+]
+],
+"sign": "Short foot held for 30 seconds on one leg, toes relaxed",
+"weeks": [
+8,
+20
+],
+"path": [
+{
+"n": "Find it",
+"aim": "10 holds of 5 seconds, sitting",
+"weeks": 2,
+"ex": [
+"short_foot",
+"toe_spread"
+]
+},
+{
+"n": "Stand",
+"aim": "3 holds of 20 seconds",
+"weeks": 3,
+"ex": [
+"short_foot",
+"balance"
+]
+},
+{
+"n": "Load",
+"aim": "3 sets of 12 raises with the toes on a towel",
+"weeks": 4,
+"ex": [
+"single_leg_calf_raise",
+"short_foot",
+"toe_spread"
+]
+}
+],
+"dose": "3 to 4 times a week, 10 to 20 minutes",
+"mistakes": [
+"Clawing the toes",
+"Switching to flat shoes in one week",
+"Expecting the arch to change shape"
+],
+"stirs": [
+[
+"cond:plantar heel pain",
+1.3
+],
+[
+"cond:metatarsalgia",
+1.2
+],
+[
+"cond:bone stress injury",
+1.2
+]
+],
+"helps": [
+"running",
+"balance",
+"long days on my feet"
+],
+"ev": "moderate",
+"src": [
+[
+"Foot Core Training to Prevent Running-Related Injuries: A Survival Analysis of a Single-Blind, Randomized Controlled Trial, 2020",
+"https://pubmed.ncbi.nlm.nih.gov/33156692/"
+],
+[
+"High-load strength training improves outcome in patients with plantar fasciitis: A randomized controlled trial with 12-month follow-up, 2015",
+"https://pubmed.ncbi.nlm.nih.gov/25145882/"
+]
+]
+},
+{
+"id": "g_back_strong",
+"n": "Build a strong low back",
+"group": "strength",
+"scope": [
+"mus:iliocostalis_lumborum",
+"mus:longissimus_thoracis",
+"mus:multifidus_lumborum"
+],
+"for": "anyone who lifts, sits long or has had back pain that has settled",
+"needs": [
+[
+"s.trunkext",
+3,
+1.0
+],
+[
+"k.hinge",
+2,
+0.5
+],
+[
+"s.hipext",
+2,
+0.5
+],
+[
+"t.spine",
+2,
+0.4
+]
+],
+"sign": "15 slow back extensions and a flat-back lift of half my body weight, fine the next day",
+"weeks": [
+8,
+24
+],
+"path": [
+{
+"n": "Wake up",
+"aim": "3 sets of 8 a side",
+"weeks": 2,
+"ex": [
+"bird_dog",
+"cat_camel",
+"glute_bridge"
+]
+},
+{
+"n": "Extend",
+"aim": "3 sets of 10 to 12",
+"weeks": 4,
+"ex": [
+"back_extension",
+"romanian_deadlift"
+]
+},
+{
+"n": "Lift",
+"aim": "3 sets of 6 to 8",
+"weeks": 4,
+"ex": [
+"deadlift",
+"back_extension",
+"suitcase_carry"
+]
+}
+],
+"dose": "2 times a week, 2 to 3 sets",
+"mistakes": [
+"Avoiding every bend forever",
+"Going from nothing to heavy pulls",
+"Reading muscle soreness as harm"
+],
+"stirs": [
+[
+"cond:low back pain",
+1.3
+],
+[
+"cond:lumbar facet joint pain",
+1.2
+]
+],
+"helps": [
+"lifting at work",
+"rowing",
+"upright posture without tiring"
+],
+"ev": "moderate",
+"src": [
+[
+"American College of Sports Medicine Position Stand. Resistance Training Prescription for Muscle Function, Hypertrophy, and Physical Performance in Healthy Adults: An Overview of Reviews, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/41843416/"
+],
+[
+"WHO guideline for non-surgical management of chronic primary low back pain in adults in primary and community care settings, 2023",
+"https://pubmed.ncbi.nlm.nih.gov/38198579/"
+]
+]
+},
+{
+"id": "g_abs_strong",
+"n": "Build a strong front of the belly",
+"group": "strength",
+"scope": [
+"mus:rectus_abdominis",
+"mus:transversus_abdominis"
+],
+"for": "anyone, also after birth once the belly wall is steady",
+"needs": [
+[
+"s.trunkflex",
+3,
+1.0
+],
+[
+"k.breathbrace",
+2,
+0.4
+],
+[
+"s.hipflex",
+2,
+0.3
+]
+],
+"sign": "30-second hollow hold and 10 slow leg lowers with the back flat",
+"weeks": [
+6,
+20
+],
+"path": [
+{
+"n": "Brace",
+"aim": "3 sets of 8 a side",
+"weeks": 2,
+"ex": [
+"dead_bug",
+"plank"
+]
+},
+{
+"n": "Curl",
+"aim": "3 sets of 12",
+"weeks": 3,
+"ex": [
+"curl_up",
+"leg_lower"
+]
+},
+{
+"n": "Long lever",
+"aim": "4 sets of 20 seconds",
+"weeks": 4,
+"ex": [
+"hollow_hold",
+"leg_lower",
+"pallof_press"
+]
+}
+],
+"dose": "2 to 3 times a week, 6 to 10 sets",
+"mistakes": [
+"Pulling on the head",
+"100 fast sit-ups",
+"Expecting it to take fat off the belly"
+],
+"stirs": [
+[
+"cond:low back pain",
+1.2
+],
+[
+"cond:inguinal hernia",
+1.2
+],
+[
+"cond:iliopsoas related groin pain",
+1.2
+],
+[
+"cond:pelvic organ prolapse",
+1.1
+]
+],
+"helps": [
+"pull-ups, handstand, throws"
+],
+"ev": "moderate",
+"src": [
+[
+"American College of Sports Medicine Position Stand. Resistance Training Prescription for Muscle Function, Hypertrophy, and Physical Performance in Healthy Adults: An Overview of Reviews, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/41843416/"
+],
+[
+"The effect of abdominal exercise on abdominal fat, 2011",
+"https://pubmed.ncbi.nlm.nih.gov/21804427/"
+]
+]
+},
+{
+"id": "g_side_strong",
+"n": "Build strong sides of the trunk",
+"group": "strength",
+"scope": [
+"mus:external_abdominal_oblique",
+"mus:internal_abdominal_oblique",
+"mus:quadratus_lumborum"
+],
+"for": "runners, carriers, throwers, people whose back tires on one side",
+"needs": [
+[
+"s.trunkside",
+3,
+1.0
+],
+[
+"s.trunkrot",
+2,
+0.6
+],
+[
+"s.hipabd",
+2,
+0.4
+]
+],
+"sign": "Side plank of 60 seconds a side, equal left and right",
+"weeks": [
+5,
+16
+],
+"path": [
+{
+"n": "Knees",
+"aim": "3 holds of 20 seconds",
+"weeks": 1,
+"ex": [
+"side_plank",
+"pallof_press"
+]
+},
+{
+"n": "Feet",
+"aim": "3 holds of 30 seconds",
+"weeks": 3,
+"ex": [
+"side_plank",
+"suitcase_carry"
+]
+},
+{
+"n": "Loaded",
+"aim": "3 sets of 10",
+"weeks": 4,
+"ex": [
+"side_plank",
+"suitcase_carry",
+"pallof_press",
+"copenhagen"
+]
+}
+],
+"dose": "2 to 3 times a week",
+"mistakes": [
+"Hips drifting back",
+"Lying on a sore shoulder instead of the elbow under it"
+],
+"stirs": [
+[
+"cond:subacromial shoulder pain",
+1.2
+],
+[
+"cond:low back pain",
+1.1
+]
+],
+"helps": [
+"throwing and hitting",
+"steady running",
+"carrying a child"
+],
+"ev": "expert",
+"src": [
+[
+"American College of Sports Medicine Position Stand. Resistance Training Prescription for Muscle Function, Hypertrophy, and Physical Performance in Healthy Adults: An Overview of Reviews, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/41843416/"
+]
+]
+},
+{
+"id": "g_pelvicfloor_strong",
+"n": "Strengthen my pelvic floor",
+"group": "strength",
+"scope": [
+"mus:pubococcygeus",
+"mus:iliococcygeus",
+"mus:coccygeus"
+],
+"for": "women and men, also after birth or prostate surgery when my team agrees",
+"needs": [
+[
+"s.pelvicfloor",
+3,
+1.0
+],
+[
+"k.breathbrace",
+2,
+0.5
+]
+],
+"sign": "10 squeezes of 8 to 10 seconds with full letting go, and a dry cough or jump",
+"weeks": [
+12,
+26
+],
+"path": [
+{
+"n": "Find it",
+"aim": "8 squeezes of 3 seconds, 3 times a day, let go fully",
+"weeks": 3,
+"ex": [
+"glute_bridge",
+"pillow_squeeze"
+]
+},
+{
+"n": "Hold",
+"aim": "8 to 12 squeezes of 6 to 8 seconds",
+"weeks": 5,
+"ex": [
+"glute_bridge",
+"sit_to_stand"
+]
+},
+{
+"n": "In real life",
+"aim": "Squeeze before a cough, lift or jump",
+"weeks": 6,
+"ex": [
+"squat",
+"step_up",
+"calf_raise"
+]
+}
+],
+"dose": "Every day, 8 to 12 squeezes, 3 rounds, for at least 3 months",
+"mistakes": [
+"Holding the breath or pushing down",
+"Squeezing the buttocks only",
+"Doing it when the floor is already tight and painful"
+],
+"stirs": [
+[
+"cond:pelvic floor muscle overactivity",
+1.4
+]
+],
+"helps": [
+"no leaks when I run or laugh",
+"lifting",
+"recovery after birth"
+],
+"ev": "strong",
+"src": [
+[
+"Pelvic floor muscle training versus no treatment, or inactive control treatments, for urinary incontinence in women, 2018",
+"https://pubmed.ncbi.nlm.nih.gov/30288727/"
+],
+[
+"2025 Canadian guideline for physical activity, sedentary behaviour and sleep throughout the first year post partum, 2025",
+"https://pubmed.ncbi.nlm.nih.gov/40139673/"
+]
+]
+},
+{
+"id": "g_breath_strong",
+"n": "Train my breathing muscles",
+"group": "strength",
+"scope": [
+"mus:diaphragm",
+"mus:external_intercostal",
+"mus:internal_intercostal"
+],
+"for": "rowers, swimmers, singers, and people with lung disease when their team agrees",
+"needs": [
+[
+"s.breath",
+3,
+1.0
+],
+[
+"k.breathbrace",
+2,
+0.4
+]
+],
+"sign": "30 strong breaths through a trainer at half of my best pull, once a day for 6 weeks",
+"weeks": [
+5,
+12
+],
+"path": [
+{
+"n": "Slow and low",
+"aim": "5 minutes a day, ribs wide",
+"weeks": 1,
+"ex": [
+"cat_camel",
+"childs_pose",
+"open_book"
+]
+},
+{
+"n": "Resisted",
+"aim": "30 breaths a day against a set resistance",
+"weeks": 5,
+"ex": [
+"dead_bug",
+"walk"
+]
+}
+],
+"dose": "5 to 7 days a week for 5 to 6 weeks, then 2 a week",
+"mistakes": [
+"Doing it so hard that I get dizzy",
+"Expecting faster races, results differ between studies"
+],
+"stirs": [
+[
+"cond:costochondritis",
+1.1
+]
+],
+"helps": [
+"calm in hard efforts",
+"singing and wind instruments"
+],
+"ev": "weak",
+"src": [
+[
+"Effect of respiratory muscle training on exercise performance in healthy individuals: a systematic review and meta-analysis, 2012",
+"https://pubmed.ncbi.nlm.nih.gov/22765281/"
+],
+[
+"Similar effects on exercise performance following different respiratory muscle training programs in healthy young men, 2023",
+"https://pubmed.ncbi.nlm.nih.gov/37752180/"
+],
+[
+"Inspiratory muscle training, with or without concomitant pulmonary rehabilitation, for chronic obstructive pulmonary disease (COPD), 2023",
+"https://pubmed.ncbi.nlm.nih.gov/36606682/"
+]
+]
+},
+{
+"id": "g_arms_strong",
+"n": "Get stronger arms",
+"group": "strength",
+"scope": [
+"mus:long_head_of_biceps_brachii",
+"mus:short_head_of_biceps_brachii",
+"mus:brachialis",
+"mus:brachioradialis",
+"mus:long_head_of_triceps_brachii",
+"mus:lateral_head_of_triceps_brachii",
+"mus:medial_head_of_triceps_brachii"
+],
+"for": "anyone",
+"needs": [
+[
+"s.elbflex",
+3,
+1.0
+],
+[
+"s.elbext",
+3,
+1.0
+],
+[
+"s.grip",
+2,
+0.4
+],
+[
+"t.elbowtendon",
+2,
+0.4
+]
+],
+"sign": "A fifth more weight on curls and presses for the same 8 repeats",
+"weeks": [
+6,
+24
+],
+"path": [
+{
+"n": "Start",
+"aim": "2 to 3 sets of 12",
+"weeks": 2,
+"ex": [
+"biceps_curl",
+"triceps_band"
+]
+},
+{
+"n": "Build",
+"aim": "3 sets of 8 to 10",
+"weeks": 5,
+"ex": [
+"hammer_curl",
+"overhead_triceps",
+"chair_dip"
+]
+},
+{
+"n": "Heavy",
+"aim": "4 sets of 5 to 6",
+"weeks": 4,
+"ex": [
+"biceps_curl",
+"floor_press",
+"pull_up"
+]
+}
+],
+"dose": "2 times a week, 6 to 10 sets for each side of the arm",
+"mistakes": [
+"Swinging the weight",
+"Only curls",
+"Going up in weight each session"
+],
+"stirs": [
+[
+"cond:golfer's elbow",
+1.4
+],
+[
+"cond:tennis elbow",
+1.4
+],
+[
+"cond:triceps tendinopathy",
+1.4
+],
+[
+"cond:biceps tendinopathy",
+1.3
+]
+],
+"helps": [
+"pull-ups and push-ups",
+"carrying children and bags"
+],
+"ev": "moderate",
+"src": [
+[
+"American College of Sports Medicine Position Stand. Resistance Training Prescription for Muscle Function, Hypertrophy, and Physical Performance in Healthy Adults: An Overview of Reviews, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/41843416/"
+],
+[
+"Resistance training prescription for muscle strength and hypertrophy in healthy adults: a systematic review and Bayesian network meta-analysis, 2023",
+"https://pubmed.ncbi.nlm.nih.gov/37414459/"
+]
+]
+},
+{
+"id": "g_hiprot_strong",
+"n": "Get strong deep hip turners",
+"group": "strength",
+"scope": [
+"mus:piriformis",
+"mus:obturator_internus",
+"mus:obturator_externus",
+"mus:superior_gemellus",
+"mus:inferior_gemellus",
+"mus:quadratus_femoris"
+],
+"for": "dancers, skaters, golfers and people with a deep ache in the buttock that has settled",
+"needs": [
+[
+"s.hiprot",
+3,
+1.0
+],
+[
+"s.hipabd",
+2,
+0.5
+],
+[
+"m.hipin",
+1,
+0.3
+],
+[
+"m.hipout",
+2,
+0.3
+]
+],
+"sign": "15 slow band turns each way sitting, same on both sides",
+"weeks": [
+5,
+16
+],
+"path": [
+{
+"n": "Lying",
+"aim": "3 sets of 15",
+"weeks": 2,
+"ex": [
+"clamshell",
+"figure_four_stretch"
+]
+},
+{
+"n": "Standing",
+"aim": "3 sets of 10",
+"weeks": 3,
+"ex": [
+"single_leg_deadlift",
+"band_walk"
+]
+},
+{
+"n": "Deep",
+"aim": "3 sets of 8",
+"weeks": 3,
+"ex": [
+"cossack_squat",
+"single_leg_deadlift",
+"lunge"
+]
+}
+],
+"dose": "2 to 3 times a week",
+"mistakes": [
+"Turning from the low back",
+"Stretching hard into a pinch in the groin"
+],
+"stirs": [
+[
+"cond:femoroacetabular impingement syndrome",
+1.2
+],
+[
+"cond:deep gluteal syndrome",
+1.2
+]
+],
+"helps": [
+"turnout in dance",
+"golf swing",
+"changing direction"
+],
+"ev": "expert",
+"src": []
+}
+]

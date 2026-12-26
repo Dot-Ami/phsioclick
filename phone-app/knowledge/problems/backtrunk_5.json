@@ -1,0 +1,2157 @@
+[
+ {
+  "id": "up_lat",
+  "n": "Strained big back muscle",
+  "med": "Latissimus dorsi strain",
+  "area": "upperback",
+  "st": [
+   "mus:latissimus_dorsi",
+   "mus:teres_major",
+   "ten:latissimus_dorsi"
+  ],
+  "kind": "muscle",
+  "freq": 8,
+  "who": {
+   "child": 0.1,
+   "teen": 1.3,
+   "young": 2.1,
+   "mid": 1.1,
+   "fifty": 0.5,
+   "old": 0.15,
+   "f": 0.5
+  },
+  "risk": {
+   "wh.climber": 6,
+   "wh.lifter": 2.5,
+   "wh.thrower": 3,
+   "wh.swimmer": 2.5,
+   "wh.rower": 2.5,
+   "wh.racket": 1.5
+  },
+  "where": {
+   "back-lats": 0.82,
+   "back-teres-major": 0.45,
+   "armpit": 0.28,
+   "flank": 0.15
+  },
+  "f": {
+   "on.lift": 0.42,
+   "on.load": 0.5,
+   "on.repeat": 0.25,
+   "on.gradual": 0.12,
+   "on.sudden": 0.05,
+   "on.pop": 0.14,
+   "on.fall": 0.02,
+   "ti.new": 0.65,
+   "ti.weeks": 0.3,
+   "ti.long": 0.05,
+   "ti.improving": 0.55,
+   "ti.night": 0.06,
+   "sp.none": 0.72,
+   "sp.finger": 0.22,
+   "sp.both": 0.06,
+   "sp.upperarm": 0.15,
+   "si.muscle": 0.92,
+   "si.resist": 0.85,
+   "si.stretchhurt": 0.72,
+   "si.bony": 0.02,
+   "si.bruise": 0.12,
+   "wo.pull": 0.92,
+   "wo.hang": 0.6,
+   "wo.overhead": 0.45,
+   "wo.throw": 0.35,
+   "wo.breath": 0.08,
+   "wo.cough": 0.07,
+   "wo.push": 0.12,
+   "wo.press": 0.6,
+   "wo.twisttrunk": 0.25,
+   "wo.sit": 0.05,
+   "fe.tight": 0.6
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "The wide muscle from your back to your arm was pulled too hard. It heals well when pulling and hanging come back step by step.",
+  "time": [
+   2,
+   10
+  ],
+  "helps": [
+   [
+    "load_plan",
+    0.5,
+    "weak"
+   ],
+   [
+    "strong_slow",
+    0.5,
+    "weak"
+   ],
+   [
+    "watch",
+    0.45,
+    "weak"
+   ],
+   [
+    "range",
+    0.2,
+    "weak"
+   ],
+   [
+    "heat",
+    0.1,
+    "weak"
+   ],
+   [
+    "massage_hands",
+    0.15,
+    "weak"
+   ],
+   [
+    "stretch",
+    0.1,
+    "weak"
+   ],
+   [
+    "antiinf",
+    0.1,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Pull-ups and hard throws until light pulls are free of pain"
+  ],
+  "knock": [
+   [
+    "mus:latissimus_dorsi",
+    "weak",
+    0.45,
+    "weak"
+   ],
+   [
+    "mus:teres_major",
+    "overload",
+    0.3,
+    "weak"
+   ],
+   [
+    "mus:long_head_of_triceps_brachii",
+    "overload",
+    0.15,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "up_serratus",
+   "up_intercostal",
+   "up_rhomboid"
+  ],
+  "src": []
+ },
+ {
+  "id": "up_ribstress",
+  "n": "Stress crack in a rib",
+  "med": "Rib stress fracture",
+  "area": "upperback",
+  "st": [
+   "bon:ribs",
+   "mus:serratus_anterior",
+   "mus:external_abdominal_oblique"
+  ],
+  "kind": "bone",
+  "freq": 2.5,
+  "who": {
+   "child": 0.1,
+   "teen": 2,
+   "young": 3,
+   "mid": 0.7,
+   "fifty": 0.25,
+   "old": 0.1,
+   "f": 1.3
+  },
+  "risk": {
+   "wh.rower": 30,
+   "wh.racket": 3,
+   "wh.thrower": 3,
+   "wh.swimmer": 2,
+   "wh.dancer": 2,
+   "ge.badeating": 4,
+   "ge.missedperiods": 5
+  },
+  "where": {
+   "back-lats": 0.62,
+   "ribs": 0.42,
+   "trap-middle": 0.25,
+   "trap-upper": 0.12
+  },
+  "f": {
+   "on.gradual": 0.62,
+   "on.load": 0.75,
+   "on.repeat": 0.62,
+   "on.sudden": 0.2,
+   "on.pop": 0.13,
+   "on.fall": 0.01,
+   "on.lift": 0.06,
+   "on.ill": 0.05,
+   "ti.new": 0.28,
+   "ti.weeks": 0.62,
+   "ti.long": 0.1,
+   "ti.worsening": 0.6,
+   "ti.nextday": 0.55,
+   "ti.night": 0.32,
+   "ti.nightturn": 0.62,
+   "ti.improving": 0.08,
+   "sp.finger": 0.72,
+   "sp.shoulderblade": 0.28,
+   "sp.none": 0.6,
+   "si.bony": 0.78,
+   "si.bruise": 0.01,
+   "fe.sharp": 0.7,
+   "wo.breath": 0.6,
+   "wo.cough": 0.58,
+   "wo.pull": 0.75,
+   "wo.push": 0.6,
+   "wo.rollbed": 0.65,
+   "wo.lieonit": 0.7,
+   "wo.overhead": 0.42,
+   "wo.twisttrunk": 0.55,
+   "wo.sit": 0.1,
+   "be.rest": 0.75
+  },
+  "tests": [],
+  "urgent": 1,
+  "why": "A rib took more pulling from the muscles than it could rebuild, often after a jump in training. It heals in about four to eight weeks when the sport stops for a while.",
+  "time": [
+   4,
+   10
+  ],
+  "helps": [
+   [
+    "doctor",
+    0.5,
+    "expert"
+   ],
+   [
+    "rest_short",
+    0.4,
+    "expert"
+   ],
+   [
+    "load_less",
+    0.6,
+    "expert"
+   ],
+   [
+    "load_plan",
+    0.6,
+    "expert"
+   ],
+   [
+    "fuel",
+    0.4,
+    "weak"
+   ],
+   [
+    "strong_slow",
+    0.25,
+    "expert"
+   ],
+   [
+    "setup",
+    0.15,
+    "expert"
+   ],
+   [
+    "tape",
+    0.1,
+    "expert"
+   ],
+   [
+    "antiinf",
+    0.0,
+    "expert"
+   ],
+   [
+    "manip",
+    -0.3,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Rowing or swinging through the pain"
+  ],
+  "knock": [
+   [
+    "mus:serratus_anterior",
+    "weak",
+    0.25,
+    "weak"
+   ],
+   [
+    "jnt:costovertebral",
+    "sore",
+    0.25,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "up_rib_joint",
+   "up_intercostal",
+   "up_serratus"
+  ],
+  "src": [
+   [
+    "Aetiology of rib stress fractures in rowers, 2002",
+    "https://pubmed.ncbi.nlm.nih.gov/12392443/"
+   ]
+  ]
+ },
+ {
+  "id": "up_ribfrail",
+  "n": "Rib cracked by coughing or weak bone",
+  "med": "Cough or insufficiency fracture of a rib",
+  "area": "upperback",
+  "st": [
+   "bon:ribs",
+   "mus:external_intercostal"
+  ],
+  "kind": "bone",
+  "freq": 6,
+  "who": {
+   "child": 0.02,
+   "teen": 0.1,
+   "young": 0.3,
+   "mid": 0.8,
+   "fifty": 1.5,
+   "old": 2.6,
+   "f": 2.5
+  },
+  "risk": {
+   "ge.thinbones": 6,
+   "ge.steroid": 6,
+   "ge.smoke": 2,
+   "ge.menopause": 1.6,
+   "ge.cancer": 4
+  },
+  "where": {
+   "ribs": 0.68,
+   "back-lats": 0.42,
+   "chest-lower": 0.2
+  },
+  "f": {
+   "on.ill": 0.62,
+   "on.sudden": 0.5,
+   "on.pop": 0.3,
+   "on.lift": 0.12,
+   "on.fall": 0.16,
+   "on.gradual": 0.13,
+   "on.twist": 0.13,
+   "ti.new": 0.5,
+   "ti.weeks": 0.42,
+   "ti.long": 0.08,
+   "ti.night": 0.5,
+   "ti.nightturn": 0.75,
+   "ti.constant": 0.25,
+   "ti.improving": 0.28,
+   "fe.sharp": 0.85,
+   "fe.severe": 0.42,
+   "sp.finger": 0.7,
+   "si.bony": 0.85,
+   "si.bruise": 0.1,
+   "si.muscle": 0.12,
+   "wo.cough": 0.95,
+   "wo.breath": 0.85,
+   "wo.press": 0.9,
+   "wo.rollbed": 0.78,
+   "wo.twisttrunk": 0.72,
+   "wo.lieonit": 0.8,
+   "be.move": 0.03,
+   "ge.breathless": 0.15,
+   "ge.fever": 0.06,
+   "ge.weightloss": 0.05,
+   "ge.tired": 0.3
+  },
+  "tests": [],
+  "urgent": 2,
+  "why": "Weeks of coughing or thin bone let a rib crack without a real blow. It heals by itself, but the cough and the bones deserve a check.",
+  "time": [
+   6,
+   12
+  ],
+  "helps": [
+   [
+    "doctor",
+    0.7,
+    "expert"
+   ],
+   [
+    "medicine",
+    0.5,
+    "moderate"
+   ],
+   [
+    "breathing",
+    0.3,
+    "weak"
+   ],
+   [
+    "painkill",
+    0.3,
+    "weak"
+   ],
+   [
+    "antiinf",
+    0.2,
+    "weak"
+   ],
+   [
+    "walk",
+    0.25,
+    "expert"
+   ],
+   [
+    "strong_light",
+    0.2,
+    "weak"
+   ],
+   [
+    "tape",
+    -0.1,
+    "weak"
+   ],
+   [
+    "manip",
+    -0.6,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Tight wraps around the chest"
+  ],
+  "knock": [
+   [
+    "mus:external_intercostal",
+    "tight",
+    0.35,
+    "weak"
+   ],
+   [
+    "mus:diaphragm",
+    "lessuse",
+    0.3,
+    "weak"
+   ],
+   [
+    "up_compress",
+    "raises",
+    0.35,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "up_ribfrac",
+   "up_intercostal",
+   "up_tumour",
+   "Pleurisy or a clot in the lung"
+  ],
+  "src": [
+   [
+    "Cough-induced rib fractures, 2005",
+    "https://pubmed.ncbi.nlm.nih.gov/16007893/"
+   ]
+  ]
+ },
+ {
+  "id": "up_scheuer",
+  "n": "Round, stiff back from growth",
+  "med": "Scheuermann kyphosis",
+  "area": "upperback",
+  "st": [
+   "bon:thoracic_vertebra",
+   "dsc:t7t8",
+   "mus:longissimus_thoracis"
+  ],
+  "kind": "growth",
+  "freq": 6,
+  "who": {
+   "child": 2.5,
+   "teen": 8,
+   "young": 1.4,
+   "mid": 0.5,
+   "fifty": 0.3,
+   "old": 0.2,
+   "f": 0.6
+  },
+  "risk": {
+   "ge.family": 5,
+   "wh.lifter": 1.2
+  },
+  "where": {
+   "trap-lower": 0.6,
+   "spinemid": 0.55,
+   "trap-middle": 0.35,
+   "lower-back": 0.3
+  },
+  "f": {
+   "si.hump": 0.85,
+   "si.shape": 0.5,
+   "si.short": 0.4,
+   "si.stuck": 0.45,
+   "on.gradual": 0.82,
+   "on.child": 0.3,
+   "on.posture": 0.3,
+   "on.sudden": 0.01,
+   "on.lift": 0.02,
+   "on.fall": 0.02,
+   "ti.long": 0.92,
+   "ti.weeks": 0.07,
+   "ti.new": 0.01,
+   "ti.endday": 0.55,
+   "ti.worsewith": 0.48,
+   "ti.night": 0.06,
+   "ti.mornshort": 0.22,
+   "ti.stress": 0.13,
+   "sp.wide": 0.5,
+   "sp.none": 0.6,
+   "sp.finger": 0.2,
+   "fe.ache": 0.75,
+   "fe.stiff": 0.6,
+   "fe.tight": 0.45,
+   "fe.sharp": 0.1,
+   "wo.sit": 0.6,
+   "wo.stand": 0.42,
+   "wo.bend": 0.45,
+   "wo.breath": 0.04,
+   "wo.cough": 0.03,
+   "wo.type": 0.25,
+   "be.rest": 0.55,
+   "be.lie": 0.45,
+   "be.move": 0.3
+  },
+  "tests": [],
+  "urgent": 1,
+  "why": "Some back bones grew into a wedge shape in the teenage years, so the upper back is round and does not fully straighten. The pain often fades after growth, and strong back muscles help.",
+  "time": [
+   12,
+   104
+  ],
+  "helps": [
+   [
+    "strong_slow",
+    0.4,
+    "weak"
+   ],
+   [
+    "endur",
+    0.35,
+    "weak"
+   ],
+   [
+    "range",
+    0.25,
+    "weak"
+   ],
+   [
+    "teach",
+    0.35,
+    "expert"
+   ],
+   [
+    "brace",
+    0.3,
+    "weak"
+   ],
+   [
+    "aerobic",
+    0.2,
+    "weak"
+   ],
+   [
+    "stretch",
+    0.15,
+    "weak"
+   ],
+   [
+    "watch",
+    0.3,
+    "moderate"
+   ],
+   [
+    "surgery",
+    0.15,
+    "weak"
+   ],
+   [
+    "manip",
+    0.05,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Being told it is just lazy posture"
+  ],
+  "knock": [
+   [
+    "mus:long_head_of_biceps_femoris",
+    "tight",
+    0.35,
+    "moderate"
+   ],
+   [
+    "jnt:lumbar_facet",
+    "overload",
+    0.25,
+    "weak"
+   ],
+   [
+    "mus:longissimus_thoracis",
+    "overload",
+    0.35,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "up_scoli_teen",
+   "lb_teen",
+   "up_facet",
+   "up_long"
+  ],
+  "src": [
+   [
+    "The natural history and long-term follow-up of Scheuermann kyphosis, 1993",
+    "https://pubmed.ncbi.nlm.nih.gov/8423184/"
+   ],
+   [
+    "Evidence based medicine: analysis of Scheuermann kyphosis, 2007",
+    "https://pubmed.ncbi.nlm.nih.gov/17728677/"
+   ]
+  ]
+ },
+ {
+  "id": "up_scoli_teen",
+  "n": "Sideways curve in a growing spine",
+  "med": "Adolescent idiopathic scoliosis",
+  "area": "upperback",
+  "st": [
+   "bon:thoracic_vertebra",
+   "bon:ribs",
+   "mus:multifidus_thoracis",
+   "mus:external_abdominal_oblique"
+  ],
+  "kind": "growth",
+  "freq": 7,
+  "who": {
+   "child": 6,
+   "teen": 13,
+   "young": 0.5,
+   "mid": 0.1,
+   "fifty": 0.05,
+   "old": 0.02,
+   "f": 1.6
+  },
+  "risk": {
+   "ge.family": 4,
+   "wh.dancer": 1.6
+  },
+  "where": {
+   "trap-middle": 0.5,
+   "trap-lower": 0.45,
+   "lower-back": 0.35,
+   "spinemid": 0.25
+  },
+  "f": {
+   "si.hump": 0.9,
+   "si.shape": 0.75,
+   "si.wingblade": 0.3,
+   "si.legshort": 0.22,
+   "fe.nopain": 0.55,
+   "fe.ache": 0.35,
+   "fe.sharp": 0.04,
+   "fe.severe": 0.01,
+   "fe.stiff": 0.15,
+   "fe.tight": 0.22,
+   "on.gradual": 0.7,
+   "on.child": 0.3,
+   "on.lift": 0.01,
+   "on.sudden": 0.02,
+   "on.fall": 0.01,
+   "on.posture": 0.1,
+   "ti.long": 0.82,
+   "ti.weeks": 0.15,
+   "ti.new": 0.03,
+   "ti.worsening": 0.22,
+   "ti.endday": 0.3,
+   "ti.night": 0.02,
+   "ti.mornshort": 0.06,
+   "sp.none": 0.6,
+   "sp.belowknee": 0.01,
+   "wo.sit": 0.25,
+   "wo.bend": 0.1,
+   "wo.press": 0.1,
+   "wo.nothing": 0.35,
+   "wo.breath": 0.02,
+   "si.muscle": 0.2,
+   "ge.breathless": 0.02
+  },
+  "tests": [],
+  "urgent": 1,
+  "why": "The spine grows with a sideways curve and a twist, and nobody caused it. Small curves are only watched, and a brace during growth can stop many larger ones from getting worse.",
+  "time": [
+   26,
+   150
+  ],
+  "helps": [
+   [
+    "doctor",
+    0.8,
+    "strong"
+   ],
+   [
+    "brace",
+    0.55,
+    "strong"
+   ],
+   [
+    "control",
+    0.25,
+    "weak"
+   ],
+   [
+    "strong_slow",
+    0.2,
+    "weak"
+   ],
+   [
+    "watch",
+    0.4,
+    "moderate"
+   ],
+   [
+    "surgery",
+    0.5,
+    "moderate"
+   ],
+   [
+    "teach",
+    0.3,
+    "expert"
+   ],
+   [
+    "insole",
+    0.0,
+    "weak"
+   ],
+   [
+    "manip",
+    0.0,
+    "against"
+   ],
+   [
+    "massage_hands",
+    0.0,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Waiting a year while the child is still growing fast"
+  ],
+  "knock": [
+   [
+    "jnt:thoracic_spine",
+    "stiff",
+    0.25,
+    "moderate"
+   ],
+   [
+    "jnt:costovertebral",
+    "stiff",
+    0.2,
+    "weak"
+   ],
+   [
+    "lb_scoli_adult",
+    "raises",
+    0.4,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "up_scheuer",
+   "Uneven leg length",
+   "lb_teen"
+  ],
+  "src": [
+   [
+    "Effects of bracing in adolescents with idiopathic scoliosis, 2013",
+    "https://pubmed.ncbi.nlm.nih.gov/24047455/"
+   ],
+   [
+    "Exercises for adolescent idiopathic scoliosis, Cochrane review, 2012",
+    "https://pubmed.ncbi.nlm.nih.gov/22895967/"
+   ],
+   [
+    "The efficacy of three-dimensional Schroth exercises in adolescent idiopathic scoliosis: randomised trial, 2016",
+    "https://pubmed.ncbi.nlm.nih.gov/25780260/"
+   ]
+  ]
+ },
+ {
+  "id": "up_compress",
+  "n": "Crushed upper back bone from thin bones",
+  "med": "Thoracic osteoporotic compression fracture",
+  "area": "upperback",
+  "st": [
+   "bon:thoracic_vertebra",
+   "mus:longissimus_thoracis",
+   "mus:iliocostalis_thoracis"
+  ],
+  "kind": "bone",
+  "freq": 13,
+  "who": {
+   "child": 0.0,
+   "teen": 0.01,
+   "young": 0.03,
+   "mid": 0.15,
+   "fifty": 1.0,
+   "old": 4.2,
+   "f": 2.3
+  },
+  "risk": {
+   "ge.thinbones": 9,
+   "ge.steroid": 7,
+   "ge.menopause": 1.8,
+   "ge.smoke": 1.5,
+   "ge.cancer": 1.5,
+   "ge.badeating": 1.3
+  },
+  "where": {
+   "spinemid": 0.78,
+   "trap-lower": 0.52,
+   "trap-middle": 0.3,
+   "ribs": 0.12
+  },
+  "f": {
+   "on.sudden": 0.45,
+   "on.lift": 0.3,
+   "on.fall": 0.22,
+   "on.gradual": 0.15,
+   "on.posture": 0.03,
+   "on.woke": 0.06,
+   "ti.new": 0.45,
+   "ti.weeks": 0.42,
+   "ti.long": 0.13,
+   "ti.constant": 0.3,
+   "ti.night": 0.35,
+   "ti.nightturn": 0.5,
+   "ti.improving": 0.3,
+   "ti.mornshort": 0.12,
+   "fe.severe": 0.5,
+   "fe.sharp": 0.7,
+   "sp.finger": 0.5,
+   "sp.ribs": 0.42,
+   "sp.chest": 0.15,
+   "si.bony": 0.7,
+   "si.hump": 0.5,
+   "si.shape": 0.22,
+   "wo.rollbed": 0.75,
+   "wo.risechair": 0.65,
+   "wo.stand": 0.55,
+   "wo.sit": 0.42,
+   "wo.breath": 0.32,
+   "wo.cough": 0.42,
+   "wo.bend": 0.55,
+   "wo.type": 0.04,
+   "be.lie": 0.62,
+   "be.move": 0.05,
+   "ge.weightloss": 0.02
+  },
+  "tests": [
+   {
+    "t": "A tap with the closed fist on the spine gives sharp pain",
+    "x": "clinic",
+    "sens": 0.76,
+    "spec": 0.82,
+    "src": 1
+   }
+  ],
+  "urgent": 2,
+  "why": "A weakened back bone lost height, sometimes only from bending or lifting a bag. The pain mostly eases over weeks, and treating thin bones lowers the chance of the next one.",
+  "time": [
+   6,
+   16
+  ],
+  "helps": [
+   [
+    "doctor",
+    0.6,
+    "expert"
+   ],
+   [
+    "medicine",
+    0.6,
+    "strong"
+   ],
+   [
+    "walk",
+    0.3,
+    "weak"
+   ],
+   [
+    "strong_light",
+    0.3,
+    "weak"
+   ],
+   [
+    "endur",
+    0.3,
+    "weak"
+   ],
+   [
+    "control",
+    0.35,
+    "moderate"
+   ],
+   [
+    "painkill",
+    0.25,
+    "weak"
+   ],
+   [
+    "antiinf",
+    0.2,
+    "weak"
+   ],
+   [
+    "brace",
+    0.2,
+    "weak"
+   ],
+   [
+    "surgery",
+    0.05,
+    "against"
+   ],
+   [
+    "manip",
+    -0.6,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Sit-ups, deep bends and lifting with a round back",
+   "A quick thrust on the spine"
+  ],
+  "knock": [
+   [
+    "up_bent",
+    "raises",
+    0.5,
+    "strong"
+   ],
+   [
+    "mus:longissimus_thoracis",
+    "overload",
+    0.5,
+    "moderate"
+   ],
+   [
+    "mus:diaphragm",
+    "lessuse",
+    0.2,
+    "moderate"
+   ],
+   [
+    "lb_compress",
+    "raises",
+    0.45,
+    "strong"
+   ]
+  ],
+  "alike": [
+   "up_tumour",
+   "up_facet",
+   "up_rib_joint",
+   "up_ribfrail"
+  ],
+  "src": [
+   [
+    "Red flags to screen for vertebral fracture in people presenting with low back pain, Cochrane review, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/37615643/"
+   ],
+   [
+    "Diagnostic accuracy of the head elevation test for vertebral compression fractures in older adults with back pain, 2026",
+    "https://pubmed.ncbi.nlm.nih.gov/41091674/"
+   ],
+   [
+    "Exercise for improving outcomes after osteoporotic vertebral fracture, Cochrane review, 2019",
+    "https://pubmed.ncbi.nlm.nih.gov/31273764/"
+   ]
+  ]
+ },
+ {
+  "id": "up_bent",
+  "n": "Bent upper back in later life",
+  "med": "Age-related hyperkyphosis, often after old fractures",
+  "area": "upperback",
+  "st": [
+   "bon:thoracic_vertebra",
+   "mus:longissimus_thoracis",
+   "mus:spinalis_thoracis",
+   "mus:transverse_part_of_trapezius"
+  ],
+  "kind": "bone",
+  "freq": 8,
+  "who": {
+   "child": 0.0,
+   "teen": 0.02,
+   "young": 0.05,
+   "mid": 0.2,
+   "fifty": 1.0,
+   "old": 4.1,
+   "f": 2
+  },
+  "risk": {
+   "ge.thinbones": 6,
+   "ge.menopause": 1.6,
+   "ge.steroid": 4,
+   "wh.inactive": 1.4
+  },
+  "where": {
+   "trap-middle": 0.5,
+   "trap-lower": 0.5,
+   "spinemid": 0.35,
+   "trap-upper": 0.3,
+   "neck:back": 0.2
+  },
+  "f": {
+   "si.hump": 0.94,
+   "si.shape": 0.55,
+   "si.stuck": 0.5,
+   "si.short": 0.55,
+   "ti.long": 0.96,
+   "ti.new": 0.01,
+   "ti.weeks": 0.03,
+   "ti.endday": 0.6,
+   "ti.worsewith": 0.55,
+   "ti.night": 0.08,
+   "ti.before": 0.3,
+   "ti.worsening": 0.22,
+   "on.gradual": 0.9,
+   "on.sudden": 0.03,
+   "on.lift": 0.02,
+   "on.fall": 0.04,
+   "fe.ache": 0.72,
+   "fe.heavy": 0.35,
+   "fe.stiff": 0.55,
+   "fe.sharp": 0.08,
+   "fe.nopain": 0.25,
+   "fe.severe": 0.03,
+   "wo.stand": 0.6,
+   "wo.walkfar": 0.42,
+   "wo.overhead": 0.42,
+   "wo.breath": 0.04,
+   "wo.rollbed": 0.15,
+   "wo.cough": 0.03,
+   "be.lie": 0.5,
+   "sp.wide": 0.55,
+   "sp.both": 0.6,
+   "ge.unsteady": 0.15,
+   "ge.breathless": 0.06
+  },
+  "tests": [],
+  "urgent": 1,
+  "why": "Old small fractures, worn discs and weak back muscles let the upper back round forward. Training the back muscles can make it stronger and a little straighter, and bones should be checked.",
+  "time": [
+   12,
+   52
+  ],
+  "helps": [
+   [
+    "strong_slow",
+    0.4,
+    "moderate"
+   ],
+   [
+    "endur",
+    0.4,
+    "moderate"
+   ],
+   [
+    "control",
+    0.35,
+    "moderate"
+   ],
+   [
+    "range",
+    0.2,
+    "weak"
+   ],
+   [
+    "medicine",
+    0.4,
+    "strong"
+   ],
+   [
+    "walk",
+    0.2,
+    "weak"
+   ],
+   [
+    "brace",
+    0.2,
+    "weak"
+   ],
+   [
+    "teach",
+    0.25,
+    "expert"
+   ],
+   [
+    "tape",
+    0.05,
+    "weak"
+   ],
+   [
+    "surgery",
+    0.02,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Forcing the back straight",
+   "Sit-ups and loaded forward bends"
+  ],
+  "knock": [
+   [
+    "mus:longissimus_thoracis",
+    "weak",
+    0.5,
+    "moderate"
+   ],
+   [
+    "jnt:glenohumeral",
+    "stiff",
+    0.3,
+    "moderate"
+   ],
+   [
+    "up_compress",
+    "raises",
+    0.4,
+    "strong"
+   ],
+   [
+    "mus:semispinalis_colli",
+    "overload",
+    0.3,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "up_dish",
+   "up_scheuer",
+   "up_compress",
+   "up_long"
+  ],
+  "src": [
+   [
+    "Too Fit To Fracture: exercise recommendations for individuals with osteoporosis or osteoporotic vertebral fracture, 2014",
+    "https://pubmed.ncbi.nlm.nih.gov/24281053/"
+   ],
+   [
+    "Exercise for improving outcomes after osteoporotic vertebral fracture, Cochrane review, 2019",
+    "https://pubmed.ncbi.nlm.nih.gov/31273764/"
+   ]
+  ]
+ },
+ {
+  "id": "up_dish",
+  "n": "Extra bone that stiffens the spine",
+  "med": "Diffuse idiopathic skeletal hyperostosis",
+  "area": "upperback",
+  "st": [
+   "lig:anterior_longitudinal",
+   "bon:thoracic_vertebra",
+   "jnt:thoracic_spine"
+  ],
+  "kind": "bone",
+  "freq": 5,
+  "who": {
+   "child": 0.0,
+   "teen": 0.0,
+   "young": 0.02,
+   "mid": 0.3,
+   "fifty": 1.5,
+   "old": 3,
+   "f": 0.4
+  },
+  "risk": {
+   "ge.diabetes": 2.2,
+   "ge.heavy": 2,
+   "ge.gout": 2
+  },
+  "where": {
+   "trap-lower": 0.5,
+   "spinemid": 0.5,
+   "trap-middle": 0.35,
+   "lower-back": 0.35
+  },
+  "f": {
+   "fe.stiff": 0.92,
+   "fe.ache": 0.5,
+   "fe.sharp": 0.06,
+   "fe.nopain": 0.3,
+   "fe.severe": 0.02,
+   "ti.long": 0.95,
+   "ti.new": 0.01,
+   "ti.weeks": 0.04,
+   "ti.mornshort": 0.7,
+   "ti.mornlong": 0.15,
+   "ti.warmsup": 0.5,
+   "ti.night": 0.1,
+   "ti.weather": 0.3,
+   "ti.worsening": 0.06,
+   "on.gradual": 0.9,
+   "on.sudden": 0.01,
+   "on.lift": 0.01,
+   "si.short": 0.8,
+   "si.stuck": 0.72,
+   "si.hump": 0.25,
+   "sp.wide": 0.6,
+   "sp.many": 0.32,
+   "sp.finger": 0.08,
+   "wo.twisttrunk": 0.52,
+   "wo.arch": 0.5,
+   "wo.sit": 0.22,
+   "wo.breath": 0.06,
+   "wo.cough": 0.02,
+   "wo.lookup": 0.22,
+   "be.move": 0.55,
+   "be.heat": 0.35,
+   "ge.tired": 0.1
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "The band along the front of the spine slowly turned into bone, so the back gets stiff but often hurts little. After any hard fall such a stiff spine should be scanned.",
+  "time": [
+   12,
+   104
+  ],
+  "helps": [
+   [
+    "range",
+    0.3,
+    "weak"
+   ],
+   [
+    "strong_slow",
+    0.25,
+    "weak"
+   ],
+   [
+    "aerobic",
+    0.3,
+    "weak"
+   ],
+   [
+    "weight",
+    0.2,
+    "weak"
+   ],
+   [
+    "teach",
+    0.3,
+    "expert"
+   ],
+   [
+    "heat",
+    0.15,
+    "weak"
+   ],
+   [
+    "antiinf",
+    0.15,
+    "weak"
+   ],
+   [
+    "manip",
+    -0.2,
+    "expert"
+   ],
+   [
+    "doctor",
+    0.3,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Quick thrusts on a stiff spine",
+   "Waving off pain after a fall"
+  ],
+  "knock": [
+   [
+    "jnt:thoracic_spine",
+    "stiff",
+    0.7,
+    "strong"
+   ],
+   [
+    "jnt:hip",
+    "stiff",
+    0.2,
+    "weak"
+   ],
+   [
+    "jnt:costovertebral",
+    "stiff",
+    0.3,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "up_bent",
+   "lb_axspa",
+   "up_facet",
+   "lb_morning"
+  ],
+  "src": [
+   [
+    "Diffuse idiopathic skeletal hyperostosis and its relation to back pain among older men: the MrOS Study, 2011",
+    "https://pubmed.ncbi.nlm.nih.gov/21377195/"
+   ]
+  ]
+ },
+ {
+  "id": "up_disc",
+  "n": "Slipped disc in the upper back",
+  "med": "Symptomatic thoracic disc herniation",
+  "area": "upperback",
+  "st": [
+   "dsc:t9t10",
+   "nrv:t2_t12",
+   "nrv:spinal_cord"
+  ],
+  "kind": "disc",
+  "freq": 1.5,
+  "who": {
+   "child": 0.02,
+   "teen": 0.2,
+   "young": 0.7,
+   "mid": 1.7,
+   "fifty": 1.3,
+   "old": 0.6
+  },
+  "risk": {
+   "wh.manual": 1.4
+  },
+  "where": {
+   "spinemid": 0.62,
+   "trap-lower": 0.5,
+   "ribs": 0.35,
+   "chest-lower": 0.15
+  },
+  "f": {
+   "on.gradual": 0.5,
+   "on.lift": 0.22,
+   "on.twist": 0.18,
+   "on.sudden": 0.2,
+   "on.fall": 0.06,
+   "ti.new": 0.1,
+   "ti.weeks": 0.35,
+   "ti.long": 0.55,
+   "ti.worsening": 0.35,
+   "ti.night": 0.3,
+   "ti.constant": 0.3,
+   "ti.improving": 0.15,
+   "sp.ribs": 0.62,
+   "sp.belly": 0.25,
+   "sp.finger": 0.2,
+   "sp.belowknee": 0.15,
+   "fe.burn": 0.42,
+   "fe.electric": 0.32,
+   "fe.numb": 0.35,
+   "fe.tingle": 0.35,
+   "fe.sharp": 0.5,
+   "fe.weak": 0.25,
+   "wo.cough": 0.5,
+   "wo.sit": 0.42,
+   "wo.bend": 0.42,
+   "wo.twisttrunk": 0.45,
+   "wo.breath": 0.22,
+   "wo.press": 0.22,
+   "ge.unsteady": 0.22,
+   "ge.bothlegs": 0.2,
+   "ge.bladder": 0.1,
+   "si.numbpatch": 0.42,
+   "si.bony": 0.25
+  },
+  "tests": [],
+  "urgent": 2,
+  "why": "A disc in the upper back presses on a rib nerve or the spinal cord. That is rare, and heavy legs, an unsteady walk or bladder trouble with it need a doctor at once.",
+  "time": [
+   6,
+   40
+  ],
+  "helps": [
+   [
+    "doctor",
+    0.8,
+    "expert"
+   ],
+   [
+    "watch",
+    0.4,
+    "weak"
+   ],
+   [
+    "teach",
+    0.3,
+    "expert"
+   ],
+   [
+    "strong_light",
+    0.25,
+    "weak"
+   ],
+   [
+    "load_less",
+    0.25,
+    "expert"
+   ],
+   [
+    "medicine",
+    0.2,
+    "weak"
+   ],
+   [
+    "injection",
+    0.15,
+    "weak"
+   ],
+   [
+    "surgery",
+    0.5,
+    "weak"
+   ],
+   [
+    "manip",
+    -0.6,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "A quick thrust on the spine while legs feel odd"
+  ],
+  "knock": [
+   [
+    "nrv:spinal_cord",
+    "numb",
+    0.3,
+    "moderate"
+   ],
+   [
+    "nrv:t2_t12",
+    "numb",
+    0.5,
+    "moderate"
+   ],
+   [
+    "mus:rectus_abdominis",
+    "weak",
+    0.15,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "up_rib_joint",
+   "Shingles",
+   "up_compress",
+   "up_tumour"
+  ],
+  "src": [
+   [
+    "Thoracic disc herniation: improved diagnosis with CT scanning and a review of the literature, 1985",
+    "https://pubmed.ncbi.nlm.nih.gov/3975822/"
+   ]
+  ]
+ },
+ {
+  "id": "up_tumour",
+  "n": "Cancer in the upper back or ribs",
+  "med": "Thoracic spine or rib metastasis",
+  "area": "upperback",
+  "st": [
+   "bon:thoracic_vertebra",
+   "bon:ribs",
+   "nrv:spinal_cord"
+  ],
+  "kind": "tumour",
+  "freq": 2,
+  "who": {
+   "child": 0.1,
+   "teen": 0.05,
+   "young": 0.1,
+   "mid": 0.55,
+   "fifty": 1.7,
+   "old": 2.7
+  },
+  "risk": {
+   "ge.cancer": 22,
+   "ge.smoke": 2.5
+  },
+  "where": {
+   "spinemid": 0.7,
+   "trap-lower": 0.35,
+   "ribs": 0.25,
+   "trap-middle": 0.3
+  },
+  "f": {
+   "ti.constant": 0.6,
+   "ti.night": 0.75,
+   "ti.worsening": 0.78,
+   "ti.improving": 0.02,
+   "ti.comesgoes": 0.08,
+   "ti.new": 0.1,
+   "ti.weeks": 0.6,
+   "ti.long": 0.3,
+   "ti.before": 0.08,
+   "ti.mornshort": 0.1,
+   "ti.endday": 0.06,
+   "ti.stress": 0.06,
+   "on.gradual": 0.8,
+   "on.sudden": 0.1,
+   "on.lift": 0.04,
+   "on.posture": 0.02,
+   "on.fall": 0.03,
+   "fe.ache": 0.7,
+   "fe.severe": 0.45,
+   "sp.deep": 0.65,
+   "sp.ribs": 0.38,
+   "si.bony": 0.65,
+   "wo.nothing": 0.35,
+   "wo.lieonit": 0.4,
+   "wo.cough": 0.25,
+   "be.lie": 0.06,
+   "be.move": 0.04,
+   "be.nothing": 0.5,
+   "ge.tired": 0.55,
+   "ge.weightloss": 0.28,
+   "ge.unsteady": 0.13,
+   "ge.nightsweat": 0.12,
+   "ge.bothlegs": 0.1
+  },
+  "tests": [],
+  "urgent": 2,
+  "why": "Cancer cells from another place have settled in a back bone or rib. It is rare, but new upper back pain after cancer, or pain that grows week by week also at night, needs a scan soon.",
+  "time": [
+   8,
+   104
+  ],
+  "helps": [
+   [
+    "doctor",
+    0.9,
+    "expert"
+   ],
+   [
+    "emergency",
+    0.3,
+    "expert"
+   ],
+   [
+    "medicine",
+    0.7,
+    "strong"
+   ],
+   [
+    "surgery",
+    0.4,
+    "moderate"
+   ],
+   [
+    "strong_light",
+    0.2,
+    "weak"
+   ],
+   [
+    "manip",
+    -1.0,
+    "expert"
+   ],
+   [
+    "massage_hands",
+    0.0,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Waiting for weeks when you have had cancer"
+  ],
+  "knock": [
+   [
+    "bon:thoracic_vertebra",
+    "weak",
+    0.6,
+    "strong"
+   ],
+   [
+    "nrv:spinal_cord",
+    "numb",
+    0.25,
+    "strong"
+   ],
+   [
+    "up_compress",
+    "raises",
+    0.5,
+    "strong"
+   ]
+  ],
+  "alike": [
+   "up_compress",
+   "up_ribfrail",
+   "up_long",
+   "lb_infect"
+  ],
+  "src": [
+   [
+    "Diagnostic utility of red flags for detecting spinal malignancies in patients with low back pain: scoping review, 2025",
+    "https://pubmed.ncbi.nlm.nih.gov/41156041/"
+   ],
+   [
+    "Red flags to screen for malignancy and fracture in patients with low back pain: systematic review, 2013",
+    "https://pubmed.ncbi.nlm.nih.gov/24335669/"
+   ]
+  ]
+ },
+ {
+  "id": "up_dissect",
+  "n": "Tear in the main artery wall",
+  "med": "Acute aortic dissection",
+  "area": "upperback",
+  "st": [
+   "ves:aorta",
+   "org:heart"
+  ],
+  "kind": "vessel",
+  "freq": 0.25,
+  "who": {
+   "child": 0.02,
+   "teen": 0.1,
+   "young": 0.2,
+   "mid": 0.7,
+   "fifty": 1.6,
+   "old": 2.3,
+   "f": 0.5
+  },
+  "risk": {
+   "ge.family": 2,
+   "ge.smoke": 1.5,
+   "ge.pregnant": 1.5,
+   "wh.lifter": 1.2
+  },
+  "where": {
+   "trap-middle": 0.5,
+   "breastbone": 0.62,
+   "spinemid": 0.3,
+   "trap-lower": 0.3,
+   "lower-back": 0.15
+  },
+  "f": {
+   "on.sudden": 0.88,
+   "on.gradual": 0.03,
+   "on.posture": 0.01,
+   "on.load": 0.06,
+   "on.fall": 0.02,
+   "ti.new": 0.97,
+   "ti.weeks": 0.02,
+   "ti.long": 0.01,
+   "ti.constant": 0.8,
+   "ti.worsening": 0.5,
+   "ti.improving": 0.05,
+   "ti.before": 0.03,
+   "fe.severe": 0.92,
+   "fe.sharp": 0.64,
+   "fe.pressure": 0.3,
+   "fe.stiff": 0.02,
+   "fe.tight": 0.15,
+   "sp.moves": 0.25,
+   "sp.chest": 0.55,
+   "sp.belly": 0.28,
+   "sp.jaw": 0.1,
+   "sp.deep": 0.75,
+   "sp.none": 0.12,
+   "si.muscle": 0.03,
+   "wo.press": 0.03,
+   "wo.twisttrunk": 0.05,
+   "wo.nothing": 0.72,
+   "wo.arch": 0.03,
+   "be.nothing": 0.8,
+   "be.move": 0.01,
+   "be.heat": 0.01,
+   "ge.dizzy": 0.28,
+   "ge.breathless": 0.28,
+   "ge.chestpress": 0.42,
+   "ge.bellypain": 0.25
+  },
+  "tests": [],
+  "urgent": 3,
+  "why": "The inner wall of the main artery tore. Sudden, worst-ever pain in the chest or between the shoulder blades is an emergency: call for help now.",
+  "time": [
+   6,
+   26
+  ],
+  "helps": [
+   [
+    "emergency",
+    1.0,
+    "strong"
+   ],
+   [
+    "surgery",
+    0.8,
+    "strong"
+   ],
+   [
+    "medicine",
+    0.8,
+    "strong"
+   ],
+   [
+    "manip",
+    -1.0,
+    "expert"
+   ],
+   [
+    "massage_hands",
+    -1.0,
+    "expert"
+   ],
+   [
+    "watch",
+    -1.0,
+    "strong"
+   ]
+  ],
+  "avoid": [
+   "Driving yourself to hospital"
+  ],
+  "knock": [
+   [
+    "org:brain",
+    "lessuse",
+    0.1,
+    "strong"
+   ],
+   [
+    "org:kidney",
+    "lessuse",
+    0.15,
+    "strong"
+   ]
+  ],
+  "alike": [
+   "Heart attack",
+   "up_acute",
+   "lb_aorta",
+   "Clot in the lung"
+  ],
+  "src": [
+   [
+    "The International Registry of Acute Aortic Dissection (IRAD): new insights into an old disease, 2000",
+    "https://pubmed.ncbi.nlm.nih.gov/10685714/"
+   ],
+   [
+    "Presentation, diagnosis, and outcomes of acute aortic dissection: 17-year trends, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/26205591/"
+   ]
+  ]
+ },
+ {
+  "id": "up_sternum",
+  "n": "Cracked breastbone",
+  "med": "Sternal fracture",
+  "area": "upperback",
+  "st": [
+   "bon:sternum",
+   "jnt:manubriosternal"
+  ],
+  "kind": "bone",
+  "freq": 0.9,
+  "who": {
+   "child": 0.1,
+   "teen": 0.5,
+   "young": 0.9,
+   "mid": 1.0,
+   "fifty": 1.2,
+   "old": 1.5,
+   "f": 1.1
+  },
+  "risk": {
+   "ge.thinbones": 3,
+   "wh.driver": 2,
+   "wh.contact": 1.5,
+   "ge.steroid": 2
+  },
+  "where": {
+   "breastbone": 0.95,
+   "chest-upper": 0.22
+  },
+  "f": {
+   "on.fall": 0.92,
+   "on.pop": 0.15,
+   "on.sudden": 0.04,
+   "on.gradual": 0.02,
+   "on.lift": 0.03,
+   "ti.new": 0.68,
+   "ti.weeks": 0.29,
+   "ti.long": 0.03,
+   "ti.improving": 0.4,
+   "ti.night": 0.42,
+   "ti.nightturn": 0.7,
+   "ti.comesgoes": 0.05,
+   "ti.stress": 0.02,
+   "fe.sharp": 0.8,
+   "fe.severe": 0.5,
+   "fe.click": 0.16,
+   "sp.finger": 0.65,
+   "si.bony": 0.95,
+   "si.bruise": 0.45,
+   "si.swell": 0.45,
+   "wo.breath": 0.82,
+   "wo.cough": 0.92,
+   "wo.press": 0.95,
+   "wo.push": 0.75,
+   "wo.risechair": 0.7,
+   "wo.rollbed": 0.8,
+   "wo.lift": 0.75,
+   "be.move": 0.02,
+   "ge.breathless": 0.15,
+   "ge.chestpress": 0.08
+  },
+  "tests": [],
+  "urgent": 2,
+  "why": "A hard blow to the chest, often from a seat belt, cracked the breastbone. It should be checked the same day because the heart and lungs sit right behind it.",
+  "time": [
+   6,
+   14
+  ],
+  "helps": [
+   [
+    "emergency",
+    0.5,
+    "expert"
+   ],
+   [
+    "doctor",
+    0.8,
+    "expert"
+   ],
+   [
+    "breathing",
+    0.3,
+    "weak"
+   ],
+   [
+    "painkill",
+    0.3,
+    "weak"
+   ],
+   [
+    "antiinf",
+    0.25,
+    "weak"
+   ],
+   [
+    "watch",
+    0.5,
+    "moderate"
+   ],
+   [
+    "walk",
+    0.2,
+    "expert"
+   ],
+   [
+    "surgery",
+    0.1,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Pushing up with the arms in the first weeks"
+  ],
+  "knock": [
+   [
+    "mus:sternocostal_head_of_pectoralis_major",
+    "lessuse",
+    0.3,
+    "weak"
+   ],
+   [
+    "mus:diaphragm",
+    "lessuse",
+    0.25,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "up_costo",
+   "up_ribbruise",
+   "up_ribfrac"
+  ],
+  "src": []
+ },
+ {
+  "id": "up_xiph",
+  "n": "Sore tip of the breastbone",
+  "med": "Xiphodynia",
+  "area": "upperback",
+  "st": [
+   "bon:xiphoid",
+   "car:costal_cartilage",
+   "mus:rectus_abdominis",
+   "mus:diaphragm"
+  ],
+  "kind": "bone",
+  "freq": 1.5,
+  "who": {
+   "child": 0.1,
+   "teen": 0.4,
+   "young": 0.9,
+   "mid": 1.4,
+   "fifty": 1.2,
+   "old": 0.7,
+   "f": 1.2
+  },
+  "risk": {
+   "wh.lifter": 1.8,
+   "wh.manual": 1.4,
+   "wh.rower": 2
+  },
+  "where": {
+   "breastbone": 0.82,
+   "abs": 0.28,
+   "chest-lower": 0.3
+  },
+  "f": {
+   "sp.finger": 0.85,
+   "sp.chest": 0.15,
+   "sp.shoulderblade": 0.1,
+   "si.bony": 0.85,
+   "si.lump": 0.4,
+   "si.swell": 0.13,
+   "on.gradual": 0.55,
+   "on.lift": 0.2,
+   "on.fall": 0.15,
+   "on.sudden": 0.1,
+   "on.load": 0.2,
+   "on.ill": 0.06,
+   "ti.weeks": 0.4,
+   "ti.long": 0.45,
+   "ti.new": 0.15,
+   "ti.comesgoes": 0.45,
+   "ti.night": 0.1,
+   "ti.stress": 0.15,
+   "fe.sharp": 0.5,
+   "fe.ache": 0.6,
+   "fe.pressure": 0.22,
+   "wo.press": 0.96,
+   "wo.bend": 0.65,
+   "wo.situp": 0.5,
+   "wo.lift": 0.42,
+   "wo.twisttrunk": 0.35,
+   "wo.meals": 0.3,
+   "wo.cough": 0.32,
+   "wo.breath": 0.22,
+   "wo.exert": 0.03,
+   "ge.bellypain": 0.18
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "The small tip under the breastbone is irritated, often by bending, a lift or a blow. Many people only then notice that this hard tip is a normal part of the body.",
+  "time": [
+   3,
+   26
+  ],
+  "helps": [
+   [
+    "doctor",
+    0.4,
+    "expert"
+   ],
+   [
+    "watch",
+    0.4,
+    "expert"
+   ],
+   [
+    "teach",
+    0.4,
+    "expert"
+   ],
+   [
+    "antiinf",
+    0.25,
+    "weak"
+   ],
+   [
+    "injection",
+    0.35,
+    "weak"
+   ],
+   [
+    "load_less",
+    0.25,
+    "expert"
+   ],
+   [
+    "heat",
+    0.1,
+    "expert"
+   ],
+   [
+    "surgery",
+    0.1,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Pressing on the tip again and again"
+  ],
+  "knock": [
+   [
+    "mus:rectus_abdominis",
+    "sore",
+    0.15,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "up_costo",
+   "be_ulcer",
+   "be_epigastric",
+   "be_gall"
+  ],
+  "src": []
+ },
+ {
+  "id": "up_catch",
+  "n": "Sudden chest stitch in young people",
+  "med": "Precordial catch syndrome",
+  "area": "upperback",
+  "st": [
+   "mus:external_intercostal",
+   "org:pleura"
+  ],
+  "kind": "pain-system",
+  "freq": 5,
+  "who": {
+   "child": 8,
+   "teen": 11,
+   "young": 0.7,
+   "mid": 0.1,
+   "fifty": 0.03,
+   "old": 0.01
+  },
+  "where": {
+   "chest-lower": 0.85,
+   "ribs": 0.28,
+   "breastbone": 0.12
+  },
+  "f": {
+   "on.sudden": 0.85,
+   "on.posture": 0.5,
+   "on.gradual": 0.03,
+   "on.load": 0.03,
+   "on.lift": 0.01,
+   "on.fall": 0.01,
+   "on.ill": 0.02,
+   "ti.comesgoes": 0.95,
+   "ti.before": 0.85,
+   "ti.minutes": 0.72,
+   "ti.constant": 0.01,
+   "ti.long": 0.62,
+   "ti.new": 0.15,
+   "ti.weeks": 0.23,
+   "ti.night": 0.02,
+   "ti.nextday": 0.02,
+   "fe.sharp": 0.95,
+   "fe.catch": 0.35,
+   "fe.ache": 0.06,
+   "sp.finger": 0.85,
+   "sp.none": 0.92,
+   "sp.both": 0.01,
+   "si.bony": 0.06,
+   "si.muscle": 0.06,
+   "si.swell": 0.01,
+   "wo.breath": 0.9,
+   "wo.press": 0.06,
+   "wo.sit": 0.55,
+   "wo.cough": 0.13,
+   "wo.twisttrunk": 0.06,
+   "wo.exert": 0.03,
+   "wo.push": 0.02,
+   "ge.breathless": 0.04,
+   "ge.fever": 0.01
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "A needle-like stitch near the heart that comes at rest, stops deep breaths and is gone within a few minutes. It is harmless and children and teenagers grow out of it.",
+  "time": [
+   1,
+   52
+  ],
+  "helps": [
+   [
+    "teach",
+    0.7,
+    "expert"
+   ],
+   [
+    "watch",
+    0.6,
+    "expert"
+   ],
+   [
+    "breathing",
+    0.25,
+    "expert"
+   ],
+   [
+    "doctor",
+    0.3,
+    "expert"
+   ],
+   [
+    "painkill",
+    0.0,
+    "expert"
+   ],
+   [
+    "antiinf",
+    0.0,
+    "expert"
+   ],
+   [
+    "injection",
+    0.0,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Stopping sport because of it"
+  ],
+  "knock": [],
+  "alike": [
+   "up_costo",
+   "Heart pain",
+   "Collapsed lung"
+  ],
+  "src": [
+   [
+    "Precordial catch syndrome, 2003",
+    "https://pubmed.ncbi.nlm.nih.gov/12602711/"
+   ]
+  ]
+ }
+]

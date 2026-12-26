@@ -1,0 +1,755 @@
+[
+ {
+  "id": "PMC8916200",
+  "title": "A Case of Chronic Deep Infrapatellar Bursitis Complicated by Patellar Tendinopathy and its Evaluation With Musculoskeletal Ultrasound",
+  "year": 2022,
+  "lic": "CC BY",
+  "area": "knee",
+  "age": 32,
+  "sex": "f",
+  "who": [],
+  "where": {
+   "kneebelow": 1,
+   "kneecap": 1
+  },
+  "side": "left",
+  "yes": [
+   "on.fall",
+   "ti.long",
+   "ti.comesgoes",
+   "ti.worsening",
+   "fe.ache",
+   "wo.kneel",
+   "wo.bendknee",
+   "wo.straightknee",
+   "wo.press",
+   "si.swell",
+   "si.red",
+   "si.warm",
+   "si.fullfree",
+   "sp.finger",
+   "si.tendon"
+  ],
+  "no": [
+   "wh.kneeler",
+   "wh.jumper",
+   "ge.fever",
+   "fe.catch"
+  ],
+  "text": "A 32-year-old woman fell off a bike a year ago and scraped the front of her left knee. For the last ten months a dull ache, about 5 out of 10, has come and gone at the front of that knee, just below and to the outer side of the kneecap. She managed it with painkillers and nobody could name it. Now it is there more often. Kneeling, heavy work, and bending or straightening the knee right to the end all hurt. Beside the old scar there is a small puffy patch that is a little pink and warm, and one spot there is quite sore when pressed. She has never had a job on her knees.",
+  "dx": "Deep infrapatellar bursitis with irritation of the patellar tendon",
+  "accept": [
+   "infrapatellar bursitis",
+   "deep infrapatellar bursa inflammation",
+   "patellar tendinopathy with bursitis"
+  ],
+  "group": "bursa or tendon pain below the kneecap",
+  "how": "ultrasound and relief after an injection into the bursa",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "One guided steroid injection, ice, then stretching and slow thigh strengthening; nearly free of symptoms at three months.",
+  "weeks": 12
+ },
+ {
+  "id": "PMC11550630",
+  "title": "Substantial medial para-meniscal cyst with a complex meniscal tear: A case report",
+  "year": 2024,
+  "lic": "CC BY-NC-ND",
+  "area": "knee",
+  "age": 28,
+  "sex": "m",
+  "who": [],
+  "where": {
+   "kneein": 1
+  },
+  "side": "left",
+  "yes": [
+   "on.fall",
+   "on.gradual",
+   "ti.long",
+   "ti.worsening",
+   "wo.stairsup",
+   "wo.stairsdown",
+   "si.lump",
+   "si.swell",
+   "si.jointline",
+   "wo.press",
+   "si.short"
+  ],
+  "no": [
+   "si.red",
+   "si.warm",
+   "ge.fever",
+   "si.kneeloose",
+   "fe.numb"
+  ],
+  "text": "A 28-year-old man hurt his left knee playing cricket a year ago. For eight months he has had pain on the inner side with a swelling that started small and has slowly grown to about the size of a small egg. It is firm, does not slide about, and is neither red nor hot. The whole knee is a bit puffy too. Going up and down stairs is the worst. Pressing right along the inner joint gap is sore and he cannot quite bend the knee as far as the other one. The knee does not feel loose. He is otherwise well.",
+  "dx": "Tear of the medial meniscus with a parameniscal cyst",
+  "accept": [
+   "medial meniscus tear",
+   "meniscal cyst",
+   "parameniscal cyst",
+   "torn cartilage of the knee"
+  ],
+  "group": "cartilage problem inside the knee",
+  "how": "MRI and keyhole surgery",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "Keyhole trimming of the tear and removal of the cyst, then strengthening; full use of the knee at three months.",
+  "weeks": 12
+ },
+ {
+  "id": "PMC12974987",
+  "title": "Hoffa's Fat Pad Ganglion Cyst Causing Infrapatellar Impingement in a Collegiate Athlete: A Report of a Rare Case",
+  "year": 2026,
+  "lic": "CC BY",
+  "area": "knee",
+  "age": 19,
+  "sex": "m",
+  "who": [
+   "wh.jumper"
+  ],
+  "where": {
+   "kneebelow": 1
+  },
+  "side": "right",
+  "yes": [
+   "on.gradual",
+   "ti.weeks",
+   "ti.worsening",
+   "fe.ache",
+   "wo.straightknee",
+   "wo.run",
+   "wo.squat",
+   "wo.jump",
+   "wo.press",
+   "si.short",
+   "sp.deep"
+  ],
+  "no": [
+   "on.fall",
+   "on.twist",
+   "fe.giveway",
+   "fe.catch",
+   "si.swell",
+   "si.kneeloose",
+   "be.antiinf",
+   "fe.numb"
+  ],
+  "text": "A 19-year-old college basketball player has had a dull ache just below the right kneecap for two months, and it is getting worse. There was no injury, and the knee does not lock or give way. Running, squats, jumping and above all straightening the leg bring it on, and the last few degrees of straightening are now missing. It is a little sore when he presses beside the tendon below the kneecap. The knee is not swollen. Anti-inflammatory tablets, physiotherapy and training less have hardly changed it.",
+  "dx": "Ganglion cyst in Hoffa's fat pad with infrapatellar impingement",
+  "accept": [
+   "Hoffa fat pad ganglion",
+   "infrapatellar fat pad cyst",
+   "Hoffa fat pad impingement",
+   "fat pad syndrome"
+  ],
+  "group": "problem in the fat pad below the kneecap",
+  "how": "MRI and keyhole removal",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": "patellofemoral pain syndrome",
+  "fix": "Keyhole removal of the cyst; full movement, no pain and back to full sport.",
+  "weeks": null
+ },
+ {
+  "id": "PMC9975902",
+  "title": "Beyond Gonarthrosis in the Elderly: A Case Report of Subchondral Insufficiency Fracture of the Knee",
+  "year": 2023,
+  "lic": "CC BY",
+  "area": "knee",
+  "age": 83,
+  "sex": "f",
+  "who": [
+   "ge.diabetes",
+   "ge.heavy",
+   "wh.inactive"
+  ],
+  "where": {
+   "kneein": 1
+  },
+  "side": "right",
+  "yes": [
+   "on.sudden",
+   "ti.long",
+   "fe.severe",
+   "wo.walk",
+   "wo.stand",
+   "wo.press",
+   "si.jointline",
+   "si.limp",
+   "si.short",
+   "wo.bendknee",
+   "wo.straightknee"
+  ],
+  "no": [
+   "on.fall",
+   "on.twist",
+   "si.swell",
+   "si.red",
+   "si.warm"
+  ],
+  "text": "An 83-year-old woman with diabetes and a larger body had a very strong pain start all at once on the inner side of her right knee, without any fall or twist. That was fifteen months ago and it is still 8 out of 10. Standing and walking make it far worse, so she uses a crutch and needs someone beside her, and she needs help with daily chores. She holds the knee slightly bent. The inner joint line is sore to press, it hurts when someone else moves the knee, and it neither bends nor straightens all the way. It is not swollen, red or hot.",
+  "dx": "Subchondral insufficiency fracture of the knee (inner thigh bone end)",
+  "accept": [
+   "spontaneous osteonecrosis of the knee",
+   "SIFK",
+   "SONK",
+   "insufficiency fracture of the medial femoral condyle",
+   "stress fracture of the knee"
+  ],
+  "group": "weak or damaged bone in the knee",
+  "how": "MRI after a nearly normal X-ray",
+  "urgent": 1,
+  "ordinary": true,
+  "first_wrong": "knee osteoarthritis",
+  "fix": "Weight taken off the leg, walking training in water and medicine; pain only partly better and she was sent to a surgeon.",
+  "weeks": 26
+ },
+ {
+  "id": "PMC12706499",
+  "title": "The Surgical Treatment of Plantar Fibromatosis With Multiple Large Nodules on the Medial Aspect of the Left Sole With No Recurrence at the Five-Year Follow-Up",
+  "year": 2025,
+  "lic": "CC BY",
+  "area": "foot",
+  "age": 32,
+  "sex": "f",
+  "who": [],
+  "where": {
+   "arch": 1,
+   "sole": 1
+  },
+  "side": "left",
+  "yes": [
+   "ti.long",
+   "si.lump",
+   "wo.walk",
+   "wo.risechair",
+   "wo.firststeps",
+   "wo.press",
+   "si.limp",
+   "si.stretchhurt",
+   "si.skin",
+   "si.short"
+  ],
+  "no": [
+   "on.fall",
+   "be.antiinf",
+   "be.stretch",
+   "fe.numb",
+   "wo.nothing"
+  ],
+  "text": "A 32-year-old woman has had sore lumps in the hollow of her left sole for six months. She can feel three of them under the skin, in a row along the inner side of the arch, and the skin over the biggest has gone hard. Walking hurts, most of all in the first steps after sitting, and she limps. Bending the toes up pulls on the sore band. The lumps hurt when pressed. She did not injure the foot and the other foot is fine. Tablets, stretching, insoles and physiotherapy did nothing over half a year.",
+  "dx": "Plantar fibromatosis",
+  "accept": [
+   "Ledderhose disease",
+   "plantar fibroma",
+   "plantar fascia fibromatosis"
+  ],
+  "group": "growth in the tissue under the foot",
+  "how": "ultrasound, operation and tissue test",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "The lumps and part of the band were cut out; pain-free without a limp at three months, no return in five years.",
+  "weeks": 12
+ },
+ {
+  "id": "PMC10508435",
+  "title": "Partial isolated tear of the popliteus tendon following an in-car traffic accident: A rare cause of knee pain: A CARE-compliant case report",
+  "year": 2023,
+  "lic": "CC BY",
+  "area": "knee",
+  "age": 49,
+  "sex": "f",
+  "who": [],
+  "where": {
+   "kneeback": 1,
+   "kneeout": 1
+  },
+  "side": "right",
+  "yes": [
+   "on.fall",
+   "ti.long",
+   "ti.worsening",
+   "wo.stand",
+   "wo.walk",
+   "wo.press",
+   "wo.bendknee",
+   "si.fullfree",
+   "sp.wide"
+  ],
+  "no": [
+   "si.kneeloose",
+   "fe.catch",
+   "si.swell",
+   "be.antiinf",
+   "ti.before"
+  ],
+  "text": "A 49-year-old woman was in a head-on car crash two years ago. Her neck, back and elbow got all the attention; she said her right knee hurt as well, but the X-ray looked fine. The pain began at the back outer corner of the knee and after half a year had spread over the whole knee. It is about 4 out of 10, worse with standing and walking, and tablets do not control it. Pressing the back outer corner is clearly sore, and bending the knee right to the end hurts. The knee is steady and does not lock. She never had knee trouble before the crash.",
+  "dx": "Partial tear of the popliteus tendon",
+  "accept": [
+   "popliteus tendon injury",
+   "popliteus strain",
+   "popliteus tendinopathy"
+  ],
+  "group": "injury at the back outer corner of the knee",
+  "how": "MRI after a normal X-ray",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": "nothing found on X-ray, painkillers only",
+  "fix": "Three strengthening sessions a week; pain halved at three months and almost gone at six.",
+  "weeks": 26
+ },
+ {
+  "id": "PMC13835446",
+  "title": "Complete avulsion of the proximal hamstring tendon in a young gymnast: a case report",
+  "year": 2026,
+  "lic": "CC BY-NC",
+  "area": "thigh",
+  "age": 17,
+  "sex": "f",
+  "who": [
+   "wh.dancer"
+  ],
+  "where": {
+   "hamstring-semitendinosus": 1,
+   "sitbone": 1
+  },
+  "side": "left",
+  "yes": [
+   "on.sudden",
+   "ti.new",
+   "fe.sharp",
+   "fe.severe",
+   "si.swell",
+   "wo.press",
+   "si.stretchhurt",
+   "si.muscle",
+   "on.stretchhard"
+  ],
+  "no": [
+   "on.gradual",
+   "sp.both",
+   "fe.numb"
+  ],
+  "text": "A 17-year-old gymnast felt a sudden sharp pain high at the back of the left thigh in the middle of an exercise. It is swollen and extremely tender up there, close to the bone she sits on, and stretching the back of the leg hurts a lot. The day before nothing was wrong.",
+  "dx": "Complete tear of the hamstring tendons off the sit bone",
+  "accept": [
+   "proximal hamstring avulsion",
+   "hamstring tendon rupture",
+   "hamstring tear at the ischial tuberosity"
+  ],
+  "group": "torn hamstring",
+  "how": "MRI and operation",
+  "urgent": 2,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "The tendons were sewn back within ten days, then a brace and stepwise training; normal walking at 10 weeks and gymnastics again at 26 weeks.",
+  "weeks": 26
+ },
+ {
+  "id": "PMC13552143",
+  "title": "Proximal Hamstring-Related Sciatic Nerve Entrapment Presenting as Recurrent Hamstring Strain in a Professional Footballer: A Case Report",
+  "year": 2026,
+  "lic": "CC BY-NC",
+  "area": "thigh",
+  "age": 33,
+  "sex": "m",
+  "who": [
+   "wh.kicker"
+  ],
+  "where": {
+   "hamstring-semitendinosus": 1,
+   "sitbone": 1
+  },
+  "side": "unknown",
+  "yes": [
+   "ti.long",
+   "ti.before",
+   "ti.comesgoes",
+   "sp.deep",
+   "sp.buttock",
+   "wo.run",
+   "wo.sprint",
+   "si.slump",
+   "wo.press",
+   "fe.tight"
+  ],
+  "no": [
+   "on.pop",
+   "si.bruise",
+   "si.wkham",
+   "si.wkfootup",
+   "si.dent",
+   "ge.weightloss",
+   "ge.bladder"
+  ],
+  "text": "A 33-year-old professional footballer pulled the back of his thigh in a match and was back after eight weeks. Since then a deep pain in the back of that thigh keeps returning. In twelve months he has been stopped three times for what everyone called another pull, yet there was never a new pop, a bruise or a dent. Strength work, massage and injections helped only briefly. Sitting slumped with the leg stretched out brings on exactly his pain, and pressing deep near the bone he sits on hurts inside the buttock. Strength in the leg is normal.",
+  "dx": "Sciatic nerve entrapment near the hamstring origin",
+  "accept": [
+   "hamstring syndrome",
+   "sciatic nerve irritation at the sit bone",
+   "deep gluteal syndrome",
+   "proximal hamstring-related sciatic neuropathy"
+  ],
+  "group": "nerve pain in the back of the thigh, not a muscle tear",
+  "how": "MRI with a healed muscle, nerve tension test, and lasting relief after treating the nerve",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": "recurrent hamstring strain",
+  "fix": "Hands-on work to free the nerve; pain gone at once and he played without trouble for 14 months.",
+  "weeks": 5
+ },
+ {
+  "id": "PMC11097943",
+  "title": "Acute Compartment Syndrome in a Football Player With Quadriceps Contusion and Successful Return to Sport: A Case Report",
+  "year": 2024,
+  "lic": "CC BY-NC-ND",
+  "area": "thigh",
+  "age": 17,
+  "sex": "m",
+  "who": [
+   "wh.contact"
+  ],
+  "where": {
+   "quad-rectus-femoris": 1,
+   "quad-vastus-medialis": 1
+  },
+  "side": "right",
+  "yes": [
+   "on.fall",
+   "ti.new",
+   "ti.worsening",
+   "fe.severe",
+   "fe.burn",
+   "fe.ache",
+   "fe.tingle",
+   "si.swell",
+   "si.noload",
+   "si.numbpatch",
+   "si.stretchhurt",
+   "wo.bendknee",
+   "wo.press",
+   "fe.pressure",
+   "si.short"
+  ],
+  "no": [
+   "ti.before",
+   "wo.straightknee",
+   "be.antiinf",
+   "be.rest"
+  ],
+  "text": "A 17-year-old was hit on the front of the right thigh, just above the knee, in an American football game last night. He played on for a bit, then had to stop. He rested it overnight with crutches and ibuprofen, but today it is much worse: burning, stinging and aching all through the front of the thigh, with pins and needles further down the leg. The thigh is swollen and as hard as wood. The skin on the outer front of the thigh and the inner lower leg feels dull. Even when someone else gently bends the knee a little the pain is unbearable, though straightening it is fine. He cannot put any weight on it.",
+  "dx": "Acute compartment syndrome of the thigh after a blow",
+  "accept": [
+   "thigh compartment syndrome",
+   "compartment syndrome of the anterior thigh",
+   "quadriceps contusion with compartment syndrome"
+  ],
+  "group": "dangerous swelling pressure in a muscle",
+  "how": "pressure measured in the muscle and emergency operation",
+  "urgent": 3,
+  "ordinary": false,
+  "first_wrong": null,
+  "fix": "Emergency opening of the muscle sheath, then early movement and strengthening; back to sport at 12 weeks.",
+  "weeks": 12
+ },
+ {
+  "id": "PMC13062347",
+  "title": "40-Year-Old Male with Medial Gastrocnemius Tear after Adderall (Amphetamine/Dextroamphetamine) Use: A Case Report",
+  "year": 2026,
+  "lic": "CC BY-NC",
+  "area": "calf",
+  "age": 40,
+  "sex": "m",
+  "who": [
+   "ge.heavy",
+   "ge.rash"
+  ],
+  "where": {
+   "calves": 1
+  },
+  "side": "unknown",
+  "yes": [
+   "on.sudden",
+   "on.woke",
+   "ti.new",
+   "fe.cramp",
+   "ti.night",
+   "si.swell",
+   "si.bruise",
+   "si.muscle",
+   "wo.press",
+   "wo.footup",
+   "si.stretchhurt",
+   "ti.improving",
+   "wo.straightknee"
+  ],
+  "no": [
+   "on.sprint",
+   "ti.before",
+   "ge.smoke",
+   "si.wkheelraise",
+   "ge.clot"
+  ],
+  "text": "A 40-year-old man with a larger body and psoriasis was woken by a violent cramp in his calf that held on for about fifteen minutes. He had not done anything hard in the days before. A month earlier he had started a daily stimulant tablet for attention problems. The next day the calf was more painful, swollen and bruised along the inner side. Pulling the foot up hurts, much more when the knee is straight. The inner upper belly of the calf is sore to press, but squeezing it still makes the foot move. After some days it is slowly settling.",
+  "dx": "Tear of the inner calf muscle (medial gastrocnemius)",
+  "accept": [
+   "gastrocnemius tear",
+   "calf strain",
+   "tennis leg",
+   "torn calf muscle"
+  ],
+  "group": "torn calf muscle",
+  "how": "physical exam, a clear scan for clots, and recovery",
+  "urgent": 2,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "The tablet was stopped; rest, ice, leg up and anti-inflammatory tablets, and it was already improving.",
+  "weeks": null
+ },
+ {
+  "id": "PMC8500391",
+  "title": "Gastrocnemius Recession for the Treatment of Tibialis Anterior Tendinopathy",
+  "year": 2019,
+  "lic": "CC BY-NC",
+  "area": "ankle",
+  "age": 51,
+  "sex": "m",
+  "who": [
+   "wh.kicker"
+  ],
+  "where": {
+   "anklefront": 1,
+   "anklein": 1
+  },
+  "side": "both",
+  "yes": [
+   "sp.both",
+   "on.gradual",
+   "ti.long",
+   "ti.worsening",
+   "si.swell",
+   "wo.press",
+   "wo.footup",
+   "si.resist",
+   "si.lump",
+   "si.tendon",
+   "fe.severe"
+  ],
+  "no": [
+   "on.fall",
+   "be.support"
+  ],
+  "text": "A 51-year-old man who skates as an ice hockey referee has had nine months of growing pain and swelling at the front and inner side of both ankles. Skating is the worst and he has started to turn down games. Pulling the foot up against his hand brings on the pain, and pressing across the front of the ankle is sore on both sides. On the right he can feel a small knot, about a centimetre, in the cord that lifts the foot. His calves are very short. Arch supports, stretching, strengthening and later a boot did not help, and it now reaches 8 out of 10.",
+  "dx": "Tibialis anterior tendinopathy, both sides",
+  "accept": [
+   "tibialis anterior tendinosis",
+   "anterior tibial tendinitis",
+   "tibialis anterior tendinitis"
+  ],
+  "group": "tendon pain at the front of the ankle",
+  "how": "MRI, and relief after the calf was lengthened",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "An operation to lengthen the tight calf; skating again at eight weeks and nearly no pain at ten months.",
+  "weeks": 8
+ },
+ {
+  "id": "PMC13750469",
+  "title": "Chronic Traumatic Tibialis Posterior Tendon Rupture in an Adolescent With Progressive Planovalgus Deformity: A Case Report",
+  "year": 2026,
+  "lic": "CC BY",
+  "area": "foot",
+  "age": 13,
+  "sex": "m",
+  "who": [],
+  "where": {
+   "arch": 1,
+   "anklein": 1
+  },
+  "side": "unknown",
+  "yes": [
+   "on.fall",
+   "on.twist",
+   "ti.long",
+   "si.flatfoot",
+   "si.shape",
+   "si.wkheelraise",
+   "si.activeonly",
+   "fe.nopain",
+   "si.fullfree",
+   "ti.worsening"
+  ],
+  "no": [
+   "on.gradual",
+   "si.stuck",
+   "fe.numb",
+   "wo.press",
+   "si.bony"
+  ],
+  "text": "A 13-year-old boy fell and his foot was forced outward and turned. In the months after, the arch of that foot sank until it was flat on the floor, the heel leaned outward and the front of the foot pointed away from the midline. It does not hurt. Seen from behind, more toes show on that side than on the other. He cannot rise on his toes on that foot alone. He cannot turn the sole inward by himself, but someone else can move the foot everywhere without pain and can push the arch back into shape. He was not flat-footed before.",
+  "dx": "Old complete rupture of the tibialis posterior tendon with flat foot",
+  "accept": [
+   "posterior tibial tendon rupture",
+   "posterior tibial tendon dysfunction",
+   "adult-type acquired flatfoot from tendon tear"
+  ],
+  "group": "the tendon that holds up the arch has failed",
+  "how": "MRI and operation",
+  "urgent": 1,
+  "ordinary": false,
+  "first_wrong": null,
+  "fix": "Heel bone correction and a tendon transfer; arch held and full activity at nearly four years.",
+  "weeks": 52
+ },
+ {
+  "id": "PMC13366247",
+  "title": "Endoscopic excision for posterior ankle impingement secondary to chronic fragmented os trigonum fracture: a case report",
+  "year": 2026,
+  "lic": "CC BY",
+  "area": "ankle",
+  "age": 31,
+  "sex": "f",
+  "who": [
+   "wh.runner"
+  ],
+  "where": {
+   "achilles": 1,
+   "ankles": 1
+  },
+  "side": "right",
+  "yes": [
+   "on.gradual",
+   "ti.long",
+   "ti.worsening",
+   "wo.sprint",
+   "wo.run",
+   "wo.jump",
+   "wo.tiptoe",
+   "wo.press",
+   "sp.deep",
+   "be.rest"
+  ],
+  "no": [
+   "on.fall",
+   "on.twist",
+   "fe.numb",
+   "be.antiinf"
+  ],
+  "text": "A 31-year-old sports teacher has had pain deep at the back of the right ankle for over a year. It crept in with no injury. Sprinting, running uphill, jumping and anything that points the foot fully down set it off. Rest helps a bit, but it returns as soon as she trains again and she has given up her sport. When someone else pushes her foot down as far as it goes, that is exactly the pain. It is sore to press in the hollow just in front of the big heel tendon, not on the tendon. The ankle feels firm. Three months of rest, tablets, a brace and physiotherapy made little difference.",
+  "dx": "Posterior ankle impingement from a broken extra bone (os trigonum)",
+  "accept": [
+   "os trigonum syndrome",
+   "posterior ankle impingement syndrome",
+   "os trigonum fracture"
+  ],
+  "group": "pinching at the back of the ankle",
+  "how": "X-ray, MRI and keyhole removal",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "Keyhole removal of the bone pieces; pain gone in three weeks and full sport at three months.",
+  "weeks": 12
+ },
+ {
+  "id": "PMC13552030",
+  "title": "Dynamic Vascular Imaging Unveils Popliteal Artery Entrapment Syndrome in an Atypical Patient: A Case Report",
+  "year": 2026,
+  "lic": "CC BY",
+  "area": "calf",
+  "age": 39,
+  "sex": "f",
+  "who": [],
+  "where": {
+   "calves": 1
+  },
+  "side": "left",
+  "yes": [
+   "ti.long",
+   "ti.worsening",
+   "ti.distance",
+   "ti.minutes",
+   "wo.walkfar",
+   "wo.stairsdown",
+   "wo.footup",
+   "fe.cramp",
+   "fe.heavy",
+   "be.rest",
+   "wo.walk"
+  ],
+  "no": [
+   "sp.both",
+   "si.pale",
+   "ge.smoke",
+   "ge.diabetes"
+  ],
+  "text": "A healthy 39-year-old woman has had a cramping, heavy pain in the left calf for ten years. It arrives when she walks a long way or goes down stairs and settles when she stops. She has had several scans, always lying still, and nothing was ever found. It is slowly getting worse and now limits her days. Pulling the foot up firmly brings on the same cramp in the calf. At rest the foot looks and feels normal. The right leg has no trouble at all.",
+  "dx": "Popliteal artery entrapment syndrome",
+  "accept": [
+   "popliteal artery entrapment",
+   "artery squeezed behind the knee",
+   "functional popliteal artery entrapment"
+  ],
+  "group": "a leg artery that is squeezed or narrowed",
+  "how": "ultrasound and artery X-ray while pulling the foot up, then operation",
+  "urgent": 1,
+  "ordinary": false,
+  "first_wrong": null,
+  "fix": "Surgeons freed the artery from a tight band and calf muscle; her pain with walking went.",
+  "weeks": null
+ },
+ {
+  "id": "PMC13651762",
+  "title": "Bilateral Lower Extremity Chronic Exertional Compartment Syndrome With Recurrent Symptoms After Prior Fasciotomy: A Case Report",
+  "year": 2026,
+  "lic": "CC BY",
+  "area": "shin",
+  "age": 24,
+  "sex": "f",
+  "who": [
+   "wh.stander"
+  ],
+  "where": {
+   "tibialis": 1
+  },
+  "side": "both",
+  "yes": [
+   "sp.both",
+   "ti.long",
+   "wo.run",
+   "wo.stand",
+   "ti.distance",
+   "fe.cramp",
+   "fe.tight",
+   "fe.numb",
+   "fe.tingle",
+   "ti.nextday",
+   "be.rest",
+   "wo.press",
+   "fe.severe"
+  ],
+  "no": [
+   "be.shoesoff",
+   "si.red"
+  ],
+  "text": "A woman in her twenties has had tight, cramping pain in the front of both lower legs since she played sports at school, always worse on the right. People called it shin splints. Now it also comes at work after about two hours on her feet, now and then her toes go numb or tingle, and even a light bump on the shin is unpleasant. When she runs on a treadmill it climbs to 8 out of 10 within ten minutes. Resting makes the pain and the tingling fade, though a bad spell can carry into the next day. New shoes, insoles and physiotherapy did not help.",
+  "dx": "Chronic exertional compartment syndrome of both lower legs",
+  "accept": [
+   "exertional compartment syndrome",
+   "CECS",
+   "exercise-induced compartment syndrome"
+  ],
+  "group": "leg pain that comes with exercise because of pressure or blood flow",
+  "how": "pressure in the muscles measured before and after running, no stress fracture on scans",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": "shin splints",
+  "fix": "The muscle sheaths were opened on both sides; exercise pain went away and she returned to normal days, though some cramping came back years later.",
+  "weeks": 12
+ }
+]

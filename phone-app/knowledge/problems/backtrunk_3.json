@@ -1,0 +1,2370 @@
+[
+ {
+  "id": "lb_sacral_stress",
+  "n": "Stress crack in the sacrum of runners",
+  "med": "Sacral fatigue fracture",
+  "area": "lowback",
+  "st": [
+   "bon:sacrum",
+   "jnt:sacroiliac",
+   "mus:gluteus_maximus"
+  ],
+  "kind": "bone",
+  "freq": 0.8,
+  "who": {
+   "child": 0.1,
+   "teen": 2,
+   "young": 2.6,
+   "mid": 0.9,
+   "fifty": 0.3,
+   "old": 0.1,
+   "f": 2.4
+  },
+  "risk": {
+   "wh.runner": 9,
+   "wh.jumper": 2.5,
+   "ge.missedperiods": 12,
+   "ge.badeating": 9,
+   "ge.thinbones": 4,
+   "ge.postbirth": 5
+  },
+  "where": {
+   "sacrum": 0.85,
+   "gluteal-maximus": 0.5,
+   "lower-back": 0.2,
+   "groin": 0.1
+  },
+  "f": {
+   "on.load": 0.72,
+   "on.gradual": 0.7,
+   "on.sudden": 0.13,
+   "on.fall": 0.02,
+   "on.lift": 0.03,
+   "ti.new": 0.13,
+   "ti.weeks": 0.68,
+   "ti.long": 0.19,
+   "ti.worsening": 0.62,
+   "ti.worsewith": 0.72,
+   "ti.nextday": 0.6,
+   "ti.night": 0.22,
+   "ti.warmsup": 0.06,
+   "ti.mornshort": 0.08,
+   "sp.finger": 0.5,
+   "sp.both": 0.1,
+   "sp.buttock": 0.5,
+   "sp.groin": 0.15,
+   "sp.belowknee": 0.03,
+   "si.bony": 0.72,
+   "si.limp": 0.4,
+   "wo.run": 0.92,
+   "wo.jump": 0.75,
+   "wo.oneleg": 0.65,
+   "wo.walkfar": 0.5,
+   "wo.sit": 0.22,
+   "wo.bend": 0.12,
+   "wo.cough": 0.05,
+   "be.rest": 0.8,
+   "be.move": 0.05
+  },
+  "tests": [],
+  "urgent": 1,
+  "why": "The bone at the base of the spine took more running than it could rebuild. It heals with a real break from impact, and eating enough is part of the cure.",
+  "time": [
+   8,
+   20
+  ],
+  "helps": [
+   [
+    "doctor",
+    0.7,
+    "expert"
+   ],
+   [
+    "protect",
+    0.6,
+    "expert"
+   ],
+   [
+    "load_less",
+    0.6,
+    "expert"
+   ],
+   [
+    "fuel",
+    0.5,
+    "weak"
+   ],
+   [
+    "load_plan",
+    0.6,
+    "expert"
+   ],
+   [
+    "strong_slow",
+    0.3,
+    "expert"
+   ],
+   [
+    "medicine",
+    0.15,
+    "weak"
+   ],
+   [
+    "manip",
+    -0.4,
+    "expert"
+   ],
+   [
+    "antiinf",
+    0.0,
+    "expert"
+   ],
+   [
+    "injection",
+    -0.3,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Running through this pain"
+  ],
+  "knock": [
+   [
+    "mus:gluteus_maximus",
+    "weak",
+    0.3,
+    "weak"
+   ],
+   [
+    "mus:gluteus_medius",
+    "weak",
+    0.3,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "lb_si",
+   "lb_spondylolysis",
+   "Deep gluteal syndrome",
+   "lb_disc"
+  ],
+  "src": [
+   [
+    "Sacral stress fractures in long-distance runners, 2000",
+    "https://pubmed.ncbi.nlm.nih.gov/10701616/"
+   ],
+   [
+    "Sacral stress fractures: an unusual cause of low back pain in an athlete, 2002",
+    "https://pubmed.ncbi.nlm.nih.gov/11840118/"
+   ]
+  ]
+ },
+ {
+  "id": "lb_sacral_frail",
+  "n": "Cracked sacrum from thin bones",
+  "med": "Sacral insufficiency fracture",
+  "area": "lowback",
+  "st": [
+   "bon:sacrum",
+   "jnt:sacroiliac"
+  ],
+  "kind": "bone",
+  "freq": 1.8,
+  "who": {
+   "child": 0.0,
+   "teen": 0.01,
+   "young": 0.03,
+   "mid": 0.12,
+   "fifty": 0.9,
+   "old": 4.3,
+   "f": 3
+  },
+  "risk": {
+   "ge.thinbones": 9,
+   "ge.steroid": 7,
+   "ge.cancer": 5,
+   "ge.menopause": 1.6
+  },
+  "where": {
+   "sacrum": 0.85,
+   "gluteal-maximus": 0.5,
+   "lower-back": 0.35,
+   "groin": 0.2,
+   "hipfront": 0.1
+  },
+  "f": {
+   "on.sudden": 0.42,
+   "on.fall": 0.3,
+   "on.gradual": 0.28,
+   "on.lift": 0.06,
+   "on.load": 0.06,
+   "ti.new": 0.32,
+   "ti.weeks": 0.55,
+   "ti.long": 0.13,
+   "ti.constant": 0.3,
+   "ti.night": 0.4,
+   "ti.nightturn": 0.6,
+   "ti.worsening": 0.3,
+   "ti.mornshort": 0.1,
+   "fe.severe": 0.5,
+   "sp.both": 0.42,
+   "sp.buttock": 0.55,
+   "sp.groin": 0.25,
+   "sp.belowknee": 0.06,
+   "si.bony": 0.75,
+   "si.noload": 0.32,
+   "si.limp": 0.62,
+   "wo.stand": 0.75,
+   "wo.walk": 0.85,
+   "wo.risechair": 0.72,
+   "wo.sit": 0.45,
+   "wo.oneleg": 0.6,
+   "wo.rollbed": 0.72,
+   "wo.cough": 0.15,
+   "be.lie": 0.68,
+   "be.move": 0.03,
+   "ge.weightloss": 0.02
+  },
+  "tests": [],
+  "urgent": 2,
+  "why": "Bone that has become thin cracked at the base of the spine, sometimes without any fall. It usually heals over months, and the thin bones need their own treatment.",
+  "time": [
+   8,
+   24
+  ],
+  "helps": [
+   [
+    "doctor",
+    0.8,
+    "expert"
+   ],
+   [
+    "medicine",
+    0.5,
+    "moderate"
+   ],
+   [
+    "protect",
+    0.35,
+    "weak"
+   ],
+   [
+    "walk",
+    0.35,
+    "weak"
+   ],
+   [
+    "strong_light",
+    0.3,
+    "weak"
+   ],
+   [
+    "control",
+    0.35,
+    "weak"
+   ],
+   [
+    "painkill",
+    0.25,
+    "weak"
+   ],
+   [
+    "surgery",
+    0.15,
+    "weak"
+   ],
+   [
+    "manip",
+    -0.6,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Pushing through it without a scan"
+  ],
+  "knock": [
+   [
+    "mus:gluteus_medius",
+    "weak",
+    0.4,
+    "weak"
+   ],
+   [
+    "lb_compress",
+    "raises",
+    0.4,
+    "moderate"
+   ],
+   [
+    "mus:gluteus_maximus",
+    "weak",
+    0.35,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "lb_si",
+   "lb_tumour",
+   "lb_stenosis",
+   "Hip fracture"
+  ],
+  "src": [
+   [
+    "Sacral insufficiency fracture, 2004",
+    "https://pubmed.ncbi.nlm.nih.gov/15483007/"
+   ]
+  ]
+ },
+ {
+  "id": "lb_tail_fall",
+  "n": "Bruised or cracked tailbone",
+  "med": "Traumatic coccydynia",
+  "area": "lowback",
+  "st": [
+   "bon:coccyx",
+   "jnt:sacrococcygeal",
+   "lig:sacrococcygeal",
+   "mus:coccygeus"
+  ],
+  "kind": "bone",
+  "freq": 7,
+  "who": {
+   "child": 0.4,
+   "teen": 0.9,
+   "young": 1.2,
+   "mid": 1.2,
+   "fifty": 1.0,
+   "old": 0.8,
+   "f": 2.5
+  },
+  "risk": {
+   "ge.postbirth": 2,
+   "wh.contact": 1.5
+  },
+  "where": {
+   "tailbone": 0.96,
+   "sacrum": 0.1,
+   "pelvicfloor": 0.06
+  },
+  "f": {
+   "on.fall": 0.82,
+   "on.pop": 0.06,
+   "on.gradual": 0.06,
+   "on.posture": 0.04,
+   "on.sudden": 0.04,
+   "ti.new": 0.42,
+   "ti.weeks": 0.42,
+   "ti.long": 0.16,
+   "ti.improving": 0.45,
+   "ti.night": 0.12,
+   "fe.sharp": 0.62,
+   "fe.ache": 0.6,
+   "si.bony": 0.92,
+   "si.bruise": 0.25,
+   "si.swell": 0.15,
+   "si.lump": 0.03,
+   "sp.finger": 0.85,
+   "sp.none": 0.85,
+   "sp.belowknee": 0.01,
+   "wo.sit": 0.93,
+   "wo.risechair": 0.72,
+   "wo.press": 0.92,
+   "wo.lieonit": 0.4,
+   "wo.bend": 0.22,
+   "wo.cough": 0.13,
+   "wo.walk": 0.1,
+   "wo.arch": 0.1,
+   "be.standwalk": 0.72,
+   "be.sitbend": 0.15,
+   "ge.fever": 0.01
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "A hard landing bruised or cracked the tailbone. It is sore to sit on, sometimes for weeks to months, and mostly heals without a cast or an operation.",
+  "time": [
+   4,
+   16
+  ],
+  "helps": [
+   [
+    "watch",
+    0.5,
+    "moderate"
+   ],
+   [
+    "setup",
+    0.4,
+    "moderate"
+   ],
+   [
+    "cold",
+    0.2,
+    "expert"
+   ],
+   [
+    "antiinf",
+    0.25,
+    "weak"
+   ],
+   [
+    "habit",
+    0.35,
+    "expert"
+   ],
+   [
+    "teach",
+    0.3,
+    "expert"
+   ],
+   [
+    "pelvicfloor",
+    0.2,
+    "weak"
+   ],
+   [
+    "injection",
+    0.3,
+    "weak"
+   ],
+   [
+    "manip",
+    0.15,
+    "weak"
+   ],
+   [
+    "surgery",
+    0.1,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Hard seats and long sitting without a wedge cushion"
+  ],
+  "knock": [
+   [
+    "mus:coccygeus",
+    "tight",
+    0.4,
+    "weak"
+   ],
+   [
+    "mus:gluteus_maximus",
+    "sore",
+    0.2,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "lb_tail_slow",
+   "lb_si",
+   "lb_sacral_frail"
+  ],
+  "src": [
+   [
+    "Contemporary management of coccydynia, 2026",
+    "https://pubmed.ncbi.nlm.nih.gov/42097750/"
+   ],
+   [
+    "Causes and mechanisms of common coccydynia: role of body mass index and coccygeal trauma, 2000",
+    "https://pubmed.ncbi.nlm.nih.gov/11145819/"
+   ]
+  ]
+ },
+ {
+  "id": "lb_tail_slow",
+  "n": "Tailbone pain that stays or creeps in",
+  "med": "Persistent or non-traumatic coccydynia",
+  "area": "lowback",
+  "st": [
+   "jnt:sacrococcygeal",
+   "bon:coccyx",
+   "mus:coccygeus",
+   "mus:iliococcygeus",
+   "mus:pubococcygeus"
+  ],
+  "kind": "joint",
+  "freq": 6,
+  "who": {
+   "child": 0.1,
+   "teen": 0.5,
+   "young": 1.1,
+   "mid": 1.4,
+   "fifty": 1.1,
+   "old": 0.6,
+   "f": 3.2
+  },
+  "risk": {
+   "ge.heavy": 2,
+   "ge.postbirth": 5,
+   "wh.cyclist": 1.6,
+   "wh.desk": 1.3,
+   "wh.driver": 1.5
+  },
+  "where": {
+   "tailbone": 0.95,
+   "sacrum": 0.12,
+   "pelvicfloor": 0.15,
+   "gluteal-maximus": 0.08
+  },
+  "f": {
+   "on.gradual": 0.72,
+   "on.posture": 0.32,
+   "on.fall": 0.1,
+   "on.repeat": 0.13,
+   "on.sudden": 0.06,
+   "ti.new": 0.03,
+   "ti.weeks": 0.17,
+   "ti.long": 0.8,
+   "ti.improving": 0.08,
+   "ti.constant": 0.13,
+   "ti.nextday": 0.3,
+   "ti.night": 0.1,
+   "fe.ache": 0.75,
+   "fe.sharp": 0.42,
+   "si.bony": 0.8,
+   "si.bruise": 0.01,
+   "si.swell": 0.03,
+   "si.lump": 0.04,
+   "sp.finger": 0.78,
+   "sp.none": 0.72,
+   "wo.sit": 0.94,
+   "wo.risechair": 0.68,
+   "wo.press": 0.85,
+   "wo.bend": 0.1,
+   "wo.cough": 0.06,
+   "wo.walk": 0.06,
+   "wo.arch": 0.05,
+   "be.standwalk": 0.75,
+   "be.sitbend": 0.2,
+   "ge.fever": 0.01
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "The tailbone joint is irritated and gets no rest while you sit. A cushion with a gap, standing breaks and calm pelvic floor muscles are the first steps.",
+  "time": [
+   12,
+   78
+  ],
+  "helps": [
+   [
+    "setup",
+    0.35,
+    "moderate"
+   ],
+   [
+    "habit",
+    0.35,
+    "expert"
+   ],
+   [
+    "pelvicfloor",
+    0.3,
+    "weak"
+   ],
+   [
+    "teach",
+    0.3,
+    "expert"
+   ],
+   [
+    "shockwave",
+    0.3,
+    "weak"
+   ],
+   [
+    "injection",
+    0.35,
+    "weak"
+   ],
+   [
+    "manip",
+    0.2,
+    "weak"
+   ],
+   [
+    "antiinf",
+    0.2,
+    "weak"
+   ],
+   [
+    "stretch",
+    0.15,
+    "weak"
+   ],
+   [
+    "surgery",
+    0.35,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Sitting for hours on a hard or very soft seat"
+  ],
+  "knock": [
+   [
+    "mus:coccygeus",
+    "tight",
+    0.5,
+    "weak"
+   ],
+   [
+    "mus:pubococcygeus",
+    "tight",
+    0.4,
+    "weak"
+   ],
+   [
+    "mus:gluteus_maximus",
+    "sore",
+    0.2,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "lb_tail_fall",
+   "lb_pilonidal",
+   "Pelvic floor muscle pain",
+   "lb_tumour"
+  ],
+  "src": [
+   [
+    "Contemporary management of coccydynia, 2026",
+    "https://pubmed.ncbi.nlm.nih.gov/42097750/"
+   ],
+   [
+    "Causes and mechanisms of common coccydynia: role of body mass index and coccygeal trauma, 2000",
+    "https://pubmed.ncbi.nlm.nih.gov/11145819/"
+   ]
+  ]
+ },
+ {
+  "id": "lb_pilonidal",
+  "n": "Sore cyst above the buttock crease",
+  "med": "Pilonidal abscess",
+  "area": "lowback",
+  "st": [
+   "sys:skin",
+   "fas:natal_cleft"
+  ],
+  "kind": "skin",
+  "freq": 2.5,
+  "who": {
+   "child": 0.1,
+   "teen": 2.4,
+   "young": 2.5,
+   "mid": 0.7,
+   "fifty": 0.2,
+   "old": 0.05,
+   "f": 0.4
+  },
+  "risk": {
+   "ge.heavy": 1.5,
+   "wh.driver": 1.8,
+   "ge.family": 2,
+   "wh.desk": 1.2
+  },
+  "where": {
+   "tailbone": 0.85,
+   "sacrum": 0.35,
+   "gluteal-maximus": 0.15
+  },
+  "f": {
+   "si.lump": 0.82,
+   "si.red": 0.7,
+   "si.warm": 0.55,
+   "si.swell": 0.78,
+   "si.skin": 0.4,
+   "si.bony": 0.04,
+   "si.bruise": 0.02,
+   "fe.throb": 0.52,
+   "fe.sharp": 0.35,
+   "fe.pressure": 0.4,
+   "ti.new": 0.72,
+   "ti.weeks": 0.2,
+   "ti.long": 0.08,
+   "ti.before": 0.42,
+   "ti.worsening": 0.6,
+   "ti.constant": 0.42,
+   "ti.night": 0.35,
+   "on.gradual": 0.55,
+   "on.sudden": 0.3,
+   "on.fall": 0.02,
+   "on.lift": 0.01,
+   "on.posture": 0.15,
+   "wo.sit": 0.85,
+   "wo.press": 0.92,
+   "wo.touch": 0.32,
+   "wo.risechair": 0.2,
+   "wo.bend": 0.13,
+   "wo.cough": 0.03,
+   "sp.finger": 0.85,
+   "be.standwalk": 0.32,
+   "ge.fever": 0.13
+  },
+  "tests": [],
+  "urgent": 2,
+  "why": "Hairs grew into the skin at the top of the buttock crease and the spot got infected. A doctor usually opens and cleans it, which gives fast relief.",
+  "time": [
+   1,
+   8
+  ],
+  "helps": [
+   [
+    "doctor",
+    0.9,
+    "expert"
+   ],
+   [
+    "surgery",
+    0.8,
+    "strong"
+   ],
+   [
+    "medicine",
+    0.15,
+    "weak"
+   ],
+   [
+    "painkill",
+    0.25,
+    "weak"
+   ],
+   [
+    "heat",
+    0.1,
+    "expert"
+   ],
+   [
+    "press",
+    -0.5,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Squeezing it yourself"
+  ],
+  "knock": [],
+  "alike": [
+   "lb_tail_slow",
+   "lb_tail_fall"
+  ],
+  "src": [
+   [
+    "Clinical practice guidelines for the management of pilonidal disease, American Society of Colon and Rectal Surgeons, 2019",
+    "https://pubmed.ncbi.nlm.nih.gov/30640830/"
+   ]
+  ]
+ },
+ {
+  "id": "lb_axspa",
+  "n": "Back pain from an overactive immune system",
+  "med": "Axial spondyloarthritis",
+  "area": "lowback",
+  "st": [
+   "jnt:sacroiliac",
+   "jnt:lumbar_facet",
+   "lig:spinal_entheses",
+   "sys:immune"
+  ],
+  "kind": "immune",
+  "freq": 10,
+  "who": {
+   "child": 0.1,
+   "teen": 1.2,
+   "young": 2.2,
+   "mid": 1.3,
+   "fifty": 0.45,
+   "old": 0.15,
+   "f": 0.8
+  },
+  "risk": {
+   "ge.rash": 6,
+   "ge.eye": 25,
+   "ge.bowel": 6,
+   "ge.family": 6,
+   "ge.smoke": 1.3
+  },
+  "where": {
+   "sacrum": 0.62,
+   "lower-back": 0.7,
+   "gluteal-maximus": 0.45,
+   "spinemid": 0.22,
+   "chest-lower": 0.08,
+   "heel": 0.08
+  },
+  "f": {
+   "ti.mornlong": 0.68,
+   "ti.mornshort": 0.15,
+   "ti.warmsup": 0.75,
+   "ti.night": 0.62,
+   "ti.long": 0.95,
+   "ti.new": 0.01,
+   "ti.weeks": 0.04,
+   "ti.comesgoes": 0.42,
+   "ti.constant": 0.2,
+   "on.gradual": 0.88,
+   "on.lift": 0.02,
+   "on.sudden": 0.03,
+   "on.posture": 0.06,
+   "be.move": 0.78,
+   "be.rest": 0.08,
+   "be.lie": 0.06,
+   "be.antiinf": 0.68,
+   "be.heat": 0.4,
+   "sp.both": 0.55,
+   "sp.buttock": 0.6,
+   "sp.moves": 0.3,
+   "sp.many": 0.32,
+   "sp.belowknee": 0.04,
+   "fe.stiff": 0.85,
+   "wo.bend": 0.22,
+   "wo.lift": 0.22,
+   "wo.sit": 0.42,
+   "wo.cough": 0.06,
+   "ge.tired": 0.55,
+   "ge.sleepbad": 0.6
+  },
+  "tests": [
+   {
+    "t": "Two of four: over 30 minutes stiff in the morning, better with exercise not rest, awake in the second half of the night, pain changing buttock",
+    "x": "self",
+    "sens": 0.7,
+    "spec": 0.81,
+    "src": 0
+   }
+  ],
+  "urgent": 1,
+  "why": "The immune system irritates the places where the spine and pelvis join. It typically starts before 45 with long morning stiffness and gets better with moving, and good medicines exist.",
+  "time": [
+   12,
+   104
+  ],
+  "helps": [
+   [
+    "doctor",
+    0.8,
+    "strong"
+   ],
+   [
+    "antiinf",
+    0.6,
+    "strong"
+   ],
+   [
+    "medicine",
+    0.7,
+    "strong"
+   ],
+   [
+    "range",
+    0.4,
+    "strong"
+   ],
+   [
+    "strong_slow",
+    0.35,
+    "moderate"
+   ],
+   [
+    "aerobic",
+    0.35,
+    "moderate"
+   ],
+   [
+    "smoke_stop",
+    0.3,
+    "moderate"
+   ],
+   [
+    "teach",
+    0.3,
+    "moderate"
+   ],
+   [
+    "walk",
+    0.25,
+    "weak"
+   ],
+   [
+    "injection",
+    0.2,
+    "weak"
+   ],
+   [
+    "massage_hands",
+    0.1,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Long rest in bed",
+   "Waiting years before you ask for blood tests and a scan"
+  ],
+  "knock": [
+   [
+    "jnt:thoracic_spine",
+    "stiff",
+    0.4,
+    "strong"
+   ],
+   [
+    "jnt:costovertebral",
+    "stiff",
+    0.35,
+    "moderate"
+   ],
+   [
+    "jnt:hip",
+    "stiff",
+    0.25,
+    "moderate"
+   ],
+   [
+    "ten:achilles",
+    "sore",
+    0.25,
+    "moderate"
+   ],
+   [
+    "up_compress",
+    "raises",
+    0.2,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "lb_morning",
+   "lb_si",
+   "lb_modic",
+   "lb_long"
+  ],
+  "src": [
+   [
+    "Inflammatory back pain in ankylosing spondylitis: a reassessment of the clinical history, 2006",
+    "https://pubmed.ncbi.nlm.nih.gov/16447233/"
+   ],
+   [
+    "New criteria for inflammatory back pain in patients with chronic back pain (ASAS), 2009",
+    "https://pubmed.ncbi.nlm.nih.gov/19147614/"
+   ],
+   [
+    "ASAS-EULAR recommendations for the management of axial spondyloarthritis: 2022 update",
+    "https://pubmed.ncbi.nlm.nih.gov/36270658/"
+   ]
+  ]
+ },
+ {
+  "id": "lb_infect",
+  "n": "Infection in the spine",
+  "med": "Vertebral osteomyelitis, discitis",
+  "area": "lowback",
+  "st": [
+   "dsc:l4l5",
+   "bon:lumbar_vertebra",
+   "sys:immune"
+  ],
+  "kind": "infection",
+  "freq": 0.4,
+  "who": {
+   "child": 0.4,
+   "teen": 0.2,
+   "young": 0.3,
+   "mid": 0.7,
+   "fifty": 1.4,
+   "old": 2.4,
+   "f": 0.6
+  },
+  "risk": {
+   "ge.diabetes": 3,
+   "on.surgery": 7,
+   "on.injection": 5,
+   "ge.steroid": 5,
+   "ge.cancer": 2.5
+  },
+  "where": {
+   "spinelow": 0.75,
+   "lower-back": 0.5,
+   "spinemid": 0.25
+  },
+  "f": {
+   "ti.constant": 0.72,
+   "ti.night": 0.72,
+   "ti.worsening": 0.75,
+   "ti.new": 0.22,
+   "ti.weeks": 0.65,
+   "ti.long": 0.13,
+   "ti.improving": 0.02,
+   "ti.comesgoes": 0.05,
+   "ti.mornshort": 0.12,
+   "on.gradual": 0.62,
+   "on.sudden": 0.2,
+   "on.ill": 0.3,
+   "on.lift": 0.06,
+   "on.fall": 0.05,
+   "fe.severe": 0.5,
+   "fe.ache": 0.75,
+   "fe.throb": 0.22,
+   "si.bony": 0.7,
+   "sp.deep": 0.6,
+   "sp.both": 0.4,
+   "sp.buttock": 0.2,
+   "sp.belowknee": 0.12,
+   "wo.everything": 0.5,
+   "wo.rollbed": 0.62,
+   "wo.risechair": 0.55,
+   "wo.press": 0.6,
+   "be.lie": 0.2,
+   "be.rest": 0.15,
+   "be.move": 0.03,
+   "be.nothing": 0.42,
+   "ge.fever": 0.48,
+   "ge.nightsweat": 0.32,
+   "ge.tired": 0.55,
+   "ge.weightloss": 0.22
+  },
+  "tests": [],
+  "urgent": 3,
+  "why": "Bacteria have settled in a disc or back bone, often carried there by the blood. It is rare, but constant pain with fever needs blood tests and a scan within a day or so.",
+  "time": [
+   8,
+   26
+  ],
+  "helps": [
+   [
+    "emergency",
+    0.7,
+    "expert"
+   ],
+   [
+    "doctor",
+    0.9,
+    "strong"
+   ],
+   [
+    "medicine",
+    0.9,
+    "strong"
+   ],
+   [
+    "brace",
+    0.15,
+    "weak"
+   ],
+   [
+    "surgery",
+    0.4,
+    "moderate"
+   ],
+   [
+    "strong_light",
+    0.2,
+    "weak"
+   ],
+   [
+    "manip",
+    -1.0,
+    "expert"
+   ],
+   [
+    "injection",
+    -0.8,
+    "expert"
+   ],
+   [
+    "massage_hands",
+    -0.3,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Waiting it out when you also feel ill",
+   "Manual treatment of the spine"
+  ],
+  "knock": [
+   [
+    "bon:lumbar_vertebra",
+    "weak",
+    0.5,
+    "strong"
+   ],
+   [
+    "mus:multifidus_lumborum",
+    "weak",
+    0.4,
+    "weak"
+   ],
+   [
+    "lb_epidural",
+    "raises",
+    0.5,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "lb_tumour",
+   "lb_modic",
+   "lb_compress",
+   "lb_kidinf"
+  ],
+  "src": [
+   [
+    "IDSA clinical practice guidelines for the diagnosis and treatment of native vertebral osteomyelitis in adults, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/26229122/"
+   ],
+   [
+    "Pyogenic vertebral osteomyelitis: a systematic review of clinical characteristics, 2009",
+    "https://pubmed.ncbi.nlm.nih.gov/18550153/"
+   ]
+  ]
+ },
+ {
+  "id": "lb_epidural",
+  "n": "Abscess pressing on the spinal nerves",
+  "med": "Spinal epidural abscess",
+  "area": "lowback",
+  "st": [
+   "nrv:cauda_equina",
+   "nrv:spinal_cord",
+   "sys:immune"
+  ],
+  "kind": "infection",
+  "freq": 0.06,
+  "who": {
+   "child": 0.2,
+   "teen": 0.3,
+   "young": 0.5,
+   "mid": 1.0,
+   "fifty": 1.5,
+   "old": 1.8,
+   "f": 0.6
+  },
+  "risk": {
+   "ge.diabetes": 3.5,
+   "on.injection": 12,
+   "on.surgery": 7,
+   "ge.steroid": 4
+  },
+  "where": {
+   "spinelow": 0.65,
+   "lower-back": 0.5,
+   "spinemid": 0.4,
+   "neck:back": 0.12
+  },
+  "f": {
+   "fe.severe": 0.72,
+   "fe.throb": 0.22,
+   "ti.constant": 0.8,
+   "ti.worsening": 0.85,
+   "ti.new": 0.62,
+   "ti.weeks": 0.35,
+   "ti.long": 0.03,
+   "ti.night": 0.72,
+   "ti.improving": 0.01,
+   "on.ill": 0.32,
+   "on.gradual": 0.4,
+   "on.sudden": 0.32,
+   "on.lift": 0.03,
+   "ge.fever": 0.62,
+   "ge.nightsweat": 0.3,
+   "ge.tired": 0.5,
+   "ge.bothlegs": 0.38,
+   "ge.bladder": 0.3,
+   "ge.saddle": 0.2,
+   "ge.unsteady": 0.32,
+   "fe.weak": 0.42,
+   "fe.numb": 0.35,
+   "fe.electric": 0.3,
+   "sp.ribs": 0.2,
+   "sp.belowknee": 0.3,
+   "wo.everything": 0.55,
+   "be.lie": 0.1,
+   "be.move": 0.02,
+   "si.bony": 0.65
+  },
+  "tests": [],
+  "urgent": 3,
+  "why": "Pus has collected next to the nerves in the spine. Back pain with fever or weak legs is an emergency, because fast treatment protects the nerves.",
+  "time": [
+   8,
+   52
+  ],
+  "helps": [
+   [
+    "emergency",
+    1.0,
+    "expert"
+   ],
+   [
+    "medicine",
+    0.8,
+    "strong"
+   ],
+   [
+    "surgery",
+    0.8,
+    "strong"
+   ],
+   [
+    "manip",
+    -1.0,
+    "expert"
+   ],
+   [
+    "injection",
+    -1.0,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Waiting until tomorrow when the legs get weak"
+  ],
+  "knock": [
+   [
+    "nrv:spinal_cord",
+    "numb",
+    0.6,
+    "strong"
+   ],
+   [
+    "nrv:cauda_equina",
+    "numb",
+    0.6,
+    "strong"
+   ]
+  ],
+  "alike": [
+   "lb_infect",
+   "Cauda equina syndrome",
+   "lb_tumour"
+  ],
+  "src": [
+   [
+    "Spinal epidural abscess: a meta-analysis of 915 patients, 2000",
+    "https://pubmed.ncbi.nlm.nih.gov/11153548/"
+   ]
+  ]
+ },
+ {
+  "id": "lb_tumour",
+  "n": "Cancer that has spread to the spine",
+  "med": "Spinal metastasis",
+  "area": "lowback",
+  "st": [
+   "bon:lumbar_vertebra",
+   "bon:thoracic_vertebra"
+  ],
+  "kind": "tumour",
+  "freq": 2,
+  "who": {
+   "child": 0.1,
+   "teen": 0.05,
+   "young": 0.1,
+   "mid": 0.55,
+   "fifty": 1.7,
+   "old": 2.7
+  },
+  "risk": {
+   "ge.cancer": 22,
+   "ge.smoke": 1.8
+  },
+  "where": {
+   "spinelow": 0.55,
+   "lower-back": 0.5,
+   "spinemid": 0.35,
+   "sacrum": 0.2,
+   "trap-lower": 0.15
+  },
+  "f": {
+   "ti.constant": 0.58,
+   "ti.night": 0.72,
+   "ti.worsening": 0.75,
+   "ti.improving": 0.02,
+   "ti.comesgoes": 0.1,
+   "ti.new": 0.12,
+   "ti.weeks": 0.58,
+   "ti.long": 0.3,
+   "ti.before": 0.1,
+   "ti.mornshort": 0.13,
+   "on.gradual": 0.78,
+   "on.sudden": 0.12,
+   "on.lift": 0.05,
+   "on.fall": 0.03,
+   "fe.ache": 0.7,
+   "fe.severe": 0.42,
+   "sp.deep": 0.65,
+   "sp.ribs": 0.14,
+   "sp.belowknee": 0.15,
+   "sp.many": 0.2,
+   "si.bony": 0.6,
+   "wo.nothing": 0.32,
+   "wo.rollbed": 0.42,
+   "wo.bend": 0.22,
+   "be.lie": 0.1,
+   "be.rest": 0.1,
+   "be.move": 0.04,
+   "be.nothing": 0.5,
+   "ge.tired": 0.55,
+   "ge.weightloss": 0.28,
+   "ge.nightsweat": 0.12,
+   "ge.fever": 0.05
+  },
+  "tests": [],
+  "urgent": 2,
+  "why": "Cancer cells from another place have settled in the bone. This is rare, but new back pain after cancer, or pain that grows week by week also at night, needs a scan soon.",
+  "time": [
+   8,
+   104
+  ],
+  "helps": [
+   [
+    "doctor",
+    0.9,
+    "expert"
+   ],
+   [
+    "emergency",
+    0.3,
+    "expert"
+   ],
+   [
+    "medicine",
+    0.7,
+    "strong"
+   ],
+   [
+    "surgery",
+    0.4,
+    "moderate"
+   ],
+   [
+    "strong_light",
+    0.2,
+    "weak"
+   ],
+   [
+    "manip",
+    -1.0,
+    "expert"
+   ],
+   [
+    "massage_hands",
+    0.0,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Waiting for weeks when you have had cancer",
+   "A quick thrust on the spine"
+  ],
+  "knock": [
+   [
+    "bon:lumbar_vertebra",
+    "weak",
+    0.6,
+    "strong"
+   ],
+   [
+    "lb_compress",
+    "raises",
+    0.5,
+    "strong"
+   ],
+   [
+    "nrv:spinal_cord",
+    "numb",
+    0.15,
+    "strong"
+   ]
+  ],
+  "alike": [
+   "lb_infect",
+   "lb_compress",
+   "lb_myeloma",
+   "lb_long"
+  ],
+  "src": [
+   [
+    "Diagnostic utility of red flags for detecting spinal malignancies in patients with low back pain: scoping review, 2025",
+    "https://pubmed.ncbi.nlm.nih.gov/41156041/"
+   ],
+   [
+    "Red flags to screen for malignancy and fracture in patients with low back pain: systematic review, 2013",
+    "https://pubmed.ncbi.nlm.nih.gov/24335669/"
+   ],
+   [
+    "Prevalence of and screening for serious spinal pathology in patients presenting to primary care with acute low back pain, 2009",
+    "https://pubmed.ncbi.nlm.nih.gov/19790051/"
+   ]
+  ]
+ },
+ {
+  "id": "lb_myeloma",
+  "n": "Bone marrow cancer with back pain",
+  "med": "Multiple myeloma",
+  "area": "lowback",
+  "st": [
+   "bon:lumbar_vertebra",
+   "bon:thoracic_vertebra",
+   "bon:ribs",
+   "sys:marrow"
+  ],
+  "kind": "tumour",
+  "freq": 0.3,
+  "who": {
+   "child": 0.0,
+   "teen": 0.0,
+   "young": 0.02,
+   "mid": 0.3,
+   "fifty": 1.4,
+   "old": 3.6,
+   "f": 0.7
+  },
+  "risk": {
+   "ge.thinbones": 4,
+   "ge.family": 1.5
+  },
+  "where": {
+   "spinelow": 0.45,
+   "lower-back": 0.5,
+   "spinemid": 0.35,
+   "ribs": 0.25
+  },
+  "f": {
+   "ti.long": 0.52,
+   "ti.weeks": 0.42,
+   "ti.new": 0.06,
+   "ti.worsening": 0.62,
+   "ti.constant": 0.4,
+   "ti.night": 0.4,
+   "ti.improving": 0.03,
+   "ti.mornshort": 0.15,
+   "on.gradual": 0.75,
+   "on.sudden": 0.18,
+   "on.lift": 0.1,
+   "on.ill": 0.15,
+   "sp.many": 0.52,
+   "sp.both": 0.35,
+   "sp.moves": 0.25,
+   "sp.ribs": 0.2,
+   "sp.belowknee": 0.05,
+   "fe.ache": 0.78,
+   "fe.severe": 0.32,
+   "fe.weak": 0.35,
+   "si.bony": 0.65,
+   "wo.rollbed": 0.42,
+   "wo.lift": 0.42,
+   "wo.breath": 0.15,
+   "be.nothing": 0.3,
+   "be.rest": 0.28,
+   "ge.tired": 0.8,
+   "ge.weightloss": 0.28,
+   "ge.fever": 0.12,
+   "ge.breathless": 0.2,
+   "ge.nightsweat": 0.08
+  },
+  "tests": [],
+  "urgent": 2,
+  "why": "Cells in the bone marrow grow out of control and make bones thin and sore in several places. A simple blood test can point to it, so ask when pain and tiredness go together.",
+  "time": [
+   12,
+   104
+  ],
+  "helps": [
+   [
+    "doctor",
+    0.9,
+    "expert"
+   ],
+   [
+    "medicine",
+    0.8,
+    "strong"
+   ],
+   [
+    "strong_light",
+    0.3,
+    "weak"
+   ],
+   [
+    "walk",
+    0.3,
+    "weak"
+   ],
+   [
+    "surgery",
+    0.2,
+    "weak"
+   ],
+   [
+    "manip",
+    -1.0,
+    "expert"
+   ],
+   [
+    "antiinf",
+    -0.4,
+    "moderate"
+   ]
+  ],
+  "avoid": [
+   "Taking anti-inflammatory tablets for weeks without a blood test"
+  ],
+  "knock": [
+   [
+    "lb_compress",
+    "raises",
+    0.6,
+    "strong"
+   ],
+   [
+    "up_ribfrail",
+    "raises",
+    0.3,
+    "moderate"
+   ],
+   [
+    "sys:immune",
+    "weak",
+    0.5,
+    "strong"
+   ]
+  ],
+  "alike": [
+   "lb_tumour",
+   "lb_compress",
+   "lb_sens"
+  ],
+  "src": [
+   [
+    "Quantifying the risk of multiple myeloma from symptoms reported in primary care patients: case-control study, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/25624306/"
+   ],
+   [
+    "Diagnostic utility of red flags for detecting spinal malignancies in patients with low back pain: scoping review, 2025",
+    "https://pubmed.ncbi.nlm.nih.gov/41156041/"
+   ]
+  ]
+ },
+ {
+  "id": "lb_preg",
+  "n": "Low back pain in pregnancy",
+  "med": "Pregnancy-related lumbar pain",
+  "area": "lowback",
+  "st": [
+   "mus:multifidus_lumborum",
+   "mus:iliocostalis_lumborum",
+   "jnt:lumbar_facet"
+  ],
+  "kind": "joint",
+  "freq": 9,
+  "who": {
+   "child": 0.0,
+   "teen": 0.3,
+   "young": 2.4,
+   "mid": 1.1,
+   "fifty": 0.0,
+   "old": 0.0,
+   "f": 1.92
+  },
+  "risk": {
+   "ge.pregnant": 48,
+   "wh.stander": 1.3,
+   "wh.parent": 1.4,
+   "wh.manual": 1.3
+  },
+  "where": {
+   "lower-back": 0.85,
+   "spinelow": 0.35,
+   "sacrum": 0.2
+  },
+  "f": {
+   "on.gradual": 0.82,
+   "on.lift": 0.05,
+   "on.sudden": 0.05,
+   "on.posture": 0.2,
+   "ti.new": 0.15,
+   "ti.weeks": 0.68,
+   "ti.long": 0.17,
+   "ti.before": 0.5,
+   "ti.endday": 0.6,
+   "ti.worsening": 0.3,
+   "ti.night": 0.32,
+   "ti.mornshort": 0.22,
+   "sp.none": 0.75,
+   "sp.buttock": 0.15,
+   "sp.groin": 0.05,
+   "sp.both": 0.5,
+   "sp.wide": 0.55,
+   "sp.belowknee": 0.02,
+   "fe.ache": 0.8,
+   "fe.tight": 0.55,
+   "fe.sharp": 0.2,
+   "wo.stand": 0.6,
+   "wo.bend": 0.55,
+   "wo.lift": 0.5,
+   "wo.oneleg": 0.12,
+   "wo.stairsup": 0.13,
+   "wo.rollbed": 0.32,
+   "wo.sit": 0.42,
+   "wo.openlegs": 0.06,
+   "wo.cough": 0.06,
+   "be.lie": 0.45,
+   "be.heat": 0.4,
+   "si.bony": 0.06
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "The growing belly changes how the back is loaded and the muscles tire. It usually eases after the birth, and staying active helps now.",
+  "time": [
+   4,
+   30
+  ],
+  "helps": [
+   [
+    "strong_light",
+    0.35,
+    "moderate"
+   ],
+   [
+    "aerobic",
+    0.3,
+    "moderate"
+   ],
+   [
+    "teach",
+    0.3,
+    "moderate"
+   ],
+   [
+    "walk",
+    0.25,
+    "weak"
+   ],
+   [
+    "brace",
+    0.15,
+    "weak"
+   ],
+   [
+    "needle",
+    0.2,
+    "weak"
+   ],
+   [
+    "manip",
+    0.15,
+    "weak"
+   ],
+   [
+    "heat",
+    0.2,
+    "weak"
+   ],
+   [
+    "watch",
+    0.4,
+    "moderate"
+   ],
+   [
+    "painkill",
+    0.1,
+    "weak"
+   ],
+   [
+    "antiinf",
+    -0.4,
+    "strong"
+   ]
+  ],
+  "avoid": [
+   "Anti-inflammatory tablets in pregnancy unless your doctor says so"
+  ],
+  "knock": [
+   [
+    "mus:rectus_abdominis",
+    "weak",
+    0.3,
+    "moderate"
+   ],
+   [
+    "mus:iliocostalis_lumborum",
+    "overload",
+    0.4,
+    "weak"
+   ],
+   [
+    "lb_postbirth",
+    "raises",
+    0.35,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "lb_preg_girdle",
+   "lb_kidinf",
+   "lb_acute"
+  ],
+  "src": [
+   [
+    "Interventions for preventing and treating low-back and pelvic pain during pregnancy, Cochrane review, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/26422811/"
+   ],
+   [
+    "European guidelines for the diagnosis and treatment of pelvic girdle pain, 2008",
+    "https://pubmed.ncbi.nlm.nih.gov/18259783/"
+   ]
+  ]
+ },
+ {
+  "id": "lb_preg_girdle",
+  "n": "Sore pelvis joints in pregnancy",
+  "med": "Pregnancy-related pelvic girdle pain",
+  "area": "lowback",
+  "st": [
+   "jnt:sacroiliac",
+   "jnt:pubic_symphysis",
+   "lig:posterior_sacroiliac",
+   "mus:gluteus_medius"
+  ],
+  "kind": "joint",
+  "freq": 11,
+  "who": {
+   "child": 0.0,
+   "teen": 0.4,
+   "young": 2.5,
+   "mid": 1.0,
+   "fifty": 0.0,
+   "old": 0.0,
+   "f": 1.92
+  },
+  "risk": {
+   "ge.pregnant": 47,
+   "wh.manual": 1.4,
+   "wh.parent": 1.3,
+   "ge.heavy": 1.2
+  },
+  "where": {
+   "sacrum": 0.78,
+   "gluteal-maximus": 0.5,
+   "pubic": 0.35,
+   "groin": 0.28,
+   "lower-back": 0.12
+  },
+  "f": {
+   "on.gradual": 0.75,
+   "on.lift": 0.04,
+   "on.sudden": 0.12,
+   "ti.new": 0.13,
+   "ti.weeks": 0.67,
+   "ti.long": 0.2,
+   "ti.before": 0.35,
+   "ti.worsening": 0.5,
+   "ti.nextday": 0.55,
+   "ti.night": 0.5,
+   "ti.nightturn": 0.6,
+   "ti.mornshort": 0.15,
+   "sp.none": 0.22,
+   "sp.buttock": 0.7,
+   "sp.groin": 0.4,
+   "sp.both": 0.45,
+   "sp.innerthigh": 0.2,
+   "sp.backthigh": 0.3,
+   "sp.belowknee": 0.04,
+   "fe.sharp": 0.6,
+   "si.bony": 0.4,
+   "si.jointline": 0.55,
+   "wo.oneleg": 0.72,
+   "wo.stairsup": 0.7,
+   "wo.rollbed": 0.8,
+   "wo.walkfar": 0.65,
+   "wo.car": 0.6,
+   "wo.openlegs": 0.52,
+   "wo.socks": 0.55,
+   "wo.sit": 0.4,
+   "wo.bend": 0.22,
+   "wo.cough": 0.13,
+   "be.support": 0.3,
+   "be.heat": 0.2
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "The joints of the pelvis carry more and get more give in pregnancy, so loads on one leg hurt. The pelvis is still strong, and in most women the pain fades in the months after birth.",
+  "time": [
+   4,
+   40
+  ],
+  "helps": [
+   [
+    "teach",
+    0.35,
+    "moderate"
+   ],
+   [
+    "strong_light",
+    0.3,
+    "moderate"
+   ],
+   [
+    "brace",
+    0.25,
+    "weak"
+   ],
+   [
+    "control",
+    0.3,
+    "moderate"
+   ],
+   [
+    "needle",
+    0.25,
+    "moderate"
+   ],
+   [
+    "load_plan",
+    0.3,
+    "expert"
+   ],
+   [
+    "mobil_hands",
+    0.2,
+    "weak"
+   ],
+   [
+    "watch",
+    0.4,
+    "moderate"
+   ],
+   [
+    "pelvicfloor",
+    0.2,
+    "weak"
+   ],
+   [
+    "antiinf",
+    -0.4,
+    "strong"
+   ]
+  ],
+  "avoid": [
+   "Long steps, standing on one leg to dress and wide leg moves on sore days"
+  ],
+  "knock": [
+   [
+    "mus:gluteus_medius",
+    "weak",
+    0.35,
+    "moderate"
+   ],
+   [
+    "lb_postbirth",
+    "raises",
+    0.4,
+    "moderate"
+   ],
+   [
+    "mus:pubococcygeus",
+    "tight",
+    0.25,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "lb_preg",
+   "lb_si",
+   "Hip joint pain in pregnancy"
+  ],
+  "src": [
+   [
+    "European guidelines for the diagnosis and treatment of pelvic girdle pain, 2008",
+    "https://pubmed.ncbi.nlm.nih.gov/18259783/"
+   ],
+   [
+    "Interventions for preventing and treating low-back and pelvic pain during pregnancy, Cochrane review, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/26422811/"
+   ],
+   [
+    "Predictors and consequences of long-term pregnancy-related pelvic girdle pain: follow-up study, 2016",
+    "https://pubmed.ncbi.nlm.nih.gov/27406174/"
+   ]
+  ]
+ },
+ {
+  "id": "lb_postbirth",
+  "n": "Back and pelvis pain after birth",
+  "med": "Postpartum lumbopelvic pain",
+  "area": "lowback",
+  "st": [
+   "jnt:sacroiliac",
+   "mus:multifidus_lumborum",
+   "mus:transversus_abdominis",
+   "mus:gluteus_medius"
+  ],
+  "kind": "joint",
+  "freq": 7,
+  "who": {
+   "child": 0.0,
+   "teen": 0.4,
+   "young": 2.6,
+   "mid": 1.0,
+   "fifty": 0.0,
+   "old": 0.0,
+   "f": 1.92
+  },
+  "risk": {
+   "ge.postbirth": 42,
+   "on.birth": 6,
+   "wh.parent": 6,
+   "ge.pregnant": 0.1,
+   "ge.heavy": 1.2
+  },
+  "where": {
+   "lower-back": 0.6,
+   "sacrum": 0.5,
+   "gluteal-maximus": 0.28,
+   "pubic": 0.12
+  },
+  "f": {
+   "on.gradual": 0.5,
+   "on.lift": 0.13,
+   "on.posture": 0.32,
+   "on.load": 0.3,
+   "on.repeat": 0.3,
+   "ti.new": 0.1,
+   "ti.weeks": 0.4,
+   "ti.long": 0.5,
+   "ti.before": 0.55,
+   "ti.improving": 0.35,
+   "ti.worsening": 0.1,
+   "ti.night": 0.2,
+   "ti.mornshort": 0.32,
+   "ti.nextday": 0.4,
+   "sp.none": 0.5,
+   "sp.buttock": 0.32,
+   "sp.groin": 0.12,
+   "sp.both": 0.4,
+   "sp.belowknee": 0.02,
+   "fe.weak": 0.42,
+   "fe.tight": 0.5,
+   "wo.lift": 0.7,
+   "wo.bend": 0.55,
+   "wo.rollbed": 0.4,
+   "wo.oneleg": 0.35,
+   "wo.sit": 0.42,
+   "wo.situp": 0.3,
+   "wo.cough": 0.06,
+   "ge.tired": 0.6,
+   "ge.sleepbad": 0.75,
+   "ge.bladder": 0.03
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "Belly, back and pelvic muscles are still getting strong again while you lift and carry a lot. Building up strength step by step is the main treatment.",
+  "time": [
+   6,
+   40
+  ],
+  "helps": [
+   [
+    "strong_slow",
+    0.4,
+    "moderate"
+   ],
+   [
+    "control",
+    0.35,
+    "moderate"
+   ],
+   [
+    "pelvicfloor",
+    0.25,
+    "moderate"
+   ],
+   [
+    "teach",
+    0.35,
+    "moderate"
+   ],
+   [
+    "walk",
+    0.3,
+    "weak"
+   ],
+   [
+    "load_plan",
+    0.35,
+    "weak"
+   ],
+   [
+    "brace",
+    0.15,
+    "weak"
+   ],
+   [
+    "sleep",
+    0.15,
+    "weak"
+   ],
+   [
+    "mobil_hands",
+    0.15,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Going straight back to heavy lifting or running"
+  ],
+  "knock": [
+   [
+    "mus:transversus_abdominis",
+    "weak",
+    0.4,
+    "moderate"
+   ],
+   [
+    "mus:pubococcygeus",
+    "weak",
+    0.4,
+    "moderate"
+   ],
+   [
+    "mus:gluteus_medius",
+    "weak",
+    0.3,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "lb_si",
+   "be_rectus_gap",
+   "lb_repeat"
+  ],
+  "src": [
+   [
+    "Predictors and consequences of long-term pregnancy-related pelvic girdle pain: follow-up study, 2016",
+    "https://pubmed.ncbi.nlm.nih.gov/27406174/"
+   ],
+   [
+    "European guidelines for the diagnosis and treatment of pelvic girdle pain, 2008",
+    "https://pubmed.ncbi.nlm.nih.gov/18259783/"
+   ]
+  ]
+ },
+ {
+  "id": "lb_teen",
+  "n": "Ordinary back pain in teenagers",
+  "med": "Adolescent non-specific low back pain",
+  "area": "lowback",
+  "st": [
+   "mus:multifidus_lumborum",
+   "mus:iliocostalis_lumborum",
+   "jnt:lumbar_facet"
+  ],
+  "kind": "growth",
+  "freq": 6,
+  "who": {
+   "child": 5,
+   "teen": 15,
+   "young": 0.1,
+   "mid": 0.0,
+   "fifty": 0.0,
+   "old": 0.0,
+   "f": 1.25
+  },
+  "risk": {
+   "wh.dancer": 1.4,
+   "wh.kicker": 1.2,
+   "wh.inactive": 1.2,
+   "ge.family": 1.4
+  },
+  "where": {
+   "lower-back": 0.8,
+   "spinelow": 0.35,
+   "trap-lower": 0.2
+  },
+  "f": {
+   "on.gradual": 0.55,
+   "on.posture": 0.4,
+   "on.load": 0.32,
+   "on.lift": 0.1,
+   "on.sudden": 0.13,
+   "on.fall": 0.05,
+   "ti.new": 0.25,
+   "ti.weeks": 0.35,
+   "ti.long": 0.4,
+   "ti.comesgoes": 0.55,
+   "ti.improving": 0.3,
+   "ti.worsening": 0.08,
+   "ti.nextday": 0.18,
+   "ti.night": 0.06,
+   "ti.mornshort": 0.2,
+   "ti.stress": 0.35,
+   "sp.none": 0.75,
+   "sp.wide": 0.55,
+   "sp.finger": 0.15,
+   "sp.both": 0.55,
+   "sp.buttock": 0.08,
+   "sp.belowknee": 0.01,
+   "wo.sit": 0.62,
+   "wo.bend": 0.45,
+   "wo.arch": 0.25,
+   "wo.lift": 0.35,
+   "wo.run": 0.18,
+   "wo.jump": 0.15,
+   "be.move": 0.5,
+   "be.stretch": 0.35,
+   "ge.sleepbad": 0.35
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "Back pain is common in the teenage years and rarely points to harm. Moving, sleeping well and getting stronger usually settle it.",
+  "time": [
+   2,
+   12
+  ],
+  "helps": [
+   [
+    "teach",
+    0.4,
+    "moderate"
+   ],
+   [
+    "strong_slow",
+    0.35,
+    "weak"
+   ],
+   [
+    "aerobic",
+    0.35,
+    "weak"
+   ],
+   [
+    "habit",
+    0.25,
+    "weak"
+   ],
+   [
+    "sleep",
+    0.2,
+    "weak"
+   ],
+   [
+    "watch",
+    0.5,
+    "moderate"
+   ],
+   [
+    "manip",
+    0.05,
+    "weak"
+   ],
+   [
+    "brace",
+    0.0,
+    "expert"
+   ],
+   [
+    "shoes",
+    0.0,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Stopping all sport without a reason"
+  ],
+  "knock": [
+   [
+    "mus:multifidus_lumborum",
+    "weak",
+    0.15,
+    "weak"
+   ],
+   [
+    "lb_repeat",
+    "raises",
+    0.3,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "lb_spondylolysis",
+   "up_scheuer",
+   "lb_flex"
+  ],
+  "src": [
+   [
+    "Prevalence of low back pain in children and adolescents: a meta-analysis, 2013",
+    "https://pubmed.ncbi.nlm.nih.gov/23351394/"
+   ]
+  ]
+ },
+ {
+  "id": "lb_postop",
+  "n": "Back pain that stays after spine surgery",
+  "med": "Persistent spinal pain syndrome type 2",
+  "area": "lowback",
+  "st": [
+   "mus:multifidus_lumborum",
+   "nrv:l5",
+   "nrv:s1",
+   "jnt:sacroiliac",
+   "sys:central_pain"
+  ],
+  "kind": "pain-system",
+  "freq": 7,
+  "who": {
+   "child": 0.0,
+   "teen": 0.1,
+   "young": 0.5,
+   "mid": 1.3,
+   "fifty": 1.5,
+   "old": 1.2,
+   "f": 1.1
+  },
+  "risk": {
+   "on.surgery": 24,
+   "ge.smoke": 1.6,
+   "ge.heavy": 1.2
+  },
+  "where": {
+   "lower-back": 0.75,
+   "spinelow": 0.45,
+   "gluteal-maximus": 0.38,
+   "calves": 0.25,
+   "sacrum": 0.3
+  },
+  "f": {
+   "ti.long": 0.92,
+   "ti.weeks": 0.07,
+   "ti.new": 0.01,
+   "ti.constant": 0.5,
+   "ti.before": 0.85,
+   "ti.night": 0.42,
+   "ti.nextday": 0.5,
+   "ti.stress": 0.4,
+   "ti.improving": 0.05,
+   "ti.mornshort": 0.4,
+   "on.gradual": 0.4,
+   "on.lift": 0.05,
+   "sp.buttock": 0.5,
+   "sp.backthigh": 0.4,
+   "sp.belowknee": 0.45,
+   "sp.none": 0.2,
+   "fe.burn": 0.42,
+   "fe.numb": 0.4,
+   "fe.tingle": 0.4,
+   "fe.weak": 0.35,
+   "fe.stiff": 0.6,
+   "fe.severe": 0.3,
+   "wo.sit": 0.5,
+   "wo.stand": 0.55,
+   "wo.bend": 0.55,
+   "wo.cough": 0.13,
+   "be.nothing": 0.25,
+   "si.numbpatch": 0.35,
+   "si.legraise": 0.25,
+   "ge.sleepbad": 0.6,
+   "ge.stress": 0.45,
+   "ge.fever": 0.01
+  },
+  "tests": [],
+  "urgent": 1,
+  "why": "Pain that stays or returns after a back operation has many possible reasons, from a sore nerve to weak muscles or a sensitive alarm system. A new operation is rarely the first answer.",
+  "time": [
+   12,
+   104
+  ],
+  "helps": [
+   [
+    "strong_slow",
+    0.35,
+    "moderate"
+   ],
+   [
+    "aerobic",
+    0.3,
+    "weak"
+   ],
+   [
+    "teach",
+    0.35,
+    "moderate"
+   ],
+   [
+    "talk",
+    0.35,
+    "moderate"
+   ],
+   [
+    "load_plan",
+    0.35,
+    "weak"
+   ],
+   [
+    "medicine",
+    0.25,
+    "weak"
+   ],
+   [
+    "surgery",
+    0.15,
+    "weak"
+   ],
+   [
+    "injection",
+    0.1,
+    "weak"
+   ],
+   [
+    "sleep",
+    0.2,
+    "weak"
+   ],
+   [
+    "walk",
+    0.3,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Another operation before a full check and good training"
+  ],
+  "knock": [
+   [
+    "mus:multifidus_lumborum",
+    "weak",
+    0.55,
+    "strong"
+   ],
+   [
+    "nrv:l5",
+    "numb",
+    0.3,
+    "moderate"
+   ],
+   [
+    "lb_si",
+    "raises",
+    0.2,
+    "moderate"
+   ],
+   [
+    "sys:central_pain",
+    "overload",
+    0.4,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "lb_long",
+   "Lumbar radiculopathy",
+   "lb_si",
+   "lb_infect"
+  ],
+  "src": [
+   [
+    "Persistent spinal pain syndrome: a proposal for failed back surgery syndrome and ICD-11, 2021",
+    "https://pubmed.ncbi.nlm.nih.gov/33779730/"
+   ]
+  ]
+ }
+]

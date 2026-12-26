@@ -1,0 +1,2236 @@
+[
+ {
+  "id": "hd_jaw_muscle",
+  "n": "Sore, tight jaw muscles",
+  "med": "Temporomandibular disorder, muscle type (masticatory myalgia)",
+  "area": "head",
+  "st": [
+   "mus:superficial_part_of_masseter",
+   "mus:deep_part_of_masseter",
+   "mus:temporalis"
+  ],
+  "kind": "muscle",
+  "freq": 75,
+  "who": {
+   "child": 0.15,
+   "teen": 1.0,
+   "young": 1.5,
+   "mid": 1.2,
+   "fifty": 0.8,
+   "old": 0.4,
+   "f": 1.4
+  },
+  "risk": {},
+  "where": {
+   "jaw": 0.92,
+   "temple": 0.38,
+   "neck:front": 0.08
+  },
+  "f": {
+   "wo.chew": 0.82,
+   "wo.press": 0.78,
+   "wo.turnneck": 0.07,
+   "wo.cold": 0.03,
+   "si.muscle": 0.82,
+   "si.jointline": 0.18,
+   "si.short": 0.28,
+   "si.stuck": 0.04,
+   "si.fullfree": 0.5,
+   "si.swell": 0.05,
+   "sp.jaw": 0.42,
+   "sp.head": 0.36,
+   "sp.both": 0.5,
+   "sp.finger": 0.2,
+   "fe.ache": 0.76,
+   "fe.tight": 0.66,
+   "fe.sharp": 0.14,
+   "fe.click": 0.26,
+   "fe.grind": 0.05,
+   "fe.catch": 0.05,
+   "fe.throb": 0.08,
+   "fe.heavy": 0.24,
+   "on.gradual": 0.62,
+   "on.woke": 0.36,
+   "on.sudden": 0.06,
+   "ti.mornshort": 0.44,
+   "ti.stress": 0.62,
+   "ti.comesgoes": 0.56,
+   "ti.long": 0.55,
+   "ti.night": 0.08,
+   "be.heat": 0.42,
+   "be.press": 0.42,
+   "ge.stress": 0.5,
+   "ge.sleepbad": 0.42
+  },
+  "tests": [
+   {
+    "t": "Known pain comes back on opening wide or on pressing the cheek and temple muscles",
+    "x": "clinic",
+    "sens": 0.86,
+    "spec": 0.98,
+    "src": 1
+   }
+  ],
+  "urgent": 0,
+  "why": "The chewing muscles are overworked, often by clenching, nail biting or stress. It is common, harmless and usually settles with simple care, not with work on the teeth.",
+  "time": [
+   4,
+   20
+  ],
+  "helps": [
+   [
+    "teach",
+    0.5,
+    "strong"
+   ],
+   [
+    "range",
+    0.45,
+    "strong"
+   ],
+   [
+    "mobil_hands",
+    0.45,
+    "strong"
+   ],
+   [
+    "press",
+    0.4,
+    "strong"
+   ],
+   [
+    "talk",
+    0.45,
+    "strong"
+   ],
+   [
+    "relax",
+    0.3,
+    "moderate"
+   ],
+   [
+    "load_less",
+    0.35,
+    "expert"
+   ],
+   [
+    "posture_vary",
+    0.2,
+    "weak"
+   ],
+   [
+    "needle",
+    0.25,
+    "moderate"
+   ],
+   [
+    "heat",
+    0.2,
+    "weak"
+   ],
+   [
+    "night_splint",
+    0.1,
+    "moderate"
+   ],
+   [
+    "injection",
+    0.05,
+    "moderate"
+   ],
+   [
+    "surgery",
+    -0.5,
+    "strong"
+   ]
+  ],
+  "avoid": [
+   "Gum, nail biting and very hard food for a while",
+   "Permanent changes to the teeth or bite"
+  ],
+  "knock": [
+   [
+    "hd_jaw_headache",
+    "raises",
+    0.4,
+    "strong"
+   ],
+   [
+    "mus:temporalis",
+    "overload",
+    0.5,
+    "moderate"
+   ],
+   [
+    "nk_ordinary_long",
+    "raises",
+    0.2,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "hd_jaw_click",
+   "hd_tooth",
+   "hd_grind",
+   "hd_jaw_headache"
+  ],
+  "src": [
+   [
+    "Management of chronic pain associated with temporomandibular disorders, BMJ guideline, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/38101929/"
+   ],
+   [
+    "Diagnostic Criteria for Temporomandibular Disorders (DC/TMD), 2014",
+    "https://pubmed.ncbi.nlm.nih.gov/24482784/"
+   ],
+   [
+    "Is bruxism associated with temporomandibular joint disorders? Meta-analysis, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/37474733/"
+   ]
+  ]
+ },
+ {
+  "id": "hd_jaw_click",
+  "n": "Clicking jaw joint",
+  "med": "Temporomandibular disc displacement with reduction",
+  "area": "head",
+  "st": [
+   "jnt:temporomandibular",
+   "car:jaw_disc"
+  ],
+  "kind": "cartilage",
+  "freq": 30,
+  "who": {
+   "child": 0.2,
+   "teen": 1.6,
+   "young": 1.7,
+   "mid": 1.0,
+   "fifty": 0.6,
+   "old": 0.35,
+   "f": 1.35
+  },
+  "risk": {},
+  "where": {
+   "jaw": 0.98,
+   "temple": 0.08
+  },
+  "f": {
+   "fe.click": 0.96,
+   "fe.nopain": 0.46,
+   "fe.catch": 0.32,
+   "fe.grind": 0.07,
+   "fe.ache": 0.32,
+   "fe.tight": 0.2,
+   "fe.sharp": 0.24,
+   "fe.severe": 0.01,
+   "fe.loose": 0.2,
+   "wo.chew": 0.76,
+   "wo.press": 0.36,
+   "wo.nothing": 0.03,
+   "si.jointline": 0.52,
+   "si.muscle": 0.2,
+   "si.short": 0.07,
+   "si.stuck": 0.04,
+   "si.fullfree": 0.84,
+   "si.hyper": 0.16,
+   "sp.none": 0.76,
+   "sp.jaw": 0.24,
+   "sp.finger": 0.7,
+   "sp.head": 0.09,
+   "sp.both": 0.22,
+   "on.gradual": 0.46,
+   "on.pop": 0.18,
+   "on.fall": 0.07,
+   "ti.long": 0.76,
+   "ti.comesgoes": 0.62,
+   "ti.worsening": 0.09,
+   "ti.stress": 0.24,
+   "ti.night": 0.02,
+   "ge.stress": 0.24
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "A small disc in the jaw joint slips and pops back when you open. About a third of people have a clicking jaw, and without pain or locking it needs no treatment.",
+  "time": [
+   4,
+   52
+  ],
+  "helps": [
+   [
+    "teach",
+    0.5,
+    "strong"
+   ],
+   [
+    "watch",
+    0.6,
+    "moderate"
+   ],
+   [
+    "control",
+    0.25,
+    "weak"
+   ],
+   [
+    "range",
+    0.25,
+    "weak"
+   ],
+   [
+    "load_less",
+    0.3,
+    "expert"
+   ],
+   [
+    "night_splint",
+    0.08,
+    "weak"
+   ],
+   [
+    "injection",
+    0.0,
+    "weak"
+   ],
+   [
+    "surgery",
+    -0.4,
+    "strong"
+   ]
+  ],
+  "avoid": [
+   "Making it click on purpose",
+   "Yawning very wide without support"
+  ],
+  "knock": [
+   [
+    "hd_jaw_lock",
+    "raises",
+    0.1,
+    "moderate"
+   ],
+   [
+    "mus:superficial_part_of_masseter",
+    "overload",
+    0.25,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "hd_jaw_muscle",
+   "hd_jaw_worn",
+   "hd_jaw_lock"
+  ],
+  "src": [
+   [
+    "Diagnostic Criteria for Temporomandibular Disorders (DC/TMD), 2014",
+    "https://pubmed.ncbi.nlm.nih.gov/24482784/"
+   ],
+   [
+    "Management of chronic pain associated with temporomandibular disorders, BMJ guideline, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/38101929/"
+   ]
+  ]
+ },
+ {
+  "id": "hd_jaw_lock",
+  "n": "Jaw that will not open fully",
+  "med": "Temporomandibular disc displacement without reduction (closed lock)",
+  "area": "head",
+  "st": [
+   "jnt:temporomandibular",
+   "car:jaw_disc"
+  ],
+  "kind": "cartilage",
+  "freq": 8,
+  "who": {
+   "child": 0.1,
+   "teen": 1.2,
+   "young": 1.6,
+   "mid": 1.2,
+   "fifty": 0.75,
+   "old": 0.4,
+   "f": 1.5
+  },
+  "risk": {},
+  "where": {
+   "jaw": 0.98,
+   "temple": 0.18
+  },
+  "f": {
+   "si.stuck": 0.86,
+   "si.short": 0.94,
+   "si.fullfree": 0.02,
+   "si.jointline": 0.66,
+   "si.muscle": 0.32,
+   "si.shape": 0.08,
+   "si.swell": 0.06,
+   "fe.catch": 0.66,
+   "fe.click": 0.26,
+   "fe.sharp": 0.52,
+   "fe.stiff": 0.46,
+   "fe.tight": 0.4,
+   "fe.nopain": 0.09,
+   "fe.severe": 0.16,
+   "wo.chew": 0.93,
+   "wo.press": 0.58,
+   "on.sudden": 0.52,
+   "on.woke": 0.32,
+   "on.gradual": 0.16,
+   "on.pop": 0.14,
+   "sp.head": 0.26,
+   "sp.both": 0.05,
+   "sp.finger": 0.6,
+   "ti.new": 0.36,
+   "ti.weeks": 0.42,
+   "ti.long": 0.22,
+   "ti.before": 0.36,
+   "ti.constant": 0.36,
+   "ti.stress": 0.24,
+   "ge.fever": 0.01
+  },
+  "tests": [
+   {
+    "t": "Mouth opens less than about 40 mm even with gentle help, and clicked before it locked",
+    "x": "clinic",
+    "sens": 0.8,
+    "spec": 0.97,
+    "src": 0
+   }
+  ],
+  "urgent": 1,
+  "why": "The jaw disc has slipped forward and no longer pops back, so the mouth stops at about two fingers wide. It loosens in most people over weeks to months.",
+  "time": [
+   4,
+   40
+  ],
+  "helps": [
+   [
+    "teach",
+    0.4,
+    "moderate"
+   ],
+   [
+    "range",
+    0.4,
+    "moderate"
+   ],
+   [
+    "mobil_hands",
+    0.4,
+    "moderate"
+   ],
+   [
+    "stretch",
+    0.35,
+    "weak"
+   ],
+   [
+    "watch",
+    0.45,
+    "moderate"
+   ],
+   [
+    "antiinf",
+    0.25,
+    "weak"
+   ],
+   [
+    "doctor",
+    0.5,
+    "expert"
+   ],
+   [
+    "night_splint",
+    0.2,
+    "weak"
+   ],
+   [
+    "injection",
+    0.3,
+    "weak"
+   ],
+   [
+    "surgery",
+    0.1,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Forcing the mouth open hard",
+   "Hard and chewy food at first"
+  ],
+  "knock": [
+   [
+    "mus:superficial_part_of_masseter",
+    "tight",
+    0.5,
+    "moderate"
+   ],
+   [
+    "hd_jaw_worn",
+    "raises",
+    0.25,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "hd_jaw_muscle",
+   "hd_jaw_click",
+   "hd_tooth"
+  ],
+  "src": [
+   [
+    "Diagnostic Criteria for Temporomandibular Disorders (DC/TMD), 2014",
+    "https://pubmed.ncbi.nlm.nih.gov/24482784/"
+   ],
+   [
+    "Painful jaw joint disc displacement without reduction, network meta-analysis, 2024",
+    "https://pubmed.ncbi.nlm.nih.gov/38395688/"
+   ]
+  ]
+ },
+ {
+  "id": "hd_jaw_worn",
+  "n": "Worn jaw joint",
+  "med": "Temporomandibular joint osteoarthritis",
+  "area": "head",
+  "st": [
+   "jnt:temporomandibular"
+  ],
+  "kind": "cartilage",
+  "freq": 12,
+  "who": {
+   "child": 0.02,
+   "teen": 0.15,
+   "young": 0.4,
+   "mid": 0.9,
+   "fifty": 1.6,
+   "old": 1.7,
+   "f": 1.5
+  },
+  "risk": {
+   "ge.rash": 1.4,
+   "ge.family": 1.3
+  },
+  "where": {
+   "jaw": 0.98,
+   "temple": 0.14
+  },
+  "f": {
+   "fe.grind": 0.82,
+   "fe.click": 0.36,
+   "fe.ache": 0.62,
+   "fe.stiff": 0.46,
+   "fe.sharp": 0.26,
+   "fe.catch": 0.14,
+   "fe.nopain": 0.16,
+   "fe.tight": 0.2,
+   "wo.chew": 0.88,
+   "wo.press": 0.52,
+   "wo.cold": 0.06,
+   "si.jointline": 0.76,
+   "si.muscle": 0.22,
+   "si.creak": 0.42,
+   "si.short": 0.46,
+   "si.stuck": 0.2,
+   "si.fullfree": 0.4,
+   "si.swell": 0.08,
+   "sp.finger": 0.62,
+   "sp.both": 0.26,
+   "sp.head": 0.2,
+   "sp.many": 0.36,
+   "on.gradual": 0.82,
+   "on.sudden": 0.04,
+   "on.woke": 0.06,
+   "ti.long": 0.88,
+   "ti.new": 0.02,
+   "ti.mornshort": 0.52,
+   "ti.weather": 0.22,
+   "ti.stress": 0.2,
+   "ti.comesgoes": 0.52
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "The smooth lining of the jaw joint has worn, so it grates and aches with chewing. It often burns out and becomes quieter over the years.",
+  "time": [
+   8,
+   104
+  ],
+  "helps": [
+   [
+    "teach",
+    0.4,
+    "moderate"
+   ],
+   [
+    "range",
+    0.35,
+    "moderate"
+   ],
+   [
+    "mobil_hands",
+    0.35,
+    "moderate"
+   ],
+   [
+    "load_less",
+    0.4,
+    "expert"
+   ],
+   [
+    "antiinf",
+    0.3,
+    "weak"
+   ],
+   [
+    "heat",
+    0.2,
+    "weak"
+   ],
+   [
+    "watch",
+    0.35,
+    "weak"
+   ],
+   [
+    "night_splint",
+    0.1,
+    "weak"
+   ],
+   [
+    "injection",
+    0.15,
+    "weak"
+   ],
+   [
+    "surgery",
+    0.05,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Hard bread, steak and gum in a flare"
+  ],
+  "knock": [
+   [
+    "mus:superficial_part_of_masseter",
+    "overload",
+    0.35,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "hd_jaw_click",
+   "hd_jaw_muscle",
+   "hd_gca"
+  ],
+  "src": [
+   [
+    "Management of chronic pain associated with temporomandibular disorders, BMJ guideline, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/38101929/"
+   ],
+   [
+    "Diagnostic Criteria for Temporomandibular Disorders (DC/TMD), 2014",
+    "https://pubmed.ncbi.nlm.nih.gov/24482784/"
+   ]
+  ]
+ },
+ {
+  "id": "hd_jaw_out",
+  "n": "Jaw stuck wide open",
+  "med": "Temporomandibular joint dislocation (open lock)",
+  "area": "head",
+  "st": [
+   "jnt:temporomandibular"
+  ],
+  "kind": "joint",
+  "freq": 0.5,
+  "who": {
+   "child": 0.2,
+   "teen": 1.0,
+   "young": 1.4,
+   "mid": 0.9,
+   "fifty": 0.8,
+   "old": 1.2,
+   "f": 1.3
+  },
+  "risk": {},
+  "where": {
+   "jaw": 0.98
+  },
+  "f": {
+   "si.stuck": 0.96,
+   "si.shape": 0.72,
+   "si.dent": 0.24,
+   "si.short": 0.7,
+   "si.fullfree": 0.0,
+   "si.activeonly": 0.02,
+   "si.jointline": 0.66,
+   "si.hyper": 0.32,
+   "on.sudden": 0.72,
+   "on.pop": 0.52,
+   "on.stretchhard": 0.36,
+   "on.fall": 0.14,
+   "on.gradual": 0.0,
+   "on.woke": 0.02,
+   "wo.chew": 0.86,
+   "wo.everything": 0.55,
+   "fe.severe": 0.62,
+   "fe.catch": 0.62,
+   "fe.loose": 0.42,
+   "fe.cramp": 0.42,
+   "fe.nopain": 0.03,
+   "ti.new": 0.99,
+   "ti.constant": 0.86,
+   "ti.before": 0.46,
+   "sp.both": 0.62,
+   "sp.finger": 0.35
+  },
+  "tests": [],
+  "urgent": 3,
+  "why": "After a wide yawn or a dentist visit the jaw head jumped out of its socket and the mouth cannot close. A doctor or dentist can put it back, sooner is easier.",
+  "time": [
+   1,
+   6
+  ],
+  "helps": [
+   [
+    "emergency",
+    0.95,
+    "expert"
+   ],
+   [
+    "brace",
+    0.3,
+    "expert"
+   ],
+   [
+    "control",
+    0.25,
+    "expert"
+   ],
+   [
+    "load_less",
+    0.4,
+    "expert"
+   ],
+   [
+    "injection",
+    0.3,
+    "weak"
+   ],
+   [
+    "surgery",
+    0.3,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Pushing it back yourself",
+   "Opening wide for some weeks afterwards"
+  ],
+  "knock": [
+   [
+    "jnt:temporomandibular",
+    "unstable",
+    0.6,
+    "moderate"
+   ],
+   [
+    "mus:superficial_part_of_masseter",
+    "sore",
+    0.5,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "hd_jaw_lock",
+   "Broken jaw"
+  ],
+  "src": [
+   [
+    "Long-standing temporomandibular joint dislocation, review, 2025",
+    "https://pubmed.ncbi.nlm.nih.gov/41010896/"
+   ]
+  ]
+ },
+ {
+  "id": "hd_grind",
+  "n": "Teeth grinding and clenching",
+  "med": "Sleep or awake bruxism",
+  "area": "head",
+  "st": [
+   "mus:superficial_part_of_masseter",
+   "mus:deep_part_of_masseter",
+   "mus:temporalis"
+  ],
+  "kind": "muscle",
+  "freq": 15,
+  "who": {
+   "child": 1.4,
+   "teen": 1.2,
+   "young": 1.4,
+   "mid": 1.1,
+   "fifty": 0.7,
+   "old": 0.4
+  },
+  "risk": {
+   "ge.smoke": 1.6,
+   "ge.family": 1.6
+  },
+  "where": {
+   "jaw": 0.93,
+   "temple": 0.36
+  },
+  "f": {
+   "on.woke": 0.76,
+   "on.gradual": 0.42,
+   "on.sudden": 0.02,
+   "ti.mornshort": 0.72,
+   "ti.warmsup": 0.62,
+   "ti.endday": 0.16,
+   "ti.stress": 0.72,
+   "ti.comesgoes": 0.62,
+   "ti.long": 0.76,
+   "ti.night": 0.12,
+   "fe.nopain": 0.36,
+   "fe.tight": 0.72,
+   "fe.ache": 0.5,
+   "fe.heavy": 0.42,
+   "fe.sharp": 0.05,
+   "fe.click": 0.2,
+   "fe.severe": 0.01,
+   "wo.chew": 0.42,
+   "wo.press": 0.52,
+   "wo.cold": 0.2,
+   "si.muscle": 0.7,
+   "si.short": 0.06,
+   "si.stuck": 0.01,
+   "si.fullfree": 0.72,
+   "si.shape": 0.08,
+   "sp.both": 0.82,
+   "sp.head": 0.26,
+   "ge.sleepbad": 0.5,
+   "ge.stress": 0.62
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "The jaw muscles work at night or during stress without you noticing. By itself this is a habit, not a disease, but it can wear teeth and tire the jaw.",
+  "time": [
+   4,
+   52
+  ],
+  "helps": [
+   [
+    "teach",
+    0.35,
+    "weak"
+   ],
+   [
+    "habit",
+    0.35,
+    "weak"
+   ],
+   [
+    "night_splint",
+    0.2,
+    "weak"
+   ],
+   [
+    "relax",
+    0.25,
+    "weak"
+   ],
+   [
+    "sleep",
+    0.25,
+    "weak"
+   ],
+   [
+    "talk",
+    0.2,
+    "weak"
+   ],
+   [
+    "injection",
+    0.25,
+    "weak"
+   ],
+   [
+    "heat",
+    0.1,
+    "weak"
+   ],
+   [
+    "smoke_stop",
+    0.15,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Coffee, alcohol and nicotine close to bedtime",
+   "Grinding teeth down to fix it"
+  ],
+  "knock": [
+   [
+    "hd_jaw_muscle",
+    "raises",
+    0.4,
+    "moderate"
+   ],
+   [
+    "hd_jaw_headache",
+    "raises",
+    0.3,
+    "moderate"
+   ],
+   [
+    "hd_tooth",
+    "raises",
+    0.15,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "hd_jaw_muscle",
+   "hd_tension_some",
+   "hd_tooth"
+  ],
+  "src": [
+   [
+    "Is bruxism associated with temporomandibular joint disorders? Meta-analysis, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/37474733/"
+   ],
+   [
+    "International consensus on the assessment of bruxism, 2018",
+    "https://pubmed.ncbi.nlm.nih.gov/29926505/"
+   ]
+  ]
+ },
+ {
+  "id": "hd_tooth",
+  "n": "Toothache felt in jaw or head",
+  "med": "Odontogenic pain (pulpitis, tooth abscess)",
+  "area": "head",
+  "st": [
+   "org:tooth"
+  ],
+  "kind": "infection",
+  "freq": 8,
+  "who": {
+   "child": 0.8,
+   "teen": 0.7,
+   "young": 1.2,
+   "mid": 1.2,
+   "fifty": 1.0,
+   "old": 0.7
+  },
+  "risk": {
+   "ge.smoke": 1.6,
+   "ge.diabetes": 1.3
+  },
+  "where": {
+   "jaw": 0.93,
+   "temple": 0.24,
+   "forehead": 0.1
+  },
+  "f": {
+   "wo.chew": 0.76,
+   "wo.cold": 0.66,
+   "wo.press": 0.56,
+   "wo.lieonit": 0.24,
+   "wo.bend": 0.14,
+   "wo.turnneck": 0.02,
+   "wo.nothing": 0.1,
+   "fe.throb": 0.72,
+   "fe.sharp": 0.66,
+   "fe.severe": 0.46,
+   "fe.electric": 0.18,
+   "fe.tight": 0.05,
+   "fe.click": 0.03,
+   "fe.stiff": 0.05,
+   "si.swell": 0.26,
+   "si.muscle": 0.06,
+   "si.short": 0.12,
+   "si.fullfree": 0.62,
+   "si.jointline": 0.05,
+   "sp.finger": 0.62,
+   "sp.jaw": 0.62,
+   "sp.head": 0.32,
+   "sp.both": 0.02,
+   "ti.night": 0.66,
+   "ti.new": 0.66,
+   "ti.long": 0.06,
+   "ti.worsening": 0.52,
+   "ti.stress": 0.03,
+   "ti.mornshort": 0.02,
+   "be.antiinf": 0.62,
+   "ge.fever": 0.09
+  },
+  "tests": [],
+  "urgent": 2,
+  "why": "A bad tooth can send pain into the jaw, ear and temple. Pain with hot or cold, throbbing at night and one sore tooth point to the dentist, not to the jaw joint.",
+  "time": [
+   1,
+   3
+  ],
+  "helps": [
+   [
+    "doctor",
+    0.95,
+    "strong"
+   ],
+   [
+    "antiinf",
+    0.6,
+    "strong"
+   ],
+   [
+    "painkill",
+    0.45,
+    "strong"
+   ],
+   [
+    "medicine",
+    0.25,
+    "moderate"
+   ],
+   [
+    "heat",
+    -0.1,
+    "expert"
+   ],
+   [
+    "surgery",
+    0.6,
+    "strong"
+   ]
+  ],
+  "avoid": [
+   "Waiting when the face swells, you get a fever or cannot swallow"
+  ],
+  "knock": [
+   [
+    "mus:superficial_part_of_masseter",
+    "tight",
+    0.35,
+    "weak"
+   ],
+   [
+    "nk_gland",
+    "raises",
+    0.2,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "hd_jaw_muscle",
+   "hd_sinus",
+   "Trigeminal neuralgia"
+  ],
+  "src": []
+ },
+ {
+  "id": "hd_bppv",
+  "n": "Spinning when you turn in bed",
+  "med": "Benign paroxysmal positional vertigo (loose ear crystals)",
+  "area": "head",
+  "st": [
+   "org:inner_ear"
+  ],
+  "kind": "organ",
+  "freq": 60,
+  "who": {
+   "child": 0.05,
+   "teen": 0.15,
+   "young": 0.4,
+   "mid": 0.85,
+   "fifty": 1.5,
+   "old": 1.95,
+   "f": 1.3
+  },
+  "risk": {
+   "ge.thinbones": 1.7,
+   "ge.diabetes": 1.3
+  },
+  "where": {
+   "head": 0.86,
+   "skullbase": 0.08
+  },
+  "f": {
+   "ge.dizzy": 0.97,
+   "ge.unsteady": 0.42,
+   "ge.headnew": 0.06,
+   "ge.vision": 0.01,
+   "fe.nopain": 0.88,
+   "fe.ache": 0.06,
+   "fe.tight": 0.08,
+   "fe.pressure": 0.07,
+   "fe.severe": 0.12,
+   "wo.rollbed": 0.88,
+   "wo.lookup": 0.7,
+   "wo.bend": 0.56,
+   "wo.lookdown": 0.36,
+   "wo.lieonit": 0.36,
+   "wo.risechair": 0.16,
+   "wo.turnneck": 0.36,
+   "wo.nothing": 0.01,
+   "on.sudden": 0.66,
+   "on.woke": 0.52,
+   "on.fall": 0.11,
+   "on.gradual": 0.08,
+   "ti.minutes": 0.82,
+   "ti.comesgoes": 0.82,
+   "ti.before": 0.42,
+   "ti.constant": 0.03,
+   "ti.new": 0.52,
+   "ti.weeks": 0.32,
+   "ti.long": 0.16,
+   "be.rest": 0.66,
+   "be.lie": 0.04,
+   "si.short": 0.1,
+   "ge.stress": 0.15
+  },
+  "tests": [
+   {
+    "t": "Dix-Hallpike: lie back quickly with the head turned; spinning with jumping eyes",
+    "x": "clinic",
+    "sens": 0.79,
+    "spec": 0.75,
+    "src": 2
+   },
+   {
+    "t": "Side-lying test: drop onto one side with the head turned away; spinning starts",
+    "x": "partner",
+    "sens": 0.9,
+    "spec": 0.75,
+    "src": 2
+   }
+  ],
+  "urgent": 0,
+  "why": "Tiny crystals in the balance organ got loose and roll about when you turn your head. The spin lasts under a minute, and one simple roll-over manoeuvre often fixes it.",
+  "time": [
+   1,
+   6
+  ],
+  "helps": [
+   [
+    "vestibular",
+    0.9,
+    "strong"
+   ],
+   [
+    "watch",
+    0.4,
+    "strong"
+   ],
+   [
+    "doctor",
+    0.4,
+    "expert"
+   ],
+   [
+    "control",
+    0.2,
+    "moderate"
+   ],
+   [
+    "teach",
+    0.3,
+    "moderate"
+   ],
+   [
+    "medicine",
+    -0.1,
+    "moderate"
+   ],
+   [
+    "rest_short",
+    -0.1,
+    "moderate"
+   ]
+  ],
+  "avoid": [
+   "Dizziness pills for weeks",
+   "Ladders and driving during the spinning days"
+  ],
+  "knock": [
+   [
+    "sys:balance",
+    "weak",
+    0.4,
+    "moderate"
+   ],
+   [
+    "nk_ordinary_new",
+    "raises",
+    0.1,
+    "weak"
+   ],
+   [
+    "hd_pppd",
+    "raises",
+    0.1,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "hd_vest_migraine",
+   "hd_stand_dizzy",
+   "hd_vest_neuritis",
+   "hd_neck_dizzy"
+  ],
+  "src": [
+   [
+    "Clinical Practice Guideline: Benign Paroxysmal Positional Vertigo, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/28248609/"
+   ],
+   [
+    "The Epley manoeuvre for benign paroxysmal positional vertigo, Cochrane review, 2014",
+    "https://pubmed.ncbi.nlm.nih.gov/25485940/"
+   ],
+   [
+    "Dix-Hallpike and side-lying maneuvers in BPPV, critically appraised topic, 2008",
+    "https://pubmed.ncbi.nlm.nih.gov/18469678/"
+   ]
+  ]
+ },
+ {
+  "id": "hd_vest_neuritis",
+  "n": "Days of spinning after a virus",
+  "med": "Vestibular neuritis or labyrinthitis",
+  "area": "head",
+  "st": [
+   "org:inner_ear",
+   "org:balance_nerve"
+  ],
+  "kind": "nerve",
+  "freq": 8,
+  "who": {
+   "child": 0.1,
+   "teen": 0.3,
+   "young": 0.95,
+   "mid": 1.35,
+   "fifty": 1.35,
+   "old": 0.8
+  },
+  "risk": {},
+  "where": {
+   "head": 0.88
+  },
+  "f": {
+   "ge.dizzy": 0.98,
+   "ge.unsteady": 0.86,
+   "ge.headnew": 0.09,
+   "ge.vision": 0.03,
+   "ge.clumsy": 0.03,
+   "ge.fever": 0.04,
+   "fe.nopain": 0.86,
+   "fe.numb": 0.01,
+   "fe.weak": 0.09,
+   "fe.severe": 0.46,
+   "fe.pressure": 0.12,
+   "on.sudden": 0.76,
+   "on.ill": 0.42,
+   "on.woke": 0.3,
+   "on.gradual": 0.06,
+   "on.fall": 0.01,
+   "ti.new": 0.82,
+   "ti.weeks": 0.16,
+   "ti.constant": 0.78,
+   "ti.minutes": 0.02,
+   "ti.comesgoes": 0.06,
+   "ti.improving": 0.62,
+   "ti.before": 0.07,
+   "wo.turnneck": 0.66,
+   "wo.everything": 0.6,
+   "wo.rollbed": 0.5,
+   "wo.walk": 0.62,
+   "wo.stand": 0.52,
+   "be.lie": 0.62,
+   "be.rest": 0.7,
+   "be.move": 0.02
+  },
+  "tests": [],
+  "urgent": 2,
+  "why": "One balance nerve is suddenly inflamed, so the brain gets a false turning signal for days. The worst passes in a few days and then training helps the brain adjust.",
+  "time": [
+   2,
+   12
+  ],
+  "helps": [
+   [
+    "doctor",
+    0.7,
+    "expert"
+   ],
+   [
+    "vestibular",
+    0.75,
+    "strong"
+   ],
+   [
+    "control",
+    0.5,
+    "strong"
+   ],
+   [
+    "walk",
+    0.4,
+    "moderate"
+   ],
+   [
+    "medicine",
+    0.2,
+    "weak"
+   ],
+   [
+    "rest_short",
+    0.15,
+    "expert"
+   ],
+   [
+    "teach",
+    0.3,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Staying in bed after the first two or three days",
+   "Anti-dizzy pills for more than three days"
+  ],
+  "knock": [
+   [
+    "sys:balance",
+    "weak",
+    0.6,
+    "strong"
+   ],
+   [
+    "hd_pppd",
+    "raises",
+    0.25,
+    "strong"
+   ],
+   [
+    "hd_bppv",
+    "raises",
+    0.15,
+    "moderate"
+   ],
+   [
+    "hd_balance_loss",
+    "raises",
+    0.35,
+    "strong"
+   ]
+  ],
+  "alike": [
+   "hd_stroke",
+   "hd_bppv",
+   "hd_vest_migraine",
+   "hd_meniere"
+  ],
+  "src": [
+   [
+    "Vestibular rehabilitation for unilateral peripheral vestibular dysfunction, Cochrane review, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/25581507/"
+   ],
+   [
+    "Vestibular rehabilitation for peripheral vestibular hypofunction, clinical practice guideline, 2022",
+    "https://pubmed.ncbi.nlm.nih.gov/34864777/"
+   ],
+   [
+    "Corticosteroids in vestibular neuritis, updated meta-analysis, 2022",
+    "https://pubmed.ncbi.nlm.nih.gov/36029039/"
+   ]
+  ]
+ },
+ {
+  "id": "hd_meniere",
+  "n": "Spinning attacks with a full ear",
+  "med": "Meniere's disease",
+  "area": "head",
+  "st": [
+   "org:inner_ear"
+  ],
+  "kind": "organ",
+  "freq": 3,
+  "who": {
+   "child": 0.02,
+   "teen": 0.1,
+   "young": 0.4,
+   "mid": 1.5,
+   "fifty": 1.6,
+   "old": 0.8,
+   "f": 1.1
+  },
+  "risk": {
+   "ge.family": 2
+  },
+  "where": {
+   "head": 0.72,
+   "jaw": 0.32
+  },
+  "f": {
+   "ge.dizzy": 0.97,
+   "ge.unsteady": 0.46,
+   "ge.headnew": 0.04,
+   "ge.vision": 0.01,
+   "fe.pressure": 0.76,
+   "fe.nopain": 0.76,
+   "fe.severe": 0.36,
+   "fe.throb": 0.05,
+   "fe.ache": 0.08,
+   "sp.jaw": 0.26,
+   "sp.both": 0.08,
+   "on.sudden": 0.66,
+   "on.gradual": 0.18,
+   "on.fall": 0.01,
+   "on.ill": 0.03,
+   "ti.comesgoes": 0.95,
+   "ti.before": 0.86,
+   "ti.long": 0.8,
+   "ti.new": 0.05,
+   "ti.minutes": 0.03,
+   "ti.constant": 0.05,
+   "ti.stress": 0.42,
+   "ti.worsening": 0.2,
+   "ti.cycle": 0.02,
+   "wo.rollbed": 0.14,
+   "wo.lookup": 0.12,
+   "wo.turnneck": 0.16,
+   "wo.nothing": 0.56,
+   "wo.exert": 0.03,
+   "be.lie": 0.55,
+   "be.rest": 0.5
+  },
+  "tests": [],
+  "urgent": 1,
+  "why": "Too much fluid pressure in the inner ear is thought to bring attacks of 20 minutes to 12 hours with a full, ringing ear and poor hearing. An ear doctor needs to test the hearing.",
+  "time": [
+   8,
+   104
+  ],
+  "helps": [
+   [
+    "doctor",
+    0.8,
+    "strong"
+   ],
+   [
+    "medicine",
+    0.25,
+    "weak"
+   ],
+   [
+    "vestibular",
+    0.3,
+    "moderate"
+   ],
+   [
+    "injection",
+    0.35,
+    "weak"
+   ],
+   [
+    "teach",
+    0.3,
+    "expert"
+   ],
+   [
+    "relax",
+    0.1,
+    "weak"
+   ],
+   [
+    "surgery",
+    0.15,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Driving or climbing when attacks come without warning"
+  ],
+  "knock": [
+   [
+    "sys:balance",
+    "weak",
+    0.4,
+    "moderate"
+   ],
+   [
+    "org:ear",
+    "weak",
+    0.6,
+    "strong"
+   ],
+   [
+    "hd_pppd",
+    "raises",
+    0.2,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "hd_vest_migraine",
+   "hd_bppv",
+   "hd_vest_neuritis"
+  ],
+  "src": [
+   [
+    "Clinical Practice Guideline: Meniere's Disease, 2020",
+    "https://pubmed.ncbi.nlm.nih.gov/32267799/"
+   ]
+  ]
+ },
+ {
+  "id": "hd_vest_migraine",
+  "n": "Migraine that makes you dizzy",
+  "med": "Vestibular migraine",
+  "area": "head",
+  "st": [
+   "nrv:trigeminal",
+   "org:inner_ear",
+   "sys:nervous"
+  ],
+  "kind": "nerve",
+  "freq": 14,
+  "who": {
+   "child": 0.4,
+   "teen": 0.8,
+   "young": 1.35,
+   "mid": 1.55,
+   "fifty": 0.8,
+   "old": 0.25,
+   "f": 1.5
+  },
+  "risk": {
+   "ge.family": 3.5
+  },
+  "where": {
+   "head": 0.72,
+   "temple": 0.36,
+   "forehead": 0.36,
+   "skullbase": 0.16,
+   "neck:back": 0.2
+  },
+  "f": {
+   "ge.dizzy": 0.97,
+   "ge.unsteady": 0.52,
+   "ge.headnew": 0.08,
+   "ge.vision": 0.03,
+   "fe.nopain": 0.36,
+   "fe.throb": 0.46,
+   "fe.pressure": 0.36,
+   "fe.severe": 0.36,
+   "sp.both": 0.32,
+   "sp.head": 0.26,
+   "on.sudden": 0.36,
+   "on.woke": 0.26,
+   "on.gradual": 0.24,
+   "on.fall": 0.03,
+   "ti.comesgoes": 0.93,
+   "ti.before": 0.86,
+   "ti.long": 0.78,
+   "ti.new": 0.06,
+   "ti.minutes": 0.12,
+   "ti.constant": 0.06,
+   "ti.stress": 0.56,
+   "ti.cycle": 0.26,
+   "wo.exert": 0.36,
+   "wo.turnneck": 0.42,
+   "wo.rollbed": 0.3,
+   "wo.nothing": 0.16,
+   "wo.lookdown": 0.2,
+   "be.rest": 0.72,
+   "be.lie": 0.64,
+   "be.move": 0.03,
+   "ge.sleepbad": 0.42,
+   "ge.stress": 0.42
+  },
+  "tests": [],
+  "urgent": 1,
+  "why": "The migraine brain also reaches the balance system, so attacks bring dizziness for minutes to days, with or without headache. Light, noise and lack of sleep often set it off.",
+  "time": [
+   6,
+   52
+  ],
+  "helps": [
+   [
+    "doctor",
+    0.6,
+    "expert"
+   ],
+   [
+    "medicine",
+    0.4,
+    "weak"
+   ],
+   [
+    "sleep",
+    0.35,
+    "expert"
+   ],
+   [
+    "aerobic",
+    0.3,
+    "weak"
+   ],
+   [
+    "vestibular",
+    0.25,
+    "weak"
+   ],
+   [
+    "relax",
+    0.25,
+    "weak"
+   ],
+   [
+    "teach",
+    0.35,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Skipping sleep and meals"
+  ],
+  "knock": [
+   [
+    "sys:balance",
+    "weak",
+    0.35,
+    "moderate"
+   ],
+   [
+    "hd_pppd",
+    "raises",
+    0.3,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "hd_bppv",
+   "hd_meniere",
+   "hd_migraine_aura",
+   "hd_pppd"
+  ],
+  "src": [
+   [
+    "Vestibular migraine: diagnostic criteria, 2022",
+    "https://pubmed.ncbi.nlm.nih.gov/34719447/"
+   ],
+   [
+    "Non-pharmacological interventions for prophylaxis of vestibular migraine, Cochrane review, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/37042522/"
+   ]
+  ]
+ },
+ {
+  "id": "hd_pppd",
+  "n": "Swaying dizziness that stays for months",
+  "med": "Persistent postural-perceptual dizziness",
+  "area": "head",
+  "st": [
+   "sys:balance",
+   "sys:nervous"
+  ],
+  "kind": "pain-system",
+  "freq": 12,
+  "who": {
+   "child": 0.05,
+   "teen": 0.4,
+   "young": 1.1,
+   "mid": 1.5,
+   "fifty": 1.15,
+   "old": 0.5,
+   "f": 1.35
+  },
+  "risk": {},
+  "where": {
+   "head": 0.86,
+   "neck:back": 0.14
+  },
+  "f": {
+   "ge.dizzy": 0.97,
+   "ge.unsteady": 0.76,
+   "ge.stress": 0.66,
+   "ge.tired": 0.46,
+   "ge.sleepbad": 0.46,
+   "ge.headnew": 0.02,
+   "fe.nopain": 0.8,
+   "fe.heavy": 0.36,
+   "fe.tight": 0.2,
+   "fe.severe": 0.08,
+   "ti.long": 0.98,
+   "ti.new": 0.0,
+   "ti.constant": 0.7,
+   "ti.comesgoes": 0.24,
+   "ti.endday": 0.52,
+   "ti.stress": 0.62,
+   "ti.minutes": 0.08,
+   "ti.worsewith": 0.42,
+   "on.sudden": 0.32,
+   "on.ill": 0.24,
+   "on.fall": 0.1,
+   "on.gradual": 0.32,
+   "wo.stand": 0.7,
+   "wo.walk": 0.62,
+   "wo.turnneck": 0.46,
+   "wo.rollbed": 0.05,
+   "wo.type": 0.32,
+   "wo.sit": 0.14,
+   "be.lie": 0.7,
+   "be.rest": 0.46,
+   "be.sitbend": 0.2
+  },
+  "tests": [],
+  "urgent": 1,
+  "why": "After an attack of dizziness or a scare, the balance system stays on high alert. You feel rocking or swaying for months, most in busy places, though the ear itself has healed.",
+  "time": [
+   12,
+   52
+  ],
+  "helps": [
+   [
+    "teach",
+    0.45,
+    "weak"
+   ],
+   [
+    "vestibular",
+    0.5,
+    "moderate"
+   ],
+   [
+    "talk",
+    0.4,
+    "weak"
+   ],
+   [
+    "medicine",
+    0.35,
+    "weak"
+   ],
+   [
+    "aerobic",
+    0.3,
+    "weak"
+   ],
+   [
+    "control",
+    0.35,
+    "weak"
+   ],
+   [
+    "relax",
+    0.25,
+    "weak"
+   ],
+   [
+    "load_plan",
+    0.35,
+    "expert"
+   ],
+   [
+    "watch",
+    -0.2,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Avoiding shops, screens and crowds for good",
+   "Holding on to walls all day"
+  ],
+  "knock": [
+   [
+    "mus:sternocleidomastoid",
+    "tight",
+    0.35,
+    "weak"
+   ],
+   [
+    "sys:fitness",
+    "lessuse",
+    0.45,
+    "moderate"
+   ],
+   [
+    "sys:mood",
+    "overload",
+    0.45,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "hd_vest_migraine",
+   "hd_balance_loss",
+   "hd_neck_dizzy",
+   "Anxiety with dizziness"
+  ],
+  "src": [
+   [
+    "Diagnostic criteria for persistent postural-perceptual dizziness, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/29036855/"
+   ],
+   [
+    "Vestibular rehabilitation in PPPD, meta-analysis, 2025",
+    "https://pubmed.ncbi.nlm.nih.gov/41069431/"
+   ]
+  ]
+ },
+ {
+  "id": "hd_neck_dizzy",
+  "n": "Dizziness together with a stiff neck",
+  "med": "Cervicogenic dizziness",
+  "area": "head",
+  "st": [
+   "jnt:atlantoaxial",
+   "jnt:cervical_facet",
+   "mus:obliquus_inferior_capitis",
+   "mus:rectus_posterior_major_capitis"
+  ],
+  "kind": "joint",
+  "freq": 10,
+  "who": {
+   "child": 0.05,
+   "teen": 0.4,
+   "young": 1.05,
+   "mid": 1.4,
+   "fifty": 1.15,
+   "old": 0.6,
+   "f": 1.3
+  },
+  "risk": {
+   "wh.desk": 1.2,
+   "wh.driver": 1.2
+  },
+  "where": {
+   "neck:back": 0.72,
+   "skullbase": 0.62,
+   "head": 0.42
+  },
+  "f": {
+   "ge.dizzy": 0.95,
+   "ge.unsteady": 0.56,
+   "ge.headnew": 0.07,
+   "ge.vision": 0.01,
+   "ge.stress": 0.42,
+   "fe.nopain": 0.05,
+   "fe.stiff": 0.72,
+   "fe.ache": 0.62,
+   "fe.tight": 0.56,
+   "fe.severe": 0.06,
+   "wo.turnneck": 0.82,
+   "wo.lookup": 0.55,
+   "wo.lookdown": 0.4,
+   "wo.rollbed": 0.12,
+   "wo.sit": 0.3,
+   "wo.press": 0.5,
+   "si.short": 0.68,
+   "si.stuck": 0.2,
+   "si.fullfree": 0.18,
+   "si.muscle": 0.45,
+   "sp.head": 0.56,
+   "sp.both": 0.5,
+   "on.fall": 0.36,
+   "on.gradual": 0.42,
+   "on.sudden": 0.08,
+   "ti.long": 0.62,
+   "ti.new": 0.12,
+   "ti.minutes": 0.46,
+   "ti.comesgoes": 0.62,
+   "ti.constant": 0.12,
+   "be.lie": 0.42,
+   "be.heat": 0.26
+  },
+  "tests": [],
+  "urgent": 1,
+  "why": "Sore neck joints and muscles send confusing position signals, so you feel light or unsteady while the neck hurts. It is a diagnosis for when ear, heart and brain causes are ruled out.",
+  "time": [
+   4,
+   16
+  ],
+  "helps": [
+   [
+    "mobil_hands",
+    0.45,
+    "moderate"
+   ],
+   [
+    "control",
+    0.4,
+    "weak"
+   ],
+   [
+    "vestibular",
+    0.35,
+    "weak"
+   ],
+   [
+    "range",
+    0.35,
+    "weak"
+   ],
+   [
+    "strong_light",
+    0.35,
+    "weak"
+   ],
+   [
+    "mobil_self",
+    0.35,
+    "weak"
+   ],
+   [
+    "doctor",
+    0.45,
+    "expert"
+   ],
+   [
+    "manip",
+    0.05,
+    "weak"
+   ],
+   [
+    "teach",
+    0.25,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Neck thrusts before the cause of the dizziness is clear"
+  ],
+  "knock": [
+   [
+    "mus:obliquus_inferior_capitis",
+    "weak",
+    0.35,
+    "weak"
+   ],
+   [
+    "sys:balance",
+    "weak",
+    0.4,
+    "moderate"
+   ],
+   [
+    "hd_neck",
+    "raises",
+    0.3,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "hd_bppv",
+   "nk_vertebral_tear",
+   "hd_pppd",
+   "hd_vest_migraine"
+  ],
+  "src": [
+   [
+    "Proprioceptive cervicogenic dizziness: review, 2022",
+    "https://pubmed.ncbi.nlm.nih.gov/36362521/"
+   ],
+   [
+    "Manual therapy in cervicogenic dizziness, systematic review, 2025",
+    "https://pubmed.ncbi.nlm.nih.gov/40325649/"
+   ]
+  ]
+ },
+ {
+  "id": "hd_balance_loss",
+  "n": "Weak balance organ, unsteady for months",
+  "med": "Chronic vestibular hypofunction",
+  "area": "head",
+  "st": [
+   "org:inner_ear",
+   "sys:balance"
+  ],
+  "kind": "organ",
+  "freq": 8,
+  "who": {
+   "child": 0.05,
+   "teen": 0.1,
+   "young": 0.3,
+   "mid": 0.75,
+   "fifty": 1.4,
+   "old": 2.2
+  },
+  "risk": {
+   "ge.diabetes": 1.4,
+   "ge.antibiotic": 1.3,
+   "wh.inactive": 1.4
+  },
+  "where": {
+   "head": 0.72
+  },
+  "f": {
+   "ge.dizzy": 0.76,
+   "ge.unsteady": 0.93,
+   "ge.headnew": 0.02,
+   "ge.tired": 0.35,
+   "ge.stress": 0.24,
+   "ge.clumsy": 0.03,
+   "fe.nopain": 0.93,
+   "fe.severe": 0.01,
+   "wo.turnneck": 0.62,
+   "wo.walk": 0.72,
+   "wo.uneven": 0.76,
+   "wo.oneleg": 0.56,
+   "wo.stairsdown": 0.42,
+   "wo.stand": 0.3,
+   "wo.rollbed": 0.12,
+   "wo.sit": 0.02,
+   "ti.long": 0.93,
+   "ti.new": 0.01,
+   "ti.constant": 0.42,
+   "ti.minutes": 0.5,
+   "ti.comesgoes": 0.2,
+   "ti.stress": 0.2,
+   "ti.night": 0.04,
+   "on.gradual": 0.46,
+   "on.ill": 0.26,
+   "on.sudden": 0.3,
+   "on.fall": 0.03,
+   "be.support": 0.36,
+   "be.rest": 0.72,
+   "be.lie": 0.6,
+   "be.move": 0.12
+  },
+  "tests": [],
+  "urgent": 1,
+  "why": "One or both balance organs give a weak signal, so the view wobbles with fast head turns and the dark or uneven ground feels unsafe. The brain can learn to make up for much of it.",
+  "time": [
+   6,
+   26
+  ],
+  "helps": [
+   [
+    "vestibular",
+    0.75,
+    "strong"
+   ],
+   [
+    "control",
+    0.55,
+    "strong"
+   ],
+   [
+    "walk",
+    0.45,
+    "moderate"
+   ],
+   [
+    "strong_slow",
+    0.3,
+    "moderate"
+   ],
+   [
+    "doctor",
+    0.4,
+    "expert"
+   ],
+   [
+    "teach",
+    0.25,
+    "expert"
+   ],
+   [
+    "medicine",
+    -0.2,
+    "moderate"
+   ],
+   [
+    "rest_short",
+    -0.3,
+    "moderate"
+   ]
+  ],
+  "avoid": [
+   "Moving the head less and less",
+   "Daily anti-dizzy pills"
+  ],
+  "knock": [
+   [
+    "sys:balance",
+    "weak",
+    0.7,
+    "strong"
+   ],
+   [
+    "sys:fitness",
+    "lessuse",
+    0.4,
+    "moderate"
+   ],
+   [
+    "nk_ordinary_long",
+    "raises",
+    0.12,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "hd_pppd",
+   "Nerve damage in both feet",
+   "hd_stand_dizzy",
+   "nk_cord_slow"
+  ],
+  "src": [
+   [
+    "Vestibular rehabilitation for peripheral vestibular hypofunction, clinical practice guideline, 2022",
+    "https://pubmed.ncbi.nlm.nih.gov/34864777/"
+   ],
+   [
+    "Vestibular rehabilitation for unilateral peripheral vestibular dysfunction, Cochrane review, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/25581507/"
+   ]
+  ]
+ },
+ {
+  "id": "hd_stand_dizzy",
+  "n": "Dizzy when you stand up",
+  "med": "Orthostatic hypotension",
+  "area": "head",
+  "st": [
+   "ves:blood_pressure",
+   "nrv:autonomic"
+  ],
+  "kind": "vessel",
+  "freq": 15,
+  "who": {
+   "child": 0.2,
+   "teen": 1.2,
+   "young": 0.7,
+   "mid": 0.6,
+   "fifty": 0.95,
+   "old": 2.1,
+   "f": 1.05
+  },
+  "risk": {
+   "ge.diabetes": 1.9,
+   "ge.pregnant": 2,
+   "ge.badeating": 3,
+   "wh.inactive": 1.4,
+   "ge.postbirth": 1.6
+  },
+  "where": {
+   "head": 0.86,
+   "neck:back": 0.1,
+   "trapezius": 0.06
+  },
+  "f": {
+   "ge.dizzy": 0.97,
+   "ge.unsteady": 0.4,
+   "ge.tired": 0.36,
+   "ge.headnew": 0.03,
+   "ge.vision": 0.03,
+   "fe.nopain": 0.9,
+   "fe.weak": 0.42,
+   "fe.heavy": 0.16,
+   "fe.severe": 0.02,
+   "wo.risechair": 0.93,
+   "wo.stand": 0.46,
+   "wo.bend": 0.26,
+   "wo.meals": 0.18,
+   "wo.exert": 0.16,
+   "wo.turnneck": 0.03,
+   "wo.lookup": 0.04,
+   "wo.rollbed": 0.03,
+   "wo.sit": 0.01,
+   "ti.minutes": 0.9,
+   "ti.comesgoes": 0.76,
+   "ti.before": 0.6,
+   "ti.long": 0.56,
+   "ti.constant": 0.02,
+   "ti.stress": 0.1,
+   "on.gradual": 0.42,
+   "on.sudden": 0.26,
+   "on.stopped": 0.14,
+   "on.fall": 0.03,
+   "be.lie": 0.86,
+   "be.sitbend": 0.52,
+   "be.rest": 0.62
+  },
+  "tests": [],
+  "urgent": 1,
+  "why": "Blood sinks to the legs when you stand and the pressure takes too long to catch up. Little water, some pills, bed rest and age make it more likely.",
+  "time": [
+   1,
+   12
+  ],
+  "helps": [
+   [
+    "doctor",
+    0.6,
+    "expert"
+   ],
+   [
+    "teach",
+    0.45,
+    "moderate"
+   ],
+   [
+    "fuel",
+    0.3,
+    "weak"
+   ],
+   [
+    "hold",
+    0.35,
+    "moderate"
+   ],
+   [
+    "brace",
+    0.25,
+    "weak"
+   ],
+   [
+    "strong_light",
+    0.25,
+    "weak"
+   ],
+   [
+    "medicine",
+    0.4,
+    "moderate"
+   ],
+   [
+    "walk",
+    0.2,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Jumping up from bed",
+   "Hot baths and big meals before standing long"
+  ],
+  "knock": [
+   [
+    "sys:balance",
+    "weak",
+    0.3,
+    "moderate"
+   ],
+   [
+    "bon:hip",
+    "overload",
+    0.15,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "hd_bppv",
+   "hd_balance_loss",
+   "Heart rhythm problem"
+  ],
+  "src": [
+   [
+    "Nonpharmacologic management of orthostatic hypotension in older people, systematic review, 2019",
+    "https://pubmed.ncbi.nlm.nih.gov/31109911/"
+   ]
+  ]
+ }
+]

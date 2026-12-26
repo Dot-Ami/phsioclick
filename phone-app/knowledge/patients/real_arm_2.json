@@ -1,0 +1,607 @@
+[
+ {
+  "id": "PMC12385937",
+  "title": "Integration of External Vagus Nerve Stimulation in the Physiotherapeutic Management of Chronic Cervicogenic Headache",
+  "year": 2025,
+  "lic": "CC BY",
+  "area": "neck",
+  "age": 63,
+  "sex": "f",
+  "who": [
+   "ge.stress"
+  ],
+  "where": {
+   "skullbase": 1,
+   "neck:back": 0.8,
+   "forehead": 0.6
+  },
+  "side": "right",
+  "yes": [
+   "ti.long",
+   "ti.comesgoes",
+   "ti.before",
+   "ti.worsening",
+   "sp.head",
+   "fe.ache",
+   "wo.turnneck",
+   "wo.lookup",
+   "wo.overhead",
+   "ge.sleepbad"
+  ],
+  "no": [
+   "ge.dizzy",
+   "ge.vision",
+   "ge.unsteady",
+   "fe.numb",
+   "fe.tingle",
+   "on.fall"
+  ],
+  "text": "I have headaches two or three days a week now, and they last all day. They start where my skull meets my neck and then move forward to above my right eye. My neck hurts too, and I can bring it on by turning my head, mostly to the left, by looking up, or by working with my arms above my head. It keeps me from sleeping well and I have begun to dread the next one. No dizziness, no trouble with sight or balance, no numbness. I had migraines as a young woman, but this is different. Numbing injections at the back of the skull helped for a while some years ago, and so did hands-on neck treatment and exercises.",
+  "dx": "Cervicogenic headache",
+  "accept": [
+   "headache from the neck",
+   "neck-related headache",
+   "upper neck joint headache"
+  ],
+  "group": "headache from the neck or tension",
+  "how": "Neurologist diagnosis, headache brought on by neck movement, relief from nerve blocks in the past",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "Four sessions of upper neck treatment, exercises and ear nerve stimulation in four weeks: from 2 to 3 headache days a week down to one, and milder.",
+  "weeks": 4
+ },
+ {
+  "id": "PMC11060885",
+  "title": "Dry needling in the management of chronic tension-type headache associated with levator scapulae syndrome",
+  "year": 2024,
+  "lic": "CC BY-NC-ND",
+  "area": "head",
+  "age": 63,
+  "sex": "m",
+  "who": [
+   "wh.desk"
+  ],
+  "where": {
+   "trap-upper": 0.8,
+   "neck:back": 0.8,
+   "skullbase": 1
+  },
+  "side": "both",
+  "yes": [
+   "on.gradual",
+   "on.posture",
+   "ti.long",
+   "sp.head",
+   "sp.both",
+   "sp.wide",
+   "fe.ache",
+   "fe.tight",
+   "wo.type",
+   "wo.sit",
+   "wo.press",
+   "si.muscle",
+   "fe.knot",
+   "be.heat",
+   "be.press",
+   "ti.worsewith"
+  ],
+  "no": [
+   "on.fall"
+  ],
+  "text": "For five months I have been getting headaches while I type at my computer. They begin as a dull ache at the top inner corner of both shoulder blades and climb up my neck to the back of my head. The longer I work, the worse it gets, with the peak in the afternoon, and then it fades in the evening. A hot shower, a heating pad or rubbing the muscles in my neck and upper back takes it away. My neck and shoulders always feel tight. When someone pinches the muscle just above the shoulder blade it is very sore and gives me exactly my headache. At its worst it is 6 out of 10 and I can't concentrate. I am active outside work.",
+  "dx": "Tension-type headache from the levator scapulae and neck muscles",
+  "accept": [
+   "tension headache",
+   "levator scapulae syndrome",
+   "myofascial neck pain with headache",
+   "muscle headache"
+  ],
+  "group": "headache from the neck or tension",
+  "how": "Pressing the muscle gave the same headache; gone after treating it, still gone at six months",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "Five visits in eight weeks: dry needling, better desk set-up and shoulder blade strength work. No more headaches at work, still none at six months.",
+  "weeks": 8
+ },
+ {
+  "id": "PMC12225772",
+  "title": "Importance of early arthrocentesis in temporomandibular joint closed lock by disc displacement without reduction",
+  "year": 2025,
+  "lic": "CC BY",
+  "area": "jaw",
+  "age": 54,
+  "sex": "f",
+  "who": [],
+  "where": {
+   "jaw": 1
+  },
+  "side": "left",
+  "yes": [
+   "on.sudden",
+   "ti.new",
+   "fe.click",
+   "fe.catch",
+   "fe.severe",
+   "wo.chew",
+   "si.stuck",
+   "si.short",
+   "si.jointline"
+  ],
+  "no": [
+   "on.fall",
+   "on.gradual"
+  ],
+  "text": "Five days ago I was chewing gum when there was a loud click in front of my left ear, and since then I can't open my mouth properly. I can only get about two finger-widths, and when I try, my chin swings to the left. It hurts a lot when I force it. Before this I could open normally. I have ground my teeth for years and was given a night guard which I never wore. Someone tried to pull the jaw down and free it by hand and that did not work.",
+  "dx": "Jaw joint disc displacement without reduction (closed lock)",
+  "accept": [
+   "closed lock of the jaw",
+   "TMJ disc displacement",
+   "anterior disc displacement without reduction",
+   "locked jaw joint"
+  ],
+  "group": "jaw joint problem",
+  "how": "Typical sudden locking, no gain from pulling the joint, and full opening straight after washing the joint out",
+  "urgent": 2,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "The joint was washed out through needles 10 days after it locked. Opening went from 20 to 40 mm at once and the pain went.",
+  "weeks": 2
+ },
+ {
+  "id": "PMC13773407",
+  "title": "Motion style acupuncture treatment for traumatic temporomandibular disorder",
+  "year": 2026,
+  "lic": "CC BY",
+  "area": "jaw",
+  "age": 59,
+  "sex": "f",
+  "who": [],
+  "where": {
+   "jaw": 1,
+   "neck:back": 0.3
+  },
+  "side": "right",
+  "yes": [
+   "on.fall",
+   "ti.long",
+   "fe.click",
+   "fe.severe",
+   "wo.chew",
+   "si.short",
+   "ge.sleepbad",
+   "ti.constant"
+  ],
+  "no": [
+   "ti.before"
+  ],
+  "text": "My car was hit from behind about four and a half months ago and I cut my chin. Ever since then the joint in front of my right ear has hurt and clicked. It clicks every time I open my mouth, when I eat anything at all and when I yawn. I can open only about half as wide as normal, and the pain is 8 out of 10 when I do. It even hurts at rest and wakes me. Scans in hospital showed no broken bone. My neck and shoulder have been sore since the crash too. I had never had any trouble with my jaw before. Six sessions of mouth-opening exercises have not helped.",
+  "dx": "Temporomandibular disorder after a car crash",
+  "accept": [
+   "TMJ disorder",
+   "TMD",
+   "jaw joint sprain or disc problem after trauma",
+   "post-traumatic jaw joint pain"
+  ],
+  "group": "jaw joint problem",
+  "how": "Standard jaw examination, X-ray showing poor glide of the joint, no fracture on CT, and recovery with jaw treatment",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "Six sessions of needling with guided jaw movement in seven weeks: opening went from 25 to 60 mm and daily life was free of jaw trouble.",
+  "weeks": 7
+ },
+ {
+  "id": "PMC13552032",
+  "title": "Posterior Sternoclavicular Joint Dislocation Presenting as Acute Torticollis in a Kabaddi Player",
+  "year": 2026,
+  "lic": "CC BY-NC",
+  "area": "neck",
+  "age": 16,
+  "sex": "m",
+  "who": [
+   "wh.contact"
+  ],
+  "where": {
+   "collarbone": 1,
+   "neck:front": 0.7,
+   "neck:back": 0.4,
+   "breastbone": 0.5
+  },
+  "side": "left",
+  "yes": [
+   "on.fall",
+   "ti.new",
+   "fe.sharp",
+   "wo.turnneck",
+   "si.shape",
+   "si.short",
+   "si.bony",
+   "wo.press",
+   "sp.upperarm"
+  ],
+  "no": [
+   "ge.breathless",
+   "fe.numb",
+   "si.bruise",
+   "fe.weak"
+  ],
+  "text": "Three days ago I was tackled in a kabaddi match and came down hard. I felt giddy for a moment and can't say exactly how I landed. Since then my head is tilted to the right and it hurts if I try to move it straight. My left arm hurts too and my left shoulder sits lower than the right. The sorest spot is right where the left collarbone meets the breastbone. There is no cut or bruise to see. I can breathe and swallow normally, my voice is fine, and my arm has normal feeling and strength.",
+  "dx": "Posterior dislocation of the sternoclavicular joint",
+  "accept": [
+   "backward dislocation of the inner collarbone",
+   "sternoclavicular joint dislocation",
+   "SC joint dislocation"
+  ],
+  "group": "collarbone joint injury",
+  "how": "CT scan, with the bone lying against the large vessels",
+  "urgent": 3,
+  "ordinary": false,
+  "first_wrong": "acute wry neck",
+  "fix": "The joint was put back under anaesthetic on day four with a vascular surgeon at hand. The head straightened at once; full movement at six weeks and back to sport.",
+  "weeks": 6
+ },
+ {
+  "id": "PMC13779099",
+  "title": "Silent Crown: When Crowned Dens Syndrome Masquerades as Meningitis",
+  "year": 2026,
+  "lic": "CC BY",
+  "area": "neck",
+  "age": 46,
+  "sex": "f",
+  "who": [
+   "ge.diabetes"
+  ],
+  "where": {
+   "skullbase": 1,
+   "neck:back": 0.9
+  },
+  "side": "both",
+  "yes": [
+   "on.sudden",
+   "ti.new",
+   "ge.fever",
+   "ge.headnew",
+   "sp.head",
+   "fe.severe",
+   "fe.stiff",
+   "wo.turnneck",
+   "wo.lookup",
+   "si.short"
+  ],
+  "no": [
+   "on.fall",
+   "fe.numb",
+   "fe.weak",
+   "ge.vision"
+  ],
+  "text": "For three days I have had a fever of 39, a terrible headache at the back of my head and a very stiff neck. I feel ill and sick to my stomach. Turning my head or looking up is nearly impossible, and it hurts most at the end of the movement. Light does not bother me. My arms and legs work normally and I have no numbness. I have diabetes and high blood pressure, both under control with tablets. I did not injure my neck.",
+  "dx": "Crowned dens syndrome (calcium crystal attack around the top neck joint)",
+  "accept": [
+   "pseudogout of the neck",
+   "CPPD of the atlantoaxial joint",
+   "calcium pyrophosphate arthritis of the upper neck"
+  ],
+  "group": "crystal attack in the neck",
+  "how": "CT showed crystals around the top neck bone; spinal fluid was clean; quick answer to steroids",
+  "urgent": 3,
+  "ordinary": false,
+  "first_wrong": "meningitis",
+  "fix": "Antibiotics did nothing in two days. With steroid tablets the fever and neck pain went in one to two days and had not come back at three months.",
+  "weeks": 3
+ },
+ {
+  "id": "PMC13653450",
+  "title": "Neck pain patient with a final diagnosis of bilateral vertebral artery tears",
+  "year": 2026,
+  "lic": "CC BY-NC-ND",
+  "area": "neck",
+  "age": 24,
+  "sex": "f",
+  "who": [],
+  "where": {
+   "skullbase": 1,
+   "neck:back": 1,
+   "trap-upper": 0.3
+  },
+  "side": "both",
+  "yes": [
+   "ti.new",
+   "on.sudden",
+   "fe.sharp",
+   "ti.constant",
+   "ge.vision",
+   "wo.nothing",
+   "be.nothing",
+   "si.short",
+   "wo.cough"
+  ],
+  "no": [
+   "ge.headnew",
+   "fe.numb",
+   "fe.tingle",
+   "fe.weak",
+   "ge.dizzy",
+   "ge.unsteady",
+   "ge.bladder",
+   "on.fall"
+  ],
+  "text": "Four days ago I went water skiing and fell in a few times, nothing that felt like a real knock. About four hours later I saw flashes and then fan-like shapes at the edge of my sight, and at the same time my neck began to hurt. The pain is sharp and runs from the base of my skull to the top of my back. It has not changed since. Nothing makes it better or worse, apart from a sneeze, but I am scared to move my neck and hold it stiff. I have no headache, no dizziness, no numbness and no weakness, and I am still going to class. The muscles at the top of my shoulders feel tight.",
+  "dx": "Dissection (tear) of both vertebral arteries",
+  "accept": [
+   "vertebral artery dissection",
+   "cervical artery dissection",
+   "torn neck artery"
+  ],
+  "group": "artery problem in the neck",
+  "how": "Imaging of the neck arteries",
+  "urgent": 3,
+  "ordinary": false,
+  "first_wrong": "uncertain neck pain",
+  "fix": "Blood-thinning tablets for six months and aspirin for life. Free of symptoms at three months; neck manipulation was forbidden.",
+  "weeks": 12
+ },
+ {
+  "id": "PMC10755800",
+  "title": "Lateral Epicondylitis of the Elbow in an Airline Pilot Regarding Throttle Lever Operation",
+  "year": 2023,
+  "lic": "CC BY",
+  "area": "elbow",
+  "age": 60,
+  "sex": "m",
+  "who": [
+   "wh.hands"
+  ],
+  "where": {
+   "elbowout": 1,
+   "forearm": 0.3
+  },
+  "side": "right",
+  "yes": [
+   "on.gradual",
+   "on.repeat",
+   "on.newgear",
+   "ti.weeks",
+   "fe.ache",
+   "wo.grip",
+   "wo.pull",
+   "wo.press",
+   "si.tendon",
+   "si.resist",
+   "si.stretchhurt",
+   "si.fullfree"
+  ],
+  "no": [
+   "si.swell",
+   "si.red",
+   "si.warm",
+   "si.tapnerve",
+   "si.wkgrip",
+   "on.fall",
+   "si.short"
+  ],
+  "text": "I am an airline pilot. Two months ago I moved to a different type of plane, and on the ground I have to hold a spring-loaded lever back with my right hand for minutes at a time, palm down and wrist cocked up, four to six times a day. Now the outside of my right elbow is mildly sore when I use the arm. There is a tender spot on the bony bump there. Lifting my wrist or middle finger against resistance hurts it, and so does stretching the wrist down with a straight elbow. It is not swollen, red or warm, the elbow moves fully and my grip is as strong as ever. I play no sports.",
+  "dx": "Lateral epicondylitis",
+  "accept": [
+   "tennis elbow",
+   "lateral elbow tendinopathy",
+   "lateral epicondylalgia",
+   "common extensor tendinopathy"
+  ],
+  "group": "tendon problem at the elbow",
+  "how": "Three positive tendon tests on examination and recovery within a month of changing the grip",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "Stretching twice a day and pulling the lever with the base of the palm instead of a cocked wrist. Pain gone in about a month, still well at six months.",
+  "weeks": 4
+ },
+ {
+  "id": "PMC13847248",
+  "title": "Extranodal diffuse large B-cell lymphoma of the proximal forearm masquerading as refractory lateral epicondylitis",
+  "year": 2026,
+  "lic": "CC BY-NC-ND",
+  "area": "elbow",
+  "age": 72,
+  "sex": "m",
+  "who": [],
+  "where": {
+   "elbowout": 0.8,
+   "forearm": 1
+  },
+  "side": "right",
+  "yes": [
+   "on.gradual",
+   "ti.weeks",
+   "ti.worsening",
+   "ti.night",
+   "fe.severe",
+   "si.swell",
+   "wo.press",
+   "be.nothing"
+  ],
+  "no": [
+   "ge.fever",
+   "ge.nightsweat",
+   "ge.weightloss",
+   "on.fall",
+   "on.repeat",
+   "si.resist",
+   "fe.numb"
+  ],
+  "text": "For about two months I have had pain on the outer side of my right forearm, just below the elbow. I was told it was a common tendon problem and did twenty sessions of physiotherapy with electrical pads, shock waves and needles. It has only got worse. The pain is now 8 to 10 out of 10, and it is worst at night, so I hardly sleep. There is a firm swelling there and I can't stand it being touched. The odd thing is that lifting my wrist against resistance does not hurt. I had no injury and do no heavy work. I have no fever, sweats or weight loss.",
+  "dx": "Lymphoma in the forearm muscles (diffuse large B-cell)",
+  "accept": [
+   "soft tissue tumour of the forearm",
+   "lymphoma",
+   "cancer in the forearm",
+   "malignant tumour near the elbow"
+  ],
+  "group": "tumour",
+  "how": "MRI and needle biopsy",
+  "urgent": 1,
+  "ordinary": false,
+  "first_wrong": "lateral epicondylitis",
+  "fix": "The biopsy gave the answer about two months after the start and he was sent to a cancer centre at once.",
+  "weeks": null
+ },
+ {
+  "id": "PMC12880857",
+  "title": "Subacute High-Grade Ulnar Neuropathy Without Trauma: A Case of Cubital Tunnel Syndrome",
+  "year": 2026,
+  "lic": "CC BY",
+  "area": "hand",
+  "age": 46,
+  "sex": "f",
+  "who": [
+   "wh.racket"
+  ],
+  "where": {
+   "fingers": 1,
+   "hands": 0.8,
+   "elbowin": 0.3
+  },
+  "side": "right",
+  "yes": [
+   "on.woke",
+   "on.sudden",
+   "ti.new",
+   "sp.littleside",
+   "fe.numb",
+   "fe.weak",
+   "fe.nopain",
+   "si.wkgrip",
+   "si.wkpinch",
+   "si.shape",
+   "si.numbpatch",
+   "si.tapnerve",
+   "wo.bendelbow"
+  ],
+  "no": [
+   "fe.ache",
+   "on.fall",
+   "si.swell",
+   "si.red",
+   "si.warm",
+   "si.lump",
+   "ti.before"
+  ],
+  "text": "I woke up a few days ago and my right hand was wrong. The ring and little finger are curled like a claw and I can't lay them flat. They also feel dull, while the thumb, first and middle finger feel normal. My grip and my pinch are weak. There is no pain at all, and I had no warning: no tingling, no weakness the day before, no knock. Nothing is swollen. Tapping behind the inner side of my elbow, or keeping the elbow fully bent, makes the feeling in those two fingers worse. I play pickleball for fun. The left hand is fine.",
+  "dx": "Cubital tunnel syndrome (ulnar nerve pinched at the elbow)",
+  "accept": [
+   "ulnar neuropathy at the elbow",
+   "ulnar nerve palsy",
+   "ulnar nerve compression"
+  ],
+  "group": "ulnar nerve problem",
+  "how": "Nerve tests",
+  "urgent": 2,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "The nerve was released one week later. Feeling came back within a week; hand strength was better but not full at six months.",
+  "weeks": 26
+ },
+ {
+  "id": "PMC12567523",
+  "title": "The Diagnostic Pitfalls in the Pronator Teres Syndrome",
+  "year": 2025,
+  "lic": "CC BY",
+  "area": "forearm",
+  "age": 34,
+  "sex": "m",
+  "who": [
+   "wh.manual",
+   "wh.hands"
+  ],
+  "where": {
+   "forearm": 1,
+   "elbowfront": 0.5,
+   "palm": 0.7
+  },
+  "side": "right",
+  "yes": [
+   "on.repeat",
+   "on.gradual",
+   "ti.long",
+   "ti.worsening",
+   "fe.severe",
+   "fe.numb",
+   "sp.middle",
+   "sp.wholehand",
+   "wo.twistlid",
+   "wo.press",
+   "si.wasted",
+   "si.wkpinch",
+   "si.wkgrip",
+   "si.numbpatch",
+   "be.nothing"
+  ],
+  "no": [
+   "si.wristflex",
+   "si.tapnerve"
+  ],
+  "text": "I am a carpenter. For over a year I have had strong pain in my right forearm, and it has got so bad, 9 out of 10, that I can't work. It comes when I turn my palm down against resistance, as with a screwdriver, and when I bend the elbow. Pressing the fleshy part just below the elbow crease is very sore. It began with odd feelings in the middle finger; now the whole palm feels dull. The pad at the base of my thumb has shrunk and my first two fingers are weak. Bending my wrists or tapping on the wrist does not bring on tingling. Injections, tablets and months of therapy did nothing.",
+  "dx": "Pronator teres syndrome (median nerve pinched in the forearm)",
+  "accept": [
+   "pronator syndrome",
+   "median nerve compression at the elbow",
+   "proximal median neuropathy"
+  ],
+  "group": "median nerve problem",
+  "how": "Found and released at operation, with recovery after it; tests for carpal tunnel were negative",
+  "urgent": 1,
+  "ordinary": true,
+  "first_wrong": "no diagnosis after several clinics",
+  "fix": "The tight bands over the nerve were cut. Tingling much better in two weeks, strength back at one month, back at work and still well at six months.",
+  "weeks": 4
+ },
+ {
+  "id": "PMC11297479",
+  "title": "Rehabilitation of an Upper Extremity Weight-Bearing Athlete with an Ulnar Collateral Ligament Injury",
+  "year": 2024,
+  "lic": "CC BY-NC",
+  "area": "elbow",
+  "age": 17,
+  "sex": "f",
+  "who": [
+   "wh.dancer"
+  ],
+  "where": {
+   "elbowin": 1
+  },
+  "side": "right",
+  "yes": [
+   "on.twist",
+   "ti.weeks",
+   "ti.improving",
+   "si.swell",
+   "si.bruise",
+   "fe.loose",
+   "si.fullfree",
+   "si.wkgrip",
+   "wo.press",
+   "wo.push"
+  ],
+  "no": [
+   "on.gradual",
+   "si.short",
+   "on.pop",
+   "fe.numb"
+  ],
+  "text": "I am a cheerleader. Two weeks ago I came out of a flip, put my right hand on the turf for the next move and felt a crackle on the inside of my right elbow. It hurt at once, felt unstable and I stopped. The inner side swelled up and went black and blue. The bruise has gone, but it is still a bit puffy. It does not hurt when I rest, though I hold the arm bent against my body. I can bend and straighten it fully; it even goes a little further back than the left one. My grip and pushing the arm straight are weaker. I have put no weight on that hand since.",
+  "dx": "Ulnar collateral ligament sprain of the elbow",
+  "accept": [
+   "UCL injury of the elbow",
+   "medial collateral ligament sprain of the elbow",
+   "inner elbow ligament tear"
+  ],
+  "group": "elbow ligament injury",
+  "how": "Hands-on stress tests of the ligament and full recovery with ligament rehabilitation",
+  "urgent": 1,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "Nine weeks of bracing, strength and step-by-step weight on the hands. No pain or looseness and back to tumbling.",
+  "weeks": 9
+ }
+]

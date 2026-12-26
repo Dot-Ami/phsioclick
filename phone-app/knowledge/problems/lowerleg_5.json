@@ -1,0 +1,899 @@
+[
+{
+"id": "sn_baker_burst",
+"n": "Burst cyst behind the knee",
+"med": "Ruptured popliteal (Baker) cyst",
+"area": "shin",
+"st": [
+"bur:gastrocnemius_semimembranosus",
+"jnt:knee"
+],
+"kind": "joint",
+"freq": 9,
+"who": {
+"child": 0.02,
+"teen": 0.1,
+"young": 0.3,
+"mid": 0.9,
+"fifty": 1.7,
+"old": 2.0,
+"f": 1.2
+},
+"risk": {
+"ge.heavy": 1.4,
+"ge.gout": 1.3
+},
+"where": {
+"calves": 0.82,
+"kneeback": 0.58
+},
+"f": {
+"on.sudden": 0.56,
+"on.gradual": 0.14,
+"on.load": 0.14,
+"on.pop": 0.16,
+"on.woke": 0.08,
+"on.fall": 0.02,
+"ti.new": 0.78,
+"ti.weeks": 0.19,
+"ti.long": 0.03,
+"ti.constant": 0.26,
+"ti.improving": 0.34,
+"ti.worsening": 0.22,
+"ti.night": 0.18,
+"ti.before": 0.1,
+"sp.both": 0.01,
+"sp.wide": 0.58,
+"sp.finger": 0.09,
+"sp.knee": 0.4,
+"fe.tight": 0.58,
+"fe.sharp": 0.32,
+"fe.pressure": 0.46,
+"wo.walk": 0.58,
+"wo.bendknee": 0.62,
+"wo.squat": 0.48,
+"wo.straightknee": 0.4,
+"wo.press": 0.58,
+"wo.footup": 0.26,
+"wo.tiptoe": 0.24,
+"si.swell": 0.76,
+"si.lump": 0.3,
+"si.bruise": 0.26,
+"si.warm": 0.24,
+"si.red": 0.12,
+"si.short": 0.38,
+"si.vein": 0.06
+},
+"tests": [],
+"urgent": 2,
+"why": "A fluid sac behind a worn or irritated knee burst and leaked into the calf. It looks just like a clot, so a clot must be ruled out first.",
+"time": [
+2,
+6
+],
+"helps": [
+[
+"doctor",
+0.85,
+"strong"
+],
+[
+"rest_short",
+0.3,
+"expert"
+],
+[
+"antiinf",
+0.35,
+"expert"
+],
+[
+"walk",
+0.3,
+"expert"
+],
+[
+"cold",
+0.15,
+"expert"
+],
+[
+"brace",
+0.15,
+"expert"
+],
+[
+"strong_slow",
+0.35,
+"expert"
+],
+[
+"injection",
+0.4,
+"weak"
+]
+],
+"avoid": [
+"Treating it as a burst cyst before a scan ruled out a clot"
+],
+"knock": [
+[
+"jnt:knee",
+"stiff",
+0.3,
+"moderate"
+],
+[
+"mus:medial_head_of_gastrocnemius",
+"sore",
+0.3,
+"expert"
+]
+],
+"alike": [
+"sn_dvt",
+"sn_calf_tear",
+"sn_cellulitis",
+"Baker cyst"
+],
+"src": []
+},
+{
+"id": "sn_paes",
+"n": "Calf pain from a pinched knee artery",
+"med": "Popliteal artery entrapment syndrome",
+"area": "shin",
+"st": [
+"ves:popliteal",
+"mus:medial_head_of_gastrocnemius",
+"mus:popliteus"
+],
+"kind": "vessel",
+"freq": 0.7,
+"who": {
+"child": 0.1,
+"teen": 1.8,
+"young": 2.9,
+"mid": 0.6,
+"fifty": 0.1,
+"old": 0.02,
+"f": 0.7
+},
+"risk": {
+"wh.runner": 4.0,
+"wh.kicker": 2.0,
+"wh.jumper": 1.4,
+"ge.smoke": 0.8
+},
+"where": {
+"calves": 0.9,
+"kneeback": 0.2,
+"sole": 0.12
+},
+"f": {
+"on.gradual": 0.8,
+"on.fall": 0.01,
+"on.pop": 0.0,
+"ti.new": 0.03,
+"ti.weeks": 0.13,
+"ti.long": 0.84,
+"ti.distance": 0.76,
+"ti.minutes": 0.84,
+"ti.worsewith": 0.84,
+"ti.nextday": 0.04,
+"ti.warmsup": 0.02,
+"ti.night": 0.03,
+"ti.mornshort": 0.02,
+"sp.both": 0.36,
+"sp.finger": 0.04,
+"sp.wide": 0.56,
+"fe.cramp": 0.7,
+"fe.tight": 0.52,
+"fe.numb": 0.34,
+"fe.tingle": 0.36,
+"fe.cold": 0.42,
+"fe.heavy": 0.34,
+"fe.ache": 0.4,
+"fe.pressure": 0.2,
+"wo.run": 0.93,
+"wo.walkfar": 0.46,
+"wo.jump": 0.52,
+"wo.tiptoe": 0.54,
+"wo.stairsup": 0.4,
+"wo.press": 0.05,
+"si.pale": 0.44,
+"si.bony": 0.02,
+"si.swell": 0.03,
+"si.resist": 0.05,
+"be.rest": 0.94
+},
+"tests": [],
+"urgent": 2,
+"why": "In a young, fit person a calf muscle can squeeze the artery behind the knee during effort, so the calf starves of blood.",
+"time": [
+8,
+30
+],
+"helps": [
+[
+"doctor",
+0.95,
+"expert"
+],
+[
+"surgery",
+0.8,
+"moderate"
+],
+[
+"load_less",
+0.3,
+"expert"
+],
+[
+"setup",
+0.1,
+"expert"
+],
+[
+"injection",
+0.15,
+"weak"
+]
+],
+"avoid": [
+"Training through a cold, numb foot"
+],
+"knock": [
+[
+"ves:popliteal",
+"lessuse",
+0.4,
+"moderate"
+],
+[
+"sn_ali",
+"raises",
+0.05,
+"weak"
+]
+],
+"alike": [
+"sn_cecs_post",
+"sn_calf_recur",
+"sn_pad",
+"Sciatica from the S1 nerve root"
+],
+"src": [
+[
+"Popliteal artery entrapment syndrome: a systematic review of contemporary management, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/42047358/"
+]
+]
+},
+{
+"id": "sn_ali",
+"n": "Leg suddenly without blood",
+"med": "Acute limb ischaemia",
+"area": "shin",
+"st": [
+"ves:femoral_artery",
+"ves:popliteal_artery"
+],
+"kind": "vessel",
+"freq": 0.6,
+"who": {
+"child": 0.01,
+"teen": 0.02,
+"young": 0.1,
+"mid": 0.4,
+"fifty": 1.3,
+"old": 3.4
+},
+"risk": {
+"ge.smoke": 2.5,
+"ge.diabetes": 2.0,
+"ge.clot": 3.0,
+"ge.cancer": 2.0,
+"on.surgery": 2.0
+},
+"where": {
+"calves": 0.64,
+"feet": 0.6,
+"toes": 0.34,
+"tibialis": 0.2
+},
+"f": {
+"on.sudden": 0.88,
+"on.gradual": 0.08,
+"on.woke": 0.14,
+"on.load": 0.01,
+"on.fall": 0.03,
+"on.twist": 0.0,
+"on.pop": 0.0,
+"ti.new": 0.97,
+"ti.weeks": 0.03,
+"ti.long": 0.0,
+"ti.constant": 0.86,
+"ti.worsening": 0.68,
+"ti.improving": 0.03,
+"ti.night": 0.56,
+"ti.minutes": 0.01,
+"sp.both": 0.07,
+"sp.wide": 0.8,
+"fe.severe": 0.78,
+"fe.cold": 0.86,
+"fe.numb": 0.7,
+"fe.tingle": 0.56,
+"fe.weak": 0.52,
+"fe.cramp": 0.22,
+"fe.throb": 0.08,
+"wo.walk": 0.58,
+"wo.nothing": 0.44,
+"si.pale": 0.9,
+"si.swell": 0.05,
+"si.red": 0.04,
+"si.warm": 0.01,
+"si.wkfootup": 0.4,
+"si.noload": 0.24,
+"si.vein": 0.01,
+"be.nothing": 0.72
+},
+"tests": [],
+"urgent": 3,
+"why": "The blood supply to the leg is blocked. The leg goes cold, pale and numb. Hours decide whether it can be saved.",
+"time": [
+4,
+26
+],
+"helps": [
+[
+"emergency",
+1.0,
+"strong"
+],
+[
+"surgery",
+0.9,
+"strong"
+],
+[
+"medicine",
+0.9,
+"strong"
+],
+[
+"heat",
+-0.5,
+"expert"
+],
+[
+"brace",
+-0.6,
+"expert"
+]
+],
+"avoid": [
+"Warming it, raising it or waiting"
+],
+"knock": [
+[
+"mus:tibialis_anterior",
+"weak",
+0.5,
+"moderate"
+],
+[
+"nrv:common_fibular",
+"numb",
+0.5,
+"moderate"
+],
+[
+"sys:heart",
+"raises",
+0.5,
+"strong"
+]
+],
+"alike": [
+"sn_dvt",
+"Sciatica",
+"ft_rest_pain",
+"sn_pad"
+],
+"src": []
+},
+{
+"id": "sn_tumour",
+"n": "Growth in the leg bone or muscle",
+"med": "Bone tumour or soft tissue sarcoma of the leg",
+"area": "shin",
+"st": [
+"bon:tibia",
+"bon:fibula",
+"sys:immune"
+],
+"kind": "tumour",
+"freq": 0.4,
+"who": {
+"child": 4.0,
+"teen": 5.0,
+"young": 1.0,
+"mid": 0.6,
+"fifty": 0.8,
+"old": 1.1,
+"f": 0.85
+},
+"risk": {
+"ge.cancer": 8.0
+},
+"where": {
+"tibialis": 0.48,
+"calves": 0.36,
+"kneebelow": 0.24,
+"shinouter": 0.12
+},
+"f": {
+"on.gradual": 0.86,
+"on.sudden": 0.04,
+"on.load": 0.06,
+"on.twist": 0.01,
+"ti.new": 0.03,
+"ti.weeks": 0.4,
+"ti.long": 0.57,
+"ti.night": 0.6,
+"ti.constant": 0.5,
+"ti.worsening": 0.78,
+"ti.improving": 0.01,
+"ti.warmsup": 0.04,
+"ti.minutes": 0.06,
+"ti.before": 0.02,
+"ti.comesgoes": 0.11,
+"sp.deep": 0.64,
+"sp.both": 0.01,
+"fe.ache": 0.72,
+"fe.sharp": 0.14,
+"fe.pressure": 0.24,
+"fe.nopain": 0.2,
+"fe.tight": 0.09,
+"wo.nothing": 0.38,
+"wo.run": 0.24,
+"wo.walk": 0.26,
+"si.lump": 0.66,
+"si.swell": 0.52,
+"si.warm": 0.2,
+"si.bony": 0.46,
+"si.limp": 0.32,
+"ge.weightloss": 0.14,
+"ge.tired": 0.26,
+"ge.nightsweat": 0.07,
+"be.rest": 0.2,
+"be.nothing": 0.28
+},
+"tests": [],
+"urgent": 2,
+"why": "Very rare, but a lump that grows, or bone pain at night that keeps getting worse without a clear reason, must be scanned.",
+"time": [
+26,
+104
+],
+"helps": [
+[
+"doctor",
+1.0,
+"strong"
+],
+[
+"surgery",
+0.85,
+"strong"
+],
+[
+"medicine",
+0.8,
+"strong"
+],
+[
+"massage_hands",
+-0.5,
+"expert"
+]
+],
+"avoid": [
+"Massaging or needling a growing lump",
+"Waiting another month"
+],
+"knock": [
+[
+"bon:tibia",
+"weak",
+0.6,
+"moderate"
+],
+[
+"sn_tibfib_fx",
+"raises",
+0.1,
+"moderate"
+]
+],
+"alike": [
+"sn_tib_stress",
+"sn_osteomyelitis",
+"sn_growing",
+"sn_contusion"
+],
+"src": []
+},
+{
+"id": "sn_osteomyelitis",
+"n": "Bone infection in the shin",
+"med": "Osteomyelitis of the tibia",
+"area": "shin",
+"st": [
+"bon:tibia",
+"sys:immune"
+],
+"kind": "infection",
+"freq": 0.4,
+"who": {
+"child": 5.0,
+"teen": 2.0,
+"young": 0.7,
+"mid": 0.8,
+"fifty": 1.1,
+"old": 1.3,
+"f": 0.7
+},
+"risk": {
+"ge.diabetes": 3.0,
+"on.surgery": 8.0,
+"ge.steroid": 3.0,
+"ge.smoke": 1.3
+},
+"where": {
+"tibialis": 0.78,
+"shininner": 0.28,
+"ankles": 0.16
+},
+"f": {
+"on.sudden": 0.26,
+"on.ill": 0.28,
+"on.fall": 0.2,
+"on.load": 0.02,
+"on.twist": 0.01,
+"on.pop": 0.0,
+"ti.new": 0.42,
+"ti.weeks": 0.36,
+"ti.long": 0.22,
+"ti.constant": 0.72,
+"ti.worsening": 0.74,
+"ti.night": 0.66,
+"ti.improving": 0.04,
+"ti.warmsup": 0.01,
+"ti.minutes": 0.02,
+"sp.deep": 0.6,
+"sp.both": 0.01,
+"fe.throb": 0.58,
+"fe.severe": 0.42,
+"fe.tight": 0.05,
+"wo.press": 0.86,
+"wo.walk": 0.6,
+"wo.nothing": 0.24,
+"si.bony": 0.82,
+"si.warm": 0.66,
+"si.red": 0.54,
+"si.swell": 0.62,
+"si.skin": 0.26,
+"si.limp": 0.58,
+"si.noload": 0.34,
+"si.muscle": 0.02,
+"ge.fever": 0.58,
+"ge.tired": 0.48,
+"ge.nightsweat": 0.24,
+"be.rest": 0.12
+},
+"tests": [],
+"urgent": 3,
+"why": "Germs have settled in the bone. It causes deep pain day and night, often with fever, and needs hospital treatment.",
+"time": [
+6,
+26
+],
+"helps": [
+[
+"emergency",
+0.95,
+"strong"
+],
+[
+"medicine",
+0.95,
+"strong"
+],
+[
+"surgery",
+0.6,
+"strong"
+]
+],
+"avoid": [
+"Waiting with a fever and bone pain"
+],
+"knock": [
+[
+"bon:tibia",
+"weak",
+0.5,
+"moderate"
+],
+[
+"mus:tibialis_anterior",
+"lessuse",
+0.3,
+"expert"
+]
+],
+"alike": [
+"sn_tib_stress",
+"sn_tumour",
+"sn_cellulitis"
+],
+"src": []
+},
+{
+"id": "sn_growing",
+"n": "Growing pains",
+"med": "Benign nocturnal limb pains of childhood",
+"area": "shin",
+"st": [
+"mus:medial_head_of_gastrocnemius",
+"mus:tibialis_anterior",
+"sys:growth"
+],
+"kind": "growth",
+"freq": 5,
+"who": {
+"child": 20.0,
+"teen": 1.5,
+"young": 0.01,
+"mid": 0.0,
+"fifty": 0.0,
+"old": 0.0
+},
+"risk": {
+"ge.family": 2.0
+},
+"where": {
+"calves": 0.58,
+"tibialis": 0.48,
+"kneeback": 0.14
+},
+"f": {
+"on.sudden": 0.26,
+"on.fall": 0.01,
+"on.twist": 0.0,
+"on.pop": 0.0,
+"on.woke": 0.34,
+"ti.new": 0.07,
+"ti.weeks": 0.27,
+"ti.long": 0.66,
+"ti.comesgoes": 0.93,
+"ti.before": 0.76,
+"ti.night": 0.78,
+"ti.endday": 0.58,
+"ti.constant": 0.01,
+"ti.worsening": 0.03,
+"ti.mornshort": 0.01,
+"sp.both": 0.9,
+"sp.deep": 0.44,
+"sp.finger": 0.05,
+"sp.moves": 0.34,
+"fe.ache": 0.8,
+"fe.cramp": 0.28,
+"fe.throb": 0.15,
+"fe.sharp": 0.06,
+"fe.stiff": 0.02,
+"wo.nothing": 0.58,
+"wo.walk": 0.02,
+"wo.press": 0.04,
+"si.swell": 0.01,
+"si.limp": 0.02,
+"si.fullfree": 0.9,
+"si.bony": 0.03,
+"si.lump": 0.0,
+"be.press": 0.8,
+"be.heat": 0.48,
+"be.rest": 0.1
+},
+"tests": [],
+"urgent": 0,
+"why": "Aching legs in the evening or at night in a healthy child who runs around normally the next day. It goes away with age.",
+"time": [
+8,
+104
+],
+"helps": [
+[
+"teach",
+0.5,
+"expert"
+],
+[
+"press",
+0.5,
+"expert"
+],
+[
+"stretch",
+0.35,
+"weak"
+],
+[
+"heat",
+0.3,
+"expert"
+],
+[
+"painkill",
+0.3,
+"expert"
+],
+[
+"watch",
+0.4,
+"expert"
+],
+[
+"insole",
+0.1,
+"weak"
+]
+],
+"avoid": [
+"Calling it growing pains when only one leg hurts, or the child limps, has a fever or a swelling"
+],
+"knock": [
+[
+"sys:sleep",
+"lessuse",
+0.2,
+"weak"
+]
+],
+"alike": [
+"sn_tumour",
+"Restless legs syndrome",
+"Juvenile arthritis",
+"sn_osteomyelitis"
+],
+"src": [
+[
+"Defining growing pains: a scoping review, 2022",
+"https://pubmed.ncbi.nlm.nih.gov/35864176/"
+]
+]
+},
+{
+"id": "sn_hernia",
+"n": "Soft lump on the shin when standing",
+"med": "Muscle hernia through the fascia of the leg",
+"area": "shin",
+"st": [
+"fas:crural",
+"mus:tibialis_anterior",
+"nrv:superficial_fibular"
+],
+"kind": "fascia",
+"freq": 2.2,
+"who": {
+"child": 0.1,
+"teen": 1.4,
+"young": 2.0,
+"mid": 0.9,
+"fifty": 0.6,
+"old": 0.4,
+"f": 0.7
+},
+"risk": {
+"wh.runner": 2.0,
+"wh.kicker": 2.0,
+"wh.climber": 1.5,
+"on.surgery": 3.0
+},
+"where": {
+"shinouter": 0.72,
+"tibialis": 0.4
+},
+"f": {
+"on.gradual": 0.7,
+"on.sudden": 0.08,
+"on.load": 0.14,
+"on.pop": 0.01,
+"on.twist": 0.01,
+"ti.new": 0.05,
+"ti.weeks": 0.2,
+"ti.long": 0.75,
+"ti.comesgoes": 0.58,
+"ti.minutes": 0.58,
+"ti.worsewith": 0.38,
+"ti.night": 0.01,
+"ti.worsening": 0.05,
+"ti.distance": 0.14,
+"sp.finger": 0.78,
+"sp.foottop": 0.12,
+"fe.nopain": 0.56,
+"fe.ache": 0.3,
+"fe.pressure": 0.28,
+"fe.sharp": 0.05,
+"fe.tight": 0.18,
+"wo.stand": 0.58,
+"wo.run": 0.4,
+"wo.walkfar": 0.3,
+"wo.footup": 0.34,
+"wo.press": 0.26,
+"si.lump": 0.96,
+"si.muscle": 0.58,
+"si.bony": 0.02,
+"si.swell": 0.07,
+"si.red": 0.01,
+"si.warm": 0.01,
+"si.bruise": 0.01,
+"be.lie": 0.52,
+"be.rest": 0.6
+},
+"tests": [],
+"urgent": 0,
+"why": "A small gap in the muscle sleeve lets some muscle bulge out when you stand or work. It is mostly harmless.",
+"time": [
+1,
+52
+],
+"helps": [
+[
+"watch",
+0.7,
+"expert"
+],
+[
+"teach",
+0.5,
+"expert"
+],
+[
+"brace",
+0.3,
+"expert"
+],
+[
+"doctor",
+0.4,
+"expert"
+],
+[
+"surgery",
+0.3,
+"weak"
+]
+],
+"avoid": [
+"Assuming every lump is harmless: hard, growing or painful lumps need a scan"
+],
+"knock": [
+[
+"nrv:superficial_fibular",
+"numb",
+0.15,
+"weak"
+]
+],
+"alike": [
+"sn_tumour",
+"sn_cecs_ant",
+"sn_vein_insuff",
+"Lipoma"
+],
+"src": []
+}
+]

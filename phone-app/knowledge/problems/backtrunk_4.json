@@ -1,0 +1,2383 @@
+[
+ {
+  "id": "up_acute",
+  "n": "Sudden crick in the upper back",
+  "med": "Acute non-specific thoracic back pain",
+  "area": "upperback",
+  "st": [
+   "jnt:thoracic_facet",
+   "jnt:costovertebral",
+   "mus:multifidus_thoracis",
+   "mus:transverse_part_of_trapezius"
+  ],
+  "kind": "joint",
+  "freq": 90,
+  "who": {
+   "child": 0.2,
+   "teen": 0.8,
+   "young": 1.35,
+   "mid": 1.2,
+   "fifty": 0.9,
+   "old": 0.55,
+   "f": 1.2
+  },
+  "risk": {
+   "wh.manual": 1.2,
+   "wh.parent": 1.4,
+   "wh.rower": 1.6,
+   "wh.swimmer": 1.3
+  },
+  "where": {
+   "trap-middle": 0.7,
+   "trap-lower": 0.4,
+   "spinemid": 0.32,
+   "trap-upper": 0.13
+  },
+  "f": {
+   "ti.new": 0.84,
+   "ti.weeks": 0.15,
+   "ti.long": 0.01,
+   "ti.before": 0.42,
+   "ti.improving": 0.55,
+   "ti.worsening": 0.06,
+   "ti.night": 0.15,
+   "on.woke": 0.4,
+   "on.sudden": 0.32,
+   "on.twist": 0.15,
+   "on.lift": 0.13,
+   "on.load": 0.15,
+   "on.gradual": 0.06,
+   "on.fall": 0.03,
+   "sp.none": 0.68,
+   "sp.finger": 0.45,
+   "sp.ribs": 0.1,
+   "fe.sharp": 0.7,
+   "fe.stiff": 0.5,
+   "fe.catch": 0.3,
+   "fe.cramp": 0.18,
+   "si.short": 0.5,
+   "wo.twisttrunk": 0.72,
+   "wo.breath": 0.42,
+   "wo.turnneck": 0.32,
+   "wo.lookdown": 0.22,
+   "wo.cough": 0.22,
+   "wo.rollbed": 0.42,
+   "wo.arch": 0.4,
+   "wo.exert": 0.01,
+   "be.heat": 0.4,
+   "be.move": 0.45,
+   "ge.fever": 0.01,
+   "ge.breathless": 0.01
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "A small joint or muscle between the shoulder blades got irritated and cramped up. A sharp catch with a breath or turn is typical, and it usually eases within days to two weeks.",
+  "time": [
+   1,
+   4
+  ],
+  "helps": [
+   [
+    "watch",
+    0.6,
+    "moderate"
+   ],
+   [
+    "heat",
+    0.3,
+    "weak"
+   ],
+   [
+    "range",
+    0.3,
+    "weak"
+   ],
+   [
+    "manip",
+    0.25,
+    "weak"
+   ],
+   [
+    "mobil_hands",
+    0.25,
+    "weak"
+   ],
+   [
+    "teach",
+    0.35,
+    "moderate"
+   ],
+   [
+    "walk",
+    0.2,
+    "weak"
+   ],
+   [
+    "antiinf",
+    0.25,
+    "weak"
+   ],
+   [
+    "massage_hands",
+    0.15,
+    "weak"
+   ],
+   [
+    "painkill",
+    0.05,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Forcing it to crack again and again"
+  ],
+  "knock": [
+   [
+    "jnt:thoracic_facet",
+    "stiff",
+    0.3,
+    "weak"
+   ],
+   [
+    "mus:transverse_part_of_trapezius",
+    "tight",
+    0.3,
+    "weak"
+   ],
+   [
+    "up_long",
+    "raises",
+    0.15,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "up_rib_joint",
+   "up_long",
+   "up_intercostal",
+   "up_rhomboid"
+  ],
+  "src": [
+   [
+    "Noninvasive treatments for acute, subacute, and chronic low back pain: guideline from the American College of Physicians, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/28192789/"
+   ]
+  ]
+ },
+ {
+  "id": "up_long",
+  "n": "Long-standing ache between the shoulder blades",
+  "med": "Persistent non-specific thoracic back pain",
+  "area": "upperback",
+  "st": [
+   "mus:transverse_part_of_trapezius",
+   "mus:rhomboid_major",
+   "mus:iliocostalis_thoracis",
+   "mus:longissimus_thoracis",
+   "jnt:thoracic_facet"
+  ],
+  "kind": "muscle",
+  "freq": 165,
+  "who": {
+   "child": 0.2,
+   "teen": 1.0,
+   "young": 1.25,
+   "mid": 1.25,
+   "fifty": 1.0,
+   "old": 0.55,
+   "f": 1.6
+  },
+  "risk": {
+   "wh.desk": 1.6,
+   "wh.driver": 1.3,
+   "wh.inactive": 1.4,
+   "wh.hands": 1.4,
+   "wh.parent": 1.3
+  },
+  "where": {
+   "trap-middle": 0.78,
+   "trap-lower": 0.35,
+   "trap-upper": 0.35,
+   "spinemid": 0.28,
+   "neck:back": 0.15
+  },
+  "f": {
+   "ti.long": 0.8,
+   "ti.weeks": 0.18,
+   "ti.new": 0.02,
+   "ti.comesgoes": 0.4,
+   "ti.endday": 0.62,
+   "ti.worsewith": 0.5,
+   "ti.stress": 0.48,
+   "ti.improving": 0.08,
+   "ti.night": 0.1,
+   "ti.mornshort": 0.25,
+   "on.gradual": 0.8,
+   "on.posture": 0.55,
+   "on.sudden": 0.03,
+   "on.lift": 0.03,
+   "on.woke": 0.06,
+   "on.repeat": 0.3,
+   "sp.wide": 0.62,
+   "sp.finger": 0.18,
+   "sp.none": 0.6,
+   "sp.both": 0.45,
+   "fe.ache": 0.82,
+   "fe.burn": 0.28,
+   "fe.tight": 0.7,
+   "fe.sharp": 0.12,
+   "fe.knot": 0.4,
+   "wo.sit": 0.62,
+   "wo.type": 0.52,
+   "wo.lookdown": 0.45,
+   "wo.breath": 0.05,
+   "wo.twisttrunk": 0.13,
+   "wo.cough": 0.03,
+   "be.move": 0.65,
+   "be.stretch": 0.45,
+   "be.press": 0.4,
+   "ge.stress": 0.4
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "The muscles between the shoulder blades get tired and touchy from hours in one position and too little load. No single posture is to blame, so change position often and build strength.",
+  "time": [
+   4,
+   30
+  ],
+  "helps": [
+   [
+    "strong_slow",
+    0.4,
+    "moderate"
+   ],
+   [
+    "endur",
+    0.35,
+    "weak"
+   ],
+   [
+    "habit",
+    0.35,
+    "weak"
+   ],
+   [
+    "aerobic",
+    0.3,
+    "weak"
+   ],
+   [
+    "teach",
+    0.3,
+    "weak"
+   ],
+   [
+    "walk",
+    0.25,
+    "weak"
+   ],
+   [
+    "mobil_hands",
+    0.15,
+    "weak"
+   ],
+   [
+    "massage_hands",
+    0.2,
+    "weak"
+   ],
+   [
+    "manip",
+    0.15,
+    "weak"
+   ],
+   [
+    "setup",
+    0.15,
+    "weak"
+   ],
+   [
+    "posture_vary",
+    0.15,
+    "weak"
+   ],
+   [
+    "tape",
+    0.05,
+    "weak"
+   ],
+   [
+    "brace",
+    0.0,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Chasing the one perfect posture"
+  ],
+  "knock": [
+   [
+    "mus:transverse_part_of_trapezius",
+    "weak",
+    0.25,
+    "weak"
+   ],
+   [
+    "mus:ascending_part_of_trapezius",
+    "weak",
+    0.25,
+    "weak"
+   ],
+   [
+    "jnt:thoracic_facet",
+    "stiff",
+    0.2,
+    "weak"
+   ],
+   [
+    "mus:descending_part_of_trapezius",
+    "overload",
+    0.25,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "up_trig",
+   "up_facet",
+   "up_acute",
+   "Neck joint pain spreading to the shoulder blade"
+  ],
+  "src": [
+   [
+    "WHO guideline for non-surgical management of chronic primary low back pain in adults, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/38198579/"
+   ]
+  ]
+ },
+ {
+  "id": "up_facet",
+  "n": "Stiff, sore joints of the middle back",
+  "med": "Thoracic facet joint pain",
+  "area": "upperback",
+  "st": [
+   "jnt:thoracic_facet",
+   "mus:multifidus_thoracis",
+   "mus:rotatores"
+  ],
+  "kind": "joint",
+  "freq": 42,
+  "who": {
+   "child": 0.05,
+   "teen": 0.3,
+   "young": 0.7,
+   "mid": 1.1,
+   "fifty": 1.45,
+   "old": 1.4,
+   "f": 1.2
+  },
+  "risk": {
+   "wh.manual": 1.3,
+   "wh.racket": 1.3,
+   "wh.desk": 1.1
+  },
+  "where": {
+   "spinemid": 0.58,
+   "trap-middle": 0.5,
+   "trap-lower": 0.5
+  },
+  "f": {
+   "ti.long": 0.68,
+   "ti.weeks": 0.25,
+   "ti.new": 0.07,
+   "ti.comesgoes": 0.45,
+   "ti.mornshort": 0.6,
+   "ti.warmsup": 0.5,
+   "ti.night": 0.13,
+   "ti.endday": 0.28,
+   "ti.stress": 0.13,
+   "on.gradual": 0.7,
+   "on.twist": 0.15,
+   "on.sudden": 0.1,
+   "on.posture": 0.2,
+   "on.fall": 0.06,
+   "sp.finger": 0.48,
+   "sp.ribs": 0.13,
+   "sp.none": 0.65,
+   "sp.both": 0.25,
+   "fe.stiff": 0.75,
+   "fe.sharp": 0.4,
+   "fe.ache": 0.7,
+   "fe.burn": 0.05,
+   "si.bony": 0.42,
+   "si.jointline": 0.4,
+   "si.short": 0.5,
+   "wo.arch": 0.6,
+   "wo.twisttrunk": 0.7,
+   "wo.overhead": 0.3,
+   "wo.breath": 0.18,
+   "wo.sit": 0.35,
+   "wo.type": 0.15,
+   "wo.lookdown": 0.12,
+   "wo.lieonit": 0.3,
+   "be.move": 0.5
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "The small joints of the middle back are stiff and sore, mainly when you arch or turn. Regular turning and arching in a range you can bear, plus strength, usually loosens them.",
+  "time": [
+   3,
+   20
+  ],
+  "helps": [
+   [
+    "range",
+    0.35,
+    "weak"
+   ],
+   [
+    "mobil_self",
+    0.25,
+    "weak"
+   ],
+   [
+    "mobil_hands",
+    0.25,
+    "weak"
+   ],
+   [
+    "manip",
+    0.25,
+    "weak"
+   ],
+   [
+    "strong_slow",
+    0.35,
+    "weak"
+   ],
+   [
+    "teach",
+    0.25,
+    "weak"
+   ],
+   [
+    "aerobic",
+    0.2,
+    "weak"
+   ],
+   [
+    "heat",
+    0.2,
+    "weak"
+   ],
+   [
+    "injection",
+    0.1,
+    "weak"
+   ],
+   [
+    "brace",
+    0.0,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Full rest until every stiffness is gone"
+  ],
+  "knock": [
+   [
+    "jnt:thoracic_spine",
+    "stiff",
+    0.4,
+    "moderate"
+   ],
+   [
+    "jnt:glenohumeral",
+    "stiff",
+    0.1,
+    "weak"
+   ],
+   [
+    "mus:multifidus_thoracis",
+    "weak",
+    0.2,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "up_long",
+   "up_rib_joint",
+   "up_scheuer",
+   "up_compress"
+  ],
+  "src": []
+ },
+ {
+  "id": "up_rib_joint",
+  "n": "Sore rib joint next to the spine",
+  "med": "Costovertebral or costotransverse joint pain",
+  "area": "upperback",
+  "st": [
+   "jnt:costovertebral",
+   "jnt:costotransverse",
+   "mus:levatores_longi_costarum",
+   "mus:iliocostalis_thoracis"
+  ],
+  "kind": "joint",
+  "freq": 55,
+  "who": {
+   "child": 0.1,
+   "teen": 0.8,
+   "young": 1.35,
+   "mid": 1.2,
+   "fifty": 0.9,
+   "old": 0.6,
+   "f": 1.2
+  },
+  "risk": {
+   "wh.rower": 3,
+   "wh.swimmer": 1.6,
+   "wh.racket": 1.5,
+   "wh.lifter": 1.3,
+   "wh.parent": 1.4
+  },
+  "where": {
+   "trap-middle": 0.68,
+   "trap-lower": 0.4,
+   "back-lats": 0.16,
+   "ribs": 0.1
+  },
+  "f": {
+   "ti.new": 0.4,
+   "ti.weeks": 0.4,
+   "ti.long": 0.2,
+   "ti.before": 0.4,
+   "ti.comesgoes": 0.35,
+   "ti.improving": 0.35,
+   "ti.night": 0.15,
+   "ti.nightturn": 0.42,
+   "ti.mornshort": 0.25,
+   "on.twist": 0.25,
+   "on.sudden": 0.25,
+   "on.woke": 0.2,
+   "on.gradual": 0.28,
+   "on.load": 0.28,
+   "on.ill": 0.05,
+   "on.lift": 0.15,
+   "sp.finger": 0.68,
+   "sp.ribs": 0.42,
+   "sp.chest": 0.16,
+   "sp.both": 0.04,
+   "sp.wide": 0.13,
+   "fe.sharp": 0.8,
+   "fe.catch": 0.3,
+   "si.bony": 0.4,
+   "si.jointline": 0.4,
+   "wo.breath": 0.72,
+   "wo.twisttrunk": 0.68,
+   "wo.cough": 0.55,
+   "wo.rollbed": 0.55,
+   "wo.lieonit": 0.42,
+   "wo.arch": 0.33,
+   "wo.turnneck": 0.08,
+   "wo.lookdown": 0.08,
+   "wo.exert": 0.02,
+   "wo.type": 0.08
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "The joint where a rib meets the spine is irritated, so a deep breath or a turn stings at one spot. It feels alarming but usually settles in some weeks.",
+  "time": [
+   1,
+   8
+  ],
+  "helps": [
+   [
+    "watch",
+    0.5,
+    "weak"
+   ],
+   [
+    "mobil_hands",
+    0.3,
+    "weak"
+   ],
+   [
+    "manip",
+    0.25,
+    "weak"
+   ],
+   [
+    "range",
+    0.3,
+    "weak"
+   ],
+   [
+    "breathing",
+    0.15,
+    "weak"
+   ],
+   [
+    "heat",
+    0.2,
+    "weak"
+   ],
+   [
+    "antiinf",
+    0.2,
+    "weak"
+   ],
+   [
+    "teach",
+    0.3,
+    "expert"
+   ],
+   [
+    "strong_slow",
+    0.25,
+    "weak"
+   ],
+   [
+    "press",
+    0.1,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Shallow breathing for days out of fear"
+  ],
+  "knock": [
+   [
+    "mus:external_intercostal",
+    "tight",
+    0.3,
+    "weak"
+   ],
+   [
+    "jnt:thoracic_facet",
+    "stiff",
+    0.3,
+    "weak"
+   ],
+   [
+    "mus:diaphragm",
+    "lessuse",
+    0.1,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "up_acute",
+   "up_intercostal",
+   "up_ribstress",
+   "Pleurisy or a clot in the lung"
+  ],
+  "src": []
+ },
+ {
+  "id": "up_rhomboid",
+  "n": "Strained muscle between the shoulder blades",
+  "med": "Rhomboid or middle trapezius strain",
+  "area": "upperback",
+  "st": [
+   "mus:rhomboid_major",
+   "mus:rhomboid_minor",
+   "mus:transverse_part_of_trapezius"
+  ],
+  "kind": "muscle",
+  "freq": 32,
+  "who": {
+   "child": 0.1,
+   "teen": 1.0,
+   "young": 1.6,
+   "mid": 1.1,
+   "fifty": 0.8,
+   "old": 0.4,
+   "f": 0.8
+  },
+  "risk": {
+   "wh.lifter": 2,
+   "wh.rower": 3.5,
+   "wh.climber": 2,
+   "wh.manual": 1.5,
+   "wh.swimmer": 1.6,
+   "wh.racket": 1.3
+  },
+  "where": {
+   "trap-middle": 0.92,
+   "trap-upper": 0.13,
+   "trap-lower": 0.15,
+   "back-infraspinatus": 0.1
+  },
+  "f": {
+   "on.lift": 0.4,
+   "on.load": 0.5,
+   "on.repeat": 0.28,
+   "on.gradual": 0.15,
+   "on.woke": 0.05,
+   "on.sudden": 0.06,
+   "on.posture": 0.08,
+   "ti.new": 0.65,
+   "ti.weeks": 0.3,
+   "ti.long": 0.05,
+   "ti.improving": 0.55,
+   "ti.night": 0.08,
+   "ti.stress": 0.13,
+   "sp.none": 0.85,
+   "sp.finger": 0.32,
+   "sp.both": 0.1,
+   "sp.ribs": 0.02,
+   "si.muscle": 0.92,
+   "si.resist": 0.82,
+   "si.stretchhurt": 0.72,
+   "si.bony": 0.03,
+   "wo.pull": 0.75,
+   "wo.push": 0.22,
+   "wo.across": 0.5,
+   "wo.press": 0.78,
+   "wo.overhead": 0.32,
+   "wo.breath": 0.1,
+   "wo.twisttrunk": 0.2,
+   "wo.type": 0.18,
+   "wo.sit": 0.15,
+   "wo.cough": 0.06,
+   "fe.ache": 0.65,
+   "fe.sharp": 0.35,
+   "be.rest": 0.6
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "The muscles that pull the shoulder blade back did more than they were ready for. They heal well when rowing and pulling are built up again step by step.",
+  "time": [
+   1,
+   6
+  ],
+  "helps": [
+   [
+    "load_plan",
+    0.45,
+    "weak"
+   ],
+   [
+    "strong_slow",
+    0.45,
+    "weak"
+   ],
+   [
+    "watch",
+    0.45,
+    "weak"
+   ],
+   [
+    "heat",
+    0.2,
+    "weak"
+   ],
+   [
+    "massage_hands",
+    0.2,
+    "weak"
+   ],
+   [
+    "stretch",
+    0.1,
+    "weak"
+   ],
+   [
+    "range",
+    0.2,
+    "weak"
+   ],
+   [
+    "antiinf",
+    0.15,
+    "weak"
+   ],
+   [
+    "tape",
+    0.05,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Heavy rows and pulls while a light pull still hurts"
+  ],
+  "knock": [
+   [
+    "mus:rhomboid_major",
+    "weak",
+    0.4,
+    "weak"
+   ],
+   [
+    "mus:ascending_part_of_trapezius",
+    "overload",
+    0.2,
+    "weak"
+   ],
+   [
+    "jnt:scapulothoracic",
+    "lessuse",
+    0.15,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "up_long",
+   "up_trig",
+   "up_rib_joint",
+   "up_acute"
+  ],
+  "src": []
+ },
+ {
+  "id": "up_trig",
+  "n": "Sore knots between the shoulder blades",
+  "med": "Myofascial trigger point pain, upper back",
+  "area": "upperback",
+  "st": [
+   "mus:transverse_part_of_trapezius",
+   "mus:rhomboid_major",
+   "mus:ascending_part_of_trapezius",
+   "mus:iliocostalis_thoracis",
+   "mus:levator_scapulae"
+  ],
+  "kind": "muscle",
+  "freq": 55,
+  "who": {
+   "child": 0.1,
+   "teen": 0.7,
+   "young": 1.2,
+   "mid": 1.35,
+   "fifty": 1.0,
+   "old": 0.5,
+   "f": 1.6
+  },
+  "risk": {
+   "wh.desk": 1.5,
+   "wh.hands": 1.5,
+   "wh.parent": 1.3
+  },
+  "where": {
+   "trap-middle": 0.75,
+   "trap-upper": 0.42,
+   "trap-lower": 0.25,
+   "back-infraspinatus": 0.15
+  },
+  "f": {
+   "fe.knot": 0.88,
+   "fe.tight": 0.72,
+   "fe.ache": 0.72,
+   "fe.burn": 0.2,
+   "fe.sharp": 0.1,
+   "si.muscle": 0.92,
+   "si.bony": 0.02,
+   "si.jumpy": 0.15,
+   "si.fullfree": 0.75,
+   "si.resist": 0.22,
+   "wo.press": 0.88,
+   "wo.pull": 0.15,
+   "wo.type": 0.42,
+   "wo.sit": 0.42,
+   "wo.lookdown": 0.28,
+   "wo.twisttrunk": 0.1,
+   "wo.cough": 0.01,
+   "be.press": 0.75,
+   "be.heat": 0.58,
+   "be.stretch": 0.45,
+   "be.move": 0.42,
+   "on.gradual": 0.62,
+   "on.posture": 0.45,
+   "on.lift": 0.04,
+   "on.sudden": 0.03,
+   "on.load": 0.2,
+   "ti.long": 0.62,
+   "ti.weeks": 0.3,
+   "ti.new": 0.08,
+   "ti.stress": 0.58,
+   "ti.endday": 0.4,
+   "sp.finger": 0.58,
+   "sp.wide": 0.28,
+   "sp.shoulderblade": 0.25,
+   "sp.head": 0.15
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "A tender band in the muscle hurts when pressed and gives relief when it is rubbed. What such knots are is still debated, and strength and movement last longer than pressing alone.",
+  "time": [
+   2,
+   12
+  ],
+  "helps": [
+   [
+    "press",
+    0.3,
+    "weak"
+   ],
+   [
+    "massage_hands",
+    0.3,
+    "weak"
+   ],
+   [
+    "needle",
+    0.3,
+    "weak"
+   ],
+   [
+    "heat",
+    0.2,
+    "weak"
+   ],
+   [
+    "stretch",
+    0.15,
+    "weak"
+   ],
+   [
+    "strong_slow",
+    0.4,
+    "moderate"
+   ],
+   [
+    "relax",
+    0.2,
+    "weak"
+   ],
+   [
+    "habit",
+    0.25,
+    "weak"
+   ],
+   [
+    "aerobic",
+    0.25,
+    "weak"
+   ],
+   [
+    "injection",
+    0.1,
+    "weak"
+   ],
+   [
+    "tape",
+    0.05,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Pressing so hard that it bruises"
+  ],
+  "knock": [
+   [
+    "mus:descending_part_of_trapezius",
+    "tight",
+    0.35,
+    "weak"
+   ],
+   [
+    "mus:levator_scapulae",
+    "tight",
+    0.3,
+    "weak"
+   ],
+   [
+    "mus:transverse_part_of_trapezius",
+    "weak",
+    0.2,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "up_long",
+   "up_rhomboid",
+   "Neck joint pain spreading to the shoulder blade"
+  ],
+  "src": [
+   [
+    "Effectiveness of dry needling for trigger points with neck and shoulder pain: systematic review and meta-analysis, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/25576642/"
+   ],
+   [
+    "Reliability of physical examination for diagnosis of myofascial trigger points: a systematic review, 2009",
+    "https://pubmed.ncbi.nlm.nih.gov/19158550/"
+   ]
+  ]
+ },
+ {
+  "id": "up_costo",
+  "n": "Sore rib cartilage at the breastbone",
+  "med": "Costochondritis",
+  "area": "upperback",
+  "st": [
+   "car:costal_cartilage",
+   "jnt:costosternal",
+   "mus:sternocostal_head_of_pectoralis_major"
+  ],
+  "kind": "joint",
+  "freq": 95,
+  "who": {
+   "child": 0.4,
+   "teen": 1.4,
+   "young": 1.4,
+   "mid": 1.1,
+   "fifty": 0.9,
+   "old": 0.5,
+   "f": 1.6
+  },
+  "risk": {
+   "wh.lifter": 1.4,
+   "wh.parent": 1.3,
+   "wh.rower": 1.4,
+   "ge.smoke": 1.1
+  },
+  "where": {
+   "breastbone": 0.72,
+   "chest-lower": 0.42,
+   "chest-upper": 0.38,
+   "ribs": 0.1
+  },
+  "f": {
+   "on.sudden": 0.25,
+   "on.ill": 0.15,
+   "on.lift": 0.1,
+   "on.fall": 0.02,
+   "on.repeat": 0.15,
+   "ti.new": 0.4,
+   "ti.weeks": 0.38,
+   "ti.long": 0.22,
+   "ti.comesgoes": 0.5,
+   "ti.improving": 0.25,
+   "ti.night": 0.13,
+   "ti.stress": 0.4,
+   "sp.finger": 0.5,
+   "sp.shoulderblade": 0.13,
+   "sp.belowelbow": 0.03,
+   "sp.jaw": 0.01,
+   "fe.sharp": 0.68,
+   "fe.ache": 0.55,
+   "fe.pressure": 0.18,
+   "si.swell": 0.04,
+   "si.bony": 0.42,
+   "si.jointline": 0.6,
+   "si.muscle": 0.15,
+   "si.resist": 0.22,
+   "wo.press": 0.88,
+   "wo.breath": 0.48,
+   "wo.cough": 0.4,
+   "wo.push": 0.4,
+   "wo.across": 0.3,
+   "wo.twisttrunk": 0.35,
+   "wo.lieonit": 0.4,
+   "wo.exert": 0.06,
+   "ge.fever": 0.01,
+   "ge.chestpress": 0.03,
+   "ge.breathless": 0.03
+  },
+  "tests": [
+   {
+    "t": "Chest wall score of 6 or more points: clear spot, pressing brings the pain, no known heart disease",
+    "x": "clinic",
+    "sens": 0.45,
+    "spec": 0.89,
+    "src": 0
+   }
+  ],
+  "urgent": 0,
+  "why": "The cartilage that joins the ribs to the breastbone is sore, and pressing there brings the same pain. It is harmless but can last months, and new chest pain should first be checked by a doctor.",
+  "time": [
+   3,
+   26
+  ],
+  "helps": [
+   [
+    "doctor",
+    0.4,
+    "expert"
+   ],
+   [
+    "watch",
+    0.5,
+    "weak"
+   ],
+   [
+    "teach",
+    0.45,
+    "expert"
+   ],
+   [
+    "antiinf",
+    0.25,
+    "weak"
+   ],
+   [
+    "load_less",
+    0.25,
+    "expert"
+   ],
+   [
+    "heat",
+    0.15,
+    "weak"
+   ],
+   [
+    "range",
+    0.2,
+    "weak"
+   ],
+   [
+    "mobil_hands",
+    0.2,
+    "weak"
+   ],
+   [
+    "stretch",
+    0.15,
+    "weak"
+   ],
+   [
+    "injection",
+    0.1,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Calling it a rib before a doctor has thought of the heart"
+  ],
+  "knock": [
+   [
+    "mus:sternocostal_head_of_pectoralis_major",
+    "tight",
+    0.2,
+    "weak"
+   ],
+   [
+    "mus:external_intercostal",
+    "sore",
+    0.2,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "up_tietze",
+   "up_pec",
+   "up_intercostal",
+   "Heart pain"
+  ],
+  "src": [
+   [
+    "Development and validation of a clinical prediction rule for chest wall syndrome in primary care, 2012",
+    "https://pubmed.ncbi.nlm.nih.gov/22866824/"
+   ],
+   [
+    "Chest wall syndrome in primary care patients with chest pain: presentation, associated features and diagnosis, 2010",
+    "https://pubmed.ncbi.nlm.nih.gov/20406787/"
+   ],
+   [
+    "Costochondritis: diagnosis and treatment, 2009",
+    "https://pubmed.ncbi.nlm.nih.gov/19817327/"
+   ]
+  ]
+ },
+ {
+  "id": "up_tietze",
+  "n": "Swollen rib joint at the front",
+  "med": "Tietze syndrome",
+  "area": "upperback",
+  "st": [
+   "car:costal_cartilage",
+   "jnt:costosternal",
+   "jnt:sternoclavicular"
+  ],
+  "kind": "joint",
+  "freq": 2.5,
+  "who": {
+   "child": 0.4,
+   "teen": 1.5,
+   "young": 2.2,
+   "mid": 1.1,
+   "fifty": 0.5,
+   "old": 0.3
+  },
+  "where": {
+   "breastbone": 0.5,
+   "chest-upper": 0.6,
+   "collarbone": 0.15
+  },
+  "f": {
+   "si.swell": 0.95,
+   "si.lump": 0.6,
+   "si.red": 0.08,
+   "si.warm": 0.18,
+   "si.shape": 0.15,
+   "si.bony": 0.5,
+   "si.jointline": 0.8,
+   "on.gradual": 0.55,
+   "on.sudden": 0.3,
+   "on.ill": 0.25,
+   "on.load": 0.13,
+   "on.fall": 0.03,
+   "on.lift": 0.05,
+   "ti.new": 0.28,
+   "ti.weeks": 0.47,
+   "ti.long": 0.25,
+   "ti.comesgoes": 0.45,
+   "ti.night": 0.2,
+   "ti.stress": 0.1,
+   "sp.finger": 0.92,
+   "sp.wide": 0.03,
+   "sp.shoulder": 0.13,
+   "fe.sharp": 0.55,
+   "fe.ache": 0.6,
+   "wo.press": 0.95,
+   "wo.breath": 0.4,
+   "wo.cough": 0.42,
+   "wo.push": 0.3,
+   "wo.lieonit": 0.35,
+   "wo.exert": 0.03,
+   "ge.fever": 0.02
+  },
+  "tests": [],
+  "urgent": 1,
+  "why": "One rib joint near the breastbone is sore and visibly swollen. It is harmless and usually settles, but a lump on the chest should be looked at once by a doctor.",
+  "time": [
+   4,
+   26
+  ],
+  "helps": [
+   [
+    "doctor",
+    0.6,
+    "expert"
+   ],
+   [
+    "watch",
+    0.5,
+    "expert"
+   ],
+   [
+    "antiinf",
+    0.3,
+    "weak"
+   ],
+   [
+    "injection",
+    0.25,
+    "weak"
+   ],
+   [
+    "teach",
+    0.4,
+    "expert"
+   ],
+   [
+    "load_less",
+    0.2,
+    "expert"
+   ],
+   [
+    "heat",
+    0.1,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Pressing on the lump every day"
+  ],
+  "knock": [
+   [
+    "mus:sternocostal_head_of_pectoralis_major",
+    "lessuse",
+    0.15,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "up_costo",
+   "Infected or inflamed collarbone joint",
+   "A lump in the chest wall"
+  ],
+  "src": [
+   [
+    "Costochondritis: diagnosis and treatment, 2009",
+    "https://pubmed.ncbi.nlm.nih.gov/19817327/"
+   ]
+  ]
+ },
+ {
+  "id": "up_sliprib",
+  "n": "A loose lower rib that slips",
+  "med": "Slipping rib syndrome",
+  "area": "upperback",
+  "st": [
+   "car:costal_cartilage",
+   "jnt:interchondral",
+   "nrv:intercostal",
+   "mus:external_abdominal_oblique"
+  ],
+  "kind": "joint",
+  "freq": 5,
+  "who": {
+   "child": 0.5,
+   "teen": 2.6,
+   "young": 1.8,
+   "mid": 1.1,
+   "fifty": 0.6,
+   "old": 0.2,
+   "f": 2.2
+  },
+  "risk": {
+   "wh.swimmer": 3,
+   "wh.rower": 2,
+   "wh.contact": 1.7,
+   "wh.dancer": 1.5
+  },
+  "where": {
+   "ribs": 0.92,
+   "obliques": 0.25,
+   "flank": 0.2,
+   "back-lats": 0.12
+  },
+  "f": {
+   "fe.click": 0.72,
+   "fe.loose": 0.55,
+   "fe.sharp": 0.75,
+   "fe.catch": 0.35,
+   "fe.burn": 0.18,
+   "sp.finger": 0.5,
+   "sp.both": 0.06,
+   "sp.shoulderblade": 0.22,
+   "sp.belly": 0.3,
+   "ti.long": 0.85,
+   "ti.weeks": 0.13,
+   "ti.new": 0.02,
+   "ti.comesgoes": 0.8,
+   "ti.minutes": 0.4,
+   "ti.improving": 0.05,
+   "ti.night": 0.15,
+   "on.gradual": 0.4,
+   "on.fall": 0.2,
+   "on.twist": 0.22,
+   "on.sudden": 0.13,
+   "on.ill": 0.06,
+   "si.bony": 0.5,
+   "si.hyper": 0.32,
+   "si.bruise": 0.01,
+   "wo.bend": 0.55,
+   "wo.twisttrunk": 0.65,
+   "wo.sit": 0.42,
+   "wo.breath": 0.42,
+   "wo.cough": 0.42,
+   "wo.press": 0.75,
+   "wo.situp": 0.4,
+   "wo.rollbed": 0.45,
+   "wo.lift": 0.42,
+   "wo.meals": 0.06,
+   "ge.bellypain": 0.22
+  },
+  "tests": [],
+  "urgent": 1,
+  "why": "The tip of a lower rib has come loose at the front and rubs on the nerve next to it. It is harmless but often missed for years, and an operation is an option when it really limits you.",
+  "time": [
+   8,
+   104
+  ],
+  "helps": [
+   [
+    "teach",
+    0.35,
+    "expert"
+   ],
+   [
+    "control",
+    0.2,
+    "expert"
+   ],
+   [
+    "load_less",
+    0.25,
+    "expert"
+   ],
+   [
+    "brace",
+    0.15,
+    "weak"
+   ],
+   [
+    "injection",
+    0.25,
+    "weak"
+   ],
+   [
+    "surgery",
+    0.55,
+    "weak"
+   ],
+   [
+    "strong_slow",
+    0.2,
+    "expert"
+   ],
+   [
+    "tape",
+    0.1,
+    "expert"
+   ],
+   [
+    "antiinf",
+    0.1,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Popping the rib in and out on purpose"
+  ],
+  "knock": [
+   [
+    "nrv:intercostal",
+    "sore",
+    0.5,
+    "moderate"
+   ],
+   [
+    "mus:external_abdominal_oblique",
+    "tight",
+    0.25,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "be_side",
+   "be_wall_nerve",
+   "be_gall",
+   "up_costo"
+  ],
+  "src": [
+   [
+    "A comprehensive review of slipping rib syndrome: treatment and management, 2020",
+    "https://pubmed.ncbi.nlm.nih.gov/33633425/"
+   ],
+   [
+    "The slipping rib syndrome in children, 2001",
+    "https://pubmed.ncbi.nlm.nih.gov/11696155/"
+   ]
+  ]
+ },
+ {
+  "id": "up_ribfrac",
+  "n": "Broken rib after a blow",
+  "med": "Traumatic rib fracture",
+  "area": "upperback",
+  "st": [
+   "bon:ribs",
+   "mus:external_intercostal",
+   "nrv:intercostal"
+  ],
+  "kind": "bone",
+  "freq": 27,
+  "who": {
+   "child": 0.2,
+   "teen": 0.6,
+   "young": 0.9,
+   "mid": 1.0,
+   "fifty": 1.2,
+   "old": 1.5,
+   "f": 0.65
+  },
+  "risk": {
+   "wh.contact": 3,
+   "ge.thinbones": 2.5,
+   "wh.cyclist": 1.6,
+   "wh.manual": 1.2
+  },
+  "where": {
+   "ribs": 0.62,
+   "back-lats": 0.38,
+   "chest-lower": 0.25,
+   "flank": 0.15
+  },
+  "f": {
+   "on.fall": 0.92,
+   "on.pop": 0.3,
+   "on.ill": 0.01,
+   "on.gradual": 0.01,
+   "on.lift": 0.02,
+   "on.sudden": 0.02,
+   "ti.new": 0.6,
+   "ti.weeks": 0.36,
+   "ti.long": 0.04,
+   "ti.improving": 0.42,
+   "ti.night": 0.5,
+   "ti.nightturn": 0.85,
+   "ti.constant": 0.28,
+   "fe.sharp": 0.88,
+   "fe.severe": 0.5,
+   "fe.click": 0.22,
+   "fe.grind": 0.16,
+   "sp.finger": 0.72,
+   "sp.none": 0.8,
+   "si.bony": 0.88,
+   "si.bruise": 0.4,
+   "si.swell": 0.28,
+   "si.muscle": 0.1,
+   "wo.breath": 0.92,
+   "wo.cough": 0.95,
+   "wo.press": 0.95,
+   "wo.rollbed": 0.85,
+   "wo.twisttrunk": 0.8,
+   "wo.lieonit": 0.88,
+   "wo.risechair": 0.55,
+   "wo.lift": 0.7,
+   "be.move": 0.03,
+   "ge.breathless": 0.15
+  },
+  "tests": [],
+  "urgent": 2,
+  "why": "A rib cracked in a fall or blow. It heals by itself, but breathing deep and coughing well with enough pain relief keeps the lungs clean.",
+  "time": [
+   6,
+   16
+  ],
+  "helps": [
+   [
+    "doctor",
+    0.5,
+    "expert"
+   ],
+   [
+    "breathing",
+    0.4,
+    "weak"
+   ],
+   [
+    "painkill",
+    0.3,
+    "weak"
+   ],
+   [
+    "antiinf",
+    0.3,
+    "weak"
+   ],
+   [
+    "walk",
+    0.3,
+    "expert"
+   ],
+   [
+    "watch",
+    0.5,
+    "moderate"
+   ],
+   [
+    "brace",
+    -0.2,
+    "weak"
+   ],
+   [
+    "tape",
+    -0.1,
+    "weak"
+   ],
+   [
+    "injection",
+    0.3,
+    "moderate"
+   ],
+   [
+    "surgery",
+    0.1,
+    "moderate"
+   ],
+   [
+    "range",
+    0.2,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Tight wraps around the chest",
+   "Shallow breathing for days"
+  ],
+  "knock": [
+   [
+    "mus:external_intercostal",
+    "tight",
+    0.4,
+    "moderate"
+   ],
+   [
+    "mus:diaphragm",
+    "lessuse",
+    0.35,
+    "moderate"
+   ],
+   [
+    "jnt:costovertebral",
+    "sore",
+    0.3,
+    "weak"
+   ],
+   [
+    "jnt:glenohumeral",
+    "lessuse",
+    0.15,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "up_ribbruise",
+   "up_ribfrail",
+   "up_intercostal",
+   "Collapsed lung"
+  ],
+  "src": [
+   [
+    "Prolonged pain and disability are common after rib fractures, 2013",
+    "https://pubmed.ncbi.nlm.nih.gov/23592156/"
+   ]
+  ]
+ },
+ {
+  "id": "up_ribbruise",
+  "n": "Bruised ribs",
+  "med": "Chest wall contusion",
+  "area": "upperback",
+  "st": [
+   "bon:ribs",
+   "mus:external_intercostal",
+   "mus:serratus_anterior"
+  ],
+  "kind": "muscle",
+  "freq": 27,
+  "who": {
+   "child": 0.5,
+   "teen": 1.5,
+   "young": 1.5,
+   "mid": 1.0,
+   "fifty": 0.8,
+   "old": 0.7,
+   "f": 0.7
+  },
+  "risk": {
+   "wh.contact": 5,
+   "wh.kicker": 1.8,
+   "wh.cyclist": 1.5
+  },
+  "where": {
+   "ribs": 0.58,
+   "back-lats": 0.32,
+   "chest-lower": 0.32,
+   "chest-upper": 0.13
+  },
+  "f": {
+   "on.fall": 0.93,
+   "on.pop": 0.04,
+   "on.gradual": 0.01,
+   "on.lift": 0.01,
+   "on.sudden": 0.01,
+   "ti.new": 0.8,
+   "ti.weeks": 0.19,
+   "ti.long": 0.01,
+   "ti.improving": 0.72,
+   "ti.night": 0.22,
+   "ti.nightturn": 0.62,
+   "ti.constant": 0.1,
+   "fe.sharp": 0.5,
+   "fe.ache": 0.75,
+   "fe.severe": 0.15,
+   "fe.click": 0.02,
+   "fe.grind": 0.02,
+   "sp.finger": 0.35,
+   "sp.wide": 0.4,
+   "sp.none": 0.85,
+   "si.bony": 0.5,
+   "si.muscle": 0.42,
+   "si.bruise": 0.55,
+   "si.swell": 0.32,
+   "wo.breath": 0.52,
+   "wo.cough": 0.6,
+   "wo.press": 0.9,
+   "wo.rollbed": 0.55,
+   "wo.twisttrunk": 0.5,
+   "wo.lieonit": 0.72,
+   "wo.risechair": 0.25,
+   "wo.lift": 0.42,
+   "ge.breathless": 0.03
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "The blow bruised the muscles and the skin of the bone, without a full break. It can hurt almost as much as a crack but usually eases sooner.",
+  "time": [
+   2,
+   6
+  ],
+  "helps": [
+   [
+    "watch",
+    0.7,
+    "moderate"
+   ],
+   [
+    "breathing",
+    0.25,
+    "weak"
+   ],
+   [
+    "cold",
+    0.15,
+    "weak"
+   ],
+   [
+    "antiinf",
+    0.25,
+    "weak"
+   ],
+   [
+    "painkill",
+    0.2,
+    "weak"
+   ],
+   [
+    "walk",
+    0.3,
+    "expert"
+   ],
+   [
+    "teach",
+    0.3,
+    "expert"
+   ],
+   [
+    "tape",
+    -0.1,
+    "weak"
+   ],
+   [
+    "range",
+    0.2,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Contact sport before a deep breath and a cough are fine"
+  ],
+  "knock": [
+   [
+    "mus:external_intercostal",
+    "sore",
+    0.4,
+    "weak"
+   ],
+   [
+    "mus:diaphragm",
+    "lessuse",
+    0.15,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "up_ribfrac",
+   "up_intercostal",
+   "up_serratus"
+  ],
+  "src": [
+   [
+    "Prolonged pain and disability are common after rib fractures, 2013",
+    "https://pubmed.ncbi.nlm.nih.gov/23592156/"
+   ]
+  ]
+ },
+ {
+  "id": "up_intercostal",
+  "n": "Strained muscle between the ribs",
+  "med": "Intercostal muscle strain",
+  "area": "upperback",
+  "st": [
+   "mus:external_intercostal",
+   "mus:internal_intercostal"
+  ],
+  "kind": "muscle",
+  "freq": 42,
+  "who": {
+   "child": 0.2,
+   "teen": 1.0,
+   "young": 1.4,
+   "mid": 1.15,
+   "fifty": 0.9,
+   "old": 0.7,
+   "f": 0.95
+  },
+  "risk": {
+   "wh.racket": 2,
+   "wh.thrower": 2,
+   "wh.rower": 2.5,
+   "wh.manual": 1.4,
+   "wh.contact": 1.5,
+   "ge.smoke": 1.3
+  },
+  "where": {
+   "ribs": 0.55,
+   "back-lats": 0.45,
+   "chest-lower": 0.28,
+   "trap-lower": 0.1
+  },
+  "f": {
+   "on.twist": 0.32,
+   "on.load": 0.42,
+   "on.ill": 0.24,
+   "on.lift": 0.25,
+   "on.gradual": 0.15,
+   "on.sudden": 0.13,
+   "on.fall": 0.02,
+   "on.pop": 0.08,
+   "ti.new": 0.66,
+   "ti.weeks": 0.3,
+   "ti.long": 0.04,
+   "ti.improving": 0.5,
+   "ti.night": 0.15,
+   "ti.nightturn": 0.42,
+   "sp.finger": 0.38,
+   "sp.none": 0.7,
+   "sp.ribs": 0.22,
+   "sp.both": 0.06,
+   "fe.sharp": 0.7,
+   "fe.tight": 0.5,
+   "fe.cramp": 0.2,
+   "si.muscle": 0.72,
+   "si.bony": 0.1,
+   "si.stretchhurt": 0.62,
+   "si.resist": 0.4,
+   "si.bruise": 0.03,
+   "wo.breath": 0.7,
+   "wo.cough": 0.78,
+   "wo.twisttrunk": 0.72,
+   "wo.overhead": 0.32,
+   "wo.rollbed": 0.5,
+   "wo.press": 0.72,
+   "wo.lieonit": 0.45,
+   "ge.fever": 0.03
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "The small muscles between the ribs were overstretched, often by a hard twist or days of coughing. They work with every breath, so it takes a few weeks to calm down.",
+  "time": [
+   2,
+   8
+  ],
+  "helps": [
+   [
+    "watch",
+    0.6,
+    "weak"
+   ],
+   [
+    "load_plan",
+    0.35,
+    "expert"
+   ],
+   [
+    "breathing",
+    0.2,
+    "weak"
+   ],
+   [
+    "heat",
+    0.2,
+    "weak"
+   ],
+   [
+    "antiinf",
+    0.2,
+    "weak"
+   ],
+   [
+    "teach",
+    0.3,
+    "expert"
+   ],
+   [
+    "range",
+    0.25,
+    "weak"
+   ],
+   [
+    "stretch",
+    0.1,
+    "weak"
+   ],
+   [
+    "tape",
+    0.05,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Hard twists and throws until a deep breath is free"
+  ],
+  "knock": [
+   [
+    "mus:external_intercostal",
+    "weak",
+    0.3,
+    "weak"
+   ],
+   [
+    "jnt:costovertebral",
+    "sore",
+    0.2,
+    "weak"
+   ],
+   [
+    "mus:external_abdominal_oblique",
+    "overload",
+    0.15,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "up_rib_joint",
+   "up_ribbruise",
+   "be_side",
+   "Pleurisy"
+  ],
+  "src": []
+ },
+ {
+  "id": "up_pec",
+  "n": "Strained chest muscle",
+  "med": "Pectoralis major strain, minor",
+  "area": "upperback",
+  "st": [
+   "mus:sternocostal_head_of_pectoralis_major",
+   "mus:clavicular_head_of_pectoralis_major",
+   "mus:pectoralis_minor"
+  ],
+  "kind": "muscle",
+  "freq": 26,
+  "who": {
+   "child": 0.1,
+   "teen": 1.4,
+   "young": 2.1,
+   "mid": 1.0,
+   "fifty": 0.5,
+   "old": 0.25,
+   "f": 0.45
+  },
+  "risk": {
+   "wh.lifter": 3.5,
+   "wh.climber": 1.5,
+   "wh.contact": 1.8,
+   "wh.manual": 1.3,
+   "wh.thrower": 1.4
+  },
+  "where": {
+   "chest-upper": 0.72,
+   "chest-lower": 0.5,
+   "armpit": 0.2,
+   "deltoid-anterior": 0.15
+  },
+  "f": {
+   "on.lift": 0.5,
+   "on.load": 0.55,
+   "on.repeat": 0.15,
+   "on.gradual": 0.13,
+   "on.sudden": 0.06,
+   "on.pop": 0.06,
+   "on.fall": 0.03,
+   "on.ill": 0.01,
+   "ti.new": 0.72,
+   "ti.weeks": 0.24,
+   "ti.long": 0.04,
+   "ti.improving": 0.6,
+   "ti.night": 0.06,
+   "ti.stress": 0.1,
+   "sp.none": 0.72,
+   "sp.finger": 0.25,
+   "sp.wide": 0.32,
+   "sp.shoulder": 0.18,
+   "sp.both": 0.22,
+   "fe.tight": 0.58,
+   "fe.ache": 0.7,
+   "fe.sharp": 0.3,
+   "si.muscle": 0.95,
+   "si.resist": 0.88,
+   "si.stretchhurt": 0.85,
+   "si.bony": 0.03,
+   "si.jointline": 0.04,
+   "wo.push": 0.92,
+   "wo.across": 0.55,
+   "wo.armout": 0.4,
+   "wo.breath": 0.13,
+   "wo.cough": 0.1,
+   "wo.press": 0.72,
+   "wo.exert": 0.03,
+   "ge.breathless": 0.01
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "The big chest muscle was loaded more than it was ready for. It heals well when pressing is built up again from light to heavy.",
+  "time": [
+   1,
+   6
+  ],
+  "helps": [
+   [
+    "watch",
+    0.5,
+    "weak"
+   ],
+   [
+    "load_plan",
+    0.5,
+    "weak"
+   ],
+   [
+    "strong_slow",
+    0.45,
+    "weak"
+   ],
+   [
+    "stretch",
+    0.1,
+    "weak"
+   ],
+   [
+    "heat",
+    0.15,
+    "weak"
+   ],
+   [
+    "teach",
+    0.3,
+    "expert"
+   ],
+   [
+    "massage_hands",
+    0.15,
+    "weak"
+   ],
+   [
+    "antiinf",
+    0.1,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Heavy bench press and deep dips until light ones are free of pain"
+  ],
+  "knock": [
+   [
+    "mus:sternocostal_head_of_pectoralis_major",
+    "weak",
+    0.4,
+    "weak"
+   ],
+   [
+    "mus:clavicular_part_of_deltoid",
+    "overload",
+    0.2,
+    "weak"
+   ],
+   [
+    "jnt:glenohumeral",
+    "stiff",
+    0.1,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "up_costo",
+   "up_pectear",
+   "Heart pain",
+   "up_intercostal"
+  ],
+  "src": []
+ },
+ {
+  "id": "up_pectear",
+  "n": "Torn chest muscle or tendon",
+  "med": "Pectoralis major rupture",
+  "area": "upperback",
+  "st": [
+   "ten:sternocostal_head_of_pectoralis_major",
+   "mus:sternocostal_head_of_pectoralis_major"
+  ],
+  "kind": "tendon",
+  "freq": 1.2,
+  "who": {
+   "child": 0.0,
+   "teen": 0.2,
+   "young": 2,
+   "mid": 1.9,
+   "fifty": 0.4,
+   "old": 0.1,
+   "f": 0.04
+  },
+  "risk": {
+   "wh.lifter": 6,
+   "wh.contact": 3,
+   "ge.steroid": 2,
+   "wh.climber": 1.4
+  },
+  "where": {
+   "armpit": 0.55,
+   "chest-upper": 0.6,
+   "deltoid-anterior": 0.4,
+   "biceps": 0.22
+  },
+  "f": {
+   "on.pop": 0.8,
+   "on.lift": 0.88,
+   "on.fall": 0.08,
+   "on.sudden": 0.08,
+   "on.gradual": 0.01,
+   "on.load": 0.08,
+   "ti.new": 0.7,
+   "ti.weeks": 0.25,
+   "ti.long": 0.05,
+   "ti.night": 0.3,
+   "si.bruise": 0.85,
+   "si.swell": 0.65,
+   "si.dent": 0.6,
+   "si.shape": 0.68,
+   "si.resist": 0.85,
+   "si.muscle": 0.55,
+   "si.tendon": 0.5,
+   "si.bony": 0.02,
+   "fe.weak": 0.85,
+   "fe.sharp": 0.72,
+   "fe.severe": 0.55,
+   "fe.tight": 0.3,
+   "sp.upperarm": 0.3,
+   "sp.none": 0.35,
+   "sp.both": 0.01,
+   "wo.push": 0.95,
+   "wo.across": 0.82,
+   "wo.armout": 0.6,
+   "wo.lift": 0.75,
+   "wo.breath": 0.06,
+   "wo.cough": 0.05
+  },
+  "tests": [],
+  "urgent": 2,
+  "why": "The chest muscle or its tendon tore, usually with a pop at the bottom of a bench press. The arm still moves but pushing is weak, and an early operation gives the best strength.",
+  "time": [
+   16,
+   40
+  ],
+  "helps": [
+   [
+    "doctor",
+    0.9,
+    "expert"
+   ],
+   [
+    "surgery",
+    0.7,
+    "moderate"
+   ],
+   [
+    "protect",
+    0.3,
+    "expert"
+   ],
+   [
+    "load_plan",
+    0.5,
+    "expert"
+   ],
+   [
+    "strong_slow",
+    0.5,
+    "weak"
+   ],
+   [
+    "cold",
+    0.15,
+    "weak"
+   ],
+   [
+    "range",
+    0.3,
+    "weak"
+   ],
+   [
+    "injection",
+    -0.3,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Waiting for months before a surgeon sees it"
+  ],
+  "knock": [
+   [
+    "mus:sternocostal_head_of_pectoralis_major",
+    "weak",
+    0.7,
+    "strong"
+   ],
+   [
+    "mus:clavicular_part_of_deltoid",
+    "overload",
+    0.4,
+    "weak"
+   ],
+   [
+    "mus:subscapularis",
+    "overload",
+    0.3,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "up_pec",
+   "Biceps tendon rupture",
+   "Shoulder dislocation"
+  ],
+  "src": []
+ },
+ {
+  "id": "up_serratus",
+  "n": "Strained muscle on the side ribs",
+  "med": "Serratus anterior strain",
+  "area": "upperback",
+  "st": [
+   "mus:serratus_anterior",
+   "nrv:long_thoracic"
+  ],
+  "kind": "muscle",
+  "freq": 5,
+  "who": {
+   "child": 0.1,
+   "teen": 1.2,
+   "young": 2,
+   "mid": 1.1,
+   "fifty": 0.6,
+   "old": 0.3,
+   "f": 0.7
+  },
+  "risk": {
+   "wh.contact": 4,
+   "wh.swimmer": 3,
+   "wh.lifter": 2,
+   "wh.climber": 2,
+   "wh.rower": 2.5
+  },
+  "where": {
+   "back-lats": 0.5,
+   "ribs": 0.4,
+   "armpit": 0.4,
+   "back-infraspinatus": 0.15
+  },
+  "f": {
+   "on.load": 0.62,
+   "on.repeat": 0.4,
+   "on.lift": 0.22,
+   "on.gradual": 0.28,
+   "on.sudden": 0.06,
+   "on.fall": 0.03,
+   "on.ill": 0.08,
+   "on.pop": 0.03,
+   "ti.new": 0.5,
+   "ti.weeks": 0.4,
+   "ti.long": 0.1,
+   "ti.improving": 0.42,
+   "sp.none": 0.65,
+   "sp.finger": 0.3,
+   "sp.shoulderblade": 0.3,
+   "sp.both": 0.06,
+   "fe.sharp": 0.45,
+   "fe.tight": 0.55,
+   "fe.ache": 0.65,
+   "si.muscle": 0.82,
+   "si.resist": 0.78,
+   "si.bony": 0.12,
+   "si.wingblade": 0.14,
+   "si.stretchhurt": 0.5,
+   "si.bruise": 0.02,
+   "wo.push": 0.82,
+   "wo.overhead": 0.62,
+   "wo.breath": 0.32,
+   "wo.cough": 0.22,
+   "wo.press": 0.7,
+   "wo.twisttrunk": 0.25,
+   "wo.pull": 0.3,
+   "wo.lieonit": 0.4
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "The muscle that holds the shoulder blade on the ribs was overworked by pushing, punching or many overhead moves. It settles as you build pushing up again.",
+  "time": [
+   2,
+   10
+  ],
+  "helps": [
+   [
+    "load_plan",
+    0.45,
+    "expert"
+   ],
+   [
+    "strong_slow",
+    0.45,
+    "weak"
+   ],
+   [
+    "watch",
+    0.45,
+    "expert"
+   ],
+   [
+    "range",
+    0.2,
+    "expert"
+   ],
+   [
+    "teach",
+    0.25,
+    "expert"
+   ],
+   [
+    "massage_hands",
+    0.1,
+    "weak"
+   ],
+   [
+    "antiinf",
+    0.1,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Many push-ups and punches while they sting"
+  ],
+  "knock": [
+   [
+    "mus:serratus_anterior",
+    "weak",
+    0.5,
+    "weak"
+   ],
+   [
+    "mus:descending_part_of_trapezius",
+    "overload",
+    0.25,
+    "weak"
+   ],
+   [
+    "jnt:scapulothoracic",
+    "unstable",
+    0.2,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "up_intercostal",
+   "up_ribstress",
+   "be_side",
+   "Winging from a nerve problem"
+  ],
+  "src": []
+ }
+]

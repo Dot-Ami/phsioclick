@@ -1,0 +1,555 @@
+[
+ {
+  "a": "manip",
+  "b": "jnt:sacroiliac",
+  "sign": 1,
+  "size": 0.0,
+  "unit": "r",
+  "real": "Precise x-ray measurement before and after: a thrust did not change the position of the pelvis joint",
+  "degree": "tiny",
+  "kind": "lab",
+  "ev": "against",
+  "delay": 0.01,
+  "both": false,
+  "say": "Hands-on treatment can ease pain, but it does not put a joint back in place.",
+  "src": [
+   [
+    "Manipulation does not alter the position of the sacroiliac joint. A roentgen stereophotogrammetric analysis, 1998",
+    "https://pubmed.ncbi.nlm.nih.gov/9615363/"
+   ],
+   [
+    "Subluxation: dogma or science?, 2005",
+    "https://pubmed.ncbi.nlm.nih.gov/16092955/"
+   ]
+  ],
+  "myth": "A crooked pelvis or vertebra must be put back in place"
+ },
+ {
+  "a": "manip",
+  "b": "cond:low back pain",
+  "sign": -1,
+  "size": 0.0,
+  "unit": "or",
+  "real": "Whether the thrust gave a pop or not made no difference to pain or movement",
+  "degree": "tiny",
+  "kind": "cohort",
+  "ev": "against",
+  "delay": 1.0,
+  "both": false,
+  "say": "The pop during a treatment is not a sign that it worked.",
+  "src": [
+   [
+    "The audible pop is not necessary for successful spinal high-velocity thrust manipulation in individuals with low back pain, 2003",
+    "https://pubmed.ncbi.nlm.nih.gov/12881834/"
+   ],
+   [
+    "The audible pop from high-velocity thrust manipulation and outcome in individuals with low back pain, 2006",
+    "https://pubmed.ncbi.nlm.nih.gov/16396728/"
+   ]
+  ],
+  "myth": "No pop, no effect"
+ },
+ {
+  "a": "cond:myofascial trigger point",
+  "b": "pain",
+  "sign": 1,
+  "size": 0.0,
+  "unit": "r",
+  "real": "Examiners often disagree when they feel for a tight band or twitch (kappa from -0.08 to 0.75), so it is not a reliable test",
+  "degree": "tiny",
+  "kind": "review",
+  "ev": "against",
+  "delay": 1.0,
+  "both": false,
+  "say": "Sore spots are real, but nobody can reliably feel a knot that causes your pain.",
+  "src": [
+   [
+    "Reliability of physical examination for diagnosis of myofascial trigger points: a systematic review of the literature, 2009",
+    "https://pubmed.ncbi.nlm.nih.gov/19158550/"
+   ]
+  ],
+  "myth": "Knots in the muscle can be felt and are the cause"
+ },
+ {
+  "a": "cond:rounded lifting back",
+  "b": "cond:low back pain",
+  "sign": 1,
+  "size": 0.0,
+  "unit": "d",
+  "real": "People with and without back pain bent their low back about the same when lifting (difference 1.5 degrees, not significant)",
+  "degree": "tiny",
+  "kind": "review",
+  "ev": "against",
+  "delay": 52.0,
+  "both": false,
+  "say": "Lifting with a somewhat round back is not proven to cause back pain. Build up the load slowly.",
+  "src": [
+   [
+    "To Flex or Not to Flex? Is There a Relationship Between Lumbar Spine Flexion During Lifting and Low Back Pain? A Systematic Review With Meta-analysis, 2020",
+    "https://pubmed.ncbi.nlm.nih.gov/31775556/"
+   ],
+   [
+    "Stoop or squat: a review of biomechanical studies on lifting technique, 1999",
+    "https://pubmed.ncbi.nlm.nih.gov/10545622/"
+   ]
+  ],
+  "myth": "Never lift with a round back"
+ },
+ {
+  "a": "brace",
+  "b": "cond:low back pain",
+  "sign": -1,
+  "size": 0.0,
+  "unit": "rr",
+  "real": "Back belts did not prevent back pain (1.01, 0.71 to 1.44)",
+  "degree": "tiny",
+  "kind": "review",
+  "ev": "against",
+  "delay": 52.0,
+  "both": false,
+  "say": "A back belt at work does not prevent back pain.",
+  "src": [
+   [
+    "Prevention of Low Back Pain: A Systematic Review and Meta-analysis, 2016",
+    "https://pubmed.ncbi.nlm.nih.gov/26752509/"
+   ],
+   [
+    "ANAMT Technical Guideline (DT 05): prevention of occupational low back pain through back belts, lumbar support or braces, 2018",
+    "https://pubmed.ncbi.nlm.nih.gov/32754669/"
+   ]
+  ],
+  "myth": "A belt protects your back"
+ },
+ {
+  "a": "insole",
+  "b": "cond:low back pain",
+  "sign": -1,
+  "size": 0.0,
+  "unit": "rr",
+  "real": "Insoles did not prevent back pain (1.01 in one review, 0.78 with a wide range in another)",
+  "degree": "tiny",
+  "kind": "review",
+  "ev": "against",
+  "delay": 52.0,
+  "both": false,
+  "say": "Insoles are not proven to prevent back pain.",
+  "src": [
+   [
+    "Prevention of Low Back Pain: A Systematic Review and Meta-analysis, 2016",
+    "https://pubmed.ncbi.nlm.nih.gov/26752509/"
+   ],
+   [
+    "The effectiveness of shoe insoles for the prevention and treatment of low back pain: a systematic review and meta-analysis of randomised controlled trials, 2014",
+    "https://pubmed.ncbi.nlm.nih.gov/24775807/"
+   ]
+  ],
+  "myth": "Insoles fix your back from the ground up"
+ },
+ {
+  "a": "rest_short",
+  "b": "cond:low back pain",
+  "sign": -1,
+  "size": 0.22,
+  "unit": "d",
+  "real": "Staying active gave slightly less pain (0.22 SD) and better function (0.29) than bed rest",
+  "degree": "small",
+  "kind": "review",
+  "ev": "moderate",
+  "delay": 3.0,
+  "both": false,
+  "say": "With a fresh sore back, keep moving gently. Bed rest slows you down.",
+  "src": [
+   [
+    "Advice to rest in bed versus advice to stay active for acute low-back pain and sciatica, 2010",
+    "https://pubmed.ncbi.nlm.nih.gov/20556780/"
+   ]
+  ],
+  "myth": "A sore back needs bed rest"
+ },
+ {
+  "a": "cond:medium-firm mattress",
+  "b": "cond:low back pain",
+  "sign": -1,
+  "size": 2.36,
+  "unit": "or",
+  "real": "Medium-firm mattresses beat firm ones: 2.36 times the odds of less pain in bed after 90 days",
+  "degree": "medium",
+  "kind": "trial",
+  "ev": "moderate",
+  "delay": 13.0,
+  "both": false,
+  "say": "For a sore back a medium-firm mattress works better than a hard one.",
+  "src": [
+   [
+    "Effect of firmness of mattress on chronic non-specific low-back pain: randomised, double-blind, controlled, multicentre trial, 2003",
+    "https://pubmed.ncbi.nlm.nih.gov/14630439/"
+   ]
+  ],
+  "myth": "A hard mattress is best for your back"
+ },
+ {
+  "a": "cond:cold or damp weather",
+  "b": "pain",
+  "sign": 1,
+  "size": 0.0,
+  "unit": "rr",
+  "real": "Wet, cold or low pressure days did not bring more knee, back or joint pain; gout was the exception on warm dry days",
+  "degree": "tiny",
+  "kind": "review",
+  "ev": "against",
+  "delay": 0.1,
+  "both": false,
+  "say": "The weather does not really change joint pain, even though it can feel that way.",
+  "src": [
+   [
+    "Come rain or shine: Is weather a risk factor for musculoskeletal pain? A systematic review with meta-analysis of case-crossover studies, 2024",
+    "https://pubmed.ncbi.nlm.nih.gov/38340613/"
+   ]
+  ],
+  "myth": "Bad weather makes joints ache"
+ },
+ {
+  "a": "cond:q-angle",
+  "b": "cond:patellofemoral pain",
+  "sign": 1,
+  "size": 0.0,
+  "unit": "d",
+  "real": "18 studies: knee angle, height, weight and body fat did not predict who gets kneecap pain",
+  "degree": "tiny",
+  "kind": "review",
+  "ev": "against",
+  "delay": 52.0,
+  "both": false,
+  "say": "The shape of your legs does not decide whether your kneecap hurts. Strength and load matter more.",
+  "src": [
+   [
+    "Risk factors for patellofemoral pain: a systematic review and meta-analysis, 2019",
+    "https://pubmed.ncbi.nlm.nih.gov/30242107/"
+   ]
+  ],
+  "myth": "Knock knees or wide hips cause kneecap pain"
+ },
+ {
+  "a": "cond:glucosamine and chondroitin",
+  "b": "cond:knee osteoarthritis pain",
+  "sign": -1,
+  "size": 0.0,
+  "unit": "d",
+  "real": "Pain fell 0.3 to 0.5 points on a 10 point scale more than placebo, too little to notice",
+  "degree": "tiny",
+  "kind": "review",
+  "ev": "against",
+  "delay": 12.0,
+  "both": false,
+  "say": "These joint supplements do not help enough to feel it. Exercise does.",
+  "src": [
+   [
+    "Effects of glucosamine, chondroitin, or placebo in patients with osteoarthritis of hip or knee: network meta-analysis, 2010",
+    "https://pubmed.ncbi.nlm.nih.gov/20847017/"
+   ]
+  ],
+  "myth": "Glucosamine rebuilds cartilage"
+ },
+ {
+  "a": "cond:late protein after training",
+  "b": "muscle_growth",
+  "sign": -1,
+  "size": 0.0,
+  "unit": "d",
+  "real": "Once the total amount of protein was counted, taking it right after training made no clear difference",
+  "degree": "tiny",
+  "kind": "review",
+  "ev": "against",
+  "delay": 10.0,
+  "both": false,
+  "say": "How much protein you eat in a day matters far more than the minute you eat it.",
+  "src": [
+   [
+    "The effect of protein timing on muscle strength and hypertrophy: a meta-analysis, 2013",
+    "https://pubmed.ncbi.nlm.nih.gov/24299050/"
+   ]
+  ],
+  "myth": "You must have protein within 30 minutes"
+ },
+ {
+  "a": "strong_light",
+  "b": "muscle_growth",
+  "sign": 1,
+  "size": 0.0,
+  "unit": "d",
+  "real": "Light and heavy weights grew muscle about the same when sets were hard; heavy gave more strength (0.60 SD)",
+  "degree": "tiny",
+  "kind": "review",
+  "ev": "against",
+  "delay": 8.0,
+  "both": false,
+  "say": "You can build muscle with light weights if you go close to your limit. For strength, go heavier.",
+  "src": [
+   [
+    "Resistance Training Load Effects on Muscle Hypertrophy and Strength Gain: Systematic Review and Network Meta-analysis, 2021",
+    "https://pubmed.ncbi.nlm.nih.gov/33433148/"
+   ],
+   [
+    "Strength and Hypertrophy Adaptations Between Low- vs. High-Load Resistance Training: A Systematic Review and Meta-analysis, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/28834797/"
+   ]
+  ],
+  "myth": "Light weights only tone, heavy ones build"
+ },
+ {
+  "a": "ti.cycle",
+  "b": "strength",
+  "sign": -1,
+  "size": 0.0,
+  "unit": "d",
+  "real": "Performance in the first days of the cycle was only 0.06 SD lower on average",
+  "degree": "tiny",
+  "kind": "review",
+  "ev": "against",
+  "delay": 0.5,
+  "both": false,
+  "say": "Your cycle changes strength and stamina very little on average. Go by how you feel.",
+  "src": [
+   [
+    "The Effects of Menstrual Cycle Phase on Exercise Performance in Eumenorrheic Women: A Systematic Review and Meta-Analysis, 2020",
+    "https://pubmed.ncbi.nlm.nih.gov/32661839/"
+   ]
+  ],
+  "myth": "You must plan training around your cycle"
+ },
+ {
+  "a": "stretch",
+  "b": "cond:muscle length",
+  "sign": 1,
+  "size": 0.0,
+  "unit": "d",
+  "real": "3 to 8 weeks of stretching changed what people can tolerate, not the muscle or tendon itself",
+  "degree": "tiny",
+  "kind": "review",
+  "ev": "against",
+  "delay": 6.0,
+  "both": false,
+  "say": "In the first weeks stretching mostly teaches your body to allow more range. The muscle does not get longer.",
+  "src": [
+   [
+    "Can chronic stretching change the muscle-tendon mechanical properties? A review, 2018",
+    "https://pubmed.ncbi.nlm.nih.gov/28801950/"
+   ]
+  ],
+  "myth": "Stretching makes short muscles longer"
+ },
+ {
+  "a": "stretch",
+  "b": "strength",
+  "sign": -1,
+  "size": 0.1,
+  "unit": "d",
+  "real": "Long holds right before a test lowered strength by 0.10 SD, most when held over 45 seconds",
+  "degree": "tiny",
+  "kind": "review",
+  "ev": "moderate",
+  "delay": 0.01,
+  "both": false,
+  "say": "Long stretches right before lifting or sprinting cost a tiny bit of strength. Move dynamically instead.",
+  "src": [
+   [
+    "Does pre-exercise static stretching inhibit maximal muscular performance? A meta-analytical review, 2013",
+    "https://pubmed.ncbi.nlm.nih.gov/22316148/"
+   ]
+  ],
+  "myth": "Always do long stretches before training"
+ },
+ {
+  "a": "cond:active cool-down",
+  "b": "injury_risk",
+  "sign": -1,
+  "size": 0.0,
+  "unit": "r",
+  "real": "Light movement after training did not prevent injuries or soreness in the studies reviewed",
+  "degree": "tiny",
+  "kind": "review",
+  "ev": "against",
+  "delay": 1.0,
+  "both": false,
+  "say": "A cool-down is optional. Do it if it feels good.",
+  "src": [
+   [
+    "Do We Need a Cool-Down After Exercise? A Narrative Review of the Psychophysiological Effects and the Effects on Performance, Injuries and the Long-Term Adaptive Response, 2018",
+    "https://pubmed.ncbi.nlm.nih.gov/29663142/"
+   ]
+  ],
+  "myth": "Without a cool-down you get hurt or sore"
+ },
+ {
+  "a": "surgery",
+  "b": "cond:subacromial pain",
+  "sign": -1,
+  "size": 0.0,
+  "unit": "d",
+  "real": "Shaving bone under the shoulder roof was no better than pretend surgery after a year (0.26 of 10 points)",
+  "degree": "tiny",
+  "kind": "review",
+  "ev": "against",
+  "delay": 52.0,
+  "both": false,
+  "say": "Making room under the shoulder bone does not help more than pretend surgery. Exercise comes first.",
+  "src": [
+   [
+    "Subacromial decompression surgery for adults with shoulder pain: a systematic review with meta-analysis, 2020",
+    "https://pubmed.ncbi.nlm.nih.gov/30647053/"
+   ]
+  ],
+  "myth": "The bone pinches the tendon, so it must be shaved"
+ },
+ {
+  "a": "cond:subacromial bone spur",
+  "b": "cond:rotator cuff tear",
+  "sign": 1,
+  "size": 3.5,
+  "unit": "or",
+  "real": "A bone spur went with 3.5 times the odds of a full cuff tear, but which comes first is unknown",
+  "degree": "large",
+  "kind": "cross",
+  "ev": "weak",
+  "delay": 520.0,
+  "both": true,
+  "say": "Bone spurs and tendon tears often appear together with age. That does not prove the spur cut the tendon.",
+  "src": [
+   [
+    "Does scapular morphology affect the integrity of the rotator cuff?, 2016",
+    "https://pubmed.ncbi.nlm.nih.gov/26652696/"
+   ]
+  ],
+  "myth": "A bone spur saws through the tendon"
+ },
+ {
+  "a": "cond:rotator cuff tear",
+  "b": "cond:shoulder pain",
+  "sign": 1,
+  "size": 0.0,
+  "unit": "pct",
+  "real": "11 to 17% of shoulders without any pain in the general public have a full cuff tear",
+  "degree": "tiny",
+  "kind": "review",
+  "ev": "against",
+  "delay": 52.0,
+  "both": false,
+  "say": "Many people have a torn shoulder tendon and feel nothing. A scan alone does not explain pain.",
+  "src": [
+   [
+    "Rotator Cuff Imaging Abnormalities in Asymptomatic Shoulders: A Systematic Review, 2025",
+    "https://pubmed.ncbi.nlm.nih.gov/41308021/"
+   ]
+  ],
+  "myth": "A tear on a scan must be repaired"
+ },
+ {
+  "a": "car:meniscus_medial",
+  "b": "cond:knee pain",
+  "sign": 1,
+  "size": 0.0,
+  "unit": "pct",
+  "real": "19% of people over 40 without any knee pain have a torn meniscus on a scan",
+  "degree": "tiny",
+  "kind": "review",
+  "ev": "against",
+  "delay": 52.0,
+  "both": false,
+  "say": "A worn meniscus is common after 40, often with no pain at all.",
+  "src": [
+   [
+    "Prevalence of knee osteoarthritis features on magnetic resonance imaging in asymptomatic uninjured adults: a systematic review and meta-analysis, 2019",
+    "https://pubmed.ncbi.nlm.nih.gov/29886437/"
+   ]
+  ],
+  "myth": "A torn meniscus always hurts"
+ },
+ {
+  "a": "cond:backpack",
+  "b": "cond:low back pain",
+  "sign": 1,
+  "size": 0.0,
+  "unit": "r",
+  "real": "Reviews found no steady link between school bag weight and back pain in children",
+  "degree": "tiny",
+  "kind": "review",
+  "ev": "against",
+  "delay": 52.0,
+  "both": false,
+  "say": "A school bag is not a proven cause of back pain in children. Moving a lot helps more.",
+  "src": [
+   [
+    "Schoolbag weight limit: can it be defined?, 2013",
+    "https://pubmed.ncbi.nlm.nih.gov/23517005/"
+   ]
+  ],
+  "myth": "Heavy school bags ruin children's backs"
+ },
+ {
+  "a": "life:hydration",
+  "b": "cond:muscle cramps",
+  "sign": -1,
+  "size": 0.0,
+  "unit": "r",
+  "real": "Salty drinks delayed cramps from 15 to 37 minutes in the heat, but over half still cramped; loss of water and salt is not the only cause",
+  "degree": "tiny",
+  "kind": "trial",
+  "ev": "against",
+  "delay": 0.05,
+  "both": false,
+  "say": "Drinking helps in the heat, but most cramps come from tired muscles. A gentle stretch stops them.",
+  "src": [
+   [
+    "Influence of Hydration and Electrolyte Supplementation on Incidence and Time to Onset of Exercise-Associated Muscle Cramps, 2005",
+    "https://pubmed.ncbi.nlm.nih.gov/15970952/"
+   ],
+   [
+    "Cause of exercise associated muscle cramps (EAMC)--altered neuromuscular control, dehydration or electrolyte depletion?, 2009",
+    "https://pubmed.ncbi.nlm.nih.gov/18981039/"
+   ]
+  ],
+  "myth": "Cramps mean you lack salt or magnesium"
+ },
+ {
+  "a": "tape",
+  "b": "pain",
+  "sign": -1,
+  "size": 0.36,
+  "unit": "d",
+  "real": "Stretchy tape eased lasting pain by 0.36 SD against doing little, but not more than other care",
+  "degree": "small",
+  "kind": "review",
+  "ev": "weak",
+  "delay": 4.0,
+  "both": false,
+  "say": "Colourful tape can ease pain a little for a while. It does not lift or fix anything.",
+  "src": [
+   [
+    "Kinesio taping in musculoskeletal pain and disability that lasts for more than 4 weeks: is it time to peel off the tape and throw it out with the sweat? A systematic review with meta-analysis focused on pain and also methods of tape application, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/25595290/"
+   ]
+  ],
+  "myth": "Tape supports and heals the muscle"
+ },
+ {
+  "a": "cond:creatine",
+  "b": "recovery",
+  "sign": 1,
+  "size": 0.0,
+  "unit": "d",
+  "real": "Creatine did not change soreness or strength recovery after hard training in 13 studies",
+  "degree": "tiny",
+  "kind": "review",
+  "ev": "against",
+  "delay": 0.5,
+  "both": false,
+  "say": "Creatine helps you get stronger with training, but it does not take away soreness.",
+  "src": [
+   [
+    "The Effect of Creatine Supplementation on Markers of Exercise-Induced Muscle Damage: A Systematic Review and Meta-Analysis of Human Intervention Trials, 2021",
+    "https://pubmed.ncbi.nlm.nih.gov/33631721/"
+   ]
+  ],
+  "myth": "Creatine speeds recovery from sore muscles"
+ }
+]

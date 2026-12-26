@@ -1,0 +1,312 @@
+# id | what the person would say or see, in plain words | d = how often it is true in a random person with a sore spot, when nothing else is known
+## sp : where it spreads or is felt besides the main spot
+sp.none|It stays in one place|.55
+sp.finger|One spot I can point to with a finger|.40
+sp.wide|A wide area, hard to point to|.40
+sp.deep|It feels deep inside, not on the surface|.30
+sp.head|It goes up into my head|.05
+sp.jaw|It goes to my jaw or ear|.02
+sp.shoulderblade|It goes to between or under my shoulder blade|.06
+sp.shoulder|It goes to the top or outside of the shoulder|.08
+sp.upperarm|It goes down the outside of my upper arm|.07
+sp.belowelbow|It goes down past the elbow|.05
+sp.thumbside|It reaches the thumb and first finger|.03
+sp.middle|It reaches the middle finger|.03
+sp.littleside|It reaches the ring and little finger|.03
+sp.wholehand|The whole hand|.03
+sp.chest|It goes to my chest|.02
+sp.ribs|It wraps around my ribs|.02
+sp.belly|It goes to my belly|.01
+sp.buttock|It goes into my buttock|.08
+sp.groin|It goes into my groin|.06
+sp.outerthigh|It goes down the outside of my thigh|.05
+sp.frontthigh|It goes down the front of my thigh|.05
+sp.backthigh|It goes down the back of my thigh|.07
+sp.innerthigh|It goes down the inside of my thigh|.02
+sp.knee|It goes to my knee|.05
+sp.belowknee|It goes down past the knee|.05
+sp.shin|It goes to the front or inside of the shin|.03
+sp.calf|It goes to the calf or outer lower leg|.04
+sp.footouter|It reaches the outer edge or sole of the foot|.03
+sp.foottop|It reaches the top of the foot or big toe|.03
+sp.moves|It moves around from place to place|.05
+sp.both|Both sides at once|.15
+sp.many|Several joints or body parts at once|.10
+sp.stock|Both hands or both feet, like gloves or socks|.02
+## fe : what it feels like
+fe.ache|Aches|.55
+fe.sharp|Sharp|.35
+fe.burn|Burning|.12
+fe.electric|Electric shocks or shooting|.08
+fe.tingle|Tingling or pins and needles|.12
+fe.numb|Numb|.08
+fe.throb|Throbs or pulses|.08
+fe.tight|Tight|.35
+fe.stiff|Stiff|.35
+fe.cramp|Cramps|.07
+fe.weak|Weak|.20
+fe.heavy|Heavy or tired|.10
+fe.knot|A sore knot or band in the muscle|.18
+fe.click|Clicks or pops|.15
+fe.grind|Grinds or creaks|.10
+fe.catch|Catches or locks|.06
+fe.giveway|Gives way|.07
+fe.loose|Feels loose, slips or pops out|.05
+fe.pressure|Pressure or fullness|.08
+fe.itch|Itches|.01
+fe.cold|Feels cold|.02
+fe.severe|Very strong, 8 to 10 out of 10|.10
+fe.nopain|It does not hurt, it only feels wrong|.05
+## on : how it started
+on.fall|A fall, a blow or an accident|.12
+on.twist|A twist, a landing or a sudden stop|.07
+on.lift|One heavy lift, pull or throw|.08
+on.sprint|Sprinting, jumping or kicking|.03
+on.pop|I felt or heard a pop or a tear|.05
+on.stretchhard|It was forced or stretched too far|.03
+on.load|After doing more than usual|.25
+on.gradual|Slowly, over weeks or months|.45
+on.sudden|All at once, for no clear reason|.12
+on.woke|I woke up with it|.10
+on.posture|After long sitting or one position|.15
+on.newgear|New shoes, bike, racket, desk or floor|.05
+on.repeat|The same small movement many times|.20
+on.ill|After an infection or illness|.02
+on.surgery|After an operation|.04
+on.injection|After an injection or vaccine|.01
+on.birth|After pregnancy or birth|.02
+on.child|Since childhood|.02
+on.stopped|After weeks of rest, a cast or bed|.03
+## ti : how it behaves over time
+ti.new|Under 2 weeks|.25
+ti.weeks|2 weeks to 3 months|.35
+ti.long|More than 3 months|.40
+ti.comesgoes|Comes and goes in bouts|.25
+ti.before|I have had the same thing before|.30
+ti.worsening|Getting worse week by week|.18
+ti.improving|Getting better by itself|.20
+ti.constant|There all the time, whatever I do|.10
+ti.night|Wakes me at night|.15
+ti.nightturn|Wakes me when I roll or lie on it|.15
+ti.mornshort|Stiff in the morning, gone within half an hour|.30
+ti.mornlong|Stiff in the morning for an hour or more|.06
+ti.warmsup|Eases as I warm up|.30
+ti.back|Eases while active, then worse afterwards|.20
+ti.worsewith|Gets worse the longer I go on|.30
+ti.nextday|Still worse the next day after a lot of use|.25
+ti.endday|Worst at the end of the day|.20
+ti.minutes|Settles within minutes when I stop|.35
+ti.distance|Starts after about the same distance or time each time|.08
+ti.weather|Changes with cold or weather|.12
+ti.cycle|Follows my period|.02
+ti.stress|Worse in stressful weeks|.20
+## wo : what brings it on
+wo.overhead|Reaching or lifting overhead|.10
+wo.across|Reaching across my body|.06
+wo.behind|Reaching behind my back|.08
+wo.armout|Holding my arm out to the side|.08
+wo.push|Pushing or pressing|.08
+wo.pull|Pulling|.07
+wo.lift|Lifting or carrying|.22
+wo.throw|Throwing or serving|.02
+wo.hang|Hanging or bracing on the arm|.03
+wo.lieonit|Lying on it|.12
+wo.grip|Gripping|.08
+wo.pinch|Pinching with thumb and finger|.04
+wo.twistlid|Twisting a lid or key|.05
+wo.type|Typing, mouse or phone|.08
+wo.bendwrist|Bending the wrist|.05
+wo.bendelbow|Keeping the elbow bent|.03
+wo.straightelbow|Straightening the elbow|.02
+wo.fingerbend|Bending a finger|.03
+wo.turnneck|Turning my head|.08
+wo.lookup|Looking up|.06
+wo.lookdown|Looking down for long|.07
+wo.chew|Chewing or opening my mouth wide|.01
+wo.breath|A deep breath|.03
+wo.cough|Coughing, sneezing or straining|.05
+wo.twisttrunk|Twisting my back|.10
+wo.bend|Bending forward|.15
+wo.arch|Leaning back|.09
+wo.rollbed|Rolling over in bed|.09
+wo.sit|Sitting for long|.18
+wo.risechair|Getting up from a chair|.14
+wo.stand|Standing for long|.14
+wo.walk|Walking|.16
+wo.walkfar|Walking far|.12
+wo.firststeps|The first steps in the morning or after sitting|.08
+wo.run|Running|.10
+wo.sprint|Sprinting|.04
+wo.jump|Jumping or landing|.05
+wo.pivot|Turning or cutting on one leg|.05
+wo.kick|Kicking|.02
+wo.stairsup|Going up stairs|.12
+wo.stairsdown|Going down stairs or hill|.10
+wo.uneven|Uneven ground|.05
+wo.oneleg|Standing on one leg|.06
+wo.squat|Squatting|.12
+wo.kneel|Kneeling|.07
+wo.socks|Putting on socks or shoes|.07
+wo.car|Getting in or out of a car|.07
+wo.crosslegs|Crossing my legs|.05
+wo.openlegs|Taking my leg out to the side|.04
+wo.squeezelegs|Squeezing my legs together|.04
+wo.tiptoe|Going up on my toes|.06
+wo.footup|Pulling my foot or toes up|.04
+wo.bentsit|Sitting with my knee bent|.05
+wo.straightknee|Straightening the knee fully|.05
+wo.bendknee|Bending the knee fully|.07
+wo.situp|Sitting up or tensing my belly|.03
+wo.tightshoes|Tight or hard shoes|.03
+wo.touch|Light touch on the skin|.02
+wo.press|Pressing on it|.40
+wo.cold|Cold|.03
+wo.meals|After eating|.01
+wo.exert|Any effort, like climbing stairs, even when I don't use the sore part|.01
+wo.everything|Every direction|.08
+wo.nothing|Nothing I do changes it|.06
+## be : what eases it
+be.rest|Rest|.45
+be.move|Moving around|.30
+be.sitbend|Sitting or bending forward|.08
+be.standwalk|Standing up or walking|.10
+be.lie|Lying down|.20
+be.heat|Heat|.25
+be.cold|Cold|.12
+be.press|Pressing or massaging it|.20
+be.stretch|Stretching it|.22
+be.shake|Shaking my hand|.02
+be.handhead|Putting my hand on my head|.01
+be.support|Holding it up, a sling or a brace|.08
+be.shoesoff|Taking my shoes off or soft shoes|.04
+be.antiinf|Anti-inflammatory tablets help a lot|.20
+be.nothing|Nothing eases it|.07
+## si : what you can see, feel or test yourself
+si.swell|Swollen|.12
+si.swellfast|Swelled up within two hours of the injury|.02
+si.swellslow|Swelled up the next day or on and off|.05
+si.warm|Warm to touch|.05
+si.red|Red|.03
+si.bruise|Bruise|.05
+si.lump|A lump|.03
+si.dent|A dent or gap|.01
+si.shape|It looks a different shape|.03
+si.crooked|A bone or finger points the wrong way|.01
+si.wasted|The muscle looks smaller than the other side|.04
+si.jumpy|The muscle twitches or flickers|.03
+si.stuck|It stops at the same place even when someone else moves it|.12
+si.activeonly|I can't move it far, but someone else can|.06
+si.fullfree|It moves all the way, even if it hurts|.45
+si.short|Clearly less range than the other side|.25
+si.bony|Most sore on hard bone|.12
+si.tendon|Most sore on a cord-like tendon|.18
+si.muscle|Most sore in the muscle|.35
+si.jointline|Most sore right on the joint|.18
+si.resist|Hurts when I push that muscle against my hand|.30
+si.stretchhurt|Hurts when that muscle is stretched|.25
+si.noload|I can't put weight on it|.03
+si.limp|I limp|.10
+si.pale|Turns pale, blue or cold|.01
+si.vein|Veins stand out|.02
+si.skin|Rash, blisters or a skin change|.02
+si.nail|Nail changes|.01
+si.creak|I can feel it creak under my fingers|.02
+si.wkshoulder|Can't lift my arm out to the side with normal strength|.05
+si.wkturnout|Weak turning the forearm outward|.05
+si.wkbiceps|Weak bending the elbow|.02
+si.wktriceps|Weak straightening the elbow|.02
+si.wkwrist|Weak lifting the wrist or fingers|.03
+si.wkgrip|Weak grip, I drop things|.06
+si.wkpinch|Weak pinch|.03
+si.wkspread|Weak spreading my fingers|.02
+si.wingblade|A shoulder blade sticks out|.02
+si.wkhipflex|Weak lifting my knee up|.03
+si.wkhipside|Hip drops or weak when I stand on that leg|.06
+si.wkquad|Weak straightening the knee|.04
+si.wkham|Weak pulling the heel back|.02
+si.wkfootup|Weak lifting the foot, it slaps or trips|.02
+si.wkbigtoe|Weak lifting the big toe|.02
+si.wkheelraise|Can't do a single heel raise on that side|.05
+si.numbpatch|A patch of skin feels dull|.06
+si.legraise|Lifting the straight leg brings the leg pain|.05
+si.slump|Slumping with the leg straight brings it on, lifting my head eases it|.05
+si.necktilt|Tilting my neck to the sore side brings the arm pain|.03
+si.wristflex|Bending my wrists for a minute brings the tingling|.02
+si.tapnerve|Tapping a spot sends a tingle|.03
+si.heelsqueeze|Squeezing the heel bone or shin bone hurts|.02
+si.flatfoot|The arch has dropped|.05
+si.hipturnin|The hip barely turns in|.05
+si.kneeloose|The knee feels loose when pushed or twisted|.03
+si.hyper|My joints bend further than other people's|.06
+si.legshort|One leg looks shorter|.03
+si.hump|A curve or hump in my back|.04
+## ge : the whole person
+ge.fever|Fever, chills or feeling ill|.01
+ge.weightloss|Losing weight without trying|.01
+ge.nightsweat|Night sweats|.01
+ge.tired|Very tired for weeks|.08
+ge.sleepbad|Sleeping badly|.25
+ge.stress|A lot of stress or low mood|.22
+ge.rash|Psoriasis or a new rash|.03
+ge.eye|A red, painful eye, now or before|.01
+ge.bowel|Bowel disease or bloody stools|.02
+ge.family|A close relative with the same or an inflammatory joint disease|.05
+ge.cancer|Cancer now or before|.03
+ge.diabetes|Diabetes|.08
+ge.thyroid|Thyroid disease|.05
+ge.gout|Gout before|.02
+ge.thinbones|Thin bones or a break from a small fall|.05
+ge.steroid|Steroid tablets for months|.02
+ge.statin|Statin tablets|.08
+ge.antibiotic|A quinolone antibiotic in the last months|.01
+ge.thinner|Blood thinners|.03
+ge.clot|A clot before, or weeks of lying or a long trip|.02
+ge.pregnant|Pregnant|.02
+ge.postbirth|Gave birth in the last year|.02
+ge.menopause|Around or after menopause|.12
+ge.heavy|Living in a larger body|.30
+ge.smoke|Smoking|.15
+ge.bladder|New trouble passing or holding urine or stool|.005
+ge.saddle|Numb between the legs|.005
+ge.unsteady|Unsteady when walking|.02
+ge.clumsy|Clumsy hands, trouble with buttons|.02
+ge.bothlegs|Both legs weak or numb|.01
+ge.dizzy|Dizzy or faint|.03
+ge.vision|Double vision or sudden sight loss|.003
+ge.headnew|A new kind of headache|.02
+ge.breathless|Short of breath|.01
+ge.chestpress|Pressure in the chest|.005
+ge.bellypain|Belly pain|.02
+ge.urine|Burning or blood in the urine|.01
+ge.badeating|Eating much less than I need|.02
+ge.missedperiods|Periods have stopped|.01
+## wh : who and what they do
+wh.child|Under 13|.03
+wh.teen|13 to 17|.05
+wh.young|18 to 34|.25
+wh.mid|35 to 49|.25
+wh.fifty|50 to 64|.25
+wh.old|65 or over|.17
+wh.female|Female body|.52
+wh.runner|Runs a lot|.10
+wh.jumper|Jumps a lot, like basketball or volleyball|.05
+wh.thrower|Throws, serves or plays overhead sport|.05
+wh.swimmer|Swims a lot|.03
+wh.climber|Climbs|.02
+wh.lifter|Lifts weights|.15
+wh.cyclist|Cycles a lot|.06
+wh.racket|Racket sport or golf|.05
+wh.dancer|Dances or does gymnastics|.02
+wh.kicker|Football, hockey or another cutting sport|.07
+wh.contact|Contact sport or martial arts|.04
+wh.rower|Rows|.01
+wh.desk|Desk work most of the day|.40
+wh.manual|Heavy manual work|.15
+wh.kneeler|Works on the knees|.03
+wh.stander|Stands all day|.18
+wh.hands|Hand work all day: tools, hair, music, cooking|.15
+wh.vibrate|Vibrating tools|.03
+wh.driver|Drives for a living|.05
+wh.parent|Lifts a baby or small child every day|.05
+wh.inactive|Hardly moves|.25
+wh.wheelchair|Uses a wheelchair or crutches|.01

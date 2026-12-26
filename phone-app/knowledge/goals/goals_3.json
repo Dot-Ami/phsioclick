@@ -1,0 +1,2535 @@
+[
+{
+"id": "g_chest_bigger",
+"n": "Build a bigger chest",
+"group": "muscle",
+"scope": [
+"mus:sternocostal_head_of_pectoralis_major",
+"mus:clavicular_head_of_pectoralis_major",
+"mus:abdominal_part_of_pectoralis_major"
+],
+"for": "adults, all levels",
+"needs": [
+[
+"s.push",
+3,
+1.0
+],
+[
+"c.muscle",
+3,
+0.6
+],
+[
+"r.fuel",
+3,
+0.6
+],
+[
+"r.sleep",
+2,
+0.4
+],
+[
+"s.scap",
+2,
+0.3
+],
+[
+"m.chestopen",
+2,
+0.3
+]
+],
+"sign": "Tape around the chest 2 to 4 cm up with the waist about the same",
+"weeks": [
+10,
+52
+],
+"path": [
+{
+"n": "Learn",
+"aim": "6 to 8 sets a week of presses",
+"weeks": 3,
+"ex": [
+"push_up",
+"bench_press",
+"floor_press"
+]
+},
+{
+"n": "Build",
+"aim": "10 to 14 sets a week, one press flat and one incline",
+"weeks": 7,
+"ex": [
+"bench_press",
+"incline_dumbbell_press",
+"push_up"
+]
+},
+{
+"n": "More",
+"aim": "14 to 18 sets if I still recover",
+"weeks": 6,
+"ex": [
+"bench_press",
+"incline_dumbbell_press",
+"chair_dip"
+]
+}
+],
+"dose": "2 times a week, 10 to 16 hard sets a week for this muscle, 1 to 3 repeats left in the tank, protein near 1.6 g per kg a day",
+"mistakes": [
+"Only flat pressing",
+"Bouncing the bar",
+"Eating too little to grow"
+],
+"stirs": [
+[
+"cond:subacromial shoulder pain",
+1.4
+],
+[
+"cond:acromioclavicular joint pain",
+1.5
+],
+[
+"cond:pectoralis major strain",
+1.4
+]
+],
+"helps": [
+"push-ups",
+"bench press"
+],
+"ev": "strong",
+"src": [
+[
+"American College of Sports Medicine Position Stand. Resistance Training Prescription for Muscle Function, Hypertrophy, and Physical Performance in Healthy Adults: An Overview of Reviews, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/41843416/"
+],
+[
+"Dose-response relationship between weekly resistance training volume and increases in muscle mass: A systematic review and meta-analysis, 2017",
+"https://pubmed.ncbi.nlm.nih.gov/27433992/"
+],
+[
+"A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults, 2018",
+"https://pubmed.ncbi.nlm.nih.gov/28698222/"
+],
+[
+"Resistance training prescription for muscle strength and hypertrophy in healthy adults: a systematic review and Bayesian network meta-analysis, 2023",
+"https://pubmed.ncbi.nlm.nih.gov/37414459/"
+]
+]
+},
+{
+"id": "g_upperchest",
+"n": "Fill out my upper chest",
+"group": "muscle",
+"scope": [
+"mus:clavicular_head_of_pectoralis_major",
+"mus:clavicular_part_of_deltoid"
+],
+"for": "people whose lower chest grows faster than the part under the collarbone",
+"needs": [
+[
+"s.push",
+3,
+1.0
+],
+[
+"s.press",
+2,
+0.4
+],
+[
+"c.muscle",
+3,
+0.5
+],
+[
+"r.fuel",
+2,
+0.5
+],
+[
+"r.sleep",
+2,
+0.3
+]
+],
+"sign": "Incline press up by a fifth and fuller under the collarbone in the same light",
+"weeks": [
+10,
+40
+],
+"path": [
+{
+"n": "Incline first",
+"aim": "3 sets of 10 on a low slope",
+"weeks": 4,
+"ex": [
+"incline_dumbbell_press",
+"push_up"
+]
+},
+{
+"n": "Build",
+"aim": "8 sets a week on a slope of 20 to 40 degrees",
+"weeks": 8,
+"ex": [
+"incline_dumbbell_press",
+"overhead_press",
+"band_row"
+]
+}
+],
+"dose": "2 times a week, 10 to 16 hard sets a week for this muscle, 1 to 3 repeats left in the tank, protein near 1.6 g per kg a day",
+"mistakes": [
+"Bench set so steep that it is a shoulder press",
+"Dropping all rows"
+],
+"stirs": [
+[
+"cond:subacromial shoulder pain",
+1.4
+],
+[
+"cond:acromioclavicular joint pain",
+1.5
+]
+],
+"helps": [
+"overhead press"
+],
+"ev": "expert",
+"src": [
+[
+"American College of Sports Medicine Position Stand. Resistance Training Prescription for Muscle Function, Hypertrophy, and Physical Performance in Healthy Adults: An Overview of Reviews, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/41843416/"
+]
+]
+},
+{
+"id": "g_back_wider",
+"n": "Build a wider back",
+"group": "muscle",
+"scope": [
+"mus:latissimus_dorsi",
+"mus:teres_major"
+],
+"for": "adults, with or without a pull-up bar",
+"needs": [
+[
+"s.pull",
+3,
+1.0
+],
+[
+"s.grip",
+2,
+0.4
+],
+[
+"m.overhead",
+2,
+0.4
+],
+[
+"c.muscle",
+3,
+0.6
+],
+[
+"r.fuel",
+2,
+0.6
+],
+[
+"r.sleep",
+2,
+0.4
+]
+],
+"sign": "Tape under the armpits up 2 to 4 cm, pull-ups up by 3 or more",
+"weeks": [
+10,
+52
+],
+"path": [
+{
+"n": "Learn",
+"aim": "3 sets of 10, elbows to the ribs",
+"weeks": 3,
+"ex": [
+"band_pulldown",
+"inverted_row"
+]
+},
+{
+"n": "Build",
+"aim": "10 sets a week from a full stretch",
+"weeks": 7,
+"ex": [
+"pull_up",
+"band_pulldown",
+"one_arm_row"
+]
+},
+{
+"n": "More",
+"aim": "14 sets a week",
+"weeks": 6,
+"ex": [
+"pull_up",
+"one_arm_row",
+"lat_stretch"
+]
+}
+],
+"dose": "2 times a week, 10 to 16 hard sets a week for this muscle, 1 to 3 repeats left in the tank, protein near 1.6 g per kg a day",
+"mistakes": [
+"Pulling only with the arms",
+"Cutting the stretch at the top",
+"Swinging"
+],
+"stirs": [
+[
+"cond:golfer's elbow",
+1.6
+],
+[
+"cond:rotator cuff tendinopathy",
+1.2
+],
+[
+"cond:biceps tendinopathy",
+1.3
+]
+],
+"helps": [
+"pull-ups",
+"swimming",
+"climbing"
+],
+"ev": "strong",
+"src": [
+[
+"American College of Sports Medicine Position Stand. Resistance Training Prescription for Muscle Function, Hypertrophy, and Physical Performance in Healthy Adults: An Overview of Reviews, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/41843416/"
+],
+[
+"Dose-response relationship between weekly resistance training volume and increases in muscle mass: A systematic review and meta-analysis, 2017",
+"https://pubmed.ncbi.nlm.nih.gov/27433992/"
+],
+[
+"A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults, 2018",
+"https://pubmed.ncbi.nlm.nih.gov/28698222/"
+]
+]
+},
+{
+"id": "g_back_thicker",
+"n": "Build a thicker middle back",
+"group": "muscle",
+"scope": [
+"mus:rhomboid_major",
+"mus:rhomboid_minor",
+"mus:transverse_part_of_trapezius",
+"mus:ascending_part_of_trapezius",
+"mus:scapular_spinal_part_of_deltoid"
+],
+"for": "desk workers, lifters, and anyone who presses a lot",
+"needs": [
+[
+"s.row",
+3,
+1.0
+],
+[
+"s.scap",
+2,
+0.5
+],
+[
+"c.muscle",
+3,
+0.5
+],
+[
+"r.fuel",
+2,
+0.5
+],
+[
+"r.sleep",
+2,
+0.3
+]
+],
+"sign": "8 rows with a weight I could only row 5 times before",
+"weeks": [
+8,
+40
+],
+"path": [
+{
+"n": "Learn",
+"aim": "3 sets of 12 with a stop at the end",
+"weeks": 2,
+"ex": [
+"band_row",
+"prone_t",
+"band_pull_apart"
+]
+},
+{
+"n": "Build",
+"aim": "10 sets a week",
+"weeks": 7,
+"ex": [
+"one_arm_row",
+"inverted_row",
+"face_pull"
+]
+}
+],
+"dose": "2 times a week, 10 to 16 hard sets a week for this muscle, 1 to 3 repeats left in the tank, protein near 1.6 g per kg a day",
+"mistakes": [
+"Heaving with the low back",
+"Never letting the blades move forward"
+],
+"stirs": [
+[
+"cond:low back pain",
+1.2
+],
+[
+"cond:golfer's elbow",
+1.3
+]
+],
+"helps": [
+"upright sitting without tiring",
+"bench press balance"
+],
+"ev": "moderate",
+"src": [
+[
+"American College of Sports Medicine Position Stand. Resistance Training Prescription for Muscle Function, Hypertrophy, and Physical Performance in Healthy Adults: An Overview of Reviews, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/41843416/"
+],
+[
+"Dose-response relationship between weekly resistance training volume and increases in muscle mass: A systematic review and meta-analysis, 2017",
+"https://pubmed.ncbi.nlm.nih.gov/27433992/"
+],
+[
+"A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults, 2018",
+"https://pubmed.ncbi.nlm.nih.gov/28698222/"
+]
+]
+},
+{
+"id": "g_traps_bigger",
+"n": "Build bigger neck and shoulder tops",
+"group": "muscle",
+"scope": [
+"mus:descending_part_of_trapezius",
+"mus:rhomboid_major",
+"mus:rhomboid_minor",
+"mus:transverse_part_of_trapezius"
+],
+"for": "adults without a neck that tingles into the arm",
+"needs": [
+[
+"s.scap",
+2,
+0.6
+],
+[
+"s.neck",
+2,
+0.5
+],
+[
+"s.grip",
+3,
+0.5
+],
+[
+"c.muscle",
+3,
+0.6
+],
+[
+"r.fuel",
+2,
+0.5
+],
+[
+"e.carry",
+3,
+1.0
+]
+],
+"sign": "Shrug weight up by a third and the neck still turns freely",
+"weeks": [
+8,
+30
+],
+"path": [
+{
+"n": "Carry",
+"aim": "4 carries of 30 meters",
+"weeks": 3,
+"ex": [
+"farmer_carry",
+"shrug"
+]
+},
+{
+"n": "Build",
+"aim": "8 to 10 sets a week",
+"weeks": 7,
+"ex": [
+"shrug",
+"one_arm_row",
+"deadlift",
+"face_pull"
+]
+}
+],
+"dose": "2 times a week, 10 to 16 hard sets a week for this muscle, 1 to 3 repeats left in the tank, protein near 1.6 g per kg a day",
+"mistakes": [
+"Rolling the shoulders in circles",
+"Half shrugs with huge weights",
+"Forgetting the lower part"
+],
+"stirs": [
+[
+"cond:neck pain",
+1.4
+],
+[
+"cond:tension-type headache",
+1.3
+]
+],
+"helps": [
+"carrying",
+"contact sport"
+],
+"ev": "expert",
+"src": [
+[
+"American College of Sports Medicine Position Stand. Resistance Training Prescription for Muscle Function, Hypertrophy, and Physical Performance in Healthy Adults: An Overview of Reviews, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/41843416/"
+]
+]
+},
+{
+"id": "g_sidedelt_bigger",
+"n": "Build rounder shoulders",
+"group": "muscle",
+"scope": [
+"mus:acromial_part_of_deltoid"
+],
+"for": "adults who want width at the shoulders",
+"needs": [
+[
+"s.shabd",
+3,
+1.0
+],
+[
+"s.press",
+2,
+0.5
+],
+[
+"s.scap",
+2,
+0.4
+],
+[
+"c.muscle",
+3,
+0.5
+],
+[
+"r.fuel",
+2,
+0.5
+]
+],
+"sign": "15 clean raises with a weight I once managed 8 times",
+"weeks": [
+8,
+40
+],
+"path": [
+{
+"n": "Light and strict",
+"aim": "3 sets of 15",
+"weeks": 3,
+"ex": [
+"lateral_raise",
+"light_raise"
+]
+},
+{
+"n": "Build",
+"aim": "10 to 12 sets a week",
+"weeks": 7,
+"ex": [
+"lateral_raise",
+"overhead_press",
+"face_pull"
+]
+},
+{
+"n": "More",
+"aim": "Up to 16 sets, some at long range",
+"weeks": 4,
+"ex": [
+"lateral_raise",
+"pike_push_up"
+]
+}
+],
+"dose": "2 times a week, 10 to 16 hard sets a week for this muscle, 1 to 3 repeats left in the tank, protein near 1.6 g per kg a day",
+"mistakes": [
+"Swinging",
+"Thumbs down at the top",
+"Raising through a painful arc"
+],
+"stirs": [
+[
+"cond:rotator cuff tendinopathy",
+1.5
+],
+[
+"cond:subacromial shoulder pain",
+1.5
+],
+[
+"cond:neck pain",
+1.2
+]
+],
+"helps": [
+"overhead press"
+],
+"ev": "moderate",
+"src": [
+[
+"American College of Sports Medicine Position Stand. Resistance Training Prescription for Muscle Function, Hypertrophy, and Physical Performance in Healthy Adults: An Overview of Reviews, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/41843416/"
+],
+[
+"Dose-response relationship between weekly resistance training volume and increases in muscle mass: A systematic review and meta-analysis, 2017",
+"https://pubmed.ncbi.nlm.nih.gov/27433992/"
+],
+[
+"A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults, 2018",
+"https://pubmed.ncbi.nlm.nih.gov/28698222/"
+]
+]
+},
+{
+"id": "g_reardelt_bigger",
+"n": "Fill out the back of my shoulders",
+"group": "muscle",
+"scope": [
+"mus:scapular_spinal_part_of_deltoid",
+"mus:infraspinatus",
+"mus:teres_minor"
+],
+"for": "people who press more than they pull",
+"needs": [
+[
+"s.row",
+2,
+0.7
+],
+[
+"s.cuffout",
+3,
+1.0
+],
+[
+"s.scap",
+2,
+0.5
+],
+[
+"c.muscle",
+2,
+0.4
+]
+],
+"sign": "20 face pulls with a band that once stopped me at 12",
+"weeks": [
+8,
+30
+],
+"path": [
+{
+"n": "Light",
+"aim": "3 sets of 15",
+"weeks": 2,
+"ex": [
+"band_pull_apart",
+"prone_t"
+]
+},
+{
+"n": "Build",
+"aim": "8 to 12 sets a week",
+"weeks": 7,
+"ex": [
+"face_pull",
+"prone_t",
+"one_arm_row"
+]
+}
+],
+"dose": "2 times a week, 10 to 16 hard sets a week for this muscle, 1 to 3 repeats left in the tank, protein near 1.6 g per kg a day",
+"mistakes": [
+"Pulling with the low back",
+"Going too heavy to feel the shoulder"
+],
+"stirs": [
+[
+"cond:neck pain",
+1.1
+]
+],
+"helps": [
+"throwing",
+"bench press balance"
+],
+"ev": "moderate",
+"src": [
+[
+"American College of Sports Medicine Position Stand. Resistance Training Prescription for Muscle Function, Hypertrophy, and Physical Performance in Healthy Adults: An Overview of Reviews, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/41843416/"
+],
+[
+"Dose-response relationship between weekly resistance training volume and increases in muscle mass: A systematic review and meta-analysis, 2017",
+"https://pubmed.ncbi.nlm.nih.gov/27433992/"
+],
+[
+"A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults, 2018",
+"https://pubmed.ncbi.nlm.nih.gov/28698222/"
+]
+]
+},
+{
+"id": "g_biceps_bigger",
+"n": "Build bigger biceps",
+"group": "muscle",
+"scope": [
+"mus:long_head_of_biceps_brachii",
+"mus:short_head_of_biceps_brachii",
+"mus:brachialis",
+"mus:brachioradialis"
+],
+"for": "adults, all levels",
+"needs": [
+[
+"s.elbflex",
+3,
+1.0
+],
+[
+"s.grip",
+2,
+0.3
+],
+[
+"c.muscle",
+3,
+0.5
+],
+[
+"r.fuel",
+2,
+0.5
+],
+[
+"t.elbowtendon",
+2,
+0.4
+],
+[
+"r.sleep",
+2,
+0.3
+]
+],
+"sign": "Flexed arm up 1 to 2 cm by tape",
+"weeks": [
+8,
+40
+],
+"path": [
+{
+"n": "Learn",
+"aim": "2 sets of 12, straight arm at the bottom",
+"weeks": 2,
+"ex": [
+"biceps_curl",
+"hammer_curl"
+]
+},
+{
+"n": "Build",
+"aim": "8 to 12 sets a week",
+"weeks": 7,
+"ex": [
+"biceps_curl",
+"hammer_curl",
+"pull_up"
+]
+},
+{
+"n": "More",
+"aim": "12 to 16 sets a week, rows counted as half",
+"weeks": 5,
+"ex": [
+"biceps_curl",
+"hammer_curl",
+"band_row"
+]
+}
+],
+"dose": "2 times a week, 10 to 16 hard sets a week for this muscle, 1 to 3 repeats left in the tank, protein near 1.6 g per kg a day",
+"mistakes": [
+"Swinging the hips",
+"Skipping the bottom half",
+"Curls every day"
+],
+"stirs": [
+[
+"cond:biceps tendinopathy",
+1.5
+],
+[
+"cond:golfer's elbow",
+1.4
+],
+[
+"cond:tennis elbow",
+1.2
+]
+],
+"helps": [
+"pull-ups",
+"carrying"
+],
+"ev": "strong",
+"src": [
+[
+"American College of Sports Medicine Position Stand. Resistance Training Prescription for Muscle Function, Hypertrophy, and Physical Performance in Healthy Adults: An Overview of Reviews, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/41843416/"
+],
+[
+"Dose-response relationship between weekly resistance training volume and increases in muscle mass: A systematic review and meta-analysis, 2017",
+"https://pubmed.ncbi.nlm.nih.gov/27433992/"
+],
+[
+"A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults, 2018",
+"https://pubmed.ncbi.nlm.nih.gov/28698222/"
+],
+[
+"Partial Range, Full Gains? The Effect of 8 Weeks of Partial Range of Motion Training at Long Muscle Lengths on Elbow Flexor Hypertrophy and Strength in Trained Individuals, 2025",
+"https://pubmed.ncbi.nlm.nih.gov/41247250/"
+]
+]
+},
+{
+"id": "g_triceps_bigger",
+"n": "Build bigger triceps",
+"group": "muscle",
+"scope": [
+"mus:long_head_of_triceps_brachii",
+"mus:lateral_head_of_triceps_brachii",
+"mus:medial_head_of_triceps_brachii"
+],
+"for": "adults, all levels",
+"needs": [
+[
+"s.elbext",
+3,
+1.0
+],
+[
+"m.overhead",
+2,
+0.3
+],
+[
+"c.muscle",
+3,
+0.5
+],
+[
+"r.fuel",
+2,
+0.5
+],
+[
+"t.elbowtendon",
+2,
+0.4
+]
+],
+"sign": "Relaxed arm up 1 to 2 cm by tape",
+"weeks": [
+8,
+40
+],
+"path": [
+{
+"n": "Learn",
+"aim": "2 sets of 12",
+"weeks": 2,
+"ex": [
+"triceps_band",
+"push_up"
+]
+},
+{
+"n": "Build with the arm overhead",
+"aim": "8 to 12 sets a week, half of them overhead",
+"weeks": 8,
+"ex": [
+"overhead_triceps",
+"triceps_band",
+"bench_press"
+]
+},
+{
+"n": "More",
+"aim": "12 to 16 sets a week",
+"weeks": 4,
+"ex": [
+"overhead_triceps",
+"chair_dip",
+"floor_press"
+]
+}
+],
+"dose": "2 times a week, 10 to 16 hard sets a week for this muscle, 1 to 3 repeats left in the tank, protein near 1.6 g per kg a day",
+"mistakes": [
+"Elbows flaring in overhead work",
+"Only presses",
+"Locking out with a snap"
+],
+"stirs": [
+[
+"cond:triceps tendinopathy",
+1.6
+],
+[
+"cond:golfer's elbow",
+1.2
+],
+[
+"cond:rotator cuff tendinopathy",
+1.2
+]
+],
+"helps": [
+"push-ups and dips",
+"handstand"
+],
+"ev": "strong",
+"src": [
+[
+"Triceps brachii hypertrophy is substantially greater after elbow extension training performed in the overhead versus neutral arm position, 2023",
+"https://pubmed.ncbi.nlm.nih.gov/35819335/"
+],
+[
+"American College of Sports Medicine Position Stand. Resistance Training Prescription for Muscle Function, Hypertrophy, and Physical Performance in Healthy Adults: An Overview of Reviews, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/41843416/"
+],
+[
+"A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults, 2018",
+"https://pubmed.ncbi.nlm.nih.gov/28698222/"
+]
+]
+},
+{
+"id": "g_forearms_bigger",
+"n": "Build bigger forearms",
+"group": "muscle",
+"scope": [
+"mus:flexor_digitorum_profundus",
+"mus:humero_ulnar_head_of_flexor_digitorum_superficialis",
+"mus:radial_head_of_flexor_digitorum_superficialis",
+"mus:flexor_carpi_radialis",
+"mus:humeral_head_of_flexor_carpi_ulnaris",
+"mus:extensor_carpi_radialis_longus",
+"mus:extensor_carpi_radialis_brevis",
+"mus:extensor_digitorum",
+"mus:humeral_head_of_extensor_carpi_ulnaris",
+"mus:brachialis",
+"mus:brachioradialis"
+],
+"for": "climbers, lifters, and people with thin lower arms",
+"needs": [
+[
+"s.grip",
+3,
+1.0
+],
+[
+"s.wrist",
+3,
+0.8
+],
+[
+"c.muscle",
+2,
+0.4
+],
+[
+"t.elbowtendon",
+2,
+0.4
+]
+],
+"sign": "Forearm up 1 cm by tape and 60 seconds dead hang",
+"weeks": [
+10,
+40
+],
+"path": [
+{
+"n": "Hold",
+"aim": "3 hangs and 3 carries",
+"weeks": 3,
+"ex": [
+"dead_hang",
+"farmer_carry"
+]
+},
+{
+"n": "Curl both ways",
+"aim": "3 sets of 15 each",
+"weeks": 8,
+"ex": [
+"wrist_curl_up",
+"wrist_lower",
+"hammer_curl"
+]
+}
+],
+"dose": "2 to 3 times a week, 8 to 12 sets",
+"mistakes": [
+"Grip work on top of heavy pulling days",
+"Ignoring a sore outer elbow"
+],
+"stirs": [
+[
+"cond:golfer's elbow",
+1.7
+],
+[
+"cond:tennis elbow",
+1.6
+],
+[
+"cond:trigger finger",
+1.3
+]
+],
+"helps": [
+"grip",
+"racket sports"
+],
+"ev": "moderate",
+"src": [
+[
+"American College of Sports Medicine Position Stand. Resistance Training Prescription for Muscle Function, Hypertrophy, and Physical Performance in Healthy Adults: An Overview of Reviews, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/41843416/"
+],
+[
+"Strength and Hypertrophy Adaptations Between Low- vs. High-Load Resistance Training: A Systematic Review and Meta-analysis, 2017",
+"https://pubmed.ncbi.nlm.nih.gov/28834797/"
+]
+]
+},
+{
+"id": "g_neck_bigger",
+"n": "Build a thicker neck",
+"group": "muscle",
+"scope": [
+"mus:sternocleidomastoid",
+"mus:splenius_capitis",
+"mus:splenius_colli",
+"mus:semispinalis_colli",
+"mus:multifidus_colli",
+"mus:descending_part_of_trapezius"
+],
+"for": "contact sport athletes and adults who want it, not with arm tingling",
+"needs": [
+[
+"s.neck",
+3,
+1.0
+],
+[
+"c.muscle",
+3,
+0.4
+],
+[
+"r.fuel",
+2,
+0.4
+],
+[
+"m.neckturn",
+2,
+0.3
+]
+],
+"sign": "Neck up 1 cm by tape with full turning left and right",
+"weeks": [
+8,
+30
+],
+"path": [
+{
+"n": "Hold",
+"aim": "3 holds of 15 seconds in 4 directions",
+"weeks": 3,
+"ex": [
+"chin_tuck",
+"neck_tilt"
+]
+},
+{
+"n": "Load",
+"aim": "2 to 3 sets of 15 slow",
+"weeks": 7,
+"ex": [
+"chin_tuck",
+"shrug",
+"face_pull"
+]
+}
+],
+"dose": "2 to 3 times a week, light, high repeats, no jerks",
+"mistakes": [
+"Head bridges",
+"Big weights",
+"Training into a headache"
+],
+"stirs": [
+[
+"cond:neck pain",
+1.5
+],
+[
+"cond:tension-type headache",
+1.4
+],
+[
+"cond:cervical radiculopathy",
+1.3
+]
+],
+"helps": [
+"contact sport"
+],
+"ev": "weak",
+"src": [
+[
+"A Systematic Review of Strength and Conditioning Protocols for Improving Neck Strength and Reducing Concussion Incidence and Impact Injury Risk in Collision Sports; Is There Evidence?, 2021",
+"https://pubmed.ncbi.nlm.nih.gov/33462169/"
+]
+]
+},
+{
+"id": "g_glutes_bigger",
+"n": "Build bigger, firmer buttocks",
+"group": "muscle",
+"scope": [
+"mus:gluteus_maximus",
+"mus:gluteus_medius",
+"mus:gluteus_minimus"
+],
+"for": "adults, all levels",
+"needs": [
+[
+"s.hipext",
+3,
+1.0
+],
+[
+"s.hipabd",
+2,
+0.4
+],
+[
+"c.muscle",
+3,
+0.6
+],
+[
+"r.fuel",
+3,
+0.6
+],
+[
+"m.hipflex",
+2,
+0.3
+],
+[
+"r.sleep",
+2,
+0.3
+]
+],
+"sign": "Hip tape up 2 to 4 cm or trousers fuller at the back, hip thrust up by half",
+"weeks": [
+10,
+52
+],
+"path": [
+{
+"n": "Feel it",
+"aim": "3 sets of 12",
+"weeks": 2,
+"ex": [
+"glute_bridge",
+"hip_hinge",
+"side_leg_raise"
+]
+},
+{
+"n": "Build",
+"aim": "10 to 12 sets a week, one deep move and one bridge",
+"weeks": 8,
+"ex": [
+"hip_thrust",
+"barbell_squat",
+"romanian_deadlift"
+]
+},
+{
+"n": "More",
+"aim": "14 to 18 sets a week",
+"weeks": 7,
+"ex": [
+"hip_thrust",
+"rear_foot_split_squat",
+"single_leg_deadlift",
+"band_walk"
+]
+}
+],
+"dose": "2 times a week, 10 to 16 hard sets a week for this muscle, 1 to 3 repeats left in the tank, protein near 1.6 g per kg a day",
+"mistakes": [
+"Only band kicks",
+"Shallow squats",
+"Arching the back in bridges"
+],
+"stirs": [
+[
+"cond:proximal hamstring tendinopathy",
+1.3
+],
+[
+"cond:gluteal tendinopathy",
+1.3
+],
+[
+"cond:low back pain",
+1.2
+]
+],
+"helps": [
+"sprinting",
+"lifting",
+"stairs"
+],
+"ev": "strong",
+"src": [
+[
+"Hip thrust and back squat training elicit similar gluteus muscle hypertrophy and transfer similarly to the deadlift, 2023",
+"https://pubmed.ncbi.nlm.nih.gov/37877099/"
+],
+[
+"The impact of resistance training on gluteus maximus hypertrophy: a systematic review and meta-analysis, 2025",
+"https://pubmed.ncbi.nlm.nih.gov/40276368/"
+],
+[
+"Dose-response relationship between weekly resistance training volume and increases in muscle mass: A systematic review and meta-analysis, 2017",
+"https://pubmed.ncbi.nlm.nih.gov/27433992/"
+]
+]
+},
+{
+"id": "g_sidehip_fuller",
+"n": "Fill out the sides of my hips",
+"group": "muscle",
+"scope": [
+"mus:gluteus_medius",
+"mus:gluteus_minimus"
+],
+"for": "people with a dip or a weak side after injury",
+"needs": [
+[
+"s.hipabd",
+3,
+1.0
+],
+[
+"c.muscle",
+2,
+0.5
+],
+[
+"r.fuel",
+2,
+0.4
+],
+[
+"b.single",
+2,
+0.3
+]
+],
+"sign": "20 slow raises with a weight that once stopped me at 10, both sides alike",
+"weeks": [
+10,
+40
+],
+"path": [
+{
+"n": "On the side",
+"aim": "3 sets of 15",
+"weeks": 3,
+"ex": [
+"side_leg_raise",
+"clamshell"
+]
+},
+{
+"n": "Load",
+"aim": "8 to 10 sets a week",
+"weeks": 8,
+"ex": [
+"side_leg_raise",
+"band_walk",
+"single_leg_deadlift",
+"side_plank"
+]
+}
+],
+"dose": "2 times a week, 10 to 16 hard sets a week for this muscle, 1 to 3 repeats left in the tank, protein near 1.6 g per kg a day",
+"mistakes": [
+"Expecting the bone shape to change",
+"Lying on a sore hip"
+],
+"stirs": [
+[
+"cond:gluteal tendinopathy",
+1.4
+],
+[
+"cond:iliotibial band syndrome",
+1.1
+]
+],
+"helps": [
+"level hips when I run"
+],
+"ev": "moderate",
+"src": [
+[
+"American College of Sports Medicine Position Stand. Resistance Training Prescription for Muscle Function, Hypertrophy, and Physical Performance in Healthy Adults: An Overview of Reviews, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/41843416/"
+],
+[
+"Gluteal muscle activation during common therapeutic exercises, 2009",
+"https://pubmed.ncbi.nlm.nih.gov/19574661/"
+]
+]
+},
+{
+"id": "g_quads_bigger",
+"n": "Build bigger front thighs",
+"group": "muscle",
+"scope": [
+"mus:rectus_femoris",
+"mus:vastus_lateralis",
+"mus:vastus_medialis",
+"mus:vastus_intermedius"
+],
+"for": "adults, all levels",
+"needs": [
+[
+"s.kneeext",
+3,
+1.0
+],
+[
+"k.squat",
+2,
+0.4
+],
+[
+"m.kneebend",
+2,
+0.4
+],
+[
+"c.muscle",
+3,
+0.6
+],
+[
+"r.fuel",
+3,
+0.5
+],
+[
+"t.patellar",
+2,
+0.4
+]
+],
+"sign": "Thigh up 2 cm by tape, 15 cm above the kneecap",
+"weeks": [
+10,
+52
+],
+"path": [
+{
+"n": "Learn",
+"aim": "3 sets of 12",
+"weeks": 2,
+"ex": [
+"goblet_squat",
+"split_squat"
+]
+},
+{
+"n": "Build deep",
+"aim": "10 to 12 sets a week",
+"weeks": 8,
+"ex": [
+"barbell_squat",
+"rear_foot_split_squat",
+"band_knee_extension"
+]
+},
+{
+"n": "More",
+"aim": "14 to 18 sets a week",
+"weeks": 6,
+"ex": [
+"barbell_squat",
+"lunge",
+"band_knee_extension"
+]
+}
+],
+"dose": "2 times a week, 10 to 16 hard sets a week for this muscle, 1 to 3 repeats left in the tank, protein near 1.6 g per kg a day",
+"mistakes": [
+"Half squats",
+"Leaving out straight knee work for the front middle muscle",
+"Rushing the weight with sore kneecaps"
+],
+"stirs": [
+[
+"cond:patellofemoral pain",
+1.5
+],
+[
+"cond:quadriceps tendinopathy",
+1.5
+],
+[
+"cond:patellar tendinopathy",
+1.4
+]
+],
+"helps": [
+"jumping",
+"cycling",
+"hills"
+],
+"ev": "strong",
+"src": [
+[
+"American College of Sports Medicine Position Stand. Resistance Training Prescription for Muscle Function, Hypertrophy, and Physical Performance in Healthy Adults: An Overview of Reviews, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/41843416/"
+],
+[
+"Dose-response relationship between weekly resistance training volume and increases in muscle mass: A systematic review and meta-analysis, 2017",
+"https://pubmed.ncbi.nlm.nih.gov/27433992/"
+],
+[
+"Differing hypertrophy patterns from open and closed kinetic chain training affect quadriceps femoris center of mass and moment of inertia, 2023",
+"https://pubmed.ncbi.nlm.nih.gov/36998986/"
+]
+]
+},
+{
+"id": "g_vmo_teardrop",
+"n": "Bring back the muscle above my knee",
+"group": "muscle",
+"scope": [
+"mus:vastus_lateralis",
+"mus:vastus_medialis",
+"mus:vastus_intermedius"
+],
+"for": "people whose thigh shrank after injury, swelling or rest",
+"needs": [
+[
+"s.kneeext",
+2,
+1.0
+],
+[
+"c.muscle",
+2,
+0.4
+],
+[
+"r.fuel",
+2,
+0.4
+],
+[
+"m.kneebend",
+1,
+0.3
+]
+],
+"sign": "Both thighs within 1 cm by tape and 10 equal single-leg sit-to-stands",
+"weeks": [
+8,
+30
+],
+"path": [
+{
+"n": "Wake it",
+"aim": "5 sets of 10 straight-knee holds",
+"weeks": 2,
+"ex": [
+"chair_extension",
+"heel_slide"
+]
+},
+{
+"n": "Load",
+"aim": "3 sets of 12",
+"weeks": 4,
+"ex": [
+"step_up",
+"wall_sit",
+"band_knee_extension"
+]
+},
+{
+"n": "One leg",
+"aim": "3 to 4 sets of 8",
+"weeks": 5,
+"ex": [
+"rear_foot_split_squat",
+"step_down",
+"band_knee_extension"
+]
+}
+],
+"dose": "3 times a week, more sets on the smaller leg",
+"mistakes": [
+"Trying to train only the teardrop, the whole thigh grows together",
+"Loading a knee that swells each time"
+],
+"stirs": [
+[
+"cond:patellofemoral pain",
+1.4
+],
+[
+"cond:patellar tendinopathy",
+1.2
+]
+],
+"helps": [
+"stairs",
+"a steady knee"
+],
+"ev": "moderate",
+"src": [
+[
+"American College of Sports Medicine Position Stand. Resistance Training Prescription for Muscle Function, Hypertrophy, and Physical Performance in Healthy Adults: An Overview of Reviews, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/41843416/"
+],
+[
+"Best practice guide for patellofemoral pain based on synthesis of a systematic review, the patient voice and expert clinical reasoning, 2024",
+"https://pubmed.ncbi.nlm.nih.gov/39401870/"
+]
+]
+},
+{
+"id": "g_hams_bigger",
+"n": "Build bigger back thighs",
+"group": "muscle",
+"scope": [
+"mus:long_head_of_biceps_femoris",
+"mus:short_head_of_biceps_femoris",
+"mus:semimembranosus",
+"mus:semitendinosus"
+],
+"for": "adults, all levels",
+"needs": [
+[
+"s.kneeflex",
+3,
+1.0
+],
+[
+"s.hipext",
+3,
+0.6
+],
+[
+"m.hamstring",
+2,
+0.4
+],
+[
+"c.muscle",
+3,
+0.5
+],
+[
+"r.fuel",
+2,
+0.5
+]
+],
+"sign": "Thigh up 1 to 2 cm by tape and 8 slow hamstring slides",
+"weeks": [
+10,
+52
+],
+"path": [
+{
+"n": "Learn",
+"aim": "3 sets of 10",
+"weeks": 2,
+"ex": [
+"romanian_deadlift",
+"hamstring_slide"
+]
+},
+{
+"n": "Build at long length",
+"aim": "10 sets a week, half bending the knee, half hinging",
+"weeks": 8,
+"ex": [
+"romanian_deadlift",
+"hamstring_slide",
+"single_leg_bridge"
+]
+},
+{
+"n": "More",
+"aim": "12 to 16 sets a week",
+"weeks": 6,
+"ex": [
+"romanian_deadlift",
+"nordic_curl",
+"single_leg_deadlift"
+]
+}
+],
+"dose": "2 times a week, 10 to 16 hard sets a week for this muscle, 1 to 3 repeats left in the tank, protein near 1.6 g per kg a day",
+"mistakes": [
+"Only hip hinges and no knee bending",
+"Jerking out of the stretch"
+],
+"stirs": [
+[
+"cond:proximal hamstring tendinopathy",
+1.6
+],
+[
+"cond:hamstring strain",
+1.2
+],
+[
+"cond:low back pain",
+1.2
+]
+],
+"helps": [
+"sprinting",
+"a steady knee"
+],
+"ev": "strong",
+"src": [
+[
+"Greater Hamstrings Muscle Hypertrophy but Similar Damage Protection after Training at Long versus Short Muscle Lengths, 2021",
+"https://pubmed.ncbi.nlm.nih.gov/33009197/"
+],
+[
+"American College of Sports Medicine Position Stand. Resistance Training Prescription for Muscle Function, Hypertrophy, and Physical Performance in Healthy Adults: An Overview of Reviews, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/41843416/"
+],
+[
+"A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults, 2018",
+"https://pubmed.ncbi.nlm.nih.gov/28698222/"
+]
+]
+},
+{
+"id": "g_calves_bigger",
+"n": "Build bigger calves",
+"group": "muscle",
+"scope": [
+"mus:medial_head_of_gastrocnemius",
+"mus:lateral_head_of_gastrocnemius",
+"mus:soleus"
+],
+"for": "adults with patience, calves grow slowly",
+"needs": [
+[
+"s.calf",
+3,
+1.0
+],
+[
+"t.achilles",
+2,
+0.5
+],
+[
+"m.ankle",
+2,
+0.4
+],
+[
+"c.muscle",
+2,
+0.4
+],
+[
+"r.fuel",
+2,
+0.4
+]
+],
+"sign": "Calf up 1 cm by tape",
+"weeks": [
+12,
+60
+],
+"path": [
+{
+"n": "Full range",
+"aim": "3 sets of 15 with straight knees",
+"weeks": 3,
+"ex": [
+"calf_raise",
+"single_leg_calf_raise"
+]
+},
+{
+"n": "Deep and heavy",
+"aim": "10 to 12 sets a week off a step, straight knees",
+"weeks": 10,
+"ex": [
+"single_leg_calf_raise",
+"calf_raise"
+]
+},
+{
+"n": "Both ways",
+"aim": "Add bent-knee sets",
+"weeks": 6,
+"ex": [
+"single_leg_calf_raise",
+"seated_calf_raise"
+]
+}
+],
+"dose": "3 times a week, 10 to 15 sets a week, a stretch at the bottom each time",
+"mistakes": [
+"Only seated raises",
+"Bouncing",
+"Skipping the deep part"
+],
+"stirs": [
+[
+"cond:achilles tendinopathy",
+1.5
+],
+[
+"cond:calf strain",
+1.3
+],
+[
+"cond:plantar heel pain",
+1.2
+]
+],
+"helps": [
+"jumping",
+"running"
+],
+"ev": "strong",
+"src": [
+[
+"Triceps surae muscle hypertrophy is greater after standing versus seated calf-raise training, 2023",
+"https://pubmed.ncbi.nlm.nih.gov/38156065/"
+],
+[
+"Dose-response relationship between weekly resistance training volume and increases in muscle mass: A systematic review and meta-analysis, 2017",
+"https://pubmed.ncbi.nlm.nih.gov/27433992/"
+]
+]
+},
+{
+"id": "g_adductors_bigger",
+"n": "Build fuller inner thighs",
+"group": "muscle",
+"scope": [
+"mus:adductor_magnus",
+"mus:adductor_longus",
+"mus:adductor_brevis",
+"mus:gracilis",
+"mus:pectineus"
+],
+"for": "adults with thin or weak inner thighs",
+"needs": [
+[
+"s.hipadd",
+3,
+1.0
+],
+[
+"k.squat",
+2,
+0.4
+],
+[
+"m.hipopen",
+2,
+0.4
+],
+[
+"c.muscle",
+2,
+0.4
+],
+[
+"r.fuel",
+2,
+0.4
+]
+],
+"sign": "8 Copenhagen lifts a side and deep squats up by a quarter",
+"weeks": [
+8,
+40
+],
+"path": [
+{
+"n": "Squeeze",
+"aim": "3 sets of 12",
+"weeks": 2,
+"ex": [
+"thigh_squeeze",
+"side_lunge"
+]
+},
+{
+"n": "Deep",
+"aim": "8 to 10 sets a week",
+"weeks": 8,
+"ex": [
+"copenhagen",
+"barbell_squat",
+"cossack_squat"
+]
+}
+],
+"dose": "2 times a week, 10 to 16 hard sets a week for this muscle, 1 to 3 repeats left in the tank, protein near 1.6 g per kg a day",
+"mistakes": [
+"Expecting training there to take fat off there",
+"Stretching hard and training hard on the same day"
+],
+"stirs": [
+[
+"cond:adductor strain",
+1.4
+],
+[
+"cond:pubic related groin pain",
+1.3
+]
+],
+"helps": [
+"side splits",
+"cutting",
+"squat"
+],
+"ev": "moderate",
+"src": [
+[
+"American College of Sports Medicine Position Stand. Resistance Training Prescription for Muscle Function, Hypertrophy, and Physical Performance in Healthy Adults: An Overview of Reviews, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/41843416/"
+],
+[
+"The effect of abdominal exercise on abdominal fat, 2011",
+"https://pubmed.ncbi.nlm.nih.gov/21804427/"
+]
+]
+},
+{
+"id": "g_abs_visible",
+"n": "Build thicker belly muscles",
+"group": "muscle",
+"scope": [
+"mus:rectus_abdominis",
+"mus:external_abdominal_oblique",
+"mus:internal_abdominal_oblique"
+],
+"for": "adults who already eat enough and want more shape",
+"needs": [
+[
+"s.trunkflex",
+3,
+1.0
+],
+[
+"s.trunkrot",
+2,
+0.5
+],
+[
+"c.fat",
+2,
+0.6
+],
+[
+"r.fuel",
+2,
+0.5
+],
+[
+"c.muscle",
+2,
+0.3
+]
+],
+"sign": "12 slow leg lowers and a curl-up with 5 to 10 kg on the chest",
+"weeks": [
+8,
+40
+],
+"path": [
+{
+"n": "Brace",
+"aim": "3 sets of 8",
+"weeks": 2,
+"ex": [
+"dead_bug",
+"plank",
+"curl_up"
+]
+},
+{
+"n": "Load",
+"aim": "8 to 10 sets a week with weight",
+"weeks": 7,
+"ex": [
+"curl_up",
+"leg_lower",
+"hollow_hold",
+"pallof_press"
+]
+}
+],
+"dose": "2 to 3 times a week, 8 to 12 sets, weight before endless repeats",
+"mistakes": [
+"Hundreds of repeats",
+"Eating very little to see them",
+"Judging health by lines on the belly"
+],
+"stirs": [
+[
+"cond:low back pain",
+1.3
+],
+[
+"cond:iliopsoas related groin pain",
+1.2
+],
+[
+"cond:relative energy deficiency in sport",
+1.3
+]
+],
+"helps": [
+"handstand",
+"pull-ups",
+"throwing"
+],
+"ev": "moderate",
+"src": [
+[
+"The effect of abdominal exercise on abdominal fat, 2011",
+"https://pubmed.ncbi.nlm.nih.gov/21804427/"
+],
+[
+"American College of Sports Medicine Position Stand. Resistance Training Prescription for Muscle Function, Hypertrophy, and Physical Performance in Healthy Adults: An Overview of Reviews, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/41843416/"
+]
+]
+},
+{
+"id": "g_lowback_fuller",
+"n": "Build fuller muscles along the spine",
+"group": "muscle",
+"scope": [
+"mus:iliocostalis_lumborum",
+"mus:longissimus_thoracis",
+"mus:multifidus_lumborum",
+"mus:spinalis_thoracis",
+"mus:semispinalis_thoracis",
+"mus:multifidus_thoracis"
+],
+"for": "lifters and people whose back got thin after long rest",
+"needs": [
+[
+"s.trunkext",
+3,
+1.0
+],
+[
+"s.hipext",
+2,
+0.5
+],
+[
+"c.muscle",
+2,
+0.4
+],
+[
+"r.fuel",
+2,
+0.4
+],
+[
+"t.spine",
+2,
+0.4
+]
+],
+"sign": "15 back extensions with 10 kg held close",
+"weeks": [
+10,
+40
+],
+"path": [
+{
+"n": "Start",
+"aim": "3 sets of 10",
+"weeks": 3,
+"ex": [
+"bird_dog",
+"back_extension"
+]
+},
+{
+"n": "Load",
+"aim": "6 to 8 sets a week",
+"weeks": 8,
+"ex": [
+"back_extension",
+"romanian_deadlift",
+"deadlift"
+]
+}
+],
+"dose": "2 times a week, slow, 2 to 3 repeats left",
+"mistakes": [
+"Throwing the trunk up",
+"Heavy pulls on tired days"
+],
+"stirs": [
+[
+"cond:low back pain",
+1.4
+],
+[
+"cond:lumbar facet joint pain",
+1.3
+]
+],
+"helps": [
+"deadlift",
+"standing long"
+],
+"ev": "moderate",
+"src": [
+[
+"American College of Sports Medicine Position Stand. Resistance Training Prescription for Muscle Function, Hypertrophy, and Physical Performance in Healthy Adults: An Overview of Reviews, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/41843416/"
+],
+[
+"Strength and Hypertrophy Adaptations Between Low- vs. High-Load Resistance Training: A Systematic Review and Meta-analysis, 2017",
+"https://pubmed.ncbi.nlm.nih.gov/28834797/"
+]
+]
+},
+{
+"id": "g_serratus_show",
+"n": "Build the muscle on my ribs",
+"group": "muscle",
+"scope": [
+"mus:serratus_anterior"
+],
+"for": "boxers, climbers and people whose blade sticks out a little",
+"needs": [
+[
+"s.scap",
+3,
+1.0
+],
+[
+"s.push",
+2,
+0.4
+],
+[
+"m.overhead",
+2,
+0.3
+],
+[
+"c.fat",
+2,
+0.3
+]
+],
+"sign": "15 push-ups with an extra push at the top and no blade sticking out",
+"weeks": [
+8,
+24
+],
+"path": [
+{
+"n": "Push plus",
+"aim": "3 sets of 12",
+"weeks": 3,
+"ex": [
+"wall_press",
+"wall_slide",
+"push_up"
+]
+},
+{
+"n": "Overhead",
+"aim": "3 sets of 8",
+"weeks": 6,
+"ex": [
+"pike_push_up",
+"overhead_press",
+"push_up"
+]
+}
+],
+"dose": "2 to 3 times a week, 6 to 9 sets",
+"mistakes": [
+"Chasing the look with little food",
+"Shrugging",
+"Ignoring a blade that suddenly sticks out, that needs a doctor"
+],
+"stirs": [
+[
+"cond:subacromial shoulder pain",
+1.1
+]
+],
+"helps": [
+"punching",
+"overhead lifts",
+"handstand"
+],
+"ev": "expert",
+"src": []
+},
+{
+"id": "g_muscle_gain3",
+"n": "Gain 2 to 4 kg of muscle over a year",
+"group": "muscle",
+"scope": [
+"sys:whole",
+"mus:rectus_femoris",
+"mus:vastus_lateralis",
+"mus:vastus_medialis",
+"mus:vastus_intermedius",
+"mus:gluteus_maximus",
+"mus:long_head_of_biceps_femoris",
+"mus:short_head_of_biceps_femoris",
+"mus:semimembranosus",
+"mus:semitendinosus",
+"mus:latissimus_dorsi",
+"mus:teres_major",
+"mus:sternocostal_head_of_pectoralis_major",
+"mus:clavicular_head_of_pectoralis_major",
+"mus:abdominal_part_of_pectoralis_major"
+],
+"for": "adults who train the whole body and eat enough",
+"needs": [
+[
+"c.muscle",
+3,
+1.0
+],
+[
+"r.fuel",
+3,
+0.9
+],
+[
+"r.sleep",
+3,
+0.6
+],
+[
+"s.kneeext",
+3,
+0.5
+],
+[
+"s.push",
+3,
+0.4
+],
+[
+"s.row",
+3,
+0.4
+],
+[
+"s.hipext",
+3,
+0.5
+]
+],
+"sign": "Weight up slowly, waist about the same, lifts up by a quarter or more",
+"weeks": [
+26,
+78
+],
+"path": [
+{
+"n": "Base",
+"aim": "3 whole-body days, 2 sets of 8 moves",
+"weeks": 8,
+"ex": [
+"goblet_squat",
+"push_up",
+"one_arm_row",
+"romanian_deadlift"
+]
+},
+{
+"n": "Volume",
+"aim": "4 days, 10 sets a week for each big muscle",
+"weeks": 16,
+"ex": [
+"barbell_squat",
+"bench_press",
+"pull_up",
+"hip_thrust"
+]
+},
+{
+"n": "Focus",
+"aim": "14 sets for two weak spots, the rest held",
+"weeks": 12,
+"ex": [
+"deadlift",
+"incline_dumbbell_press",
+"inverted_row",
+"lunge"
+]
+},
+{
+"n": "Rest and repeat",
+"aim": "A light week every 6 to 8 weeks",
+"weeks": 4,
+"ex": [
+"goblet_squat",
+"push_up",
+"band_row"
+]
+}
+],
+"dose": "3 to 5 sessions a week, a small food extra of 200 to 400 kcal a day, protein near 1.6 g per kg",
+"mistakes": [
+"A huge food extra, it mostly adds fat",
+"New plan every 2 weeks",
+"5 hours of sleep"
+],
+"stirs": [
+[
+"cond:low back pain",
+1.3
+],
+[
+"cond:rotator cuff tendinopathy",
+1.3
+],
+[
+"cond:patellofemoral pain",
+1.2
+]
+],
+"helps": [
+"strength",
+"blood sugar",
+"strong bones and later age"
+],
+"ev": "strong",
+"src": [
+[
+"American College of Sports Medicine Position Stand. Resistance Training Prescription for Muscle Function, Hypertrophy, and Physical Performance in Healthy Adults: An Overview of Reviews, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/41843416/"
+],
+[
+"A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults, 2018",
+"https://pubmed.ncbi.nlm.nih.gov/28698222/"
+],
+[
+"Effect of Small and Large Energy Surpluses on Strength, Muscle, and Skinfold Thickness in Resistance-Trained Individuals: A Parallel Groups Design, 2023",
+"https://pubmed.ncbi.nlm.nih.gov/37914977/"
+]
+]
+},
+{
+"id": "g_muscle_keep60",
+"n": "Keep and rebuild muscle after 60",
+"group": "muscle",
+"scope": [
+"sys:whole",
+"mus:rectus_femoris",
+"mus:vastus_lateralis",
+"mus:vastus_medialis",
+"mus:vastus_intermedius",
+"mus:gluteus_maximus",
+"mus:medial_head_of_gastrocnemius",
+"mus:lateral_head_of_gastrocnemius",
+"mus:soleus"
+],
+"for": "adults over 60, also with stable illness when the doctor agrees",
+"needs": [
+[
+"c.muscle",
+2,
+1.0
+],
+[
+"r.fuel",
+3,
+0.8
+],
+[
+"s.kneeext",
+2,
+0.7
+],
+[
+"s.grip",
+2,
+0.4
+],
+[
+"s.hipext",
+2,
+0.5
+]
+],
+"sign": "5 chair stands in under 12 seconds and a stronger grip than 3 months ago",
+"weeks": [
+12,
+52
+],
+"path": [
+{
+"n": "Learn",
+"aim": "2 days, 1 to 2 sets of 12",
+"weeks": 4,
+"ex": [
+"sit_to_stand",
+"band_row",
+"calf_raise",
+"wall_press"
+]
+},
+{
+"n": "Build",
+"aim": "2 to 3 days, 3 sets of 8 to 12",
+"weeks": 8,
+"ex": [
+"goblet_squat",
+"step_up",
+"one_arm_row",
+"push_up_incline"
+]
+},
+{
+"n": "Fast",
+"aim": "Same moves, up fast and down slow",
+"weeks": 6,
+"ex": [
+"sit_to_stand",
+"step_up",
+"calf_raise"
+]
+}
+],
+"dose": "2 to 3 times a week, 1.0 to 1.2 g protein per kg a day or more when ill, unless the kidneys are weak",
+"mistakes": [
+"Weights that never feel hard",
+"Only walking",
+"Little protein at breakfast"
+],
+"stirs": [
+[
+"cond:knee osteoarthritis",
+1.1
+],
+[
+"cond:rotator cuff tendinopathy",
+1.2
+],
+[
+"cond:low back pain",
+1.1
+]
+],
+"helps": [
+"falls",
+"stairs",
+"staying independent"
+],
+"ev": "strong",
+"src": [
+[
+"Sarcopenia: revised European consensus on definition and diagnosis, 2019",
+"https://pubmed.ncbi.nlm.nih.gov/31081853/"
+],
+[
+"Evidence-based recommendations for optimal dietary protein intake in older people: a position paper from the PROT-AGE Study Group, 2013",
+"https://pubmed.ncbi.nlm.nih.gov/23867520/"
+],
+[
+"International Exercise Recommendations in Older Adults (ICFSR): Expert Consensus Guidelines, 2021",
+"https://pubmed.ncbi.nlm.nih.gov/34409961/"
+]
+]
+},
+{
+"id": "g_symmetry",
+"n": "Even out my left and right side",
+"group": "muscle",
+"scope": [
+"sys:whole"
+],
+"for": "people with a clearly smaller or weaker side after injury or one-sided sport",
+"needs": [
+[
+"s.kneeext",
+2,
+0.7
+],
+[
+"s.row",
+2,
+0.5
+],
+[
+"c.muscle",
+2,
+1.0
+],
+[
+"b.single",
+2,
+0.4
+]
+],
+"sign": "Weak side within 10 percent on the same test",
+"weeks": [
+8,
+30
+],
+"path": [
+{
+"n": "Test and start weak",
+"aim": "One extra set on the weak side",
+"weeks": 3,
+"ex": [
+"single_leg_bridge",
+"one_arm_row",
+"split_squat"
+]
+},
+{
+"n": "Build",
+"aim": "Two extra sets on the weak side",
+"weeks": 7,
+"ex": [
+"rear_foot_split_squat",
+"one_arm_row",
+"single_leg_calf_raise"
+]
+}
+],
+"dose": "2 to 3 times a week, weak side first, strong side matches its repeats",
+"mistakes": [
+"Dropping the strong side completely",
+"Chasing perfect equality, small differences are normal"
+],
+"stirs": [
+[
+"cond:low back pain",
+1.1
+]
+],
+"helps": [
+"return to sport",
+"running"
+],
+"ev": "moderate",
+"src": [
+[
+"Are Asymmetry-Focused Training Interventions More Effective than General Programs in Reducing Interlimb Asymmetries and Improving Athletic Performance? A Systematic Review, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/42870065/"
+],
+[
+"American College of Sports Medicine Position Stand. Resistance Training Prescription for Muscle Function, Hypertrophy, and Physical Performance in Healthy Adults: An Overview of Reviews, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/41843416/"
+]
+]
+}
+]

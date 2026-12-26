@@ -1,0 +1,2466 @@
+[
+ {
+  "id": "sh_dislocation_now",
+  "n": "Shoulder out of its socket right now",
+  "med": "Acute anterior glenohumeral dislocation, unreduced",
+  "area": "shoulder",
+  "st": [
+   "jnt:glenohumeral",
+   "lig:inferior_glenohumeral",
+   "car:glenoid_labrum",
+   "nrv:axillary"
+  ],
+  "kind": "joint",
+  "freq": 3,
+  "who": {
+   "child": 0.1,
+   "teen": 2.0,
+   "young": 1.7,
+   "mid": 0.7,
+   "fifty": 0.65,
+   "old": 0.85,
+   "f": 0.6
+  },
+  "risk": {
+   "wh.contact": 5.0,
+   "wh.kicker": 2.0,
+   "wh.climber": 2.0
+  },
+  "where": {
+   "deltoid-anterior": 0.75,
+   "deltoid-lateral": 0.7,
+   "armpit": 0.3
+  },
+  "f": {
+   "on.gradual": 0.01,
+   "on.fall": 0.72,
+   "on.twist": 0.2,
+   "on.stretchhard": 0.3,
+   "on.pop": 0.55,
+   "on.sudden": 0.06,
+   "ti.new": 0.97,
+   "ti.long": 0.01,
+   "ti.before": 0.38,
+   "ti.constant": 0.8,
+   "ti.nightturn": 0.5,
+   "fe.severe": 0.85,
+   "fe.sharp": 0.7,
+   "fe.loose": 0.55,
+   "fe.numb": 0.2,
+   "fe.tingle": 0.2,
+   "fe.weak": 0.5,
+   "wo.overhead": 0.96,
+   "wo.behind": 0.92,
+   "wo.lieonit": 0.9,
+   "wo.everything": 0.92,
+   "si.fullfree": 0.01,
+   "si.stuck": 0.9,
+   "si.short": 0.98,
+   "si.activeonly": 0.08,
+   "si.wkshoulder": 0.85,
+   "si.shape": 0.86,
+   "si.crooked": 0.25,
+   "si.numbpatch": 0.14,
+   "si.bruise": 0.12,
+   "be.support": 0.55,
+   "be.nothing": 0.3
+  },
+  "tests": [],
+  "urgent": 3,
+  "why": "The ball of the shoulder has jumped out of its shallow socket. It needs to be put back by trained people, after a check of the nerves and blood flow.",
+  "time": [
+   3,
+   16
+  ],
+  "helps": [
+   [
+    "emergency",
+    1.0,
+    "expert"
+   ],
+   [
+    "brace",
+    0.5,
+    "expert"
+   ],
+   [
+    "painkill",
+    0.3,
+    "expert"
+   ],
+   [
+    "teach",
+    0.3,
+    "expert"
+   ],
+   [
+    "manip",
+    -0.6,
+    "expert"
+   ],
+   [
+    "range",
+    -0.5,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Letting a friend pull it back in",
+   "Eating or drinking before you are seen, in case you need sedation"
+  ],
+  "knock": [
+   [
+    "mus:supraspinatus",
+    "weak",
+    0.3,
+    "moderate"
+   ],
+   [
+    "mus:acromial_part_of_deltoid",
+    "weak",
+    0.25,
+    "moderate"
+   ],
+   [
+    "jnt:glenohumeral",
+    "unstable",
+    0.8,
+    "strong"
+   ],
+   [
+    "sh_instab_front",
+    "raises",
+    0.5,
+    "strong"
+   ]
+  ],
+  "alike": [
+   "sh_fx_hum_old",
+   "sh_ac_sep",
+   "sh_posterior_locked"
+  ],
+  "src": [
+   [
+    "Risk factors which predispose first-time traumatic anterior shoulder dislocations to recurrent instability in adults: a systematic review and meta-analysis, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/25900943/"
+   ],
+   [
+    "Surgical treatment is superior to conservative options in preventing recurrence of first-time anterior shoulder dislocation under 40 years of age: network meta-analysis, 2025",
+    "https://pubmed.ncbi.nlm.nih.gov/40939903/"
+   ]
+  ]
+ },
+ {
+  "id": "sh_dislocation_first",
+  "n": "First weeks after a dislocation, under 40",
+  "med": "First-time traumatic anterior shoulder dislocation, reduced",
+  "area": "shoulder",
+  "st": [
+   "jnt:glenohumeral",
+   "car:glenoid_labrum",
+   "lig:inferior_glenohumeral"
+  ],
+  "kind": "joint",
+  "freq": 5,
+  "who": {
+   "child": 0.15,
+   "teen": 2.8,
+   "young": 2.5,
+   "mid": 0.75,
+   "fifty": 0.0,
+   "old": 0.0,
+   "f": 0.5
+  },
+  "risk": {
+   "wh.contact": 5.0,
+   "wh.kicker": 2.2,
+   "wh.climber": 2.0,
+   "wh.thrower": 1.3
+  },
+  "where": {
+   "deltoid-anterior": 0.78,
+   "deltoid-lateral": 0.45,
+   "deltoid-posterior": 0.2
+  },
+  "f": {
+   "on.gradual": 0.01,
+   "on.fall": 0.72,
+   "on.twist": 0.2,
+   "on.stretchhard": 0.3,
+   "on.pop": 0.5,
+   "ti.new": 0.45,
+   "ti.weeks": 0.5,
+   "ti.long": 0.05,
+   "ti.before": 0.2,
+   "ti.improving": 0.62,
+   "ti.nightturn": 0.55,
+   "ti.night": 0.28,
+   "ti.constant": 0.12,
+   "fe.ache": 0.65,
+   "fe.loose": 0.52,
+   "fe.weak": 0.55,
+   "fe.stiff": 0.4,
+   "fe.sharp": 0.4,
+   "wo.overhead": 0.85,
+   "wo.armout": 0.75,
+   "wo.behind": 0.55,
+   "wo.throw": 0.4,
+   "wo.lieonit": 0.62,
+   "si.fullfree": 0.25,
+   "si.stuck": 0.12,
+   "si.short": 0.6,
+   "si.activeonly": 0.25,
+   "si.wkshoulder": 0.35,
+   "si.wkturnout": 0.22,
+   "si.wasted": 0.12,
+   "si.numbpatch": 0.12,
+   "si.bruise": 0.18,
+   "be.support": 0.4
+  },
+  "tests": [],
+  "urgent": 1,
+  "why": "The shoulder came out and went back in, and the rim that holds it was probably torn. Under 40 the chance that it comes out again is high, so strength work and a talk about the options matter.",
+  "time": [
+   8,
+   26
+  ],
+  "helps": [
+   [
+    "brace",
+    0.25,
+    "weak"
+   ],
+   [
+    "range",
+    0.35,
+    "expert"
+   ],
+   [
+    "strong_slow",
+    0.45,
+    "weak"
+   ],
+   [
+    "control",
+    0.4,
+    "expert"
+   ],
+   [
+    "surgery",
+    0.5,
+    "moderate"
+   ],
+   [
+    "doctor",
+    0.6,
+    "expert"
+   ],
+   [
+    "teach",
+    0.4,
+    "expert"
+   ],
+   [
+    "load_plan",
+    0.4,
+    "expert"
+   ],
+   [
+    "painkill",
+    0.2,
+    "expert"
+   ],
+   [
+    "stretch",
+    -0.3,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Arm out and turned back, as in throwing, for the first six weeks",
+   "Contact sport before strength is back"
+  ],
+  "knock": [
+   [
+    "jnt:glenohumeral",
+    "unstable",
+    0.7,
+    "strong"
+   ],
+   [
+    "mus:infraspinatus",
+    "weak",
+    0.4,
+    "moderate"
+   ],
+   [
+    "mus:subscapularis",
+    "weak",
+    0.3,
+    "weak"
+   ],
+   [
+    "sh_instab_front",
+    "raises",
+    0.55,
+    "strong"
+   ],
+   [
+    "sh_arthritis",
+    "raises",
+    0.15,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "sh_instab_front",
+   "sh_cuff_full_injury",
+   "sh_ac_sprain",
+   "Axillary nerve injury"
+  ],
+  "src": [
+   [
+    "Risk factors which predispose first-time traumatic anterior shoulder dislocations to recurrent instability in adults: a systematic review and meta-analysis, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/25900943/"
+   ],
+   [
+    "Surgical treatment is superior to conservative options in preventing recurrence of first-time anterior shoulder dislocation under 40 years of age: network meta-analysis, 2025",
+    "https://pubmed.ncbi.nlm.nih.gov/40939903/"
+   ],
+   [
+    "Conservative management following closed reduction of traumatic anterior dislocation of the shoulder, Cochrane review, 2019",
+    "https://pubmed.ncbi.nlm.nih.gov/31074847/"
+   ]
+  ]
+ },
+ {
+  "id": "sh_dislocation_old",
+  "n": "First weeks after a dislocation, over 40",
+  "med": "Anterior shoulder dislocation in people over 40, often with cuff tear or nerve injury",
+  "area": "shoulder",
+  "st": [
+   "jnt:glenohumeral",
+   "ten:supraspinatus",
+   "nrv:axillary",
+   "bon:greater_tuberosity"
+  ],
+  "kind": "joint",
+  "freq": 3,
+  "who": {
+   "child": 0.0,
+   "teen": 0.0,
+   "young": 0.0,
+   "mid": 0.9,
+   "fifty": 1.6,
+   "old": 2.2,
+   "f": 1.05
+  },
+  "risk": {
+   "ge.unsteady": 2.0,
+   "ge.thinbones": 1.4
+  },
+  "where": {
+   "deltoid-lateral": 0.75,
+   "deltoid-anterior": 0.6,
+   "biceps": 0.2
+  },
+  "f": {
+   "on.gradual": 0.01,
+   "on.fall": 0.9,
+   "on.pop": 0.35,
+   "on.stretchhard": 0.15,
+   "ti.new": 0.42,
+   "ti.weeks": 0.45,
+   "ti.long": 0.13,
+   "ti.before": 0.1,
+   "ti.improving": 0.42,
+   "ti.nightturn": 0.7,
+   "ti.night": 0.5,
+   "ti.constant": 0.2,
+   "fe.ache": 0.7,
+   "fe.loose": 0.18,
+   "fe.weak": 0.78,
+   "fe.stiff": 0.55,
+   "fe.tingle": 0.22,
+   "fe.numb": 0.2,
+   "wo.overhead": 0.92,
+   "wo.armout": 0.85,
+   "wo.behind": 0.75,
+   "wo.lieonit": 0.75,
+   "si.fullfree": 0.08,
+   "si.stuck": 0.22,
+   "si.short": 0.82,
+   "si.activeonly": 0.52,
+   "si.wkshoulder": 0.7,
+   "si.wkturnout": 0.42,
+   "si.wasted": 0.2,
+   "si.numbpatch": 0.24,
+   "si.bruise": 0.42,
+   "be.support": 0.45
+  },
+  "tests": [],
+  "urgent": 2,
+  "why": "After 40 a dislocation often tears a tendon or stretches the nerve of the shoulder cap, and it rarely comes out again. If you still cannot lift the arm after two or three weeks, it needs a scan.",
+  "time": [
+   12,
+   52
+  ],
+  "helps": [
+   [
+    "doctor",
+    0.8,
+    "expert"
+   ],
+   [
+    "range",
+    0.45,
+    "expert"
+   ],
+   [
+    "strong_light",
+    0.4,
+    "expert"
+   ],
+   [
+    "strong_slow",
+    0.4,
+    "expert"
+   ],
+   [
+    "brace",
+    0.2,
+    "weak"
+   ],
+   [
+    "surgery",
+    0.3,
+    "weak"
+   ],
+   [
+    "painkill",
+    0.25,
+    "expert"
+   ],
+   [
+    "teach",
+    0.35,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Leaving the arm in a sling for more than about three weeks unless told to"
+  ],
+  "knock": [
+   [
+    "mus:supraspinatus",
+    "weak",
+    0.5,
+    "moderate"
+   ],
+   [
+    "mus:acromial_part_of_deltoid",
+    "weak",
+    0.35,
+    "moderate"
+   ],
+   [
+    "jnt:glenohumeral",
+    "stiff",
+    0.5,
+    "moderate"
+   ],
+   [
+    "sh_stiff_after_injury",
+    "raises",
+    0.35,
+    "weak"
+   ],
+   [
+    "sh_cuff_full_injury",
+    "raises",
+    0.4,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "sh_cuff_full_injury",
+   "sh_fx_tuberosity",
+   "sh_fx_hum_old",
+   "Axillary nerve injury"
+  ],
+  "src": [
+   [
+    "Risk factors which predispose first-time traumatic anterior shoulder dislocations to recurrent instability in adults: a systematic review and meta-analysis, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/25900943/"
+   ],
+   [
+    "Physical examination tests in the acute phase of shoulder injuries with negative radiographs: a diagnostic accuracy study, 2025",
+    "https://pubmed.ncbi.nlm.nih.gov/40462009/"
+   ],
+   [
+    "Conservative management following closed reduction of traumatic anterior dislocation of the shoulder, Cochrane review, 2019",
+    "https://pubmed.ncbi.nlm.nih.gov/31074847/"
+   ]
+  ]
+ },
+ {
+  "id": "sh_instab_front",
+  "n": "Shoulder that slips out to the front",
+  "med": "Recurrent anterior shoulder instability (Bankart lesion)",
+  "area": "shoulder",
+  "st": [
+   "jnt:glenohumeral",
+   "car:glenoid_labrum",
+   "lig:inferior_glenohumeral"
+  ],
+  "kind": "joint",
+  "freq": 18,
+  "who": {
+   "child": 0.1,
+   "teen": 2.4,
+   "young": 2.4,
+   "mid": 0.7,
+   "fifty": 0.3,
+   "old": 0.12,
+   "f": 0.5
+  },
+  "risk": {
+   "wh.contact": 4.0,
+   "wh.kicker": 1.8,
+   "wh.thrower": 2.2,
+   "wh.climber": 2.5,
+   "wh.swimmer": 1.4,
+   "wh.dancer": 1.5
+  },
+  "where": {
+   "deltoid-anterior": 0.82,
+   "deltoid-lateral": 0.3,
+   "deltoid-posterior": 0.25
+  },
+  "f": {
+   "on.gradual": 0.12,
+   "on.fall": 0.56,
+   "on.twist": 0.18,
+   "on.stretchhard": 0.2,
+   "on.pop": 0.32,
+   "ti.new": 0.08,
+   "ti.long": 0.78,
+   "ti.comesgoes": 0.72,
+   "ti.before": 0.86,
+   "ti.nightturn": 0.35,
+   "ti.night": 0.12,
+   "ti.minutes": 0.55,
+   "ti.constant": 0.03,
+   "fe.loose": 0.84,
+   "fe.giveway": 0.38,
+   "fe.click": 0.4,
+   "fe.catch": 0.22,
+   "fe.sharp": 0.45,
+   "fe.weak": 0.32,
+   "fe.nopain": 0.15,
+   "wo.overhead": 0.74,
+   "wo.armout": 0.66,
+   "wo.behind": 0.3,
+   "wo.throw": 0.56,
+   "wo.lieonit": 0.42,
+   "wo.hang": 0.24,
+   "si.fullfree": 0.74,
+   "si.stuck": 0.02,
+   "si.short": 0.14,
+   "si.activeonly": 0.03,
+   "si.wkshoulder": 0.06,
+   "si.wkturnout": 0.1,
+   "si.hyper": 0.24
+  },
+  "tests": [
+   {
+    "t": "Arm out to the side and turned back: fear that it slips out",
+    "x": "clinic",
+    "sens": 0.72,
+    "spec": 0.96,
+    "src": 2
+   },
+   {
+    "t": "Pressing the ball back takes that fear away",
+    "x": "clinic",
+    "sens": 0.81,
+    "spec": 0.92,
+    "src": 2
+   }
+  ],
+  "urgent": 1,
+  "why": "After an earlier dislocation the rim of the socket is torn or stretched, so the ball can slide forward when the arm is up and back. Strong, quick shoulder muscles help, and an operation lowers the risk most.",
+  "time": [
+   12,
+   40
+  ],
+  "helps": [
+   [
+    "strong_slow",
+    0.45,
+    "moderate"
+   ],
+   [
+    "control",
+    0.4,
+    "weak"
+   ],
+   [
+    "power",
+    0.3,
+    "expert"
+   ],
+   [
+    "surgery",
+    0.65,
+    "moderate"
+   ],
+   [
+    "teach",
+    0.4,
+    "expert"
+   ],
+   [
+    "load_plan",
+    0.4,
+    "expert"
+   ],
+   [
+    "doctor",
+    0.5,
+    "expert"
+   ],
+   [
+    "brace",
+    0.15,
+    "weak"
+   ],
+   [
+    "stretch",
+    -0.3,
+    "expert"
+   ],
+   [
+    "tape",
+    0.05,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Showing others how it slips out",
+   "Behind the neck press and pull-ups with a loose hang"
+  ],
+  "knock": [
+   [
+    "jnt:glenohumeral",
+    "unstable",
+    0.8,
+    "strong"
+   ],
+   [
+    "mus:infraspinatus",
+    "weak",
+    0.3,
+    "moderate"
+   ],
+   [
+    "mus:subscapularis",
+    "overload",
+    0.3,
+    "weak"
+   ],
+   [
+    "ten:long_head_of_biceps_brachii",
+    "overload",
+    0.25,
+    "weak"
+   ],
+   [
+    "sh_arthritis",
+    "raises",
+    0.25,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "sh_instab_multi",
+   "sh_slap",
+   "sh_instab_back",
+   "sh_subscap_tendon"
+  ],
+  "src": [
+   [
+    "Surgical treatment is superior to conservative options in preventing recurrence of first-time anterior shoulder dislocation under 40 years of age: network meta-analysis, 2025",
+    "https://pubmed.ncbi.nlm.nih.gov/40939903/"
+   ],
+   [
+    "Risk factors which predispose first-time traumatic anterior shoulder dislocations to recurrent instability in adults: a systematic review and meta-analysis, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/25900943/"
+   ],
+   [
+    "Clinical assessment of three common tests for traumatic anterior shoulder instability, 2006",
+    "https://pubmed.ncbi.nlm.nih.gov/16818971/"
+   ]
+  ]
+ },
+ {
+  "id": "sh_instab_back",
+  "n": "Shoulder that slips out to the back",
+  "med": "Posterior shoulder instability",
+  "area": "shoulder",
+  "st": [
+   "jnt:glenohumeral",
+   "car:glenoid_labrum",
+   "lig:posterior_glenohumeral_capsule"
+  ],
+  "kind": "joint",
+  "freq": 5,
+  "who": {
+   "child": 0.1,
+   "teen": 2.4,
+   "young": 2.5,
+   "mid": 0.65,
+   "fifty": 0.25,
+   "old": 0.08,
+   "f": 0.4
+  },
+  "risk": {
+   "wh.contact": 5.0,
+   "wh.lifter": 2.5,
+   "wh.thrower": 1.6,
+   "wh.swimmer": 1.4,
+   "wh.racket": 1.3
+  },
+  "where": {
+   "deltoid-posterior": 0.75,
+   "deltoid-anterior": 0.3,
+   "back-infraspinatus": 0.2
+  },
+  "f": {
+   "on.gradual": 0.52,
+   "on.fall": 0.3,
+   "on.load": 0.25,
+   "on.lift": 0.12,
+   "on.pop": 0.14,
+   "ti.new": 0.06,
+   "ti.long": 0.78,
+   "ti.comesgoes": 0.5,
+   "ti.before": 0.55,
+   "ti.nightturn": 0.3,
+   "ti.night": 0.1,
+   "ti.minutes": 0.6,
+   "sp.deep": 0.62,
+   "fe.loose": 0.45,
+   "fe.click": 0.56,
+   "fe.sharp": 0.42,
+   "fe.ache": 0.6,
+   "fe.weak": 0.3,
+   "wo.overhead": 0.4,
+   "wo.across": 0.62,
+   "wo.push": 0.8,
+   "wo.armout": 0.15,
+   "wo.behind": 0.22,
+   "wo.throw": 0.28,
+   "wo.lieonit": 0.32,
+   "si.fullfree": 0.8,
+   "si.stuck": 0.02,
+   "si.short": 0.12,
+   "si.activeonly": 0.02,
+   "si.wkshoulder": 0.04,
+   "si.wkturnout": 0.12,
+   "si.hyper": 0.28
+  },
+  "tests": [],
+  "urgent": 1,
+  "why": "The ball slides a little too far back when you push with the arm in front of you. It more often feels like a deep ache in pressing than like a real slip.",
+  "time": [
+   12,
+   40
+  ],
+  "helps": [
+   [
+    "strong_slow",
+    0.5,
+    "weak"
+   ],
+   [
+    "control",
+    0.4,
+    "weak"
+   ],
+   [
+    "load_plan",
+    0.45,
+    "expert"
+   ],
+   [
+    "hold",
+    0.25,
+    "expert"
+   ],
+   [
+    "teach",
+    0.35,
+    "expert"
+   ],
+   [
+    "surgery",
+    0.45,
+    "weak"
+   ],
+   [
+    "doctor",
+    0.4,
+    "expert"
+   ],
+   [
+    "stretch",
+    -0.2,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Heavy bench press and push-ups while it aches deep at the back",
+   "Stretching the arm hard across the chest"
+  ],
+  "knock": [
+   [
+    "jnt:glenohumeral",
+    "unstable",
+    0.6,
+    "moderate"
+   ],
+   [
+    "mus:infraspinatus",
+    "overload",
+    0.4,
+    "weak"
+   ],
+   [
+    "mus:scapular_spinal_part_of_deltoid",
+    "overload",
+    0.3,
+    "weak"
+   ],
+   [
+    "sh_arthritis",
+    "raises",
+    0.2,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "sh_instab_front",
+   "sh_slap",
+   "sh_infraspinatus_tendon",
+   "sh_instab_multi"
+  ],
+  "src": [
+   [
+    "Posterior shoulder instability: a clinical review, 2025",
+    "https://pubmed.ncbi.nlm.nih.gov/41101923/"
+   ],
+   [
+    "Posterior shoulder instability in the contact athlete: a review of the diagnosis, management and outcomes, 2025",
+    "https://pubmed.ncbi.nlm.nih.gov/41221335/"
+   ]
+  ]
+ },
+ {
+  "id": "sh_posterior_locked",
+  "n": "Shoulder stuck out at the back",
+  "med": "Locked posterior shoulder dislocation",
+  "area": "shoulder",
+  "st": [
+   "jnt:glenohumeral",
+   "bon:humeral_head"
+  ],
+  "kind": "joint",
+  "freq": 0.3,
+  "who": {
+   "child": 0.0,
+   "teen": 0.5,
+   "young": 1.1,
+   "mid": 1.3,
+   "fifty": 1.1,
+   "old": 0.8,
+   "f": 0.55
+  },
+  "risk": {
+   "ge.steroid": 1.3
+  },
+  "where": {
+   "deltoid-anterior": 0.55,
+   "deltoid-posterior": 0.55,
+   "deltoid-lateral": 0.45
+  },
+  "f": {
+   "on.gradual": 0.06,
+   "on.fall": 0.62,
+   "on.sudden": 0.3,
+   "on.woke": 0.22,
+   "on.pop": 0.2,
+   "ti.new": 0.45,
+   "ti.weeks": 0.35,
+   "ti.long": 0.2,
+   "ti.improving": 0.15,
+   "ti.constant": 0.3,
+   "ti.nightturn": 0.6,
+   "ti.night": 0.4,
+   "fe.ache": 0.65,
+   "fe.severe": 0.5,
+   "fe.stiff": 0.7,
+   "fe.loose": 0.1,
+   "fe.weak": 0.45,
+   "wo.overhead": 0.9,
+   "wo.behind": 0.55,
+   "wo.lieonit": 0.7,
+   "wo.everything": 0.6,
+   "si.fullfree": 0.01,
+   "si.stuck": 0.94,
+   "si.short": 0.97,
+   "si.activeonly": 0.04,
+   "si.wkshoulder": 0.5,
+   "si.wkturnout": 0.55,
+   "si.shape": 0.4,
+   "sp.both": 0.15
+  },
+  "tests": [],
+  "urgent": 3,
+  "why": "After a fit, an electric shock or a hard blow the ball can lock behind the socket. It is easy to miss, and the sign is a forearm that cannot be turned outward at all.",
+  "time": [
+   8,
+   52
+  ],
+  "helps": [
+   [
+    "emergency",
+    0.9,
+    "expert"
+   ],
+   [
+    "doctor",
+    0.9,
+    "expert"
+   ],
+   [
+    "surgery",
+    0.6,
+    "weak"
+   ],
+   [
+    "range",
+    -0.4,
+    "expert"
+   ],
+   [
+    "mobil_hands",
+    -0.6,
+    "expert"
+   ],
+   [
+    "stretch",
+    -0.5,
+    "expert"
+   ],
+   [
+    "painkill",
+    0.2,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Treating it as a frozen shoulder when it began with a fit, a shock or a fall"
+  ],
+  "knock": [
+   [
+    "jnt:glenohumeral",
+    "stiff",
+    0.9,
+    "moderate"
+   ],
+   [
+    "sh_avn",
+    "raises",
+    0.15,
+    "weak"
+   ],
+   [
+    "sh_arthritis",
+    "raises",
+    0.4,
+    "moderate"
+   ],
+   [
+    "mus:infraspinatus",
+    "weak",
+    0.4,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "sh_frozen_stiff",
+   "sh_frozen_early",
+   "sh_fx_hum_old"
+  ],
+  "src": [
+   [
+    "Morphological characteristics after single versus recurrent traumatic posterior shoulder dislocation events, 2026",
+    "https://pubmed.ncbi.nlm.nih.gov/42324750/"
+   ],
+   [
+    "Posterior shoulder instability: a clinical review, 2025",
+    "https://pubmed.ncbi.nlm.nih.gov/41101923/"
+   ]
+  ]
+ },
+ {
+  "id": "sh_instab_multi",
+  "n": "Loose shoulder in all directions",
+  "med": "Multidirectional shoulder instability, atraumatic",
+  "area": "shoulder",
+  "st": [
+   "jnt:glenohumeral",
+   "lig:glenohumeral_capsule",
+   "mus:serratus_anterior"
+  ],
+  "kind": "joint",
+  "freq": 13,
+  "who": {
+   "child": 0.4,
+   "teen": 3.2,
+   "young": 2.3,
+   "mid": 0.6,
+   "fifty": 0.15,
+   "old": 0.04,
+   "f": 1.25
+  },
+  "risk": {
+   "wh.dancer": 5.0,
+   "wh.swimmer": 3.5,
+   "wh.thrower": 1.6,
+   "wh.climber": 1.3
+  },
+  "where": {
+   "deltoid-anterior": 0.5,
+   "deltoid-lateral": 0.5,
+   "deltoid-posterior": 0.35,
+   "trapezius": 0.3
+  },
+  "f": {
+   "on.gradual": 0.66,
+   "on.fall": 0.1,
+   "on.child": 0.22,
+   "on.load": 0.2,
+   "on.pop": 0.06,
+   "on.repeat": 0.22,
+   "ti.new": 0.05,
+   "ti.long": 0.82,
+   "ti.comesgoes": 0.5,
+   "ti.nightturn": 0.32,
+   "ti.night": 0.1,
+   "ti.endday": 0.35,
+   "ti.minutes": 0.45,
+   "sp.wide": 0.52,
+   "sp.both": 0.45,
+   "fe.loose": 0.82,
+   "fe.click": 0.56,
+   "fe.ache": 0.7,
+   "fe.tingle": 0.26,
+   "fe.heavy": 0.3,
+   "fe.weak": 0.38,
+   "fe.giveway": 0.25,
+   "wo.overhead": 0.7,
+   "wo.armout": 0.5,
+   "wo.behind": 0.28,
+   "wo.lift": 0.56,
+   "wo.lieonit": 0.42,
+   "si.fullfree": 0.9,
+   "si.stuck": 0.01,
+   "si.short": 0.04,
+   "si.activeonly": 0.03,
+   "si.wkshoulder": 0.06,
+   "si.hyper": 0.74,
+   "be.support": 0.3
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "The bag around the joint is naturally roomy, so the muscles have to do more of the holding, and they get tired. Training helps most people, and an operation is rarely the first step.",
+  "time": [
+   12,
+   52
+  ],
+  "helps": [
+   [
+    "strong_slow",
+    0.55,
+    "moderate"
+   ],
+   [
+    "control",
+    0.5,
+    "moderate"
+   ],
+   [
+    "endur",
+    0.4,
+    "expert"
+   ],
+   [
+    "teach",
+    0.45,
+    "expert"
+   ],
+   [
+    "load_plan",
+    0.4,
+    "expert"
+   ],
+   [
+    "surgery",
+    0.15,
+    "weak"
+   ],
+   [
+    "tape",
+    0.08,
+    "weak"
+   ],
+   [
+    "stretch",
+    -0.4,
+    "expert"
+   ],
+   [
+    "mobil_hands",
+    -0.2,
+    "expert"
+   ],
+   [
+    "brace",
+    0.05,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Stretching the shoulder further",
+   "Party tricks that slip it out"
+  ],
+  "knock": [
+   [
+    "jnt:glenohumeral",
+    "unstable",
+    0.7,
+    "moderate"
+   ],
+   [
+    "mus:infraspinatus",
+    "overload",
+    0.4,
+    "weak"
+   ],
+   [
+    "mus:descending_part_of_trapezius",
+    "overload",
+    0.4,
+    "weak"
+   ],
+   [
+    "mus:serratus_anterior",
+    "weak",
+    0.3,
+    "weak"
+   ],
+   [
+    "nrv:brachial_plexus",
+    "overload",
+    0.15,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "sh_instab_front",
+   "sh_swimmer",
+   "Thoracic outlet syndrome",
+   "sh_cuff_tendon"
+  ],
+  "src": [
+   [
+    "Multidirectional instability of the shoulder: a systematic review, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/26208802/"
+   ],
+   [
+    "Multidirectional instability of the shoulder: a systematic review with a novel classification, 2024",
+    "https://pubmed.ncbi.nlm.nih.gov/38579775/"
+   ]
+  ]
+ },
+ {
+  "id": "sh_slap",
+  "n": "Torn rim at top of the socket",
+  "med": "SLAP lesion (superior labrum tear)",
+  "area": "shoulder",
+  "st": [
+   "car:glenoid_labrum",
+   "ten:long_head_of_biceps_brachii"
+  ],
+  "kind": "cartilage",
+  "freq": 9,
+  "who": {
+   "child": 0.0,
+   "teen": 1.3,
+   "young": 1.9,
+   "mid": 1.3,
+   "fifty": 0.6,
+   "old": 0.15,
+   "f": 0.45
+  },
+  "risk": {
+   "wh.thrower": 5.0,
+   "wh.contact": 2.0,
+   "wh.lifter": 1.7,
+   "wh.swimmer": 1.7,
+   "wh.racket": 1.6,
+   "wh.climber": 1.8
+  },
+  "where": {
+   "deltoid-anterior": 0.55,
+   "deltoid-lateral": 0.35,
+   "deltoid-posterior": 0.3,
+   "acjoint": 0.2
+  },
+  "f": {
+   "on.gradual": 0.42,
+   "on.fall": 0.3,
+   "on.lift": 0.2,
+   "on.stretchhard": 0.12,
+   "on.pop": 0.24,
+   "on.load": 0.25,
+   "ti.new": 0.06,
+   "ti.long": 0.76,
+   "ti.comesgoes": 0.35,
+   "ti.nightturn": 0.36,
+   "ti.night": 0.14,
+   "ti.minutes": 0.6,
+   "ti.warmsup": 0.2,
+   "sp.deep": 0.8,
+   "sp.finger": 0.1,
+   "fe.click": 0.62,
+   "fe.catch": 0.42,
+   "fe.sharp": 0.55,
+   "fe.weak": 0.3,
+   "fe.loose": 0.18,
+   "wo.overhead": 0.84,
+   "wo.throw": 0.56,
+   "wo.behind": 0.4,
+   "wo.across": 0.36,
+   "wo.lift": 0.42,
+   "wo.lieonit": 0.34,
+   "si.fullfree": 0.78,
+   "si.stuck": 0.02,
+   "si.short": 0.16,
+   "si.activeonly": 0.03,
+   "si.wkshoulder": 0.05,
+   "si.tendon": 0.22,
+   "si.resist": 0.45
+  },
+  "tests": [
+   {
+    "t": "Lying down, the bent elbow is pressed and turned: painful catch or click",
+    "x": "clinic",
+    "sens": 0.43,
+    "spec": 0.89,
+    "src": 1
+   }
+  ],
+  "urgent": 0,
+  "why": "The rubbery rim at the top of the socket, where the biceps holds on, is frayed or torn. Such tears are common on scans of people without pain, and an operation did not beat a sham operation.",
+  "time": [
+   12,
+   40
+  ],
+  "helps": [
+   [
+    "strong_slow",
+    0.5,
+    "weak"
+   ],
+   [
+    "load_plan",
+    0.5,
+    "expert"
+   ],
+   [
+    "teach",
+    0.4,
+    "expert"
+   ],
+   [
+    "control",
+    0.3,
+    "expert"
+   ],
+   [
+    "surgery",
+    0.0,
+    "against"
+   ],
+   [
+    "injection",
+    0.15,
+    "weak"
+   ],
+   [
+    "stretch",
+    0.15,
+    "weak"
+   ],
+   [
+    "doctor",
+    0.3,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Hard throws and heavy hanging pulls until it is calm"
+  ],
+  "knock": [
+   [
+    "ten:long_head_of_biceps_brachii",
+    "overload",
+    0.35,
+    "weak"
+   ],
+   [
+    "jnt:glenohumeral",
+    "unstable",
+    0.25,
+    "weak"
+   ],
+   [
+    "mus:infraspinatus",
+    "weak",
+    0.2,
+    "weak"
+   ],
+   [
+    "sh_biceps_tendon",
+    "raises",
+    0.2,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "sh_biceps_tendon",
+   "sh_instab_front",
+   "sh_thrower",
+   "sh_ac_arthritis"
+  ],
+  "src": [
+   [
+    "Sham surgery versus labral repair or biceps tenodesis for type II SLAP lesions of the shoulder: a three-armed randomised clinical trial, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/28724711/"
+   ],
+   [
+    "Physical examination tests of the shoulder: a systematic review and meta-analysis of diagnostic test performance, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/28122541/"
+   ]
+  ]
+ },
+ {
+  "id": "sh_ac_arthritis",
+  "n": "Worn joint on top of the shoulder",
+  "med": "Acromioclavicular joint osteoarthritis",
+  "area": "shoulder",
+  "st": [
+   "jnt:acromioclavicular"
+  ],
+  "kind": "joint",
+  "freq": 36,
+  "who": {
+   "child": 0.0,
+   "teen": 0.02,
+   "young": 0.35,
+   "mid": 1.15,
+   "fifty": 1.7,
+   "old": 1.35,
+   "f": 0.85
+  },
+  "risk": {
+   "wh.lifter": 1.6,
+   "wh.manual": 1.7,
+   "wh.contact": 1.5
+  },
+  "where": {
+   "acjoint": 0.88,
+   "collarbone": 0.3,
+   "trapezius": 0.25,
+   "deltoid-lateral": 0.2
+  },
+  "f": {
+   "on.gradual": 0.8,
+   "on.fall": 0.06,
+   "on.load": 0.25,
+   "ti.new": 0.06,
+   "ti.long": 0.72,
+   "ti.comesgoes": 0.34,
+   "ti.nightturn": 0.6,
+   "ti.night": 0.22,
+   "ti.minutes": 0.45,
+   "ti.weather": 0.24,
+   "sp.finger": 0.74,
+   "sp.none": 0.62,
+   "sp.upperarm": 0.08,
+   "sp.belowelbow": 0.02,
+   "sp.head": 0.05,
+   "fe.ache": 0.7,
+   "fe.sharp": 0.42,
+   "fe.grind": 0.3,
+   "fe.click": 0.32,
+   "fe.weak": 0.1,
+   "wo.overhead": 0.62,
+   "wo.across": 0.74,
+   "wo.armout": 0.3,
+   "wo.behind": 0.42,
+   "wo.push": 0.55,
+   "wo.lieonit": 0.7,
+   "si.fullfree": 0.7,
+   "si.stuck": 0.05,
+   "si.short": 0.2,
+   "si.activeonly": 0.03,
+   "si.wkshoulder": 0.04,
+   "si.jointline": 0.78,
+   "si.bony": 0.6,
+   "si.lump": 0.24,
+   "si.swell": 0.2
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "The small joint between the collarbone and the roof of the shoulder is worn and sore. Worn joints here are very common on scans without any pain, so the sore spot matters more than the picture.",
+  "time": [
+   6,
+   40
+  ],
+  "helps": [
+   [
+    "load_plan",
+    0.45,
+    "weak"
+   ],
+   [
+    "load_less",
+    0.4,
+    "expert"
+   ],
+   [
+    "strong_slow",
+    0.35,
+    "weak"
+   ],
+   [
+    "injection",
+    0.3,
+    "weak"
+   ],
+   [
+    "antiinf",
+    0.3,
+    "weak"
+   ],
+   [
+    "teach",
+    0.4,
+    "expert"
+   ],
+   [
+    "range",
+    0.2,
+    "expert"
+   ],
+   [
+    "tape",
+    0.1,
+    "weak"
+   ],
+   [
+    "surgery",
+    0.3,
+    "weak"
+   ],
+   [
+    "mobil_hands",
+    0.1,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Dips and wide, deep bench press while it is sore",
+   "Carrying a heavy strap on that side"
+  ],
+  "knock": [
+   [
+    "jnt:acromioclavicular",
+    "stiff",
+    0.4,
+    "weak"
+   ],
+   [
+    "mus:descending_part_of_trapezius",
+    "overload",
+    0.25,
+    "weak"
+   ],
+   [
+    "ten:supraspinatus",
+    "overload",
+    0.15,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "sh_cuff_tendon",
+   "sh_ac_osteolysis",
+   "sh_ref_neck",
+   "sh_ac_sprain"
+  ],
+  "src": [
+   [
+    "A systematic review of the treatment of primary acromioclavicular joint osteoarthritis, 2024",
+    "https://pubmed.ncbi.nlm.nih.gov/38655415/"
+   ],
+   [
+    "Prevalence of acromioclavicular joint osteoarthritis in people not seeking care: a systematic review, 2022",
+    "https://pubmed.ncbi.nlm.nih.gov/35638093/"
+   ]
+  ]
+ },
+ {
+  "id": "sh_ac_sprain",
+  "n": "Sprained joint on top of the shoulder",
+  "med": "Acromioclavicular joint sprain, grade I to II",
+  "area": "shoulder",
+  "st": [
+   "jnt:acromioclavicular",
+   "lig:acromioclavicular"
+  ],
+  "kind": "ligament",
+  "freq": 13,
+  "who": {
+   "child": 0.3,
+   "teen": 1.9,
+   "young": 1.9,
+   "mid": 0.95,
+   "fifty": 0.5,
+   "old": 0.25,
+   "f": 0.4
+  },
+  "risk": {
+   "wh.contact": 5.0,
+   "wh.cyclist": 3.0,
+   "wh.kicker": 2.2
+  },
+  "where": {
+   "acjoint": 0.92,
+   "collarbone": 0.35,
+   "deltoid-lateral": 0.25,
+   "trapezius": 0.25
+  },
+  "f": {
+   "on.gradual": 0.02,
+   "on.fall": 0.9,
+   "on.lift": 0.04,
+   "on.pop": 0.15,
+   "ti.new": 0.56,
+   "ti.weeks": 0.36,
+   "ti.long": 0.08,
+   "ti.improving": 0.55,
+   "ti.before": 0.12,
+   "ti.nightturn": 0.68,
+   "ti.night": 0.25,
+   "ti.minutes": 0.32,
+   "sp.finger": 0.76,
+   "sp.none": 0.66,
+   "sp.belowelbow": 0.01,
+   "fe.ache": 0.6,
+   "fe.sharp": 0.6,
+   "wo.overhead": 0.72,
+   "wo.across": 0.82,
+   "wo.armout": 0.5,
+   "wo.behind": 0.4,
+   "wo.push": 0.6,
+   "wo.lieonit": 0.84,
+   "si.fullfree": 0.5,
+   "si.stuck": 0.06,
+   "si.short": 0.4,
+   "si.activeonly": 0.18,
+   "si.wkshoulder": 0.12,
+   "si.jointline": 0.82,
+   "si.bony": 0.62,
+   "si.swell": 0.5,
+   "si.lump": 0.25,
+   "si.bruise": 0.28,
+   "si.shape": 0.12,
+   "be.support": 0.4
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "A blow on the point of the shoulder has stretched the bands that tie the collarbone to the shoulder blade. It usually heals well, although a small bump can stay.",
+  "time": [
+   2,
+   8
+  ],
+  "helps": [
+   [
+    "brace",
+    0.3,
+    "expert"
+   ],
+   [
+    "painkill",
+    0.3,
+    "expert"
+   ],
+   [
+    "cold",
+    0.2,
+    "expert"
+   ],
+   [
+    "range",
+    0.4,
+    "expert"
+   ],
+   [
+    "strong_slow",
+    0.4,
+    "expert"
+   ],
+   [
+    "load_plan",
+    0.5,
+    "expert"
+   ],
+   [
+    "teach",
+    0.4,
+    "expert"
+   ],
+   [
+    "watch",
+    0.5,
+    "expert"
+   ],
+   [
+    "tape",
+    0.1,
+    "weak"
+   ],
+   [
+    "surgery",
+    0.0,
+    "against"
+   ]
+  ],
+  "avoid": [
+   "Contact sport before pressing and crossing the arm are pain free"
+  ],
+  "knock": [
+   [
+    "jnt:acromioclavicular",
+    "unstable",
+    0.25,
+    "moderate"
+   ],
+   [
+    "mus:descending_part_of_trapezius",
+    "sore",
+    0.3,
+    "weak"
+   ],
+   [
+    "sh_ac_arthritis",
+    "raises",
+    0.2,
+    "weak"
+   ],
+   [
+    "sh_ac_osteolysis",
+    "raises",
+    0.1,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "sh_ac_sep",
+   "sh_fx_clav_adult",
+   "sh_cuff_full_injury",
+   "sh_ac_arthritis"
+  ],
+  "src": [
+   [
+    "Surgical versus conservative interventions for treating acromioclavicular dislocation of the shoulder in adults, Cochrane review, 2019",
+    "https://pubmed.ncbi.nlm.nih.gov/31604007/"
+   ]
+  ]
+ },
+ {
+  "id": "sh_ac_sep",
+  "n": "Collarbone end popped up",
+  "med": "Acromioclavicular dislocation, grade III to V",
+  "area": "shoulder",
+  "st": [
+   "jnt:acromioclavicular",
+   "lig:coracoclavicular",
+   "lig:acromioclavicular"
+  ],
+  "kind": "ligament",
+  "freq": 4,
+  "who": {
+   "child": 0.1,
+   "teen": 1.4,
+   "young": 2.0,
+   "mid": 1.1,
+   "fifty": 0.55,
+   "old": 0.25,
+   "f": 0.3
+  },
+  "risk": {
+   "wh.contact": 5.0,
+   "wh.cyclist": 4.0,
+   "wh.kicker": 2.0
+  },
+  "where": {
+   "acjoint": 0.94,
+   "collarbone": 0.5,
+   "trapezius": 0.35
+  },
+  "f": {
+   "on.gradual": 0.01,
+   "on.fall": 0.96,
+   "on.pop": 0.4,
+   "ti.new": 0.58,
+   "ti.weeks": 0.27,
+   "ti.long": 0.15,
+   "ti.improving": 0.45,
+   "ti.before": 0.04,
+   "ti.nightturn": 0.78,
+   "ti.night": 0.45,
+   "ti.constant": 0.3,
+   "fe.ache": 0.65,
+   "fe.sharp": 0.62,
+   "fe.severe": 0.4,
+   "fe.weak": 0.5,
+   "fe.loose": 0.32,
+   "fe.click": 0.3,
+   "wo.overhead": 0.86,
+   "wo.across": 0.86,
+   "wo.behind": 0.55,
+   "wo.push": 0.72,
+   "wo.lift": 0.72,
+   "wo.lieonit": 0.88,
+   "si.fullfree": 0.22,
+   "si.stuck": 0.08,
+   "si.short": 0.65,
+   "si.activeonly": 0.42,
+   "si.wkshoulder": 0.38,
+   "si.jointline": 0.8,
+   "si.lump": 0.86,
+   "si.shape": 0.88,
+   "si.swell": 0.62,
+   "si.bruise": 0.45,
+   "be.support": 0.62
+  },
+  "tests": [],
+  "urgent": 2,
+  "why": "The bands between the collarbone and the shoulder blade are torn, so the end of the collarbone stands up. Most of these do as well without an operation, but it needs an X-ray first.",
+  "time": [
+   6,
+   24
+  ],
+  "helps": [
+   [
+    "doctor",
+    0.8,
+    "expert"
+   ],
+   [
+    "brace",
+    0.4,
+    "expert"
+   ],
+   [
+    "range",
+    0.4,
+    "expert"
+   ],
+   [
+    "strong_slow",
+    0.5,
+    "moderate"
+   ],
+   [
+    "load_plan",
+    0.45,
+    "expert"
+   ],
+   [
+    "teach",
+    0.4,
+    "expert"
+   ],
+   [
+    "painkill",
+    0.3,
+    "expert"
+   ],
+   [
+    "surgery",
+    0.1,
+    "moderate"
+   ],
+   [
+    "tape",
+    0.05,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Pressing the bump down yourself",
+   "Heavy carrying in the first six weeks"
+  ],
+  "knock": [
+   [
+    "jnt:acromioclavicular",
+    "unstable",
+    0.7,
+    "strong"
+   ],
+   [
+    "mus:descending_part_of_trapezius",
+    "overload",
+    0.4,
+    "weak"
+   ],
+   [
+    "mus:serratus_anterior",
+    "overload",
+    0.25,
+    "weak"
+   ],
+   [
+    "sh_blade_control",
+    "raises",
+    0.3,
+    "weak"
+   ],
+   [
+    "sh_ac_arthritis",
+    "raises",
+    0.2,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "sh_ac_sprain",
+   "sh_fx_clav_adult",
+   "sh_dislocation_now"
+  ],
+  "src": [
+   [
+    "Surgical versus conservative interventions for treating acromioclavicular dislocation of the shoulder in adults, Cochrane review, 2019",
+    "https://pubmed.ncbi.nlm.nih.gov/31604007/"
+   ]
+  ]
+ },
+ {
+  "id": "sh_ac_osteolysis",
+  "n": "Weightlifter shoulder, worn collarbone end",
+  "med": "Distal clavicular osteolysis",
+  "area": "shoulder",
+  "st": [
+   "jnt:acromioclavicular",
+   "bon:clavicle"
+  ],
+  "kind": "bone",
+  "freq": 5,
+  "who": {
+   "child": 0.0,
+   "teen": 0.9,
+   "young": 2.2,
+   "mid": 1.4,
+   "fifty": 0.3,
+   "old": 0.05,
+   "f": 0.3
+  },
+  "risk": {
+   "wh.lifter": 7.0,
+   "wh.contact": 1.6,
+   "wh.manual": 1.5
+  },
+  "where": {
+   "acjoint": 0.92,
+   "collarbone": 0.35,
+   "deltoid-anterior": 0.15
+  },
+  "f": {
+   "on.gradual": 0.8,
+   "on.load": 0.7,
+   "on.fall": 0.08,
+   "on.repeat": 0.3,
+   "ti.new": 0.06,
+   "ti.weeks": 0.4,
+   "ti.long": 0.55,
+   "ti.nextday": 0.66,
+   "ti.nightturn": 0.55,
+   "ti.night": 0.2,
+   "ti.warmsup": 0.25,
+   "ti.minutes": 0.35,
+   "ti.weather": 0.06,
+   "sp.finger": 0.8,
+   "sp.none": 0.7,
+   "sp.belowelbow": 0.01,
+   "fe.ache": 0.75,
+   "fe.sharp": 0.45,
+   "fe.grind": 0.08,
+   "wo.push": 0.92,
+   "wo.overhead": 0.58,
+   "wo.across": 0.72,
+   "wo.armout": 0.3,
+   "wo.behind": 0.4,
+   "wo.lieonit": 0.62,
+   "wo.pull": 0.1,
+   "si.fullfree": 0.86,
+   "si.stuck": 0.01,
+   "si.short": 0.06,
+   "si.activeonly": 0.01,
+   "si.wkshoulder": 0.02,
+   "si.jointline": 0.78,
+   "si.bony": 0.72,
+   "si.swell": 0.15,
+   "si.lump": 0.06
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "The end of the collarbone has been pressed so often that the bone is irritated. It nearly always settles when pressing is cut back for a while and built up again.",
+  "time": [
+   8,
+   30
+  ],
+  "helps": [
+   [
+    "load_less",
+    0.65,
+    "weak"
+   ],
+   [
+    "load_plan",
+    0.55,
+    "weak"
+   ],
+   [
+    "teach",
+    0.5,
+    "expert"
+   ],
+   [
+    "strong_slow",
+    0.3,
+    "expert"
+   ],
+   [
+    "injection",
+    0.25,
+    "weak"
+   ],
+   [
+    "antiinf",
+    0.25,
+    "expert"
+   ],
+   [
+    "surgery",
+    0.35,
+    "weak"
+   ],
+   [
+    "tape",
+    0.05,
+    "expert"
+   ],
+   [
+    "setup",
+    0.35,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Deep bench press, dips and wide push-ups for 6 to 12 weeks",
+   "Bouncing the bar off the chest"
+  ],
+  "knock": [
+   [
+    "jnt:acromioclavicular",
+    "overload",
+    0.7,
+    "moderate"
+   ],
+   [
+    "mus:sternocostal_head_of_pectoralis_major",
+    "lessuse",
+    0.3,
+    "expert"
+   ],
+   [
+    "sh_ac_arthritis",
+    "raises",
+    0.15,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "sh_ac_arthritis",
+   "sh_lifter",
+   "sh_pec_strain"
+  ],
+  "src": [
+   [
+    "Risk factors and management of atraumatic distal clavicular osteolysis: a scoping review, 2026",
+    "https://pubmed.ncbi.nlm.nih.gov/42656558/"
+   ],
+   [
+    "Prevalence of acromioclavicular joint osteoarthritis in people not seeking care: a systematic review, 2022",
+    "https://pubmed.ncbi.nlm.nih.gov/35638093/"
+   ]
+  ]
+ },
+ {
+  "id": "sh_biceps_slip",
+  "n": "Biceps tendon slipping out of its groove",
+  "med": "Long head of biceps instability, pulley lesion",
+  "area": "shoulder",
+  "st": [
+   "ten:long_head_of_biceps_brachii",
+   "ten:subscapularis",
+   "lig:coracohumeral"
+  ],
+  "kind": "tendon",
+  "freq": 2,
+  "who": {
+   "child": 0.0,
+   "teen": 0.4,
+   "young": 0.7,
+   "mid": 1.2,
+   "fifty": 1.5,
+   "old": 1.0,
+   "f": 0.8
+  },
+  "risk": {
+   "wh.thrower": 2.2,
+   "wh.manual": 1.6,
+   "wh.contact": 1.5
+  },
+  "where": {
+   "deltoid-anterior": 0.92,
+   "biceps": 0.3
+  },
+  "f": {
+   "on.gradual": 0.42,
+   "on.fall": 0.28,
+   "on.lift": 0.18,
+   "on.pop": 0.2,
+   "ti.long": 0.65,
+   "ti.comesgoes": 0.35,
+   "ti.nightturn": 0.4,
+   "ti.minutes": 0.5,
+   "sp.finger": 0.6,
+   "sp.upperarm": 0.1,
+   "sp.belowelbow": 0.04,
+   "fe.click": 0.88,
+   "fe.catch": 0.35,
+   "fe.sharp": 0.55,
+   "fe.weak": 0.3,
+   "fe.loose": 0.22,
+   "wo.overhead": 0.7,
+   "wo.behind": 0.5,
+   "wo.armout": 0.4,
+   "wo.throw": 0.3,
+   "wo.lift": 0.55,
+   "wo.lieonit": 0.35,
+   "si.tendon": 0.7,
+   "si.fullfree": 0.72,
+   "si.stuck": 0.03,
+   "si.short": 0.18,
+   "si.activeonly": 0.06,
+   "si.wkshoulder": 0.1,
+   "si.wkturnout": 0.06,
+   "si.resist": 0.52
+  },
+  "tests": [],
+  "urgent": 1,
+  "why": "The cord of the biceps slips over the edge of its groove when the arm turns, which gives a painful click. It often comes together with a tear in the deep front tendon.",
+  "time": [
+   8,
+   30
+  ],
+  "helps": [
+   [
+    "load_less",
+    0.4,
+    "expert"
+   ],
+   [
+    "strong_slow",
+    0.3,
+    "expert"
+   ],
+   [
+    "doctor",
+    0.5,
+    "expert"
+   ],
+   [
+    "surgery",
+    0.4,
+    "weak"
+   ],
+   [
+    "teach",
+    0.3,
+    "expert"
+   ],
+   [
+    "injection",
+    0.1,
+    "weak"
+   ],
+   [
+    "tape",
+    0.05,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Making it click on purpose"
+  ],
+  "knock": [
+   [
+    "ten:subscapularis",
+    "overload",
+    0.3,
+    "weak"
+   ],
+   [
+    "ten:long_head_of_biceps_brachii",
+    "overload",
+    0.5,
+    "weak"
+   ],
+   [
+    "sh_biceps_rupture",
+    "raises",
+    0.2,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "sh_biceps_tendon",
+   "sh_slap",
+   "sh_instab_front"
+  ],
+  "src": [
+   [
+    "Long head of the biceps tendinopathy: diagnosis and management, 2010",
+    "https://pubmed.ncbi.nlm.nih.gov/21041799/"
+   ],
+   [
+    "The association between a rotator cuff tendon tear and a tear of the long head of the biceps tendon: chart review study, 2024",
+    "https://pubmed.ncbi.nlm.nih.gov/38466684/"
+   ]
+  ]
+ },
+ {
+  "id": "sh_sc_sprain",
+  "n": "Sprained joint at the breastbone",
+  "med": "Sternoclavicular joint sprain or anterior dislocation",
+  "area": "shoulder",
+  "st": [
+   "jnt:sternoclavicular",
+   "lig:sternoclavicular"
+  ],
+  "kind": "ligament",
+  "freq": 2,
+  "who": {
+   "child": 0.5,
+   "teen": 1.7,
+   "young": 1.8,
+   "mid": 0.9,
+   "fifty": 0.55,
+   "old": 0.45,
+   "f": 0.7
+  },
+  "risk": {
+   "wh.contact": 5.0,
+   "wh.dancer": 2.0,
+   "wh.cyclist": 1.6
+  },
+  "where": {
+   "breastbone": 0.72,
+   "collarbone": 0.7,
+   "throat": 0.08
+  },
+  "f": {
+   "on.gradual": 0.14,
+   "on.fall": 0.7,
+   "on.lift": 0.1,
+   "on.stretchhard": 0.1,
+   "on.pop": 0.35,
+   "ti.new": 0.42,
+   "ti.long": 0.22,
+   "ti.improving": 0.42,
+   "ti.nightturn": 0.56,
+   "ti.night": 0.2,
+   "sp.finger": 0.78,
+   "sp.none": 0.6,
+   "sp.belowelbow": 0.01,
+   "fe.ache": 0.55,
+   "fe.sharp": 0.5,
+   "fe.click": 0.48,
+   "fe.loose": 0.35,
+   "wo.overhead": 0.6,
+   "wo.across": 0.62,
+   "wo.armout": 0.35,
+   "wo.behind": 0.32,
+   "wo.push": 0.5,
+   "wo.lieonit": 0.7,
+   "wo.breath": 0.18,
+   "wo.turnneck": 0.15,
+   "si.fullfree": 0.66,
+   "si.stuck": 0.03,
+   "si.short": 0.2,
+   "si.activeonly": 0.06,
+   "si.wkshoulder": 0.05,
+   "si.lump": 0.56,
+   "si.swell": 0.56,
+   "si.shape": 0.36,
+   "si.jointline": 0.72,
+   "si.bruise": 0.2
+  },
+  "tests": [],
+  "urgent": 1,
+  "why": "The joint where the collarbone meets the breastbone was stretched or has slipped forward. The bump can stay, but the shoulder usually works well again.",
+  "time": [
+   3,
+   12
+  ],
+  "helps": [
+   [
+    "brace",
+    0.3,
+    "expert"
+   ],
+   [
+    "cold",
+    0.2,
+    "expert"
+   ],
+   [
+    "painkill",
+    0.3,
+    "expert"
+   ],
+   [
+    "range",
+    0.35,
+    "expert"
+   ],
+   [
+    "strong_slow",
+    0.35,
+    "expert"
+   ],
+   [
+    "teach",
+    0.4,
+    "expert"
+   ],
+   [
+    "watch",
+    0.4,
+    "expert"
+   ],
+   [
+    "doctor",
+    0.5,
+    "expert"
+   ],
+   [
+    "surgery",
+    0.05,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Heavy pressing in the first six weeks"
+  ],
+  "knock": [
+   [
+    "jnt:sternoclavicular",
+    "unstable",
+    0.4,
+    "weak"
+   ],
+   [
+    "mus:sternocleidomastoid",
+    "sore",
+    0.2,
+    "weak"
+   ],
+   [
+    "mus:clavicular_head_of_pectoralis_major",
+    "lessuse",
+    0.2,
+    "expert"
+   ]
+  ],
+  "alike": [
+   "sh_sc_arthritis",
+   "sh_fx_clav_adult",
+   "sh_sc_back",
+   "Costochondritis"
+  ],
+  "src": [
+   [
+    "Current concepts in sternoclavicular joint injuries, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/37127896/"
+   ]
+  ]
+ },
+ {
+  "id": "sh_sc_back",
+  "n": "Collarbone pushed in behind the breastbone",
+  "med": "Posterior sternoclavicular dislocation",
+  "area": "shoulder",
+  "st": [
+   "jnt:sternoclavicular",
+   "ves:brachiocephalic",
+   "org:trachea"
+  ],
+  "kind": "joint",
+  "freq": 0.08,
+  "who": {
+   "child": 1.0,
+   "teen": 7.0,
+   "young": 1.5,
+   "mid": 0.5,
+   "fifty": 0.25,
+   "old": 0.15,
+   "f": 0.4
+  },
+  "risk": {
+   "wh.contact": 8.0,
+   "wh.kicker": 2.0
+  },
+  "where": {
+   "breastbone": 0.7,
+   "collarbone": 0.75,
+   "throat": 0.3
+  },
+  "f": {
+   "on.gradual": 0.01,
+   "on.fall": 0.95,
+   "on.pop": 0.4,
+   "ti.new": 0.95,
+   "ti.long": 0.02,
+   "ti.constant": 0.7,
+   "ti.nightturn": 0.75,
+   "fe.severe": 0.7,
+   "fe.sharp": 0.7,
+   "fe.pressure": 0.5,
+   "fe.tingle": 0.22,
+   "fe.numb": 0.16,
+   "wo.overhead": 0.85,
+   "wo.across": 0.8,
+   "wo.behind": 0.6,
+   "wo.lieonit": 0.9,
+   "wo.breath": 0.45,
+   "wo.turnneck": 0.4,
+   "si.fullfree": 0.1,
+   "si.stuck": 0.2,
+   "si.short": 0.8,
+   "si.activeonly": 0.5,
+   "si.wkshoulder": 0.4,
+   "si.dent": 0.55,
+   "si.shape": 0.5,
+   "si.swell": 0.55,
+   "si.lump": 0.15,
+   "si.vein": 0.15,
+   "ge.breathless": 0.3,
+   "ge.dizzy": 0.15
+  },
+  "tests": [],
+  "urgent": 3,
+  "why": "A hard blow has pushed the collarbone backward, close to the windpipe and the big blood vessels. This needs a hospital straight away.",
+  "time": [
+   6,
+   16
+  ],
+  "helps": [
+   [
+    "emergency",
+    1.0,
+    "expert"
+   ],
+   [
+    "surgery",
+    0.7,
+    "weak"
+   ],
+   [
+    "brace",
+    0.3,
+    "expert"
+   ],
+   [
+    "range",
+    -0.5,
+    "expert"
+   ],
+   [
+    "manip",
+    -0.8,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Any attempt to pull it back outside a hospital"
+  ],
+  "knock": [
+   [
+    "jnt:sternoclavicular",
+    "unstable",
+    0.8,
+    "moderate"
+   ],
+   [
+    "mus:clavicular_head_of_pectoralis_major",
+    "lessuse",
+    0.4,
+    "expert"
+   ]
+  ],
+  "alike": [
+   "sh_sc_sprain",
+   "sh_fx_clav_adult"
+  ],
+  "src": [
+   [
+    "An epidemiologic review of vascular complications in pediatric posterior sternoclavicular dislocations, 2026",
+    "https://pubmed.ncbi.nlm.nih.gov/41890884/"
+   ],
+   [
+    "Current concepts in sternoclavicular joint injuries, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/37127896/"
+   ]
+  ]
+ }
+]

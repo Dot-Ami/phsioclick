@@ -1,0 +1,1801 @@
+[
+ {
+  "id": "nk_cord_slow",
+  "n": "Slowly squeezed spinal cord in the neck",
+  "med": "Degenerative cervical myelopathy",
+  "area": "neck",
+  "st": [
+   "nrv:spinal_cord",
+   "dsc:c5c6",
+   "lig:ligamentum_flavum"
+  ],
+  "kind": "nerve",
+  "freq": 8,
+  "who": {
+   "child": 0.0,
+   "teen": 0.02,
+   "young": 0.1,
+   "mid": 0.8,
+   "fifty": 1.75,
+   "old": 2.0,
+   "f": 0.8
+  },
+  "risk": {
+   "ge.smoke": 1.3,
+   "ge.family": 1.5,
+   "wh.contact": 1.3
+  },
+  "where": {
+   "neck:back": 0.5,
+   "hands": 0.5,
+   "trapezius": 0.2,
+   "fingers": 0.25,
+   "forearm": 0.12
+  },
+  "f": {
+   "ge.clumsy": 0.62,
+   "ge.unsteady": 0.55,
+   "ge.bothlegs": 0.32,
+   "ge.bladder": 0.15,
+   "ge.dizzy": 0.08,
+   "fe.numb": 0.7,
+   "fe.tingle": 0.7,
+   "fe.weak": 0.52,
+   "fe.electric": 0.22,
+   "fe.heavy": 0.32,
+   "fe.stiff": 0.5,
+   "fe.nopain": 0.36,
+   "sp.both": 0.55,
+   "sp.wholehand": 0.42,
+   "sp.stock": 0.32,
+   "sp.belowelbow": 0.52,
+   "sp.head": 0.12,
+   "si.wkgrip": 0.55,
+   "si.wkpinch": 0.32,
+   "si.wasted": 0.2,
+   "si.numbpatch": 0.45,
+   "si.short": 0.5,
+   "wo.turnneck": 0.32,
+   "wo.lookup": 0.36,
+   "wo.lookdown": 0.24,
+   "wo.press": 0.12,
+   "on.gradual": 0.86,
+   "on.sudden": 0.05,
+   "on.fall": 0.06,
+   "ti.long": 0.82,
+   "ti.new": 0.02,
+   "ti.worsening": 0.45,
+   "ti.improving": 0.03,
+   "be.nothing": 0.2
+  },
+  "tests": [
+   {
+    "t": "At least 3 of 5: unsteady walk, Hoffmann sign, brisk forearm reflex, Babinski sign, age over 45",
+    "x": "clinic",
+    "sens": 0.19,
+    "spec": 0.99,
+    "src": 1
+   },
+   {
+    "t": "At least 1 of those 5 signs",
+    "x": "clinic",
+    "sens": 0.94,
+    "spec": 0.31,
+    "src": 1
+   }
+  ],
+  "urgent": 2,
+  "why": "Worn discs and thick ligaments narrow the tunnel for the spinal cord. Clumsy hands and unsteady legs matter more than pain here, and lost function may not come back.",
+  "time": [
+   12,
+   104
+  ],
+  "helps": [
+   [
+    "doctor",
+    0.95,
+    "strong"
+   ],
+   [
+    "surgery",
+    0.65,
+    "moderate"
+   ],
+   [
+    "control",
+    0.15,
+    "weak"
+   ],
+   [
+    "strong_light",
+    0.15,
+    "weak"
+   ],
+   [
+    "watch",
+    -0.3,
+    "weak"
+   ],
+   [
+    "manip",
+    -0.8,
+    "expert"
+   ],
+   [
+    "traction",
+    -0.4,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Any thrust or strong pull on the neck",
+   "Contact sport and heavy overhead lifts until it is checked"
+  ],
+  "knock": [
+   [
+    "nrv:spinal_cord",
+    "weak",
+    0.6,
+    "strong"
+   ],
+   [
+    "sys:balance",
+    "weak",
+    0.55,
+    "strong"
+   ],
+   [
+    "nrv:deep_ulnar",
+    "weak",
+    0.4,
+    "moderate"
+   ],
+   [
+    "nk_cord_sudden",
+    "raises",
+    0.1,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "Carpal tunnel syndrome",
+   "nk_worn",
+   "Cervical nerve root pain",
+   "Nerve damage from diabetes"
+  ],
+  "src": [
+   [
+    "The frequency of symptoms in degenerative cervical myelopathy, scoping review, 2024",
+    "https://pubmed.ncbi.nlm.nih.gov/37917661/"
+   ],
+   [
+    "Clustered clinical findings for diagnosis of cervical spine myelopathy, 2010",
+    "https://pubmed.ncbi.nlm.nih.gov/22131790/"
+   ],
+   [
+    "Clinical practice guideline for degenerative cervical myelopathy, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/29164035/"
+   ]
+  ]
+ },
+ {
+  "id": "nk_cord_sudden",
+  "n": "Suddenly squeezed spinal cord in the neck",
+  "med": "Acute cervical cord compression or central cord injury",
+  "area": "neck",
+  "st": [
+   "nrv:spinal_cord",
+   "bon:cervical_vertebra"
+  ],
+  "kind": "nerve",
+  "freq": 0.4,
+  "who": {
+   "child": 0.05,
+   "teen": 0.4,
+   "young": 0.7,
+   "mid": 0.9,
+   "fifty": 1.3,
+   "old": 1.8,
+   "f": 0.6
+  },
+  "risk": {
+   "ge.cancer": 8,
+   "wh.contact": 2,
+   "ge.thinner": 3,
+   "ge.thinbones": 2
+  },
+  "where": {
+   "neck:back": 0.75,
+   "spinemid": 0.15,
+   "hands": 0.35,
+   "trapezius": 0.2
+  },
+  "f": {
+   "on.fall": 0.55,
+   "on.sudden": 0.38,
+   "on.gradual": 0.08,
+   "fe.weak": 0.86,
+   "fe.numb": 0.78,
+   "fe.tingle": 0.68,
+   "fe.burn": 0.3,
+   "fe.electric": 0.35,
+   "fe.severe": 0.5,
+   "ge.clumsy": 0.72,
+   "ge.unsteady": 0.72,
+   "ge.bothlegs": 0.68,
+   "ge.bladder": 0.4,
+   "ge.saddle": 0.12,
+   "si.wkgrip": 0.7,
+   "si.wktriceps": 0.4,
+   "si.noload": 0.35,
+   "si.numbpatch": 0.62,
+   "si.short": 0.62,
+   "sp.both": 0.72,
+   "sp.wholehand": 0.46,
+   "wo.turnneck": 0.56,
+   "wo.everything": 0.45,
+   "ti.new": 0.93,
+   "ti.long": 0.01,
+   "ti.worsening": 0.72,
+   "ti.improving": 0.05
+  },
+  "tests": [],
+  "urgent": 3,
+  "why": "Something is pressing on the spinal cord in the neck right now. Weak arms or legs that came on fast need emergency care, because hours count.",
+  "time": [
+   8,
+   104
+  ],
+  "helps": [
+   [
+    "emergency",
+    1.0,
+    "expert"
+   ],
+   [
+    "surgery",
+    0.6,
+    "moderate"
+   ],
+   [
+    "manip",
+    -1.0,
+    "expert"
+   ],
+   [
+    "range",
+    -0.6,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Moving the neck to test it",
+   "Driving yourself"
+  ],
+  "knock": [
+   [
+    "nrv:spinal_cord",
+    "weak",
+    0.85,
+    "strong"
+   ],
+   [
+    "org:bladder",
+    "weak",
+    0.4,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "nk_cord_slow",
+   "nk_fracture",
+   "nk_infection",
+   "hd_stroke"
+  ],
+  "src": [
+   [
+    "Clinical practice guideline for degenerative cervical myelopathy, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/29164035/"
+   ]
+  ]
+ },
+ {
+  "id": "nk_fracture",
+  "n": "Broken neck bone after an accident",
+  "med": "Cervical spine fracture",
+  "area": "neck",
+  "st": [
+   "bon:cervical_vertebra",
+   "lig:posterior_ligament_complex",
+   "nrv:spinal_cord"
+  ],
+  "kind": "bone",
+  "freq": 1,
+  "who": {
+   "child": 0.3,
+   "teen": 1.0,
+   "young": 1.4,
+   "mid": 1.0,
+   "fifty": 1.0,
+   "old": 0.8,
+   "f": 0.6
+  },
+  "risk": {
+   "wh.contact": 3,
+   "wh.cyclist": 2,
+   "ge.thinbones": 2
+  },
+  "where": {
+   "neck:back": 0.9,
+   "spinemid": 0.12,
+   "skullbase": 0.15,
+   "trapezius": 0.18
+  },
+  "f": {
+   "on.fall": 0.98,
+   "on.gradual": 0.0,
+   "on.pop": 0.18,
+   "on.woke": 0.0,
+   "si.bony": 0.74,
+   "si.short": 0.88,
+   "si.stuck": 0.35,
+   "si.fullfree": 0.02,
+   "si.muscle": 0.3,
+   "si.bruise": 0.22,
+   "si.numbpatch": 0.16,
+   "si.wkgrip": 0.12,
+   "fe.severe": 0.68,
+   "fe.sharp": 0.66,
+   "fe.tingle": 0.24,
+   "fe.weak": 0.18,
+   "wo.everything": 0.78,
+   "wo.turnneck": 0.93,
+   "wo.press": 0.82,
+   "wo.rollbed": 0.66,
+   "wo.cough": 0.35,
+   "be.support": 0.58,
+   "be.move": 0.02,
+   "be.heat": 0.05,
+   "ti.new": 0.96,
+   "ti.improving": 0.06,
+   "ti.constant": 0.62,
+   "ti.night": 0.62,
+   "sp.head": 0.2,
+   "sp.finger": 0.45,
+   "sp.belowelbow": 0.16,
+   "ge.headnew": 0.3
+  },
+  "tests": [
+   {
+    "t": "Canadian C-spine rule: high-risk accident or age 65 plus, or unable to turn the head 45 degrees both ways",
+    "x": "clinic",
+    "sens": 1.0,
+    "spec": 0.43,
+    "src": 0
+   }
+  ],
+  "urgent": 3,
+  "why": "A hard blow or fall may have broken a neck bone. Until a scan rules it out, keep still and let help come to you.",
+  "time": [
+   8,
+   26
+  ],
+  "helps": [
+   [
+    "emergency",
+    1.0,
+    "strong"
+   ],
+   [
+    "brace",
+    0.6,
+    "moderate"
+   ],
+   [
+    "protect",
+    0.6,
+    "moderate"
+   ],
+   [
+    "surgery",
+    0.5,
+    "moderate"
+   ],
+   [
+    "painkill",
+    0.2,
+    "weak"
+   ],
+   [
+    "manip",
+    -1.0,
+    "expert"
+   ],
+   [
+    "range",
+    -0.8,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Turning the head to test it",
+   "Getting into a car yourself"
+  ],
+  "knock": [
+   [
+    "nk_cord_sudden",
+    "raises",
+    0.15,
+    "strong"
+   ],
+   [
+    "mus:multifidus_colli",
+    "weak",
+    0.5,
+    "moderate"
+   ],
+   [
+    "nk_vertebral_tear",
+    "raises",
+    0.1,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "nk_whip_new",
+   "nk_strain",
+   "nk_fracture_old"
+  ],
+  "src": [
+   [
+    "The Canadian C-spine rule for radiography in alert and stable trauma patients, 2001",
+    "https://pubmed.ncbi.nlm.nih.gov/11597285/"
+   ],
+   [
+    "NEXUS versus Canadian C-Spine Rule, meta-analysis, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/37840870/"
+   ]
+  ]
+ },
+ {
+  "id": "nk_fracture_old",
+  "n": "Broken top neck bone after small fall",
+  "med": "Odontoid (C2) fracture in an older adult",
+  "area": "neck",
+  "st": [
+   "bon:c2_dens",
+   "jnt:atlantoaxial"
+  ],
+  "kind": "bone",
+  "freq": 0.8,
+  "who": {
+   "child": 0.0,
+   "teen": 0.0,
+   "young": 0.02,
+   "mid": 0.05,
+   "fifty": 0.4,
+   "old": 5.2,
+   "f": 1.1
+  },
+  "risk": {
+   "ge.thinbones": 3,
+   "ge.steroid": 2,
+   "wh.wheelchair": 2
+  },
+  "where": {
+   "skullbase": 0.76,
+   "neck:back": 0.72,
+   "head": 0.2
+  },
+  "f": {
+   "on.fall": 0.9,
+   "on.sudden": 0.06,
+   "on.gradual": 0.05,
+   "on.posture": 0.0,
+   "si.bony": 0.52,
+   "si.short": 0.85,
+   "si.stuck": 0.5,
+   "si.fullfree": 0.03,
+   "si.bruise": 0.32,
+   "si.muscle": 0.22,
+   "wo.turnneck": 0.92,
+   "wo.lookup": 0.7,
+   "wo.lookdown": 0.62,
+   "wo.everything": 0.6,
+   "wo.rollbed": 0.62,
+   "wo.risechair": 0.35,
+   "be.support": 0.56,
+   "be.lie": 0.4,
+   "be.move": 0.02,
+   "sp.head": 0.58,
+   "sp.both": 0.56,
+   "fe.severe": 0.46,
+   "fe.sharp": 0.56,
+   "fe.stiff": 0.6,
+   "fe.tingle": 0.1,
+   "ti.new": 0.7,
+   "ti.weeks": 0.26,
+   "ti.night": 0.52,
+   "ti.improving": 0.1,
+   "ge.headnew": 0.4,
+   "ge.unsteady": 0.4
+  },
+  "tests": [
+   {
+    "t": "Canadian C-spine rule: age 65 plus with a fall and neck pain always needs a scan",
+    "x": "clinic",
+    "sens": 1.0,
+    "spec": 0.43,
+    "src": 1
+   }
+  ],
+  "urgent": 3,
+  "why": "In older people a simple fall at home can break the peg of the second neck bone. New neck pain after a fall at this age needs a scan the same day.",
+  "time": [
+   12,
+   40
+  ],
+  "helps": [
+   [
+    "emergency",
+    1.0,
+    "strong"
+   ],
+   [
+    "brace",
+    0.5,
+    "moderate"
+   ],
+   [
+    "surgery",
+    0.4,
+    "moderate"
+   ],
+   [
+    "protect",
+    0.5,
+    "moderate"
+   ],
+   [
+    "painkill",
+    0.2,
+    "weak"
+   ],
+   [
+    "manip",
+    -1.0,
+    "expert"
+   ],
+   [
+    "range",
+    -0.8,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Waiting a week to see if it gets better",
+   "Neck exercises before the scan"
+  ],
+  "knock": [
+   [
+    "mus:semispinalis_colli",
+    "weak",
+    0.5,
+    "weak"
+   ],
+   [
+    "sys:balance",
+    "lessuse",
+    0.45,
+    "moderate"
+   ],
+   [
+    "nk_cord_sudden",
+    "raises",
+    0.1,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "nk_worn",
+   "nk_ordinary_new",
+   "nk_crowned",
+   "hd_subdural"
+  ],
+  "src": [
+   [
+    "Surgery versus collar for displaced type II odontoid fractures in the elderly, 2026",
+    "https://pubmed.ncbi.nlm.nih.gov/42274420/"
+   ],
+   [
+    "The Canadian C-spine rule for radiography in alert and stable trauma patients, 2001",
+    "https://pubmed.ncbi.nlm.nih.gov/11597285/"
+   ]
+  ]
+ },
+ {
+  "id": "nk_carotid_tear",
+  "n": "Tear in the front neck artery",
+  "med": "Internal carotid artery dissection",
+  "area": "neck",
+  "st": [
+   "ves:internal_carotid"
+  ],
+  "kind": "vessel",
+  "freq": 0.35,
+  "who": {
+   "child": 0.05,
+   "teen": 0.3,
+   "young": 1.2,
+   "mid": 2.0,
+   "fifty": 0.8,
+   "old": 0.1,
+   "f": 0.9
+  },
+  "risk": {
+   "ge.family": 1.8,
+   "wh.contact": 1.5,
+   "ge.postbirth": 3
+  },
+  "where": {
+   "neck:front": 0.42,
+   "temple": 0.36,
+   "forehead": 0.44,
+   "jaw": 0.22,
+   "head": 0.2
+  },
+  "f": {
+   "ge.headnew": 0.78,
+   "ge.vision": 0.2,
+   "ge.dizzy": 0.12,
+   "ge.unsteady": 0.05,
+   "ge.clumsy": 0.14,
+   "on.sudden": 0.6,
+   "on.fall": 0.22,
+   "on.twist": 0.14,
+   "on.lift": 0.12,
+   "on.ill": 0.14,
+   "on.gradual": 0.16,
+   "on.posture": 0.01,
+   "sp.head": 0.66,
+   "sp.jaw": 0.26,
+   "sp.both": 0.07,
+   "sp.belowelbow": 0.03,
+   "fe.severe": 0.5,
+   "fe.throb": 0.26,
+   "fe.numb": 0.12,
+   "fe.weak": 0.12,
+   "fe.stiff": 0.14,
+   "fe.tight": 0.16,
+   "wo.turnneck": 0.18,
+   "wo.press": 0.22,
+   "wo.nothing": 0.5,
+   "si.short": 0.08,
+   "si.muscle": 0.12,
+   "ti.new": 0.86,
+   "ti.constant": 0.72,
+   "ti.before": 0.05,
+   "ti.minutes": 0.02,
+   "be.nothing": 0.45,
+   "be.heat": 0.04
+  },
+  "tests": [],
+  "urgent": 3,
+  "why": "The inner wall of a neck artery can tear, often without a big accident. A new, one-sided, never-felt-before pain in the front of the neck, face or head can be the only warning before a stroke.",
+  "time": [
+   8,
+   26
+  ],
+  "helps": [
+   [
+    "emergency",
+    1.0,
+    "strong"
+   ],
+   [
+    "medicine",
+    0.7,
+    "moderate"
+   ],
+   [
+    "manip",
+    -1.0,
+    "expert"
+   ],
+   [
+    "press",
+    -0.7,
+    "expert"
+   ],
+   [
+    "massage_hands",
+    -0.6,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Any hands-on neck treatment",
+   "Hard effort until it is checked"
+  ],
+  "knock": [
+   [
+    "hd_stroke",
+    "raises",
+    0.5,
+    "strong"
+   ]
+  ],
+  "alike": [
+   "nk_scm",
+   "hd_migraine",
+   "hd_cluster",
+   "nk_vertebral_tear"
+  ],
+  "src": [
+   [
+    "Headache and neck pain in spontaneous internal carotid and vertebral artery dissections, 1995",
+    "https://pubmed.ncbi.nlm.nih.gov/7644051/"
+   ],
+   [
+    "Pain as the only symptom of cervical artery dissection, 2006",
+    "https://pubmed.ncbi.nlm.nih.gov/16820416/"
+   ],
+   [
+    "International IFOMPT Cervical Framework, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/36099171/"
+   ]
+  ]
+ },
+ {
+  "id": "nk_vertebral_tear",
+  "n": "Tear in the back neck artery",
+  "med": "Vertebral artery dissection",
+  "area": "neck",
+  "st": [
+   "ves:vertebral"
+  ],
+  "kind": "vessel",
+  "freq": 0.35,
+  "who": {
+   "child": 0.05,
+   "teen": 0.35,
+   "young": 1.7,
+   "mid": 1.8,
+   "fifty": 0.5,
+   "old": 0.1,
+   "f": 1.05
+  },
+  "risk": {
+   "ge.family": 1.6,
+   "wh.contact": 1.5,
+   "ge.postbirth": 3
+  },
+  "where": {
+   "skullbase": 0.62,
+   "neck:back": 0.66,
+   "head": 0.36
+  },
+  "f": {
+   "ge.headnew": 0.72,
+   "ge.dizzy": 0.45,
+   "ge.unsteady": 0.36,
+   "ge.vision": 0.16,
+   "ge.clumsy": 0.16,
+   "on.sudden": 0.62,
+   "on.fall": 0.2,
+   "on.twist": 0.22,
+   "on.lift": 0.08,
+   "on.ill": 0.12,
+   "on.gradual": 0.14,
+   "on.posture": 0.03,
+   "on.woke": 0.08,
+   "sp.head": 0.7,
+   "sp.both": 0.2,
+   "sp.shoulderblade": 0.05,
+   "sp.belowelbow": 0.03,
+   "fe.severe": 0.52,
+   "fe.throb": 0.42,
+   "fe.sharp": 0.34,
+   "fe.numb": 0.16,
+   "fe.stiff": 0.24,
+   "wo.turnneck": 0.36,
+   "wo.press": 0.24,
+   "wo.nothing": 0.42,
+   "si.short": 0.2,
+   "si.muscle": 0.16,
+   "ti.new": 0.88,
+   "ti.constant": 0.7,
+   "ti.before": 0.06,
+   "ti.improving": 0.12,
+   "be.nothing": 0.42,
+   "be.press": 0.03,
+   "be.heat": 0.05
+  },
+  "tests": [],
+  "urgent": 3,
+  "why": "A tear in the artery at the back of the neck can feel like a bad stiff neck, but it is sudden and unlike any pain you had before. Dizziness, double vision or unsteadiness make it an emergency.",
+  "time": [
+   8,
+   26
+  ],
+  "helps": [
+   [
+    "emergency",
+    1.0,
+    "strong"
+   ],
+   [
+    "medicine",
+    0.7,
+    "moderate"
+   ],
+   [
+    "manip",
+    -1.0,
+    "expert"
+   ],
+   [
+    "mobil_hands",
+    -0.7,
+    "expert"
+   ],
+   [
+    "massage_hands",
+    -0.5,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Any thrust or end-range neck stretch",
+   "Driving"
+  ],
+  "knock": [
+   [
+    "hd_stroke",
+    "raises",
+    0.5,
+    "strong"
+   ]
+  ],
+  "alike": [
+   "nk_wry",
+   "nk_suboccipital",
+   "hd_migraine",
+   "hd_neck"
+  ],
+  "src": [
+   [
+    "Headache and neck pain in spontaneous internal carotid and vertebral artery dissections, 1995",
+    "https://pubmed.ncbi.nlm.nih.gov/7644051/"
+   ],
+   [
+    "Pain as the only symptom of cervical artery dissection, 2006",
+    "https://pubmed.ncbi.nlm.nih.gov/16820416/"
+   ],
+   [
+    "International IFOMPT Cervical Framework, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/36099171/"
+   ]
+  ]
+ },
+ {
+  "id": "nk_infection",
+  "n": "Infection in the neck spine",
+  "med": "Cervical spondylodiscitis or epidural abscess",
+  "area": "neck",
+  "st": [
+   "dsc:c5c6",
+   "bon:cervical_vertebra",
+   "nrv:spinal_cord"
+  ],
+  "kind": "infection",
+  "freq": 0.25,
+  "who": {
+   "child": 0.1,
+   "teen": 0.1,
+   "young": 0.5,
+   "mid": 0.9,
+   "fifty": 1.5,
+   "old": 1.9,
+   "f": 0.7
+  },
+  "risk": {
+   "ge.diabetes": 3.5,
+   "ge.steroid": 4,
+   "on.surgery": 6,
+   "on.injection": 6,
+   "ge.cancer": 2
+  },
+  "where": {
+   "neck:back": 0.86,
+   "spinemid": 0.2,
+   "trapezius": 0.18,
+   "throat": 0.12
+  },
+  "f": {
+   "ge.fever": 0.58,
+   "ge.nightsweat": 0.42,
+   "ge.weightloss": 0.28,
+   "ge.tired": 0.55,
+   "ge.clumsy": 0.18,
+   "ge.bothlegs": 0.2,
+   "ge.bladder": 0.1,
+   "on.ill": 0.3,
+   "on.gradual": 0.55,
+   "on.sudden": 0.2,
+   "on.fall": 0.05,
+   "on.posture": 0.02,
+   "fe.severe": 0.62,
+   "fe.weak": 0.32,
+   "fe.stiff": 0.68,
+   "fe.tingle": 0.24,
+   "si.bony": 0.62,
+   "si.short": 0.74,
+   "si.fullfree": 0.07,
+   "si.muscle": 0.2,
+   "wo.turnneck": 0.76,
+   "wo.everything": 0.6,
+   "wo.press": 0.7,
+   "ti.night": 0.7,
+   "ti.constant": 0.66,
+   "ti.worsening": 0.76,
+   "ti.new": 0.36,
+   "ti.weeks": 0.54,
+   "ti.improving": 0.03,
+   "be.rest": 0.18,
+   "be.nothing": 0.4,
+   "be.move": 0.03
+  },
+  "tests": [],
+  "urgent": 3,
+  "why": "Germs can settle in a neck disc or beside the spinal cord. Neck pain that grows day and night with fever or feeling ill needs hospital tests now.",
+  "time": [
+   12,
+   52
+  ],
+  "helps": [
+   [
+    "emergency",
+    1.0,
+    "strong"
+   ],
+   [
+    "medicine",
+    0.85,
+    "strong"
+   ],
+   [
+    "surgery",
+    0.5,
+    "moderate"
+   ],
+   [
+    "manip",
+    -1.0,
+    "expert"
+   ],
+   [
+    "heat",
+    -0.1,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Hands-on treatment or exercise before it is ruled out"
+  ],
+  "knock": [
+   [
+    "nk_cord_sudden",
+    "raises",
+    0.35,
+    "strong"
+   ],
+   [
+    "mus:multifidus_colli",
+    "weak",
+    0.4,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "nk_crowned",
+   "hd_meningitis",
+   "nk_cancer",
+   "nk_longus_calc"
+  ],
+  "src": [
+   [
+    "Clinical presentation and diagnostic delays in spinal epidural abscess, 2004",
+    "https://pubmed.ncbi.nlm.nih.gov/15028325/"
+   ],
+   [
+    "Cervical spine spondylodiscitis, review of treatment strategies, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/37483708/"
+   ]
+  ]
+ },
+ {
+  "id": "nk_cancer",
+  "n": "Cancer that spread to neck bones",
+  "med": "Cervical spine metastasis",
+  "area": "neck",
+  "st": [
+   "bon:cervical_vertebra"
+  ],
+  "kind": "tumour",
+  "freq": 0.7,
+  "who": {
+   "child": 0.05,
+   "teen": 0.05,
+   "young": 0.15,
+   "mid": 0.7,
+   "fifty": 1.6,
+   "old": 2.0
+  },
+  "risk": {
+   "ge.cancer": 20,
+   "ge.smoke": 1.6
+  },
+  "where": {
+   "neck:back": 0.82,
+   "spinemid": 0.32,
+   "trapezius": 0.2,
+   "skullbase": 0.16
+  },
+  "f": {
+   "ge.weightloss": 0.36,
+   "ge.tired": 0.52,
+   "ge.fever": 0.05,
+   "ge.nightsweat": 0.12,
+   "ge.clumsy": 0.14,
+   "ge.bothlegs": 0.12,
+   "ge.sleepbad": 0.56,
+   "ti.night": 0.68,
+   "ti.constant": 0.6,
+   "ti.worsening": 0.78,
+   "ti.new": 0.1,
+   "ti.weeks": 0.55,
+   "ti.long": 0.35,
+   "ti.improving": 0.03,
+   "ti.before": 0.12,
+   "on.gradual": 0.76,
+   "on.fall": 0.05,
+   "on.sudden": 0.12,
+   "on.posture": 0.02,
+   "si.bony": 0.56,
+   "si.muscle": 0.16,
+   "si.short": 0.45,
+   "fe.severe": 0.44,
+   "fe.ache": 0.66,
+   "fe.weak": 0.22,
+   "fe.tingle": 0.2,
+   "wo.lift": 0.36,
+   "wo.nothing": 0.24,
+   "wo.turnneck": 0.5,
+   "wo.cough": 0.24,
+   "be.rest": 0.16,
+   "be.lie": 0.12,
+   "be.nothing": 0.45
+  },
+  "tests": [],
+  "urgent": 2,
+  "why": "Cancer cells can settle in a neck bone. Pain that grows week by week, wakes you at night and does not care how you move needs a scan soon, most of all if you had cancer before.",
+  "time": [
+   4,
+   104
+  ],
+  "helps": [
+   [
+    "doctor",
+    1.0,
+    "strong"
+   ],
+   [
+    "medicine",
+    0.6,
+    "strong"
+   ],
+   [
+    "surgery",
+    0.35,
+    "moderate"
+   ],
+   [
+    "brace",
+    0.15,
+    "weak"
+   ],
+   [
+    "manip",
+    -1.0,
+    "expert"
+   ],
+   [
+    "strong_light",
+    0.1,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Thrusts, traction and heavy loading of the neck"
+  ],
+  "knock": [
+   [
+    "nk_cord_sudden",
+    "raises",
+    0.2,
+    "strong"
+   ],
+   [
+    "bon:cervical_vertebra",
+    "weak",
+    0.7,
+    "strong"
+   ]
+  ],
+  "alike": [
+   "nk_ordinary_long",
+   "nk_worn",
+   "nk_infection"
+  ],
+  "src": [
+   [
+    "Commentary on the NICE guideline for metastatic spinal cord compression, 2024",
+    "https://pubmed.ncbi.nlm.nih.gov/38216346/"
+   ]
+  ]
+ },
+ {
+  "id": "nk_lump",
+  "n": "Neck lump that does not go away",
+  "med": "Persistent neck mass, possible cancer",
+  "area": "neck",
+  "st": [
+   "org:cervical_lymph_node",
+   "org:throat"
+  ],
+  "kind": "tumour",
+  "freq": 1.5,
+  "who": {
+   "child": 0.15,
+   "teen": 0.3,
+   "young": 0.4,
+   "mid": 0.9,
+   "fifty": 1.6,
+   "old": 1.8,
+   "f": 0.65
+  },
+  "risk": {
+   "ge.smoke": 2.6,
+   "ge.cancer": 4
+  },
+  "where": {
+   "neck:front": 0.86,
+   "throat": 0.26,
+   "jaw": 0.22,
+   "collarbone": 0.1
+  },
+  "f": {
+   "si.lump": 0.96,
+   "si.swell": 0.42,
+   "si.warm": 0.02,
+   "si.red": 0.02,
+   "si.fullfree": 0.74,
+   "si.short": 0.07,
+   "si.muscle": 0.04,
+   "fe.nopain": 0.72,
+   "fe.ache": 0.18,
+   "fe.pressure": 0.24,
+   "fe.sharp": 0.04,
+   "wo.press": 0.14,
+   "wo.turnneck": 0.08,
+   "wo.chew": 0.1,
+   "wo.nothing": 0.4,
+   "on.gradual": 0.72,
+   "on.ill": 0.07,
+   "on.fall": 0.0,
+   "on.sudden": 0.1,
+   "ti.new": 0.06,
+   "ti.weeks": 0.52,
+   "ti.long": 0.42,
+   "ti.constant": 0.62,
+   "ti.worsening": 0.52,
+   "ti.improving": 0.03,
+   "sp.jaw": 0.18,
+   "sp.both": 0.08,
+   "ge.weightloss": 0.2,
+   "ge.nightsweat": 0.14,
+   "ge.tired": 0.24,
+   "ge.fever": 0.06
+  },
+  "tests": [],
+  "urgent": 2,
+  "why": "A firm neck lump that stays longer than two to three weeks, most of all when it does not hurt, must be looked at by a doctor. Many turn out harmless, some do not.",
+  "time": [
+   2,
+   52
+  ],
+  "helps": [
+   [
+    "doctor",
+    1.0,
+    "strong"
+   ],
+   [
+    "watch",
+    -0.6,
+    "strong"
+   ],
+   [
+    "press",
+    -0.3,
+    "expert"
+   ],
+   [
+    "medicine",
+    0.0,
+    "against"
+   ],
+   [
+    "smoke_stop",
+    0.3,
+    "moderate"
+   ]
+  ],
+  "avoid": [
+   "Waiting another month",
+   "Antibiotics just to see, without signs of infection"
+  ],
+  "knock": [
+   [
+    "sys:immune",
+    "weak",
+    0.2,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "nk_gland",
+   "nk_thyroid",
+   "nk_scm"
+  ],
+  "src": [
+   [
+    "Clinical Practice Guideline: Evaluation of the Neck Mass in Adults, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/28891406/"
+   ]
+  ]
+ },
+ {
+  "id": "nk_upper_loose",
+  "n": "Loose joints at the top neck",
+  "med": "Upper cervical (atlantoaxial) instability",
+  "area": "neck",
+  "st": [
+   "jnt:atlantoaxial",
+   "lig:transverse_atlas",
+   "lig:alar"
+  ],
+  "kind": "ligament",
+  "freq": 0.6,
+  "who": {
+   "child": 0.5,
+   "teen": 0.8,
+   "young": 1.0,
+   "mid": 1.1,
+   "fifty": 1.2,
+   "old": 1.0,
+   "f": 1.4
+  },
+  "risk": {
+   "ge.steroid": 5,
+   "ge.rash": 2,
+   "ge.family": 2
+  },
+  "where": {
+   "skullbase": 0.88,
+   "neck:back": 0.5,
+   "head": 0.36
+  },
+  "f": {
+   "fe.loose": 0.45,
+   "fe.heavy": 0.52,
+   "fe.click": 0.45,
+   "fe.electric": 0.24,
+   "fe.tingle": 0.36,
+   "fe.numb": 0.24,
+   "fe.sharp": 0.36,
+   "fe.weak": 0.32,
+   "wo.lookdown": 0.72,
+   "wo.turnneck": 0.6,
+   "wo.car": 0.24,
+   "wo.press": 0.36,
+   "wo.sit": 0.46,
+   "si.hyper": 0.45,
+   "si.fullfree": 0.46,
+   "si.short": 0.36,
+   "si.stuck": 0.08,
+   "sp.head": 0.66,
+   "sp.both": 0.62,
+   "sp.stock": 0.16,
+   "sp.many": 0.52,
+   "be.support": 0.58,
+   "be.lie": 0.6,
+   "ge.dizzy": 0.36,
+   "ge.unsteady": 0.36,
+   "ge.clumsy": 0.3,
+   "ge.vision": 0.05,
+   "on.fall": 0.24,
+   "on.gradual": 0.55,
+   "ti.long": 0.75,
+   "ti.new": 0.08,
+   "ti.worsening": 0.4
+  },
+  "tests": [],
+  "urgent": 2,
+  "why": "The bands that hold the top two neck bones together are too loose, mostly with long-standing rheumatoid arthritis, very bendy joints or after an accident. A doctor should check it before any neck treatment.",
+  "time": [
+   12,
+   104
+  ],
+  "helps": [
+   [
+    "doctor",
+    0.95,
+    "strong"
+   ],
+   [
+    "brace",
+    0.25,
+    "weak"
+   ],
+   [
+    "hold",
+    0.25,
+    "weak"
+   ],
+   [
+    "control",
+    0.3,
+    "weak"
+   ],
+   [
+    "surgery",
+    0.5,
+    "moderate"
+   ],
+   [
+    "medicine",
+    0.4,
+    "moderate"
+   ],
+   [
+    "manip",
+    -1.0,
+    "expert"
+   ],
+   [
+    "traction",
+    -0.6,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Thrusts and end-range neck stretches",
+   "Trying loose-neck tests at home"
+  ],
+  "knock": [
+   [
+    "mus:rectus_posterior_major_capitis",
+    "overload",
+    0.45,
+    "weak"
+   ],
+   [
+    "nk_cord_slow",
+    "raises",
+    0.25,
+    "moderate"
+   ],
+   [
+    "hd_neck",
+    "raises",
+    0.35,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "nk_deep_weak",
+   "hd_neck",
+   "nk_whip_long",
+   "nk_cord_slow"
+  ],
+  "src": [
+   [
+    "Rheumatoid arthritis in the cervical spine, updated review, 2026",
+    "https://pubmed.ncbi.nlm.nih.gov/42292559/"
+   ],
+   [
+    "Systematic review of accuracy and safety of the Sharp-Purser test, 2020",
+    "https://pubmed.ncbi.nlm.nih.gov/31526113/"
+   ]
+  ]
+ },
+ {
+  "id": "nk_longus_calc",
+  "n": "Chalk flare deep in front neck",
+  "med": "Acute calcific tendinitis of the longus colli",
+  "area": "neck",
+  "st": [
+   "ten:longus_colli"
+  ],
+  "kind": "tendon",
+  "freq": 0.3,
+  "who": {
+   "child": 0.0,
+   "teen": 0.1,
+   "young": 0.9,
+   "mid": 1.9,
+   "fifty": 1.3,
+   "old": 0.3
+  },
+  "risk": {},
+  "where": {
+   "throat": 0.55,
+   "neck:front": 0.52,
+   "neck:back": 0.55,
+   "skullbase": 0.2
+  },
+  "f": {
+   "wo.turnneck": 0.88,
+   "wo.lookup": 0.66,
+   "wo.lookdown": 0.52,
+   "wo.everything": 0.5,
+   "wo.chew": 0.24,
+   "wo.press": 0.36,
+   "si.short": 0.86,
+   "si.stuck": 0.34,
+   "si.fullfree": 0.04,
+   "si.lump": 0.01,
+   "si.swell": 0.05,
+   "si.muscle": 0.26,
+   "fe.severe": 0.6,
+   "fe.stiff": 0.82,
+   "fe.sharp": 0.5,
+   "fe.tingle": 0.02,
+   "on.sudden": 0.62,
+   "on.woke": 0.26,
+   "on.ill": 0.08,
+   "on.fall": 0.03,
+   "on.gradual": 0.1,
+   "ti.new": 0.96,
+   "ti.long": 0.0,
+   "ti.before": 0.04,
+   "ti.night": 0.5,
+   "ti.constant": 0.45,
+   "ge.fever": 0.3,
+   "ge.headnew": 0.24,
+   "sp.head": 0.3,
+   "sp.both": 0.6,
+   "sp.deep": 0.6,
+   "be.antiinf": 0.66
+  },
+  "tests": [],
+  "urgent": 2,
+  "why": "A small chalk spot in a deep front neck muscle dissolves and causes a hot flare. Swallowing hurts and the neck locks, but it settles in about two weeks once an infection is ruled out.",
+  "time": [
+   1,
+   3
+  ],
+  "helps": [
+   [
+    "doctor",
+    0.8,
+    "expert"
+   ],
+   [
+    "antiinf",
+    0.75,
+    "weak"
+   ],
+   [
+    "watch",
+    0.6,
+    "weak"
+   ],
+   [
+    "rest_short",
+    0.3,
+    "expert"
+   ],
+   [
+    "brace",
+    0.1,
+    "expert"
+   ],
+   [
+    "manip",
+    -0.5,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Assuming it is harmless when you have fever or cannot swallow"
+  ],
+  "knock": [
+   [
+    "mus:longus_colli",
+    "weak",
+    0.4,
+    "expert"
+   ]
+  ],
+  "alike": [
+   "nk_wry",
+   "nk_infection",
+   "hd_meningitis",
+   "nk_thyroid"
+  ],
+  "src": [
+   [
+    "Acute calcific tendonitis of the longus colli muscle, case series and review, 2026",
+    "https://pubmed.ncbi.nlm.nih.gov/42842220/"
+   ],
+   [
+    "Longus colli calcific tendinitis, cases and review of literature, 2026",
+    "https://pubmed.ncbi.nlm.nih.gov/41410695/"
+   ]
+  ]
+ },
+ {
+  "id": "nk_crowned",
+  "n": "Crystal flare at top of neck",
+  "med": "Crowned dens syndrome (calcium crystal arthritis)",
+  "area": "neck",
+  "st": [
+   "jnt:atlantoaxial",
+   "lig:transverse_atlas"
+  ],
+  "kind": "metabolic",
+  "freq": 0.6,
+  "who": {
+   "child": 0.0,
+   "teen": 0.0,
+   "young": 0.02,
+   "mid": 0.1,
+   "fifty": 0.7,
+   "old": 4.7,
+   "f": 1.1
+  },
+  "risk": {
+   "ge.gout": 2,
+   "ge.thyroid": 1.3
+  },
+  "where": {
+   "skullbase": 0.66,
+   "neck:back": 0.76,
+   "head": 0.3
+  },
+  "f": {
+   "wo.turnneck": 0.93,
+   "wo.lookup": 0.62,
+   "wo.lookdown": 0.56,
+   "wo.everything": 0.6,
+   "wo.press": 0.52,
+   "si.short": 0.93,
+   "si.stuck": 0.55,
+   "si.fullfree": 0.02,
+   "fe.severe": 0.68,
+   "fe.stiff": 0.88,
+   "fe.sharp": 0.55,
+   "fe.grind": 0.12,
+   "on.sudden": 0.7,
+   "on.woke": 0.35,
+   "on.gradual": 0.08,
+   "on.fall": 0.05,
+   "on.ill": 0.1,
+   "ti.new": 0.94,
+   "ti.before": 0.24,
+   "ti.night": 0.6,
+   "ti.constant": 0.52,
+   "ti.mornlong": 0.35,
+   "ge.fever": 0.62,
+   "ge.headnew": 0.42,
+   "ge.vision": 0.01,
+   "sp.head": 0.52,
+   "sp.both": 0.66,
+   "sp.many": 0.3,
+   "be.antiinf": 0.68,
+   "be.heat": 0.12
+  },
+  "tests": [],
+  "urgent": 2,
+  "why": "Calcium crystals flare up around the top neck joint, like gout. It brings sudden neck pain and often fever, so it is easily mistaken for meningitis and needs a doctor within a day.",
+  "time": [
+   1,
+   4
+  ],
+  "helps": [
+   [
+    "doctor",
+    0.95,
+    "moderate"
+   ],
+   [
+    "antiinf",
+    0.75,
+    "weak"
+   ],
+   [
+    "medicine",
+    0.7,
+    "weak"
+   ],
+   [
+    "rest_short",
+    0.3,
+    "expert"
+   ],
+   [
+    "manip",
+    -0.9,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Assuming it is only a stiff neck when you have fever"
+  ],
+  "knock": [
+   [
+    "jnt:atlantoaxial",
+    "stiff",
+    0.4,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "hd_meningitis",
+   "nk_wry",
+   "nk_infection",
+   "nk_fracture_old"
+  ],
+  "src": [
+   [
+    "Clinical features and diagnostic challenges in crowned dens syndrome, meta-analysis, 2025",
+    "https://pubmed.ncbi.nlm.nih.gov/40278908/"
+   ]
+  ]
+ },
+ {
+  "id": "nk_child_lock",
+  "n": "Child with a locked, tilted neck",
+  "med": "Atlantoaxial rotatory subluxation in a child",
+  "area": "neck",
+  "st": [
+   "jnt:atlantoaxial",
+   "mus:sternocleidomastoid"
+  ],
+  "kind": "joint",
+  "freq": 0.6,
+  "who": {
+   "child": 18,
+   "teen": 4,
+   "young": 0.05,
+   "mid": 0.01,
+   "fifty": 0.0,
+   "old": 0.0
+  },
+  "risk": {
+   "on.surgery": 4
+  },
+  "where": {
+   "neck:back": 0.66,
+   "skullbase": 0.42,
+   "neck:front": 0.24
+  },
+  "f": {
+   "on.ill": 0.42,
+   "on.fall": 0.36,
+   "on.woke": 0.26,
+   "on.sudden": 0.36,
+   "on.child": 0.02,
+   "on.gradual": 0.05,
+   "si.shape": 0.72,
+   "si.stuck": 0.76,
+   "si.short": 0.94,
+   "si.fullfree": 0.02,
+   "si.lump": 0.08,
+   "si.muscle": 0.36,
+   "wo.turnneck": 0.93,
+   "wo.everything": 0.4,
+   "wo.press": 0.45,
+   "fe.sharp": 0.56,
+   "fe.nopain": 0.08,
+   "fe.severe": 0.3,
+   "fe.tingle": 0.03,
+   "sp.both": 0.06,
+   "sp.head": 0.2,
+   "ti.new": 0.72,
+   "ti.weeks": 0.26,
+   "ti.constant": 0.6,
+   "ti.improving": 0.14,
+   "ti.before": 0.05,
+   "ge.fever": 0.22,
+   "be.support": 0.36,
+   "be.heat": 0.2
+  },
+  "tests": [],
+  "urgent": 2,
+  "why": "After a cold, an ear or throat operation or a tumble, the top two neck bones can stay stuck in a turned position. Seen early, simple treatment usually works.",
+  "time": [
+   1,
+   8
+  ],
+  "helps": [
+   [
+    "doctor",
+    0.95,
+    "moderate"
+   ],
+   [
+    "brace",
+    0.55,
+    "weak"
+   ],
+   [
+    "painkill",
+    0.35,
+    "weak"
+   ],
+   [
+    "heat",
+    0.15,
+    "expert"
+   ],
+   [
+    "traction",
+    0.35,
+    "weak"
+   ],
+   [
+    "watch",
+    -0.2,
+    "weak"
+   ],
+   [
+    "manip",
+    -0.9,
+    "expert"
+   ],
+   [
+    "surgery",
+    0.15,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Turning the head back by force",
+   "Waiting longer than a few days"
+  ],
+  "knock": [
+   [
+    "mus:sternocleidomastoid",
+    "tight",
+    0.55,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "nk_wry",
+   "nk_baby_tilt",
+   "nk_gland",
+   "Brain tumour in a child"
+  ],
+  "src": [
+   [
+    "Torticollis with atlantoaxial rotatory subluxation in children, clinical review, 2024",
+    "https://pubmed.ncbi.nlm.nih.gov/38657679/"
+   ]
+  ]
+ }
+]

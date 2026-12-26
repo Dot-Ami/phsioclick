@@ -1,0 +1,709 @@
+[
+ {
+  "id": "PMC10252713",
+  "title": "Physiotherapy Screening for Referral of a Patient with Peripheral Arterial Disease Masquerading as Sciatica: A Case Report",
+  "year": 2023,
+  "lic": "CC BY",
+  "area": "lower leg",
+  "age": 67,
+  "sex": "m",
+  "who": [
+   "wh.old",
+   "ge.diabetes",
+   "ge.smoke",
+   "wh.inactive"
+  ],
+  "where": {
+   "calves": 1,
+   "tibialis": 1,
+   "kneeback": 1,
+   "feet": 1
+  },
+  "side": "right",
+  "yes": [
+   "on.gradual",
+   "ti.long",
+   "ti.worsening",
+   "fe.burn",
+   "fe.tingle",
+   "wo.walk",
+   "si.pale",
+   "fe.cold",
+   "si.skin",
+   "sp.belowknee",
+   "sp.foottop",
+   "sp.backthigh",
+   "ge.diabetes",
+   "ge.smoke",
+   "ti.constant",
+   "si.legraise",
+   "si.slump"
+  ],
+  "no": [
+   "ti.night",
+   "fe.weak",
+   "si.wkfootup",
+   "on.fall"
+  ],
+  "text": "A sixty-seven-year-old man who smokes and has diabetes has had burning, tingling pain in his right leg for a year. It began behind the knee and spread down the shin to the toes. It moves about and changes in strength, and even at rest it is six out of ten. Walking makes it worse, so he does barely a thousand steps a day. He also has some low back pain, and was told his back was pinching the nerves in both legs; injections there helped the left leg but not the right. The skin on the right shin and foot has become thin and pale, and that foot feels colder than the other. He had heart surgery and a blood vessel repair before.",
+  "dx": "Blocked leg artery (peripheral artery disease with femoral artery occlusion)",
+  "accept": [
+   "peripheral arterial disease",
+   "femoral artery occlusion",
+   "limb ischemia",
+   "intermittent claudication",
+   "poor circulation in the leg"
+  ],
+  "group": "blood vessel problem of the leg",
+  "how": "Weak pulses and leg pressures, then Doppler ultrasound",
+  "urgent": 3,
+  "ordinary": false,
+  "first_wrong": "sciatica on both sides from the low back",
+  "fix": "He was sent to a vessel surgeon; he refused another operation and got medicines to open the vessels.",
+  "weeks": null
+ },
+ {
+  "id": "PMC10279937",
+  "title": "Abdominal aortic aneurysm presenting to the orthopedic clinic as posterior hip and low back pain",
+  "year": 2023,
+  "lic": "CC BY",
+  "area": "low back",
+  "age": 70,
+  "sex": "m",
+  "who": [
+   "wh.old",
+   "ge.diabetes"
+  ],
+  "where": {
+   "sacrum": 1,
+   "gluteal-maximus": 1,
+   "lower-back": 1
+  },
+  "side": "right",
+  "yes": [
+   "ti.new",
+   "on.load",
+   "wo.walk",
+   "si.limp",
+   "si.fullfree",
+   "sp.buttock",
+   "ge.diabetes",
+   "on.gradual"
+  ],
+  "no": [
+   "on.fall",
+   "ge.bellypain",
+   "ge.fever",
+   "ge.dizzy",
+   "ge.headnew",
+   "fe.numb",
+   "fe.weak",
+   "sp.belowknee",
+   "ge.smoke",
+   "si.stuck"
+  ],
+  "text": "A seventy-year-old man went for a long walk on a holiday three days ago, and since then the back of his right hip and the low back on that side hurt. He did not fall. He limps badly on the right. One spot beside the base of the spine is sore to press, but the hip itself moves freely in every direction without much trouble. No numbness, no weakness, no pain down the leg. His belly does not hurt and he feels well otherwise. He has both hips replaced, high blood pressure, high cholesterol, diabetes, narrowed leg arteries, and had a heart bypass years ago. He is worried about the hip replacement.",
+  "dx": "Large abdominal aortic aneurysm",
+  "accept": [
+   "AAA",
+   "aortic aneurysm",
+   "aneurysm of the belly aorta"
+  ],
+  "group": "blood vessel problem in the belly felt in the back",
+  "how": "X-ray of the back showing the calcified outline of a 10 cm aorta, confirmed in hospital",
+  "urgent": 3,
+  "ordinary": false,
+  "first_wrong": null,
+  "fix": "He was sent straight to the emergency department for treatment of the aneurysm.",
+  "weeks": null
+ },
+ {
+  "id": "PMC13654623",
+  "title": "C5-Predominant Segmental Zoster Paresis Presenting With Right Shoulder Abduction Weakness Before Cutaneous Eruption: A Case Report",
+  "year": 2026,
+  "lic": "CC BY",
+  "area": "shoulder",
+  "age": 57,
+  "sex": "f",
+  "who": [
+   "wh.fifty",
+   "wh.female",
+   "ge.menopause"
+  ],
+  "where": {
+   "deltoid-lateral": 1,
+   "biceps": 1
+  },
+  "side": "right",
+  "yes": [
+   "on.sudden",
+   "ti.new",
+   "fe.severe",
+   "si.wkshoulder",
+   "si.wkbiceps",
+   "si.wktriceps",
+   "si.wkwrist",
+   "si.skin",
+   "sp.upperarm",
+   "si.activeonly",
+   "ge.headnew",
+   "fe.weak"
+  ],
+  "no": [
+   "on.fall",
+   "ge.fever",
+   "si.numbpatch"
+  ],
+  "text": "A fifty-seven-year-old woman got a strong pain in her right shoulder without any reason. Five days later she could no longer lift the arm out to the side. The arm can be lifted for her, but her own muscle will not do it. Bending and straightening the elbow and lifting the wrist are weaker too. Another three days later a crop of small blisters on red skin came up on the outside of the upper arm. The pain is nine out of ten. Since yesterday she also has a headache, but no fever and no stiff neck. Touch still feels normal on the arm.",
+  "dx": "Shingles with weakness of the shoulder (segmental zoster paresis, C5)",
+  "accept": [
+   "herpes zoster radiculitis",
+   "zoster paresis",
+   "shingles",
+   "C5 radiculopathy from herpes zoster",
+   "varicella zoster motor neuropathy"
+  ],
+  "group": "nerve root infection or inflammation of the arm",
+  "how": "Typical rash, MRI of the nerve roots and blood tests",
+  "urgent": 2,
+  "ordinary": false,
+  "first_wrong": null,
+  "fix": "Antiviral drip and two steroid courses; strength was normal after ten days and stayed normal at 26 days.",
+  "weeks": 4
+ },
+ {
+  "id": "PMC11302394",
+  "title": "Pulmonary Embolism Presenting As Shoulder and Back Pain: A Case Report",
+  "year": 2024,
+  "lic": "CC BY",
+  "area": "shoulder",
+  "age": 70,
+  "sex": "f",
+  "who": [
+   "wh.old",
+   "wh.female"
+  ],
+  "where": {
+   "back-infraspinatus": 1,
+   "deltoid-posterior": 1,
+   "trap-middle": 1
+  },
+  "side": "left",
+  "yes": [
+   "ti.new",
+   "ti.worsening",
+   "fe.sharp",
+   "fe.severe",
+   "on.surgery",
+   "ge.clot",
+   "si.fullfree",
+   "be.nothing",
+   "on.sudden",
+   "wo.press"
+  ],
+  "no": [
+   "on.fall",
+   "ge.breathless",
+   "ge.fever",
+   "wo.breath",
+   "si.swell",
+   "sp.moves",
+   "si.bruise",
+   "wo.cough"
+  ],
+  "text": "A seventy-year-old woman has had sharp pain in the left shoulder and the left side of her upper back for three days, and since last night it is ten out of ten. She did not hurt herself. At first painkillers took the edge off; now even the highest dose does nothing and she cannot lie still. The shoulder looks normal and moves all the way. The back of her ribs is sore when pressed deeply. She is not short of breath, does not cough, has no fever, and breathing in does not stab. Her legs are not swollen. Two weeks ago she had keyhole surgery for a stomach hernia and went home after two days.",
+  "dx": "Pulmonary embolism with lung infarction",
+  "accept": [
+   "pulmonary embolism",
+   "blood clot in the lung",
+   "lung clot",
+   "pulmonary infarction"
+  ],
+  "group": "clot or lung problem felt in the shoulder and back",
+  "how": "CT of the lung vessels",
+  "urgent": 3,
+  "ordinary": false,
+  "first_wrong": "chest infection",
+  "fix": "Blood thinners, oxygen and antibiotics. She improved and went home on three months of blood thinner.",
+  "weeks": 12
+ },
+ {
+  "id": "PMC12499950",
+  "title": "When Patient and Clinician Miss the Signal: A Delayed Diagnosis of Pancoast Tumor",
+  "year": 2025,
+  "lic": "CC BY",
+  "area": "shoulder",
+  "age": 49,
+  "sex": "m",
+  "who": [
+   "wh.mid",
+   "ge.smoke"
+  ],
+  "where": {
+   "deltoid-lateral": 1,
+   "armpit": 1
+  },
+  "side": "right",
+  "yes": [
+   "on.gradual",
+   "ti.long",
+   "ti.worsening",
+   "ti.night",
+   "be.nothing",
+   "ge.smoke",
+   "ge.weightloss",
+   "fe.weak",
+   "sp.belowelbow",
+   "fe.sharp",
+   "ti.constant",
+   "ge.fever",
+   "ge.breathless",
+   "fe.severe"
+  ],
+  "no": [
+   "wo.overhead",
+   "fe.numb",
+   "si.lump"
+  ],
+  "text": "A forty-nine-year-old man who smokes a pack a day has had pain in his right shoulder for eight months. Moving the arm makes no difference to it. Because he once had elbow tendon trouble on that side, it was put down to the same thing; anti-inflammatory tablets, injections and physiotherapy did nothing. It has grown steadily stronger, now wakes him every night, stabs down the arm, and strong painkillers fail. The arm has become weak. He has become extremely thin, is short of breath, and lately feels feverish. The side of the chest under the arm hurts when tapped.",
+  "dx": "Lung cancer at the top of the lung (Pancoast tumour)",
+  "accept": [
+   "Pancoast tumor",
+   "superior sulcus tumour",
+   "apical lung cancer",
+   "lung adenocarcinoma"
+  ],
+  "group": "tumour felt as shoulder pain",
+  "how": "Chest X-ray, CT and biopsy",
+  "urgent": 3,
+  "ordinary": false,
+  "first_wrong": "tendon trouble of the shoulder",
+  "fix": "Pain relief and antibiotics; he died 12 days after the diagnosis. The delay was the lesson of the report.",
+  "weeks": null
+ },
+ {
+  "id": "PMC13179641",
+  "title": "Shoulder Pain in a 33-Year-Old Male Found to Have Multiple Myeloma",
+  "year": 2026,
+  "lic": "CC BY",
+  "area": "shoulder",
+  "age": 33,
+  "sex": "m",
+  "who": [
+   "wh.young"
+  ],
+  "where": {
+   "collarbone": 1,
+   "hipfront": 1,
+   "ribs": 1
+  },
+  "side": "right",
+  "yes": [
+   "ti.weeks",
+   "sp.many",
+   "ge.tired",
+   "si.lump",
+   "si.bony",
+   "si.muscle",
+   "ti.worsening"
+  ],
+  "no": [
+   "ge.nightsweat",
+   "ge.weightloss",
+   "on.fall",
+   "ge.smoke"
+  ],
+  "text": "A healthy thirty-three-year-old man has had pain in his right shoulder and his right hip for two and a half months. Two weeks after it began he was checked, the X-rays were called normal, and he was given a muscle relaxant. It did not go away. Now he is also worn out all the time, which is new for him. The front of his chest on the right and the front of the hip are sore to press, and moving the hip hurts. He has also found a hard bump on his right collarbone. He does not sweat at night, has not lost weight, does not smoke or drink.",
+  "dx": "Multiple myeloma with bone lesions",
+  "accept": [
+   "multiple myeloma",
+   "plasma cell cancer",
+   "blood cancer in the bones",
+   "plasmacytoma"
+  ],
+  "group": "cancer in the bone",
+  "how": "Blood protein tests, CT, MRI and bone marrow biopsy",
+  "urgent": 2,
+  "ordinary": false,
+  "first_wrong": "muscle pain",
+  "fix": "Cancer drugs and radiation to the pelvis; in partial remission three months later.",
+  "weeks": 13
+ },
+ {
+  "id": "PMC6366376",
+  "title": "Acute Lymphoblastic Leukemia Presenting Solely as Low Back Pain",
+  "year": 2019,
+  "lic": "CC BY",
+  "area": "low back",
+  "age": 23,
+  "sex": "m",
+  "who": [
+   "wh.young"
+  ],
+  "where": {
+   "sacrum": 1,
+   "lower-back": 1
+  },
+  "side": "left",
+  "yes": [
+   "on.woke",
+   "ti.new",
+   "ti.worsening",
+   "fe.severe",
+   "sp.backthigh",
+   "sp.belowknee",
+   "wo.walk",
+   "si.bony",
+   "ge.badeating",
+   "be.antiinf"
+  ],
+  "no": [
+   "on.fall",
+   "ge.bladder",
+   "ge.saddle",
+   "ge.fever",
+   "ge.weightloss",
+   "fe.weak",
+   "ge.bellypain"
+  ],
+  "text": "A twenty-three-year-old man woke five days ago with pain in his low back that ran into both legs. With strong tablets he could go back to work at first, but it has got worse each day. Now it mostly goes down the left leg and he has trouble walking; it is about eight out of ten. The sorest spot is on the bone beside the base of the spine on the left, and even a light push there is too much. He had no injury. He passes urine normally and has no numbness between the legs. No fever, no weight loss, but he eats less because of the pain. His legs are strong.",
+  "dx": "Acute lymphoblastic leukaemia",
+  "accept": [
+   "acute leukemia",
+   "ALL",
+   "blood cancer",
+   "leukaemia with bone pain"
+  ],
+  "group": "cancer of the blood or bone",
+  "how": "Blood smear and specialist work-up",
+  "urgent": 3,
+  "ordinary": false,
+  "first_wrong": "sciatic nerve pain",
+  "fix": "Chemotherapy; in remission two years later.",
+  "weeks": 104
+ },
+ {
+  "id": "PMC13662665",
+  "title": "Acute Groin Pain Revealing Acquired Hemophilia A: A Case Report of Spontaneous Iliopsoas Hematoma",
+  "year": 2026,
+  "lic": "CC BY",
+  "area": "hip",
+  "age": 60,
+  "sex": "f",
+  "who": [
+   "wh.fifty",
+   "wh.female",
+   "ge.menopause"
+  ],
+  "where": {
+   "groin": 1,
+   "hipfront": 1
+  },
+  "side": "left",
+  "yes": [
+   "ti.new",
+   "ti.worsening",
+   "fe.severe",
+   "wo.everything",
+   "wo.walk",
+   "si.bruise",
+   "on.sudden",
+   "si.short"
+  ],
+  "no": [
+   "ge.bellypain",
+   "ge.fever",
+   "ge.thinner",
+   "si.lump",
+   "ge.family",
+   "fe.numb",
+   "fe.weak",
+   "ge.weightloss"
+  ],
+  "text": "A healthy sixty-year-old woman has pain in her left groin that has become terrible in the last twelve hours. Any movement of the hip hurts, whether she does it or someone else does, and turning the leg inward is worst. She can hardly stand on it. The groin is very tender but there is no lump. Odd things happened in the past month: she strained a calf, then rolled her ankle slightly, and a week ago her whole left forearm turned black and blue though she had not knocked it. She takes no blood thinners, never bled easily before, and nobody in her family does.",
+  "dx": "Bleeding into the iliopsoas muscle from acquired haemophilia",
+  "accept": [
+   "iliopsoas hematoma",
+   "psoas haematoma",
+   "acquired hemophilia A",
+   "spontaneous muscle bleed"
+  ],
+  "group": "bleeding problem in a hip muscle",
+  "how": "Blood clotting tests, ultrasound and CT",
+  "urgent": 3,
+  "ordinary": false,
+  "first_wrong": null,
+  "fix": "The bleeding vessel was treated and medicine for the clotting fault given; the groin pain cleared. The clotting fault came back later and needed more treatment.",
+  "weeks": null
+ },
+ {
+  "id": "PMC8478257",
+  "title": "Guillain-Barré Syndrome Presenting as an Acute Back Pain",
+  "year": 2021,
+  "lic": "CC BY",
+  "area": "low back",
+  "age": 57,
+  "sex": "m",
+  "who": [
+   "wh.fifty"
+  ],
+  "where": {
+   "lower-back": 1,
+   "quad-rectus-femoris": 1,
+   "hamstring-semitendinosus": 1
+  },
+  "side": "both",
+  "yes": [
+   "ti.new",
+   "fe.sharp",
+   "sp.both",
+   "on.ill",
+   "ge.tired",
+   "ge.weightloss",
+   "fe.tingle",
+   "ge.bothlegs",
+   "fe.weak",
+   "ti.worsening",
+   "sp.belowknee",
+   "ge.dizzy",
+   "on.sudden",
+   "sp.many"
+  ],
+  "no": [
+   "ge.saddle",
+   "ge.bladder",
+   "ge.fever",
+   "ge.nightsweat",
+   "ge.rash",
+   "si.numbpatch",
+   "on.fall"
+  ],
+  "text": "A fifty-seven-year-old man has had a sharp pain in his low back for a week, shooting equally down both legs. He went to urgent care twice and got painkillers and muscle relaxants. He is also very tired, has lost about ten pounds, and his fingertips and lips tingle. When he stands up he feels light-headed. Both legs are getting weaker, day by day, equally on both sides, though he can still feel touch. He passes urine and stool normally and has no numbness between the legs. A few weeks earlier he had a cold.",
+  "dx": "Guillain-Barre syndrome",
+  "accept": [
+   "acute inflammatory demyelinating polyneuropathy",
+   "AIDP",
+   "acute polyneuropathy",
+   "inflammation of the nerves after an infection"
+  ],
+  "group": "nerve disease that spreads fast",
+  "how": "Spinal fluid test and nerve conduction tests",
+  "urgent": 3,
+  "ordinary": false,
+  "first_wrong": "muscle and nerve root pain of the back",
+  "fix": "Antibody drip (IVIg) over four days in intensive care; strength and then back pain improved.",
+  "weeks": null
+ },
+ {
+  "id": "PMC13696942",
+  "title": "Posterior Neck Pain as the Initial Manifestation of Giant Cell Arteritis: A Diagnostic Challenge",
+  "year": 2026,
+  "lic": "CC BY",
+  "area": "neck",
+  "age": 75,
+  "sex": "f",
+  "who": [
+   "wh.old",
+   "wh.female",
+   "ge.statin",
+   "ge.menopause"
+  ],
+  "where": {
+   "neck:back": 1,
+   "skullbase": 1
+  },
+  "side": "both",
+  "yes": [
+   "on.sudden",
+   "ti.weeks",
+   "ge.headnew",
+   "sp.head",
+   "ti.worsening",
+   "ge.statin"
+  ],
+  "no": [
+   "ge.vision",
+   "on.fall",
+   "wo.chew",
+   "fe.numb",
+   "fe.weak",
+   "sp.upperarm",
+   "ge.fever",
+   "ge.smoke",
+   "ti.before"
+  ],
+  "text": "A seventy-five-year-old woman has had pain at the back of her neck for two weeks, and for the last ten days a new headache at the back of the head that came on suddenly and keeps growing. The bones of her neck are very tender to touch. Nothing goes into her arms and nothing is numb or weak. She sees normally, chewing does not hurt, and combing her hair is not painful. She has not fallen and has no fever. At both temples the blood vessels feel thick, like cords, and no beat can be felt in them. She takes a cholesterol tablet and never had headaches like this.",
+  "dx": "Giant cell arteritis",
+  "accept": [
+   "temporal arteritis",
+   "cranial arteritis",
+   "GCA",
+   "large vessel vasculitis"
+  ],
+  "group": "inflamed blood vessels of the head and neck",
+  "how": "Ultrasound of the temple arteries, high inflammation in the blood and quick response to steroids",
+  "urgent": 3,
+  "ordinary": false,
+  "first_wrong": null,
+  "fix": "Steroids at once, then low-dose aspirin and bone protection. Headache and neck pain were gone at four weeks.",
+  "weeks": 4
+ },
+ {
+  "id": "PMC13222672",
+  "title": "Inferior ST-Segment Elevation Myocardial Infarction Presenting as Isolated Elbow Pain: A Case Report",
+  "year": 2026,
+  "lic": "CC BY",
+  "area": "elbow",
+  "age": 60,
+  "sex": "m",
+  "who": [
+   "wh.fifty"
+  ],
+  "where": {
+   "elbowtip": 1,
+   "elbow": 1
+  },
+  "side": "left",
+  "yes": [
+   "on.sudden",
+   "ti.new",
+   "sp.deep",
+   "sp.wide",
+   "ti.constant",
+   "wo.nothing",
+   "be.nothing",
+   "si.fullfree",
+   "fe.ache"
+  ],
+  "no": [
+   "on.fall",
+   "wo.press",
+   "ge.chestpress",
+   "ge.breathless",
+   "sp.jaw",
+   "si.swell",
+   "si.red",
+   "fe.numb",
+   "fe.tingle",
+   "ge.diabetes",
+   "ge.smoke",
+   "fe.sharp",
+   "ge.dizzy"
+  ],
+  "text": "A healthy sixty-year-old man has had a strange discomfort at the back of his left elbow for a few hours. It is deep, dull and hard to pin down. He has not hurt the arm. It stays the same whatever he does: moving, pressing and resting change nothing. The elbow looks normal, is not swollen or red, and bends and straightens fully. His hand feels and works as usual. He has no chest pain, is not sweaty or sick, and is not short of breath. He does not smoke and takes no medicines.",
+  "dx": "Heart attack (inferior STEMI) felt only in the elbow",
+  "accept": [
+   "myocardial infarction",
+   "STEMI",
+   "acute coronary syndrome",
+   "referred pain from the heart"
+  ],
+  "group": "heart problem felt in the arm",
+  "how": "ECG and troponin blood test",
+  "urgent": 3,
+  "ordinary": false,
+  "first_wrong": "muscle or joint pain of the arm",
+  "fix": "Transferred at once to the heart unit; later course not reported.",
+  "weeks": null
+ },
+ {
+  "id": "PMC12893026",
+  "title": "Psoas Abscess: A Possible Missed Diagnosis in the Emergency Department",
+  "year": 2026,
+  "lic": "CC BY",
+  "area": "hip",
+  "age": 78,
+  "sex": "f",
+  "who": [
+   "wh.old",
+   "wh.female",
+   "ge.cancer"
+  ],
+  "where": {
+   "hipfront": 1,
+   "groin": 1,
+   "lowbelly": 1
+  },
+  "side": "right",
+  "yes": [
+   "ge.fever",
+   "ti.new",
+   "ti.worsening",
+   "ge.bellypain",
+   "ge.urine",
+   "ge.cancer",
+   "ge.breathless"
+  ],
+  "no": [
+   "wo.press",
+   "on.fall",
+   "ge.chestpress"
+  ],
+  "text": "A woman in her late seventies with worn hips on both sides has had worsening pain in her right hip for several days. Unlike her usual hip pain, she feels ill with it: fever, a racing heart, a cough, and it burns when she passes urine. Pressing on the hip itself does not hurt. Two weeks ago she had some days of pain low in the belly with sickness, which went away with tablets from the pharmacy. She was given antibiotics for the chest three days ago but is getting worse, and now the right side of her lower belly is sore too. Years ago she was treated for cancer of the womb neck.",
+  "dx": "Psoas abscess",
+  "accept": [
+   "iliopsoas abscess",
+   "abscess of the hip flexor muscle",
+   "retroperitoneal abscess"
+  ],
+  "group": "deep infection near the hip",
+  "how": "CT and drainage of pus",
+  "urgent": 3,
+  "ordinary": false,
+  "first_wrong": "chest infection with known hip arthritis",
+  "fix": "About 150 ml of pus was drained and she could bend and stretch the hip at once; antibiotics, home on day seven.",
+  "weeks": 2
+ },
+ {
+  "id": "PMC13643888",
+  "title": "Effort-Related Upper Extremity Deep Vein Thrombosis: A Case Series of Three Patients With Paget-Schröetter Syndrome Managed in Acute Care Settings",
+  "year": 2026,
+  "lic": "CC BY",
+  "area": "arm",
+  "age": 27,
+  "sex": "m",
+  "who": [
+   "wh.young",
+   "wh.runner",
+   "wh.contact"
+  ],
+  "where": {
+   "elbowfront": 1,
+   "biceps": 1
+  },
+  "side": "right",
+  "yes": [
+   "ti.new",
+   "on.load",
+   "fe.heavy",
+   "fe.pressure",
+   "si.vein",
+   "ti.worsening"
+  ],
+  "no": [
+   "on.fall",
+   "si.swell",
+   "si.red",
+   "wo.press",
+   "fe.numb",
+   "fe.weak",
+   "ge.clot"
+  ],
+  "text": "A twenty-seven-year-old man who runs marathons and does Thai boxing had a hard training week. For three days now the front of his right elbow has been sore and the whole arm feels heavy and full, as if swollen, though when he compares the two arms he sees no real difference. It is not red and not tender. He was told he had strained a muscle. Two days later it has not eased, and the veins under the skin of that arm stand out more and more. His fingers feel normal and are strong. He did not fall.",
+  "dx": "Clot in the arm vein after effort (Paget-Schroetter syndrome)",
+  "accept": [
+   "upper extremity deep vein thrombosis",
+   "effort thrombosis",
+   "subclavian vein thrombosis",
+   "axillary vein thrombosis",
+   "venous thoracic outlet syndrome"
+  ],
+  "group": "clot in the arm",
+  "how": "D-dimer and ultrasound of the veins",
+  "urgent": 3,
+  "ordinary": false,
+  "first_wrong": "muscle strain",
+  "fix": "Blood thinner and no hard arm training; scan clear of clot at 18 months.",
+  "weeks": 78
+ }
+]

@@ -1,0 +1,630 @@
+[
+ {
+  "id": "PMC10748921",
+  "title": "Bilateral Freiberg disease in a young female dancer: A case report",
+  "year": 2023,
+  "lic": "CC BY-NC",
+  "area": "foot",
+  "age": 20,
+  "sex": "f",
+  "who": [
+   "wh.dancer"
+  ],
+  "where": {
+   "ballfoot": 1,
+   "toes": 1
+  },
+  "side": "right",
+  "yes": [
+   "on.gradual",
+   "on.load",
+   "on.repeat",
+   "ti.long",
+   "fe.ache",
+   "ti.constant",
+   "wo.walk",
+   "si.swell",
+   "wo.press",
+   "sp.both"
+  ],
+  "no": [
+   "on.fall",
+   "on.twist",
+   "ge.fever",
+   "ge.gout"
+  ],
+  "text": "A 20-year-old woman started going to dance class every evening eight months ago. For five months she has had pain in the front of her right foot, mainly where the second toe starts. It came on little by little, without any injury. It is a dull ache that never quite leaves and gets worse when she walks. Lately the same place on the left foot hurts too, but much less. Both feet are a bit swollen and sore to press there, the right more than the left. She is otherwise healthy.",
+  "dx": "Freiberg disease of the second toe joint",
+  "accept": [
+   "Freiberg infarction",
+   "osteonecrosis of the second metatarsal head",
+   "avascular necrosis of the metatarsal head"
+  ],
+  "group": "bone trouble at the base of the second toe",
+  "how": "X-ray and MRI",
+  "urgent": 1,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "Rest from dancing and tablets; free of pain after two and a half months, mild pain again once she went back to dancing.",
+  "weeks": 11
+ },
+ {
+  "id": "PMC13646539",
+  "title": "Blood Flow Restriction-Assisted Rehabilitation for Persistent Osgood-Schlatter Disease in an Adolescent Footballer: A Case Report with Isokinetic Evaluation",
+  "year": 2026,
+  "lic": "CC BY-NC",
+  "area": "knee",
+  "age": 15,
+  "sex": "m",
+  "who": [
+   "wh.kicker"
+  ],
+  "where": {
+   "kneebelow": 1
+  },
+  "side": "right",
+  "yes": [
+   "on.sprint",
+   "on.gradual",
+   "ti.weeks",
+   "ti.worsening",
+   "wo.kick",
+   "wo.run",
+   "si.bony",
+   "wo.press",
+   "be.rest",
+   "be.support"
+  ],
+  "no": [
+   "on.fall",
+   "si.swell",
+   "on.twist"
+  ],
+  "text": "A 15-year-old striker in a football club noticed pain at the front of his right knee when he kicked the ball. That was a few months ago. It was mild, so he put ice on it and kept playing just as hard, and over two months it rose from 3 to 6 out of 10. After a break he could jog for an hour without pain and played again with a rubber sleeve. Two weeks later it was back, now 7 out of 10. The sore place is the bony bump at the top of the shin, just under the knee. It is not swollen, and he never fell on it.",
+  "dx": "Osgood-Schlatter disease",
+  "accept": [
+   "Osgood Schlatter",
+   "tibial tubercle apophysitis",
+   "tibial tuberosity traction apophysitis"
+  ],
+  "group": "growth-related pain below the knee",
+  "how": "X-ray",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "A break from sport and step by step strength training with a pressure cuff; he went back to football.",
+  "weeks": 8
+ },
+ {
+  "id": "PMC12051653",
+  "title": "Saphenous nerve compression in the differential diagnosis of knee pain. Case study and a review of the literature",
+  "year": 2025,
+  "lic": "CC BY-NC-ND",
+  "area": "thigh",
+  "age": 17,
+  "sex": "m",
+  "who": [
+   "wh.kicker"
+  ],
+  "where": {
+   "kneein": 1,
+   "adductors": 1,
+   "shininner": 1
+  },
+  "side": "right",
+  "yes": [
+   "on.fall",
+   "ti.long",
+   "ti.constant",
+   "wo.straightknee",
+   "wo.walk",
+   "sp.shin",
+   "sp.belowknee",
+   "fe.numb",
+   "fe.tingle",
+   "wo.cold",
+   "si.tapnerve",
+   "wo.press",
+   "ti.before"
+  ],
+  "no": [
+   "be.antiinf",
+   "si.wkquad",
+   "si.wkfootup",
+   "si.legraise",
+   "be.rest"
+  ],
+  "text": "A 17-year-old ice hockey goalie has hurt his right knee several times over the years and it always healed. The last time, almost two years ago, he hurt the inner side, and this time the pain never left. It is now constant, runs from the inner knee down the inner front of the shin, and gets worse with sport and when he rests with the knee straight. Cold bothers it. The lower leg goes numb and tingles. Usual painkillers do nothing. Tapping the inner knee sends a tingle, but the worst spot is on the inner thigh, about halfway up. The leg is strong. He cannot play and even walking is hard.",
+  "dx": "Saphenous nerve trapped in the adductor canal of the thigh",
+  "accept": [
+   "saphenous nerve entrapment",
+   "saphenous neuropathy",
+   "adductor canal syndrome",
+   "saphenous nerve compression"
+  ],
+  "group": "pinched skin nerve on the inner side of the leg",
+  "how": "a numbing injection that eased it, and an operation",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": "pain from the old knee injuries",
+  "fix": "The nerve was freed in an operation; back in goal after three months and pain-free later on.",
+  "weeks": 12
+ },
+ {
+  "id": "PMC12422666",
+  "title": "Diagnostic Pitfalls: Anterior Tibial Stress Fracture in a Professional Football Player - A Case Report",
+  "year": 2025,
+  "lic": "CC BY-NC-SA",
+  "area": "shin",
+  "age": 26,
+  "sex": "m",
+  "who": [
+   "wh.kicker"
+  ],
+  "where": {
+   "tibialis": 1
+  },
+  "side": "both",
+  "yes": [
+   "on.gradual",
+   "ti.long",
+   "ti.worsening",
+   "ti.constant",
+   "ti.night",
+   "wo.run",
+   "sp.both",
+   "wo.press",
+   "si.bony"
+  ],
+  "no": [
+   "on.fall",
+   "be.antiinf",
+   "si.limp",
+   "fe.numb",
+   "fe.weak",
+   "si.crooked"
+  ],
+  "text": "A 26-year-old professional footballer has had pain at the front of both shins for four months. At first it was mild and only got worse while he played. Now it is there all the time on the left, disturbs his sleep and spoils his day; the right is only a little uncomfortable. He was not kicked and did not fall. Tablets and eight sessions of physiotherapy did not solve it. The middle of the left shin is slightly sore when pressed, the right is not. His legs look straight, he walks normally, and strength and feeling are fine.",
+  "dx": "Stress fracture at the front of the shin bone",
+  "accept": [
+   "anterior tibial stress fracture",
+   "tibial stress fracture",
+   "stress fracture of the tibia"
+  ],
+  "group": "overloaded shin bone",
+  "how": "X-ray and CT",
+  "urgent": 2,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "A metal rod was put into the shin bone, later on the other side too; back to competitive football at six months.",
+  "weeks": 26
+ },
+ {
+  "id": "PMC9793751",
+  "title": "Running on the Edge: Rupture of the Tibialis Anterior Muscle During an Ultramarathon",
+  "year": 2022,
+  "lic": "CC BY",
+  "area": "shin",
+  "age": 47,
+  "sex": "m",
+  "who": [
+   "wh.runner"
+  ],
+  "where": {
+   "tibialis": 1
+  },
+  "side": "left",
+  "yes": [
+   "on.pop",
+   "on.load",
+   "ti.weeks",
+   "si.bruise",
+   "fe.knot",
+   "ti.improving"
+  ],
+  "no": [
+   "on.fall",
+   "wo.press",
+   "si.wkfootup",
+   "si.limp",
+   "fe.numb",
+   "si.noload"
+  ],
+  "text": "A 47-year-old man who runs very long races felt a sudden snap at the front of his left lower leg. It was at kilometre 50, on a climb, and he still finished all 140 kilometres, only stopping more often. The next day there was a bruise over the front of the leg. That was four weeks ago. The pain has gone from 6 down to 3 out of 10, but it still bothers him. There is a firm, hard area in the flesh beside the shin bone that is not sore when pressed. He pulls the foot up with normal strength and walks normally. He had now and then had some pain in that place before.",
+  "dx": "Tear of the tibialis anterior muscle",
+  "accept": [
+   "tibialis anterior muscle rupture",
+   "tibialis anterior strain",
+   "shin muscle tear"
+  ],
+  "group": "torn muscle at the front of the lower leg",
+  "how": "ultrasound",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "Fifteen sessions of exercise treatment while he kept running; free of pain at about three months.",
+  "weeks": 13
+ },
+ {
+  "id": "PMC9125947",
+  "title": "Bilateral Lisfranc Injury in a Young Female: A Case Report",
+  "year": 2022,
+  "lic": "CC BY",
+  "area": "foot",
+  "age": 17,
+  "sex": "f",
+  "who": [],
+  "where": {
+   "foottop": 1,
+   "arch": 1
+  },
+  "side": "both",
+  "yes": [
+   "on.fall",
+   "ti.new",
+   "si.swell",
+   "wo.walk",
+   "wo.press",
+   "sp.both",
+   "si.short"
+  ],
+  "no": [
+   "on.twist",
+   "si.noload",
+   "on.gradual",
+   "ti.before"
+  ],
+  "text": "A 17-year-old girl fell down several steps and landed hard on both feet with the ankles bent up. She did not roll either ankle. She can stand and take steps, but it hurts. On both feet the top, inner part in the middle of the foot is clearly swollen, and it is sore when someone bends the foot. She can move the feet only a little on her own, and that hurts as well.",
+  "dx": "Lisfranc injury (broken and shifted midfoot joints) in both feet",
+  "accept": [
+   "Lisfranc fracture",
+   "tarsometatarsal joint injury",
+   "midfoot fracture dislocation",
+   "Lisfranc sprain"
+  ],
+  "group": "serious injury of the middle of the foot",
+  "how": "X-ray and CT",
+  "urgent": 3,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "Both feet were fixed with screws the next morning.",
+  "weeks": null
+ },
+ {
+  "id": "PMC12522052",
+  "title": "Ultrasound-Guided Manual Therapy for Limitation of Knee Flexion Due to Quadriceps Contusion With Heterotopic Ossification: A Case Report",
+  "year": 2025,
+  "lic": "CC BY",
+  "area": "thigh",
+  "age": 20,
+  "sex": "m",
+  "who": [
+   "wh.kicker"
+  ],
+  "where": {
+   "quad-rectus-femoris": 1
+  },
+  "side": "right",
+  "yes": [
+   "on.fall",
+   "ti.long",
+   "si.short",
+   "wo.bendknee",
+   "sp.finger",
+   "si.muscle",
+   "si.stretchhurt",
+   "fe.severe"
+  ],
+  "no": [
+   "on.gradual",
+   "ti.worsening",
+   "be.rest"
+  ],
+  "text": "A 20-year-old college footballer took an opponent's knee straight into the front of his right thigh in a match. It swelled and hurt badly. He rested and took tablets, but more than three months later the knee still does not bend all the way. Lying on his belly he gets the heel only a bit past a right angle. When he tries to go further, one deep spot in the front of the thigh hurts, up to 8 out of 10. At rest it no longer hurts. More weeks of rest did not bring the bending back.",
+  "dx": "Thigh bruise with new bone forming in the quadriceps (myositis ossificans)",
+  "accept": [
+   "myositis ossificans",
+   "heterotopic ossification of the quadriceps",
+   "quadriceps contusion",
+   "calcified thigh haematoma"
+  ],
+  "group": "deep thigh bruise that healed badly",
+  "how": "MRI and ultrasound",
+  "urgent": 1,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "Hands-on lifting and sliding of the tissue once a week and at home; full bending and running after a month, team training after two.",
+  "weeks": 9
+ },
+ {
+  "id": "PMC10031377",
+  "title": "Educational Case: Gout",
+  "year": 2023,
+  "lic": "CC BY-NC-ND",
+  "area": "foot",
+  "age": 52,
+  "sex": "m",
+  "who": [],
+  "where": {
+   "bigtoe": 1,
+   "knees": 1
+  },
+  "side": "both",
+  "yes": [
+   "on.sudden",
+   "ti.new",
+   "ti.comesgoes",
+   "ti.before",
+   "wo.touch",
+   "wo.press",
+   "si.swell",
+   "si.red",
+   "si.warm",
+   "si.short",
+   "ge.family",
+   "ge.heavy"
+  ],
+  "no": [
+   "on.fall",
+   "on.injection",
+   "ge.urine",
+   "si.skin",
+   "ge.smoke"
+  ],
+  "text": "A 52-year-old large man was fine until last night. He had been drinking at a bar, went to bed, and as soon as the sheet lay on his left knee it hurt terribly, and so did his right big toe. Both are now red, hot, swollen and extremely sore even to a light touch, and he can barely bend the knee. Over the last years his big toe has flared up like this now and then, always after a lot of alcohol, and ibuprofen settled it. He takes a water tablet for blood pressure. His family has the same kind of joint trouble. He did not hurt himself and has no wound.",
+  "dx": "Gout flare in the big toe and knee",
+  "accept": [
+   "gout",
+   "acute gouty arthritis",
+   "gout attack",
+   "podagra"
+  ],
+  "group": "inflamed joints from crystals",
+  "how": "joint fluid under the microscope",
+  "urgent": 2,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "Medicine to calm the flare, then a look at alcohol, food and the water tablet to prevent the next one.",
+  "weeks": null
+ },
+ {
+  "id": "PMC13745603",
+  "title": "Medial calcaneal neuropathic pain clinically diagnosed in a child initially considered to have Sever's disease: a case report",
+  "year": 2026,
+  "lic": "CC BY",
+  "area": "foot",
+  "age": 10,
+  "sex": "m",
+  "who": [],
+  "where": {
+   "heel": 1
+  },
+  "side": "right",
+  "yes": [
+   "on.gradual",
+   "ti.long",
+   "ti.worsening",
+   "wo.walk",
+   "fe.severe",
+   "wo.touch",
+   "wo.press",
+   "si.tapnerve",
+   "ge.bellypain"
+  ],
+  "no": [
+   "si.swell",
+   "si.pale",
+   "si.red"
+  ],
+  "text": "A 10-year-old boy fell and wore a cast on the left foot for a month. While that heel got better, his right heel began to hurt, and over the next year it only got worse. He was told it was growing pain of the heel and got a heel cup, stretches and tablets, without success. Now he cannot put the right heel down at all and walks on the front of the foot. Even stroking the heel with cotton hurts badly. Tapping just behind the inner ankle, near the big cord, sends a tingle to the heel. The skin looks normal, with no swelling or change of colour. He also has belly pain and misses school.",
+  "dx": "Nerve pain of the heel (medial calcaneal nerve)",
+  "accept": [
+   "medial calcaneal neuropathy",
+   "medial calcaneal nerve entrapment",
+   "heel nerve entrapment",
+   "neuropathic heel pain"
+  ],
+  "group": "heel pain from a nerve",
+  "how": "physical signs and strong relief from numbing injections at the nerve",
+  "urgent": 1,
+  "ordinary": true,
+  "first_wrong": "Sever's disease",
+  "fix": "Numbing injections at the nerve helped at once and the heel slowly recovered over about a year and a half.",
+  "weeks": 80
+ },
+ {
+  "id": "PMC10252713",
+  "title": "Physiotherapy Screening for Referral of a Patient with Peripheral Arterial Disease Masquerading as Sciatica: A Case Report",
+  "year": 2023,
+  "lic": "CC BY",
+  "area": "calf",
+  "age": 67,
+  "sex": "m",
+  "who": [
+   "ge.diabetes",
+   "ge.smoke",
+   "wh.inactive"
+  ],
+  "where": {
+   "calves": 1,
+   "kneeback": 1,
+   "tibialis": 1,
+   "foottop": 1
+  },
+  "side": "right",
+  "yes": [
+   "ti.long",
+   "ti.worsening",
+   "fe.burn",
+   "fe.tingle",
+   "wo.walk",
+   "wo.walkfar",
+   "sp.belowknee",
+   "sp.foottop",
+   "si.pale",
+   "fe.cold",
+   "si.skin",
+   "ge.smoke",
+   "ge.diabetes",
+   "ge.clot",
+   "si.slump",
+   "wo.bend",
+   "wo.arch"
+  ],
+  "no": [
+   "si.wkfootup",
+   "ti.night"
+  ],
+  "text": "A 67-year-old man was sent for exercise treatment because of pain in both legs that was blamed on his back. Injections into the back helped the left leg but not the right. For a year the right leg has burned and tingled, first behind the knee, then down the shin to the big toe. It is 6 out of 10 even at rest and he manages only about a thousand steps a day. Bending the back is stiff and sore. The right shin and foot are pale and cooler, with thin, brittle skin. His legs are strong. He smokes, has diabetes, hardly moves, has had a stroke, heart surgery and a clot behind the right knee.",
+  "dx": "Blocked leg artery (peripheral arterial disease)",
+  "accept": [
+   "peripheral arterial disease",
+   "femoral artery occlusion",
+   "limb ischaemia",
+   "peripheral vascular disease",
+   "claudication"
+  ],
+  "group": "poor blood flow to the leg",
+  "how": "missing pulses and blood pressure at the ankle, then Doppler ultrasound",
+  "urgent": 3,
+  "ordinary": false,
+  "first_wrong": "sciatica from the low back",
+  "fix": "Sent back to the blood vessel doctor at once; he refused another operation and got medicine to open the vessels.",
+  "weeks": null
+ },
+ {
+  "id": "PMC13581938",
+  "title": "Fulminant group A streptococcal necrotizing fasciitis presenting as severe calf pain after pharyngitis in an adolescent: a case report",
+  "year": 2026,
+  "lic": "CC BY",
+  "area": "calf",
+  "age": 17,
+  "sex": "f",
+  "who": [],
+  "where": {
+   "calves": 1
+  },
+  "side": "right",
+  "yes": [
+   "on.ill",
+   "ti.new",
+   "fe.severe",
+   "si.swell",
+   "wo.walk",
+   "wo.footup",
+   "wo.press",
+   "si.stretchhurt",
+   "ge.breathless",
+   "fe.tight"
+  ],
+  "no": [
+   "on.fall",
+   "si.red",
+   "si.skin",
+   "on.gradual",
+   "ge.fever"
+  ],
+  "text": "A 17-year-old girl, normally healthy, had a sore throat and a high temperature a few days ago, like her brother. That passed one or two days ago, but she keeps getting weaker. Now her right calf hurts so much that she can hardly walk. The calf is thicker than the other, firm and extremely sore, and nobody can bend the foot up because of the pain. The skin over it looks normal: not red, no blisters, no wound. She did not hurt the leg and was not bitten. She is restless and frightened, breathes fast, and her heart is racing.",
+  "dx": "Flesh-eating infection of the calf (necrotizing fasciitis from group A streptococcus)",
+  "accept": [
+   "necrotizing fasciitis",
+   "necrotising soft tissue infection",
+   "streptococcal toxic shock",
+   "group A streptococcal myositis"
+  ],
+  "group": "severe deep infection of the leg",
+  "how": "operation and bacteria culture",
+  "urgent": 3,
+  "ordinary": false,
+  "first_wrong": "blood clot in the leg",
+  "fix": "Repeated operations and intensive care; she could walk by herself again after two months.",
+  "weeks": 9
+ },
+ {
+  "id": "PMC13348602",
+  "title": "Atypical Presentation of MRSA Septic Arthritis with Concurrent Pyomyositis of the Calf Muscles in an Immunocompetent Adult",
+  "year": 2026,
+  "lic": "CC BY-NC",
+  "area": "knee",
+  "age": 36,
+  "sex": "m",
+  "who": [],
+  "where": {
+   "knees": 1
+  },
+  "side": "right",
+  "yes": [
+   "ti.new",
+   "si.swell",
+   "si.warm",
+   "si.short",
+   "fe.pressure"
+  ],
+  "no": [
+   "on.fall",
+   "on.twist",
+   "ge.fever",
+   "ge.tired",
+   "ge.weightloss"
+  ],
+  "text": "A 36-year-old healthy man has had a swollen right knee for four days. He did not bump or twist it. The knee is full and tight like a balloon, a little warm, and does not bend as far as it should. He feels well otherwise: he has no temperature, no chills and is not tired. He takes no medicine and has no other illness.",
+  "dx": "Joint infection of the knee with pus in the calf muscle",
+  "accept": [
+   "septic arthritis",
+   "septic knee",
+   "bacterial arthritis",
+   "MRSA septic arthritis",
+   "pyomyositis"
+  ],
+  "group": "infection in the knee",
+  "how": "bacteria found in fluid from the joint",
+  "urgent": 3,
+  "ordinary": false,
+  "first_wrong": null,
+  "fix": "Antibiotics into the vein, then an operation to drain the calf; full movement at four weeks.",
+  "weeks": 4
+ },
+ {
+  "id": "PMC9403697",
+  "title": "Femoral neck stress fracture and medial tibial stress syndrome following high intensity interval training: A case report and review of literature",
+  "year": 2022,
+  "lic": "CC BY-NC",
+  "area": "thigh",
+  "age": 26,
+  "sex": "f",
+  "who": [],
+  "where": {
+   "groin": 1,
+   "hipfront": 1,
+   "shininner": 1
+  },
+  "side": "right",
+  "yes": [
+   "on.gradual",
+   "on.load",
+   "ti.long",
+   "fe.severe",
+   "si.hipturnin",
+   "ti.worsening"
+  ],
+  "no": [
+   "on.fall",
+   "ge.thinbones",
+   "fe.weak"
+  ],
+  "text": "A 26-year-old woman did hard 45-minute interval classes five times a week. After some months the inner side of both shins hurt. Six weeks of rest did not cure it, and although she was told to stop she went on training. Half a year later she comes back because of very strong pain deep in the right groin. She did not fall. The hip bends well, but turning the leg inward is short and painful on that side. Her walk used to be normal, she is healthy, and her bones are of normal strength.",
+  "dx": "Stress fracture at the neck of the thigh bone",
+  "accept": [
+   "femoral neck stress fracture",
+   "hip stress fracture",
+   "proximal femur stress fracture"
+  ],
+  "group": "overloaded bone at the hip",
+  "how": "MRI",
+  "urgent": 3,
+  "ordinary": false,
+  "first_wrong": "shin splints only",
+  "fix": "Complete rest from training and physiotherapy; it healed without an operation.",
+  "weeks": null
+ }
+]

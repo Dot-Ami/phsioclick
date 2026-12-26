@@ -1,0 +1,530 @@
+[
+ {
+  "a": "aerobic",
+  "b": "strength",
+  "sign": -1,
+  "size": 0.43,
+  "unit": "d",
+  "real": "Adding cardio to lifting cost men 0.43 SD of leg strength gain and women nothing (0.08)",
+  "degree": "small",
+  "kind": "review",
+  "ev": "moderate",
+  "delay": 8.0,
+  "both": false,
+  "say": "Lots of cardio next to lifting can slow leg strength a little, mostly in men. For most people both together is best.",
+  "src": [
+   [
+    "Concurrent Strength and Endurance Training: A Systematic Review and Meta-Analysis on the Impact of Sex and Training Status, 2024",
+    "https://pubmed.ncbi.nlm.nih.gov/37847373/"
+   ],
+   [
+    "Concurrent training: a meta-analysis examining interference of aerobic and resistance exercises, 2012",
+    "https://pubmed.ncbi.nlm.nih.gov/22002517/"
+   ]
+  ]
+ },
+ {
+  "a": "aerobic",
+  "b": "muscle_growth",
+  "sign": -1,
+  "size": 0.38,
+  "unit": "d",
+  "real": "Muscle growth effect 1.23 with lifting alone and 0.85 with lifting plus cardio (0.38 less), mostly with much running",
+  "degree": "small",
+  "kind": "review",
+  "ev": "weak",
+  "delay": 10.0,
+  "both": false,
+  "say": "Muscle still grows well when you also do cardio. Very much running can cost a little.",
+  "src": [
+   [
+    "Concurrent training: a meta-analysis examining interference of aerobic and resistance exercises, 2012",
+    "https://pubmed.ncbi.nlm.nih.gov/22002517/"
+   ]
+  ]
+ },
+ {
+  "a": "strong_slow",
+  "b": "k.run",
+  "sign": 1,
+  "size": 1.42,
+  "unit": "d",
+  "real": "Well-trained runners who added strength work and jumps for 8 to 12 weeks used less energy at the same speed, 1.42 SD",
+  "degree": "large",
+  "kind": "review",
+  "ev": "moderate",
+  "delay": 10.0,
+  "both": false,
+  "say": "Strength work can make you a more thrifty runner, so the same pace costs less.",
+  "src": [
+   [
+    "Effects of Strength Training on Running Economy in Highly Trained Runners: A Systematic Review With Meta-Analysis of Controlled Trials, 2016",
+    "https://pubmed.ncbi.nlm.nih.gov/26694507/"
+   ]
+  ]
+ },
+ {
+  "a": "strong_slow",
+  "b": "tendon",
+  "sign": 1,
+  "size": 0.7,
+  "unit": "d",
+  "real": "Heavy loading made healthy tendons stiffer by 0.70 SD and a little thicker (0.24)",
+  "degree": "medium",
+  "kind": "review",
+  "ev": "strong",
+  "delay": 13.0,
+  "both": false,
+  "say": "Tendons get stronger too, but they need heavy load and about three months.",
+  "src": [
+   [
+    "Human tendon adaptation in response to mechanical loading: a systematic review and meta-analysis of exercise intervention studies on healthy adults, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/27747846/"
+   ]
+  ]
+ },
+ {
+  "a": "strong_slow",
+  "b": "injury_risk",
+  "sign": -1,
+  "size": 0.315,
+  "unit": "rr",
+  "real": "Strength training programmes cut sports injuries to about a third (rate 0.315)",
+  "degree": "large",
+  "kind": "review",
+  "ev": "moderate",
+  "delay": 12.0,
+  "both": false,
+  "say": "Getting stronger is one of the best known ways to prevent sports injuries.",
+  "src": [
+   [
+    "The effectiveness of exercise interventions to prevent sports injuries: a systematic review and meta-analysis of randomised controlled trials, 2014",
+    "https://pubmed.ncbi.nlm.nih.gov/24100287/"
+   ]
+  ]
+ },
+ {
+  "a": "control",
+  "b": "injury_risk",
+  "sign": -1,
+  "size": 0.55,
+  "unit": "rr",
+  "real": "Balance training cut sports injuries to 0.550 of the usual rate",
+  "degree": "medium",
+  "kind": "review",
+  "ev": "moderate",
+  "delay": 12.0,
+  "both": false,
+  "say": "Balance practice can clearly cut ankle and knee injuries in sport.",
+  "src": [
+   [
+    "The effectiveness of exercise interventions to prevent sports injuries: a systematic review and meta-analysis of randomised controlled trials, 2014",
+    "https://pubmed.ncbi.nlm.nih.gov/24100287/"
+   ]
+  ]
+ },
+ {
+  "a": "eccentric",
+  "b": "cond:hamstring strain",
+  "sign": -1,
+  "size": 0.52,
+  "unit": "rr",
+  "real": "Programmes with the Nordic hamstring lowering cut hamstring injuries to about 0.52 in trials",
+  "degree": "medium",
+  "kind": "review",
+  "ev": "strong",
+  "delay": 10.0,
+  "both": false,
+  "say": "Slow lowering for the back of the thigh roughly halves hamstring strains.",
+  "src": [
+   [
+    "Including the Nordic hamstring exercise in injury prevention programmes halves the rate of hamstring injuries: a systematic review and meta-analysis of 8459 athletes, 2019",
+    "https://pubmed.ncbi.nlm.nih.gov/30808663/"
+   ],
+   [
+    "Effect of Injury Prevention Programs that Include the Nordic Hamstring Exercise on Hamstring Injury Rates in Soccer Players: A Systematic Review and Meta-Analysis, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/27752982/"
+   ]
+  ]
+ },
+ {
+  "a": "s.hipadd",
+  "b": "cond:groin pain",
+  "sign": -1,
+  "size": 0.59,
+  "unit": "or",
+  "real": "Football teams doing one inner thigh exercise had 0.59 times the odds of groin trouble",
+  "degree": "small",
+  "kind": "trial",
+  "ev": "moderate",
+  "delay": 28.0,
+  "both": false,
+  "say": "Strong inner thighs can prevent much groin trouble in kicking sports.",
+  "src": [
+   [
+    "The Adductor Strengthening Programme prevents groin problems among male football players: a cluster-randomised controlled trial, 2019",
+    "https://pubmed.ncbi.nlm.nih.gov/29891614/"
+   ]
+  ]
+ },
+ {
+  "a": "strong_slow",
+  "b": "range",
+  "sign": 1,
+  "size": 0.73,
+  "unit": "d",
+  "real": "Strength training raised joint range by 0.73 SD, except with body weight only",
+  "degree": "medium",
+  "kind": "review",
+  "ev": "strong",
+  "delay": 8.0,
+  "both": false,
+  "say": "Lifting through the full range makes you more flexible too.",
+  "src": [
+   [
+    "Resistance Training Induces Improvements in Range of Motion: A Systematic Review and Meta-Analysis, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/36622555/"
+   ]
+  ]
+ },
+ {
+  "a": "aerobic",
+  "b": "cond:chronic low back pain",
+  "sign": -1,
+  "size": 0.42,
+  "unit": "d",
+  "real": "Exercise cut long-lasting back pain by 0.42 SD; cardio and strength work did equally well",
+  "degree": "small",
+  "kind": "review",
+  "ev": "moderate",
+  "delay": 8.0,
+  "both": false,
+  "say": "Cardio and strength work help a sore back about the same. Pick what you will keep doing.",
+  "src": [
+   [
+    "Aerobic vs. resistance exercise for chronic non-specific low back pain: A systematic review and meta-analysis, 2018",
+    "https://pubmed.ncbi.nlm.nih.gov/29889056/"
+   ],
+   [
+    "Efficacy of aerobic exercise for treatment of chronic low back pain: a meta-analysis, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/25299528/"
+   ]
+  ]
+ },
+ {
+  "a": "aerobic",
+  "b": "pain",
+  "sign": -1,
+  "size": 0.85,
+  "unit": "d",
+  "real": "One bout of cardio made healthy people clearly less sensitive to pain, 0.85 SD, for a short while; less sure in people with lasting pain",
+  "degree": "large",
+  "kind": "review",
+  "ev": "moderate",
+  "delay": 0.01,
+  "both": false,
+  "say": "A brisk bout of cardio can turn pain sensitivity down for a while.",
+  "src": [
+   [
+    "Exercise-Induced Hypoalgesia in Healthy Individuals and People With Chronic Musculoskeletal Pain: A Systematic Review and Meta-Analysis, 2021",
+    "https://pubmed.ncbi.nlm.nih.gov/32599154/"
+   ]
+  ]
+ },
+ {
+  "a": "aerobic",
+  "b": "mood",
+  "sign": 1,
+  "size": 0.68,
+  "unit": "d",
+  "real": "Exercise lowered signs of depression by 0.68 SD against doing nothing",
+  "degree": "medium",
+  "kind": "review",
+  "ev": "strong",
+  "delay": 8.0,
+  "both": false,
+  "say": "Regular exercise can clearly lift a low mood.",
+  "src": [
+   [
+    "Exercise as a treatment for depression: A meta-analysis, 2016",
+    "https://pubmed.ncbi.nlm.nih.gov/27253219/"
+   ]
+  ]
+ },
+ {
+  "a": "strong_slow",
+  "b": "mood",
+  "sign": 1,
+  "size": 0.66,
+  "unit": "d",
+  "real": "Strength training lowered signs of depression by 0.66 SD, even without big strength gains",
+  "degree": "medium",
+  "kind": "review",
+  "ev": "strong",
+  "delay": 10.0,
+  "both": false,
+  "say": "Strength training can lift your mood, even before you get much stronger.",
+  "src": [
+   [
+    "Association of Efficacy of Resistance Exercise Training With Depressive Symptoms: Meta-analysis and Meta-regression Analysis of Randomized Clinical Trials, 2018",
+    "https://pubmed.ncbi.nlm.nih.gov/29800984/"
+   ]
+  ]
+ },
+ {
+  "a": "aerobic",
+  "b": "r.sleep",
+  "sign": 1,
+  "size": 0.47,
+  "unit": "d",
+  "real": "Exercise improved sleep quality by 0.47 SD in people over 40 with sleep trouble",
+  "degree": "small",
+  "kind": "review",
+  "ev": "moderate",
+  "delay": 10.0,
+  "both": true,
+  "say": "Regular exercise often helps you sleep better after some weeks.",
+  "src": [
+   [
+    "Exercise training improves sleep quality in middle-aged and older adults with sleep problems: a systematic review, 2012",
+    "https://pubmed.ncbi.nlm.nih.gov/22884182/"
+   ],
+   [
+    "Exercise can improve sleep quality: a systematic review and meta-analysis, 2018",
+    "https://pubmed.ncbi.nlm.nih.gov/30018855/"
+   ]
+  ]
+ },
+ {
+  "a": "aerobic",
+  "b": "cond:high blood pressure",
+  "sign": -1,
+  "size": 0.94,
+  "unit": "rr",
+  "real": "Each 10 units of activity a week (about 2.5 hours brisk walking) went with 6% less new high blood pressure (0.94)",
+  "degree": "tiny",
+  "kind": "review",
+  "ev": "strong",
+  "delay": 260.0,
+  "both": false,
+  "say": "Regular cardio helps keep blood pressure down.",
+  "src": [
+   [
+    "Dose-Response Association Between Physical Activity and Incident Hypertension: A Systematic Review and Meta-Analysis of Cohort Studies, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/28348016/"
+   ],
+   [
+    "Effect of aerobic exercise on blood pressure: a meta-analysis of randomized, controlled trials, 2002",
+    "https://pubmed.ncbi.nlm.nih.gov/11926784/"
+   ]
+  ]
+ },
+ {
+  "a": "hold",
+  "b": "cond:high blood pressure",
+  "sign": -1,
+  "size": 5.0,
+  "unit": "pct",
+  "real": "Holding exercises lowered the top blood pressure number by 5 to 7 points, about 5%",
+  "degree": "small",
+  "kind": "review",
+  "ev": "moderate",
+  "delay": 8.0,
+  "both": false,
+  "say": "Holds like a wall sit or a steady grip can lower blood pressure over some weeks. Keep breathing.",
+  "src": [
+   [
+    "Isometric exercise training for blood pressure management: a systematic review and meta-analysis, 2014",
+    "https://pubmed.ncbi.nlm.nih.gov/24582191/"
+   ],
+   [
+    "Isometric exercise training for blood pressure management: a systematic review and meta-analysis to optimize benefit, 2016",
+    "https://pubmed.ncbi.nlm.nih.gov/26467494/"
+   ]
+  ]
+ },
+ {
+  "a": "walk",
+  "b": "cond:low back pain",
+  "sign": -1,
+  "size": 86.0,
+  "unit": "pct",
+  "real": "A walking plan with some coaching: 208 days until the next bout of back pain against 112 without",
+  "degree": "medium",
+  "kind": "trial",
+  "ev": "moderate",
+  "delay": 26.0,
+  "both": false,
+  "say": "Walking regularly can nearly double the time until back pain comes back.",
+  "src": [
+   [
+    "Effectiveness and cost-effectiveness of an individualised, progressive walking and education intervention for the prevention of low back pain recurrence in Australia (WalkBack): a randomised controlled trial, 2024",
+    "https://pubmed.ncbi.nlm.nih.gov/38908392/"
+   ]
+  ]
+ },
+ {
+  "a": "aerobic",
+  "b": "cond:chronic low back pain",
+  "sign": -1,
+  "size": 0.81,
+  "unit": "rr",
+  "real": "Hard exercise 1 to 2 hours a week went with 0.81 times the later lasting back pain in women, 0.71 in men (11 years)",
+  "degree": "small",
+  "kind": "cohort",
+  "ev": "moderate",
+  "delay": 570.0,
+  "both": false,
+  "say": "People who exercise with some effort every week get lasting back pain less often.",
+  "src": [
+   [
+    "Is there a U-shaped relationship between physical activity in leisure time and risk of chronic low back pain? A follow-up in the HUNT Study, 2016",
+    "https://pubmed.ncbi.nlm.nih.gov/27068452/"
+   ]
+  ]
+ },
+ {
+  "a": "teach",
+  "b": "cond:low back pain",
+  "sign": -1,
+  "size": 0.55,
+  "unit": "rr",
+  "real": "Exercise plus teaching cut new bouts of back pain to 0.55; exercise alone to 0.65; teaching alone did nothing (1.03)",
+  "degree": "medium",
+  "kind": "review",
+  "ev": "moderate",
+  "delay": 52.0,
+  "both": false,
+  "say": "Exercise is what prevents back pain. Knowing more helps only together with moving.",
+  "src": [
+   [
+    "Prevention of Low Back Pain: A Systematic Review and Meta-analysis, 2016",
+    "https://pubmed.ncbi.nlm.nih.gov/26752509/"
+   ]
+  ]
+ },
+ {
+  "a": "antiinf",
+  "b": "muscle_growth",
+  "sign": -1,
+  "size": 49.0,
+  "unit": "pct",
+  "real": "Young adults on 1200 mg ibuprofen a day grew their thigh by 3.7%, with low dose aspirin by 7.5%",
+  "degree": "medium",
+  "kind": "trial",
+  "ev": "weak",
+  "delay": 8.0,
+  "both": false,
+  "say": "High doses of anti-inflammatory tablets for weeks can slow muscle growth. Ask a pharmacist before long use.",
+  "src": [
+   [
+    "High doses of anti-inflammatory drugs compromise muscle strength and hypertrophic adaptations to resistance training in young adults, 2018",
+    "https://pubmed.ncbi.nlm.nih.gov/28834248/"
+   ]
+  ]
+ },
+ {
+  "a": "strong_slow",
+  "b": "strength",
+  "sign": 1,
+  "size": 0.59,
+  "unit": "d",
+  "real": "Training only one leg made the other leg stronger too, 0.59 SD",
+  "degree": "medium",
+  "kind": "review",
+  "ev": "moderate",
+  "delay": 6.0,
+  "both": false,
+  "say": "If one leg is in a cast, training the other leg helps keep strength on both sides.",
+  "src": [
+   [
+    "Cross-education of lower limb muscle strength following resistance exercise training in males and females: A systematic review and meta-analysis, 2026",
+    "https://pubmed.ncbi.nlm.nih.gov/39235953/"
+   ],
+   [
+    "Cross-education of muscular strength following unilateral resistance training: a meta-analysis, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/28936703/"
+   ]
+  ]
+ },
+ {
+  "a": "sys:immune",
+  "b": "strength",
+  "sign": -1,
+  "size": 0.22,
+  "unit": "r",
+  "real": "More inflammation in the blood went with less muscle strength, r 0.22",
+  "degree": "small",
+  "kind": "review",
+  "ev": "weak",
+  "delay": 52.0,
+  "both": true,
+  "say": "Long-lasting low inflammation goes along with weaker muscles. Moving more can lower it.",
+  "src": [
+   [
+    "Association of circulating C-reactive protein and high-sensitivity C-reactive protein with components of sarcopenia: A systematic review and meta-analysis of observational studies, 2021",
+    "https://pubmed.ncbi.nlm.nih.gov/33848566/"
+   ]
+  ]
+ },
+ {
+  "a": "cond:osteoarthritis",
+  "b": "cond:heart disease",
+  "sign": 1,
+  "size": 1.24,
+  "unit": "rr",
+  "real": "People with worn joints had 1.24 times the risk of heart and vessel disease",
+  "degree": "small",
+  "kind": "review",
+  "ev": "moderate",
+  "delay": 520.0,
+  "both": false,
+  "say": "Sore joints often mean less moving, and that is hard on the heart. Find a kind of movement that works for you.",
+  "src": [
+   [
+    "Osteoarthritis and the risk of cardiovascular disease: a meta-analysis of observational studies, 2016",
+    "https://pubmed.ncbi.nlm.nih.gov/28004796/"
+   ]
+  ]
+ },
+ {
+  "a": "pain",
+  "b": "cond:chronic disease",
+  "sign": 1,
+  "size": 1.17,
+  "unit": "hr",
+  "real": "People with muscle or joint conditions got a long-term disease 1.17 times as often",
+  "degree": "tiny",
+  "kind": "review",
+  "ev": "moderate",
+  "delay": 300.0,
+  "both": false,
+  "say": "Long-lasting joint or muscle pain can slowly affect overall health, partly through moving less.",
+  "src": [
+   [
+    "Musculoskeletal conditions may increase the risk of chronic disease: a systematic review and meta-analysis of cohort studies, 2018",
+    "https://pubmed.ncbi.nlm.nih.gov/30249247/"
+   ]
+  ]
+ },
+ {
+  "a": "aerobic",
+  "b": "cond:hip or knee osteoarthritis",
+  "sign": -1,
+  "size": 0.86,
+  "unit": "or",
+  "real": "Hip or knee arthritis in 3.5% of recreational runners and 10.2% of non-runners; adjusted 0.86 (0.69 to 1.07)",
+  "degree": "tiny",
+  "kind": "review",
+  "ev": "weak",
+  "delay": 520.0,
+  "both": false,
+  "say": "Running for fun does not seem to wear out your knees or hips.",
+  "src": [
+   [
+    "The Association of Recreational and Competitive Running With Hip and Knee Osteoarthritis: A Systematic Review and Meta-analysis, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/28504066/"
+   ]
+  ]
+ }
+]

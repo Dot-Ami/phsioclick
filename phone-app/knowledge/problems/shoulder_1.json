@@ -1,0 +1,2650 @@
+[
+ {
+  "id": "sh_cuff_tendon",
+  "n": "Overworked tendon on top of the shoulder",
+  "med": "Rotator cuff tendinopathy (supraspinatus)",
+  "area": "shoulder",
+  "st": [
+   "ten:supraspinatus",
+   "bur:subacromial",
+   "mus:supraspinatus"
+  ],
+  "kind": "tendon",
+  "freq": 200,
+  "who": {
+   "child": 0.02,
+   "teen": 0.4,
+   "young": 0.75,
+   "mid": 1.2,
+   "fifty": 1.45,
+   "old": 1.0
+  },
+  "risk": {
+   "wh.manual": 1.7,
+   "wh.thrower": 1.8,
+   "wh.swimmer": 1.6,
+   "wh.hands": 1.3,
+   "ge.diabetes": 1.4,
+   "wh.racket": 1.3
+  },
+  "where": {
+   "deltoid-lateral": 0.72,
+   "deltoid-anterior": 0.35,
+   "biceps": 0.15,
+   "trapezius": 0.12,
+   "back-infraspinatus": 0.08
+  },
+  "f": {
+   "on.gradual": 0.62,
+   "on.load": 0.42,
+   "on.repeat": 0.36,
+   "on.fall": 0.05,
+   "on.sudden": 0.07,
+   "ti.new": 0.12,
+   "ti.long": 0.5,
+   "ti.nightturn": 0.55,
+   "ti.night": 0.28,
+   "ti.constant": 0.04,
+   "ti.minutes": 0.48,
+   "ti.nextday": 0.4,
+   "ti.warmsup": 0.36,
+   "sp.upperarm": 0.42,
+   "sp.belowelbow": 0.05,
+   "fe.ache": 0.7,
+   "fe.sharp": 0.48,
+   "fe.throb": 0.06,
+   "fe.weak": 0.22,
+   "fe.tingle": 0.04,
+   "wo.overhead": 0.86,
+   "wo.armout": 0.66,
+   "wo.behind": 0.42,
+   "wo.lieonit": 0.58,
+   "wo.lift": 0.48,
+   "wo.turnneck": 0.06,
+   "si.fullfree": 0.72,
+   "si.stuck": 0.04,
+   "si.short": 0.2,
+   "si.activeonly": 0.1,
+   "si.wkshoulder": 0.14,
+   "si.wkturnout": 0.08,
+   "si.resist": 0.62,
+   "be.rest": 0.6
+  },
+  "tests": [
+   {
+    "t": "Lift the arm out to the side: pain mostly in the middle part of the way",
+    "x": "self",
+    "sens": 0.71,
+    "spec": 0.81,
+    "src": 2
+   }
+  ],
+  "urgent": 0,
+  "why": "The tendon that starts lifting your arm is sore because it was asked for more than it was ready for. It is still working, and it usually settles as it gets stronger.",
+  "time": [
+   6,
+   26
+  ],
+  "helps": [
+   [
+    "load_plan",
+    0.55,
+    "moderate"
+   ],
+   [
+    "teach",
+    0.5,
+    "moderate"
+   ],
+   [
+    "strong_slow",
+    0.5,
+    "moderate"
+   ],
+   [
+    "hold",
+    0.25,
+    "weak"
+   ],
+   [
+    "range",
+    0.25,
+    "weak"
+   ],
+   [
+    "injection",
+    0.25,
+    "moderate"
+   ],
+   [
+    "antiinf",
+    0.3,
+    "moderate"
+   ],
+   [
+    "mobil_hands",
+    0.12,
+    "moderate"
+   ],
+   [
+    "tape",
+    0.1,
+    "weak"
+   ],
+   [
+    "needle",
+    0.12,
+    "weak"
+   ],
+   [
+    "press",
+    0.1,
+    "weak"
+   ],
+   [
+    "shockwave",
+    0.0,
+    "against"
+   ],
+   [
+    "surgery",
+    0.0,
+    "against"
+   ]
+  ],
+  "avoid": [
+   "Heavy pressing or lifting overhead while it still wakes you at night",
+   "Resting the arm completely for weeks"
+  ],
+  "knock": [
+   [
+    "mus:infraspinatus",
+    "weak",
+    0.3,
+    "moderate"
+   ],
+   [
+    "mus:supraspinatus",
+    "weak",
+    0.35,
+    "moderate"
+   ],
+   [
+    "ten:long_head_of_biceps_brachii",
+    "overload",
+    0.25,
+    "weak"
+   ],
+   [
+    "jnt:glenohumeral",
+    "lessuse",
+    0.2,
+    "weak"
+   ],
+   [
+    "sh_cuff_partial",
+    "raises",
+    0.2,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "sh_bursitis",
+   "sh_cuff_partial",
+   "sh_frozen_early",
+   "sh_ref_neck"
+  ],
+  "src": [
+   [
+    "Rotator cuff tendinopathy diagnosis, nonsurgical medical care, and rehabilitation: a clinical practice guideline, 2025",
+    "https://pubmed.ncbi.nlm.nih.gov/40165544/"
+   ],
+   [
+    "Progressive exercise compared with best practice advice, with or without corticosteroid injection, for rotator cuff disorders (GRASP), 2021",
+    "https://pubmed.ncbi.nlm.nih.gov/34265255/"
+   ],
+   [
+    "Does this patient with shoulder pain have rotator cuff disease? The Rational Clinical Examination systematic review, 2013",
+    "https://pubmed.ncbi.nlm.nih.gov/23982370/"
+   ]
+  ]
+ },
+ {
+  "id": "sh_infraspinatus_tendon",
+  "n": "Overworked tendon at back of shoulder",
+  "med": "Infraspinatus and teres minor tendinopathy",
+  "area": "shoulder",
+  "st": [
+   "ten:infraspinatus",
+   "ten:teres_minor",
+   "mus:infraspinatus"
+  ],
+  "kind": "tendon",
+  "freq": 32,
+  "who": {
+   "child": 0.02,
+   "teen": 0.8,
+   "young": 1.0,
+   "mid": 1.1,
+   "fifty": 1.2,
+   "old": 0.8,
+   "f": 0.85
+  },
+  "risk": {
+   "wh.thrower": 3.0,
+   "wh.racket": 2.5,
+   "wh.swimmer": 1.7,
+   "wh.manual": 1.4,
+   "wh.climber": 1.6
+  },
+  "where": {
+   "deltoid-posterior": 0.7,
+   "back-infraspinatus": 0.5,
+   "deltoid-lateral": 0.35
+  },
+  "f": {
+   "on.gradual": 0.6,
+   "on.load": 0.5,
+   "on.repeat": 0.42,
+   "on.fall": 0.05,
+   "on.lift": 0.1,
+   "ti.long": 0.45,
+   "ti.nightturn": 0.42,
+   "ti.night": 0.15,
+   "ti.warmsup": 0.42,
+   "ti.nextday": 0.42,
+   "ti.minutes": 0.48,
+   "sp.upperarm": 0.2,
+   "sp.belowelbow": 0.04,
+   "fe.ache": 0.7,
+   "fe.weak": 0.25,
+   "wo.overhead": 0.52,
+   "wo.armout": 0.32,
+   "wo.behind": 0.4,
+   "wo.across": 0.52,
+   "wo.throw": 0.28,
+   "wo.lieonit": 0.42,
+   "wo.pull": 0.42,
+   "si.fullfree": 0.74,
+   "si.stuck": 0.03,
+   "si.short": 0.22,
+   "si.activeonly": 0.05,
+   "si.wkshoulder": 0.06,
+   "si.wkturnout": 0.3,
+   "si.resist": 0.7,
+   "si.stretchhurt": 0.48,
+   "be.rest": 0.58,
+   "be.press": 0.32
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "The tendon that turns your arm outward and slows it down after a throw is sore from more work than it was used to.",
+  "time": [
+   6,
+   24
+  ],
+  "helps": [
+   [
+    "strong_slow",
+    0.5,
+    "moderate"
+   ],
+   [
+    "load_plan",
+    0.55,
+    "moderate"
+   ],
+   [
+    "hold",
+    0.3,
+    "weak"
+   ],
+   [
+    "teach",
+    0.4,
+    "moderate"
+   ],
+   [
+    "stretch",
+    0.15,
+    "weak"
+   ],
+   [
+    "press",
+    0.15,
+    "weak"
+   ],
+   [
+    "antiinf",
+    0.25,
+    "weak"
+   ],
+   [
+    "injection",
+    0.15,
+    "weak"
+   ],
+   [
+    "shockwave",
+    0.0,
+    "against"
+   ]
+  ],
+  "avoid": [
+   "Hard throwing or serving on tired arms"
+  ],
+  "knock": [
+   [
+    "mus:infraspinatus",
+    "weak",
+    0.4,
+    "moderate"
+   ],
+   [
+    "mus:scapular_spinal_part_of_deltoid",
+    "overload",
+    0.25,
+    "weak"
+   ],
+   [
+    "jnt:glenohumeral",
+    "stiff",
+    0.15,
+    "weak"
+   ],
+   [
+    "sh_thrower",
+    "raises",
+    0.2,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "sh_trigger_points",
+   "sh_thrower",
+   "Suprascapular neuropathy",
+   "sh_delt_back_strain"
+  ],
+  "src": [
+   [
+    "Rotator cuff tendinopathy diagnosis, nonsurgical medical care, and rehabilitation: a clinical practice guideline, 2025",
+    "https://pubmed.ncbi.nlm.nih.gov/40165544/"
+   ],
+   [
+    "Progressive exercise compared with best practice advice, with or without corticosteroid injection, for rotator cuff disorders (GRASP), 2021",
+    "https://pubmed.ncbi.nlm.nih.gov/34265255/"
+   ]
+  ]
+ },
+ {
+  "id": "sh_subscap_tendon",
+  "n": "Overworked deep tendon at the front",
+  "med": "Subscapularis tendinopathy",
+  "area": "shoulder",
+  "st": [
+   "ten:subscapularis",
+   "mus:subscapularis"
+  ],
+  "kind": "tendon",
+  "freq": 16,
+  "who": {
+   "child": 0.02,
+   "teen": 0.6,
+   "young": 1.1,
+   "mid": 1.15,
+   "fifty": 1.2,
+   "old": 0.8,
+   "f": 0.85
+  },
+  "risk": {
+   "wh.lifter": 1.8,
+   "wh.swimmer": 1.8,
+   "wh.contact": 1.5,
+   "wh.climber": 1.6,
+   "wh.thrower": 1.6
+  },
+  "where": {
+   "deltoid-anterior": 0.8,
+   "armpit": 0.25,
+   "deltoid-lateral": 0.2,
+   "chest-upper": 0.15
+  },
+  "f": {
+   "on.gradual": 0.55,
+   "on.load": 0.42,
+   "on.fall": 0.08,
+   "on.lift": 0.12,
+   "on.repeat": 0.32,
+   "ti.long": 0.5,
+   "ti.nightturn": 0.45,
+   "ti.night": 0.18,
+   "ti.minutes": 0.42,
+   "ti.nextday": 0.38,
+   "sp.deep": 0.55,
+   "sp.upperarm": 0.15,
+   "sp.belowelbow": 0.04,
+   "fe.ache": 0.68,
+   "fe.click": 0.22,
+   "wo.overhead": 0.5,
+   "wo.across": 0.5,
+   "wo.behind": 0.74,
+   "wo.push": 0.52,
+   "wo.armout": 0.28,
+   "wo.lieonit": 0.42,
+   "wo.throw": 0.2,
+   "si.fullfree": 0.68,
+   "si.stuck": 0.04,
+   "si.short": 0.25,
+   "si.activeonly": 0.05,
+   "si.wkshoulder": 0.05,
+   "si.wkturnout": 0.04,
+   "si.resist": 0.58,
+   "si.stretchhurt": 0.52,
+   "si.tendon": 0.3,
+   "be.rest": 0.55
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "The deep tendon that turns your arm inward is sore, so reaching behind you and pressing bother it most.",
+  "time": [
+   6,
+   26
+  ],
+  "helps": [
+   [
+    "strong_slow",
+    0.45,
+    "weak"
+   ],
+   [
+    "load_plan",
+    0.55,
+    "moderate"
+   ],
+   [
+    "hold",
+    0.25,
+    "weak"
+   ],
+   [
+    "range",
+    0.25,
+    "weak"
+   ],
+   [
+    "teach",
+    0.4,
+    "moderate"
+   ],
+   [
+    "antiinf",
+    0.25,
+    "weak"
+   ],
+   [
+    "injection",
+    0.15,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Deep dips and wide bench press while it is sore"
+  ],
+  "knock": [
+   [
+    "mus:subscapularis",
+    "weak",
+    0.35,
+    "weak"
+   ],
+   [
+    "ten:long_head_of_biceps_brachii",
+    "unstable",
+    0.2,
+    "weak"
+   ],
+   [
+    "jnt:glenohumeral",
+    "stiff",
+    0.15,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "sh_biceps_tendon",
+   "sh_subscap_tear",
+   "sh_instab_front",
+   "sh_lifter"
+  ],
+  "src": [
+   [
+    "Rotator cuff tendinopathy diagnosis, nonsurgical medical care, and rehabilitation: a clinical practice guideline, 2025",
+    "https://pubmed.ncbi.nlm.nih.gov/40165544/"
+   ]
+  ]
+ },
+ {
+  "id": "sh_cuff_partial",
+  "n": "Partly torn shoulder tendon",
+  "med": "Partial-thickness rotator cuff tear",
+  "area": "shoulder",
+  "st": [
+   "ten:supraspinatus",
+   "ten:infraspinatus"
+  ],
+  "kind": "tendon",
+  "freq": 58,
+  "who": {
+   "child": 0.0,
+   "teen": 0.15,
+   "young": 0.35,
+   "mid": 1.05,
+   "fifty": 1.7,
+   "old": 1.35
+  },
+  "risk": {
+   "wh.manual": 1.7,
+   "wh.thrower": 2.0,
+   "ge.smoke": 1.5,
+   "ge.diabetes": 1.3,
+   "wh.swimmer": 1.3
+  },
+  "where": {
+   "deltoid-lateral": 0.72,
+   "deltoid-anterior": 0.35,
+   "biceps": 0.2
+  },
+  "f": {
+   "on.gradual": 0.48,
+   "on.fall": 0.2,
+   "on.lift": 0.18,
+   "on.pop": 0.08,
+   "on.load": 0.28,
+   "ti.new": 0.1,
+   "ti.long": 0.6,
+   "ti.nightturn": 0.68,
+   "ti.night": 0.48,
+   "ti.constant": 0.13,
+   "ti.minutes": 0.25,
+   "ti.nextday": 0.5,
+   "ti.warmsup": 0.2,
+   "sp.upperarm": 0.5,
+   "sp.belowelbow": 0.06,
+   "fe.ache": 0.72,
+   "fe.sharp": 0.6,
+   "fe.weak": 0.5,
+   "fe.catch": 0.15,
+   "wo.overhead": 0.88,
+   "wo.armout": 0.74,
+   "wo.behind": 0.5,
+   "wo.lieonit": 0.68,
+   "wo.lift": 0.62,
+   "wo.turnneck": 0.06,
+   "si.fullfree": 0.52,
+   "si.stuck": 0.05,
+   "si.short": 0.33,
+   "si.activeonly": 0.22,
+   "si.wkshoulder": 0.4,
+   "si.wkturnout": 0.2,
+   "si.wasted": 0.06,
+   "si.resist": 0.68
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "Some of the threads of a shoulder tendon have frayed or given way, often with age. Many people have this without any pain, and most do well without an operation.",
+  "time": [
+   8,
+   36
+  ],
+  "helps": [
+   [
+    "strong_slow",
+    0.5,
+    "moderate"
+   ],
+   [
+    "load_plan",
+    0.5,
+    "moderate"
+   ],
+   [
+    "teach",
+    0.45,
+    "moderate"
+   ],
+   [
+    "hold",
+    0.25,
+    "weak"
+   ],
+   [
+    "range",
+    0.25,
+    "weak"
+   ],
+   [
+    "injection",
+    0.25,
+    "moderate"
+   ],
+   [
+    "antiinf",
+    0.25,
+    "weak"
+   ],
+   [
+    "mobil_hands",
+    0.12,
+    "weak"
+   ],
+   [
+    "tape",
+    0.08,
+    "weak"
+   ],
+   [
+    "surgery",
+    0.1,
+    "moderate"
+   ],
+   [
+    "shockwave",
+    0.0,
+    "against"
+   ]
+  ],
+  "avoid": [
+   "Jerky lifts away from the body",
+   "Heavy overhead work while strength is clearly down"
+  ],
+  "knock": [
+   [
+    "mus:supraspinatus",
+    "weak",
+    0.45,
+    "moderate"
+   ],
+   [
+    "ten:long_head_of_biceps_brachii",
+    "overload",
+    0.3,
+    "weak"
+   ],
+   [
+    "sh_cuff_full_wear",
+    "raises",
+    0.3,
+    "moderate"
+   ],
+   [
+    "mus:acromial_part_of_deltoid",
+    "overload",
+    0.25,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "sh_cuff_tendon",
+   "sh_cuff_full_wear",
+   "sh_bursitis"
+  ],
+  "src": [
+   [
+    "Rotator cuff tendinopathy diagnosis, nonsurgical medical care, and rehabilitation: a clinical practice guideline, 2025",
+    "https://pubmed.ncbi.nlm.nih.gov/40165544/"
+   ],
+   [
+    "Does my patient with shoulder pain have a rotator cuff tear? A predictive model from the ROW cohort, 2018",
+    "https://pubmed.ncbi.nlm.nih.gov/30038917/"
+   ],
+   [
+    "Surgery for rotator cuff tears, Cochrane review, 2019",
+    "https://pubmed.ncbi.nlm.nih.gov/31813166/"
+   ]
+  ]
+ },
+ {
+  "id": "sh_cuff_full_wear",
+  "n": "Worn through shoulder tendon",
+  "med": "Degenerative full-thickness rotator cuff tear",
+  "area": "shoulder",
+  "st": [
+   "ten:supraspinatus",
+   "ten:infraspinatus",
+   "jnt:glenohumeral"
+  ],
+  "kind": "tendon",
+  "freq": 52,
+  "who": {
+   "child": 0.0,
+   "teen": 0.0,
+   "young": 0.03,
+   "mid": 0.35,
+   "fifty": 1.7,
+   "old": 2.75
+  },
+  "risk": {
+   "ge.smoke": 1.6,
+   "wh.manual": 1.6,
+   "ge.diabetes": 1.3,
+   "ge.steroid": 1.5
+  },
+  "where": {
+   "deltoid-lateral": 0.72,
+   "deltoid-anterior": 0.35,
+   "biceps": 0.22,
+   "back-infraspinatus": 0.15
+  },
+  "f": {
+   "on.gradual": 0.62,
+   "on.fall": 0.16,
+   "on.lift": 0.12,
+   "on.pop": 0.06,
+   "on.load": 0.15,
+   "ti.new": 0.06,
+   "ti.long": 0.75,
+   "ti.nightturn": 0.65,
+   "ti.night": 0.52,
+   "ti.worsening": 0.25,
+   "ti.warmsup": 0.15,
+   "ti.minutes": 0.25,
+   "sp.upperarm": 0.5,
+   "sp.belowelbow": 0.06,
+   "fe.ache": 0.7,
+   "fe.weak": 0.74,
+   "fe.grind": 0.25,
+   "fe.stiff": 0.3,
+   "wo.overhead": 0.88,
+   "wo.armout": 0.75,
+   "wo.behind": 0.55,
+   "wo.lieonit": 0.62,
+   "wo.lift": 0.7,
+   "wo.turnneck": 0.08,
+   "si.fullfree": 0.32,
+   "si.stuck": 0.08,
+   "si.short": 0.5,
+   "si.activeonly": 0.38,
+   "si.wkshoulder": 0.64,
+   "si.wkturnout": 0.5,
+   "si.wasted": 0.28,
+   "si.resist": 0.55
+  },
+  "tests": [
+   {
+    "t": "Elbow at your side, someone turns the forearm outward and lets go: it drops back",
+    "x": "partner",
+    "sens": 0.47,
+    "spec": 0.935,
+    "src": 2
+   },
+   {
+    "t": "Slowly lowering the arm from the side: it drops",
+    "x": "partner",
+    "sens": 0.24,
+    "spec": 0.93,
+    "src": 2
+   }
+  ],
+  "urgent": 1,
+  "why": "A tendon that lifts and turns the arm has worn through over the years. The other muscles can often be trained to take over, and about three out of four people manage without an operation.",
+  "time": [
+   12,
+   52
+  ],
+  "helps": [
+   [
+    "strong_slow",
+    0.5,
+    "moderate"
+   ],
+   [
+    "strong_light",
+    0.45,
+    "moderate"
+   ],
+   [
+    "load_plan",
+    0.4,
+    "moderate"
+   ],
+   [
+    "teach",
+    0.45,
+    "moderate"
+   ],
+   [
+    "range",
+    0.3,
+    "weak"
+   ],
+   [
+    "injection",
+    0.2,
+    "moderate"
+   ],
+   [
+    "surgery",
+    0.25,
+    "moderate"
+   ],
+   [
+    "antiinf",
+    0.2,
+    "weak"
+   ],
+   [
+    "mobil_hands",
+    0.1,
+    "weak"
+   ],
+   [
+    "doctor",
+    0.4,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Sudden heavy lifts at arm length",
+   "Repeated steroid injections if an operation is being considered"
+  ],
+  "knock": [
+   [
+    "mus:supraspinatus",
+    "weak",
+    0.7,
+    "strong"
+   ],
+   [
+    "mus:infraspinatus",
+    "weak",
+    0.5,
+    "moderate"
+   ],
+   [
+    "mus:acromial_part_of_deltoid",
+    "overload",
+    0.4,
+    "moderate"
+   ],
+   [
+    "ten:long_head_of_biceps_brachii",
+    "overload",
+    0.4,
+    "moderate"
+   ],
+   [
+    "sh_cuff_arthropathy",
+    "raises",
+    0.15,
+    "moderate"
+   ],
+   [
+    "sh_biceps_rupture",
+    "raises",
+    0.3,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "sh_cuff_partial",
+   "sh_cuff_tendon",
+   "sh_arthritis",
+   "Suprascapular neuropathy"
+  ],
+  "src": [
+   [
+    "Effectiveness of physical therapy in treating atraumatic full-thickness rotator cuff tears: a multicenter prospective cohort study, 2013",
+    "https://pubmed.ncbi.nlm.nih.gov/23540577/"
+   ],
+   [
+    "Surgery for rotator cuff tears, Cochrane review, 2019",
+    "https://pubmed.ncbi.nlm.nih.gov/31813166/"
+   ],
+   [
+    "Does this patient with shoulder pain have rotator cuff disease? The Rational Clinical Examination systematic review, 2013",
+    "https://pubmed.ncbi.nlm.nih.gov/23982370/"
+   ]
+  ]
+ },
+ {
+  "id": "sh_cuff_full_injury",
+  "n": "Shoulder tendon torn in an accident",
+  "med": "Acute traumatic rotator cuff tear",
+  "area": "shoulder",
+  "st": [
+   "ten:supraspinatus",
+   "ten:subscapularis",
+   "ten:infraspinatus"
+  ],
+  "kind": "tendon",
+  "freq": 13,
+  "who": {
+   "child": 0.0,
+   "teen": 0.15,
+   "young": 0.3,
+   "mid": 1.05,
+   "fifty": 1.8,
+   "old": 1.25,
+   "f": 0.7
+  },
+  "risk": {
+   "wh.manual": 1.5,
+   "wh.contact": 1.4,
+   "ge.smoke": 1.3
+  },
+  "where": {
+   "deltoid-lateral": 0.75,
+   "deltoid-anterior": 0.45,
+   "biceps": 0.25
+  },
+  "f": {
+   "on.gradual": 0.03,
+   "on.fall": 0.78,
+   "on.lift": 0.16,
+   "on.pop": 0.35,
+   "on.stretchhard": 0.2,
+   "ti.new": 0.45,
+   "ti.weeks": 0.4,
+   "ti.long": 0.15,
+   "ti.before": 0.08,
+   "ti.nightturn": 0.72,
+   "ti.night": 0.6,
+   "ti.constant": 0.3,
+   "ti.worsening": 0.08,
+   "sp.upperarm": 0.5,
+   "fe.ache": 0.65,
+   "fe.sharp": 0.6,
+   "fe.weak": 0.85,
+   "fe.severe": 0.35,
+   "wo.overhead": 0.9,
+   "wo.armout": 0.85,
+   "wo.behind": 0.6,
+   "wo.lieonit": 0.7,
+   "wo.lift": 0.8,
+   "si.fullfree": 0.12,
+   "si.stuck": 0.08,
+   "si.short": 0.72,
+   "si.activeonly": 0.7,
+   "si.wkshoulder": 0.85,
+   "si.wkturnout": 0.6,
+   "si.bruise": 0.35,
+   "si.wasted": 0.05,
+   "be.support": 0.3
+  },
+  "tests": [
+   {
+    "t": "Elbow at your side, someone turns the forearm outward and lets go: it drops back",
+    "x": "partner",
+    "sens": 0.47,
+    "spec": 0.935,
+    "src": 2
+   }
+  ],
+  "urgent": 2,
+  "why": "A fall or a sudden pull has torn a tendon that lifts the arm. When the arm suddenly cannot lift after an accident, it should be checked soon, because an early repair can work better than a late one.",
+  "time": [
+   12,
+   40
+  ],
+  "helps": [
+   [
+    "doctor",
+    0.8,
+    "expert"
+   ],
+   [
+    "surgery",
+    0.5,
+    "weak"
+   ],
+   [
+    "range",
+    0.3,
+    "weak"
+   ],
+   [
+    "strong_slow",
+    0.4,
+    "weak"
+   ],
+   [
+    "strong_light",
+    0.35,
+    "weak"
+   ],
+   [
+    "painkill",
+    0.3,
+    "expert"
+   ],
+   [
+    "brace",
+    0.2,
+    "expert"
+   ],
+   [
+    "injection",
+    0.05,
+    "expert"
+   ],
+   [
+    "teach",
+    0.3,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Waiting for months when you cannot lift the arm after a fall",
+   "Forcing the arm up with weights"
+  ],
+  "knock": [
+   [
+    "mus:supraspinatus",
+    "weak",
+    0.8,
+    "strong"
+   ],
+   [
+    "mus:infraspinatus",
+    "weak",
+    0.5,
+    "moderate"
+   ],
+   [
+    "mus:acromial_part_of_deltoid",
+    "overload",
+    0.3,
+    "weak"
+   ],
+   [
+    "jnt:glenohumeral",
+    "stiff",
+    0.3,
+    "weak"
+   ],
+   [
+    "sh_cuff_arthropathy",
+    "raises",
+    0.15,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "sh_fx_tuberosity",
+   "sh_dislocation_first",
+   "Axillary nerve injury",
+   "sh_cuff_partial"
+  ],
+  "src": [
+   [
+    "Physical examination tests in the acute phase of shoulder injuries with negative radiographs: a diagnostic accuracy study, 2025",
+    "https://pubmed.ncbi.nlm.nih.gov/40462009/"
+   ],
+   [
+    "Surgery for rotator cuff tears, Cochrane review, 2019",
+    "https://pubmed.ncbi.nlm.nih.gov/31813166/"
+   ],
+   [
+    "Does this patient with shoulder pain have rotator cuff disease? The Rational Clinical Examination systematic review, 2013",
+    "https://pubmed.ncbi.nlm.nih.gov/23982370/"
+   ]
+  ]
+ },
+ {
+  "id": "sh_cuff_massive",
+  "n": "Very large shoulder tendon tear",
+  "med": "Massive rotator cuff tear with pseudoparalysis",
+  "area": "shoulder",
+  "st": [
+   "ten:supraspinatus",
+   "ten:infraspinatus",
+   "ten:subscapularis",
+   "ten:teres_minor"
+  ],
+  "kind": "tendon",
+  "freq": 9,
+  "who": {
+   "child": 0.0,
+   "teen": 0.0,
+   "young": 0.0,
+   "mid": 0.1,
+   "fifty": 1.1,
+   "old": 4.1
+  },
+  "risk": {
+   "ge.smoke": 1.5,
+   "wh.manual": 1.5,
+   "ge.diabetes": 1.3,
+   "ge.steroid": 1.6
+  },
+  "where": {
+   "deltoid-lateral": 0.65,
+   "deltoid-anterior": 0.4,
+   "biceps": 0.2,
+   "back-infraspinatus": 0.2
+  },
+  "f": {
+   "on.gradual": 0.55,
+   "on.fall": 0.33,
+   "on.pop": 0.1,
+   "on.load": 0.06,
+   "ti.new": 0.08,
+   "ti.long": 0.78,
+   "ti.nightturn": 0.55,
+   "ti.night": 0.45,
+   "ti.worsening": 0.35,
+   "ti.warmsup": 0.06,
+   "fe.ache": 0.55,
+   "fe.weak": 0.93,
+   "fe.grind": 0.35,
+   "fe.nopain": 0.15,
+   "fe.heavy": 0.3,
+   "sp.upperarm": 0.4,
+   "wo.overhead": 0.9,
+   "wo.armout": 0.8,
+   "wo.behind": 0.55,
+   "wo.lieonit": 0.5,
+   "wo.lift": 0.85,
+   "si.fullfree": 0.05,
+   "si.stuck": 0.12,
+   "si.short": 0.85,
+   "si.activeonly": 0.78,
+   "si.wkshoulder": 0.94,
+   "si.wkturnout": 0.85,
+   "si.wasted": 0.62,
+   "si.shape": 0.25,
+   "si.resist": 0.3
+  },
+  "tests": [
+   {
+    "t": "Elbow at your side, someone turns the forearm outward and lets go: it drops back",
+    "x": "partner",
+    "sens": 0.47,
+    "spec": 0.935,
+    "src": 1
+   }
+  ],
+  "urgent": 1,
+  "why": "Several of the tendons that lift and steer the arm have worn or torn through, so the arm no longer goes up by itself. Training the remaining muscles helps many people, and there are operations for the rest.",
+  "time": [
+   12,
+   60
+  ],
+  "helps": [
+   [
+    "strong_light",
+    0.45,
+    "weak"
+   ],
+   [
+    "strong_slow",
+    0.35,
+    "weak"
+   ],
+   [
+    "range",
+    0.3,
+    "weak"
+   ],
+   [
+    "doctor",
+    0.6,
+    "expert"
+   ],
+   [
+    "teach",
+    0.35,
+    "expert"
+   ],
+   [
+    "surgery",
+    0.5,
+    "weak"
+   ],
+   [
+    "injection",
+    0.2,
+    "weak"
+   ],
+   [
+    "setup",
+    0.2,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Lifting weights at arm length",
+   "Leaning on the arm to get up"
+  ],
+  "knock": [
+   [
+    "mus:supraspinatus",
+    "weak",
+    0.9,
+    "strong"
+   ],
+   [
+    "mus:infraspinatus",
+    "weak",
+    0.85,
+    "strong"
+   ],
+   [
+    "mus:acromial_part_of_deltoid",
+    "overload",
+    0.6,
+    "moderate"
+   ],
+   [
+    "mus:descending_part_of_trapezius",
+    "overload",
+    0.4,
+    "moderate"
+   ],
+   [
+    "sh_cuff_arthropathy",
+    "raises",
+    0.3,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "sh_cuff_full_wear",
+   "Axillary nerve injury",
+   "sh_ref_neck",
+   "sh_cuff_arthropathy"
+  ],
+  "src": [
+   [
+    "Reverse shoulder arthroplasty for massive irreparable rotator cuff tears and cuff tear arthropathy: a systematic review, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/28444541/"
+   ],
+   [
+    "Does this patient with shoulder pain have rotator cuff disease? The Rational Clinical Examination systematic review, 2013",
+    "https://pubmed.ncbi.nlm.nih.gov/23982370/"
+   ],
+   [
+    "Surgery for rotator cuff tears, Cochrane review, 2019",
+    "https://pubmed.ncbi.nlm.nih.gov/31813166/"
+   ]
+  ]
+ },
+ {
+  "id": "sh_bursitis",
+  "n": "Irritated cushion under the shoulder roof",
+  "med": "Subacromial bursitis",
+  "area": "shoulder",
+  "st": [
+   "bur:subacromial",
+   "ten:supraspinatus"
+  ],
+  "kind": "bursa",
+  "freq": 60,
+  "who": {
+   "child": 0.02,
+   "teen": 0.4,
+   "young": 0.8,
+   "mid": 1.25,
+   "fifty": 1.4,
+   "old": 0.95,
+   "f": 1.1
+  },
+  "risk": {
+   "wh.manual": 1.4,
+   "on.injection": 4.0,
+   "wh.hands": 1.2,
+   "ge.rash": 1.5,
+   "wh.lifter": 1.2
+  },
+  "where": {
+   "deltoid-lateral": 0.8,
+   "deltoid-anterior": 0.3,
+   "biceps": 0.15
+  },
+  "f": {
+   "on.gradual": 0.32,
+   "on.load": 0.48,
+   "on.sudden": 0.2,
+   "on.woke": 0.2,
+   "on.fall": 0.1,
+   "ti.new": 0.36,
+   "ti.long": 0.25,
+   "ti.nightturn": 0.78,
+   "ti.night": 0.42,
+   "ti.constant": 0.2,
+   "ti.warmsup": 0.14,
+   "ti.minutes": 0.25,
+   "ti.nextday": 0.5,
+   "sp.upperarm": 0.45,
+   "sp.belowelbow": 0.04,
+   "fe.ache": 0.7,
+   "fe.throb": 0.24,
+   "fe.burn": 0.24,
+   "fe.sharp": 0.5,
+   "fe.weak": 0.15,
+   "wo.overhead": 0.88,
+   "wo.armout": 0.82,
+   "wo.behind": 0.42,
+   "wo.lieonit": 0.84,
+   "si.fullfree": 0.56,
+   "si.stuck": 0.04,
+   "si.short": 0.28,
+   "si.activeonly": 0.2,
+   "si.wkshoulder": 0.07,
+   "si.wkturnout": 0.04,
+   "si.resist": 0.32,
+   "be.antiinf": 0.5,
+   "be.cold": 0.36,
+   "be.rest": 0.62
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "The slippery cushion between the shoulder tendons and the bone above is irritated and swollen. On its own this usually calms down faster than a tired tendon.",
+  "time": [
+   2,
+   12
+  ],
+  "helps": [
+   [
+    "load_less",
+    0.6,
+    "moderate"
+   ],
+   [
+    "antiinf",
+    0.45,
+    "moderate"
+   ],
+   [
+    "injection",
+    0.4,
+    "moderate"
+   ],
+   [
+    "load_plan",
+    0.5,
+    "moderate"
+   ],
+   [
+    "strong_slow",
+    0.4,
+    "moderate"
+   ],
+   [
+    "cold",
+    0.2,
+    "weak"
+   ],
+   [
+    "range",
+    0.25,
+    "weak"
+   ],
+   [
+    "teach",
+    0.4,
+    "moderate"
+   ],
+   [
+    "tape",
+    0.1,
+    "weak"
+   ],
+   [
+    "mobil_hands",
+    0.1,
+    "weak"
+   ],
+   [
+    "surgery",
+    0.0,
+    "against"
+   ],
+   [
+    "shockwave",
+    0.0,
+    "against"
+   ]
+  ],
+  "avoid": [
+   "Sleeping on that side in the first weeks",
+   "Many repeats overhead while it burns"
+  ],
+  "knock": [
+   [
+    "mus:supraspinatus",
+    "weak",
+    0.25,
+    "weak"
+   ],
+   [
+    "jnt:glenohumeral",
+    "lessuse",
+    0.25,
+    "weak"
+   ],
+   [
+    "sh_frozen_early",
+    "raises",
+    0.08,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "sh_cuff_tendon",
+   "sh_calcific_flare",
+   "sh_frozen_early",
+   "sh_polymyalgia"
+  ],
+  "src": [
+   [
+    "Rotator cuff tendinopathy diagnosis, nonsurgical medical care, and rehabilitation: a clinical practice guideline, 2025",
+    "https://pubmed.ncbi.nlm.nih.gov/40165544/"
+   ],
+   [
+    "Subacromial decompression surgery for adults with shoulder pain: a clinical practice guideline, 2019",
+    "https://pubmed.ncbi.nlm.nih.gov/30728120/"
+   ],
+   [
+    "Progressive exercise compared with best practice advice, with or without corticosteroid injection, for rotator cuff disorders (GRASP), 2021",
+    "https://pubmed.ncbi.nlm.nih.gov/34265255/"
+   ]
+  ]
+ },
+ {
+  "id": "sh_calcific_rest",
+  "n": "Chalk in a shoulder tendon, slow type",
+  "med": "Chronic calcific tendinopathy of the rotator cuff",
+  "area": "shoulder",
+  "st": [
+   "ten:supraspinatus",
+   "ten:infraspinatus"
+  ],
+  "kind": "tendon",
+  "freq": 20,
+  "who": {
+   "child": 0.0,
+   "teen": 0.02,
+   "young": 0.5,
+   "mid": 1.8,
+   "fifty": 1.5,
+   "old": 0.3,
+   "f": 1.35
+  },
+  "risk": {
+   "ge.diabetes": 1.5,
+   "ge.thyroid": 2.0,
+   "wh.desk": 1.1
+  },
+  "where": {
+   "deltoid-lateral": 0.78,
+   "deltoid-anterior": 0.3,
+   "biceps": 0.15
+  },
+  "f": {
+   "on.gradual": 0.55,
+   "on.load": 0.15,
+   "on.repeat": 0.15,
+   "on.sudden": 0.2,
+   "on.fall": 0.04,
+   "ti.long": 0.74,
+   "ti.comesgoes": 0.56,
+   "ti.before": 0.52,
+   "ti.nightturn": 0.62,
+   "ti.night": 0.42,
+   "ti.constant": 0.13,
+   "ti.warmsup": 0.16,
+   "ti.minutes": 0.3,
+   "sp.upperarm": 0.42,
+   "sp.belowelbow": 0.04,
+   "fe.ache": 0.7,
+   "fe.sharp": 0.56,
+   "fe.catch": 0.24,
+   "fe.weak": 0.2,
+   "wo.overhead": 0.84,
+   "wo.armout": 0.72,
+   "wo.behind": 0.42,
+   "wo.lieonit": 0.66,
+   "si.fullfree": 0.58,
+   "si.stuck": 0.05,
+   "si.short": 0.28,
+   "si.activeonly": 0.14,
+   "si.wkshoulder": 0.1,
+   "si.wkturnout": 0.06,
+   "si.resist": 0.5,
+   "be.antiinf": 0.32
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "A small chalky deposit sits in a shoulder tendon. It can stay quiet for years, ache in bouts, and often dissolves by itself in the end.",
+  "time": [
+   12,
+   104
+  ],
+  "helps": [
+   [
+    "shockwave",
+    0.5,
+    "moderate"
+   ],
+   [
+    "strong_slow",
+    0.35,
+    "weak"
+   ],
+   [
+    "load_plan",
+    0.4,
+    "weak"
+   ],
+   [
+    "teach",
+    0.4,
+    "expert"
+   ],
+   [
+    "injection",
+    0.2,
+    "moderate"
+   ],
+   [
+    "antiinf",
+    0.3,
+    "weak"
+   ],
+   [
+    "surgery",
+    0.2,
+    "weak"
+   ],
+   [
+    "range",
+    0.25,
+    "weak"
+   ],
+   [
+    "watch",
+    0.35,
+    "weak"
+   ],
+   [
+    "mobil_hands",
+    0.1,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Paying for rinsing out the chalk before simpler care: a large trial found it no better than a sham"
+  ],
+  "knock": [
+   [
+    "mus:supraspinatus",
+    "weak",
+    0.25,
+    "weak"
+   ],
+   [
+    "jnt:glenohumeral",
+    "stiff",
+    0.2,
+    "weak"
+   ],
+   [
+    "sh_calcific_flare",
+    "raises",
+    0.35,
+    "moderate"
+   ],
+   [
+    "sh_frozen_early",
+    "raises",
+    0.1,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "sh_cuff_tendon",
+   "sh_bursitis",
+   "sh_cuff_partial"
+  ],
+  "src": [
+   [
+    "Ultrasound guided lavage with corticosteroid injection versus sham lavage for calcific tendinopathy of shoulder: randomised double blinded multi-arm study, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/37821122/"
+   ],
+   [
+    "High-energy extracorporeal shock-wave therapy for treating chronic calcific tendinitis of the shoulder: a systematic review, 2014",
+    "https://pubmed.ncbi.nlm.nih.gov/24733195/"
+   ],
+   [
+    "Comparative effectiveness of nonoperative treatments for chronic calcific tendinitis of the shoulder: network meta-analysis, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/28400182/"
+   ]
+  ]
+ },
+ {
+  "id": "sh_calcific_flare",
+  "n": "Chalk in a shoulder tendon, acute attack",
+  "med": "Acute calcific tendinitis, resorptive phase",
+  "area": "shoulder",
+  "st": [
+   "ten:supraspinatus",
+   "bur:subacromial"
+  ],
+  "kind": "tendon",
+  "freq": 12,
+  "who": {
+   "child": 0.0,
+   "teen": 0.02,
+   "young": 0.5,
+   "mid": 1.9,
+   "fifty": 1.45,
+   "old": 0.25,
+   "f": 1.35
+  },
+  "risk": {
+   "ge.diabetes": 1.4,
+   "ge.thyroid": 1.8
+  },
+  "where": {
+   "deltoid-lateral": 0.8,
+   "deltoid-anterior": 0.4,
+   "biceps": 0.15
+  },
+  "f": {
+   "on.gradual": 0.08,
+   "on.sudden": 0.62,
+   "on.woke": 0.42,
+   "on.fall": 0.03,
+   "on.load": 0.12,
+   "ti.new": 0.85,
+   "ti.long": 0.05,
+   "ti.constant": 0.62,
+   "ti.nightturn": 0.85,
+   "ti.night": 0.85,
+   "ti.before": 0.35,
+   "ti.minutes": 0.06,
+   "ti.warmsup": 0.03,
+   "sp.upperarm": 0.45,
+   "sp.belowelbow": 0.08,
+   "fe.severe": 0.85,
+   "fe.sharp": 0.65,
+   "fe.throb": 0.4,
+   "fe.burn": 0.3,
+   "wo.overhead": 0.92,
+   "wo.behind": 0.85,
+   "wo.everything": 0.72,
+   "wo.lieonit": 0.9,
+   "si.fullfree": 0.06,
+   "si.stuck": 0.18,
+   "si.short": 0.85,
+   "si.activeonly": 0.48,
+   "si.wkshoulder": 0.35,
+   "si.warm": 0.2,
+   "si.swell": 0.22,
+   "ge.fever": 0.05,
+   "be.nothing": 0.35,
+   "be.support": 0.4,
+   "be.antiinf": 0.45
+  },
+  "tests": [],
+  "urgent": 1,
+  "why": "The body is dissolving a chalky spot in a shoulder tendon, and that causes a fierce but short attack. It feels alarming, yet it often means the chalk is going away.",
+  "time": [
+   1,
+   4
+  ],
+  "helps": [
+   [
+    "injection",
+    0.6,
+    "moderate"
+   ],
+   [
+    "antiinf",
+    0.55,
+    "moderate"
+   ],
+   [
+    "painkill",
+    0.4,
+    "expert"
+   ],
+   [
+    "cold",
+    0.3,
+    "expert"
+   ],
+   [
+    "rest_short",
+    0.4,
+    "expert"
+   ],
+   [
+    "brace",
+    0.25,
+    "expert"
+   ],
+   [
+    "range",
+    0.3,
+    "expert"
+   ],
+   [
+    "doctor",
+    0.5,
+    "expert"
+   ],
+   [
+    "teach",
+    0.4,
+    "expert"
+   ],
+   [
+    "shockwave",
+    0.0,
+    "expert"
+   ],
+   [
+    "strong_slow",
+    -0.2,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Training through the attack",
+   "Waiting at home if there is also fever or you feel ill"
+  ],
+  "knock": [
+   [
+    "jnt:glenohumeral",
+    "stiff",
+    0.3,
+    "weak"
+   ],
+   [
+    "mus:supraspinatus",
+    "weak",
+    0.3,
+    "weak"
+   ],
+   [
+    "sh_frozen_early",
+    "raises",
+    0.1,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "sh_septic",
+   "sh_bursitis",
+   "sh_frozen_early",
+   "Parsonage-Turner syndrome"
+  ],
+  "src": [
+   [
+    "Ultrasound guided lavage with corticosteroid injection versus sham lavage for calcific tendinopathy of shoulder: randomised double blinded multi-arm study, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/37821122/"
+   ],
+   [
+    "Comparative effectiveness of nonoperative treatments for chronic calcific tendinitis of the shoulder: network meta-analysis, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/28400182/"
+   ]
+  ]
+ },
+ {
+  "id": "sh_biceps_tendon",
+  "n": "Sore biceps tendon at the shoulder",
+  "med": "Long head of biceps tendinopathy",
+  "area": "shoulder",
+  "st": [
+   "ten:long_head_of_biceps_brachii",
+   "mus:long_head_of_biceps_brachii"
+  ],
+  "kind": "tendon",
+  "freq": 32,
+  "who": {
+   "child": 0.02,
+   "teen": 0.7,
+   "young": 0.9,
+   "mid": 1.1,
+   "fifty": 1.35,
+   "old": 1.0
+  },
+  "risk": {
+   "wh.thrower": 1.9,
+   "wh.swimmer": 1.9,
+   "wh.lifter": 1.6,
+   "wh.manual": 1.5,
+   "wh.climber": 1.7
+  },
+  "where": {
+   "deltoid-anterior": 0.88,
+   "biceps": 0.45,
+   "elbowfront": 0.04
+  },
+  "f": {
+   "on.gradual": 0.58,
+   "on.load": 0.45,
+   "on.fall": 0.05,
+   "on.lift": 0.15,
+   "on.repeat": 0.35,
+   "ti.long": 0.48,
+   "ti.nightturn": 0.42,
+   "ti.night": 0.2,
+   "ti.warmsup": 0.33,
+   "ti.minutes": 0.42,
+   "ti.nextday": 0.38,
+   "sp.finger": 0.6,
+   "sp.upperarm": 0.1,
+   "sp.belowelbow": 0.06,
+   "fe.ache": 0.68,
+   "fe.click": 0.24,
+   "fe.weak": 0.16,
+   "wo.overhead": 0.6,
+   "wo.behind": 0.42,
+   "wo.armout": 0.24,
+   "wo.lift": 0.68,
+   "wo.pull": 0.5,
+   "wo.lieonit": 0.36,
+   "wo.press": 0.7,
+   "si.tendon": 0.7,
+   "si.fullfree": 0.76,
+   "si.stuck": 0.03,
+   "si.short": 0.15,
+   "si.activeonly": 0.05,
+   "si.wkshoulder": 0.05,
+   "si.wkbiceps": 0.13,
+   "si.resist": 0.7,
+   "si.stretchhurt": 0.42,
+   "be.rest": 0.58
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "The cord of the biceps that runs over the front of the shoulder is irritated. It often joins in when the deeper shoulder tendons are tired as well.",
+  "time": [
+   6,
+   20
+  ],
+  "helps": [
+   [
+    "load_plan",
+    0.5,
+    "weak"
+   ],
+   [
+    "strong_slow",
+    0.45,
+    "weak"
+   ],
+   [
+    "load_less",
+    0.4,
+    "expert"
+   ],
+   [
+    "hold",
+    0.25,
+    "weak"
+   ],
+   [
+    "teach",
+    0.35,
+    "expert"
+   ],
+   [
+    "antiinf",
+    0.3,
+    "weak"
+   ],
+   [
+    "injection",
+    0.3,
+    "weak"
+   ],
+   [
+    "press",
+    0.1,
+    "weak"
+   ],
+   [
+    "surgery",
+    0.2,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Fast, swinging curls",
+   "Carrying heavy things with a straight, hanging arm while it is sore"
+  ],
+  "knock": [
+   [
+    "mus:long_head_of_biceps_brachii",
+    "weak",
+    0.25,
+    "weak"
+   ],
+   [
+    "ten:supraspinatus",
+    "overload",
+    0.2,
+    "weak"
+   ],
+   [
+    "sh_biceps_rupture",
+    "raises",
+    0.15,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "sh_subscap_tendon",
+   "sh_cuff_tendon",
+   "sh_slap",
+   "sh_ac_arthritis"
+  ],
+  "src": [
+   [
+    "Long head of the biceps tendinopathy: diagnosis and management, 2010",
+    "https://pubmed.ncbi.nlm.nih.gov/21041799/"
+   ],
+   [
+    "The association between a rotator cuff tendon tear and a tear of the long head of the biceps tendon: chart review study, 2024",
+    "https://pubmed.ncbi.nlm.nih.gov/38466684/"
+   ]
+  ]
+ },
+ {
+  "id": "sh_biceps_rupture",
+  "n": "Snapped biceps tendon at the shoulder",
+  "med": "Rupture of the long head of biceps (Popeye sign)",
+  "area": "shoulder",
+  "st": [
+   "ten:long_head_of_biceps_brachii",
+   "mus:long_head_of_biceps_brachii"
+  ],
+  "kind": "tendon",
+  "freq": 6,
+  "who": {
+   "child": 0.0,
+   "teen": 0.02,
+   "young": 0.15,
+   "mid": 0.6,
+   "fifty": 1.7,
+   "old": 2.3,
+   "f": 0.55
+  },
+  "risk": {
+   "wh.manual": 1.8,
+   "ge.smoke": 1.6,
+   "ge.steroid": 2.0,
+   "ge.antibiotic": 2.5,
+   "wh.lifter": 1.4
+  },
+  "where": {
+   "biceps": 0.85,
+   "deltoid-anterior": 0.55,
+   "elbowfront": 0.06
+  },
+  "f": {
+   "on.gradual": 0.08,
+   "on.lift": 0.52,
+   "on.pop": 0.66,
+   "on.sudden": 0.28,
+   "on.fall": 0.12,
+   "ti.new": 0.55,
+   "ti.long": 0.15,
+   "ti.improving": 0.55,
+   "ti.nightturn": 0.3,
+   "ti.night": 0.22,
+   "fe.cramp": 0.38,
+   "fe.ache": 0.55,
+   "fe.sharp": 0.4,
+   "fe.weak": 0.35,
+   "fe.nopain": 0.15,
+   "sp.belowelbow": 0.06,
+   "wo.overhead": 0.3,
+   "wo.behind": 0.2,
+   "wo.lift": 0.55,
+   "wo.pull": 0.4,
+   "wo.lieonit": 0.25,
+   "si.shape": 0.82,
+   "si.lump": 0.66,
+   "si.bruise": 0.62,
+   "si.dent": 0.3,
+   "si.fullfree": 0.72,
+   "si.stuck": 0.03,
+   "si.short": 0.12,
+   "si.activeonly": 0.06,
+   "si.wkshoulder": 0.12,
+   "si.wkbiceps": 0.28,
+   "si.muscle": 0.55
+  },
+  "tests": [],
+  "urgent": 1,
+  "why": "One of the two upper cords of the biceps has let go, so the muscle bunches up lower down. The other cord still holds, and most people get nearly all their strength back without an operation.",
+  "time": [
+   3,
+   12
+  ],
+  "helps": [
+   [
+    "watch",
+    0.5,
+    "weak"
+   ],
+   [
+    "strong_slow",
+    0.4,
+    "weak"
+   ],
+   [
+    "range",
+    0.3,
+    "expert"
+   ],
+   [
+    "teach",
+    0.5,
+    "expert"
+   ],
+   [
+    "doctor",
+    0.4,
+    "expert"
+   ],
+   [
+    "painkill",
+    0.3,
+    "expert"
+   ],
+   [
+    "cold",
+    0.2,
+    "expert"
+   ],
+   [
+    "surgery",
+    0.15,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Heavy lifting in the first four to six weeks"
+  ],
+  "knock": [
+   [
+    "mus:long_head_of_biceps_brachii",
+    "weak",
+    0.25,
+    "moderate"
+   ],
+   [
+    "mus:brachialis",
+    "overload",
+    0.2,
+    "weak"
+   ],
+   [
+    "ten:supraspinatus",
+    "overload",
+    0.1,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "Distal biceps tendon rupture",
+   "sh_biceps_tendon",
+   "sh_pec_rupture"
+  ],
+  "src": [
+   [
+    "Long head of the biceps tendinopathy: diagnosis and management, 2010",
+    "https://pubmed.ncbi.nlm.nih.gov/21041799/"
+   ],
+   [
+    "The association between a rotator cuff tendon tear and a tear of the long head of the biceps tendon: chart review study, 2024",
+    "https://pubmed.ncbi.nlm.nih.gov/38466684/"
+   ]
+  ]
+ },
+ {
+  "id": "sh_frozen_early",
+  "n": "Frozen shoulder, painful stage",
+  "med": "Adhesive capsulitis, freezing stage",
+  "area": "shoulder",
+  "st": [
+   "jnt:glenohumeral",
+   "lig:coracohumeral"
+  ],
+  "kind": "joint",
+  "freq": 42,
+  "who": {
+   "child": 0.0,
+   "teen": 0.02,
+   "young": 0.15,
+   "mid": 1.45,
+   "fifty": 2.0,
+   "old": 0.75,
+   "f": 1.2
+  },
+  "risk": {
+   "ge.diabetes": 3.7,
+   "ge.thyroid": 2.0,
+   "on.surgery": 1.4,
+   "wh.desk": 1.1,
+   "ge.menopause": 1.3
+  },
+  "where": {
+   "deltoid-lateral": 0.7,
+   "deltoid-anterior": 0.5,
+   "biceps": 0.3,
+   "deltoid-posterior": 0.15,
+   "trapezius": 0.15
+  },
+  "f": {
+   "on.gradual": 0.74,
+   "on.sudden": 0.12,
+   "on.fall": 0.06,
+   "on.load": 0.08,
+   "ti.new": 0.06,
+   "ti.weeks": 0.54,
+   "ti.long": 0.4,
+   "ti.worsening": 0.66,
+   "ti.improving": 0.04,
+   "ti.nightturn": 0.82,
+   "ti.night": 0.76,
+   "ti.constant": 0.42,
+   "ti.minutes": 0.1,
+   "ti.warmsup": 0.1,
+   "sp.upperarm": 0.62,
+   "sp.belowelbow": 0.12,
+   "fe.ache": 0.75,
+   "fe.severe": 0.42,
+   "fe.stiff": 0.6,
+   "wo.overhead": 0.85,
+   "wo.behind": 0.9,
+   "wo.everything": 0.5,
+   "wo.lieonit": 0.8,
+   "wo.turnneck": 0.08,
+   "si.fullfree": 0.05,
+   "si.stuck": 0.48,
+   "si.short": 0.8,
+   "si.activeonly": 0.12,
+   "si.wkshoulder": 0.15,
+   "si.wkturnout": 0.06,
+   "si.resist": 0.25,
+   "be.nothing": 0.18,
+   "be.rest": 0.3
+  },
+  "tests": [],
+  "urgent": 1,
+  "why": "The bag around the shoulder joint is inflamed and starting to tighten. It hurts most now, especially at night, and gentle care beats forcing it.",
+  "time": [
+   12,
+   40
+  ],
+  "helps": [
+   [
+    "injection",
+    0.55,
+    "moderate"
+   ],
+   [
+    "teach",
+    0.4,
+    "moderate"
+   ],
+   [
+    "range",
+    0.35,
+    "moderate"
+   ],
+   [
+    "shockwave",
+    0.35,
+    "moderate"
+   ],
+   [
+    "mobil_hands",
+    0.15,
+    "weak"
+   ],
+   [
+    "stretch",
+    0.1,
+    "weak"
+   ],
+   [
+    "antiinf",
+    0.25,
+    "weak"
+   ],
+   [
+    "painkill",
+    0.25,
+    "expert"
+   ],
+   [
+    "sleep",
+    0.2,
+    "expert"
+   ],
+   [
+    "heat",
+    0.15,
+    "weak"
+   ],
+   [
+    "strong_slow",
+    -0.1,
+    "expert"
+   ],
+   [
+    "surgery",
+    0.1,
+    "moderate"
+   ],
+   [
+    "doctor",
+    0.4,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Forcing the arm past strong pain",
+   "Hard stretching while it wakes you at night"
+  ],
+  "knock": [
+   [
+    "jnt:glenohumeral",
+    "stiff",
+    0.8,
+    "strong"
+   ],
+   [
+    "mus:infraspinatus",
+    "lessuse",
+    0.3,
+    "weak"
+   ],
+   [
+    "mus:descending_part_of_trapezius",
+    "overload",
+    0.35,
+    "moderate"
+   ],
+   [
+    "sh_frozen_stiff",
+    "raises",
+    0.8,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "sh_cuff_tendon",
+   "sh_bursitis",
+   "sh_calcific_flare",
+   "sh_ref_neck"
+  ],
+  "src": [
+   [
+    "Comparison of treatments for frozen shoulder: a systematic review and meta-analysis, 2020",
+    "https://pubmed.ncbi.nlm.nih.gov/33326025/"
+   ],
+   [
+    "Shoulder pain and mobility deficits: adhesive capsulitis, clinical practice guideline, 2013",
+    "https://pubmed.ncbi.nlm.nih.gov/23636125/"
+   ],
+   [
+    "The diabetic shoulder: association between diabetes mellitus and adhesive capsulitis, a systematic review and meta-analysis, 2026",
+    "https://pubmed.ncbi.nlm.nih.gov/41896299/"
+   ]
+  ]
+ },
+ {
+  "id": "sh_frozen_stiff",
+  "n": "Frozen shoulder, stiff stage",
+  "med": "Adhesive capsulitis, frozen stage",
+  "area": "shoulder",
+  "st": [
+   "jnt:glenohumeral",
+   "lig:coracohumeral"
+  ],
+  "kind": "joint",
+  "freq": 46,
+  "who": {
+   "child": 0.0,
+   "teen": 0.02,
+   "young": 0.12,
+   "mid": 1.35,
+   "fifty": 2.05,
+   "old": 0.85,
+   "f": 1.2
+  },
+  "risk": {
+   "ge.diabetes": 3.7,
+   "ge.thyroid": 2.0,
+   "on.surgery": 1.4
+  },
+  "where": {
+   "deltoid-lateral": 0.62,
+   "deltoid-anterior": 0.5,
+   "biceps": 0.2,
+   "deltoid-posterior": 0.2
+  },
+  "f": {
+   "on.gradual": 0.8,
+   "on.fall": 0.06,
+   "on.load": 0.04,
+   "ti.new": 0.01,
+   "ti.weeks": 0.1,
+   "ti.long": 0.88,
+   "ti.worsening": 0.12,
+   "ti.improving": 0.15,
+   "ti.nightturn": 0.48,
+   "ti.night": 0.28,
+   "ti.constant": 0.08,
+   "ti.minutes": 0.35,
+   "ti.warmsup": 0.3,
+   "ti.mornshort": 0.4,
+   "sp.upperarm": 0.4,
+   "fe.ache": 0.58,
+   "fe.severe": 0.05,
+   "fe.stiff": 0.88,
+   "fe.grind": 0.06,
+   "fe.weak": 0.25,
+   "wo.overhead": 0.88,
+   "wo.behind": 0.92,
+   "wo.everything": 0.18,
+   "wo.lieonit": 0.45,
+   "si.fullfree": 0.02,
+   "si.stuck": 0.9,
+   "si.short": 0.95,
+   "si.activeonly": 0.04,
+   "si.wkshoulder": 0.15,
+   "si.wkturnout": 0.06,
+   "si.stretchhurt": 0.62,
+   "sp.many": 0.06,
+   "be.heat": 0.32
+  },
+  "tests": [],
+  "urgent": 1,
+  "why": "The bag around the shoulder joint has thickened and shrunk, so the arm stops at the same place whoever moves it. The pain is past its worst, and movement comes back slowly over months.",
+  "time": [
+   20,
+   78
+  ],
+  "helps": [
+   [
+    "range",
+    0.45,
+    "moderate"
+   ],
+   [
+    "stretch",
+    0.4,
+    "moderate"
+   ],
+   [
+    "mobil_hands",
+    0.35,
+    "moderate"
+   ],
+   [
+    "teach",
+    0.4,
+    "moderate"
+   ],
+   [
+    "injection",
+    0.2,
+    "moderate"
+   ],
+   [
+    "shockwave",
+    0.3,
+    "moderate"
+   ],
+   [
+    "surgery",
+    0.3,
+    "moderate"
+   ],
+   [
+    "strong_light",
+    0.25,
+    "weak"
+   ],
+   [
+    "heat",
+    0.15,
+    "weak"
+   ],
+   [
+    "mobil_self",
+    0.35,
+    "moderate"
+   ],
+   [
+    "needle",
+    0.05,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Giving up on moving it because it is slow",
+   "Jerking the arm to break it loose"
+  ],
+  "knock": [
+   [
+    "jnt:glenohumeral",
+    "stiff",
+    0.9,
+    "strong"
+   ],
+   [
+    "mus:infraspinatus",
+    "weak",
+    0.35,
+    "moderate"
+   ],
+   [
+    "mus:descending_part_of_trapezius",
+    "overload",
+    0.4,
+    "moderate"
+   ],
+   [
+    "mus:serratus_anterior",
+    "overload",
+    0.2,
+    "weak"
+   ],
+   [
+    "jnt:thoracic",
+    "overload",
+    0.15,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "sh_arthritis",
+   "sh_stiff_after_injury",
+   "sh_posterior_locked",
+   "sh_cuff_full_wear"
+  ],
+  "src": [
+   [
+    "Management of adults with primary frozen shoulder in secondary care (UK FROST): randomised clinical trial, 2020",
+    "https://pubmed.ncbi.nlm.nih.gov/33010843/"
+   ],
+   [
+    "Interventions for adhesive capsulitis: systematic review and network meta-analysis of randomised controlled trials, 2026",
+    "https://pubmed.ncbi.nlm.nih.gov/42982479/"
+   ],
+   [
+    "Shoulder pain and mobility deficits: adhesive capsulitis, clinical practice guideline, 2013",
+    "https://pubmed.ncbi.nlm.nih.gov/23636125/"
+   ]
+  ]
+ },
+ {
+  "id": "sh_frozen_thaw",
+  "n": "Frozen shoulder, loosening stage",
+  "med": "Adhesive capsulitis, thawing stage",
+  "area": "shoulder",
+  "st": [
+   "jnt:glenohumeral"
+  ],
+  "kind": "joint",
+  "freq": 14,
+  "who": {
+   "child": 0.0,
+   "teen": 0.02,
+   "young": 0.1,
+   "mid": 1.25,
+   "fifty": 2.05,
+   "old": 1.05,
+   "f": 1.2
+  },
+  "risk": {
+   "ge.diabetes": 3.0,
+   "ge.thyroid": 1.8
+  },
+  "where": {
+   "deltoid-lateral": 0.6,
+   "deltoid-anterior": 0.5,
+   "deltoid-posterior": 0.2
+  },
+  "f": {
+   "on.gradual": 0.8,
+   "on.fall": 0.05,
+   "on.load": 0.03,
+   "ti.new": 0.01,
+   "ti.weeks": 0.02,
+   "ti.long": 0.97,
+   "ti.worsening": 0.02,
+   "ti.improving": 0.86,
+   "ti.nightturn": 0.2,
+   "ti.night": 0.07,
+   "ti.constant": 0.02,
+   "ti.minutes": 0.5,
+   "ti.warmsup": 0.42,
+   "ti.mornshort": 0.3,
+   "sp.upperarm": 0.15,
+   "fe.ache": 0.35,
+   "fe.severe": 0.01,
+   "fe.stiff": 0.8,
+   "fe.weak": 0.42,
+   "fe.nopain": 0.2,
+   "wo.overhead": 0.72,
+   "wo.behind": 0.85,
+   "wo.everything": 0.03,
+   "wo.lieonit": 0.22,
+   "si.fullfree": 0.1,
+   "si.stuck": 0.66,
+   "si.short": 0.84,
+   "si.activeonly": 0.05,
+   "si.wkshoulder": 0.2,
+   "si.stretchhurt": 0.5
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "The shoulder is letting go again: less pain, more movement each month. A small loss of reach, mostly behind the back, can stay but rarely gets in the way.",
+  "time": [
+   12,
+   52
+  ],
+  "helps": [
+   [
+    "range",
+    0.4,
+    "weak"
+   ],
+   [
+    "stretch",
+    0.35,
+    "weak"
+   ],
+   [
+    "strong_slow",
+    0.4,
+    "expert"
+   ],
+   [
+    "mobil_self",
+    0.3,
+    "weak"
+   ],
+   [
+    "watch",
+    0.4,
+    "weak"
+   ],
+   [
+    "teach",
+    0.35,
+    "expert"
+   ],
+   [
+    "mobil_hands",
+    0.15,
+    "weak"
+   ],
+   [
+    "load_plan",
+    0.35,
+    "expert"
+   ],
+   [
+    "injection",
+    0.0,
+    "expert"
+   ],
+   [
+    "surgery",
+    0.05,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Going back to full weights in one step"
+  ],
+  "knock": [
+   [
+    "mus:infraspinatus",
+    "weak",
+    0.35,
+    "weak"
+   ],
+   [
+    "mus:supraspinatus",
+    "weak",
+    0.3,
+    "weak"
+   ],
+   [
+    "jnt:glenohumeral",
+    "stiff",
+    0.5,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "sh_frozen_stiff",
+   "sh_arthritis",
+   "sh_stiff_after_injury"
+  ],
+  "src": [
+   [
+    "Natural history of frozen shoulder: fact or fiction? A systematic review, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/27641499/"
+   ],
+   [
+    "Management of adults with primary frozen shoulder in secondary care (UK FROST): randomised clinical trial, 2020",
+    "https://pubmed.ncbi.nlm.nih.gov/33010843/"
+   ]
+  ]
+ }
+]

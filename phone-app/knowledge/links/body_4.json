@@ -1,0 +1,552 @@
+[
+ {
+  "a": "cond:earlier hamstring strain",
+  "b": "cond:hamstring strain",
+  "sign": 1,
+  "size": 2.7,
+  "unit": "rr",
+  "real": "Any earlier hamstring strain: 2.7 times the risk of a new one; a recent one 4.8 times",
+  "degree": "medium",
+  "kind": "review",
+  "ev": "strong",
+  "delay": 52.0,
+  "both": false,
+  "say": "An old hamstring strain is the best warning sign for a new one. Finish the strength work, then sprint.",
+  "src": [
+   [
+    "Recalibrating the risk of hamstring strain injury (HSI): A 2020 systematic review and meta-analysis of risk factors for index and recurrent hamstring strain injury in sport, 2020",
+    "https://pubmed.ncbi.nlm.nih.gov/32299793/"
+   ]
+  ]
+ },
+ {
+  "a": "cond:earlier calf strain",
+  "b": "cond:hamstring strain",
+  "sign": 1,
+  "size": 1.5,
+  "unit": "rr",
+  "real": "An earlier calf strain raised the risk of a hamstring strain 1.5 times",
+  "degree": "small",
+  "kind": "review",
+  "ev": "moderate",
+  "delay": 52.0,
+  "both": false,
+  "say": "A calf injury can shift load upward, so check the back of the thigh as well.",
+  "src": [
+   [
+    "Recalibrating the risk of hamstring strain injury (HSI): A 2020 systematic review and meta-analysis of risk factors for index and recurrent hamstring strain injury in sport, 2020",
+    "https://pubmed.ncbi.nlm.nih.gov/32299793/"
+   ]
+  ]
+ },
+ {
+  "a": "cond:earlier anterior cruciate ligament injury",
+  "b": "cond:hamstring strain",
+  "sign": 1,
+  "size": 2.25,
+  "unit": "rr",
+  "real": "An earlier knee ligament injury raised the risk of a hamstring strain 1.7 to 2.25 times",
+  "degree": "medium",
+  "kind": "review",
+  "ev": "moderate",
+  "delay": 52.0,
+  "both": false,
+  "say": "After a knee ligament injury the hamstrings stay at risk for years. Keep them strong.",
+  "src": [
+   [
+    "Is subsequent lower limb injury associated with previous injury? A systematic review and meta-analysis, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/28784622/"
+   ],
+   [
+    "Recalibrating the risk of hamstring strain injury (HSI): A 2020 systematic review and meta-analysis of risk factors for index and recurrent hamstring strain injury in sport, 2020",
+    "https://pubmed.ncbi.nlm.nih.gov/32299793/"
+   ]
+  ]
+ },
+ {
+  "a": "cond:earlier groin injury",
+  "b": "cond:hamstring strain",
+  "sign": 1,
+  "size": 0.0,
+  "unit": "rr",
+  "real": "Long-standing groin trouble was not linked to later hamstring strain (1.14, 0.29 to 4.51)",
+  "degree": "tiny",
+  "kind": "review",
+  "ev": "against",
+  "delay": 52.0,
+  "both": false,
+  "say": "A past groin problem does not clearly lead to a hamstring strain.",
+  "src": [
+   [
+    "Is subsequent lower limb injury associated with previous injury? A systematic review and meta-analysis, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/28784622/"
+   ]
+  ],
+  "myth": "Every old injury sets off the next one down the chain"
+ },
+ {
+  "a": "cond:earlier anterior cruciate ligament injury",
+  "b": "cond:anterior cruciate ligament reinjury",
+  "sign": 1,
+  "size": 23.0,
+  "unit": "pct",
+  "real": "23% of athletes under 25 who went back to sport tore a knee ligament again, as often in the other knee",
+  "degree": "large",
+  "kind": "review",
+  "ev": "strong",
+  "delay": 104.0,
+  "both": false,
+  "say": "After a knee ligament operation both knees need strength and landing practice, not just the operated one.",
+  "src": [
+   [
+    "Risk of Secondary Injury in Younger Athletes After Anterior Cruciate Ligament Reconstruction: A Systematic Review and Meta-analysis, 2016",
+    "https://pubmed.ncbi.nlm.nih.gov/26772611/"
+   ]
+  ]
+ },
+ {
+  "a": "cond:earlier ankle sprain",
+  "b": "cond:ankle sprain",
+  "sign": 1,
+  "size": 2.74,
+  "unit": "or",
+  "real": "Male athletes with an earlier ankle sprain had 2.74 times the odds of another",
+  "degree": "medium",
+  "kind": "review",
+  "ev": "strong",
+  "delay": 52.0,
+  "both": false,
+  "say": "One ankle sprain often leads to the next unless balance and strength are trained.",
+  "src": [
+   [
+    "Intrinsic Risk Factors for Ankle Sprain Differ Between Male and Female Athletes: A Systematic Review and Meta-Analysis, 2022",
+    "https://pubmed.ncbi.nlm.nih.gov/36399159/"
+   ]
+  ]
+ },
+ {
+  "a": "cond:earlier concussion",
+  "b": "injury_risk",
+  "sign": 1,
+  "size": 2.11,
+  "unit": "or",
+  "real": "After a concussion athletes had 2.11 times the odds of a muscle or joint injury",
+  "degree": "medium",
+  "kind": "review",
+  "ev": "moderate",
+  "delay": 52.0,
+  "both": false,
+  "say": "For months after a concussion, leg injuries are about twice as likely. Train balance and reaction before going back.",
+  "src": [
+   [
+    "Musculoskeletal Injury Risk After Sport-Related Concussion: A Systematic Review and Meta-analysis, 2019",
+    "https://pubmed.ncbi.nlm.nih.gov/30074832/"
+   ],
+   [
+    "Lower Extremity Injury After Return to Sports From Concussion: A Systematic Review, 2022",
+    "https://pubmed.ncbi.nlm.nih.gov/35111864/"
+   ]
+  ]
+ },
+ {
+  "a": "cond:knee injury",
+  "b": "cond:knee osteoarthritis",
+  "sign": 1,
+  "size": 4.2,
+  "unit": "or",
+  "real": "After a front knee ligament tear the odds of knee arthritis were 4.2 times, after a meniscus tear 6.3 times",
+  "degree": "large",
+  "kind": "review",
+  "ev": "strong",
+  "delay": 520.0,
+  "both": false,
+  "say": "A serious knee injury makes arthritis later more likely. Strong legs and a steady weight can help.",
+  "src": [
+   [
+    "Knee osteoarthritis risk is increased 4-6 fold after knee injury - a systematic review and meta-analysis, 2019",
+    "https://pubmed.ncbi.nlm.nih.gov/31072840/"
+   ]
+  ]
+ },
+ {
+  "a": "cond:achilles tendon rupture",
+  "b": "cond:contralateral achilles tendon rupture",
+  "sign": 1,
+  "size": 176.0,
+  "unit": "or",
+  "real": "6% of people with a torn Achilles later tore the other one, 176 times the normal odds of this rare injury",
+  "degree": "large",
+  "kind": "cohort",
+  "ev": "moderate",
+  "delay": 200.0,
+  "both": false,
+  "say": "After one torn Achilles, the other side has a small but real risk too. Keep both calves strong.",
+  "src": [
+   [
+    "Contralateral tendon rupture risk is increased in individuals with a previous Achilles tendon rupture, 2004",
+    "https://pubmed.ncbi.nlm.nih.gov/14723785/"
+   ]
+  ]
+ },
+ {
+  "a": "cond:rotator cuff tear",
+  "b": "cond:contralateral rotator cuff tear",
+  "sign": 1,
+  "size": 50.0,
+  "unit": "pct",
+  "real": "After 66 years of age, people with a cuff tear had a 50% chance of one on the other side as well, often without pain",
+  "degree": "large",
+  "kind": "cross",
+  "ev": "moderate",
+  "delay": 260.0,
+  "both": false,
+  "say": "Cuff tears often come on both sides with age, and many never hurt.",
+  "src": [
+   [
+    "The demographic and morphological features of rotator cuff disease. A comparison of asymptomatic and symptomatic shoulders, 2006",
+    "https://pubmed.ncbi.nlm.nih.gov/16882890/"
+   ]
+  ]
+ },
+ {
+  "a": "cond:hip osteoarthritis",
+  "b": "cond:contralateral knee osteoarthritis",
+  "sign": 1,
+  "size": 2.0,
+  "unit": "rr",
+  "real": "When the next worn joint was a knee after a hip, it was over 2 times as likely to be on the other side",
+  "degree": "medium",
+  "kind": "cohort",
+  "ev": "weak",
+  "delay": 520.0,
+  "both": false,
+  "say": "After one hip wears out, the knee on the other side may take more load. Keep both legs strong.",
+  "src": [
+   [
+    "Nonrandom evolution of end-stage osteoarthritis of the lower limbs, 2002",
+    "https://pubmed.ncbi.nlm.nih.gov/12483722/"
+   ],
+   [
+    "Asymmetric knee loading in advanced unilateral hip osteoarthritis, 2003",
+    "https://pubmed.ncbi.nlm.nih.gov/12794823/"
+   ]
+  ]
+ },
+ {
+  "a": "cond:low back pain",
+  "b": "cond:knee osteoarthritis pain",
+  "sign": 1,
+  "size": 0.35,
+  "unit": "d",
+  "real": "People with sore knees and back pain scored 6.5 of 20 for knee pain, without back pain 5.2, about 0.35 SD more",
+  "degree": "small",
+  "kind": "cross",
+  "ev": "weak",
+  "delay": 12.0,
+  "both": true,
+  "say": "Back pain and knee pain often make each other feel worse. Treat both.",
+  "src": [
+   [
+    "Low back pain and other musculoskeletal pain comorbidities in individuals with symptomatic osteoarthritis of the knee: data from the osteoarthritis initiative, 2010",
+    "https://pubmed.ncbi.nlm.nih.gov/20799265/"
+   ]
+  ]
+ },
+ {
+  "a": "cond:hip osteoarthritis",
+  "b": "cond:low back pain",
+  "sign": 1,
+  "size": 56.5,
+  "unit": "pct",
+  "real": "Before a hip replacement 56.5% had back pain too; afterwards all of them felt less or none",
+  "degree": "medium",
+  "kind": "cohort",
+  "ev": "weak",
+  "delay": 52.0,
+  "both": false,
+  "say": "A worn, stiff hip can feed back pain, and helping the hip can help the back.",
+  "src": [
+   [
+    "The effect of total hip arthroplasty on sagittal spinal-pelvic-leg alignment and low back pain in patients with severe hip osteoarthritis, 2016",
+    "https://pubmed.ncbi.nlm.nih.gov/26883265/"
+   ],
+   [
+    "Factors Associated With Early Improvement in Low Back Pain After Total Hip Arthroplasty: A Multi-Center Prospective Cohort Analyses, 2016",
+    "https://pubmed.ncbi.nlm.nih.gov/26276572/"
+   ]
+  ]
+ },
+ {
+  "a": "cond:low back pain in adolescence",
+  "b": "cond:low back pain",
+  "sign": 1,
+  "size": 4.0,
+  "unit": "or",
+  "real": "Back pain in the teens went with up to four times the odds of back pain 8 years later (9600 twins)",
+  "degree": "large",
+  "kind": "cohort",
+  "ev": "moderate",
+  "delay": 416.0,
+  "both": false,
+  "say": "Back pain in the teens often comes back in adult life, so good habits early pay off.",
+  "src": [
+   [
+    "The course of low back pain from adolescence to adulthood: eight-year follow-up of 9600 twins, 2006",
+    "https://pubmed.ncbi.nlm.nih.gov/16481960/"
+   ]
+  ]
+ },
+ {
+  "a": "cond:shoulder pain",
+  "b": "cond:low back pain",
+  "sign": 1,
+  "size": 5.51,
+  "unit": "or",
+  "real": "Overhead athletes with shoulder pain had 5.51 times the odds of back pain and 4.32 of hip pain at the same time",
+  "degree": "large",
+  "kind": "review",
+  "ev": "weak",
+  "delay": 26.0,
+  "both": true,
+  "say": "In throwing and serving sports, a sore shoulder and a sore back often come together.",
+  "src": [
+   [
+    "Relationship between Shoulder Pain, Trunk and Lower Limb Pain in Overhead Athletes: A Systematic Review with Meta-analysis, 2024",
+    "https://pubmed.ncbi.nlm.nih.gov/39628781/"
+   ]
+  ]
+ },
+ {
+  "a": "cond:lumbar radiculopathy",
+  "b": "strength",
+  "sign": -1,
+  "size": 11.0,
+  "unit": "pct",
+  "real": "With strong sciatica 11% could not walk on the heel and 7% not on tiptoe; most got their strength back within a year",
+  "degree": "small",
+  "kind": "cohort",
+  "ev": "weak",
+  "delay": 52.0,
+  "both": false,
+  "say": "A squeezed nerve in the back can make the foot weak. It mostly comes back, but new weakness needs a doctor soon.",
+  "src": [
+   [
+    "Recovery of impaired muscle function in severe sciatica, 2001",
+    "https://pubmed.ncbi.nlm.nih.gov/11469737/"
+   ],
+   [
+    "Clinical Course of Motor Deficits from Lumbosacral Radiculopathy Due to Disk Herniation, 2019",
+    "https://pubmed.ncbi.nlm.nih.gov/30689304/"
+   ]
+  ]
+ },
+ {
+  "a": "nrv:median",
+  "b": "cond:cervical radiculopathy",
+  "sign": 1,
+  "size": 0.0,
+  "unit": "r",
+  "real": "Nerve tests found no link between the level of neck nerve trouble and carpal tunnel signs",
+  "degree": "tiny",
+  "kind": "cross",
+  "ev": "against",
+  "delay": 12.0,
+  "both": false,
+  "say": "A squeezed nerve in the neck does not clearly make the wrist nerve easier to squeeze.",
+  "src": [
+   [
+    "Frequency and severity of carpal tunnel syndrome according to level of cervical radiculopathy: double crush syndrome?, 2006",
+    "https://pubmed.ncbi.nlm.nih.gov/16600675/"
+   ]
+  ],
+  "myth": "Double crush: a neck nerve problem causes carpal tunnel"
+ },
+ {
+  "a": "mus:descending_part_of_trapezius",
+  "b": "cond:tension-type headache",
+  "sign": 1,
+  "size": 45.0,
+  "unit": "pct",
+  "real": "Pressing sore spots at the top of the shoulder gave the usual headache in 45% of people with constant tension headache",
+  "degree": "medium",
+  "kind": "cross",
+  "ev": "weak",
+  "delay": 0.1,
+  "both": false,
+  "say": "Sore shoulder and neck muscles can be felt as a headache at the temple. That does not prove they cause it.",
+  "src": [
+   [
+    "Referred pain from trapezius muscle trigger points shares similar characteristics with chronic tension type headache, 2007",
+    "https://pubmed.ncbi.nlm.nih.gov/16919982/"
+   ]
+  ]
+ },
+ {
+  "a": "cond:migraine",
+  "b": "cond:temporomandibular disorder",
+  "sign": 1,
+  "size": 1.67,
+  "unit": "hr",
+  "real": "People with migraine got a first jaw disorder 1.67 times as often, with frequent headaches 2.13 times",
+  "degree": "small",
+  "kind": "cohort",
+  "ev": "moderate",
+  "delay": 150.0,
+  "both": true,
+  "say": "Headache and jaw pain feed each other. Easing one can help the other.",
+  "src": [
+   [
+    "Temporal change in headache and its contribution to the risk of developing first-onset temporomandibular disorder in the Orofacial Pain: Prospective Evaluation and Risk Assessment (OPPERA) study, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/27984525/"
+   ]
+  ]
+ },
+ {
+  "a": "cond:neck pain",
+  "b": "cond:temporomandibular disorder",
+  "sign": 1,
+  "size": 3.64,
+  "unit": "or",
+  "real": "People with neck pain had 3.64 times the odds of a jaw disorder",
+  "degree": "large",
+  "kind": "review",
+  "ev": "weak",
+  "delay": 26.0,
+  "both": true,
+  "say": "Jaw and neck trouble often come together, so check both.",
+  "src": [
+   [
+    "Temporomandibular Disorders and Orofacial Outcomes in Subjects with Neck Pain and/or Cervicogenic Headache: A Systematic Review with Meta-Analysis, 2025",
+    "https://pubmed.ncbi.nlm.nih.gov/41517515/"
+   ]
+  ]
+ },
+ {
+  "a": "cond:neck pain",
+  "b": "s.breath",
+  "sign": -1,
+  "size": 0.35,
+  "unit": "r",
+  "real": "People with lasting neck pain had weaker breathing muscles, r 0.35 for breathing in and 0.39 for breathing out",
+  "degree": "medium",
+  "kind": "cross",
+  "ev": "weak",
+  "delay": 26.0,
+  "both": false,
+  "say": "Long neck pain goes along with weaker breathing muscles. Deep, calm breathing is worth practising.",
+  "src": [
+   [
+    "Respiratory weakness in patients with chronic neck pain, 2013",
+    "https://pubmed.ncbi.nlm.nih.gov/23199797/"
+   ],
+   [
+    "Changes in respiratory muscle strength and diaphragm thickness in chronic neck pain: A systematic review, 2026",
+    "https://pubmed.ncbi.nlm.nih.gov/43105624/"
+   ]
+  ]
+ },
+ {
+  "a": "breathing",
+  "b": "cond:low back pain",
+  "sign": -1,
+  "size": 5.0,
+  "unit": "pct",
+  "real": "Breathing exercises cut back pain by 0.50 points on a 10 point scale (5%) more than control",
+  "degree": "tiny",
+  "kind": "review",
+  "ev": "weak",
+  "delay": 6.0,
+  "both": false,
+  "say": "Breathing exercises may ease back pain a little, on top of moving more.",
+  "src": [
+   [
+    "Effects of breathing exercises on low back pain in clinical: A systematic review and meta-analysis, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/37827444/"
+   ]
+  ]
+ },
+ {
+  "a": "cond:breathing problems",
+  "b": "cond:low back pain",
+  "sign": 1,
+  "size": 2.11,
+  "unit": "or",
+  "real": "Women who developed breathing trouble were 1.6 to 2.1 times as likely to develop back pain",
+  "degree": "small",
+  "kind": "cohort",
+  "ev": "moderate",
+  "delay": 150.0,
+  "both": false,
+  "say": "Breathing muscles also steady the trunk, so trouble breathing can go along with back pain.",
+  "src": [
+   [
+    "Do incontinence, breathing difficulties, and gastrointestinal symptoms increase the risk of future back pain?, 2009",
+    "https://pubmed.ncbi.nlm.nih.gov/19409859/"
+   ]
+  ]
+ },
+ {
+  "a": "cond:urinary incontinence",
+  "b": "cond:low back pain",
+  "sign": 1,
+  "size": 1.46,
+  "unit": "or",
+  "real": "Women who leaked urine were 1.26 to 1.46 times as likely to develop back pain in the next years",
+  "degree": "small",
+  "kind": "cohort",
+  "ev": "moderate",
+  "delay": 150.0,
+  "both": true,
+  "say": "Pelvic floor and back work together. Leaking is common and trainable, so do mention it.",
+  "src": [
+   [
+    "Do incontinence, breathing difficulties, and gastrointestinal symptoms increase the risk of future back pain?, 2009",
+    "https://pubmed.ncbi.nlm.nih.gov/19409859/"
+   ],
+   [
+    "Disorders of breathing and continence have a stronger association with back pain than obesity and physical activity, 2006",
+    "https://pubmed.ncbi.nlm.nih.gov/16515418/"
+   ]
+  ]
+ },
+ {
+  "a": "org:gut",
+  "b": "cond:low back pain",
+  "sign": 1,
+  "size": 1.44,
+  "unit": "or",
+  "real": "Women with belly and bowel complaints were 1.24 to 1.44 times as likely to develop back pain",
+  "degree": "small",
+  "kind": "cohort",
+  "ev": "weak",
+  "delay": 150.0,
+  "both": false,
+  "say": "Belly trouble and back pain can go together, partly because they share nerves.",
+  "src": [
+   [
+    "Do incontinence, breathing difficulties, and gastrointestinal symptoms increase the risk of future back pain?, 2009",
+    "https://pubmed.ncbi.nlm.nih.gov/19409859/"
+   ]
+  ]
+ },
+ {
+  "a": "cond:chronic obstructive pulmonary disease",
+  "b": "pain",
+  "sign": 1,
+  "size": 45.0,
+  "unit": "pct",
+  "real": "45% of people with this lung disease had pain against 34% of others",
+  "degree": "small",
+  "kind": "cross",
+  "ev": "weak",
+  "delay": 52.0,
+  "both": false,
+  "say": "Long lung disease goes along with more pain, often in chest, neck and back.",
+  "src": [
+   [
+    "Prevalence and characteristics of pain in patients with chronic obstructive pulmonary disease compared to the Norwegian general population, 2011",
+    "https://pubmed.ncbi.nlm.nih.gov/21549316/"
+   ]
+  ]
+ }
+]

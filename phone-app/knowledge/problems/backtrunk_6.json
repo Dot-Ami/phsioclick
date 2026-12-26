@@ -1,0 +1,1729 @@
+[
+ {
+  "id": "lb_kidstone",
+  "n": "Kidney stone on the move",
+  "med": "Ureteral colic, urolithiasis",
+  "area": "lowback",
+  "st": [
+   "org:kidney",
+   "org:ureter"
+  ],
+  "kind": "organ",
+  "freq": 7,
+  "who": {
+   "child": 0.1,
+   "teen": 0.3,
+   "young": 1.0,
+   "mid": 1.5,
+   "fifty": 1.2,
+   "old": 0.8,
+   "f": 0.6
+  },
+  "risk": {
+   "ge.gout": 2,
+   "ge.family": 2.5,
+   "ge.heavy": 1.3,
+   "ge.diabetes": 1.3,
+   "ge.bowel": 2
+  },
+  "where": {
+   "flank": 0.82,
+   "lower-back": 0.4,
+   "back-lats": 0.22,
+   "lowbelly": 0.35,
+   "groin": 0.3
+  },
+  "f": {
+   "on.sudden": 0.82,
+   "on.gradual": 0.06,
+   "on.lift": 0.02,
+   "on.twist": 0.02,
+   "on.posture": 0.01,
+   "ti.new": 0.85,
+   "ti.weeks": 0.13,
+   "ti.long": 0.02,
+   "ti.comesgoes": 0.6,
+   "ti.before": 0.35,
+   "ti.night": 0.4,
+   "ti.mornshort": 0.02,
+   "fe.severe": 0.82,
+   "fe.cramp": 0.45,
+   "fe.sharp": 0.7,
+   "fe.tight": 0.06,
+   "fe.stiff": 0.03,
+   "sp.groin": 0.52,
+   "sp.belly": 0.45,
+   "sp.both": 0.03,
+   "sp.deep": 0.8,
+   "sp.none": 0.15,
+   "si.muscle": 0.06,
+   "wo.nothing": 0.7,
+   "wo.bend": 0.06,
+   "wo.twisttrunk": 0.06,
+   "wo.press": 0.15,
+   "be.nothing": 0.55,
+   "be.rest": 0.03,
+   "be.lie": 0.04,
+   "be.antiinf": 0.6,
+   "ge.urine": 0.42,
+   "ge.bellypain": 0.55
+  },
+  "tests": [],
+  "urgent": 3,
+  "why": "A small stone is squeezing down the tube from the kidney. The pain comes in waves and no position helps, and fever with it is an emergency.",
+  "time": [
+   1,
+   5
+  ],
+  "helps": [
+   [
+    "emergency",
+    0.6,
+    "expert"
+   ],
+   [
+    "doctor",
+    0.9,
+    "strong"
+   ],
+   [
+    "antiinf",
+    0.6,
+    "strong"
+   ],
+   [
+    "medicine",
+    0.4,
+    "moderate"
+   ],
+   [
+    "surgery",
+    0.5,
+    "strong"
+   ],
+   [
+    "watch",
+    0.5,
+    "moderate"
+   ],
+   [
+    "manip",
+    -0.3,
+    "expert"
+   ],
+   [
+    "heat",
+    0.15,
+    "weak"
+   ],
+   [
+    "stretch",
+    0.0,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Waiting when you have fever, one kidney or are pregnant"
+  ],
+  "knock": [
+   [
+    "mus:quadratus_lumborum",
+    "tight",
+    0.3,
+    "expert"
+   ],
+   [
+    "lb_kidinf",
+    "raises",
+    0.2,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "lb_kidinf",
+   "lb_strain_ql",
+   "lb_aorta",
+   "Appendicitis"
+  ],
+  "src": [
+   [
+    "A clinical prediction rule for uncomplicated ureteral stone: the STONE score, validation study, 2019",
+    "https://pubmed.ncbi.nlm.nih.gov/31321340/"
+   ],
+   [
+    "Nonsteroidal anti-inflammatory drugs (NSAIDs) for acute renal colic, Cochrane review, 2025",
+    "https://pubmed.ncbi.nlm.nih.gov/40084512/"
+   ]
+  ]
+ },
+ {
+  "id": "lb_kidinf",
+  "n": "Kidney infection",
+  "med": "Acute pyelonephritis",
+  "area": "lowback",
+  "st": [
+   "org:kidney",
+   "org:bladder"
+  ],
+  "kind": "infection",
+  "freq": 4,
+  "who": {
+   "child": 0.8,
+   "teen": 1.2,
+   "young": 1.8,
+   "mid": 0.9,
+   "fifty": 0.7,
+   "old": 1.0,
+   "f": 1.75
+  },
+  "risk": {
+   "ge.pregnant": 3,
+   "ge.diabetes": 2.5
+  },
+  "where": {
+   "flank": 0.85,
+   "lower-back": 0.45,
+   "lowbelly": 0.25
+  },
+  "f": {
+   "ge.fever": 0.8,
+   "ge.urine": 0.65,
+   "ge.tired": 0.4,
+   "ge.bellypain": 0.4,
+   "ge.nightsweat": 0.22,
+   "on.gradual": 0.4,
+   "on.sudden": 0.32,
+   "on.ill": 0.22,
+   "on.lift": 0.01,
+   "on.posture": 0.01,
+   "on.load": 0.01,
+   "ti.new": 0.95,
+   "ti.weeks": 0.04,
+   "ti.long": 0.01,
+   "ti.constant": 0.65,
+   "ti.worsening": 0.6,
+   "ti.before": 0.25,
+   "ti.night": 0.4,
+   "ti.mornshort": 0.02,
+   "fe.ache": 0.75,
+   "fe.severe": 0.32,
+   "fe.stiff": 0.06,
+   "sp.groin": 0.12,
+   "sp.both": 0.13,
+   "sp.deep": 0.65,
+   "si.muscle": 0.06,
+   "wo.press": 0.5,
+   "wo.nothing": 0.5,
+   "wo.bend": 0.1,
+   "wo.twisttrunk": 0.08,
+   "wo.lift": 0.05,
+   "be.nothing": 0.4,
+   "be.move": 0.03
+  },
+  "tests": [],
+  "urgent": 3,
+  "why": "Bacteria climbed from the bladder to the kidney. Pain in the side with fever needs antibiotics the same day.",
+  "time": [
+   1,
+   3
+  ],
+  "helps": [
+   [
+    "emergency",
+    0.6,
+    "expert"
+   ],
+   [
+    "doctor",
+    1.0,
+    "strong"
+   ],
+   [
+    "medicine",
+    0.9,
+    "strong"
+   ],
+   [
+    "painkill",
+    0.3,
+    "weak"
+   ],
+   [
+    "massage_hands",
+    -0.2,
+    "expert"
+   ],
+   [
+    "manip",
+    -0.4,
+    "expert"
+   ],
+   [
+    "watch",
+    -0.7,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Waiting to see whether the fever goes away"
+  ],
+  "knock": [
+   [
+    "lb_infect",
+    "raises",
+    0.05,
+    "moderate"
+   ],
+   [
+    "mus:quadratus_lumborum",
+    "sore",
+    0.2,
+    "expert"
+   ]
+  ],
+  "alike": [
+   "lb_kidstone",
+   "lb_infect",
+   "lb_strain_ql"
+  ],
+  "src": []
+ },
+ {
+  "id": "lb_aorta",
+  "n": "Swollen main artery that may burst",
+  "med": "Symptomatic or ruptured abdominal aortic aneurysm",
+  "area": "lowback",
+  "st": [
+   "ves:aorta"
+  ],
+  "kind": "vessel",
+  "freq": 0.3,
+  "who": {
+   "child": 0.0,
+   "teen": 0.0,
+   "young": 0.01,
+   "mid": 0.06,
+   "fifty": 1.1,
+   "old": 4.2,
+   "f": 0.3
+  },
+  "risk": {
+   "ge.smoke": 4,
+   "ge.family": 3
+  },
+  "where": {
+   "lower-back": 0.52,
+   "spinelow": 0.3,
+   "navel": 0.42,
+   "flank": 0.35,
+   "abs": 0.35
+  },
+  "f": {
+   "on.sudden": 0.72,
+   "on.gradual": 0.2,
+   "on.lift": 0.03,
+   "on.posture": 0.01,
+   "on.load": 0.01,
+   "ti.new": 0.88,
+   "ti.weeks": 0.1,
+   "ti.long": 0.02,
+   "ti.constant": 0.72,
+   "ti.worsening": 0.6,
+   "ti.improving": 0.02,
+   "ti.night": 0.4,
+   "ti.mornshort": 0.02,
+   "fe.severe": 0.75,
+   "fe.throb": 0.28,
+   "fe.ache": 0.5,
+   "fe.stiff": 0.04,
+   "sp.belly": 0.55,
+   "sp.groin": 0.28,
+   "sp.deep": 0.8,
+   "sp.none": 0.15,
+   "si.muscle": 0.04,
+   "si.lump": 0.3,
+   "wo.nothing": 0.72,
+   "wo.bend": 0.05,
+   "wo.twisttrunk": 0.04,
+   "be.nothing": 0.75,
+   "be.lie": 0.05,
+   "be.move": 0.01,
+   "ge.dizzy": 0.5,
+   "ge.bellypain": 0.61,
+   "ge.breathless": 0.15,
+   "ge.urine": 0.03
+  },
+  "tests": [],
+  "urgent": 3,
+  "why": "The main artery in the belly has a weak, swollen part that may leak. Sudden strong belly or back pain with feeling faint is an emergency: call for help now.",
+  "time": [
+   4,
+   16
+  ],
+  "helps": [
+   [
+    "emergency",
+    1.0,
+    "strong"
+   ],
+   [
+    "surgery",
+    0.9,
+    "strong"
+   ],
+   [
+    "manip",
+    -1.0,
+    "expert"
+   ],
+   [
+    "massage_hands",
+    -1.0,
+    "expert"
+   ],
+   [
+    "watch",
+    -1.0,
+    "strong"
+   ]
+  ],
+  "avoid": [
+   "Pressing on the belly",
+   "Driving yourself to hospital"
+  ],
+  "knock": [
+   [
+    "org:kidney",
+    "lessuse",
+    0.3,
+    "strong"
+   ]
+  ],
+  "alike": [
+   "lb_kidstone",
+   "lb_acute",
+   "up_dissect",
+   "be_pancreas"
+  ],
+  "src": [
+   [
+    "Misdiagnosis of ruptured abdominal aortic aneurysm: systematic review and meta-analysis, 2014",
+    "https://pubmed.ncbi.nlm.nih.gov/25101588/"
+   ]
+  ]
+ },
+ {
+  "id": "lb_period",
+  "n": "Period pain felt in the back",
+  "med": "Primary dysmenorrhoea with back pain",
+  "area": "lowback",
+  "st": [
+   "org:uterus",
+   "mus:pubococcygeus"
+  ],
+  "kind": "organ",
+  "freq": 9,
+  "who": {
+   "child": 0.2,
+   "teen": 3,
+   "young": 2.4,
+   "mid": 1.0,
+   "fifty": 0.05,
+   "old": 0.0,
+   "f": 1.92
+  },
+  "risk": {
+   "ge.family": 1.6,
+   "ge.smoke": 1.3,
+   "ge.pregnant": 0.02,
+   "ge.menopause": 0.1,
+   "ge.missedperiods": 0.05
+  },
+  "where": {
+   "lowbelly": 0.85,
+   "lower-back": 0.62,
+   "sacrum": 0.5,
+   "groin": 0.12
+  },
+  "f": {
+   "ti.cycle": 0.97,
+   "ti.comesgoes": 0.92,
+   "ti.before": 0.95,
+   "ti.long": 0.75,
+   "ti.new": 0.13,
+   "ti.weeks": 0.12,
+   "ti.constant": 0.01,
+   "ti.worsening": 0.04,
+   "ti.night": 0.25,
+   "ti.mornshort": 0.06,
+   "on.gradual": 0.4,
+   "on.sudden": 0.13,
+   "on.lift": 0.01,
+   "on.posture": 0.01,
+   "on.load": 0.01,
+   "fe.cramp": 0.85,
+   "fe.ache": 0.72,
+   "fe.heavy": 0.32,
+   "fe.severe": 0.22,
+   "fe.stiff": 0.08,
+   "sp.both": 0.7,
+   "sp.belly": 0.5,
+   "sp.frontthigh": 0.2,
+   "sp.none": 0.3,
+   "si.muscle": 0.06,
+   "wo.nothing": 0.6,
+   "wo.bend": 0.05,
+   "wo.twisttrunk": 0.03,
+   "wo.press": 0.13,
+   "be.heat": 0.75,
+   "be.antiinf": 0.7,
+   "ge.bellypain": 0.85,
+   "ge.tired": 0.3
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "The womb cramps during a period and the ache is felt in the low back too. Heat, movement and anti-inflammatory tablets help most people.",
+  "time": [
+   0.5,
+   1
+  ],
+  "helps": [
+   [
+    "heat",
+    0.4,
+    "moderate"
+   ],
+   [
+    "antiinf",
+    0.6,
+    "strong"
+   ],
+   [
+    "aerobic",
+    0.4,
+    "weak"
+   ],
+   [
+    "strong_light",
+    0.3,
+    "weak"
+   ],
+   [
+    "medicine",
+    0.5,
+    "strong"
+   ],
+   [
+    "relax",
+    0.15,
+    "weak"
+   ],
+   [
+    "teach",
+    0.2,
+    "expert"
+   ],
+   [
+    "doctor",
+    0.3,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Accepting pain that keeps you home every month without a check"
+  ],
+  "knock": [
+   [
+    "mus:pubococcygeus",
+    "tight",
+    0.2,
+    "weak"
+   ],
+   [
+    "mus:iliocostalis_lumborum",
+    "sore",
+    0.2,
+    "expert"
+   ]
+  ],
+  "alike": [
+   "lb_endo",
+   "lb_repeat",
+   "be_ibs"
+  ],
+  "src": [
+   [
+    "Exercise for dysmenorrhoea, Cochrane review, 2019",
+    "https://pubmed.ncbi.nlm.nih.gov/31538328/"
+   ]
+  ]
+ },
+ {
+  "id": "lb_endo",
+  "n": "Womb-type tissue in the wrong place",
+  "med": "Endometriosis with pelvic and back pain",
+  "area": "lowback",
+  "st": [
+   "org:uterus",
+   "org:ovary",
+   "org:bowel",
+   "mus:pubococcygeus",
+   "nrv:lumbosacral_plexus"
+  ],
+  "kind": "organ",
+  "freq": 4,
+  "who": {
+   "child": 0.0,
+   "teen": 1.0,
+   "young": 2.4,
+   "mid": 1.5,
+   "fifty": 0.12,
+   "old": 0.0,
+   "f": 1.92
+  },
+  "risk": {
+   "ge.family": 5,
+   "ge.pregnant": 0.1,
+   "ge.menopause": 0.2
+  },
+  "where": {
+   "lowbelly": 0.82,
+   "sacrum": 0.5,
+   "lower-back": 0.52,
+   "pelvicfloor": 0.3,
+   "groin": 0.2
+  },
+  "f": {
+   "ti.cycle": 0.78,
+   "ti.long": 0.95,
+   "ti.new": 0.01,
+   "ti.weeks": 0.04,
+   "ti.comesgoes": 0.6,
+   "ti.constant": 0.25,
+   "ti.worsening": 0.35,
+   "ti.before": 0.75,
+   "ti.night": 0.35,
+   "ti.mornshort": 0.08,
+   "ti.stress": 0.3,
+   "on.gradual": 0.82,
+   "on.lift": 0.01,
+   "on.sudden": 0.06,
+   "on.posture": 0.01,
+   "fe.cramp": 0.72,
+   "fe.ache": 0.7,
+   "fe.sharp": 0.5,
+   "fe.severe": 0.55,
+   "fe.stiff": 0.1,
+   "sp.belly": 0.6,
+   "sp.both": 0.55,
+   "sp.deep": 0.8,
+   "sp.buttock": 0.25,
+   "sp.backthigh": 0.13,
+   "si.muscle": 0.08,
+   "wo.nothing": 0.3,
+   "wo.bend": 0.1,
+   "be.heat": 0.55,
+   "be.antiinf": 0.32,
+   "ge.bellypain": 0.92,
+   "ge.tired": 0.72,
+   "ge.sleepbad": 0.5,
+   "ge.bowel": 0.1,
+   "ge.urine": 0.1
+  },
+  "tests": [],
+  "urgent": 1,
+  "why": "Tissue like the lining of the womb grows outside it and gets irritated with every cycle. It is often missed for years, so strong period pain that also hurts between periods deserves a check.",
+  "time": [
+   12,
+   104
+  ],
+  "helps": [
+   [
+    "doctor",
+    0.8,
+    "strong"
+   ],
+   [
+    "medicine",
+    0.6,
+    "strong"
+   ],
+   [
+    "surgery",
+    0.45,
+    "moderate"
+   ],
+   [
+    "pelvicfloor",
+    0.3,
+    "weak"
+   ],
+   [
+    "heat",
+    0.3,
+    "weak"
+   ],
+   [
+    "antiinf",
+    0.3,
+    "weak"
+   ],
+   [
+    "aerobic",
+    0.2,
+    "weak"
+   ],
+   [
+    "talk",
+    0.25,
+    "weak"
+   ],
+   [
+    "teach",
+    0.25,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Being told that strong period pain is just normal"
+  ],
+  "knock": [
+   [
+    "mus:pubococcygeus",
+    "tight",
+    0.45,
+    "moderate"
+   ],
+   [
+    "sys:central_pain",
+    "overload",
+    0.4,
+    "moderate"
+   ],
+   [
+    "be_ibs",
+    "raises",
+    0.3,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "lb_period",
+   "be_ibs",
+   "Pelvic floor muscle pain",
+   "lb_si"
+  ],
+  "src": []
+ },
+ {
+  "id": "be_strain",
+  "n": "Strained front belly muscle",
+  "med": "Rectus abdominis strain",
+  "area": "belly",
+  "st": [
+   "mus:rectus_abdominis",
+   "mus:pyramidalis"
+  ],
+  "kind": "muscle",
+  "freq": 55,
+  "who": {
+   "child": 0.3,
+   "teen": 1.5,
+   "young": 2,
+   "mid": 1.1,
+   "fifty": 0.5,
+   "old": 0.3,
+   "f": 0.8
+  },
+  "risk": {
+   "wh.lifter": 2.2,
+   "wh.racket": 2.5,
+   "wh.thrower": 1.8,
+   "wh.dancer": 2.5,
+   "wh.contact": 1.5,
+   "wh.kicker": 1.5
+  },
+  "where": {
+   "abs": 0.8,
+   "lowbelly": 0.42,
+   "obliques": 0.13,
+   "navel": 0.15
+  },
+  "f": {
+   "on.load": 0.6,
+   "on.lift": 0.38,
+   "on.sprint": 0.15,
+   "on.repeat": 0.2,
+   "on.ill": 0.15,
+   "on.gradual": 0.12,
+   "on.sudden": 0.06,
+   "on.pop": 0.05,
+   "on.fall": 0.02,
+   "ti.new": 0.75,
+   "ti.weeks": 0.22,
+   "ti.long": 0.03,
+   "ti.improving": 0.62,
+   "ti.night": 0.05,
+   "ti.constant": 0.02,
+   "sp.none": 0.82,
+   "sp.finger": 0.3,
+   "sp.wide": 0.32,
+   "fe.ache": 0.65,
+   "fe.sharp": 0.42,
+   "fe.tight": 0.52,
+   "fe.cramp": 0.15,
+   "si.muscle": 0.93,
+   "si.resist": 0.88,
+   "si.stretchhurt": 0.8,
+   "si.lump": 0.02,
+   "si.bruise": 0.05,
+   "wo.situp": 0.92,
+   "wo.cough": 0.6,
+   "wo.arch": 0.5,
+   "wo.rollbed": 0.5,
+   "wo.press": 0.75,
+   "wo.lift": 0.5,
+   "wo.meals": 0.02,
+   "ge.bellypain": 0.5
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "The straight belly muscle was overworked by sit-ups, serving, lifting or coughing. It hurts when you tense it, not when you eat, and usually heals in a few weeks.",
+  "time": [
+   1,
+   6
+  ],
+  "helps": [
+   [
+    "watch",
+    0.6,
+    "weak"
+   ],
+   [
+    "load_plan",
+    0.5,
+    "expert"
+   ],
+   [
+    "strong_slow",
+    0.45,
+    "weak"
+   ],
+   [
+    "hold",
+    0.3,
+    "weak"
+   ],
+   [
+    "heat",
+    0.15,
+    "weak"
+   ],
+   [
+    "teach",
+    0.3,
+    "expert"
+   ],
+   [
+    "antiinf",
+    0.1,
+    "weak"
+   ],
+   [
+    "stretch",
+    0.1,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Sit-ups and hard serves while coughing still hurts"
+  ],
+  "knock": [
+   [
+    "mus:rectus_abdominis",
+    "weak",
+    0.4,
+    "weak"
+   ],
+   [
+    "mus:iliacus",
+    "overload",
+    0.15,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "be_wall_nerve",
+   "be_epigastric",
+   "be_side",
+   "be_appendix"
+  ],
+  "src": []
+ },
+ {
+  "id": "be_side",
+  "n": "Side strain",
+  "med": "Internal or external oblique strain at the lower ribs",
+  "area": "belly",
+  "st": [
+   "mus:internal_abdominal_oblique",
+   "mus:external_abdominal_oblique",
+   "mus:transversus_abdominis"
+  ],
+  "kind": "muscle",
+  "freq": 28,
+  "who": {
+   "child": 0.1,
+   "teen": 1.3,
+   "young": 2.2,
+   "mid": 1.1,
+   "fifty": 0.45,
+   "old": 0.15,
+   "f": 0.5
+  },
+  "risk": {
+   "wh.thrower": 7,
+   "wh.racket": 4,
+   "wh.rower": 2.5,
+   "wh.contact": 2,
+   "wh.dancer": 1.5
+  },
+  "where": {
+   "obliques": 0.82,
+   "ribs": 0.55,
+   "flank": 0.25,
+   "back-lats": 0.12
+  },
+  "f": {
+   "on.twist": 0.62,
+   "on.sudden": 0.13,
+   "on.load": 0.35,
+   "on.pop": 0.25,
+   "on.lift": 0.15,
+   "on.gradual": 0.08,
+   "on.repeat": 0.22,
+   "on.fall": 0.02,
+   "on.ill": 0.06,
+   "ti.new": 0.74,
+   "ti.weeks": 0.23,
+   "ti.long": 0.03,
+   "ti.improving": 0.55,
+   "ti.nightturn": 0.42,
+   "ti.before": 0.28,
+   "sp.none": 0.8,
+   "sp.finger": 0.5,
+   "sp.both": 0.01,
+   "fe.sharp": 0.82,
+   "fe.tight": 0.42,
+   "fe.click": 0.02,
+   "si.muscle": 0.82,
+   "si.resist": 0.88,
+   "si.stretchhurt": 0.82,
+   "si.bony": 0.2,
+   "si.bruise": 0.1,
+   "wo.twisttrunk": 0.92,
+   "wo.throw": 0.4,
+   "wo.situp": 0.72,
+   "wo.cough": 0.72,
+   "wo.breath": 0.52,
+   "wo.rollbed": 0.6,
+   "wo.press": 0.75,
+   "wo.meals": 0.01
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "The side belly muscle tore a little where it joins the lowest ribs, mostly from a fast twist such as bowling, throwing or a swing. A true tear takes four to eight weeks.",
+  "time": [
+   3,
+   8
+  ],
+  "helps": [
+   [
+    "load_plan",
+    0.55,
+    "expert"
+   ],
+   [
+    "strong_slow",
+    0.45,
+    "weak"
+   ],
+   [
+    "rest_short",
+    0.3,
+    "expert"
+   ],
+   [
+    "watch",
+    0.4,
+    "weak"
+   ],
+   [
+    "hold",
+    0.3,
+    "expert"
+   ],
+   [
+    "eccentric",
+    0.3,
+    "expert"
+   ],
+   [
+    "cold",
+    0.1,
+    "weak"
+   ],
+   [
+    "teach",
+    0.3,
+    "expert"
+   ],
+   [
+    "injection",
+    0.1,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Throwing, serving or hitting hard before side planks are free of pain"
+  ],
+  "knock": [
+   [
+    "mus:internal_abdominal_oblique",
+    "weak",
+    0.5,
+    "weak"
+   ],
+   [
+    "mus:quadratus_lumborum",
+    "overload",
+    0.25,
+    "weak"
+   ],
+   [
+    "mus:external_intercostal",
+    "sore",
+    0.2,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "up_intercostal",
+   "up_sliprib",
+   "be_strain",
+   "lb_strain_ql"
+  ],
+  "src": [
+   [
+    "Side strain in sport: a narrative review of pathomechanics, diagnosis, imaging and management, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/27616432/"
+   ],
+   [
+    "MRI findings and time to return to play in first class cricket fast bowlers with side strain, 2019",
+    "https://pubmed.ncbi.nlm.nih.gov/31239202/"
+   ]
+  ]
+ },
+ {
+  "id": "be_wall_nerve",
+  "n": "Trapped skin nerve in the belly wall",
+  "med": "Anterior cutaneous nerve entrapment syndrome",
+  "area": "belly",
+  "st": [
+   "nrv:t2_t12",
+   "nrv:intercostal",
+   "mus:rectus_abdominis"
+  ],
+  "kind": "nerve",
+  "freq": 24,
+  "who": {
+   "child": 0.4,
+   "teen": 1.6,
+   "young": 1.4,
+   "mid": 1.1,
+   "fifty": 0.8,
+   "old": 0.5,
+   "f": 1.5
+  },
+  "risk": {
+   "on.surgery": 2.5,
+   "ge.pregnant": 2,
+   "ge.postbirth": 1.5
+  },
+  "where": {
+   "abs": 0.72,
+   "lowbelly": 0.35,
+   "obliques": 0.22,
+   "navel": 0.18
+  },
+  "f": {
+   "sp.finger": 0.92,
+   "sp.wide": 0.05,
+   "sp.none": 0.72,
+   "sp.both": 0.04,
+   "sp.shoulderblade": 0.03,
+   "on.gradual": 0.4,
+   "on.sudden": 0.32,
+   "on.load": 0.13,
+   "on.lift": 0.08,
+   "on.fall": 0.04,
+   "ti.long": 0.75,
+   "ti.weeks": 0.2,
+   "ti.new": 0.05,
+   "ti.constant": 0.42,
+   "ti.comesgoes": 0.4,
+   "ti.improving": 0.05,
+   "ti.night": 0.15,
+   "fe.sharp": 0.72,
+   "fe.burn": 0.42,
+   "fe.electric": 0.3,
+   "fe.cramp": 0.06,
+   "si.numbpatch": 0.42,
+   "si.muscle": 0.3,
+   "si.lump": 0.02,
+   "si.tapnerve": 0.25,
+   "wo.situp": 0.85,
+   "wo.press": 0.92,
+   "wo.touch": 0.55,
+   "wo.rollbed": 0.42,
+   "wo.twisttrunk": 0.5,
+   "wo.cough": 0.4,
+   "wo.meals": 0.1,
+   "ge.bellypain": 0.85,
+   "ge.fever": 0.01
+  },
+  "tests": [],
+  "urgent": 1,
+  "why": "A small skin nerve gets pinched where it passes through the belly muscle. The pain sits on one fingertip-sized spot and gets sharper when you tense the belly.",
+  "time": [
+   6,
+   52
+  ],
+  "helps": [
+   [
+    "doctor",
+    0.6,
+    "expert"
+   ],
+   [
+    "injection",
+    0.5,
+    "moderate"
+   ],
+   [
+    "surgery",
+    0.55,
+    "moderate"
+   ],
+   [
+    "teach",
+    0.4,
+    "expert"
+   ],
+   [
+    "medicine",
+    0.15,
+    "weak"
+   ],
+   [
+    "press",
+    0.05,
+    "weak"
+   ],
+   [
+    "stretch",
+    0.1,
+    "expert"
+   ],
+   [
+    "watch",
+    0.15,
+    "weak"
+   ],
+   [
+    "relax",
+    0.05,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Years of bowel tests when one fingertip finds the pain"
+  ],
+  "knock": [
+   [
+    "mus:rectus_abdominis",
+    "lessuse",
+    0.3,
+    "weak"
+   ],
+   [
+    "nrv:intercostal",
+    "sore",
+    0.7,
+    "strong"
+   ]
+  ],
+  "alike": [
+   "be_strain",
+   "be_ibs",
+   "be_gall",
+   "be_epigastric"
+  ],
+  "src": [
+   [
+    "Management of anterior cutaneous nerve entrapment syndrome in a cohort of 139 patients, 2011",
+    "https://pubmed.ncbi.nlm.nih.gov/21881494/"
+   ],
+   [
+    "Randomized controlled trial on surgery for chronic abdominal pain due to anterior cutaneous nerve entrapment, 2013",
+    "https://pubmed.ncbi.nlm.nih.gov/23470571/"
+   ]
+  ]
+ },
+ {
+  "id": "be_groinhernia",
+  "n": "Groin hernia",
+  "med": "Inguinal hernia",
+  "area": "belly",
+  "st": [
+   "fas:inguinal_canal",
+   "mus:internal_abdominal_oblique",
+   "mus:transversus_abdominis",
+   "nrv:ilioinguinal"
+  ],
+  "kind": "fascia",
+  "freq": 145,
+  "who": {
+   "child": 1.2,
+   "teen": 0.3,
+   "young": 0.5,
+   "mid": 0.8,
+   "fifty": 1.5,
+   "old": 1.8,
+   "f": 0.2
+  },
+  "risk": {
+   "ge.family": 3,
+   "ge.smoke": 1.2,
+   "wh.manual": 1.3,
+   "ge.heavy": 0.8
+  },
+  "where": {
+   "groin": 0.85,
+   "lowbelly": 0.38,
+   "pubic": 0.15
+  },
+  "f": {
+   "si.lump": 0.88,
+   "si.swell": 0.25,
+   "si.red": 0.01,
+   "si.bruise": 0.01,
+   "si.muscle": 0.12,
+   "si.resist": 0.15,
+   "fe.pressure": 0.52,
+   "fe.ache": 0.5,
+   "fe.heavy": 0.32,
+   "fe.burn": 0.18,
+   "fe.sharp": 0.22,
+   "fe.nopain": 0.3,
+   "fe.severe": 0.02,
+   "on.gradual": 0.7,
+   "on.lift": 0.22,
+   "on.sudden": 0.1,
+   "on.twist": 0.02,
+   "on.sprint": 0.01,
+   "ti.long": 0.6,
+   "ti.weeks": 0.28,
+   "ti.new": 0.12,
+   "ti.endday": 0.52,
+   "ti.worsewith": 0.42,
+   "ti.improving": 0.02,
+   "ti.night": 0.04,
+   "ti.minutes": 0.4,
+   "sp.finger": 0.5,
+   "wo.cough": 0.55,
+   "wo.stand": 0.5,
+   "wo.lift": 0.55,
+   "wo.kick": 0.06,
+   "wo.squeezelegs": 0.08,
+   "wo.pivot": 0.06,
+   "be.lie": 0.75,
+   "be.press": 0.3
+  },
+  "tests": [],
+  "urgent": 1,
+  "why": "Belly contents push through a weak place in the groin, mostly when you stand, lift or cough. It does not close by itself, but in men with few complaints waiting is safe.",
+  "time": [
+   4,
+   12
+  ],
+  "helps": [
+   [
+    "doctor",
+    0.8,
+    "strong"
+   ],
+   [
+    "surgery",
+    0.85,
+    "strong"
+   ],
+   [
+    "watch",
+    0.4,
+    "strong"
+   ],
+   [
+    "brace",
+    0.1,
+    "weak"
+   ],
+   [
+    "teach",
+    0.3,
+    "expert"
+   ],
+   [
+    "strong_slow",
+    0.1,
+    "expert"
+   ],
+   [
+    "weight",
+    0.1,
+    "weak"
+   ],
+   [
+    "smoke_stop",
+    0.15,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Ignoring a lump that turns hard, red or very painful"
+  ],
+  "knock": [
+   [
+    "nrv:ilioinguinal",
+    "sore",
+    0.2,
+    "moderate"
+   ],
+   [
+    "be_stuck",
+    "raises",
+    0.1,
+    "strong"
+   ],
+   [
+    "mus:transversus_abdominis",
+    "lessuse",
+    0.15,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "be_sportgroin",
+   "be_femoral",
+   "Inner thigh muscle strain",
+   "Hip osteoarthritis"
+  ],
+  "src": [
+   [
+    "International guidelines for groin hernia management, 2018",
+    "https://pubmed.ncbi.nlm.nih.gov/29330835/"
+   ],
+   [
+    "Watchful waiting vs repair of inguinal hernia in minimally symptomatic men: randomized trial, 2006",
+    "https://pubmed.ncbi.nlm.nih.gov/16418463/"
+   ]
+  ]
+ },
+ {
+  "id": "be_stuck",
+  "n": "A hernia that is stuck",
+  "med": "Incarcerated or strangulated hernia",
+  "area": "belly",
+  "st": [
+   "org:bowel",
+   "fas:inguinal_canal"
+  ],
+  "kind": "organ",
+  "freq": 1.8,
+  "who": {
+   "child": 1.0,
+   "teen": 0.2,
+   "young": 0.25,
+   "mid": 0.5,
+   "fifty": 1.2,
+   "old": 3,
+   "f": 0.9
+  },
+  "risk": {
+   "ge.heavy": 1.4,
+   "on.surgery": 1.4
+  },
+  "where": {
+   "groin": 0.68,
+   "lowbelly": 0.35,
+   "navel": 0.28
+  },
+  "f": {
+   "si.lump": 0.96,
+   "si.red": 0.3,
+   "si.warm": 0.3,
+   "si.swell": 0.6,
+   "si.skin": 0.2,
+   "si.muscle": 0.03,
+   "fe.severe": 0.72,
+   "fe.cramp": 0.42,
+   "fe.throb": 0.22,
+   "fe.pressure": 0.5,
+   "fe.nopain": 0.01,
+   "on.sudden": 0.72,
+   "on.gradual": 0.15,
+   "on.lift": 0.18,
+   "ti.new": 0.95,
+   "ti.weeks": 0.04,
+   "ti.long": 0.01,
+   "ti.constant": 0.85,
+   "ti.worsening": 0.85,
+   "ti.improving": 0.01,
+   "ti.endday": 0.03,
+   "ti.before": 0.32,
+   "sp.finger": 0.5,
+   "sp.belly": 0.55,
+   "wo.press": 0.92,
+   "wo.cough": 0.6,
+   "be.lie": 0.03,
+   "be.nothing": 0.72,
+   "ge.bellypain": 0.72,
+   "ge.fever": 0.15,
+   "ge.dizzy": 0.13
+  },
+  "tests": [],
+  "urgent": 3,
+  "why": "A piece of bowel or fat is caught in the hernia and may lose its blood supply. A hard, painful lump that does not go back needs emergency care now.",
+  "time": [
+   2,
+   8
+  ],
+  "helps": [
+   [
+    "emergency",
+    1.0,
+    "strong"
+   ],
+   [
+    "surgery",
+    0.95,
+    "strong"
+   ],
+   [
+    "press",
+    -0.4,
+    "expert"
+   ],
+   [
+    "watch",
+    -1.0,
+    "strong"
+   ],
+   [
+    "heat",
+    -0.2,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Pushing hard on it",
+   "Eating or drinking before you are seen"
+  ],
+  "knock": [
+   [
+    "org:bowel",
+    "lessuse",
+    0.8,
+    "strong"
+   ]
+  ],
+  "alike": [
+   "be_groinhernia",
+   "be_femoral",
+   "be_navel",
+   "Swollen lymph node"
+  ],
+  "src": [
+   [
+    "International guidelines for groin hernia management, 2018",
+    "https://pubmed.ncbi.nlm.nih.gov/29330835/"
+   ]
+  ]
+ },
+ {
+  "id": "be_femoral",
+  "n": "Hernia just below the groin crease",
+  "med": "Femoral hernia",
+  "area": "belly",
+  "st": [
+   "fas:femoral_canal",
+   "ves:femoral"
+  ],
+  "kind": "fascia",
+  "freq": 5,
+  "who": {
+   "child": 0.05,
+   "teen": 0.05,
+   "young": 0.2,
+   "mid": 0.7,
+   "fifty": 1.3,
+   "old": 3.2,
+   "f": 1.6
+  },
+  "risk": {
+   "on.surgery": 1.5,
+   "ge.family": 2
+  },
+  "where": {
+   "groin": 0.88,
+   "adductors": 0.35,
+   "lowbelly": 0.15
+  },
+  "f": {
+   "si.lump": 0.82,
+   "si.swell": 0.25,
+   "si.red": 0.03,
+   "si.bruise": 0.01,
+   "si.muscle": 0.06,
+   "si.resist": 0.08,
+   "fe.ache": 0.42,
+   "fe.pressure": 0.42,
+   "fe.sharp": 0.22,
+   "fe.nopain": 0.3,
+   "fe.severe": 0.12,
+   "on.gradual": 0.62,
+   "on.sudden": 0.25,
+   "on.lift": 0.13,
+   "on.twist": 0.01,
+   "on.sprint": 0.01,
+   "ti.long": 0.4,
+   "ti.weeks": 0.35,
+   "ti.new": 0.25,
+   "ti.worsening": 0.25,
+   "ti.improving": 0.02,
+   "ti.endday": 0.3,
+   "ti.night": 0.1,
+   "sp.finger": 0.72,
+   "sp.innerthigh": 0.28,
+   "sp.none": 0.6,
+   "wo.cough": 0.42,
+   "wo.stand": 0.35,
+   "wo.lift": 0.35,
+   "wo.kick": 0.01,
+   "wo.squeezelegs": 0.05,
+   "be.lie": 0.42,
+   "be.press": 0.1,
+   "ge.bellypain": 0.25
+  },
+  "tests": [],
+  "urgent": 2,
+  "why": "Belly contents push through a tight gap just below the groin crease. It gets stuck more often than other hernias, so doctors advise an operation soon.",
+  "time": [
+   3,
+   8
+  ],
+  "helps": [
+   [
+    "doctor",
+    0.95,
+    "strong"
+   ],
+   [
+    "surgery",
+    0.9,
+    "strong"
+   ],
+   [
+    "watch",
+    -0.5,
+    "strong"
+   ],
+   [
+    "brace",
+    0.0,
+    "expert"
+   ],
+   [
+    "teach",
+    0.2,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Waiting because the lump is small"
+  ],
+  "knock": [
+   [
+    "be_stuck",
+    "raises",
+    0.4,
+    "strong"
+   ]
+  ],
+  "alike": [
+   "be_groinhernia",
+   "be_stuck",
+   "Swollen lymph node",
+   "Inner thigh muscle strain"
+  ],
+  "src": [
+   [
+    "International guidelines for groin hernia management, 2018",
+    "https://pubmed.ncbi.nlm.nih.gov/29330835/"
+   ]
+  ]
+ },
+ {
+  "id": "be_navel",
+  "n": "Navel hernia",
+  "med": "Umbilical hernia",
+  "area": "belly",
+  "st": [
+   "fas:linea_alba",
+   "org:navel"
+  ],
+  "kind": "fascia",
+  "freq": 52,
+  "who": {
+   "child": 1.5,
+   "teen": 0.4,
+   "young": 0.8,
+   "mid": 1.4,
+   "fifty": 1.2,
+   "old": 0.8,
+   "f": 0.8
+  },
+  "risk": {
+   "ge.heavy": 2.2,
+   "ge.pregnant": 4,
+   "ge.postbirth": 3,
+   "ge.diabetes": 1.2
+  },
+  "where": {
+   "navel": 0.97,
+   "abs": 0.15
+  },
+  "f": {
+   "si.lump": 0.95,
+   "si.shape": 0.4,
+   "si.swell": 0.2,
+   "si.red": 0.03,
+   "si.muscle": 0.05,
+   "si.resist": 0.12,
+   "fe.nopain": 0.45,
+   "fe.ache": 0.35,
+   "fe.pressure": 0.4,
+   "fe.sharp": 0.18,
+   "fe.severe": 0.02,
+   "on.gradual": 0.82,
+   "on.child": 0.12,
+   "on.lift": 0.12,
+   "on.sudden": 0.05,
+   "ti.long": 0.82,
+   "ti.weeks": 0.14,
+   "ti.new": 0.04,
+   "ti.endday": 0.28,
+   "ti.improving": 0.02,
+   "ti.night": 0.03,
+   "ti.worsening": 0.13,
+   "sp.finger": 0.85,
+   "sp.none": 0.9,
+   "wo.cough": 0.42,
+   "wo.lift": 0.42,
+   "wo.situp": 0.42,
+   "wo.stand": 0.28,
+   "wo.press": 0.5,
+   "wo.meals": 0.06,
+   "be.lie": 0.62,
+   "be.press": 0.3,
+   "ge.bellypain": 0.4
+  },
+  "tests": [],
+  "urgent": 1,
+  "why": "A small gap at the navel lets belly fat or bowel push out. It is common after pregnancy and with extra weight, and an operation closes it when it bothers you.",
+  "time": [
+   3,
+   10
+  ],
+  "helps": [
+   [
+    "doctor",
+    0.7,
+    "strong"
+   ],
+   [
+    "watch",
+    0.4,
+    "moderate"
+   ],
+   [
+    "surgery",
+    0.75,
+    "strong"
+   ],
+   [
+    "weight",
+    0.3,
+    "weak"
+   ],
+   [
+    "teach",
+    0.3,
+    "expert"
+   ],
+   [
+    "strong_slow",
+    0.1,
+    "expert"
+   ],
+   [
+    "brace",
+    0.05,
+    "weak"
+   ],
+   [
+    "smoke_stop",
+    0.15,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Ignoring a navel lump that turns hard, dark or very painful"
+  ],
+  "knock": [
+   [
+    "be_stuck",
+    "raises",
+    0.08,
+    "strong"
+   ],
+   [
+    "mus:rectus_abdominis",
+    "lessuse",
+    0.1,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "be_epigastric",
+   "be_rectus_gap",
+   "be_scarhernia"
+  ],
+  "src": [
+   [
+    "Guidelines for treatment of umbilical and epigastric hernias, European and Americas Hernia Societies, 2020",
+    "https://pubmed.ncbi.nlm.nih.gov/31916607/"
+   ]
+  ]
+ }
+]

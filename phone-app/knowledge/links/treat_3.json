@@ -1,0 +1,1586 @@
+[
+{
+"way": "strong_slow",
+"for": "back",
+"where": "long-lasting low back pain",
+"does": "pain",
+"size": 0.69,
+"unit": "d",
+"lo": 0.55,
+"hi": 0.83,
+"vs": "no treatment",
+"degree": "medium",
+"ev": "moderate",
+"good": 1,
+"real": "15.2 of 100 points (12.2 to 18.3)",
+"conv": true,
+"when": 6.0,
+"lasts": 26.0,
+"dose": "any regular exercise 2 to 3 times a week for 6 to 12 weeks",
+"best": "back pain for more than 3 months",
+"not": "new loss of bladder control or numb saddle area",
+"say": "Regular exercise can clearly ease long-lasting back pain, and the type matters less than sticking with it.",
+"src": [
+[
+"Exercise therapy for chronic low back pain, 2021",
+"https://pubmed.ncbi.nlm.nih.gov/34580864/"
+]
+]
+},
+{
+"way": "strong_slow",
+"for": "back",
+"where": "long-lasting low back pain",
+"does": "function",
+"size": 0.29,
+"unit": "d",
+"lo": 0.23,
+"hi": 0.36,
+"vs": "no treatment",
+"degree": "small",
+"ev": "moderate",
+"good": 1,
+"real": "6.8 of 100 points (5.3 to 8.3)",
+"conv": true,
+"when": 6.0,
+"lasts": 26.0,
+"dose": "any regular exercise 2 to 3 times a week for 6 to 12 weeks",
+"best": "back pain for more than 3 months",
+"not": null,
+"say": "Exercise can make daily tasks with a bad back a bit easier.",
+"src": [
+[
+"Exercise therapy for chronic low back pain, 2021",
+"https://pubmed.ncbi.nlm.nih.gov/34580864/"
+]
+]
+},
+{
+"way": "control",
+"for": "back",
+"where": "long-lasting low back pain",
+"does": "pain",
+"size": 0.59,
+"unit": "d",
+"lo": 0.36,
+"hi": 0.81,
+"vs": "other",
+"degree": "medium",
+"ev": "moderate",
+"good": 1,
+"real": "12.97 of 100 points against little care in the long term",
+"conv": true,
+"when": 8.0,
+"lasts": 52.0,
+"dose": "slow trunk control practice, then harder tasks, 1 to 2 times a week plus home work",
+"best": "people who move stiffly or fear moving",
+"not": null,
+"say": "Practising trunk control can ease back pain, but it is not better than other exercise.",
+"src": [
+[
+"Motor control exercise for chronic non-specific low-back pain, 2016",
+"https://pubmed.ncbi.nlm.nih.gov/26742533/"
+]
+]
+},
+{
+"way": "control",
+"for": "back",
+"where": "long-lasting low back pain, against other exercise",
+"does": "pain",
+"size": 0.0,
+"unit": "d",
+"lo": null,
+"hi": null,
+"vs": "other",
+"degree": "tiny",
+"ev": "against",
+"good": 0,
+"real": "no clinically important difference against other exercise",
+"conv": false,
+"when": 8.0,
+"lasts": null,
+"dose": "core control training against general exercise",
+"best": "-",
+"not": null,
+"say": "There is no special core exercise that beats other exercise for back pain.",
+"src": [
+[
+"Motor control exercise for chronic non-specific low-back pain, 2016",
+"https://pubmed.ncbi.nlm.nih.gov/26742533/"
+]
+]
+},
+{
+"way": "control",
+"for": "back",
+"where": "pilates",
+"does": "pain",
+"size": 0.77,
+"unit": "d",
+"lo": null,
+"hi": null,
+"vs": "other",
+"degree": "medium",
+"ev": "moderate",
+"good": 1,
+"real": "about 15 to 19 of 100 points better than very little care, together with two other exercise types",
+"conv": true,
+"when": 8.0,
+"lasts": null,
+"dose": "pilates 2 to 3 times a week for 8 weeks or more",
+"best": "people who enjoy guided slow training",
+"not": null,
+"say": "Pilates came out among the best kinds of exercise for back pain in big comparisons.",
+"src": [
+[
+"Some types of exercise are more effective than others in people with chronic low back pain: a network meta-analysis, 2021",
+"https://pubmed.ncbi.nlm.nih.gov/34538747/"
+],
+[
+"Which specific modes of exercise training are most effective for treating low back pain? Network meta-analysis, 2020",
+"https://pubmed.ncbi.nlm.nih.gov/31666220/"
+]
+]
+},
+{
+"way": "range",
+"for": "back",
+"where": "yoga",
+"does": "function",
+"size": 0.34,
+"unit": "d",
+"lo": 0.13,
+"hi": 0.55,
+"vs": "no treatment",
+"degree": "small",
+"ev": "moderate",
+"good": 1,
+"real": "1.7 of 24 points (0.65 to 2.7), below what most people notice",
+"conv": true,
+"when": 12.0,
+"lasts": 26.0,
+"dose": "yoga 1 to 3 times a week for 3 months",
+"best": "people who like slow moving and breathing",
+"not": "deep bends with numbness in the leg",
+"say": "Yoga can help a sore back a little, but no more than other exercise.",
+"src": [
+[
+"Yoga for chronic non-specific low back pain, 2022",
+"https://pubmed.ncbi.nlm.nih.gov/36398843/"
+]
+]
+},
+{
+"way": "aerobic",
+"for": "back",
+"where": "long-lasting low back pain",
+"does": "pain",
+"size": 0.42,
+"unit": "d",
+"lo": 0.03,
+"hi": 0.8,
+"vs": "usual care",
+"degree": "small",
+"ev": "moderate",
+"good": 1,
+"real": "SMD 0.42 (0.03 to 0.80), neither type better",
+"conv": false,
+"when": 8.0,
+"lasts": null,
+"dose": "cycling, walking or swimming, 3 times a week",
+"best": "people who like cardio",
+"not": null,
+"say": "Cardio and weights ease back pain about equally, so choose what you enjoy.",
+"src": [
+[
+"Aerobic vs. resistance exercise for chronic non-specific low back pain: A systematic review and meta-analysis, 2018",
+"https://pubmed.ncbi.nlm.nih.gov/29889056/"
+]
+]
+},
+{
+"way": "walk",
+"for": "back",
+"where": "low back pain coming back",
+"does": "relapse",
+"size": 0.72,
+"unit": "hr",
+"lo": 0.6,
+"hi": 0.85,
+"vs": "no treatment",
+"degree": "medium",
+"ev": "strong",
+"good": 1,
+"real": "hazard ratio 0.72 (0.60 to 0.85); 208 against 112 days to the next bad spell",
+"conv": false,
+"when": 12.0,
+"lasts": 156.0,
+"dose": "walking built up over 6 months to 30 minutes, 5 days a week, with a few coaching visits",
+"best": "people whose back pain keeps coming back",
+"not": null,
+"say": "Building up to a daily walk can nearly double the time until back pain comes back.",
+"src": [
+[
+"Effectiveness and cost-effectiveness of an individualised, progressive walking and education intervention for the prevention of low back pain recurrence in Australia (WalkBack): a randomised controlled trial, 2024",
+"https://pubmed.ncbi.nlm.nih.gov/38908392/"
+]
+]
+},
+{
+"way": "walk",
+"for": "back",
+"where": "long-lasting low back pain, against other exercise",
+"does": "pain",
+"size": 0.0,
+"unit": "d",
+"lo": null,
+"hi": null,
+"vs": "other",
+"degree": "tiny",
+"ev": "moderate",
+"good": 0,
+"real": "no clear difference from other exercise",
+"conv": false,
+"when": 8.0,
+"lasts": null,
+"dose": "walking plans against other exercise",
+"best": "people without a gym",
+"not": null,
+"say": "Walking works about as well as other exercise for back pain, and it costs nothing.",
+"src": [
+[
+"The effectiveness of walking versus exercise on pain and function in chronic low back pain: a systematic review and meta-analysis of randomized trials, 2019",
+"https://pubmed.ncbi.nlm.nih.gov/29207885/"
+],
+[
+"The effects of walking intervention in patients with chronic low back pain: A meta-analysis of randomized controlled trials, 2018",
+"https://pubmed.ncbi.nlm.nih.gov/29257996/"
+]
+]
+},
+{
+"way": "teach",
+"for": "back",
+"where": "prevention with exercise",
+"does": "relapse",
+"size": 0.55,
+"unit": "rr",
+"lo": 0.41,
+"hi": 0.74,
+"vs": "no treatment",
+"degree": "medium",
+"ev": "moderate",
+"good": 1,
+"real": "risk ratio 0.55 (0.41 to 0.74)",
+"conv": false,
+"when": 12.0,
+"lasts": 52.0,
+"dose": "short lessons plus exercise 2 to 3 times a week",
+"best": "people who had back pain before",
+"not": null,
+"say": "Learning about your back together with exercise can cut the risk of a new episode by almost half.",
+"src": [
+[
+"Prevention of Low Back Pain: A Systematic Review and Meta-analysis, 2016",
+"https://pubmed.ncbi.nlm.nih.gov/26752509/"
+]
+]
+},
+{
+"way": "teach",
+"for": "back",
+"where": "lessons alone",
+"does": "relapse",
+"size": 1.0,
+"unit": "rr",
+"lo": null,
+"hi": null,
+"vs": "no treatment",
+"degree": "tiny",
+"ev": "against",
+"good": 0,
+"real": "no effect without exercise",
+"conv": false,
+"when": 12.0,
+"lasts": null,
+"dose": "lessons or leaflets without exercise",
+"best": "-",
+"not": null,
+"say": "Lessons alone do not prevent back pain.",
+"src": [
+[
+"Prevention of Low Back Pain: A Systematic Review and Meta-analysis, 2016",
+"https://pubmed.ncbi.nlm.nih.gov/26752509/"
+],
+[
+"Back Schools for chronic non-specific low back pain, 2017",
+"https://pubmed.ncbi.nlm.nih.gov/28770974/"
+]
+]
+},
+{
+"way": "teach",
+"for": "back",
+"where": "pain lessons plus physiotherapy",
+"does": "function",
+"size": 0.62,
+"unit": "d",
+"lo": 0.08,
+"hi": 1.17,
+"vs": "other",
+"degree": "medium",
+"ev": "moderate",
+"good": 1,
+"real": "SMD 0.62 (0.08 to 1.17) for function when added to physiotherapy",
+"conv": false,
+"when": 8.0,
+"lasts": null,
+"dose": "1 to 4 talks on how pain works, plus active therapy",
+"best": "people who fear that moving causes damage",
+"not": "used alone, without moving",
+"say": "Understanding how pain works can help people move more, when it comes together with exercise.",
+"src": [
+[
+"Psychological interventions for chronic, non-specific low back pain: systematic review with network meta-analysis, 2022",
+"https://pubmed.ncbi.nlm.nih.gov/35354560/"
+],
+[
+"A systematic review and meta-analysis of pain neuroscience education for chronic low back pain: Short-and long-term outcomes of pain and disability, 2019",
+"https://pubmed.ncbi.nlm.nih.gov/30178503/"
+]
+]
+},
+{
+"way": "talk",
+"for": "back",
+"where": "long-lasting low back pain",
+"does": "function",
+"size": 1.01,
+"unit": "d",
+"lo": 0.58,
+"hi": 1.44,
+"vs": "other",
+"degree": "large",
+"ev": "moderate",
+"good": 1,
+"real": "SMD 1.01 (0.58 to 1.44), added to physiotherapy",
+"conv": false,
+"when": 12.0,
+"lasts": 52.0,
+"dose": "behaviour therapy sessions plus physiotherapy",
+"best": "people with worry, low mood or fear of moving",
+"not": null,
+"say": "Talking therapy added to physiotherapy can help people do much more despite a sore back.",
+"src": [
+[
+"Psychological interventions for chronic, non-specific low back pain: systematic review with network meta-analysis, 2022",
+"https://pubmed.ncbi.nlm.nih.gov/35354560/"
+]
+]
+},
+{
+"way": "talk",
+"for": "back",
+"where": "cognitive functional therapy",
+"does": "function",
+"size": 0.92,
+"unit": "d",
+"lo": 0.68,
+"hi": 1.18,
+"vs": "usual care",
+"degree": "large",
+"ev": "strong",
+"good": 1,
+"real": "4.6 of 24 points (3.4 to 5.9) at 13 weeks, kept at one year",
+"conv": true,
+"when": 13.0,
+"lasts": 52.0,
+"dose": "up to 7 coached sessions over 12 weeks that link thoughts, habits and moving, plus one later visit",
+"best": "long-lasting back pain that limits daily life",
+"not": null,
+"say": "Coaching that works on fears, habits and moving together gave big, lasting gains.",
+"src": [
+[
+"Cognitive functional therapy with or without movement sensor biofeedback versus usual care for chronic, disabling low back pain (RESTORE): a randomised, controlled, three-arm, parallel group, phase 3, clinical trial, 2023",
+"https://pubmed.ncbi.nlm.nih.gov/37146623/"
+]
+]
+},
+{
+"way": "manip",
+"for": "back",
+"where": "new low back pain",
+"does": "pain",
+"size": 0.45,
+"unit": "d",
+"lo": 0.2,
+"hi": 0.71,
+"vs": "other",
+"degree": "small",
+"ev": "moderate",
+"good": 1,
+"real": "9.95 of 100 points (4.3 to 15.6)",
+"conv": true,
+"when": 2.0,
+"lasts": 6.0,
+"dose": "spinal manipulation once or twice a week for up to 6 weeks",
+"best": "a new, simple sore back",
+"not": "weak bones, spreading numbness, cancer, blood thinners need care",
+"say": "Manipulation can ease a new back pain a little, about as much as pain tablets.",
+"src": [
+[
+"Association of Spinal Manipulative Therapy With Clinical Benefit and Harm for Acute Low Back Pain: Systematic Review and Meta-analysis, 2017",
+"https://pubmed.ncbi.nlm.nih.gov/28399251/"
+]
+]
+},
+{
+"way": "manip",
+"for": "back",
+"where": "long-lasting low back pain",
+"does": "pain",
+"size": 0.14,
+"unit": "d",
+"lo": -0.07,
+"hi": 0.36,
+"vs": "other",
+"degree": "tiny",
+"ev": "against",
+"good": 0,
+"real": "3.17 of 100 points (7.85 better to 1.51 worse) against advised care; function 0.25 (0.09 to 0.41) better in the short term",
+"conv": true,
+"when": 4.0,
+"lasts": null,
+"dose": "manipulation against recommended treatments such as exercise",
+"best": "-",
+"not": "same as above",
+"say": "For long-lasting back pain, manipulation is no better than exercise and other advised care.",
+"src": [
+[
+"Benefits and harms of spinal manipulative therapy for the treatment of chronic low back pain: systematic review and meta-analysis of randomised controlled trials, 2019",
+"https://pubmed.ncbi.nlm.nih.gov/30867144/"
+]
+]
+},
+{
+"way": "mobil_hands",
+"for": "back",
+"where": "new low back pain",
+"does": "pain",
+"size": 0.72,
+"unit": "d",
+"lo": 0.04,
+"hi": 1.4,
+"vs": "no treatment",
+"degree": "medium",
+"ev": "weak",
+"good": 1,
+"real": "0.72 (0.04 to 1.40) at about one week in a network of trials",
+"conv": false,
+"when": 1.0,
+"lasts": null,
+"dose": "hands-on joint work a few times over 1 to 2 weeks",
+"best": "a stiff new back pain that is not settling",
+"not": "warning signs need a doctor first",
+"say": "Hands-on treatment can help in the first weeks, but most new back pain settles by itself.",
+"src": [
+[
+"Effectiveness of treatments for acute and subacute mechanical non-specific low back pain: a systematic review with network meta-analysis, 2022",
+"https://pubmed.ncbi.nlm.nih.gov/33849907/"
+]
+]
+},
+{
+"way": "massage_hands",
+"for": "back",
+"where": "long-lasting low back pain",
+"does": "pain",
+"size": 0.75,
+"unit": "d",
+"lo": 0.6,
+"hi": 0.9,
+"vs": "no treatment",
+"degree": "medium",
+"ev": "weak",
+"good": 1,
+"real": "SMD 0.75 (0.60 to 0.90) short term, nothing in the long term",
+"conv": false,
+"when": 4.0,
+"lasts": 8.0,
+"dose": "30 to 60 minutes once a week",
+"best": "people who need relief to start moving",
+"not": "clot, infection, skin wounds",
+"say": "Massage can ease back pain for some weeks, but the effect does not seem to last.",
+"src": [
+[
+"Massage for low-back pain, 2015",
+"https://pubmed.ncbi.nlm.nih.gov/26329399/"
+]
+]
+},
+{
+"way": "massage_hands",
+"for": "back",
+"where": "long-lasting low back pain, months later",
+"does": "pain",
+"size": 0.0,
+"unit": "d",
+"lo": null,
+"hi": null,
+"vs": "no treatment",
+"degree": "tiny",
+"ev": "against",
+"good": 0,
+"real": "short-term gain only, none at long-term follow-up",
+"conv": false,
+"when": 26.0,
+"lasts": null,
+"dose": "a course of massage",
+"best": "-",
+"not": null,
+"say": "Months after a massage course, back pain is the same as without it.",
+"src": [
+[
+"Massage for low-back pain, 2015",
+"https://pubmed.ncbi.nlm.nih.gov/26329399/"
+]
+]
+},
+{
+"way": "needle",
+"for": "back",
+"where": "long-lasting low back pain",
+"does": "pain",
+"size": 0.42,
+"unit": "d",
+"lo": 0.21,
+"hi": 0.63,
+"vs": "sham",
+"degree": "small",
+"ev": "weak",
+"good": 1,
+"real": "9.2 of 100 points (4.6 to 13.8) right after, with no gain in function",
+"conv": true,
+"when": 1.0,
+"lasts": 4.0,
+"dose": "acupuncture 1 to 2 times a week for 6 to 12 weeks",
+"best": "people who want to try it and know its limits",
+"not": "bleeding disorder",
+"say": "Acupuncture may ease back pain briefly, a step that is too small for most people to notice.",
+"src": [
+[
+"Acupuncture for chronic nonspecific low back pain, 2020",
+"https://pubmed.ncbi.nlm.nih.gov/33306198/"
+]
+]
+},
+{
+"way": "traction",
+"for": "back",
+"where": "low back pain with or without leg pain",
+"does": "pain",
+"size": 0.0,
+"unit": "d",
+"lo": null,
+"hi": null,
+"vs": "sham",
+"degree": "tiny",
+"ev": "against",
+"good": 0,
+"real": "no effect on pain, function or return to work",
+"conv": false,
+"when": 4.0,
+"lasts": null,
+"dose": "machine or bed traction",
+"best": "-",
+"not": "most people",
+"say": "Pulling the spine with a machine does not help low back pain.",
+"src": [
+[
+"Traction for low-back pain with or without sciatica, 2013",
+"https://pubmed.ncbi.nlm.nih.gov/23959683/"
+]
+]
+},
+{
+"way": "direction",
+"for": "back",
+"where": "long-lasting low back pain",
+"does": "function",
+"size": 0.45,
+"unit": "d",
+"lo": null,
+"hi": null,
+"vs": "other",
+"degree": "small",
+"ev": "moderate",
+"good": 1,
+"real": "SMD 0.45 against other exercise in long-lasting pain",
+"conv": false,
+"when": 6.0,
+"lasts": 12.0,
+"dose": "repeated bending or arching in the direction that eases, 5 to 10 times every few hours",
+"best": "pain that moves up towards the spine with one direction",
+"not": "pain that spreads further down the leg",
+"say": "If one direction eases the pain, repeating that movement can help daily function.",
+"src": [
+[
+"Effectiveness of the McKenzie Method of Mechanical Diagnosis and Therapy for Treating Low Back Pain: Literature Review With Meta-analysis, 2018",
+"https://pubmed.ncbi.nlm.nih.gov/29602304/"
+]
+]
+},
+{
+"way": "direction",
+"for": "back",
+"where": "new low back pain",
+"does": "pain",
+"size": 0.0,
+"unit": "d",
+"lo": null,
+"hi": null,
+"vs": "other",
+"degree": "tiny",
+"ev": "against",
+"good": 0,
+"real": "no clear difference in new pain",
+"conv": false,
+"when": 2.0,
+"lasts": null,
+"dose": "McKenzie exercises against other care",
+"best": "-",
+"not": null,
+"say": "In new back pain, direction exercises worked no better than other simple care.",
+"src": [
+[
+"Effectiveness of the McKenzie Method of Mechanical Diagnosis and Therapy for Treating Low Back Pain: Literature Review With Meta-analysis, 2018",
+"https://pubmed.ncbi.nlm.nih.gov/29602304/"
+]
+]
+},
+{
+"way": "rest_short",
+"for": "back",
+"where": "new low back pain, staying in bed",
+"does": "pain",
+"size": -0.22,
+"unit": "d",
+"lo": -0.41,
+"hi": -0.02,
+"vs": "other",
+"degree": "small",
+"ev": "moderate",
+"good": -1,
+"real": "staying active was better: 0.22 (0.02 to 0.41) for pain, 0.29 (0.09 to 0.49) for function",
+"conv": false,
+"when": 1.0,
+"lasts": null,
+"dose": "advice to rest in bed against advice to stay active",
+"best": "-",
+"not": "nearly everyone",
+"say": "Resting in bed makes a new back pain a little worse; gentle normal activity is better.",
+"src": [
+[
+"Advice to rest in bed versus advice to stay active for acute low-back pain and sciatica, 2010",
+"https://pubmed.ncbi.nlm.nih.gov/20556780/"
+]
+]
+},
+{
+"way": "heat",
+"for": "back",
+"where": "new low back pain",
+"does": "pain",
+"size": 1.06,
+"unit": "d",
+"lo": 0.68,
+"hi": 1.45,
+"vs": "sham",
+"degree": "medium",
+"ev": "moderate",
+"good": 1,
+"real": "1.06 points better (0.68 to 1.45) on a 0 to 5 scale after 5 days",
+"conv": true,
+"when": 0.7,
+"lasts": 1.0,
+"dose": "a heat wrap for 8 hours a day over 3 to 5 days",
+"best": "a tight, new back pain",
+"not": "poor feeling in the skin, fresh wounds",
+"say": "A heat wrap can take the edge off a new back pain within days.",
+"src": [
+[
+"Superficial heat or cold for low back pain, 2006",
+"https://pubmed.ncbi.nlm.nih.gov/16437495/"
+],
+[
+"Effectiveness of treatments for acute and subacute mechanical non-specific low back pain: a systematic review with network meta-analysis, 2022",
+"https://pubmed.ncbi.nlm.nih.gov/33849907/"
+]
+]
+},
+{
+"way": "cold",
+"for": "back",
+"where": "new low back pain",
+"does": "pain",
+"size": 0.0,
+"unit": "d",
+"lo": null,
+"hi": null,
+"vs": "no treatment",
+"degree": "tiny",
+"ev": "expert",
+"good": 0,
+"real": "only three small studies, no conclusion possible",
+"conv": false,
+"when": 0.3,
+"lasts": null,
+"dose": "cold packs",
+"best": "-",
+"not": "poor feeling in the skin",
+"say": "There is too little proof to say that cold helps a sore back.",
+"src": [
+[
+"Superficial heat or cold for low back pain, 2006",
+"https://pubmed.ncbi.nlm.nih.gov/16437495/"
+]
+]
+},
+{
+"way": "antiinf",
+"for": "back",
+"where": "new low back pain",
+"does": "pain",
+"size": 0.33,
+"unit": "d",
+"lo": 0.16,
+"hi": 0.5,
+"vs": "sham",
+"degree": "small",
+"ev": "moderate",
+"good": 1,
+"real": "7.3 of 100 points (3.6 to 11)",
+"conv": true,
+"when": 1.0,
+"lasts": 3.0,
+"dose": "ibuprofen or naproxen for a few days",
+"best": "people without stomach, kidney or heart trouble",
+"not": "stomach ulcer, kidney or heart disease, late pregnancy",
+"say": "Anti-inflammatory tablets give a small ease for a few days in new back pain.",
+"src": [
+[
+"Non-steroidal anti-inflammatory drugs for acute low back pain, 2020",
+"https://pubmed.ncbi.nlm.nih.gov/32297973/"
+]
+]
+},
+{
+"way": "painkill",
+"for": "back",
+"where": "new low back pain",
+"does": "pain",
+"size": 0.02,
+"unit": "d",
+"lo": -0.09,
+"hi": 0.13,
+"vs": "sham",
+"degree": "tiny",
+"ev": "against",
+"good": 0,
+"real": "0.5 of 100 points (1.9 worse to 2.9 better), high quality",
+"conv": true,
+"when": 1.0,
+"lasts": null,
+"dose": "paracetamol up to 4 g a day",
+"best": "-",
+"not": "liver disease",
+"say": "Paracetamol does not speed up recovery from back pain.",
+"src": [
+[
+"Paracetamol for low back pain, 2016",
+"https://pubmed.ncbi.nlm.nih.gov/27271789/"
+],
+[
+"Efficacy and safety of paracetamol for spinal pain and osteoarthritis: systematic review and meta-analysis of randomised placebo controlled trials, 2015",
+"https://pubmed.ncbi.nlm.nih.gov/25828856/"
+]
+]
+},
+{
+"way": "medicine",
+"for": "back",
+"where": "long-lasting low back pain",
+"does": "pain",
+"size": 0.24,
+"unit": "d",
+"lo": 0.15,
+"hi": 0.33,
+"vs": "sham",
+"degree": "small",
+"ev": "moderate",
+"good": 1,
+"real": "5.25 of 100 points (3.3 to 7.2)",
+"conv": true,
+"when": 12.0,
+"lasts": null,
+"dose": "duloxetine once a day by prescription",
+"best": "low mood or widespread pain as well",
+"not": "liver trouble, some other medicines",
+"say": "One group of mood medicines can ease long back pain a little, with side effects.",
+"src": [
+[
+"Antidepressants for low back pain and spine-related leg pain, 2025",
+"https://pubmed.ncbi.nlm.nih.gov/40058767/"
+]
+]
+},
+{
+"way": "injection",
+"for": "back",
+"where": "long-lasting low back pain without leg pain",
+"does": "pain",
+"size": 0.0,
+"unit": "d",
+"lo": null,
+"hi": null,
+"vs": "sham",
+"degree": "tiny",
+"ev": "against",
+"good": 0,
+"real": "not enough proof for or against any type of injection",
+"conv": false,
+"when": 4.0,
+"lasts": null,
+"dose": "steroid or numbing injections in the back",
+"best": "-",
+"not": "most people",
+"say": "There is no good proof that injections help simple back pain.",
+"src": [
+[
+"Injection therapy for subacute and chronic low-back pain, 2008",
+"https://pubmed.ncbi.nlm.nih.gov/18646078/"
+]
+]
+},
+{
+"way": "brace",
+"for": "back",
+"where": "low back pain",
+"does": "relapse",
+"size": 1.0,
+"unit": "rr",
+"lo": null,
+"hi": null,
+"vs": "no treatment",
+"degree": "tiny",
+"ev": "against",
+"good": 0,
+"real": "no effect in the prevention trials",
+"conv": false,
+"when": 12.0,
+"lasts": null,
+"dose": "a back belt at work or in the day",
+"best": "-",
+"not": null,
+"say": "Back belts do not prevent back pain.",
+"src": [
+[
+"Prevention of Low Back Pain: A Systematic Review and Meta-analysis, 2016",
+"https://pubmed.ncbi.nlm.nih.gov/26752509/"
+],
+[
+"Lumbar supports for prevention and treatment of low back pain, 2008",
+"https://pubmed.ncbi.nlm.nih.gov/18425875/"
+]
+]
+},
+{
+"way": "insole",
+"for": "back",
+"where": "prevention",
+"does": "relapse",
+"size": 0.78,
+"unit": "rr",
+"lo": 0.5,
+"hi": 1.23,
+"vs": "no treatment",
+"degree": "tiny",
+"ev": "against",
+"good": 0,
+"real": "RR 0.78 (0.50 to 1.23), not clear; a second review also found no effect",
+"conv": false,
+"when": 12.0,
+"lasts": null,
+"dose": "shoe insoles",
+"best": "-",
+"not": null,
+"say": "Insoles do not prevent back pain.",
+"src": [
+[
+"The effectiveness of shoe insoles for the prevention and treatment of low back pain: a systematic review and meta-analysis of randomised controlled trials, 2014",
+"https://pubmed.ncbi.nlm.nih.gov/24775807/"
+],
+[
+"Prevention of Low Back Pain: A Systematic Review and Meta-analysis, 2016",
+"https://pubmed.ncbi.nlm.nih.gov/26752509/"
+]
+]
+},
+{
+"way": "setup",
+"for": "back",
+"where": "lifting lessons at work",
+"does": "relapse",
+"size": 1.17,
+"unit": "or",
+"lo": 0.68,
+"hi": 2.02,
+"vs": "no treatment",
+"degree": "tiny",
+"ev": "against",
+"good": 0,
+"real": "OR 1.17 (0.68 to 2.02) in over 19,000 workers",
+"conv": false,
+"when": 26.0,
+"lasts": null,
+"dose": "lessons in lifting technique or lifting aids",
+"best": "-",
+"not": null,
+"say": "Teaching people to lift in one right way does not prevent back pain.",
+"src": [
+[
+"Manual material handling advice and assistive devices for preventing and treating back pain in workers, 2011",
+"https://pubmed.ncbi.nlm.nih.gov/21678349/"
+]
+]
+},
+{
+"way": "sleep",
+"for": "back",
+"where": "mattress firmness",
+"does": "pain",
+"size": 2.36,
+"unit": "or",
+"lo": 1.13,
+"hi": 4.93,
+"vs": "other",
+"degree": "medium",
+"ev": "moderate",
+"good": 1,
+"real": "OR 2.36 (1.13 to 4.93) for less pain in bed",
+"conv": false,
+"when": 13.0,
+"lasts": null,
+"dose": "a medium-firm mattress against a firm one for 90 days",
+"best": "people who wake up with a sore back",
+"not": null,
+"say": "A medium-firm mattress can be kinder to a sore back than a very hard one.",
+"src": [
+[
+"Effect of firmness of mattress on chronic non-specific low-back pain: randomised, double-blind, controlled, multicentre trial, 2003",
+"https://pubmed.ncbi.nlm.nih.gov/14630439/"
+]
+]
+},
+{
+"way": "posture_vary",
+"for": "back",
+"where": "new back pain in office workers",
+"does": "injury_risk",
+"size": 0.34,
+"unit": "hr",
+"lo": 0.12,
+"hi": 0.98,
+"vs": "no treatment",
+"degree": "medium",
+"ev": "weak",
+"good": 1,
+"real": "hazard ratio 0.34 (0.12 to 0.98) for breaks, 0.19 (0.06 to 0.66) for shifting",
+"conv": false,
+"when": 13.0,
+"lasts": 26.0,
+"dose": "a reminder to stand up for short breaks or shift position through the day",
+"best": "desk workers",
+"not": null,
+"say": "Changing position and taking short breaks can lower the chance of a new back pain.",
+"src": [
+[
+"Effects of an active break and postural shift intervention on preventing neck and low-back pain among high-risk office workers: a 3-arm cluster-randomized controlled trial, 2021",
+"https://pubmed.ncbi.nlm.nih.gov/33906239/"
+]
+]
+},
+{
+"way": "setup",
+"for": "back",
+"where": "sit and stand desk",
+"does": "pain",
+"size": 0.23,
+"unit": "d",
+"lo": null,
+"hi": null,
+"vs": "other",
+"degree": "tiny",
+"ev": "weak",
+"good": 1,
+"real": "SMD 0.23 less discomfort in people without back pain",
+"conv": false,
+"when": 8.0,
+"lasts": null,
+"dose": "a desk that goes up and down",
+"best": "people who sit all day",
+"not": "standing still all day instead",
+"say": "A sit and stand desk may lower back discomfort a little.",
+"src": [
+[
+"Sit-stand workstations and impact on low back discomfort: a systematic review and meta-analysis, 2018",
+"https://pubmed.ncbi.nlm.nih.gov/29115188/"
+]
+]
+},
+{
+"way": "setup",
+"for": "back",
+"where": "special office chairs",
+"does": "pain",
+"size": 0.0,
+"unit": "d",
+"lo": null,
+"hi": null,
+"vs": "usual care",
+"degree": "tiny",
+"ev": "against",
+"good": 0,
+"real": "chairs not advised for reducing back pain",
+"conv": false,
+"when": 8.0,
+"lasts": null,
+"dose": "a special or moving chair",
+"best": "-",
+"not": null,
+"say": "A special chair on its own does not take back pain away.",
+"src": [
+[
+"The effects of chair intervention on lower back pain, discomfort and trunk muscle activation in office workers: a systematic review, 2022",
+"https://pubmed.ncbi.nlm.nih.gov/33970803/"
+],
+[
+"The effectiveness of physical and organisational ergonomic interventions on low back pain and neck pain: a systematic review, 2010",
+"https://pubmed.ncbi.nlm.nih.gov/20360197/"
+]
+]
+},
+{
+"way": "weight",
+"for": "back",
+"where": "low back pain with extra weight",
+"does": "pain",
+"size": 0.0,
+"unit": "d",
+"lo": null,
+"hi": null,
+"vs": "no treatment",
+"degree": "tiny",
+"ev": "against",
+"good": 0,
+"real": "no better than waiting in the available trials",
+"conv": false,
+"when": 26.0,
+"lasts": null,
+"dose": "weight loss plans alone",
+"best": "-",
+"not": null,
+"say": "Weight loss alone has not been shown to ease back pain.",
+"src": [
+[
+"The effectiveness of weight loss programs for low back pain: a systematic review, 2022",
+"https://pubmed.ncbi.nlm.nih.gov/35606809/"
+]
+]
+},
+{
+"way": "smoke_stop",
+"for": "back",
+"where": "new low back pain",
+"does": "injury_risk",
+"size": 0.76,
+"unit": "or",
+"lo": 0.65,
+"hi": 0.9,
+"vs": "other",
+"degree": "small",
+"ev": "moderate",
+"good": 1,
+"real": "smokers had 1.31 times the odds (1.11 to 1.55); shown here the other way round; seen in groups, not proven by a trial",
+"conv": false,
+"when": 52.0,
+"lasts": null,
+"dose": "not smoking",
+"best": "all smokers",
+"not": null,
+"say": "People who do not smoke get back pain a little less often.",
+"src": [
+[
+"The association between smoking and low back pain: a meta-analysis, 2010",
+"https://pubmed.ncbi.nlm.nih.gov/20102998/"
+]
+]
+},
+{
+"way": "relax",
+"for": "back",
+"where": "long-lasting low back pain",
+"does": "function",
+"size": 0.26,
+"unit": "d",
+"lo": 0.11,
+"hi": 0.41,
+"vs": "other",
+"degree": "small",
+"ev": "moderate",
+"good": 1,
+"real": "1.28 of 24 points (0.53 to 2.04) at 8 weeks",
+"conv": true,
+"when": null,
+"lasts": 26.0,
+"dose": "mindfulness or relaxation course, 8 weeks",
+"best": "people whose pain comes with stress or bad sleep",
+"not": null,
+"say": "A mindfulness course can help some people do a little more despite long back pain.",
+"src": [
+[
+"The effectiveness of mindfulness-based stress reduction intervention on physical function in individuals with chronic low back pain: Systematic review and meta-analysis of randomized controlled trials, 2022",
+"https://pubmed.ncbi.nlm.nih.gov/35779457/"
+],
+[
+"Mindfulness-based Interventions for Chronic Low Back Pain: A Systematic Review and Meta-analysis, 2024",
+"https://pubmed.ncbi.nlm.nih.gov/37942696/"
+]
+]
+},
+{
+"way": "breathing",
+"for": "back",
+"where": "long-lasting low back pain",
+"does": "pain",
+"size": 0.84,
+"unit": "d",
+"lo": 0.45,
+"hi": 1.24,
+"vs": "other",
+"degree": "medium",
+"ev": "weak",
+"good": 1,
+"real": "SMD 0.84 (0.45 to 1.24)",
+"conv": false,
+"when": 6.0,
+"lasts": null,
+"dose": "slow belly breathing exercises daily",
+"best": "people with tension and shallow breathing",
+"not": null,
+"say": "Breathing exercises may ease back pain, but the studies are small.",
+"src": [
+[
+"Effects of breathing exercises on chronic low back pain: A systematic review and meta-analysis of randomized controlled trials, 2024",
+"https://pubmed.ncbi.nlm.nih.gov/37718775/"
+]
+]
+},
+{
+"way": "watch",
+"for": "back",
+"where": "new low back pain, early scans",
+"does": "function",
+"size": 0.0,
+"unit": "d",
+"lo": null,
+"hi": null,
+"vs": "other",
+"degree": "tiny",
+"ev": "against",
+"good": 0,
+"real": "no better pain or function with early scans",
+"conv": false,
+"when": 12.0,
+"lasts": null,
+"dose": "a scan straight away against normal care without a scan",
+"best": "warning signs do need a scan",
+"not": null,
+"say": "A quick scan does not help simple back pain; most of it can be watched for some weeks.",
+"src": [
+[
+"Imaging strategies for low-back pain: systematic review and meta-analysis, 2009",
+"https://pubmed.ncbi.nlm.nih.gov/19200918/"
+]
+]
+},
+{
+"way": "strong_slow",
+"for": "neck",
+"where": "long-lasting neck pain",
+"does": "pain",
+"size": 0.71,
+"unit": "d",
+"lo": 0.1,
+"hi": 1.33,
+"vs": "no treatment",
+"degree": "medium",
+"ev": "moderate",
+"good": 1,
+"real": "SMD 0.71 (0.10 to 1.33)",
+"conv": false,
+"when": 8.0,
+"lasts": 26.0,
+"dose": "neck, shoulder and upper back strength work 3 times a week, 20 minutes",
+"best": "office workers with sore necks",
+"not": "new numb hands or trouble walking",
+"say": "Strength work for neck and shoulders is one of the best things for a long-lasting sore neck.",
+"src": [
+[
+"Exercises for mechanical neck disorders, 2015",
+"https://pubmed.ncbi.nlm.nih.gov/25629215/"
+]
+]
+},
+{
+"way": "stretch",
+"for": "neck",
+"where": "long-lasting neck pain",
+"does": "pain",
+"size": 0.0,
+"unit": "d",
+"lo": null,
+"hi": null,
+"vs": "no treatment",
+"degree": "tiny",
+"ev": "against",
+"good": 0,
+"real": "no benefit from stretching alone",
+"conv": false,
+"when": 4.0,
+"lasts": null,
+"dose": "neck stretches alone",
+"best": "-",
+"not": null,
+"say": "Stretching alone has not been shown to help a sore neck; add strength work.",
+"src": [
+[
+"Exercises for mechanical neck disorders, 2015",
+"https://pubmed.ncbi.nlm.nih.gov/25629215/"
+]
+]
+},
+{
+"way": "control",
+"for": "neck",
+"where": "long-lasting neck pain",
+"does": "pain",
+"size": 0.53,
+"unit": "d",
+"lo": 0.2,
+"hi": 0.86,
+"vs": "no treatment",
+"degree": "medium",
+"ev": "moderate",
+"good": 1,
+"real": "SMD 0.53 (0.20 to 0.86)",
+"conv": false,
+"when": 8.0,
+"lasts": null,
+"dose": "specific neck and shoulder blade control exercises",
+"best": "neck pain with poor holding strength",
+"not": null,
+"say": "Specific neck exercises can ease neck pain in the short run.",
+"src": [
+[
+"Effect of therapeutic exercise on pain and disability in the management of chronic nonspecific neck pain: systematic review and meta-analysis of randomized trials, 2013",
+"https://pubmed.ncbi.nlm.nih.gov/23559524/"
+]
+]
+},
+{
+"way": "manip",
+"for": "neck",
+"where": "long-lasting neck pain",
+"does": "pain",
+"size": 0.6,
+"unit": "d",
+"lo": 0.2,
+"hi": 1.0,
+"vs": "other",
+"degree": "medium",
+"ev": "weak",
+"good": 1,
+"real": "13.2 of 100 points (4.6 to 21.9)",
+"conv": true,
+"when": 1.0,
+"lasts": 4.0,
+"dose": "upper back manipulation, 1 to 6 sessions",
+"best": "a stiff upper back with neck pain",
+"not": "weak bones",
+"say": "Loosening the upper back can ease neck pain for a while.",
+"src": [
+[
+"Thoracic spine manipulation for the management of mechanical neck pain: A systematic review and meta-analysis, 2019",
+"https://pubmed.ncbi.nlm.nih.gov/30759118/"
+]
+]
+},
+{
+"way": "manip",
+"for": "neck",
+"where": "neck cracking, for long-term relief",
+"does": "pain",
+"size": 0.0,
+"unit": "d",
+"lo": null,
+"hi": null,
+"vs": "other",
+"degree": "tiny",
+"ev": "against",
+"good": 0,
+"real": "like mobilisation at every follow-up",
+"conv": false,
+"when": 26.0,
+"lasts": null,
+"dose": "neck manipulation against mobilisation",
+"best": "-",
+"not": "new strong headache, dizziness, past stroke, connective tissue disease",
+"say": "Neck cracking works no better than gentle hands-on work, and serious harm is rare but real.",
+"src": [
+[
+"Manipulation and mobilisation for neck pain contrasted against an inactive control or another active treatment, 2015",
+"https://pubmed.ncbi.nlm.nih.gov/26397370/"
+]
+]
+},
+{
+"way": "massage_hands",
+"for": "neck",
+"where": "long-lasting neck pain",
+"does": "pain",
+"size": null,
+"unit": "d",
+"lo": null,
+"hi": null,
+"vs": "no treatment",
+"degree": "small",
+"ev": "weak",
+"good": 1,
+"real": "very low level evidence",
+"conv": false,
+"when": 2.0,
+"lasts": 4.0,
+"dose": "several longer sessions a week for some weeks",
+"best": "people who want relief to start exercising",
+"not": null,
+"say": "Massage may calm a sore neck for a short time, but the proof is thin.",
+"src": [
+[
+"Massage for mechanical neck disorders, 2012",
+"https://pubmed.ncbi.nlm.nih.gov/22972078/"
+]
+]
+},
+{
+"way": "needle",
+"for": "neck",
+"where": "sore spots in the neck and shoulder",
+"does": "pain",
+"size": null,
+"unit": "d",
+"lo": null,
+"hi": null,
+"vs": "sham",
+"degree": "small",
+"ev": "weak",
+"good": 1,
+"real": "better than fake needling right away and at 4 weeks; not clearly better than hands-on work",
+"conv": false,
+"when": 0.5,
+"lasts": 4.0,
+"dose": "dry needling, 1 to 3 sessions",
+"best": "sore tight muscles that do not settle",
+"not": "blood thinners, fear of needles, over the lungs only by trained hands",
+"say": "Dry needling can ease sore neck muscles for some weeks, about as well as hands-on pressure.",
+"src": [
+[
+"Effectiveness of dry needling for upper-quarter myofascial pain: a systematic review and meta-analysis, 2013",
+"https://pubmed.ncbi.nlm.nih.gov/23756457/"
+],
+[
+"Comparison of dry needling and trigger point manual therapy in patients with neck and upper back myofascial pain syndrome: a systematic review and meta-analysis, 2021",
+"https://pubmed.ncbi.nlm.nih.gov/32962567/"
+]
+]
+},
+{
+"way": "press",
+"for": "neck",
+"where": "sore spots, thumb or ball pressure",
+"does": "pain",
+"size": -0.44,
+"unit": "d",
+"lo": -0.85,
+"hi": -0.04,
+"vs": "other",
+"degree": "small",
+"ev": "weak",
+"good": 0,
+"real": "needling did better by 0.44 (0.04 to 0.85) for short-term pain",
+"conv": false,
+"when": 0.5,
+"lasts": 2.0,
+"dose": "firm pressure on sore spots for 30 to 90 seconds",
+"best": "people who dislike needles",
+"not": null,
+"say": "Pressing sore spots gives short relief, a bit less than needling.",
+"src": [
+[
+"Effectiveness of ischemic compression on myofascial trigger points in relieving neck pain: A systematic review and meta-analysis, 2023",
+"https://pubmed.ncbi.nlm.nih.gov/36872769/"
+]
+]
+},
+{
+"way": "traction",
+"for": "neck",
+"where": "neck pain, on and off traction",
+"does": "pain",
+"size": 0.26,
+"unit": "d",
+"lo": 0.07,
+"hi": 0.46,
+"vs": "sham",
+"degree": "small",
+"ev": "weak",
+"good": 1,
+"real": "SMD 0.26 (0.07 to 0.46), only right after treatment",
+"conv": false,
+"when": 0.0,
+"lasts": 1.0,
+"dose": "on and off pulling for 10 to 20 minutes",
+"best": "arm pain that eases when the head is lifted",
+"not": "weak bones, joint inflammation in the neck",
+"say": "Gentle on and off traction can ease neck pain right after, but not for long.",
+"src": [
+[
+"Intermittent Cervical Traction for Treating Neck Pain: A Meta-analysis of Randomized Controlled Trials, 2017",
+"https://pubmed.ncbi.nlm.nih.gov/27792118/"
+]
+]
+},
+{
+"way": "traction",
+"for": "neck",
+"where": "neck pain, steady traction",
+"does": "pain",
+"size": 0.16,
+"unit": "d",
+"lo": -0.27,
+"hi": 0.59,
+"vs": "sham",
+"degree": "tiny",
+"ev": "against",
+"good": 0,
+"real": "SMD 0.16 (0.27 worse to 0.59 better)",
+"conv": false,
+"when": 3.0,
+"lasts": null,
+"dose": "steady machine traction",
+"best": "-",
+"not": "as above",
+"say": "Steady neck traction did not work better than a fake version.",
+"src": [
+[
+"Mechanical traction for neck pain with or without radiculopathy, 2008",
+"https://pubmed.ncbi.nlm.nih.gov/18646151/"
+]
+]
+},
+{
+"way": "setup",
+"for": "neck",
+"where": "computer work with an arm support",
+"does": "injury_risk",
+"size": 0.52,
+"unit": "rr",
+"lo": 0.27,
+"hi": 0.99,
+"vs": "no treatment",
+"degree": "medium",
+"ev": "moderate",
+"good": 1,
+"real": "RR 0.52 (0.27 to 0.99)",
+"conv": false,
+"when": 26.0,
+"lasts": null,
+"dose": "forearm support plus a different mouse shape",
+"best": "people with neck or arm trouble at the computer",
+"not": null,
+"say": "Resting your forearms and using a neutral mouse can lower the chance of neck and arm trouble at work.",
+"src": [
+[
+"Ergonomic interventions for preventing work-related musculoskeletal disorders of the upper limb and neck among office workers, 2018",
+"https://pubmed.ncbi.nlm.nih.gov/30350850/"
+]
+]
+},
+{
+"way": "posture_vary",
+"for": "neck",
+"where": "new neck pain in office workers",
+"does": "injury_risk",
+"size": 0.45,
+"unit": "hr",
+"lo": 0.2,
+"hi": 0.98,
+"vs": "no treatment",
+"degree": "medium",
+"ev": "weak",
+"good": 1,
+"real": "hazard ratio 0.45 (0.20 to 0.98) for breaks, 0.41 (0.18 to 0.94) for shifting",
+"conv": false,
+"when": 13.0,
+"lasts": 26.0,
+"dose": "short breaks or position shifts through the day",
+"best": "desk workers",
+"not": null,
+"say": "Short breaks and shifting position can lower the chance of a new neck pain.",
+"src": [
+[
+"Effects of an active break and postural shift intervention on preventing neck and low-back pain among high-risk office workers: a 3-arm cluster-randomized controlled trial, 2021",
+"https://pubmed.ncbi.nlm.nih.gov/33906239/"
+]
+]
+},
+{
+"way": "sleep",
+"for": "neck",
+"where": "pillow choice",
+"does": "pain",
+"size": 0.26,
+"unit": "d",
+"lo": null,
+"hi": null,
+"vs": "other",
+"degree": "small",
+"ev": "weak",
+"good": 1,
+"real": "SMD 0.26 less neck pain and 0.51 less disability; sleep quality the same",
+"conv": false,
+"when": 4.0,
+"lasts": null,
+"dose": "a rubber or spring pillow that keeps the neck level",
+"best": "neck pain on waking",
+"not": null,
+"say": "A pillow that keeps the neck level can ease morning neck pain a little.",
+"src": [
+[
+"The effects of pillow designs on neck pain, waking symptoms, neck disability, sleep quality and spinal alignment in adults: A systematic review and meta-analysis, 2021",
+"https://pubmed.ncbi.nlm.nih.gov/33895703/"
+]
+]
+}
+]

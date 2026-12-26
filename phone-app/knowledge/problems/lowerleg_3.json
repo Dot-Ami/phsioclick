@@ -1,0 +1,2194 @@
+[
+{
+"id": "ft_plantar_fasc",
+"n": "Plantar heel pain",
+"med": "Plantar fasciitis, plantar fasciopathy",
+"area": "foot",
+"st": [
+"fas:plantar",
+"bon:calcaneus",
+"mus:flexor_digitorum_brevis"
+],
+"kind": "fascia",
+"freq": 235,
+"who": {
+"child": 0.02,
+"teen": 0.2,
+"young": 0.7,
+"mid": 1.5,
+"fifty": 1.6,
+"old": 0.7,
+"f": 1.15
+},
+"risk": {
+"ge.heavy": 2.0,
+"wh.stander": 2.0,
+"wh.runner": 1.6,
+"wh.inactive": 1.2,
+"ge.diabetes": 1.3,
+"ge.menopause": 1.2
+},
+"where": {
+"heel": 0.86,
+"arch": 0.3,
+"sole": 0.28
+},
+"f": {
+"on.gradual": 0.82,
+"on.sudden": 0.07,
+"on.fall": 0.01,
+"on.twist": 0.01,
+"on.pop": 0.01,
+"on.newgear": 0.13,
+"ti.new": 0.06,
+"ti.weeks": 0.32,
+"ti.long": 0.62,
+"ti.mornshort": 0.74,
+"ti.warmsup": 0.62,
+"ti.back": 0.46,
+"ti.endday": 0.46,
+"ti.nextday": 0.4,
+"ti.night": 0.05,
+"ti.constant": 0.04,
+"sp.finger": 0.48,
+"sp.both": 0.27,
+"fe.sharp": 0.6,
+"fe.tingle": 0.03,
+"fe.numb": 0.02,
+"wo.firststeps": 0.91,
+"wo.stand": 0.66,
+"wo.walkfar": 0.56,
+"wo.walk": 0.4,
+"wo.run": 0.46,
+"wo.press": 0.82,
+"wo.tiptoe": 0.14,
+"wo.footup": 0.3,
+"si.swell": 0.04,
+"si.heelsqueeze": 0.09,
+"si.bruise": 0.0,
+"si.limp": 0.16,
+"be.shoesoff": 0.08,
+"be.stretch": 0.36
+},
+"tests": [],
+"urgent": 0,
+"why": "The strong band under the foot is sore where it starts at the heel, after more standing, walking or weight than it was ready for. It usually settles, but slowly.",
+"time": [
+12,
+52
+],
+"helps": [
+[
+"stretch",
+0.55,
+"strong"
+],
+[
+"strong_slow",
+0.5,
+"moderate"
+],
+[
+"teach",
+0.4,
+"moderate"
+],
+[
+"load_plan",
+0.4,
+"expert"
+],
+[
+"tape",
+0.35,
+"moderate"
+],
+[
+"shockwave",
+0.45,
+"moderate"
+],
+[
+"insole",
+0.3,
+"moderate"
+],
+[
+"night_splint",
+0.25,
+"weak"
+],
+[
+"injection",
+0.2,
+"weak"
+],
+[
+"shoes",
+0.35,
+"expert"
+],
+[
+"massage_hands",
+0.25,
+"weak"
+],
+[
+"weight",
+0.3,
+"weak"
+],
+[
+"press",
+0.2,
+"weak"
+],
+[
+"surgery",
+0.1,
+"weak"
+],
+[
+"antiinf",
+0.1,
+"weak"
+]
+],
+"avoid": [
+"Barefoot on hard floors in a flare",
+"Paying for ultrasound machine treatment, it adds nothing",
+"Repeated steroid injections, they can weaken the band"
+],
+"knock": [
+[
+"mus:flexor_digitorum_brevis",
+"weak",
+0.25,
+"weak"
+],
+[
+"mus:soleus",
+"tight",
+0.25,
+"moderate"
+],
+[
+"jnt:knee",
+"overload",
+0.1,
+"weak"
+],
+[
+"ft_fascia_tear",
+"raises",
+0.03,
+"weak"
+]
+],
+"alike": [
+"ft_fatpad",
+"ft_calc_stress",
+"Pinched nerve under the heel (Baxter neuropathy)",
+"an_enthesitis"
+],
+"src": [
+[
+"Heel pain, plantar fasciitis: revision 2023",
+"https://pubmed.ncbi.nlm.nih.gov/38037331/"
+],
+[
+"Management of plantar heel pain: a best practice guide, 2021",
+"https://pubmed.ncbi.nlm.nih.gov/33785535/"
+],
+[
+"High-load strength training improves outcome in patients with plantar fasciitis, trial, 2015",
+"https://pubmed.ncbi.nlm.nih.gov/25145882/"
+]
+]
+},
+{
+"id": "ft_fatpad",
+"n": "Thin or bruised heel cushion",
+"med": "Heel fat pad syndrome",
+"area": "foot",
+"st": [
+"fas:heel_fat_pad",
+"bon:calcaneus"
+],
+"kind": "fascia",
+"freq": 34,
+"who": {
+"child": 0.1,
+"teen": 0.4,
+"young": 0.6,
+"mid": 0.9,
+"fifty": 1.3,
+"old": 2.0
+},
+"risk": {
+"wh.stander": 1.8,
+"wh.runner": 1.4,
+"on.injection": 3.0,
+"ge.heavy": 1.3,
+"ge.steroid": 1.5,
+"ge.diabetes": 1.3
+},
+"where": {
+"heel": 0.95,
+"sole": 0.14
+},
+"f": {
+"on.gradual": 0.6,
+"on.load": 0.28,
+"on.newgear": 0.14,
+"on.sudden": 0.09,
+"on.pop": 0.0,
+"on.twist": 0.0,
+"ti.new": 0.14,
+"ti.weeks": 0.3,
+"ti.long": 0.56,
+"ti.mornshort": 0.16,
+"ti.warmsup": 0.12,
+"ti.worsewith": 0.62,
+"ti.endday": 0.58,
+"ti.night": 0.2,
+"ti.minutes": 0.46,
+"sp.deep": 0.44,
+"sp.both": 0.44,
+"fe.ache": 0.72,
+"fe.sharp": 0.24,
+"fe.tingle": 0.03,
+"wo.firststeps": 0.24,
+"wo.stand": 0.78,
+"wo.walk": 0.7,
+"wo.walkfar": 0.66,
+"wo.run": 0.52,
+"wo.jump": 0.38,
+"wo.press": 0.86,
+"wo.tiptoe": 0.04,
+"wo.tightshoes": 0.24,
+"si.swell": 0.05,
+"si.heelsqueeze": 0.12,
+"si.limp": 0.12,
+"be.shoesoff": 0.28,
+"be.stretch": 0.05,
+"be.rest": 0.8
+},
+"tests": [],
+"urgent": 0,
+"why": "The cushion under the heel bone is bruised or has become thinner, so hard floors feel like walking on a stone.",
+"time": [
+6,
+40
+],
+"helps": [
+[
+"shoes",
+0.6,
+"expert"
+],
+[
+"insole",
+0.5,
+"weak"
+],
+[
+"tape",
+0.4,
+"weak"
+],
+[
+"load_less",
+0.4,
+"expert"
+],
+[
+"cold",
+0.1,
+"expert"
+],
+[
+"strong_light",
+0.1,
+"expert"
+],
+[
+"injection",
+-0.5,
+"expert"
+],
+[
+"stretch",
+0.0,
+"expert"
+],
+[
+"weight",
+0.2,
+"expert"
+]
+],
+"avoid": [
+"Steroid injections into the cushion, they can thin it further",
+"Barefoot on stone floors"
+],
+"knock": [
+[
+"ft_plantar_fasc",
+"raises",
+0.1,
+"weak"
+],
+[
+"ft_metatarsalgia",
+"raises",
+0.1,
+"expert"
+]
+],
+"alike": [
+"ft_plantar_fasc",
+"ft_calc_stress",
+"Pinched nerve under the heel (Baxter neuropathy)"
+],
+"src": [
+[
+"Clinical characteristics of the causes of plantar heel pain, 2011",
+"https://pubmed.ncbi.nlm.nih.gov/22506166/"
+],
+[
+"Loop taping for heel fat pad syndrome: a crossover pilot trial, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/42891962/"
+]
+]
+},
+{
+"id": "ft_bunion",
+"n": "Bunion",
+"med": "Hallux valgus",
+"area": "foot",
+"st": [
+"jnt:mtp1",
+"bon:metatarsal1",
+"mus:abductor_hallucis",
+"mus:oblique_head_of_adductor_hallucis"
+],
+"kind": "joint",
+"freq": 78,
+"who": {
+"child": 0.02,
+"teen": 0.25,
+"young": 0.5,
+"mid": 0.9,
+"fifty": 1.5,
+"old": 2.0,
+"f": 2.8
+},
+"risk": {
+"ge.family": 3.0,
+"wh.dancer": 1.6,
+"wh.stander": 1.3
+},
+"where": {
+"bigtoe": 0.9,
+"ballfoot": 0.16,
+"toes": 0.1
+},
+"f": {
+"on.gradual": 0.9,
+"on.fall": 0.01,
+"on.twist": 0.0,
+"on.sudden": 0.01,
+"on.pop": 0.0,
+"on.load": 0.07,
+"on.newgear": 0.14,
+"ti.new": 0.01,
+"ti.weeks": 0.07,
+"ti.long": 0.92,
+"ti.comesgoes": 0.4,
+"ti.endday": 0.42,
+"ti.mornshort": 0.14,
+"ti.warmsup": 0.12,
+"ti.minutes": 0.48,
+"ti.improving": 0.03,
+"sp.both": 0.6,
+"fe.burn": 0.24,
+"fe.sharp": 0.15,
+"fe.nopain": 0.22,
+"fe.throb": 0.18,
+"wo.tightshoes": 0.84,
+"wo.walkfar": 0.4,
+"wo.stand": 0.34,
+"wo.press": 0.56,
+"wo.touch": 0.09,
+"wo.walk": 0.26,
+"si.lump": 0.82,
+"si.shape": 0.88,
+"si.crooked": 0.6,
+"si.red": 0.32,
+"si.swell": 0.22,
+"si.bony": 0.56,
+"si.skin": 0.2,
+"be.shoesoff": 0.8
+},
+"tests": [],
+"urgent": 0,
+"why": "The big toe slowly leans towards the others and the joint sticks out, so shoes rub on it. Family and shoe shape both play a part.",
+"time": [
+4,
+26
+],
+"helps": [
+[
+"shoes",
+0.65,
+"expert"
+],
+[
+"insole",
+0.3,
+"weak"
+],
+[
+"brace",
+0.15,
+"weak"
+],
+[
+"strong_light",
+0.25,
+"weak"
+],
+[
+"surgery",
+0.65,
+"moderate"
+],
+[
+"antiinf",
+0.2,
+"weak"
+],
+[
+"tape",
+0.1,
+"weak"
+],
+[
+"night_splint",
+0.05,
+"weak"
+],
+[
+"doctor",
+0.3,
+"expert"
+]
+],
+"avoid": [
+"Narrow, pointed or high-heeled shoes",
+"Expecting a splint to straighten the toe"
+],
+"knock": [
+[
+"ft_hammer",
+"raises",
+0.4,
+"moderate"
+],
+[
+"ft_metatarsalgia",
+"raises",
+0.35,
+"moderate"
+],
+[
+"mus:abductor_hallucis",
+"weak",
+0.4,
+"moderate"
+],
+[
+"ft_corn",
+"raises",
+0.25,
+"moderate"
+],
+[
+"sys:balance",
+"weak",
+0.2,
+"moderate"
+]
+],
+"alike": [
+"ft_hallux_rigidus",
+"ft_gout",
+"ft_sesamoid"
+],
+"src": [
+[
+"Prevalence of hallux valgus in the general population: systematic review and meta-analysis, 2010",
+"https://pubmed.ncbi.nlm.nih.gov/20868524/"
+],
+[
+"Surgical interventions for treating hallux valgus and bunions, Cochrane 2024",
+"https://pubmed.ncbi.nlm.nih.gov/39051477/"
+]
+]
+},
+{
+"id": "ft_hallux_rigidus",
+"n": "Stiff big toe",
+"med": "Hallux rigidus, osteoarthritis of the big toe joint",
+"area": "foot",
+"st": [
+"jnt:mtp1",
+"car:metatarsal1_head"
+],
+"kind": "joint",
+"freq": 66,
+"who": {
+"child": 0.005,
+"teen": 0.15,
+"young": 0.4,
+"mid": 1.1,
+"fifty": 1.7,
+"old": 1.6,
+"f": 1.25
+},
+"risk": {
+"ge.family": 1.6,
+"wh.runner": 1.2,
+"wh.kicker": 1.4,
+"ge.heavy": 1.1
+},
+"where": {
+"bigtoe": 0.93,
+"toes": 0.08,
+"foottop": 0.08
+},
+"f": {
+"on.gradual": 0.88,
+"on.fall": 0.04,
+"on.twist": 0.02,
+"on.sudden": 0.03,
+"on.pop": 0.0,
+"on.load": 0.12,
+"ti.new": 0.02,
+"ti.weeks": 0.14,
+"ti.long": 0.84,
+"ti.mornshort": 0.5,
+"ti.night": 0.08,
+"ti.worsewith": 0.52,
+"ti.endday": 0.32,
+"ti.weather": 0.2,
+"ti.improving": 0.04,
+"sp.both": 0.26,
+"fe.stiff": 0.8,
+"fe.ache": 0.74,
+"fe.grind": 0.28,
+"wo.tiptoe": 0.8,
+"wo.walkfar": 0.72,
+"wo.walk": 0.58,
+"wo.footup": 0.5,
+"wo.run": 0.5,
+"wo.squat": 0.28,
+"wo.tightshoes": 0.38,
+"wo.stairsup": 0.36,
+"wo.press": 0.58,
+"si.short": 0.85,
+"si.stuck": 0.66,
+"si.jointline": 0.78,
+"si.lump": 0.62,
+"si.swell": 0.24,
+"si.red": 0.08,
+"si.crooked": 0.07
+},
+"tests": [],
+"urgent": 0,
+"why": "The big toe joint is worn and has a bony bump on top, so it no longer bends up well when you push off.",
+"time": [
+8,
+52
+],
+"helps": [
+[
+"shoes",
+0.5,
+"moderate"
+],
+[
+"insole",
+0.4,
+"moderate"
+],
+[
+"load_plan",
+0.3,
+"expert"
+],
+[
+"mobil_hands",
+0.2,
+"weak"
+],
+[
+"strong_light",
+0.2,
+"weak"
+],
+[
+"antiinf",
+0.3,
+"weak"
+],
+[
+"injection",
+0.15,
+"weak"
+],
+[
+"surgery",
+0.75,
+"moderate"
+],
+[
+"range",
+0.15,
+"weak"
+],
+[
+"weight",
+0.15,
+"expert"
+],
+[
+"watch",
+0.1,
+"moderate"
+]
+],
+"avoid": [
+"Forcing the toe up hard",
+"Very bendy shoes or high heels"
+],
+"knock": [
+[
+"ft_metatarsalgia",
+"raises",
+0.25,
+"weak"
+],
+[
+"mus:fibularis_longus",
+"overload",
+0.15,
+"expert"
+],
+[
+"mus:gluteus_maximus",
+"lessuse",
+0.1,
+"expert"
+]
+],
+"alike": [
+"ft_bunion",
+"ft_gout",
+"ft_sesamoid",
+"ft_turf_toe"
+],
+"src": [
+[
+"Surgery versus watchful waiting for first metatarsophalangeal joint osteoarthritis, trial, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/42574728/"
+],
+[
+"The population prevalence of symptomatic radiographic foot osteoarthritis in older adults, 2015",
+"https://pubmed.ncbi.nlm.nih.gov/24255544/"
+],
+[
+"Effects of shoe-stiffening inserts in first metatarsophalangeal joint osteoarthritis, 2022",
+"https://pubmed.ncbi.nlm.nih.gov/34057298/"
+]
+]
+},
+{
+"id": "ft_metatarsalgia",
+"n": "Sore, overloaded ball of the foot",
+"med": "Mechanical metatarsalgia",
+"area": "foot",
+"st": [
+"jnt:mtp2",
+"jnt:mtp3",
+"bon:metatarsal2",
+"fas:forefoot_pad"
+],
+"kind": "joint",
+"freq": 62,
+"who": {
+"child": 0.03,
+"teen": 0.4,
+"young": 0.7,
+"mid": 1.1,
+"fifty": 1.4,
+"old": 1.4,
+"f": 2.0
+},
+"risk": {
+"ge.heavy": 1.5,
+"wh.stander": 1.7,
+"wh.runner": 1.6,
+"wh.dancer": 2.0,
+"wh.jumper": 1.4
+},
+"where": {
+"ballfoot": 0.95,
+"sole": 0.14,
+"toes": 0.08
+},
+"f": {
+"on.gradual": 0.82,
+"on.newgear": 0.18,
+"on.fall": 0.01,
+"on.twist": 0.01,
+"on.sudden": 0.04,
+"on.pop": 0.0,
+"ti.new": 0.08,
+"ti.weeks": 0.3,
+"ti.long": 0.62,
+"ti.worsewith": 0.68,
+"ti.endday": 0.58,
+"ti.minutes": 0.6,
+"ti.mornshort": 0.1,
+"ti.warmsup": 0.12,
+"ti.night": 0.04,
+"sp.wide": 0.52,
+"sp.finger": 0.28,
+"sp.both": 0.34,
+"fe.burn": 0.38,
+"fe.sharp": 0.22,
+"fe.tingle": 0.05,
+"wo.walkfar": 0.78,
+"wo.stand": 0.74,
+"wo.walk": 0.58,
+"wo.run": 0.58,
+"wo.jump": 0.32,
+"wo.tiptoe": 0.56,
+"wo.tightshoes": 0.46,
+"wo.press": 0.72,
+"si.skin": 0.36,
+"si.crooked": 0.16,
+"si.shape": 0.18,
+"si.jointline": 0.32,
+"be.shoesoff": 0.36,
+"be.rest": 0.84
+},
+"tests": [],
+"urgent": 0,
+"why": "The front of the foot carries more pressure than its padding can take, often with stiff calves, thin soles or a bunion next to it.",
+"time": [
+4,
+20
+],
+"helps": [
+[
+"insole",
+0.55,
+"moderate"
+],
+[
+"shoes",
+0.6,
+"expert"
+],
+[
+"load_less",
+0.4,
+"expert"
+],
+[
+"strong_slow",
+0.3,
+"weak"
+],
+[
+"stretch",
+0.3,
+"weak"
+],
+[
+"weight",
+0.25,
+"weak"
+],
+[
+"tape",
+0.15,
+"expert"
+],
+[
+"injection",
+0.1,
+"weak"
+],
+[
+"surgery",
+0.3,
+"weak"
+]
+],
+"avoid": [
+"High heels",
+"Thin, hard soles on long days"
+],
+"knock": [
+[
+"ft_corn",
+"raises",
+0.3,
+"weak"
+],
+[
+"ft_plantar_plate",
+"raises",
+0.15,
+"weak"
+]
+],
+"alike": [
+"Morton neuroma",
+"ft_plantar_plate",
+"ft_mt_stress",
+"ft_ra_fore"
+],
+"src": []
+},
+{
+"id": "ft_gout",
+"n": "Gout attack in the big toe",
+"med": "Acute gout of the first metatarsophalangeal joint",
+"area": "foot",
+"st": [
+"jnt:mtp1",
+"sys:uric_acid"
+],
+"kind": "metabolic",
+"freq": 36,
+"who": {
+"child": 0.0,
+"teen": 0.02,
+"young": 0.3,
+"mid": 1.1,
+"fifty": 1.6,
+"old": 1.6,
+"f": 0.4
+},
+"risk": {
+"ge.gout": 25.0,
+"ge.heavy": 2.0,
+"ge.diabetes": 1.5,
+"ge.menopause": 1.3,
+"ge.family": 2.0
+},
+"where": {
+"bigtoe": 0.88,
+"foottop": 0.14,
+"toes": 0.09
+},
+"f": {
+"on.sudden": 0.72,
+"on.woke": 0.58,
+"on.gradual": 0.05,
+"on.load": 0.07,
+"on.fall": 0.02,
+"on.pop": 0.0,
+"ti.new": 0.88,
+"ti.weeks": 0.09,
+"ti.long": 0.03,
+"ti.night": 0.7,
+"ti.constant": 0.7,
+"ti.comesgoes": 0.5,
+"ti.before": 0.6,
+"ti.warmsup": 0.02,
+"ti.mornshort": 0.07,
+"ti.minutes": 0.05,
+"sp.both": 0.03,
+"fe.severe": 0.72,
+"fe.throb": 0.58,
+"fe.burn": 0.42,
+"wo.touch": 0.66,
+"wo.walk": 0.85,
+"wo.everything": 0.6,
+"wo.press": 0.92,
+"wo.tightshoes": 0.6,
+"si.red": 0.84,
+"si.swell": 0.9,
+"si.warm": 0.86,
+"si.jointline": 0.7,
+"si.limp": 0.76,
+"si.noload": 0.3,
+"si.short": 0.6,
+"ge.fever": 0.09,
+"be.antiinf": 0.56,
+"be.nothing": 0.2
+},
+"tests": [],
+"urgent": 2,
+"why": "Tiny crystals of uric acid in the joint set off a fierce inflammation, often overnight. It can be treated well and prevented.",
+"time": [
+1,
+2
+],
+"helps": [
+[
+"medicine",
+0.9,
+"strong"
+],
+[
+"antiinf",
+0.75,
+"strong"
+],
+[
+"doctor",
+0.8,
+"strong"
+],
+[
+"cold",
+0.35,
+"weak"
+],
+[
+"rest_short",
+0.4,
+"expert"
+],
+[
+"weight",
+0.3,
+"weak"
+],
+[
+"injection",
+0.6,
+"moderate"
+],
+[
+"massage_hands",
+-0.4,
+"expert"
+]
+],
+"avoid": [
+"Working the joint during the attack",
+"Assuming it is gout when you have a fever or a wound near the joint"
+],
+"knock": [
+[
+"an_gout",
+"raises",
+0.3,
+"moderate"
+],
+[
+"jnt:mtp1",
+"stiff",
+0.3,
+"moderate"
+],
+[
+"org:kidney",
+"raises",
+0.2,
+"moderate"
+]
+],
+"alike": [
+"ft_bunion",
+"ft_hallux_rigidus",
+"ft_sesamoid",
+"sn_cellulitis"
+],
+"src": [
+[
+"A diagnostic rule for acute gouty arthritis in primary care without joint fluid analysis, 2010",
+"https://pubmed.ncbi.nlm.nih.gov/20625017/"
+],
+[
+"2016 updated EULAR evidence-based recommendations for the management of gout",
+"https://pubmed.ncbi.nlm.nih.gov/27457514/"
+]
+]
+},
+{
+"id": "ft_corn",
+"n": "Corns and hard skin",
+"med": "Corn, callus",
+"area": "foot",
+"st": [
+"org:skin",
+"fas:forefoot_pad"
+],
+"kind": "skin",
+"freq": 46,
+"who": {
+"child": 0.03,
+"teen": 0.25,
+"young": 0.5,
+"mid": 0.9,
+"fifty": 1.4,
+"old": 2.0,
+"f": 1.8
+},
+"risk": {
+"ge.diabetes": 1.3,
+"wh.stander": 1.4,
+"wh.dancer": 2.0
+},
+"where": {
+"toes": 0.48,
+"ballfoot": 0.48,
+"sole": 0.22,
+"heel": 0.12
+},
+"f": {
+"on.gradual": 0.9,
+"on.fall": 0.0,
+"on.twist": 0.0,
+"on.sudden": 0.01,
+"on.pop": 0.0,
+"on.newgear": 0.2,
+"ti.new": 0.03,
+"ti.weeks": 0.2,
+"ti.long": 0.77,
+"ti.before": 0.56,
+"ti.mornshort": 0.02,
+"ti.warmsup": 0.03,
+"ti.minutes": 0.58,
+"ti.night": 0.05,
+"sp.finger": 0.78,
+"sp.none": 0.8,
+"sp.both": 0.4,
+"fe.sharp": 0.48,
+"fe.burn": 0.32,
+"fe.ache": 0.24,
+"fe.nopain": 0.14,
+"fe.stiff": 0.03,
+"wo.tightshoes": 0.72,
+"wo.walk": 0.58,
+"wo.stand": 0.4,
+"wo.press": 0.84,
+"wo.walkfar": 0.5,
+"si.skin": 0.9,
+"si.lump": 0.36,
+"si.swell": 0.04,
+"si.crooked": 0.32,
+"si.shape": 0.2,
+"si.muscle": 0.01,
+"si.short": 0.06,
+"be.shoesoff": 0.68
+},
+"tests": [],
+"urgent": 0,
+"why": "Skin gets thick and hard where shoes or bones press on it. A corn has a hard core that hurts like a small stone.",
+"time": [
+1,
+8
+],
+"helps": [
+[
+"shoes",
+0.6,
+"expert"
+],
+[
+"doctor",
+0.4,
+"expert"
+],
+[
+"insole",
+0.4,
+"weak"
+],
+[
+"medicine",
+0.45,
+"moderate"
+],
+[
+"surgery",
+0.1,
+"weak"
+],
+[
+"watch",
+0.05,
+"expert"
+]
+],
+"avoid": [
+"Cutting it yourself",
+"Acid plasters when you have diabetes or poor feeling in the feet"
+],
+"knock": [
+[
+"ft_dia_ulcer",
+"raises",
+0.08,
+"moderate"
+]
+],
+"alike": [
+"ft_wart",
+"ft_metatarsalgia",
+"ft_hammer"
+],
+"src": [
+[
+"The effectiveness of salicylic acid plasters compared with scalpel debridement of corns, trial, 2013",
+"https://pubmed.ncbi.nlm.nih.gov/24063387/"
+]
+]
+},
+{
+"id": "ft_hammer",
+"n": "Bent, clawed smaller toes",
+"med": "Hammer toe, claw toe, mallet toe",
+"area": "foot",
+"st": [
+"jnt:pip_toes",
+"jnt:mtp2",
+"mus:extensor_digitorum_longus",
+"mus:lumbrical_foot",
+"mus:flexor_digitorum_longus"
+],
+"kind": "joint",
+"freq": 36,
+"who": {
+"child": 0.05,
+"teen": 0.15,
+"young": 0.35,
+"mid": 0.8,
+"fifty": 1.5,
+"old": 2.3,
+"f": 2.2
+},
+"risk": {
+"ge.diabetes": 1.7,
+"ge.family": 1.5,
+"wh.dancer": 1.3
+},
+"where": {
+"toes": 0.95,
+"ballfoot": 0.28
+},
+"f": {
+"on.gradual": 0.93,
+"on.child": 0.06,
+"on.fall": 0.01,
+"on.twist": 0.0,
+"on.sudden": 0.01,
+"on.pop": 0.01,
+"on.load": 0.03,
+"on.newgear": 0.1,
+"ti.new": 0.01,
+"ti.weeks": 0.06,
+"ti.long": 0.93,
+"ti.endday": 0.34,
+"ti.mornshort": 0.12,
+"ti.warmsup": 0.06,
+"ti.improving": 0.02,
+"ti.minutes": 0.46,
+"ti.night": 0.06,
+"sp.both": 0.52,
+"fe.nopain": 0.3,
+"fe.burn": 0.24,
+"fe.stiff": 0.44,
+"fe.sharp": 0.16,
+"wo.tightshoes": 0.84,
+"wo.walkfar": 0.38,
+"wo.walk": 0.26,
+"wo.press": 0.52,
+"wo.stand": 0.24,
+"si.crooked": 0.86,
+"si.shape": 0.92,
+"si.skin": 0.58,
+"si.lump": 0.34,
+"si.stuck": 0.44,
+"si.short": 0.58,
+"si.red": 0.2,
+"be.shoesoff": 0.74
+},
+"tests": [],
+"urgent": 0,
+"why": "The small toe joints have pulled into a bend, often next to a bunion, in tight shoes or when the small foot muscles are weak.",
+"time": [
+4,
+26
+],
+"helps": [
+[
+"shoes",
+0.65,
+"expert"
+],
+[
+"insole",
+0.3,
+"expert"
+],
+[
+"brace",
+0.25,
+"expert"
+],
+[
+"strong_light",
+0.2,
+"weak"
+],
+[
+"range",
+0.2,
+"expert"
+],
+[
+"surgery",
+0.6,
+"weak"
+],
+[
+"doctor",
+0.3,
+"expert"
+],
+[
+"tape",
+0.15,
+"expert"
+]
+],
+"avoid": [
+"Shoes with a low or narrow toe box"
+],
+"knock": [
+[
+"ft_corn",
+"raises",
+0.5,
+"moderate"
+],
+[
+"ft_metatarsalgia",
+"raises",
+0.35,
+"moderate"
+],
+[
+"sys:balance",
+"weak",
+0.2,
+"weak"
+]
+],
+"alike": [
+"ft_bunion",
+"ft_plantar_plate",
+"ft_ra_fore",
+"ft_corn"
+],
+"src": []
+},
+{
+"id": "ft_plantar_plate",
+"n": "Torn cushion plate under the second toe",
+"med": "Plantar plate tear, second toe joint instability",
+"area": "foot",
+"st": [
+"lig:plantar_plate2",
+"jnt:mtp2"
+],
+"kind": "ligament",
+"freq": 18,
+"who": {
+"child": 0.01,
+"teen": 0.2,
+"young": 0.6,
+"mid": 1.4,
+"fifty": 1.7,
+"old": 1.0,
+"f": 2.6
+},
+"risk": {
+"wh.runner": 1.7,
+"on.injection": 2.0,
+"wh.dancer": 1.5,
+"wh.racket": 1.3
+},
+"where": {
+"ballfoot": 0.9,
+"toes": 0.4
+},
+"f": {
+"on.gradual": 0.72,
+"on.fall": 0.03,
+"ti.new": 0.07,
+"ti.weeks": 0.34,
+"ti.long": 0.59,
+"ti.worsewith": 0.6,
+"ti.nextday": 0.4,
+"ti.endday": 0.38,
+"ti.worsening": 0.26,
+"ti.mornshort": 0.18,
+"ti.night": 0.06,
+"sp.finger": 0.72,
+"sp.both": 0.07,
+"sp.wide": 0.12,
+"fe.sharp": 0.44,
+"fe.burn": 0.2,
+"fe.pressure": 0.3,
+"fe.tingle": 0.06,
+"fe.loose": 0.16,
+"wo.walk": 0.66,
+"wo.walkfar": 0.7,
+"wo.tiptoe": 0.74,
+"wo.run": 0.62,
+"wo.stand": 0.48,
+"wo.footup": 0.34,
+"wo.press": 0.9,
+"wo.tightshoes": 0.3,
+"si.swell": 0.56,
+"si.crooked": 0.5,
+"si.shape": 0.48,
+"si.jointline": 0.8,
+"si.skin": 0.12,
+"si.limp": 0.24,
+"be.shoesoff": 0.16,
+"be.support": 0.38
+},
+"tests": [],
+"urgent": 1,
+"why": "The small plate that holds the second toe down has worn or torn, so the toe drifts up or sideways and the joint swells.",
+"time": [
+8,
+26
+],
+"helps": [
+[
+"tape",
+0.45,
+"weak"
+],
+[
+"insole",
+0.45,
+"weak"
+],
+[
+"shoes",
+0.5,
+"expert"
+],
+[
+"load_less",
+0.5,
+"expert"
+],
+[
+"protect",
+0.3,
+"expert"
+],
+[
+"doctor",
+0.5,
+"expert"
+],
+[
+"surgery",
+0.55,
+"weak"
+],
+[
+"strong_light",
+0.15,
+"expert"
+],
+[
+"injection",
+-0.3,
+"expert"
+]
+],
+"avoid": [
+"Steroid injections into the joint",
+"High heels and barefoot push-offs"
+],
+"knock": [
+[
+"ft_hammer",
+"raises",
+0.4,
+"moderate"
+],
+[
+"ft_metatarsalgia",
+"raises",
+0.25,
+"weak"
+]
+],
+"alike": [
+"ft_metatarsalgia",
+"Morton neuroma",
+"ft_mt_stress",
+"ft_freiberg"
+],
+"src": [
+[
+"Diagnosing plantar plate injuries: a narrative review of clinical and imaging approaches, 2025",
+"https://pubmed.ncbi.nlm.nih.gov/40941676/"
+]
+]
+},
+{
+"id": "ft_midfoot_oa",
+"n": "Worn joints of the middle foot",
+"med": "Midfoot osteoarthritis",
+"area": "foot",
+"st": [
+"jnt:tarsometatarsal",
+"jnt:naviculocuneiform",
+"jnt:midfoot"
+],
+"kind": "joint",
+"freq": 52,
+"who": {
+"child": 0.005,
+"teen": 0.03,
+"young": 0.2,
+"mid": 0.8,
+"fifty": 1.7,
+"old": 2.2,
+"f": 1.7
+},
+"risk": {
+"ge.heavy": 1.8,
+"wh.stander": 1.3,
+"ge.diabetes": 1.2
+},
+"where": {
+"foottop": 0.82,
+"arch": 0.28,
+"feet": 0.2,
+"footside": 0.1
+},
+"f": {
+"on.gradual": 0.9,
+"on.fall": 0.04,
+"on.sudden": 0.03,
+"on.pop": 0.0,
+"on.load": 0.12,
+"ti.new": 0.02,
+"ti.weeks": 0.14,
+"ti.long": 0.84,
+"ti.comesgoes": 0.36,
+"ti.mornshort": 0.56,
+"ti.worsewith": 0.6,
+"ti.endday": 0.5,
+"ti.weather": 0.26,
+"ti.improving": 0.04,
+"sp.both": 0.34,
+"sp.finger": 0.2,
+"fe.ache": 0.8,
+"fe.stiff": 0.64,
+"fe.sharp": 0.22,
+"wo.walkfar": 0.76,
+"wo.walk": 0.58,
+"wo.stand": 0.6,
+"wo.uneven": 0.42,
+"wo.stairsdown": 0.34,
+"wo.tiptoe": 0.4,
+"wo.tightshoes": 0.44,
+"wo.firststeps": 0.42,
+"wo.press": 0.62,
+"si.lump": 0.52,
+"si.bony": 0.56,
+"si.jointline": 0.54,
+"si.swell": 0.34,
+"si.flatfoot": 0.38,
+"si.limp": 0.2,
+"be.shoesoff": 0.34
+},
+"tests": [],
+"urgent": 0,
+"why": "The joints on top of the middle foot are worn. A bony ridge can form there, and laces may press on it.",
+"time": [
+8,
+52
+],
+"helps": [
+[
+"shoes",
+0.5,
+"expert"
+],
+[
+"teach",
+0.3,
+"expert"
+],
+[
+"insole",
+0,
+"against"
+],
+[
+"strong_light",
+0.3,
+"weak"
+],
+[
+"weight",
+0.3,
+"weak"
+],
+[
+"antiinf",
+0.35,
+"weak"
+],
+[
+"injection",
+0.2,
+"weak"
+],
+[
+"aerobic",
+0.25,
+"expert"
+],
+[
+"surgery",
+0.35,
+"weak"
+],
+[
+"load_plan",
+0.3,
+"expert"
+]
+],
+"avoid": [
+"Tight laces over the bump",
+"Arch inserts bought only for this, they did no better than flat ones in a good trial"
+],
+"knock": [
+[
+"ft_metatarsalgia",
+"raises",
+0.15,
+"weak"
+],
+[
+"mus:soleus",
+"weak",
+0.2,
+"weak"
+]
+],
+"alike": [
+"ft_ext_tendon",
+"ft_gout",
+"ft_charcot",
+"an_tibpost_flat"
+],
+"src": [
+[
+"Efficacy of arch contouring foot orthoses for midfoot osteoarthritis, trial, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/43186244/"
+],
+[
+"The population prevalence of symptomatic radiographic foot osteoarthritis in older adults, 2015",
+"https://pubmed.ncbi.nlm.nih.gov/24255544/"
+]
+]
+},
+{
+"id": "ft_mt_stress",
+"n": "Stress fracture in the front foot",
+"med": "Metatarsal stress fracture, second to fourth",
+"area": "foot",
+"st": [
+"bon:metatarsal2",
+"bon:metatarsal3",
+"bon:metatarsal4"
+],
+"kind": "bone",
+"freq": 19,
+"who": {
+"child": 0.1,
+"teen": 1.4,
+"young": 1.5,
+"mid": 1.0,
+"fifty": 1.0,
+"old": 0.7,
+"f": 1.6
+},
+"risk": {
+"wh.runner": 4.5,
+"wh.dancer": 4.0,
+"ge.thinbones": 4.0,
+"ge.badeating": 4.0,
+"ge.missedperiods": 5.0,
+"ge.steroid": 2.5,
+"wh.inactive": 0.7,
+"wh.jumper": 1.6
+},
+"where": {
+"foottop": 0.72,
+"ballfoot": 0.46,
+"toes": 0.05
+},
+"f": {
+"on.load": 0.68,
+"on.gradual": 0.52,
+"on.sudden": 0.22,
+"on.newgear": 0.18,
+"on.fall": 0.03,
+"ti.new": 0.3,
+"ti.weeks": 0.58,
+"ti.long": 0.12,
+"ti.before": 0.1,
+"ti.worsening": 0.48,
+"ti.worsewith": 0.72,
+"ti.warmsup": 0.05,
+"ti.mornshort": 0.07,
+"ti.nextday": 0.56,
+"sp.finger": 0.72,
+"sp.both": 0.02,
+"fe.ache": 0.62,
+"fe.sharp": 0.5,
+"fe.throb": 0.2,
+"fe.burn": 0.05,
+"fe.tingle": 0.02,
+"wo.walk": 0.8,
+"wo.run": 0.92,
+"wo.jump": 0.72,
+"wo.stand": 0.54,
+"wo.tiptoe": 0.66,
+"wo.press": 0.94,
+"wo.tightshoes": 0.18,
+"si.bony": 0.84,
+"si.swell": 0.66,
+"si.bruise": 0.1,
+"si.warm": 0.12,
+"si.limp": 0.56,
+"si.jointline": 0.08,
+"be.rest": 0.9
+},
+"tests": [],
+"urgent": 1,
+"why": "A small bone in the front of the foot has cracked from repeated load, often after a jump in running, walking or dancing.",
+"time": [
+6,
+12
+],
+"helps": [
+[
+"protect",
+0.7,
+"moderate"
+],
+[
+"load_less",
+0.8,
+"moderate"
+],
+[
+"load_plan",
+0.6,
+"expert"
+],
+[
+"fuel",
+0.55,
+"moderate"
+],
+[
+"shoes",
+0.4,
+"expert"
+],
+[
+"doctor",
+0.6,
+"expert"
+],
+[
+"sleep",
+0.2,
+"weak"
+],
+[
+"antiinf",
+-0.1,
+"weak"
+]
+],
+"avoid": [
+"Running on it to see if it holds",
+"Returning before walking and hopping are free of pain"
+],
+"knock": [
+[
+"ft_metatarsalgia",
+"raises",
+0.15,
+"weak"
+],
+[
+"mus:soleus",
+"lessuse",
+0.3,
+"expert"
+]
+],
+"alike": [
+"ft_metatarsalgia",
+"ft_plantar_plate",
+"Morton neuroma",
+"ft_ext_tendon"
+],
+"src": [
+[
+"Risk factors of metatarsal stress fracture associated with repetitive sports activities, systematic review, 2024",
+"https://pubmed.ncbi.nlm.nih.gov/39175621/"
+],
+[
+"The natural history of bone stress injuries in athletes: from inception to resolution, 2025",
+"https://pubmed.ncbi.nlm.nih.gov/40721688/"
+]
+]
+},
+{
+"id": "ft_sesamoid",
+"n": "Sore little bones under the big toe",
+"med": "Sesamoiditis",
+"area": "foot",
+"st": [
+"bon:sesamoid_hallux",
+"mus:medial_head_of_flexor_hallucis_brevis",
+"jnt:mtp1"
+],
+"kind": "bone",
+"freq": 15,
+"who": {
+"child": 0.1,
+"teen": 1.6,
+"young": 1.7,
+"mid": 1.0,
+"fifty": 0.7,
+"old": 0.4,
+"f": 1.6
+},
+"risk": {
+"wh.dancer": 5.0,
+"wh.runner": 2.4,
+"wh.jumper": 1.7,
+"wh.kicker": 1.4
+},
+"where": {
+"ballfoot": 0.62,
+"bigtoe": 0.58
+},
+"f": {
+"on.gradual": 0.72,
+"on.load": 0.52,
+"on.newgear": 0.18,
+"on.sudden": 0.05,
+"on.fall": 0.04,
+"on.twist": 0.01,
+"on.pop": 0.01,
+"ti.new": 0.12,
+"ti.weeks": 0.46,
+"ti.long": 0.42,
+"ti.worsewith": 0.58,
+"ti.nextday": 0.46,
+"ti.warmsup": 0.12,
+"ti.mornshort": 0.12,
+"ti.night": 0.04,
+"ti.constant": 0.02,
+"sp.finger": 0.74,
+"sp.both": 0.09,
+"fe.ache": 0.64,
+"fe.stiff": 0.14,
+"wo.tiptoe": 0.8,
+"wo.jump": 0.62,
+"wo.run": 0.7,
+"wo.walk": 0.48,
+"wo.stand": 0.4,
+"wo.footup": 0.44,
+"wo.press": 0.92,
+"wo.tightshoes": 0.18,
+"si.bony": 0.64,
+"si.swell": 0.18,
+"si.short": 0.16,
+"si.jointline": 0.28,
+"si.crooked": 0.05,
+"si.limp": 0.2,
+"be.rest": 0.86
+},
+"tests": [],
+"urgent": 0,
+"why": "Two pea-sized bones under the big toe joint are bruised by pushing off, jumping or thin soles.",
+"time": [
+6,
+24
+],
+"helps": [
+[
+"insole",
+0.55,
+"weak"
+],
+[
+"load_less",
+0.6,
+"expert"
+],
+[
+"shoes",
+0.5,
+"expert"
+],
+[
+"tape",
+0.3,
+"expert"
+],
+[
+"load_plan",
+0.5,
+"expert"
+],
+[
+"protect",
+0.3,
+"expert"
+],
+[
+"injection",
+0.1,
+"weak"
+],
+[
+"surgery",
+0.35,
+"weak"
+],
+[
+"doctor",
+0.3,
+"expert"
+]
+],
+"avoid": [
+"High heels",
+"Forefoot landings during a flare"
+],
+"knock": [
+[
+"ten:flexor_hallucis_longus",
+"overload",
+0.2,
+"expert"
+],
+[
+"ft_sesamoid_fx",
+"raises",
+0.1,
+"expert"
+]
+],
+"alike": [
+"ft_sesamoid_fx",
+"ft_hallux_rigidus",
+"ft_gout",
+"ft_turf_toe"
+],
+"src": [
+[
+"Arthroscopic sesamoidectomy for hallux sesamoid disorders, 2022",
+"https://pubmed.ncbi.nlm.nih.gov/34266722/"
+]
+]
+},
+{
+"id": "ft_ingrown",
+"n": "Ingrown toenail",
+"med": "Onychocryptosis",
+"area": "foot",
+"st": [
+"org:nail",
+"org:skin"
+],
+"kind": "skin",
+"freq": 28,
+"who": {
+"child": 0.8,
+"teen": 3.0,
+"young": 1.6,
+"mid": 0.8,
+"fifty": 0.7,
+"old": 0.9,
+"f": 0.85
+},
+"risk": {
+"ge.diabetes": 1.3,
+"wh.kicker": 1.3,
+"wh.runner": 1.2
+},
+"where": {
+"toes": 0.84,
+"bigtoe": 0.34
+},
+"f": {
+"on.gradual": 0.6,
+"on.fall": 0.04,
+"on.twist": 0.0,
+"on.pop": 0.0,
+"on.newgear": 0.12,
+"on.load": 0.02,
+"ti.new": 0.34,
+"ti.weeks": 0.42,
+"ti.long": 0.24,
+"ti.comesgoes": 0.36,
+"ti.before": 0.52,
+"ti.night": 0.22,
+"ti.constant": 0.22,
+"ti.mornshort": 0.01,
+"ti.warmsup": 0.01,
+"ti.worsening": 0.36,
+"sp.finger": 0.88,
+"sp.none": 0.88,
+"sp.both": 0.09,
+"fe.throb": 0.46,
+"fe.sharp": 0.46,
+"fe.ache": 0.26,
+"fe.stiff": 0.01,
+"wo.tightshoes": 0.82,
+"wo.press": 0.92,
+"wo.touch": 0.48,
+"wo.walk": 0.36,
+"si.nail": 0.84,
+"si.red": 0.78,
+"si.swell": 0.68,
+"si.warm": 0.42,
+"si.skin": 0.46,
+"si.jointline": 0.03,
+"si.short": 0.02,
+"be.shoesoff": 0.7
+},
+"tests": [],
+"urgent": 1,
+"why": "The edge of the nail grows into the skin beside it, and the skin gets sore and sometimes infected.",
+"time": [
+1,
+6
+],
+"helps": [
+[
+"surgery",
+0.85,
+"moderate"
+],
+[
+"doctor",
+0.6,
+"expert"
+],
+[
+"shoes",
+0.4,
+"expert"
+],
+[
+"medicine",
+0.1,
+"weak"
+],
+[
+"watch",
+0.15,
+"expert"
+]
+],
+"avoid": [
+"Cutting the corner of the nail deeper",
+"Waiting with pus or spreading redness, above all with diabetes"
+],
+"knock": [
+[
+"ft_dia_ulcer",
+"raises",
+0.05,
+"expert"
+]
+],
+"alike": [
+"ft_gout",
+"ft_nail_fungus",
+"ft_black_nail"
+],
+"src": [
+[
+"Interventions for ingrowing toenails, Cochrane 2012",
+"https://pubmed.ncbi.nlm.nih.gov/22513901/"
+]
+]
+},
+{
+"id": "ft_charcot",
+"n": "Hot, swollen foot with numb nerves",
+"med": "Charcot foot, neuro-osteoarthropathy",
+"area": "foot",
+"st": [
+"bon:cuneiform",
+"bon:navicular",
+"jnt:midfoot",
+"sys:peripheral_nerves"
+],
+"kind": "bone",
+"freq": 2,
+"who": {
+"child": 0.0,
+"teen": 0.01,
+"young": 0.2,
+"mid": 1.0,
+"fifty": 2.0,
+"old": 1.4
+},
+"risk": {
+"ge.diabetes": 12.0,
+"ge.heavy": 1.8
+},
+"where": {
+"feet": 0.52,
+"foottop": 0.42,
+"arch": 0.4,
+"ankles": 0.26
+},
+"f": {
+"on.sudden": 0.28,
+"on.load": 0.2,
+"on.twist": 0.14,
+"ti.new": 0.3,
+"ti.weeks": 0.54,
+"ti.long": 0.16,
+"ti.worsening": 0.56,
+"ti.constant": 0.34,
+"ti.mornshort": 0.04,
+"ti.warmsup": 0.01,
+"ti.improving": 0.07,
+"ti.night": 0.12,
+"sp.wide": 0.74,
+"sp.finger": 0.04,
+"sp.both": 0.05,
+"fe.nopain": 0.44,
+"fe.ache": 0.42,
+"fe.numb": 0.72,
+"fe.tingle": 0.34,
+"fe.burn": 0.18,
+"fe.sharp": 0.05,
+"fe.severe": 0.05,
+"wo.walk": 0.4,
+"wo.press": 0.24,
+"wo.stand": 0.34,
+"si.swell": 0.96,
+"si.warm": 0.9,
+"si.red": 0.76,
+"si.shape": 0.52,
+"si.flatfoot": 0.5,
+"si.numbpatch": 0.74,
+"si.skin": 0.2,
+"si.limp": 0.28,
+"ge.unsteady": 0.24,
+"ge.fever": 0.03
+},
+"tests": [],
+"urgent": 2,
+"why": "With numb nerves, mostly from diabetes, the foot bones can break and shift without much pain. A hot, swollen foot must be taken off load at once.",
+"time": [
+16,
+52
+],
+"helps": [
+[
+"protect",
+0.95,
+"strong"
+],
+[
+"doctor",
+0.95,
+"strong"
+],
+[
+"emergency",
+0.6,
+"expert"
+],
+[
+"medicine",
+0,
+"against"
+],
+[
+"surgery",
+0.3,
+"weak"
+],
+[
+"walk",
+-0.8,
+"strong"
+]
+],
+"avoid": [
+"Walking on it because it hardly hurts",
+"Thinking it is only a sprain or an infection"
+],
+"knock": [
+[
+"ft_dia_ulcer",
+"raises",
+0.5,
+"strong"
+],
+[
+"ft_flat_adult",
+"raises",
+0.3,
+"moderate"
+]
+],
+"alike": [
+"sn_cellulitis",
+"ft_gout",
+"an_sprain_mild",
+"sn_dvt"
+],
+"src": [
+[
+"Practical guidelines on the prevention and management of diabetes-related foot disease, IWGDF 2023",
+"https://pubmed.ncbi.nlm.nih.gov/37243927/"
+]
+]
+}
+]

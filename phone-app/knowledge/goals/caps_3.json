@@ -1,0 +1,2024 @@
+{
+ "m.lumbar": {
+  "n": "Low back range",
+  "test": {
+   "n": "Fingertips to floor",
+   "how": [
+    "Stand barefoot, feet together, knees straight.",
+    "Bend forward slowly and let your arms hang.",
+    "Measure from middle fingertip to floor.",
+    "Reach past the floor? Stand on a low step and count it as minus cm.",
+    "Stop if pain shoots down a leg."
+   ],
+   "unit": "cm",
+   "home": true,
+   "low": true
+  },
+  "norm": {
+   "m": {
+    "18-39": [
+     60,
+     25,
+     8,
+     0,
+     -10
+    ],
+    "40-59": [
+     60,
+     28,
+     12,
+     3,
+     -6
+    ],
+    "60+": [
+     65,
+     32,
+     17,
+     7,
+     -1
+    ]
+   },
+   "f": {
+    "18-39": [
+     60,
+     20,
+     3,
+     -4,
+     -14
+    ],
+    "40-59": [
+     60,
+     22,
+     6,
+     -1,
+     -10
+    ],
+    "60+": [
+     60,
+     25,
+     10,
+     2,
+     -6
+    ]
+   }
+  },
+  "main": [
+   "jnt:lumbar",
+   "mus:longissimus_thoracis",
+   "mus:iliocostalis_lumborum",
+   "mus:multifidus_lumborum",
+   "mus:semimembranosus"
+  ],
+  "build": [
+   "range",
+   "mobil_self",
+   "stretch"
+  ],
+  "gain": {
+   "weeks": 6,
+   "pct": 20,
+   "src": null
+  },
+  "fade": {
+   "weeks": 4
+  },
+  "why": "Lets you reach the floor, your shoes and a low shelf without strain.",
+  "ev": "moderate",
+  "src": [
+   [
+    "Health-related physical fitness measures: reference values and reference equations for use in clinical practice, 2014",
+    "https://pubmed.ncbi.nlm.nih.gov/24607837/"
+   ],
+   [
+    "Validity, reliability, and responsiveness of the fingertip-to-floor test, 2001",
+    "https://pubmed.ncbi.nlm.nih.gov/11689977/"
+   ],
+   [
+    "The influence of age and gender on lumbar spine sagittal plane range of motion. A study of 1126 healthy subjects, 1994",
+    "https://pubmed.ncbi.nlm.nih.gov/8009333/"
+   ]
+  ],
+  "low": true
+ },
+ "m.thorext": {
+  "n": "Upper back straightening range",
+  "test": {
+   "n": "Lean back over a chair",
+   "how": [
+    "Sit on a chair whose back ends below your shoulder blades, hands behind your head.",
+    "Lay your phone's level on the breastbone and set it to 0.",
+    "Lean the upper back over the chair back. Ribs down, low back still.",
+    "Read the change in angle.",
+    "Can't get the back of your head to a wall when you stand against it? That counts as level 0."
+   ],
+   "unit": "degrees",
+   "home": true
+  },
+  "norm": {
+   "m": {
+    "18-39": [
+     0,
+     8,
+     15,
+     22,
+     30
+    ],
+    "40-59": [
+     0,
+     7,
+     13,
+     19,
+     27
+    ],
+    "60+": [
+     0,
+     5,
+     10,
+     15,
+     22
+    ]
+   },
+   "f": {
+    "18-39": [
+     0,
+     8,
+     15,
+     22,
+     30
+    ],
+    "40-59": [
+     0,
+     7,
+     13,
+     19,
+     27
+    ],
+    "60+": [
+     0,
+     5,
+     10,
+     15,
+     22
+    ]
+   }
+  },
+  "main": [
+   "jnt:thoracic",
+   "mus:rectus_abdominis",
+   "mus:sternocostal_head_of_pectoralis_major",
+   "mus:longissimus_thoracis"
+  ],
+  "build": [
+   "mobil_self",
+   "range",
+   "strong_light"
+  ],
+  "gain": {
+   "weeks": 8,
+   "pct": 20,
+   "src": null
+  },
+  "fade": {
+   "weeks": 6
+  },
+  "why": "Makes room for lifting the arms overhead and for a deep breath.",
+  "ev": "expert",
+  "src": [
+   [
+    "Effects of exercise programs on kyphosis and lordosis angle: A systematic review and meta-analysis, 2019",
+    "https://pubmed.ncbi.nlm.nih.gov/31034509/"
+   ]
+  ]
+ },
+ "m.thorrot": {
+  "n": "Upper back turning range",
+  "test": {
+   "n": "Seated turn with a stick",
+   "how": [
+    "Sit on a chair, a pillow between your knees, feet flat.",
+    "Hold a stick across your chest with crossed arms.",
+    "Turn as far as you can, knees and hips still.",
+    "Read the turn of the stick with your phone's compass or a photo from above. Take the stiffer side."
+   ],
+   "unit": "degrees",
+   "home": true
+  },
+  "norm": {
+   "m": {
+    "18-39": [
+     0,
+     30,
+     48,
+     58,
+     68
+    ],
+    "40-59": [
+     0,
+     26,
+     43,
+     53,
+     63
+    ],
+    "60+": [
+     0,
+     20,
+     35,
+     45,
+     55
+    ]
+   },
+   "f": {
+    "18-39": [
+     0,
+     30,
+     48,
+     58,
+     68
+    ],
+    "40-59": [
+     0,
+     26,
+     43,
+     53,
+     63
+    ],
+    "60+": [
+     0,
+     20,
+     35,
+     45,
+     55
+    ]
+   }
+  },
+  "main": [
+   "jnt:thoracic",
+   "mus:external_abdominal_oblique",
+   "mus:internal_abdominal_oblique",
+   "mus:rotatores",
+   "mus:multifidus_thoracis"
+  ],
+  "build": [
+   "mobil_self",
+   "range",
+   "stretch"
+  ],
+  "gain": {
+   "weeks": 6,
+   "pct": 15,
+   "src": null
+  },
+  "fade": {
+   "weeks": 4
+  },
+  "why": "Turns the body for looking back, throwing, swimming and golf.",
+  "ev": "moderate",
+  "src": [
+   [
+    "Reliability of thoracic spine rotation range-of-motion measurements in healthy adults, 2012",
+    "https://pubmed.ncbi.nlm.nih.gov/22488230/"
+   ],
+   [
+    "Reliability and concurrent validity of the iPhone® Compass application to measure thoracic rotation range of motion (ROM) in healthy participants, 2018",
+    "https://pubmed.ncbi.nlm.nih.gov/29568701/"
+   ]
+  ]
+ },
+ "m.neckturn": {
+  "n": "Neck turning range",
+  "test": {
+   "n": "Head turn with a phone compass",
+   "how": [
+    "Sit tall on a chair, shoulders still.",
+    "Hold the phone flat on top of your head and note the compass.",
+    "Turn your head as far as it goes without pain.",
+    "The change is your score. Take the stiffer side. Stop if you get dizzy."
+   ],
+   "unit": "degrees",
+   "home": true
+  },
+  "norm": {
+   "m": {
+    "18-39": [
+     0,
+     50,
+     70,
+     80,
+     88
+    ],
+    "40-59": [
+     0,
+     47,
+     65,
+     76,
+     84
+    ],
+    "60+": [
+     0,
+     40,
+     56,
+     67,
+     77
+    ]
+   },
+   "f": {
+    "18-39": [
+     0,
+     50,
+     70,
+     80,
+     88
+    ],
+    "40-59": [
+     0,
+     47,
+     65,
+     76,
+     84
+    ],
+    "60+": [
+     0,
+     40,
+     56,
+     67,
+     77
+    ]
+   }
+  },
+  "main": [
+   "jnt:cervical",
+   "mus:sternocleidomastoid",
+   "mus:splenius_capitis",
+   "mus:obliquus_inferior_capitis",
+   "mus:levator_scapulae",
+   "mus:descending_part_of_trapezius"
+  ],
+  "build": [
+   "range",
+   "mobil_self",
+   "stretch"
+  ],
+  "gain": {
+   "weeks": 6,
+   "pct": 12,
+   "src": null
+  },
+  "fade": {
+   "weeks": 6
+  },
+  "why": "Lets you look over your shoulder when you drive or cycle.",
+  "ev": "strong",
+  "src": [
+   [
+    "Normal values for cervical range of motion, 2014",
+    "https://pubmed.ncbi.nlm.nih.gov/24573069/"
+   ],
+   [
+    "Normative reference values for strength and flexibility of 1,000 children and adults, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/27881628/"
+   ]
+  ]
+ },
+ "m.overhead": {
+  "n": "Arms overhead range",
+  "test": {
+   "n": "Straight arm lift, seen from the side",
+   "how": [
+    "Stand with your back against a wall, low back gently touching it.",
+    "Lift one straight arm forward and up as far as it goes, back still on the wall.",
+    "Let someone take a photo from the side.",
+    "Measure the angle between arm and body. Straight up is 180. Take the stiffer side."
+   ],
+   "unit": "degrees",
+   "home": true
+  },
+  "norm": {
+   "m": {
+    "18-39": [
+     0,
+     130,
+     160,
+     172,
+     180
+    ],
+    "40-59": [
+     0,
+     125,
+     155,
+     170,
+     180
+    ],
+    "60+": [
+     0,
+     110,
+     145,
+     160,
+     172
+    ]
+   },
+   "f": {
+    "18-39": [
+     0,
+     130,
+     158,
+     170,
+     180
+    ],
+    "40-59": [
+     0,
+     122,
+     152,
+     168,
+     180
+    ],
+    "60+": [
+     0,
+     105,
+     142,
+     158,
+     170
+    ]
+   }
+  },
+  "main": [
+   "jnt:glenohumeral",
+   "jnt:thoracic",
+   "mus:latissimus_dorsi",
+   "mus:teres_major",
+   "mus:pectoralis_minor"
+  ],
+  "build": [
+   "range",
+   "mobil_self",
+   "stretch"
+  ],
+  "gain": {
+   "weeks": 8,
+   "pct": 8,
+   "src": null
+  },
+  "fade": {
+   "weeks": 6
+  },
+  "why": "Lets you reach a high shelf, swim, climb and press without arching your back.",
+  "ev": "strong",
+  "src": [
+   [
+    "Shoulder range of movement in the general population: age and gender stratified normative data using a community-based cohort, 2020",
+    "https://pubmed.ncbi.nlm.nih.gov/33046038/"
+   ],
+   [
+    "Normative reference values for strength and flexibility of 1,000 children and adults, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/27881628/"
+   ]
+  ]
+ },
+ "m.shin": {
+  "n": "Hand up the back range",
+  "test": {
+   "n": "Thumb up the spine",
+   "how": [
+    "Reach one hand behind your back and slide the thumb up the spine.",
+    "Let someone find the big bone at the base of your neck.",
+    "Measure from that bone down to the thumb tip.",
+    "Take the stiffer side. Don't pull through sharp pain."
+   ],
+   "unit": "cm",
+   "home": true,
+   "low": true
+  },
+  "norm": {
+   "m": {
+    "18-39": [
+     55,
+     30,
+     20,
+     14,
+     9
+    ],
+    "40-59": [
+     55,
+     32,
+     22,
+     16,
+     11
+    ],
+    "60+": [
+     60,
+     36,
+     26,
+     19,
+     14
+    ]
+   },
+   "f": {
+    "18-39": [
+     55,
+     26,
+     16,
+     11,
+     7
+    ],
+    "40-59": [
+     55,
+     28,
+     18,
+     13,
+     9
+    ],
+    "60+": [
+     60,
+     32,
+     22,
+     16,
+     11
+    ]
+   }
+  },
+  "main": [
+   "jnt:glenohumeral",
+   "mus:infraspinatus",
+   "mus:teres_minor",
+   "mus:scapular_spinal_part_of_deltoid",
+   "mus:supraspinatus"
+  ],
+  "build": [
+   "stretch",
+   "mobil_self",
+   "range"
+  ],
+  "gain": {
+   "weeks": 6,
+   "pct": 20,
+   "src": null
+  },
+  "fade": {
+   "weeks": 6
+  },
+  "why": "Lets you tuck in a shirt, fasten a bra and wash your back.",
+  "ev": "weak",
+  "src": [
+   [
+    "Accuracy of measuring tape and vertebral-level methods to determine shoulder internal rotation, 2012",
+    "https://pubmed.ncbi.nlm.nih.gov/21965061/"
+   ],
+   [
+    "Effectiveness of Stretching on Posterior Shoulder Tightness and Glenohumeral Internal-Rotation Deficit: A Systematic Review of Randomized Controlled Trials, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/27632891/"
+   ],
+   [
+    "Does hand-behind-back range of motion accurately reflect shoulder internal rotation?, 2006",
+    "https://pubmed.ncbi.nlm.nih.gov/16679230/"
+   ]
+  ],
+  "low": true
+ },
+ "m.shout": {
+  "n": "Arm turning out range",
+  "test": {
+   "n": "Elbow-at-side turn-out",
+   "how": [
+    "Lie on your back, elbow bent 90 degrees and tucked to your side.",
+    "Let the forearm turn outward toward the floor, elbow stays put.",
+    "Lay your phone's level on the forearm. Straight up is 0, flat on the floor is 90.",
+    "Take the stiffer side."
+   ],
+   "unit": "degrees",
+   "home": true
+  },
+  "norm": {
+   "m": {
+    "18-39": [
+     0,
+     35,
+     58,
+     75,
+     88
+    ],
+    "40-59": [
+     0,
+     30,
+     52,
+     70,
+     84
+    ],
+    "60+": [
+     0,
+     25,
+     50,
+     65,
+     80
+    ]
+   },
+   "f": {
+    "18-39": [
+     0,
+     42,
+     67,
+     80,
+     90
+    ],
+    "40-59": [
+     0,
+     32,
+     56,
+     73,
+     86
+    ],
+    "60+": [
+     0,
+     28,
+     53,
+     70,
+     84
+    ]
+   }
+  },
+  "main": [
+   "jnt:glenohumeral",
+   "mus:subscapularis",
+   "mus:teres_major",
+   "mus:sternocostal_head_of_pectoralis_major"
+  ],
+  "build": [
+   "range",
+   "mobil_self",
+   "stretch"
+  ],
+  "gain": {
+   "weeks": 8,
+   "pct": 15,
+   "src": null
+  },
+  "fade": {
+   "weeks": 6
+  },
+  "why": "Lets you comb your hair, put on a jacket and throw. It goes first in a frozen shoulder.",
+  "ev": "strong",
+  "src": [
+   [
+    "Shoulder range of movement in the general population: age and gender stratified normative data using a community-based cohort, 2020",
+    "https://pubmed.ncbi.nlm.nih.gov/33046038/"
+   ],
+   [
+    "Normative reference values for strength and flexibility of 1,000 children and adults, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/27881628/"
+   ]
+  ]
+ },
+ "m.chestopen": {
+  "n": "Arm back, chest open range",
+  "test": {
+   "n": "Turn away from the wall",
+   "how": [
+    "Face a wall, one straight arm out to the side at shoulder height, palm on the wall.",
+    "Keep the palm there and turn your body away from it with small steps.",
+    "Stop at a firm stretch in the chest, no pinch or tingling.",
+    "Your score is how far you turned: chest to the wall is 0, side-on is 90, back to the wall is 180."
+   ],
+   "unit": "degrees",
+   "home": true
+  },
+  "norm": {
+   "m": {
+    "18-39": [
+     0,
+     65,
+     90,
+     112,
+     135
+    ],
+    "40-59": [
+     0,
+     58,
+     83,
+     105,
+     126
+    ],
+    "60+": [
+     0,
+     48,
+     72,
+     93,
+     113
+    ]
+   },
+   "f": {
+    "18-39": [
+     0,
+     68,
+     95,
+     118,
+     142
+    ],
+    "40-59": [
+     0,
+     62,
+     88,
+     110,
+     133
+    ],
+    "60+": [
+     0,
+     52,
+     77,
+     98,
+     120
+    ]
+   }
+  },
+  "main": [
+   "mus:sternocostal_head_of_pectoralis_major",
+   "mus:clavicular_head_of_pectoralis_major",
+   "mus:pectoralis_minor",
+   "mus:long_head_of_biceps_brachii",
+   "mus:clavicular_part_of_deltoid"
+  ],
+  "build": [
+   "stretch",
+   "stretch_loaded",
+   "range"
+  ],
+  "gain": {
+   "weeks": 6,
+   "pct": 12,
+   "src": null
+  },
+  "fade": {
+   "weeks": 4
+  },
+  "why": "Lets the arms swing back and the chest open after hours at a desk.",
+  "ev": "expert",
+  "src": [
+   [
+    "Chronic effects of stretching on range of motion with consideration of potential moderating variables: A systematic review with meta-analysis, 2024",
+    "https://pubmed.ncbi.nlm.nih.gov/37301370/"
+   ]
+  ]
+ },
+ "m.wrist": {
+  "n": "Wrist bend back range",
+  "test": {
+   "n": "Palm on the table",
+   "how": [
+    "Lay your palm flat on a table, elbow straight.",
+    "Move your forearm forward over the hand until the heel of the hand would lift.",
+    "Lay your phone's level on the back of the forearm.",
+    "Flat on the table is 0, straight up is 90. Take the stiffer side."
+   ],
+   "unit": "degrees",
+   "home": true
+  },
+  "norm": {
+   "m": {
+    "18-39": [
+     0,
+     50,
+     68,
+     82,
+     94
+    ],
+    "40-59": [
+     0,
+     46,
+     64,
+     78,
+     90
+    ],
+    "60+": [
+     0,
+     40,
+     58,
+     72,
+     84
+    ]
+   },
+   "f": {
+    "18-39": [
+     0,
+     53,
+     72,
+     86,
+     98
+    ],
+    "40-59": [
+     0,
+     49,
+     68,
+     82,
+     94
+    ],
+    "60+": [
+     0,
+     43,
+     62,
+     76,
+     88
+    ]
+   }
+  },
+  "main": [
+   "jnt:wrist",
+   "mus:flexor_carpi_radialis",
+   "mus:humeral_head_of_flexor_carpi_ulnaris",
+   "mus:flexor_digitorum_profundus",
+   "mus:palmaris_longus"
+  ],
+  "build": [
+   "range",
+   "stretch",
+   "mobil_self"
+  ],
+  "gain": {
+   "weeks": 6,
+   "pct": 12,
+   "src": null
+  },
+  "fade": {
+   "weeks": 4
+  },
+  "why": "Lets you lean on your hands for push-ups, yoga and getting up from the floor.",
+  "ev": "expert",
+  "src": [
+   [
+    "Remote self-measurement of wrist range of motion performed on normal wrists by a minimally trained individual using the iPhone level application only demonstrated good reliability in measuring wrist flexion and extension, 2021",
+    "https://pubmed.ncbi.nlm.nih.gov/32883544/"
+   ]
+  ]
+ },
+ "m.jaw": {
+  "n": "Mouth opening range",
+  "test": {
+   "n": "Ruler between the teeth",
+   "how": [
+    "Sit in front of a mirror, jaw loose.",
+    "Open as wide as you can without pain.",
+    "Measure from the edge of an upper front tooth to the lower one.",
+    "No ruler? Three of your own fingers on edge is about normal.",
+    "More than normal is not a goal. A jaw that locks needs a dentist."
+   ],
+   "unit": "mm",
+   "home": true
+  },
+  "norm": {
+   "m": {
+    "18-39": [
+     0,
+     38,
+     48,
+     56,
+     63
+    ],
+    "40-59": [
+     0,
+     37,
+     47,
+     55,
+     62
+    ],
+    "60+": [
+     0,
+     35,
+     44,
+     52,
+     60
+    ]
+   },
+   "f": {
+    "18-39": [
+     0,
+     35,
+     44,
+     51,
+     58
+    ],
+    "40-59": [
+     0,
+     34,
+     43,
+     50,
+     57
+    ],
+    "60+": [
+     0,
+     32,
+     41,
+     48,
+     55
+    ]
+   }
+  },
+  "main": [
+   "jnt:temporomandibular",
+   "mus:superficial_part_of_masseter",
+   "mus:deep_part_of_masseter",
+   "mus:temporalis"
+  ],
+  "build": [
+   "range",
+   "relax",
+   "stretch"
+  ],
+  "gain": {
+   "weeks": 6,
+   "pct": 12,
+   "src": null
+  },
+  "fade": {
+   "weeks": 8
+  },
+  "why": "Lets you eat, yawn, sing and sit through the dentist.",
+  "ev": "moderate",
+  "src": [
+   [
+    "The normal range of mouth opening, 1989",
+    "https://pubmed.ncbi.nlm.nih.gov/2795295/"
+   ]
+  ]
+ },
+ "p.jump": {
+  "n": "Leaping power",
+  "test": {
+   "n": "Standing long jump",
+   "how": [
+    "Warm up. Use a mat or grass, never a wet or smooth floor.",
+    "Stand with both toes behind a line, swing your arms and jump forward.",
+    "Land on both feet and stay standing.",
+    "Measure from the line to the nearest heel. Best of three.",
+    "Skip it if you haven't hopped for years, or with thin bones or a sore joint."
+   ],
+   "unit": "cm",
+   "home": true
+  },
+  "norm": {
+   "m": {
+    "18-39": [
+     0,
+     140,
+     190,
+     225,
+     255
+    ],
+    "40-59": [
+     0,
+     115,
+     160,
+     195,
+     225
+    ],
+    "60+": [
+     0,
+     70,
+     115,
+     150,
+     180
+    ]
+   },
+   "f": {
+    "18-39": [
+     0,
+     100,
+     145,
+     175,
+     205
+    ],
+    "40-59": [
+     0,
+     80,
+     120,
+     150,
+     175
+    ],
+    "60+": [
+     0,
+     45,
+     80,
+     110,
+     135
+    ]
+   }
+  },
+  "main": [
+   "mus:gluteus_maximus",
+   "mus:vastus_lateralis",
+   "mus:vastus_medialis",
+   "mus:rectus_femoris",
+   "mus:soleus",
+   "mus:medial_head_of_gastrocnemius"
+  ],
+  "build": [
+   "power",
+   "strong_slow"
+  ],
+  "gain": {
+   "weeks": 8,
+   "pct": 8,
+   "src": 1
+  },
+  "fade": {
+   "weeks": 4
+  },
+  "why": "Quick force lets you jump, sprint and catch yourself when you trip.",
+  "ev": "moderate",
+  "src": [
+   [
+    "Reference values for developing responsive functional outcome measures across the lifespan, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/28330961/"
+   ],
+   [
+    "Does plyometric training improve vertical jump height? A meta-analytical review, 2007",
+    "https://pubmed.ncbi.nlm.nih.gov/17347316/"
+   ],
+   [
+    "Canadian musculoskeletal fitness norms, 2000",
+    "https://pubmed.ncbi.nlm.nih.gov/11098155/"
+   ]
+  ],
+  "also": [
+   {
+    "n": "Jump and reach",
+    "how": [
+     "Stand side-on to a wall and mark your highest reach with chalk.",
+     "Dip, swing your arms and jump. Mark the wall at the top.",
+     "The gap is your score. Best of three."
+    ],
+    "unit": "cm",
+    "home": true,
+    "norm": {
+     "m": {
+      "18-39": [
+       0,
+       28,
+       42,
+       54,
+       65
+      ],
+      "40-59": [
+       0,
+       20,
+       33,
+       44,
+       54
+      ],
+      "60+": [
+       0,
+       10,
+       20,
+       30,
+       40
+      ]
+     },
+     "f": {
+      "18-39": [
+       0,
+       18,
+       29,
+       38,
+       47
+      ],
+      "40-59": [
+       0,
+       13,
+       22,
+       31,
+       39
+      ],
+      "60+": [
+       0,
+       6,
+       13,
+       20,
+       28
+      ]
+     }
+    },
+    "ev": "moderate"
+   }
+  ]
+ },
+ "p.sprint": {
+  "n": "Sprinting speed",
+  "test": {
+   "n": "20 metres as fast as you can",
+   "how": [
+    "Measure 20 metres on flat, dry ground with room to slow down.",
+    "Warm up for 10 minutes and do three faster and faster runs first.",
+    "Start from standing. Someone times you, or film it.",
+    "Best of two, 3 minutes apart. Walk fast instead if you don't run.",
+    "Skip it with a sore hamstring, calf or heart trouble."
+   ],
+   "unit": "seconds",
+   "home": true,
+   "low": true
+  },
+  "norm": {
+   "m": {
+    "18-39": [
+     12,
+     4.6,
+     3.7,
+     3.3,
+     3.0
+    ],
+    "40-59": [
+     14,
+     5.3,
+     4.2,
+     3.7,
+     3.3
+    ],
+    "60+": [
+     25,
+     10,
+     7,
+     5,
+     4
+    ]
+   },
+   "f": {
+    "18-39": [
+     14,
+     5.2,
+     4.3,
+     3.8,
+     3.4
+    ],
+    "40-59": [
+     16,
+     6.0,
+     4.8,
+     4.2,
+     3.8
+    ],
+    "60+": [
+     27,
+     11,
+     8,
+     6,
+     4.8
+    ]
+   }
+  },
+  "main": [
+   "mus:gluteus_maximus",
+   "mus:long_head_of_biceps_femoris",
+   "mus:semitendinosus",
+   "mus:rectus_femoris",
+   "mus:medial_head_of_gastrocnemius",
+   "mus:soleus"
+  ],
+  "build": [
+   "power",
+   "strong_slow"
+  ],
+  "gain": {
+   "weeks": 8,
+   "pct": 4,
+   "src": null
+  },
+  "fade": {
+   "weeks": 2
+  },
+  "why": "Top speed carries sport, and in later life a fast walk gets you across the road.",
+  "ev": "weak",
+  "src": [
+   [
+    "Comfortable and maximum walking speed of adults aged 20-79 years: reference values and determinants, 1997",
+    "https://pubmed.ncbi.nlm.nih.gov/9143432/"
+   ],
+   [
+    "The effects of plyometric training on sprint performance: a meta-analysis, 2012",
+    "https://pubmed.ncbi.nlm.nih.gov/22240550/"
+   ]
+  ],
+  "low": true
+ },
+ "p.throw": {
+  "n": "Throwing and hitting power",
+  "test": {
+   "n": "Seated ball push, 3 kg",
+   "how": [
+    "Sit on the floor, back and head against a wall, legs straight.",
+    "Hold a 3 kg ball, or a tied bag of rice, at your chest.",
+    "Push it away as far and as fast as you can, back stays on the wall.",
+    "Measure from the wall to where it lands. Best of three."
+   ],
+   "unit": "metres",
+   "home": true
+  },
+  "norm": {
+   "m": {
+    "18-39": [
+     0,
+     3.0,
+     4.5,
+     5.6,
+     6.8
+    ],
+    "40-59": [
+     0,
+     2.6,
+     3.9,
+     5.0,
+     6.0
+    ],
+    "60+": [
+     0,
+     2.0,
+     3.0,
+     3.9,
+     4.9
+    ]
+   },
+   "f": {
+    "18-39": [
+     0,
+     2.0,
+     3.0,
+     3.9,
+     4.8
+    ],
+    "40-59": [
+     0,
+     1.8,
+     2.7,
+     3.4,
+     4.2
+    ],
+    "60+": [
+     0,
+     1.3,
+     2.0,
+     2.8,
+     3.6
+    ]
+   }
+  },
+  "main": [
+   "mus:sternocostal_head_of_pectoralis_major",
+   "mus:lateral_head_of_triceps_brachii",
+   "mus:clavicular_part_of_deltoid",
+   "mus:external_abdominal_oblique",
+   "mus:subscapularis"
+  ],
+  "build": [
+   "power",
+   "strong_slow"
+  ],
+  "gain": {
+   "weeks": 6,
+   "pct": 14,
+   "src": 2
+  },
+  "fade": {
+   "weeks": 4
+  },
+  "why": "Gives speed to a throw, a serve or a punch, and helps the hands catch a fall.",
+  "ev": "weak",
+  "src": [
+   [
+    "The seated medicine ball throw as a test of upper body power in older adults, 2011",
+    "https://pubmed.ncbi.nlm.nih.gov/21572350/"
+   ],
+   [
+    "Validity and Reliability of the Seated Medicine Ball Throw as a Measure of Upper Body Power in Older Women, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/35876437/"
+   ],
+   [
+    "Effects of Six Weeks of Medicine Ball Training on Throwing Velocity, Throwing Precision, and Isokinetic Strength of Shoulder Rotators in Female Handball Players, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/26102258/"
+   ]
+  ]
+ },
+ "p.lift": {
+  "n": "Whole-body lifting power",
+  "test": {
+   "n": "Heaviest clean deadlift, 5 times",
+   "how": [
+    "Do this only if you already lift and your back is calm.",
+    "Warm up in small steps. Back flat, bar close to the legs.",
+    "Find the heaviest weight you can lift 5 times with the same clean form.",
+    "Divide it by your body weight."
+   ],
+   "unit": "times body weight",
+   "home": false
+  },
+  "norm": {
+   "m": {
+    "18-39": [
+     0,
+     0.75,
+     1.25,
+     1.75,
+     2.3
+    ],
+    "40-59": [
+     0,
+     0.65,
+     1.1,
+     1.55,
+     2.05
+    ],
+    "60+": [
+     0,
+     0.5,
+     0.85,
+     1.25,
+     1.7
+    ]
+   },
+   "f": {
+    "18-39": [
+     0,
+     0.5,
+     0.9,
+     1.3,
+     1.8
+    ],
+    "40-59": [
+     0,
+     0.45,
+     0.8,
+     1.15,
+     1.6
+    ],
+    "60+": [
+     0,
+     0.35,
+     0.6,
+     0.95,
+     1.3
+    ]
+   }
+  },
+  "main": [
+   "mus:gluteus_maximus",
+   "mus:semimembranosus",
+   "mus:long_head_of_biceps_femoris",
+   "mus:vastus_lateralis",
+   "mus:longissimus_thoracis",
+   "mus:latissimus_dorsi",
+   "mus:descending_part_of_trapezius"
+  ],
+  "build": [
+   "strong_slow",
+   "power"
+  ],
+  "gain": {
+   "weeks": 12,
+   "pct": 25,
+   "src": null
+  },
+  "fade": {
+   "weeks": 4
+  },
+  "why": "Moves furniture, children and barbells with the whole body at once.",
+  "ev": "weak",
+  "src": [
+   [
+    "Normative data for the squat, bench press and deadlift exercises in powerlifting: Data from 809,986 competition entries, 2024",
+    "https://pubmed.ncbi.nlm.nih.gov/39060209/"
+   ],
+   [
+    "Resistance exercise for muscular strength in older adults: a meta-analysis, 2010",
+    "https://pubmed.ncbi.nlm.nih.gov/20385254/"
+   ]
+  ]
+ },
+ "p.agility": {
+  "n": "Changing direction",
+  "test": {
+   "n": "T run around four cones",
+   "how": [
+    "Outdoors: cone 1, cone 2 at 9 m straight ahead, cones 3 and 4 at 4.5 m left and right of cone 2.",
+    "Run to cone 2, shuffle left, shuffle right across, shuffle back to the middle, run backward home.",
+    "Touch each cone. Someone times you.",
+    "Best of two, 3 minutes apart. Practise slowly first.",
+    "Skip it with a knee or ankle that gives way."
+   ],
+   "unit": "seconds",
+   "home": true,
+   "low": true
+  },
+  "norm": {
+   "m": {
+    "18-39": [
+     45,
+     14,
+     11.5,
+     10.3,
+     9.5
+    ],
+    "40-59": [
+     50,
+     15.5,
+     12.8,
+     11.4,
+     10.5
+    ],
+    "60+": [
+     70,
+     22,
+     16.5,
+     14,
+     12.3
+    ]
+   },
+   "f": {
+    "18-39": [
+     45,
+     15.5,
+     13,
+     11.5,
+     10.6
+    ],
+    "40-59": [
+     50,
+     17.5,
+     14.5,
+     12.8,
+     11.7
+    ],
+    "60+": [
+     70,
+     24,
+     18.5,
+     15.8,
+     13.8
+    ]
+   }
+  },
+  "main": [
+   "mus:vastus_lateralis",
+   "mus:vastus_medialis",
+   "mus:gluteus_medius",
+   "mus:gluteus_maximus",
+   "mus:adductor_longus",
+   "mus:fibularis_longus",
+   "mus:soleus"
+  ],
+  "build": [
+   "power",
+   "control",
+   "strong_slow"
+  ],
+  "gain": {
+   "weeks": 7,
+   "pct": 5,
+   "src": null
+  },
+  "fade": {
+   "weeks": 4
+  },
+  "why": "Lets you dodge, brake and turn without the knee or ankle giving in.",
+  "ev": "weak",
+  "src": [
+   [
+    "Relative and absolute reliability of a modified agility T-test and its relationship with vertical jump and straight sprint, 2009",
+    "https://pubmed.ncbi.nlm.nih.gov/19675502/"
+   ],
+   [
+    "Between-session reliability of four hop tests and the agility T-test, 2011",
+    "https://pubmed.ncbi.nlm.nih.gov/21116200/"
+   ],
+   [
+    "The Effects of Plyometric Training on Change-of-Direction Ability: A Meta-Analysis, 2016",
+    "https://pubmed.ncbi.nlm.nih.gov/27139591/"
+   ]
+  ],
+  "low": true
+ },
+ "e.legs": {
+  "n": "Leg staying power",
+  "test": {
+   "n": "Chair stands in one minute",
+   "how": [
+    "Put a sturdy chair against a wall. Seat about 46 cm high.",
+    "Hands on your hips or crossed, feet flat.",
+    "Stand up fully and touch the seat again, as often as you can in 60 seconds.",
+    "You may rest, the clock runs on. Stop with chest pain, dizziness or odd breathlessness."
+   ],
+   "unit": "times",
+   "home": true
+  },
+  "norm": {
+   "m": {
+    "18-39": [
+     0,
+     35,
+     48,
+     58,
+     68
+    ],
+    "40-59": [
+     0,
+     30,
+     42,
+     52,
+     62
+    ],
+    "60+": [
+     0,
+     22,
+     33,
+     42,
+     50
+    ]
+   },
+   "f": {
+    "18-39": [
+     0,
+     33,
+     45,
+     55,
+     65
+    ],
+    "40-59": [
+     0,
+     28,
+     39,
+     49,
+     59
+    ],
+    "60+": [
+     0,
+     20,
+     30,
+     38,
+     46
+    ]
+   }
+  },
+  "main": [
+   "mus:vastus_lateralis",
+   "mus:vastus_medialis",
+   "mus:rectus_femoris",
+   "mus:gluteus_maximus",
+   "mus:soleus"
+  ],
+  "build": [
+   "endur",
+   "strong_light",
+   "aerobic"
+  ],
+  "gain": {
+   "weeks": 8,
+   "pct": 20,
+   "src": null
+  },
+  "fade": {
+   "weeks": 4
+  },
+  "why": "Carries you through stairs, hills and a long day on your feet.",
+  "ev": "strong",
+  "src": [
+   [
+    "Population-based reference values for the 1-min sit-to-stand test, 2013",
+    "https://pubmed.ncbi.nlm.nih.gov/23974352/"
+   ]
+  ],
+  "also": [
+   {
+    "n": "Wall sit",
+    "how": [
+     "Slide down a wall until hips and knees are at 90 degrees.",
+     "Hands off your thighs. Breathe, don't hold your breath.",
+     "Time until you slide or stand up."
+    ],
+    "unit": "seconds",
+    "home": true,
+    "norm": {
+     "m": {
+      "18-39": [
+       0,
+       30,
+       65,
+       110,
+       170
+      ],
+      "40-59": [
+       0,
+       25,
+       52,
+       90,
+       140
+      ],
+      "60+": [
+       0,
+       12,
+       30,
+       55,
+       90
+      ]
+     },
+     "f": {
+      "18-39": [
+       0,
+       25,
+       55,
+       95,
+       150
+      ],
+      "40-59": [
+       0,
+       20,
+       45,
+       77,
+       120
+      ],
+      "60+": [
+       0,
+       10,
+       26,
+       48,
+       78
+      ]
+     }
+    },
+    "ev": "expert"
+   }
+  ]
+ },
+ "e.arms": {
+  "n": "Arm staying power",
+  "test": {
+   "n": "Wall push-ups in one minute",
+   "how": [
+    "Stand an arm's length from a wall, hands flat at shoulder height.",
+    "Bend the elbows until your forehead nearly touches the wall.",
+    "Push back to straight arms, body straight.",
+    "Count full ones in 60 seconds. You may pause."
+   ],
+   "unit": "times",
+   "home": true
+  },
+  "norm": {
+   "m": {
+    "18-39": [
+     0,
+     25,
+     40,
+     52,
+     65
+    ],
+    "40-59": [
+     0,
+     22,
+     36,
+     47,
+     58
+    ],
+    "60+": [
+     0,
+     15,
+     26,
+     36,
+     46
+    ]
+   },
+   "f": {
+    "18-39": [
+     0,
+     21,
+     35,
+     47,
+     59
+    ],
+    "40-59": [
+     0,
+     18,
+     31,
+     42,
+     53
+    ],
+    "60+": [
+     0,
+     12,
+     22,
+     32,
+     42
+    ]
+   }
+  },
+  "main": [
+   "mus:sternocostal_head_of_pectoralis_major",
+   "mus:lateral_head_of_triceps_brachii",
+   "mus:acromial_part_of_deltoid",
+   "mus:clavicular_part_of_deltoid",
+   "mus:serratus_anterior"
+  ],
+  "build": [
+   "endur",
+   "strong_light"
+  ],
+  "gain": {
+   "weeks": 8,
+   "pct": 30,
+   "src": null
+  },
+  "fade": {
+   "weeks": 4
+  },
+  "why": "Keeps the arms going when you paint, garden, paddle or push a wheelchair.",
+  "ev": "expert",
+  "src": [
+   [
+    "Low-load bench press and push-up induce similar muscle hypertrophy and strength gain, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/29541130/"
+   ]
+  ]
+ },
+ "e.trunk": {
+  "n": "Trunk staying power",
+  "test": {
+   "n": "Three holds added up",
+   "how": [
+    "Do the front plank, the side plank on your weaker side and the back hold.",
+    "Rest 5 minutes between them.",
+    "Hold each one until your form breaks, breathe all the time.",
+    "Add the three times together.",
+    "Skip any hold that brings on back pain."
+   ],
+   "unit": "seconds",
+   "home": true
+  },
+  "norm": {
+   "m": {
+    "18-39": [
+     0,
+     145,
+     275,
+     395,
+     540
+    ],
+    "40-59": [
+     0,
+     110,
+     215,
+     330,
+     450
+    ],
+    "60+": [
+     0,
+     52,
+     127,
+     215,
+     320
+    ]
+   },
+   "f": {
+    "18-39": [
+     0,
+     125,
+     250,
+     370,
+     495
+    ],
+    "40-59": [
+     0,
+     98,
+     192,
+     298,
+     410
+    ],
+    "60+": [
+     0,
+     52,
+     114,
+     197,
+     295
+    ]
+   }
+  },
+  "main": [
+   "mus:multifidus_lumborum",
+   "mus:longissimus_thoracis",
+   "mus:rectus_abdominis",
+   "mus:external_abdominal_oblique",
+   "mus:internal_abdominal_oblique",
+   "mus:quadratus_lumborum"
+  ],
+  "build": [
+   "endur",
+   "hold"
+  ],
+  "gain": {
+   "weeks": 8,
+   "pct": 25,
+   "src": null
+  },
+  "fade": {
+   "weeks": 4
+  },
+  "why": "Keeps your back comfortable through long sitting, standing and carrying.",
+  "ev": "moderate",
+  "src": [
+   [
+    "Endurance times for low back stabilization exercises: clinical targets for testing and training from a normal database, 1999",
+    "https://pubmed.ncbi.nlm.nih.gov/10453772/"
+   ],
+   [
+    "Norms for an isometric muscle endurance test, 2014",
+    "https://pubmed.ncbi.nlm.nih.gov/25031677/"
+   ],
+   [
+    "Health-related fitness test battery for adults: associations with perceived health, mobility, and back function and symptoms, 1998",
+    "https://pubmed.ncbi.nlm.nih.gov/9596399/"
+   ]
+  ]
+ },
+ "e.carry": {
+  "n": "Carrying staying power",
+  "test": {
+   "n": "Two-hand carry",
+   "how": [
+    "Take a quarter of your body weight in each hand: weights, bags or water cans.",
+    "Lift them with straight back and bent knees.",
+    "Walk at a normal pace, tall, shoulders level.",
+    "Note the metres until you must put them down. Stop with back or chest pain."
+   ],
+   "unit": "metres",
+   "home": true
+  },
+  "norm": {
+   "m": {
+    "18-39": [
+     0,
+     30,
+     70,
+     130,
+     210
+    ],
+    "40-59": [
+     0,
+     25,
+     58,
+     105,
+     170
+    ],
+    "60+": [
+     0,
+     14,
+     38,
+     72,
+     120
+    ]
+   },
+   "f": {
+    "18-39": [
+     0,
+     18,
+     48,
+     92,
+     155
+    ],
+    "40-59": [
+     0,
+     14,
+     39,
+     75,
+     126
+    ],
+    "60+": [
+     0,
+     8,
+     26,
+     52,
+     88
+    ]
+   }
+  },
+  "main": [
+   "mus:flexor_digitorum_profundus",
+   "mus:descending_part_of_trapezius",
+   "mus:longissimus_thoracis",
+   "mus:external_abdominal_oblique",
+   "mus:quadratus_lumborum",
+   "mus:gluteus_medius"
+  ],
+  "build": [
+   "endur",
+   "strong_slow",
+   "hold"
+  ],
+  "gain": {
+   "weeks": 8,
+   "pct": 30,
+   "src": null
+  },
+  "fade": {
+   "weeks": 4
+  },
+  "why": "Brings the shopping, the suitcase and the child home in one go.",
+  "ev": "expert",
+  "src": [
+   [
+    "International norms for adult handgrip strength: A systematic review of data on 2.4 million adults aged 20 to 100+ years from 69 countries and regions, 2025",
+    "https://pubmed.ncbi.nlm.nih.gov/39647778/"
+   ]
+  ]
+ },
+ "a.base": {
+  "n": "Easy cardio base",
+  "test": {
+   "n": "6-minute walk",
+   "how": [
+    "Measure a flat stretch of 20 to 30 metres, or use a map app outside.",
+    "Walk as far as you can in 6 minutes. No running.",
+    "You may slow down or stop, the clock runs on.",
+    "Note the metres.",
+    "Stop with chest pain, dizziness or legs that give in."
+   ],
+   "unit": "metres",
+   "home": true
+  },
+  "norm": {
+   "m": {
+    "18-39": [
+     0,
+     500,
+     630,
+     720,
+     800
+    ],
+    "40-59": [
+     0,
+     450,
+     590,
+     680,
+     770
+    ],
+    "60+": [
+     0,
+     380,
+     520,
+     610,
+     700
+    ]
+   },
+   "f": {
+    "18-39": [
+     0,
+     470,
+     590,
+     670,
+     750
+    ],
+    "40-59": [
+     0,
+     420,
+     550,
+     640,
+     720
+    ],
+    "60+": [
+     0,
+     350,
+     480,
+     570,
+     650
+    ]
+   }
+  },
+  "main": [
+   "org:heart",
+   "org:lungs",
+   "sys:circulation",
+   "mus:soleus",
+   "mus:gluteus_maximus",
+   "mus:vastus_lateralis"
+  ],
+  "build": [
+   "walk",
+   "aerobic"
+  ],
+  "gain": {
+   "weeks": 12,
+   "pct": 8,
+   "src": null
+  },
+  "fade": {
+   "weeks": 3
+  },
+  "why": "Makes the whole day feel lighter and protects your heart.",
+  "ev": "strong",
+  "src": [
+   [
+    "The 6-min walk distance in healthy subjects: reference standards from seven countries, 2011",
+    "https://pubmed.ncbi.nlm.nih.gov/20525717/"
+   ],
+   [
+    "Reference equations for the six-minute walk in healthy adults, 1998",
+    "https://pubmed.ncbi.nlm.nih.gov/9817683/"
+   ],
+   [
+    "Health-related physical fitness measures: reference values and reference equations for use in clinical practice, 2014",
+    "https://pubmed.ncbi.nlm.nih.gov/24607837/"
+   ],
+   [
+    "Development and validation of criterion-referenced clinically relevant fitness standards for maintaining physical independence in later years, 2013",
+    "https://pubmed.ncbi.nlm.nih.gov/22613940/"
+   ]
+  ]
+ }
+}

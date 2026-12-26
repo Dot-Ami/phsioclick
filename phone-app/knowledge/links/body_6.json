@@ -1,0 +1,475 @@
+[
+ {
+  "a": "si.legshort",
+  "b": "cond:low back pain",
+  "sign": 1,
+  "size": 0.0,
+  "unit": "r",
+  "real": "In working people, leg length differences up to 2 cm showed no clear link with back pain",
+  "degree": "tiny",
+  "kind": "cross",
+  "ev": "against",
+  "delay": 52.0,
+  "both": false,
+  "say": "A small leg length difference is normal and usually not why a back hurts.",
+  "src": [
+   [
+    "Leg-length inequality in people of working age. The association between mild inequality and low-back pain is questionable, 1991",
+    "https://pubmed.ncbi.nlm.nih.gov/1828627/"
+   ]
+  ],
+  "myth": "One leg is shorter, so my back hurts"
+ },
+ {
+  "a": "si.legshort",
+  "b": "cond:knee osteoarthritis",
+  "sign": 1,
+  "size": 1.9,
+  "unit": "or",
+  "real": "A difference of 1 cm or more went with 1.9 times the odds of worn knees on x-ray, more so on the shorter side",
+  "degree": "small",
+  "kind": "cohort",
+  "ev": "moderate",
+  "delay": 520.0,
+  "both": false,
+  "say": "Only a difference of about 1 cm or more goes along with more knee wear. Small ones rarely matter.",
+  "src": [
+   [
+    "Association of leg-length inequality with knee osteoarthritis: a cohort study, 2010",
+    "https://pubmed.ncbi.nlm.nih.gov/20194234/"
+   ]
+  ],
+  "myth": "Any leg length difference ruins the joints"
+ },
+ {
+  "a": "cond:anterior pelvic tilt",
+  "b": "cond:low back pain",
+  "sign": 1,
+  "size": 0.0,
+  "unit": "d",
+  "real": "Among 120 healthy people without pain most had a pelvis tilted forward (85% of men, 75% of women)",
+  "degree": "tiny",
+  "kind": "cross",
+  "ev": "against",
+  "delay": 52.0,
+  "both": false,
+  "say": "A pelvis that tilts forward is the normal position, not a fault to be fixed.",
+  "src": [
+   [
+    "Assessment of the degree of pelvic tilt within a normal asymptomatic population, 2011",
+    "https://pubmed.ncbi.nlm.nih.gov/21658988/"
+   ],
+   [
+    "Comparing lumbo-pelvic kinematics in people with and without back pain: a systematic review and meta-analysis, 2014",
+    "https://pubmed.ncbi.nlm.nih.gov/25012528/"
+   ]
+  ],
+  "myth": "Anterior pelvic tilt causes back pain"
+ },
+ {
+  "a": "si.flatfoot",
+  "b": "cond:running-related injury",
+  "sign": 1,
+  "size": 0.0,
+  "unit": "r",
+  "real": "927 new runners in neutral shoes: rolled-in feet had fewer, not more, injuries per 1000 km",
+  "degree": "tiny",
+  "kind": "cohort",
+  "ev": "against",
+  "delay": 52.0,
+  "both": false,
+  "say": "Flat or rolling-in feet do not mean you will get hurt from running.",
+  "src": [
+   [
+    "Foot pronation is not associated with increased injury risk in novice runners wearing a neutral shoe: a 1-year prospective cohort study, 2014",
+    "https://pubmed.ncbi.nlm.nih.gov/23766439/"
+   ]
+  ],
+  "myth": "Flat feet cause running injuries"
+ },
+ {
+  "a": "cond:forward head posture",
+  "b": "cond:neck pain",
+  "sign": 1,
+  "size": 0.0,
+  "unit": "or",
+  "real": "1108 teens: no neck posture group had more neck pain; followed for 5 years there was no clear harm from slumped necks",
+  "degree": "tiny",
+  "kind": "cohort",
+  "ev": "against",
+  "delay": 260.0,
+  "both": false,
+  "say": "How your head sits does not decide whether your neck hurts. Changing position often feels best.",
+  "src": [
+   [
+    "Neck Posture Clusters and Their Association With Biopsychosocial Factors and Neck Pain in Australian Adolescents, 2016",
+    "https://pubmed.ncbi.nlm.nih.gov/27174256/"
+   ],
+   [
+    "Is Neck Posture Subgroup in Late Adolescence a Risk Factor for Persistent Neck Pain in Young Adults? A Prospective Study, 2021",
+    "https://pubmed.ncbi.nlm.nih.gov/33444448/"
+   ]
+  ],
+  "myth": "Bad neck posture causes neck pain"
+ },
+ {
+  "a": "cond:text neck",
+  "b": "cond:neck pain",
+  "sign": 1,
+  "size": 0.0,
+  "unit": "or",
+  "real": "150 young adults: neck posture while texting was not linked to neck pain (1.23 rated by physiotherapists, not significant)",
+  "degree": "tiny",
+  "kind": "cross",
+  "ev": "against",
+  "delay": 26.0,
+  "both": false,
+  "say": "Looking down at a phone is not proven to hurt your neck. Hours without a break may matter more.",
+  "src": [
+   [
+    "Text neck and neck pain in 18-21-year-old young adults, 2018",
+    "https://pubmed.ncbi.nlm.nih.gov/29306972/"
+   ]
+  ],
+  "myth": "Text neck damages your neck"
+ },
+ {
+  "a": "s.trunkflex",
+  "b": "cond:low back pain",
+  "sign": -1,
+  "size": 0.0,
+  "unit": "d",
+  "real": "Exercises for deep core muscles were no better than other exercise in the long run, after a small early lead (1.3 of 10 points)",
+  "degree": "tiny",
+  "kind": "review",
+  "ev": "against",
+  "delay": 52.0,
+  "both": false,
+  "say": "Your back does not need a special core programme. Any exercise you keep doing helps.",
+  "src": [
+   [
+    "A meta-analysis of core stability exercise versus general exercise for chronic low back pain, 2012",
+    "https://pubmed.ncbi.nlm.nih.gov/23284879/"
+   ],
+   [
+    "Motor control exercise for chronic non-specific low-back pain, 2016",
+    "https://pubmed.ncbi.nlm.nih.gov/26742533/"
+   ]
+  ],
+  "myth": "A weak core causes back pain"
+ },
+ {
+  "a": "cond:slow deep belly muscle",
+  "b": "cond:low back pain",
+  "sign": 1,
+  "size": 0.0,
+  "unit": "r",
+  "real": "Changes in the deep belly muscle did not go along with changes in back pain during treatment",
+  "degree": "tiny",
+  "kind": "review",
+  "ev": "against",
+  "delay": 12.0,
+  "both": false,
+  "say": "You do not need to switch on a hidden belly muscle to get better.",
+  "src": [
+   [
+    "Do changes in transversus abdominis and lumbar multifidus during conservative treatment explain changes in clinical outcomes related to nonspecific low back pain? A systematic review, 2014",
+    "https://pubmed.ncbi.nlm.nih.gov/24184573/"
+   ]
+  ],
+  "myth": "You must activate the deep core first"
+ },
+ {
+  "a": "mus:psoas_major",
+  "b": "cond:low back pain",
+  "sign": 1,
+  "size": 0.0,
+  "unit": "r",
+  "real": "Findings on size of the hip flexor muscle in back pain point both ways; only the small deep back muscle was linked",
+  "degree": "tiny",
+  "kind": "review",
+  "ev": "against",
+  "delay": 52.0,
+  "both": false,
+  "say": "A tight or small hip flexor is not a proven cause of back pain.",
+  "src": [
+   [
+    "Are the size and composition of the paraspinal muscles associated with low back pain? A systematic review, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/28756299/"
+   ]
+  ],
+  "myth": "A tight psoas causes back pain"
+ },
+ {
+  "a": "fas:superficial_front_line",
+  "b": "range",
+  "sign": 1,
+  "size": 0.0,
+  "unit": "r",
+  "real": "Of the popular body lines, three have good anatomical proof (back line, front and back diagonal); the front line had no proven link at all",
+  "degree": "tiny",
+  "kind": "review",
+  "ev": "against",
+  "delay": 1.0,
+  "both": false,
+  "say": "Some muscles are linked through connective tissue, but not all the lines on popular charts exist.",
+  "src": [
+   [
+    "What Is Evidence-Based About Myofascial Chains: A Systematic Review, 2016",
+    "https://pubmed.ncbi.nlm.nih.gov/26281953/"
+   ]
+  ],
+  "myth": "Fascia lines connect the whole front of the body"
+ },
+ {
+  "a": "press",
+  "b": "fas:plantar",
+  "sign": 1,
+  "size": 0.0,
+  "unit": "pct",
+  "real": "To change the sole's tissue by 1% takes far more force than any hands can give",
+  "degree": "tiny",
+  "kind": "lab",
+  "ev": "against",
+  "delay": 0.01,
+  "both": false,
+  "say": "Pressing can feel good, but hands cannot melt or stretch the tough tissue under the foot.",
+  "src": [
+   [
+    "Three-dimensional mathematical model for deformation of human fasciae in manual therapy, 2008",
+    "https://pubmed.ncbi.nlm.nih.gov/18723456/"
+   ]
+  ],
+  "myth": "Massage and rolling break up tight fascia"
+ },
+ {
+  "a": "cond:left and right not equal",
+  "b": "injury_risk",
+  "sign": 1,
+  "size": 0.0,
+  "unit": "r",
+  "real": "31 studies: 8 found no link, 10 a partial one and 10 a link between leg differences and injury, so results conflict",
+  "degree": "tiny",
+  "kind": "review",
+  "ev": "against",
+  "delay": 52.0,
+  "both": false,
+  "say": "Small differences between left and right are normal. Large ones after an injury are worth training.",
+  "src": [
+   [
+    "Does lower-limb asymmetry increase injury risk in sport? A systematic review, 2021",
+    "https://pubmed.ncbi.nlm.nih.gov/33770741/"
+   ]
+  ],
+  "myth": "Any imbalance between left and right causes injury"
+ },
+ {
+  "a": "stretch",
+  "b": "injury_risk",
+  "sign": -1,
+  "size": 0.0,
+  "unit": "rr",
+  "real": "Stretching did not lower injuries: rate 0.963 (0.85 to 1.10) in trials, 0.95 (0.78 to 1.16) in soldiers",
+  "degree": "tiny",
+  "kind": "review",
+  "ev": "against",
+  "delay": 12.0,
+  "both": false,
+  "say": "Stretching before sport does not clearly prevent injuries. Strength and balance work does.",
+  "src": [
+   [
+    "The effectiveness of exercise interventions to prevent sports injuries: a systematic review and meta-analysis of randomised controlled trials, 2014",
+    "https://pubmed.ncbi.nlm.nih.gov/24100287/"
+   ],
+   [
+    "Effects of stretching before and after exercising on muscle soreness and risk of injury: systematic review, 2002",
+    "https://pubmed.ncbi.nlm.nih.gov/12202327/"
+   ],
+   [
+    "The impact of stretching on sports injury risk: a systematic review of the literature, 2004",
+    "https://pubmed.ncbi.nlm.nih.gov/15076777/"
+   ]
+  ],
+  "myth": "Stretch before sport so you do not get hurt"
+ },
+ {
+  "a": "stretch",
+  "b": "cond:delayed onset muscle soreness",
+  "sign": -1,
+  "size": 0.0,
+  "unit": "d",
+  "real": "Stretching changed soreness a day later by only 0.9 of 100 points",
+  "degree": "tiny",
+  "kind": "review",
+  "ev": "against",
+  "delay": 0.3,
+  "both": false,
+  "say": "Stretching does not take away the soreness after a hard workout. That fades by itself in days.",
+  "src": [
+   [
+    "Effects of stretching before and after exercising on muscle soreness and risk of injury: systematic review, 2002",
+    "https://pubmed.ncbi.nlm.nih.gov/12202327/"
+   ],
+   [
+    "The Effectiveness of Post-exercise Stretching in Short-Term and Delayed Recovery of Strength, Range of Motion and Delayed Onset Muscle Soreness: A Systematic Review and Meta-Analysis of Randomized Controlled Trials, 2021",
+    "https://pubmed.ncbi.nlm.nih.gov/34025459/"
+   ]
+  ],
+  "myth": "Stretching prevents sore muscles"
+ },
+ {
+  "a": "cond:knuckle cracking",
+  "b": "cond:hand osteoarthritis",
+  "sign": 1,
+  "size": 0.0,
+  "unit": "or",
+  "real": "Hand arthritis was as common in people who crack their knuckles (18.1%) as in those who do not (21.5%)",
+  "degree": "tiny",
+  "kind": "cross",
+  "ev": "against",
+  "delay": 1500.0,
+  "both": false,
+  "say": "Cracking your knuckles does not cause arthritis.",
+  "src": [
+   [
+    "Knuckle cracking and hand osteoarthritis, 2011",
+    "https://pubmed.ncbi.nlm.nih.gov/21383216/"
+   ]
+  ],
+  "myth": "Cracking knuckles gives you arthritis"
+ },
+ {
+  "a": "fe.click",
+  "b": "cond:knee osteoarthritis",
+  "sign": 1,
+  "size": 0.0,
+  "unit": "pct",
+  "real": "36% of people without any knee pain have creaking knees, 41% of everyone",
+  "degree": "tiny",
+  "kind": "review",
+  "ev": "against",
+  "delay": 260.0,
+  "both": false,
+  "say": "Noisy knees without pain are very common and usually harmless.",
+  "src": [
+   [
+    "Noisy knees - knee crepitus prevalence and association with structural pathology: a systematic review and meta-analysis, 2025",
+    "https://pubmed.ncbi.nlm.nih.gov/39375004/"
+   ]
+  ],
+  "myth": "Creaking knees are worn out"
+ },
+ {
+  "a": "cond:lactic acid",
+  "b": "cond:delayed onset muscle soreness",
+  "sign": 1,
+  "size": 0.0,
+  "unit": "r",
+  "real": "Flat running raised lactic acid but gave no soreness; downhill running gave soreness without raising it",
+  "degree": "tiny",
+  "kind": "lab",
+  "ev": "against",
+  "delay": 0.3,
+  "both": false,
+  "say": "Muscle soreness is not from lactic acid. It comes from tiny strain after new or lowering work.",
+  "src": [
+   [
+    "Is Lactic Acid Related to Delayed-Onset Muscle Soreness?, 1983",
+    "https://pubmed.ncbi.nlm.nih.gov/27409551/"
+   ]
+  ],
+  "myth": "Lactic acid makes muscles sore"
+ },
+ {
+  "a": "cold",
+  "b": "cond:soft tissue injury",
+  "sign": -1,
+  "size": 0.0,
+  "unit": "d",
+  "real": "Reviews found too few good trials to say that ice speeds healing after a sprain or bruise",
+  "degree": "tiny",
+  "kind": "review",
+  "ev": "against",
+  "delay": 1.0,
+  "both": false,
+  "say": "Ice can numb pain for a while, but it is not proven to heal an injury faster.",
+  "src": [
+   [
+    "The use of ice in the treatment of acute soft-tissue injury: a systematic review of randomized controlled trials, 2004",
+    "https://pubmed.ncbi.nlm.nih.gov/14754753/"
+   ],
+   [
+    "Does Cryotherapy Improve Outcomes With Soft Tissue Injury?, 2004",
+    "https://pubmed.ncbi.nlm.nih.gov/15496998/"
+   ]
+  ],
+  "myth": "Ice heals injuries faster"
+ },
+ {
+  "a": "cold",
+  "b": "muscle_growth",
+  "sign": -1,
+  "size": 1.37,
+  "unit": "d",
+  "real": "Men who sat in 10 degree water after every lifting session grew their fast muscle fibres much less (1.37 SD); strength gain was the same",
+  "degree": "large",
+  "kind": "trial",
+  "ev": "weak",
+  "delay": 7.0,
+  "both": false,
+  "say": "Ice baths right after lifting can hold back muscle growth. Save them for tournaments.",
+  "src": [
+   [
+    "Cold water immersion attenuates anabolic signaling and skeletal muscle fiber hypertrophy, but not strength gain, following whole-body resistance training, 2019",
+    "https://pubmed.ncbi.nlm.nih.gov/31513450/"
+   ]
+  ],
+  "myth": "Ice baths make you stronger"
+ },
+ {
+  "a": "k.squat",
+  "b": "jnt:knee",
+  "sign": 1,
+  "size": 0.0,
+  "unit": "r",
+  "real": "A review of loads found no higher risk for knee ligaments or cartilage in deep squats",
+  "degree": "tiny",
+  "kind": "review",
+  "ev": "against",
+  "delay": 8.0,
+  "both": false,
+  "say": "Deep squats are safe for healthy knees when you build up slowly.",
+  "src": [
+   [
+    "Analysis of the load on the knee joint and vertebral column with changes in squatting depth and weight load, 2013",
+    "https://pubmed.ncbi.nlm.nih.gov/23821469/"
+   ],
+   [
+    "Impact of the deep squat on articular knee joint structures, friend or enemy? A scoping review, 2024",
+    "https://pubmed.ncbi.nlm.nih.gov/39640505/"
+   ]
+  ],
+  "myth": "Deep squats ruin your knees"
+ },
+ {
+  "a": "cond:disc bulge on a scan",
+  "b": "cond:low back pain",
+  "sign": 1,
+  "size": 0.0,
+  "unit": "pct",
+  "real": "Without any pain, 30% of 20 year olds and 84% of 80 year olds have a disc bulge",
+  "degree": "tiny",
+  "kind": "review",
+  "ev": "against",
+  "delay": 52.0,
+  "both": false,
+  "say": "Most people have worn or bulging discs without any pain, like grey hair on the inside.",
+  "src": [
+   [
+    "Systematic literature review of imaging features of spinal degeneration in asymptomatic populations, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/25430861/"
+   ]
+  ],
+  "myth": "A bulging disc on a scan explains my back pain"
+ }
+]

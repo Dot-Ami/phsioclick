@@ -1,0 +1,2008 @@
+[
+ {
+  "id": "lb_stenosis",
+  "n": "Narrowed canal for the leg nerves",
+  "med": "Lumbar spinal stenosis with neurogenic claudication",
+  "area": "lowback",
+  "st": [
+   "jnt:lumbar_facet",
+   "lig:flavum",
+   "dsc:l4l5",
+   "nrv:l4",
+   "nrv:l5",
+   "nrv:s1"
+  ],
+  "kind": "joint",
+  "freq": 30,
+  "who": {
+   "child": 0.0,
+   "teen": 0.01,
+   "young": 0.04,
+   "mid": 0.35,
+   "fifty": 1.5,
+   "old": 3.3,
+   "f": 1.1
+  },
+  "risk": {
+   "ge.heavy": 1.3,
+   "wh.manual": 1.3,
+   "on.surgery": 1.3,
+   "ge.family": 1.3
+  },
+  "where": {
+   "lower-back": 0.55,
+   "gluteal-maximus": 0.5,
+   "calves": 0.35,
+   "hamstring-biceps-femoris": 0.35,
+   "sacrum": 0.2
+  },
+  "f": {
+   "wo.stand": 0.82,
+   "wo.walkfar": 0.86,
+   "wo.walk": 0.68,
+   "wo.arch": 0.6,
+   "wo.stairsdown": 0.28,
+   "wo.sit": 0.04,
+   "wo.bend": 0.06,
+   "wo.cough": 0.05,
+   "be.sitbend": 0.82,
+   "be.standwalk": 0.03,
+   "be.rest": 0.7,
+   "ti.distance": 0.62,
+   "ti.minutes": 0.72,
+   "ti.long": 0.85,
+   "ti.new": 0.02,
+   "ti.weeks": 0.13,
+   "ti.night": 0.13,
+   "ti.worsening": 0.25,
+   "on.gradual": 0.88,
+   "on.sudden": 0.03,
+   "on.lift": 0.02,
+   "sp.both": 0.6,
+   "sp.buttock": 0.65,
+   "sp.backthigh": 0.55,
+   "sp.belowknee": 0.55,
+   "sp.none": 0.1,
+   "fe.heavy": 0.5,
+   "fe.numb": 0.38,
+   "fe.tingle": 0.38,
+   "fe.weak": 0.4,
+   "si.legraise": 0.1,
+   "ge.unsteady": 0.28,
+   "ge.bladder": 0.02,
+   "ge.bothlegs": 0.1
+  },
+  "tests": [
+   {
+    "t": "Leg pain comes with walking or standing and eases with sitting or bending",
+    "x": "self",
+    "sens": 0.82,
+    "spec": 0.78,
+    "src": 0
+   },
+   {
+    "t": "Score of 7 or more on a stenosis checklist",
+    "x": "clinic",
+    "sens": 0.93,
+    "spec": 0.72,
+    "src": 0
+   }
+  ],
+  "urgent": 1,
+  "why": "With age the canal around the leg nerves has become tight, and standing or walking squeezes it more. Sitting or leaning forward opens it, which is why a shopping cart or bike often feels fine.",
+  "time": [
+   8,
+   104
+  ],
+  "helps": [
+   [
+    "strong_slow",
+    0.35,
+    "moderate"
+   ],
+   [
+    "mobil_hands",
+    0.3,
+    "moderate"
+   ],
+   [
+    "aerobic",
+    0.35,
+    "moderate"
+   ],
+   [
+    "teach",
+    0.3,
+    "moderate"
+   ],
+   [
+    "walk",
+    0.25,
+    "moderate"
+   ],
+   [
+    "habit",
+    0.2,
+    "weak"
+   ],
+   [
+    "injection",
+    0.05,
+    "against"
+   ],
+   [
+    "surgery",
+    0.5,
+    "moderate"
+   ],
+   [
+    "brace",
+    0.05,
+    "weak"
+   ],
+   [
+    "antiinf",
+    0.1,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Long standing upright",
+   "Many back bends"
+  ],
+  "knock": [
+   [
+    "mus:gluteus_medius",
+    "weak",
+    0.25,
+    "weak"
+   ],
+   [
+    "mus:gluteus_maximus",
+    "weak",
+    0.3,
+    "weak"
+   ],
+   [
+    "mus:soleus",
+    "lessuse",
+    0.3,
+    "weak"
+   ],
+   [
+    "nrv:l5",
+    "numb",
+    0.3,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "lb_slip_wear",
+   "lb_ext",
+   "Poor leg blood flow",
+   "Hip osteoarthritis"
+  ],
+  "src": [
+   [
+    "Does this older adult with lower extremity pain have the clinical syndrome of lumbar spinal stenosis? 2010",
+    "https://pubmed.ncbi.nlm.nih.gov/21156951/"
+   ],
+   [
+    "Non-operative treatment for lumbar spinal stenosis with neurogenic claudication: an updated systematic review, 2022",
+    "https://pubmed.ncbi.nlm.nih.gov/35046008/"
+   ]
+  ]
+ },
+ {
+  "id": "lb_slip_wear",
+  "n": "Back bone slid forward from wear",
+  "med": "Degenerative spondylolisthesis",
+  "area": "lowback",
+  "st": [
+   "jnt:lumbar_facet",
+   "dsc:l4l5",
+   "lig:flavum",
+   "mus:multifidus_lumborum"
+  ],
+  "kind": "joint",
+  "freq": 13,
+  "who": {
+   "child": 0.0,
+   "teen": 0.01,
+   "young": 0.04,
+   "mid": 0.45,
+   "fifty": 1.7,
+   "old": 2.9,
+   "f": 1.9
+  },
+  "risk": {
+   "ge.heavy": 1.4,
+   "ge.diabetes": 1.3,
+   "ge.menopause": 1.5
+  },
+  "where": {
+   "lower-back": 0.72,
+   "spinelow": 0.4,
+   "gluteal-maximus": 0.4,
+   "hamstring-biceps-femoris": 0.2,
+   "calves": 0.15
+  },
+  "f": {
+   "wo.stand": 0.7,
+   "wo.walkfar": 0.55,
+   "wo.walk": 0.42,
+   "wo.arch": 0.52,
+   "wo.risechair": 0.6,
+   "wo.sit": 0.18,
+   "wo.bend": 0.35,
+   "wo.lift": 0.45,
+   "wo.rollbed": 0.4,
+   "wo.cough": 0.06,
+   "be.sitbend": 0.5,
+   "be.lie": 0.55,
+   "be.standwalk": 0.05,
+   "ti.long": 0.88,
+   "ti.new": 0.02,
+   "ti.weeks": 0.1,
+   "ti.comesgoes": 0.35,
+   "ti.distance": 0.25,
+   "ti.endday": 0.45,
+   "ti.mornshort": 0.4,
+   "on.gradual": 0.87,
+   "on.lift": 0.04,
+   "on.sudden": 0.04,
+   "sp.buttock": 0.5,
+   "sp.backthigh": 0.38,
+   "sp.belowknee": 0.28,
+   "sp.both": 0.4,
+   "sp.none": 0.3,
+   "fe.ache": 0.75,
+   "fe.giveway": 0.3,
+   "fe.catch": 0.22,
+   "fe.heavy": 0.3,
+   "fe.numb": 0.18
+  },
+  "tests": [
+   {
+    "t": "A step can be felt between the spines of the low back bones",
+    "x": "clinic",
+    "sens": 0.6,
+    "spec": 0.87,
+    "src": 1
+   }
+  ],
+  "urgent": 1,
+  "why": "Worn small joints have let one back bone slide forward a little. It is common with age and rarely gets much worse, and strength and fitness often help.",
+  "time": [
+   8,
+   104
+  ],
+  "helps": [
+   [
+    "strong_slow",
+    0.35,
+    "moderate"
+   ],
+   [
+    "control",
+    0.35,
+    "moderate"
+   ],
+   [
+    "aerobic",
+    0.3,
+    "moderate"
+   ],
+   [
+    "teach",
+    0.3,
+    "moderate"
+   ],
+   [
+    "walk",
+    0.2,
+    "weak"
+   ],
+   [
+    "weight",
+    0.15,
+    "weak"
+   ],
+   [
+    "injection",
+    0.05,
+    "weak"
+   ],
+   [
+    "surgery",
+    0.4,
+    "moderate"
+   ],
+   [
+    "brace",
+    0.1,
+    "weak"
+   ],
+   [
+    "manip",
+    -0.05,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Repeated heavy arching of the back"
+  ],
+  "knock": [
+   [
+    "mus:multifidus_lumborum",
+    "weak",
+    0.45,
+    "moderate"
+   ],
+   [
+    "lb_stenosis",
+    "raises",
+    0.5,
+    "moderate"
+   ],
+   [
+    "mus:gluteus_maximus",
+    "weak",
+    0.25,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "lb_stenosis",
+   "lb_facet",
+   "lb_scoli_adult"
+  ],
+  "src": [
+   [
+    "Evidence-based clinical guideline for the diagnosis and treatment of degenerative lumbar spondylolisthesis, 2016",
+    "https://pubmed.ncbi.nlm.nih.gov/26681351/"
+   ],
+   [
+    "Clinical tests to diagnose lumbar spondylolysis and spondylolisthesis: a systematic review, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/25797410/"
+   ]
+  ]
+ },
+ {
+  "id": "lb_spondylolysis",
+  "n": "Stress crack in a young back",
+  "med": "Active lumbar spondylolysis, pars stress fracture",
+  "area": "lowback",
+  "st": [
+   "bon:l5_pars",
+   "mus:multifidus_lumborum",
+   "jnt:lumbar_facet"
+  ],
+  "kind": "bone",
+  "freq": 4,
+  "who": {
+   "child": 2,
+   "teen": 9,
+   "young": 1.3,
+   "mid": 0.15,
+   "fifty": 0.05,
+   "old": 0.03,
+   "f": 0.65
+  },
+  "risk": {
+   "wh.dancer": 6,
+   "wh.kicker": 2.5,
+   "wh.thrower": 3,
+   "wh.racket": 2,
+   "wh.lifter": 1.8,
+   "wh.jumper": 2,
+   "wh.swimmer": 1.5,
+   "ge.badeating": 2,
+   "ge.missedperiods": 2
+  },
+  "where": {
+   "lower-back": 0.8,
+   "spinelow": 0.32,
+   "sacrum": 0.2,
+   "gluteal-maximus": 0.1
+  },
+  "f": {
+   "on.gradual": 0.65,
+   "on.load": 0.5,
+   "on.repeat": 0.4,
+   "on.sudden": 0.13,
+   "on.fall": 0.04,
+   "on.lift": 0.06,
+   "ti.new": 0.15,
+   "ti.weeks": 0.57,
+   "ti.long": 0.28,
+   "ti.worsening": 0.35,
+   "ti.nextday": 0.45,
+   "ti.minutes": 0.3,
+   "ti.mornshort": 0.1,
+   "ti.night": 0.1,
+   "sp.finger": 0.62,
+   "sp.none": 0.75,
+   "sp.both": 0.3,
+   "sp.buttock": 0.15,
+   "sp.belowknee": 0.02,
+   "wo.arch": 0.78,
+   "wo.run": 0.62,
+   "wo.jump": 0.6,
+   "wo.twisttrunk": 0.5,
+   "wo.kick": 0.3,
+   "wo.oneleg": 0.3,
+   "wo.bend": 0.22,
+   "wo.sit": 0.15,
+   "wo.cough": 0.05,
+   "wo.stand": 0.35,
+   "be.rest": 0.8,
+   "be.move": 0.1,
+   "fe.sharp": 0.5
+  },
+  "tests": [
+   {
+    "t": "Standing on one leg and leaning back hurts (a poor test)",
+    "x": "self",
+    "sens": 0.55,
+    "spec": 0.25,
+    "src": 2
+   }
+  ],
+  "urgent": 1,
+  "why": "Repeated arching and turning in sport has stressed a thin bridge of bone. With a real break from the sport it usually calms down, and most young people get back to it.",
+  "time": [
+   10,
+   30
+  ],
+  "helps": [
+   [
+    "load_less",
+    0.6,
+    "moderate"
+   ],
+   [
+    "rest_short",
+    0.4,
+    "moderate"
+   ],
+   [
+    "load_plan",
+    0.6,
+    "moderate"
+   ],
+   [
+    "control",
+    0.4,
+    "weak"
+   ],
+   [
+    "strong_slow",
+    0.4,
+    "weak"
+   ],
+   [
+    "teach",
+    0.3,
+    "expert"
+   ],
+   [
+    "brace",
+    0.15,
+    "weak"
+   ],
+   [
+    "doctor",
+    0.5,
+    "expert"
+   ],
+   [
+    "surgery",
+    0.1,
+    "weak"
+   ],
+   [
+    "fuel",
+    0.15,
+    "expert"
+   ],
+   [
+    "manip",
+    -0.1,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Sport through the pain in the first months",
+   "Back bends, serves and heavy lifts overhead until it is calm"
+  ],
+  "knock": [
+   [
+    "mus:multifidus_lumborum",
+    "weak",
+    0.3,
+    "weak"
+   ],
+   [
+    "mus:long_head_of_biceps_femoris",
+    "tight",
+    0.4,
+    "moderate"
+   ],
+   [
+    "lb_slip_old",
+    "raises",
+    0.3,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "lb_ext",
+   "lb_teen",
+   "lb_facet",
+   "lb_sacral_stress"
+  ],
+  "src": [
+   [
+    "Physical examination findings in adolescent patients with early-stage spondylolysis: cohort study, 2021",
+    "https://pubmed.ncbi.nlm.nih.gov/34966868/"
+   ],
+   [
+    "Nonoperative treatment of spondylolysis and grade I spondylolisthesis in children and young adults: meta-analysis, 2009",
+    "https://pubmed.ncbi.nlm.nih.gov/19352240/"
+   ],
+   [
+    "Clinical tests to diagnose lumbar spondylolysis and spondylolisthesis: a systematic review, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/25797410/"
+   ]
+  ]
+ },
+ {
+  "id": "lb_slip_old",
+  "n": "Old crack with a slid back bone",
+  "med": "Isthmic spondylolisthesis",
+  "area": "lowback",
+  "st": [
+   "bon:l5_pars",
+   "dsc:l5s1",
+   "mus:multifidus_lumborum",
+   "nrv:l5"
+  ],
+  "kind": "bone",
+  "freq": 7,
+  "who": {
+   "child": 0.1,
+   "teen": 0.7,
+   "young": 1.1,
+   "mid": 1.5,
+   "fifty": 1.1,
+   "old": 0.5,
+   "f": 0.75
+  },
+  "risk": {
+   "wh.dancer": 2.5,
+   "wh.lifter": 1.3,
+   "ge.family": 2.5,
+   "wh.manual": 1.3
+  },
+  "where": {
+   "spinelow": 0.55,
+   "lower-back": 0.6,
+   "sacrum": 0.35,
+   "gluteal-maximus": 0.25,
+   "hamstring-biceps-femoris": 0.15
+  },
+  "f": {
+   "ti.long": 0.9,
+   "ti.new": 0.02,
+   "ti.weeks": 0.08,
+   "ti.comesgoes": 0.5,
+   "ti.before": 0.6,
+   "ti.endday": 0.42,
+   "ti.nextday": 0.45,
+   "ti.night": 0.1,
+   "on.gradual": 0.7,
+   "on.child": 0.15,
+   "on.lift": 0.08,
+   "on.sudden": 0.04,
+   "on.load": 0.3,
+   "wo.stand": 0.65,
+   "wo.arch": 0.66,
+   "wo.lift": 0.55,
+   "wo.run": 0.4,
+   "wo.walkfar": 0.35,
+   "wo.jump": 0.35,
+   "wo.sit": 0.25,
+   "wo.bend": 0.3,
+   "wo.cough": 0.08,
+   "be.sitbend": 0.35,
+   "be.lie": 0.5,
+   "be.rest": 0.6,
+   "sp.buttock": 0.4,
+   "sp.backthigh": 0.3,
+   "sp.belowknee": 0.22,
+   "sp.none": 0.45,
+   "si.dent": 0.1,
+   "fe.tight": 0.5,
+   "fe.tingle": 0.18,
+   "fe.giveway": 0.13
+  },
+  "tests": [
+   {
+    "t": "A step can be felt between the spines of the low back bones",
+    "x": "clinic",
+    "sens": 0.6,
+    "spec": 0.87,
+    "src": 0
+   }
+  ],
+  "urgent": 1,
+  "why": "A crack from the teenage years never closed and the bone slid forward a little. Many people never notice it, and strong trunk muscles usually keep it steady.",
+  "time": [
+   8,
+   52
+  ],
+  "helps": [
+   [
+    "strong_slow",
+    0.4,
+    "moderate"
+   ],
+   [
+    "control",
+    0.45,
+    "moderate"
+   ],
+   [
+    "load_plan",
+    0.35,
+    "weak"
+   ],
+   [
+    "teach",
+    0.35,
+    "moderate"
+   ],
+   [
+    "aerobic",
+    0.25,
+    "weak"
+   ],
+   [
+    "stretch",
+    0.1,
+    "weak"
+   ],
+   [
+    "brace",
+    0.1,
+    "weak"
+   ],
+   [
+    "injection",
+    0.1,
+    "weak"
+   ],
+   [
+    "surgery",
+    0.35,
+    "moderate"
+   ],
+   [
+    "manip",
+    -0.1,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Heavy loads with an arched back on a sore day"
+  ],
+  "knock": [
+   [
+    "mus:multifidus_lumborum",
+    "weak",
+    0.4,
+    "moderate"
+   ],
+   [
+    "mus:long_head_of_biceps_femoris",
+    "tight",
+    0.4,
+    "moderate"
+   ],
+   [
+    "nrv:l5",
+    "sore",
+    0.25,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "lb_ext",
+   "lb_disc",
+   "lb_slip_wear",
+   "lb_facet"
+  ],
+  "src": [
+   [
+    "Clinical tests to diagnose lumbar spondylolysis and spondylolisthesis: a systematic review, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/25797410/"
+   ],
+   [
+    "Nonoperative treatment of spondylolysis and grade I spondylolisthesis in children and young adults: meta-analysis, 2009",
+    "https://pubmed.ncbi.nlm.nih.gov/19352240/"
+   ]
+  ]
+ },
+ {
+  "id": "lb_scoli_adult",
+  "n": "Sideways curve with back pain, adult",
+  "med": "Adult degenerative scoliosis",
+  "area": "lowback",
+  "st": [
+   "jnt:lumbar_facet",
+   "dsc:l3l4",
+   "dsc:l4l5",
+   "mus:multifidus_lumborum",
+   "mus:quadratus_lumborum"
+  ],
+  "kind": "joint",
+  "freq": 7,
+  "who": {
+   "child": 0.0,
+   "teen": 0.02,
+   "young": 0.08,
+   "mid": 0.4,
+   "fifty": 1.5,
+   "old": 3,
+   "f": 1.8
+  },
+  "risk": {
+   "ge.thinbones": 2,
+   "ge.menopause": 1.6,
+   "ge.family": 1.5
+  },
+  "where": {
+   "lower-back": 0.75,
+   "spinelow": 0.35,
+   "gluteal-maximus": 0.35,
+   "back-lats": 0.15,
+   "quad-rectus-femoris": 0.12
+  },
+  "f": {
+   "si.hump": 0.62,
+   "si.shape": 0.45,
+   "si.legshort": 0.28,
+   "ti.long": 0.94,
+   "ti.new": 0.01,
+   "ti.weeks": 0.05,
+   "ti.endday": 0.6,
+   "ti.worsewith": 0.6,
+   "ti.worsening": 0.2,
+   "ti.night": 0.13,
+   "on.gradual": 0.85,
+   "on.child": 0.15,
+   "on.lift": 0.02,
+   "on.sudden": 0.02,
+   "wo.stand": 0.75,
+   "wo.walkfar": 0.55,
+   "wo.walk": 0.42,
+   "wo.arch": 0.35,
+   "wo.sit": 0.25,
+   "wo.lift": 0.45,
+   "wo.cough": 0.04,
+   "be.lie": 0.65,
+   "be.sitbend": 0.4,
+   "be.support": 0.3,
+   "be.standwalk": 0.05,
+   "sp.none": 0.3,
+   "sp.buttock": 0.42,
+   "sp.frontthigh": 0.25,
+   "sp.belowknee": 0.22,
+   "fe.ache": 0.8,
+   "fe.heavy": 0.4,
+   "si.short": 0.45
+  },
+  "tests": [],
+  "urgent": 1,
+  "why": "Uneven wear with age, sometimes on top of an old curve, lets the spine lean to one side. The muscles tire from holding it, so strength and rest breaks help more than trying to straighten it.",
+  "time": [
+   12,
+   104
+  ],
+  "helps": [
+   [
+    "strong_slow",
+    0.3,
+    "weak"
+   ],
+   [
+    "endur",
+    0.3,
+    "weak"
+   ],
+   [
+    "aerobic",
+    0.25,
+    "weak"
+   ],
+   [
+    "teach",
+    0.3,
+    "expert"
+   ],
+   [
+    "walk",
+    0.2,
+    "weak"
+   ],
+   [
+    "brace",
+    0.1,
+    "weak"
+   ],
+   [
+    "antiinf",
+    0.15,
+    "weak"
+   ],
+   [
+    "injection",
+    0.1,
+    "weak"
+   ],
+   [
+    "surgery",
+    0.35,
+    "moderate"
+   ],
+   [
+    "insole",
+    0.0,
+    "weak"
+   ],
+   [
+    "posture_vary",
+    0.05,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Long standing without a pause"
+  ],
+  "knock": [
+   [
+    "mus:multifidus_lumborum",
+    "weak",
+    0.4,
+    "moderate"
+   ],
+   [
+    "mus:quadratus_lumborum",
+    "overload",
+    0.4,
+    "weak"
+   ],
+   [
+    "lb_stenosis",
+    "raises",
+    0.3,
+    "moderate"
+   ],
+   [
+    "jnt:hip",
+    "overload",
+    0.2,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "lb_slip_wear",
+   "lb_stenosis",
+   "lb_morning",
+   "lb_compress"
+  ],
+  "src": [
+   [
+    "Adult spinal deformity: a comprehensive review of current advances and future directions, 2022",
+    "https://pubmed.ncbi.nlm.nih.gov/36274246/"
+   ]
+  ]
+ },
+ {
+  "id": "lb_compress",
+  "n": "Crushed low back bone from thin bones",
+  "med": "Lumbar or thoracolumbar osteoporotic compression fracture",
+  "area": "lowback",
+  "st": [
+   "bon:lumbar_vertebra",
+   "bon:l1",
+   "mus:multifidus_lumborum",
+   "mus:iliocostalis_lumborum"
+  ],
+  "kind": "bone",
+  "freq": 8,
+  "who": {
+   "child": 0.0,
+   "teen": 0.02,
+   "young": 0.04,
+   "mid": 0.15,
+   "fifty": 1.1,
+   "old": 4,
+   "f": 2.2
+  },
+  "risk": {
+   "ge.thinbones": 8,
+   "ge.steroid": 6,
+   "ge.menopause": 1.8,
+   "ge.smoke": 1.4,
+   "ge.cancer": 1.6,
+   "ge.badeating": 1.3
+  },
+  "where": {
+   "spinelow": 0.72,
+   "trap-lower": 0.4,
+   "lower-back": 0.48,
+   "flank": 0.2
+  },
+  "f": {
+   "ti.new": 0.5,
+   "ti.weeks": 0.4,
+   "ti.long": 0.1,
+   "ti.constant": 0.32,
+   "ti.night": 0.35,
+   "ti.nightturn": 0.55,
+   "ti.improving": 0.3,
+   "ti.before": 0.13,
+   "ti.mornshort": 0.15,
+   "on.sudden": 0.42,
+   "on.fall": 0.33,
+   "on.lift": 0.27,
+   "on.gradual": 0.08,
+   "on.posture": 0.02,
+   "fe.severe": 0.55,
+   "fe.sharp": 0.72,
+   "fe.stiff": 0.3,
+   "sp.ribs": 0.22,
+   "sp.belly": 0.12,
+   "sp.finger": 0.5,
+   "sp.belowknee": 0.02,
+   "si.bony": 0.66,
+   "si.hump": 0.3,
+   "wo.rollbed": 0.8,
+   "wo.risechair": 0.78,
+   "wo.stand": 0.6,
+   "wo.walk": 0.5,
+   "wo.sit": 0.42,
+   "wo.cough": 0.4,
+   "wo.bend": 0.55,
+   "be.lie": 0.62,
+   "be.move": 0.06,
+   "ge.weightloss": 0.02
+  },
+  "tests": [
+   {
+    "t": "A tap with the closed fist on the spine gives sharp pain",
+    "x": "clinic",
+    "sens": 0.76,
+    "spec": 0.82,
+    "src": 1
+   },
+   {
+    "t": "Lifting the head from lying gives strong midline pain",
+    "x": "self",
+    "sens": 0.92,
+    "spec": 0.86,
+    "src": 1
+   }
+  ],
+  "urgent": 2,
+  "why": "A weakened back bone gave in, sometimes just from bending or a small fall. The pain usually eases over weeks, and treating the thin bones lowers the chance of the next one.",
+  "time": [
+   6,
+   16
+  ],
+  "helps": [
+   [
+    "doctor",
+    0.6,
+    "expert"
+   ],
+   [
+    "medicine",
+    0.6,
+    "strong"
+   ],
+   [
+    "walk",
+    0.3,
+    "weak"
+   ],
+   [
+    "strong_light",
+    0.3,
+    "weak"
+   ],
+   [
+    "control",
+    0.35,
+    "moderate"
+   ],
+   [
+    "painkill",
+    0.25,
+    "weak"
+   ],
+   [
+    "antiinf",
+    0.2,
+    "weak"
+   ],
+   [
+    "brace",
+    0.15,
+    "weak"
+   ],
+   [
+    "heat",
+    0.15,
+    "weak"
+   ],
+   [
+    "surgery",
+    0.05,
+    "against"
+   ],
+   [
+    "manip",
+    -0.6,
+    "expert"
+   ],
+   [
+    "rest_short",
+    0.05,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Lifting with a bent back",
+   "Sit-ups and deep bends",
+   "A quick thrust on the spine"
+  ],
+  "knock": [
+   [
+    "mus:iliocostalis_lumborum",
+    "overload",
+    0.45,
+    "moderate"
+   ],
+   [
+    "up_compress",
+    "raises",
+    0.5,
+    "strong"
+   ],
+   [
+    "jnt:thoracic_spine",
+    "stiff",
+    0.3,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "lb_acute",
+   "lb_tumour",
+   "lb_strain_es",
+   "lb_kidstone"
+  ],
+  "src": [
+   [
+    "Red flags to screen for vertebral fracture in people presenting with low back pain, Cochrane review, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/37615643/"
+   ],
+   [
+    "Diagnostic accuracy of the head elevation test for vertebral compression fractures in older adults with back pain, 2026",
+    "https://pubmed.ncbi.nlm.nih.gov/41091674/"
+   ],
+   [
+    "Percutaneous vertebroplasty for osteoporotic vertebral compression fracture, Cochrane review, 2018",
+    "https://pubmed.ncbi.nlm.nih.gov/29618171/"
+   ]
+  ]
+ },
+ {
+  "id": "lb_bigfracture",
+  "n": "Broken back after a hard accident",
+  "med": "Traumatic lumbar or thoracolumbar fracture",
+  "area": "lowback",
+  "st": [
+   "bon:lumbar_vertebra",
+   "bon:l1",
+   "nrv:cauda_equina",
+   "mus:multifidus_lumborum"
+  ],
+  "kind": "bone",
+  "freq": 0.6,
+  "who": {
+   "child": 0.5,
+   "teen": 1.2,
+   "young": 1.5,
+   "mid": 1.1,
+   "fifty": 0.9,
+   "old": 0.8,
+   "f": 0.6
+  },
+  "risk": {
+   "wh.contact": 2,
+   "ge.thinbones": 3,
+   "wh.manual": 1.5
+  },
+  "where": {
+   "spinelow": 0.8,
+   "lower-back": 0.5,
+   "spinemid": 0.25
+  },
+  "f": {
+   "on.fall": 0.95,
+   "on.sudden": 0.03,
+   "on.gradual": 0.01,
+   "on.lift": 0.02,
+   "on.pop": 0.3,
+   "ti.new": 0.88,
+   "ti.weeks": 0.11,
+   "ti.long": 0.01,
+   "ti.constant": 0.6,
+   "ti.improving": 0.1,
+   "fe.severe": 0.8,
+   "fe.sharp": 0.75,
+   "fe.numb": 0.15,
+   "fe.weak": 0.2,
+   "si.bony": 0.8,
+   "si.bruise": 0.35,
+   "si.swell": 0.25,
+   "si.noload": 0.4,
+   "wo.everything": 0.7,
+   "wo.rollbed": 0.88,
+   "wo.risechair": 0.85,
+   "be.lie": 0.5,
+   "be.move": 0.02,
+   "ge.bothlegs": 0.12,
+   "ge.bladder": 0.08,
+   "ge.saddle": 0.06,
+   "sp.finger": 0.5
+  },
+  "tests": [],
+  "urgent": 3,
+  "why": "A strong blow can break a back bone. Lie still, do not twist and get emergency help, above all when the legs feel weak or numb.",
+  "time": [
+   8,
+   26
+  ],
+  "helps": [
+   [
+    "emergency",
+    0.9,
+    "expert"
+   ],
+   [
+    "protect",
+    0.6,
+    "expert"
+   ],
+   [
+    "brace",
+    0.3,
+    "moderate"
+   ],
+   [
+    "surgery",
+    0.5,
+    "moderate"
+   ],
+   [
+    "painkill",
+    0.3,
+    "weak"
+   ],
+   [
+    "strong_light",
+    0.3,
+    "weak"
+   ],
+   [
+    "walk",
+    0.3,
+    "weak"
+   ],
+   [
+    "manip",
+    -1.0,
+    "expert"
+   ],
+   [
+    "massage_hands",
+    -0.5,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Moving or being lifted without trained help"
+  ],
+  "knock": [
+   [
+    "nrv:cauda_equina",
+    "numb",
+    0.15,
+    "moderate"
+   ],
+   [
+    "mus:multifidus_lumborum",
+    "weak",
+    0.6,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "lb_compress",
+   "lb_acute",
+   "lb_strain_es"
+  ],
+  "src": [
+   [
+    "Red flags to screen for malignancy and fracture in patients with low back pain: systematic review, 2013",
+    "https://pubmed.ncbi.nlm.nih.gov/24335669/"
+   ]
+  ]
+ },
+ {
+  "id": "lb_kiss",
+  "n": "Touching spines at the back",
+  "med": "Interspinous bursitis, Baastrup disease",
+  "area": "lowback",
+  "st": [
+   "bur:interspinous",
+   "lig:interspinous",
+   "bon:lumbar_spinous_process"
+  ],
+  "kind": "bursa",
+  "freq": 3,
+  "who": {
+   "child": 0.0,
+   "teen": 0.1,
+   "young": 0.2,
+   "mid": 0.6,
+   "fifty": 1.4,
+   "old": 2.4
+  },
+  "risk": {
+   "wh.dancer": 2,
+   "ge.heavy": 1.3
+  },
+  "where": {
+   "spinelow": 0.9,
+   "lower-back": 0.25
+  },
+  "f": {
+   "sp.finger": 0.72,
+   "sp.none": 0.8,
+   "sp.buttock": 0.05,
+   "sp.belowknee": 0.01,
+   "si.bony": 0.72,
+   "wo.arch": 0.82,
+   "wo.press": 0.85,
+   "wo.stand": 0.6,
+   "wo.lieonit": 0.4,
+   "wo.sit": 0.1,
+   "wo.bend": 0.12,
+   "wo.cough": 0.05,
+   "wo.twisttrunk": 0.2,
+   "be.sitbend": 0.7,
+   "be.standwalk": 0.05,
+   "on.gradual": 0.85,
+   "on.sudden": 0.04,
+   "on.lift": 0.03,
+   "ti.long": 0.82,
+   "ti.new": 0.03,
+   "ti.weeks": 0.15,
+   "ti.night": 0.1,
+   "fe.sharp": 0.4,
+   "fe.ache": 0.65,
+   "si.hump": 0.06,
+   "ge.fever": 0.01
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "With age or a deep hollow in the back, the bony tips of the spine can touch and get sore. On scans this is common and often painless, so the finding alone proves little.",
+  "time": [
+   4,
+   26
+  ],
+  "helps": [
+   [
+    "control",
+    0.25,
+    "expert"
+   ],
+   [
+    "strong_slow",
+    0.25,
+    "expert"
+   ],
+   [
+    "habit",
+    0.2,
+    "expert"
+   ],
+   [
+    "teach",
+    0.3,
+    "expert"
+   ],
+   [
+    "antiinf",
+    0.2,
+    "weak"
+   ],
+   [
+    "injection",
+    0.25,
+    "weak"
+   ],
+   [
+    "heat",
+    0.1,
+    "expert"
+   ],
+   [
+    "surgery",
+    0.05,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Lying flat on a hard floor",
+   "Repeated arching"
+  ],
+  "knock": [
+   [
+    "mus:iliocostalis_lumborum",
+    "tight",
+    0.2,
+    "weak"
+   ],
+   [
+    "mus:multifidus_lumborum",
+    "weak",
+    0.2,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "lb_ext",
+   "lb_facet",
+   "lb_compress"
+  ],
+  "src": [
+   [
+    "Lumbar interspinous bursitis (Baastrup disease) in a symptomatic population: prevalence on MRI, 2008",
+    "https://pubmed.ncbi.nlm.nih.gov/18379391/"
+   ]
+  ]
+ },
+ {
+  "id": "lb_strain_es",
+  "n": "Strained long back muscle",
+  "med": "Lumbar erector spinae strain",
+  "area": "lowback",
+  "st": [
+   "mus:iliocostalis_lumborum",
+   "mus:longissimus_thoracis",
+   "mus:multifidus_lumborum"
+  ],
+  "kind": "muscle",
+  "freq": 24,
+  "who": {
+   "child": 0.1,
+   "teen": 0.8,
+   "young": 1.5,
+   "mid": 1.25,
+   "fifty": 0.8,
+   "old": 0.4,
+   "f": 0.8
+  },
+  "risk": {
+   "wh.lifter": 2,
+   "wh.manual": 1.9,
+   "wh.rower": 1.8,
+   "wh.contact": 1.5,
+   "wh.parent": 1.3
+  },
+  "where": {
+   "lower-back": 0.88,
+   "trap-lower": 0.2,
+   "back-lats": 0.12
+  },
+  "f": {
+   "on.lift": 0.58,
+   "on.twist": 0.25,
+   "on.load": 0.35,
+   "on.sudden": 0.08,
+   "on.gradual": 0.05,
+   "on.pop": 0.13,
+   "on.woke": 0.06,
+   "on.posture": 0.04,
+   "ti.new": 0.85,
+   "ti.weeks": 0.14,
+   "ti.long": 0.01,
+   "ti.before": 0.3,
+   "ti.improving": 0.6,
+   "ti.night": 0.12,
+   "ti.constant": 0.05,
+   "sp.none": 0.82,
+   "sp.finger": 0.35,
+   "sp.buttock": 0.06,
+   "sp.both": 0.15,
+   "sp.belowknee": 0.01,
+   "si.muscle": 0.85,
+   "si.resist": 0.7,
+   "si.stretchhurt": 0.72,
+   "si.bony": 0.04,
+   "si.bruise": 0.1,
+   "si.swell": 0.15,
+   "wo.press": 0.75,
+   "wo.bend": 0.65,
+   "wo.lift": 0.75,
+   "wo.sit": 0.22,
+   "wo.arch": 0.3,
+   "wo.cough": 0.22,
+   "wo.rollbed": 0.35,
+   "fe.tight": 0.6
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "Some fibres of a long back muscle were overstretched or tired out under load. Muscle heals well, mostly within a few weeks, and light movement helps.",
+  "time": [
+   1,
+   6
+  ],
+  "helps": [
+   [
+    "watch",
+    0.6,
+    "moderate"
+   ],
+   [
+    "load_plan",
+    0.45,
+    "weak"
+   ],
+   [
+    "walk",
+    0.3,
+    "moderate"
+   ],
+   [
+    "heat",
+    0.35,
+    "moderate"
+   ],
+   [
+    "strong_slow",
+    0.4,
+    "weak"
+   ],
+   [
+    "antiinf",
+    0.2,
+    "weak"
+   ],
+   [
+    "massage_hands",
+    0.15,
+    "weak"
+   ],
+   [
+    "teach",
+    0.3,
+    "moderate"
+   ],
+   [
+    "stretch",
+    0.1,
+    "weak"
+   ],
+   [
+    "brace",
+    0.0,
+    "against"
+   ],
+   [
+    "rest_short",
+    -0.1,
+    "moderate"
+   ]
+  ],
+  "avoid": [
+   "Heavy pulls from the floor until light ones are free of pain"
+  ],
+  "knock": [
+   [
+    "mus:iliocostalis_lumborum",
+    "weak",
+    0.4,
+    "moderate"
+   ],
+   [
+    "mus:gluteus_maximus",
+    "overload",
+    0.15,
+    "weak"
+   ],
+   [
+    "mus:quadratus_lumborum",
+    "overload",
+    0.2,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "lb_acute",
+   "lb_disc_new",
+   "lb_strain_ql",
+   "lb_sore"
+  ],
+  "src": [
+   [
+    "Superficial heat or cold for low back pain, Cochrane review, 2006",
+    "https://pubmed.ncbi.nlm.nih.gov/16437495/"
+   ],
+   [
+    "The clinical course of acute, subacute and persistent low back pain: a systematic review and meta-analysis, 2024",
+    "https://pubmed.ncbi.nlm.nih.gov/38253366/"
+   ]
+  ]
+ },
+ {
+  "id": "lb_strain_ql",
+  "n": "Strained muscle beside the low spine",
+  "med": "Quadratus lumborum strain",
+  "area": "lowback",
+  "st": [
+   "mus:quadratus_lumborum",
+   "mus:iliocostalis_lumborum"
+  ],
+  "kind": "muscle",
+  "freq": 7,
+  "who": {
+   "child": 0.1,
+   "teen": 0.7,
+   "young": 1.4,
+   "mid": 1.25,
+   "fifty": 0.9,
+   "old": 0.5,
+   "f": 1.0
+  },
+  "risk": {
+   "wh.lifter": 1.8,
+   "wh.manual": 1.7,
+   "wh.racket": 1.8,
+   "wh.parent": 1.5,
+   "wh.rower": 1.4
+  },
+  "where": {
+   "lower-back": 0.72,
+   "flank": 0.52,
+   "back-lats": 0.22,
+   "gluteal-medius": 0.18
+  },
+  "f": {
+   "on.lift": 0.35,
+   "on.twist": 0.35,
+   "on.load": 0.35,
+   "on.sudden": 0.1,
+   "on.gradual": 0.13,
+   "on.repeat": 0.22,
+   "on.posture": 0.1,
+   "ti.new": 0.65,
+   "ti.weeks": 0.28,
+   "ti.long": 0.07,
+   "ti.improving": 0.5,
+   "sp.none": 0.68,
+   "sp.both": 0.05,
+   "sp.buttock": 0.2,
+   "sp.finger": 0.3,
+   "sp.belowknee": 0.01,
+   "sp.groin": 0.03,
+   "si.muscle": 0.82,
+   "si.resist": 0.55,
+   "si.stretchhurt": 0.72,
+   "wo.press": 0.7,
+   "wo.breath": 0.2,
+   "wo.cough": 0.32,
+   "wo.twisttrunk": 0.5,
+   "wo.lift": 0.62,
+   "wo.rollbed": 0.5,
+   "wo.bend": 0.32,
+   "wo.sit": 0.25,
+   "fe.cramp": 0.22,
+   "fe.tight": 0.6,
+   "ge.urine": 0.01,
+   "ge.fever": 0.01
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "The muscle between the lowest rib and the pelvis was strained, often by a side bend or a load carried on one side. It mostly settles within weeks.",
+  "time": [
+   1,
+   6
+  ],
+  "helps": [
+   [
+    "watch",
+    0.5,
+    "weak"
+   ],
+   [
+    "load_plan",
+    0.4,
+    "weak"
+   ],
+   [
+    "heat",
+    0.3,
+    "weak"
+   ],
+   [
+    "strong_slow",
+    0.4,
+    "weak"
+   ],
+   [
+    "hold",
+    0.3,
+    "weak"
+   ],
+   [
+    "stretch",
+    0.15,
+    "weak"
+   ],
+   [
+    "massage_hands",
+    0.15,
+    "weak"
+   ],
+   [
+    "walk",
+    0.25,
+    "weak"
+   ],
+   [
+    "needle",
+    0.1,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Heavy loads in one hand for a few weeks"
+  ],
+  "knock": [
+   [
+    "mus:quadratus_lumborum",
+    "weak",
+    0.4,
+    "weak"
+   ],
+   [
+    "mus:gluteus_medius",
+    "overload",
+    0.15,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "lb_strain_es",
+   "lb_kidstone",
+   "be_side",
+   "lb_trig"
+  ],
+  "src": []
+ },
+ {
+  "id": "lb_sore",
+  "n": "Sore back after hard training",
+  "med": "Delayed onset muscle soreness of the back",
+  "area": "lowback",
+  "st": [
+   "mus:iliocostalis_lumborum",
+   "mus:longissimus_thoracis",
+   "mus:multifidus_lumborum"
+  ],
+  "kind": "muscle",
+  "freq": 7,
+  "who": {
+   "child": 0.3,
+   "teen": 1.6,
+   "young": 1.9,
+   "mid": 1.0,
+   "fifty": 0.6,
+   "old": 0.3
+  },
+  "risk": {
+   "wh.lifter": 2.2,
+   "wh.rower": 2,
+   "wh.manual": 1.2,
+   "wh.contact": 1.4
+  },
+  "where": {
+   "lower-back": 0.85,
+   "trap-lower": 0.35,
+   "back-lats": 0.25
+  },
+  "f": {
+   "on.load": 0.92,
+   "on.lift": 0.1,
+   "on.sudden": 0.01,
+   "on.gradual": 0.06,
+   "on.pop": 0.01,
+   "on.woke": 0.4,
+   "ti.new": 0.98,
+   "ti.weeks": 0.02,
+   "ti.long": 0.0,
+   "ti.improving": 0.8,
+   "ti.nextday": 0.85,
+   "ti.warmsup": 0.65,
+   "ti.night": 0.04,
+   "ti.constant": 0.03,
+   "ti.worsening": 0.02,
+   "sp.both": 0.88,
+   "sp.wide": 0.75,
+   "sp.finger": 0.04,
+   "sp.none": 0.5,
+   "sp.many": 0.35,
+   "sp.buttock": 0.2,
+   "sp.belowknee": 0.01,
+   "fe.sharp": 0.06,
+   "fe.ache": 0.85,
+   "fe.stiff": 0.75,
+   "fe.severe": 0.02,
+   "si.muscle": 0.92,
+   "wo.press": 0.7,
+   "wo.bend": 0.6,
+   "wo.cough": 0.06,
+   "si.stretchhurt": 0.7,
+   "be.move": 0.6
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "The muscles did more than they were used to and are sore for a day or three. That is normal and a sign to build up a little more slowly.",
+  "time": [
+   0.5,
+   1
+  ],
+  "helps": [
+   [
+    "watch",
+    0.8,
+    "strong"
+   ],
+   [
+    "teach",
+    0.5,
+    "moderate"
+   ],
+   [
+    "walk",
+    0.2,
+    "weak"
+   ],
+   [
+    "massage_hands",
+    0.2,
+    "moderate"
+   ],
+   [
+    "press",
+    0.15,
+    "moderate"
+   ],
+   [
+    "cold",
+    0.1,
+    "weak"
+   ],
+   [
+    "stretch",
+    0.0,
+    "against"
+   ],
+   [
+    "load_plan",
+    0.3,
+    "moderate"
+   ],
+   [
+    "antiinf",
+    0.05,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "The same hard session again before the soreness is gone"
+  ],
+  "knock": [
+   [
+    "mus:iliocostalis_lumborum",
+    "weak",
+    0.25,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "lb_strain_es",
+   "lb_acute",
+   "lb_trig"
+  ],
+  "src": []
+ },
+ {
+  "id": "lb_trig",
+  "n": "Sore knots in the low back",
+  "med": "Myofascial trigger point pain, low back",
+  "area": "lowback",
+  "st": [
+   "mus:quadratus_lumborum",
+   "mus:iliocostalis_lumborum",
+   "mus:gluteus_medius"
+  ],
+  "kind": "muscle",
+  "freq": 20,
+  "who": {
+   "child": 0.1,
+   "teen": 0.5,
+   "young": 1.0,
+   "mid": 1.3,
+   "fifty": 1.1,
+   "old": 0.7,
+   "f": 1.2
+  },
+  "risk": {
+   "wh.desk": 1.3,
+   "wh.driver": 1.3,
+   "wh.manual": 1.2,
+   "wh.stander": 1.2
+  },
+  "where": {
+   "lower-back": 0.8,
+   "gluteal-medius": 0.25,
+   "flank": 0.22,
+   "gluteal-maximus": 0.22
+  },
+  "f": {
+   "fe.knot": 0.85,
+   "fe.tight": 0.75,
+   "fe.ache": 0.75,
+   "fe.sharp": 0.15,
+   "fe.severe": 0.04,
+   "si.muscle": 0.9,
+   "si.bony": 0.03,
+   "si.jumpy": 0.14,
+   "si.fullfree": 0.7,
+   "wo.press": 0.88,
+   "wo.cough": 0.02,
+   "wo.sit": 0.35,
+   "wo.bend": 0.25,
+   "wo.arch": 0.13,
+   "be.press": 0.68,
+   "be.heat": 0.55,
+   "be.stretch": 0.5,
+   "be.move": 0.45,
+   "on.gradual": 0.55,
+   "on.posture": 0.42,
+   "on.repeat": 0.3,
+   "on.lift": 0.06,
+   "on.sudden": 0.04,
+   "on.fall": 0.02,
+   "ti.new": 0.12,
+   "ti.weeks": 0.33,
+   "ti.long": 0.55,
+   "ti.stress": 0.5,
+   "ti.night": 0.08,
+   "sp.buttock": 0.35,
+   "sp.belowknee": 0.02,
+   "sp.finger": 0.5
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "A tender band in the muscle hurts when pressed and can send an ache nearby. What such knots really are is still debated, and strength and variety of movement last longer than pressing.",
+  "time": [
+   2,
+   12
+  ],
+  "helps": [
+   [
+    "press",
+    0.3,
+    "weak"
+   ],
+   [
+    "massage_hands",
+    0.3,
+    "weak"
+   ],
+   [
+    "needle",
+    0.25,
+    "weak"
+   ],
+   [
+    "heat",
+    0.2,
+    "weak"
+   ],
+   [
+    "stretch",
+    0.15,
+    "weak"
+   ],
+   [
+    "strong_slow",
+    0.35,
+    "moderate"
+   ],
+   [
+    "habit",
+    0.25,
+    "weak"
+   ],
+   [
+    "walk",
+    0.25,
+    "moderate"
+   ],
+   [
+    "teach",
+    0.25,
+    "weak"
+   ],
+   [
+    "injection",
+    0.1,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Pressing so hard that it bruises"
+  ],
+  "knock": [
+   [
+    "mus:quadratus_lumborum",
+    "tight",
+    0.3,
+    "weak"
+   ],
+   [
+    "mus:gluteus_medius",
+    "sore",
+    0.2,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "lb_strain_es",
+   "lb_flex",
+   "lb_facet",
+   "lb_strain_ql"
+  ],
+  "src": [
+   [
+    "Evidence for dry needling of trigger points associated with low back pain: systematic review and meta-analysis, 2018",
+    "https://pubmed.ncbi.nlm.nih.gov/28690077/"
+   ],
+   [
+    "Reliability of physical examination for diagnosis of myofascial trigger points: a systematic review, 2009",
+    "https://pubmed.ncbi.nlm.nih.gov/19158550/"
+   ]
+  ]
+ }
+]

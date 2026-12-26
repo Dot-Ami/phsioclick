@@ -1,0 +1,2395 @@
+[
+{
+"id": "g_neck_turn",
+"n": "Turn my head further without strain",
+"group": "mobility",
+"scope": [
+"mus:splenius_capitis",
+"mus:splenius_colli",
+"mus:semispinalis_colli",
+"mus:multifidus_colli",
+"mus:sternocleidomastoid",
+"mus:scalenus_anterior",
+"mus:scalenus_medius",
+"mus:scalenus_posterior",
+"mus:levator_scapulae",
+"jnt:cervical_spine"
+],
+"for": "drivers, desk workers and anyone who turns the whole body to look back",
+"needs": [
+[
+"m.neckturn",
+2,
+1.0
+],
+[
+"m.thorrot",
+2,
+0.4
+],
+[
+"s.neck",
+1,
+0.3
+]
+],
+"sign": "Chin nearly over the shoulder on both sides, same left and right",
+"weeks": [
+2,
+12
+],
+"path": [
+{
+"n": "Move",
+"aim": "10 slow turns, 3 times a day",
+"weeks": 1,
+"ex": [
+"head_turns",
+"chin_tuck"
+]
+},
+{
+"n": "Longer",
+"aim": "3 holds of 30 seconds a side",
+"weeks": 3,
+"ex": [
+"neck_tilt",
+"head_turns",
+"open_book"
+]
+},
+{
+"n": "Keep it",
+"aim": "Add strength at the end of the turn",
+"weeks": 3,
+"ex": [
+"chin_tuck",
+"band_row",
+"head_turns"
+]
+}
+],
+"dose": "Little and often, 2 to 5 minutes, 2 to 3 times a day",
+"mistakes": [
+"Pulling the head round with the hand",
+"Rolling the head backward in circles",
+"Going on when I get dizzy or the arm tingles"
+],
+"stirs": [
+[
+"cond:neck pain",
+1.2
+],
+[
+"cond:tension-type headache",
+1.1
+]
+],
+"helps": [
+"safe driving",
+"less upper back strain"
+],
+"ev": "moderate",
+"src": [
+[
+"Neck Pain: Revision 2017, 2017",
+"https://pubmed.ncbi.nlm.nih.gov/28666405/"
+],
+[
+"The influence of exercise on pain, disability and quality of life in office workers with chronic neck pain: A systematic review and meta-analysis, 2024",
+"https://pubmed.ncbi.nlm.nih.gov/38219373/"
+]
+]
+},
+{
+"id": "g_thor_extend",
+"n": "Straighten my upper back",
+"group": "mobility",
+"scope": [
+"mus:longissimus_thoracis",
+"mus:spinalis_thoracis",
+"mus:semispinalis_thoracis",
+"mus:multifidus_thoracis",
+"jnt:thoracic_spine"
+],
+"for": "people who sit bent forward or want arms overhead",
+"needs": [
+[
+"m.thorext",
+2,
+1.0
+],
+[
+"s.trunkext",
+2,
+0.5
+],
+[
+"m.overhead",
+1,
+0.3
+],
+[
+"m.chestopen",
+1,
+0.3
+]
+],
+"sign": "Lie flat on the floor without a pillow and head and arms resting down",
+"weeks": [
+4,
+26
+],
+"path": [
+{
+"n": "Loosen",
+"aim": "2 minutes over a roll or towel",
+"weeks": 2,
+"ex": [
+"roll_upper_back",
+"cat_camel",
+"open_book"
+]
+},
+{
+"n": "Lift",
+"aim": "3 sets of 10",
+"weeks": 4,
+"ex": [
+"cobra",
+"prone_y",
+"prone_t"
+]
+},
+{
+"n": "Load",
+"aim": "3 sets of 8 to 10, slow",
+"weeks": 5,
+"ex": [
+"back_extension",
+"overhead_press",
+"face_pull"
+]
+}
+],
+"dose": "Loosen daily, strengthen 3 times a week",
+"mistakes": [
+"Bending only from the low back",
+"Crunching hard when I have thin bones",
+"Blaming posture for all pain"
+],
+"stirs": [
+[
+"cond:thoracic spine pain",
+1.2
+],
+[
+"cond:neck pain",
+1.1
+]
+],
+"helps": [
+"overhead reach",
+"breathing room",
+"standing taller in later age"
+],
+"ev": "moderate",
+"src": [
+[
+"Targeted spine strengthening exercise and posture training program to reduce hyperkyphosis in older adults: results from the study of hyperkyphosis, exercise, and function (SHEAF) randomized controlled trial, 2017",
+"https://pubmed.ncbi.nlm.nih.gov/28689306/"
+],
+[
+"Resistance Training Induces Improvements in Range of Motion: A Systematic Review and Meta-Analysis, 2023",
+"https://pubmed.ncbi.nlm.nih.gov/36622555/"
+]
+]
+},
+{
+"id": "g_thor_turn",
+"n": "Turn my upper back further",
+"group": "mobility",
+"scope": [
+"mus:longissimus_thoracis",
+"mus:spinalis_thoracis",
+"mus:semispinalis_thoracis",
+"mus:multifidus_thoracis",
+"mus:external_abdominal_oblique",
+"mus:internal_abdominal_oblique",
+"jnt:thoracic_spine"
+],
+"for": "golfers, tennis players, swimmers, drivers",
+"needs": [
+[
+"m.thorrot",
+3,
+1.0
+],
+[
+"m.thorext",
+1,
+0.3
+],
+[
+"s.trunkrot",
+2,
+0.4
+]
+],
+"sign": "Seated turn of about 50 degrees or more on both sides, arms crossed",
+"weeks": [
+3,
+12
+],
+"path": [
+{
+"n": "On the side",
+"aim": "10 slow a side",
+"weeks": 2,
+"ex": [
+"open_book",
+"cat_camel"
+]
+},
+{
+"n": "On hands and knees",
+"aim": "10 a side",
+"weeks": 2,
+"ex": [
+"thread_needle",
+"open_book"
+]
+},
+{
+"n": "Use it",
+"aim": "3 sets of 10 with a band",
+"weeks": 3,
+"ex": [
+"pallof_press",
+"lunge",
+"side_bend"
+]
+}
+],
+"dose": "5 days a week, 5 minutes",
+"mistakes": [
+"Twisting from the low back or knees",
+"Forcing the last bit with a jerk"
+],
+"stirs": [
+[
+"cond:low back pain",
+1.1
+],
+[
+"cond:rib stress injury",
+1.1
+]
+],
+"helps": [
+"golf and tennis",
+"looking back in the car"
+],
+"ev": "expert",
+"src": [
+[
+"Resistance Training Induces Improvements in Range of Motion: A Systematic Review and Meta-Analysis, 2023",
+"https://pubmed.ncbi.nlm.nih.gov/36622555/"
+]
+]
+},
+{
+"id": "g_toe_touch",
+"n": "Touch my toes with straight knees",
+"group": "mobility",
+"scope": [
+"mus:long_head_of_biceps_femoris",
+"mus:short_head_of_biceps_femoris",
+"mus:semimembranosus",
+"mus:semitendinosus",
+"mus:iliocostalis_lumborum",
+"mus:longissimus_thoracis",
+"mus:multifidus_lumborum",
+"mus:medial_head_of_gastrocnemius",
+"mus:lateral_head_of_gastrocnemius"
+],
+"for": "anyone without a sharp leg pain when bending",
+"needs": [
+[
+"m.hamstring",
+2,
+1.0
+],
+[
+"m.lumbar",
+2,
+0.6
+],
+[
+"k.hinge",
+1,
+0.4
+],
+[
+"m.hipflex",
+1,
+0.3
+]
+],
+"sign": "Fingers on the toes, knees straight, no bounce",
+"weeks": [
+4,
+16
+],
+"path": [
+{
+"n": "Lie and lift",
+"aim": "3 holds of 45 seconds a leg",
+"weeks": 3,
+"ex": [
+"hamstring_stretch",
+"knee_hug"
+]
+},
+{
+"n": "Hinge loaded",
+"aim": "3 sets of 10 slow lowers",
+"weeks": 4,
+"ex": [
+"romanian_deadlift",
+"down_dog"
+]
+},
+{
+"n": "Reach",
+"aim": "3 holds of 60 seconds",
+"weeks": 2,
+"ex": [
+"hamstring_stretch",
+"down_dog",
+"childs_pose"
+]
+}
+],
+"dose": "5 to 7 days a week, 30 to 60 seconds a hold, up to about 10 minutes a week in all",
+"mistakes": [
+"Bouncing",
+"Forcing it first thing in the morning",
+"Stretching harder when the leg tingles, that is a nerve"
+],
+"stirs": [
+[
+"cond:proximal hamstring tendinopathy",
+1.3
+],
+[
+"cond:lumbar disc herniation with sciatica",
+1.2
+],
+[
+"cond:low back pain",
+1.1
+]
+],
+"helps": [
+"hinge and deadlift",
+"tying shoes"
+],
+"ev": "strong",
+"src": [
+[
+"Optimising the Dose of Static Stretching to Improve Flexibility: A Systematic Review, Meta-analysis and Multivariate Meta-regression, 2025",
+"https://pubmed.ncbi.nlm.nih.gov/39614059/"
+],
+[
+"Chronic effects of stretching on range of motion with consideration of potential moderating variables: A systematic review with meta-analysis, 2024",
+"https://pubmed.ncbi.nlm.nih.gov/37301370/"
+],
+[
+"Resistance Training Induces Improvements in Range of Motion: A Systematic Review and Meta-Analysis, 2023",
+"https://pubmed.ncbi.nlm.nih.gov/36622555/"
+]
+]
+},
+{
+"id": "g_palms_floor",
+"n": "Put my palms flat on the floor",
+"group": "mobility",
+"scope": [
+"mus:long_head_of_biceps_femoris",
+"mus:short_head_of_biceps_femoris",
+"mus:semimembranosus",
+"mus:semitendinosus",
+"mus:iliocostalis_lumborum",
+"mus:longissimus_thoracis",
+"mus:multifidus_lumborum",
+"mus:medial_head_of_gastrocnemius",
+"mus:lateral_head_of_gastrocnemius"
+],
+"for": "people who already touch their toes",
+"needs": [
+[
+"m.hamstring",
+4,
+1.0
+],
+[
+"m.lumbar",
+3,
+0.5
+],
+[
+"m.hipflex",
+3,
+0.5
+],
+[
+"s.hipext",
+2,
+0.3
+]
+],
+"sign": "Both palms down with straight knees, held for 10 seconds",
+"weeks": [
+10,
+52
+],
+"path": [
+{
+"n": "Long holds",
+"aim": "4 holds of 60 seconds",
+"weeks": 6,
+"ex": [
+"hamstring_stretch",
+"down_dog"
+]
+},
+{
+"n": "Loaded",
+"aim": "3 sets of 8 slow, light weight, standing on a box",
+"weeks": 8,
+"ex": [
+"romanian_deadlift",
+"single_leg_deadlift"
+]
+},
+{
+"n": "Reach further",
+"aim": "3 holds of 60 seconds",
+"weeks": 6,
+"ex": [
+"down_dog",
+"hamstring_stretch",
+"butterfly_stretch"
+]
+}
+],
+"dose": "5 to 7 days a week, 30 to 60 seconds a hold, up to about 10 minutes a week in all",
+"mistakes": [
+"Rounding the back to cheat the last bit",
+"Stretching a sore sit bone"
+],
+"stirs": [
+[
+"cond:proximal hamstring tendinopathy",
+1.6
+],
+[
+"cond:low back pain",
+1.2
+],
+[
+"cond:sacroiliac joint pain",
+1.1
+]
+],
+"helps": [
+"front split",
+"pike handstand"
+],
+"ev": "moderate",
+"src": [
+[
+"Optimising the Dose of Static Stretching to Improve Flexibility: A Systematic Review, Meta-analysis and Multivariate Meta-regression, 2025",
+"https://pubmed.ncbi.nlm.nih.gov/39614059/"
+],
+[
+"Chronic effects of stretching on range of motion with consideration of potential moderating variables: A systematic review with meta-analysis, 2024",
+"https://pubmed.ncbi.nlm.nih.gov/37301370/"
+]
+]
+},
+{
+"id": "g_hip_bend",
+"n": "Bend my hips deeper",
+"group": "mobility",
+"scope": [
+"mus:gluteus_maximus",
+"mus:piriformis",
+"mus:obturator_internus",
+"mus:obturator_externus",
+"mus:superior_gemellus",
+"mus:inferior_gemellus",
+"mus:quadratus_femoris",
+"jnt:hip"
+],
+"for": "people who find low seats, socks or deep squats hard",
+"needs": [
+[
+"m.hipflex",
+2,
+1.0
+],
+[
+"m.hipin",
+1,
+0.3
+],
+[
+"k.squat",
+1,
+0.3
+]
+],
+"sign": "Knee to the chest with the other leg flat, no pinch in the groin",
+"weeks": [
+3,
+14
+],
+"path": [
+{
+"n": "Easy range",
+"aim": "3 holds of 30 seconds",
+"weeks": 2,
+"ex": [
+"knee_hug",
+"rock_back",
+"childs_pose"
+]
+},
+{
+"n": "Turn and bend",
+"aim": "3 holds of 45 seconds",
+"weeks": 3,
+"ex": [
+"figure_four_stretch",
+"hip_90_90"
+]
+},
+{
+"n": "Use it",
+"aim": "3 sets of 60 seconds",
+"weeks": 3,
+"ex": [
+"deep_squat_hold",
+"goblet_squat"
+]
+}
+],
+"dose": "5 to 7 days a week, 30 to 60 seconds a hold, up to about 10 minutes a week in all",
+"mistakes": [
+"Forcing into a pinch",
+"Rounding the back instead"
+],
+"stirs": [
+[
+"cond:femoroacetabular impingement syndrome",
+1.4
+],
+[
+"cond:hip osteoarthritis",
+1.1
+]
+],
+"helps": [
+"squat",
+"socks and shoes",
+"low chairs"
+],
+"ev": "moderate",
+"src": [
+[
+"Optimising the Dose of Static Stretching to Improve Flexibility: A Systematic Review, Meta-analysis and Multivariate Meta-regression, 2025",
+"https://pubmed.ncbi.nlm.nih.gov/39614059/"
+],
+[
+"Chronic effects of stretching on range of motion with consideration of potential moderating variables: A systematic review with meta-analysis, 2024",
+"https://pubmed.ncbi.nlm.nih.gov/37301370/"
+],
+[
+"Resistance Training Induces Improvements in Range of Motion: A Systematic Review and Meta-Analysis, 2023",
+"https://pubmed.ncbi.nlm.nih.gov/36622555/"
+]
+]
+},
+{
+"id": "g_hip_straight",
+"n": "Open the front of my hips",
+"group": "mobility",
+"scope": [
+"mus:iliacus",
+"mus:psoas_major",
+"mus:rectus_femoris",
+"mus:tensor_fasciae_latae",
+"mus:iliotibial_tract",
+"jnt:hip"
+],
+"for": "people who sit a lot, runners and dancers",
+"needs": [
+[
+"m.hipext",
+2,
+1.0
+],
+[
+"m.quad",
+1,
+0.4
+],
+[
+"s.hipext",
+2,
+0.4
+]
+],
+"sign": "Lying at the edge of the bed the thigh drops below level with the back flat",
+"weeks": [
+3,
+12
+],
+"path": [
+{
+"n": "Kneel",
+"aim": "3 holds of 45 seconds a side",
+"weeks": 2,
+"ex": [
+"hip_flexor_stretch",
+"glute_bridge"
+]
+},
+{
+"n": "Longer",
+"aim": "3 holds of 60 seconds",
+"weeks": 3,
+"ex": [
+"couch_stretch",
+"hip_flexor_stretch"
+]
+},
+{
+"n": "Use it",
+"aim": "3 sets of 10",
+"weeks": 3,
+"ex": [
+"rear_foot_split_squat",
+"hip_thrust"
+]
+}
+],
+"dose": "5 to 7 days a week, 30 to 60 seconds a hold, up to about 10 minutes a week in all",
+"mistakes": [
+"Arching the back so it only feels like a stretch",
+"Kneeling on a sore kneecap without a pad"
+],
+"stirs": [
+[
+"cond:lumbar facet joint pain",
+1.2
+],
+[
+"cond:iliopsoas related groin pain",
+1.2
+],
+[
+"cond:prepatellar bursitis",
+1.2
+]
+],
+"helps": [
+"longer stride",
+"split",
+"standing tall"
+],
+"ev": "moderate",
+"src": [
+[
+"The Influence of Stretching the Hip Flexor Muscles on Performance Parameters. A Systematic Review with Meta-Analysis, 2021",
+"https://pubmed.ncbi.nlm.nih.gov/33671271/"
+],
+[
+"Optimising the Dose of Static Stretching to Improve Flexibility: A Systematic Review, Meta-analysis and Multivariate Meta-regression, 2025",
+"https://pubmed.ncbi.nlm.nih.gov/39614059/"
+]
+]
+},
+{
+"id": "g_hip_in",
+"n": "Turn my hips inward more",
+"group": "mobility",
+"scope": [
+"mus:piriformis",
+"mus:obturator_internus",
+"mus:obturator_externus",
+"mus:superior_gemellus",
+"mus:inferior_gemellus",
+"mus:quadratus_femoris",
+"mus:gluteus_medius",
+"mus:gluteus_minimus",
+"jnt:hip"
+],
+"for": "golfers, skiers, dancers, footballers and people with stiff hips",
+"needs": [
+[
+"m.hipin",
+2,
+1.0
+],
+[
+"m.hipout",
+1,
+0.3
+],
+[
+"s.hiprot",
+1,
+0.3
+]
+],
+"sign": "Sitting, the foot swings out about 35 degrees on both sides",
+"weeks": [
+4,
+16
+],
+"path": [
+{
+"n": "Rock",
+"aim": "10 slow a side",
+"weeks": 2,
+"ex": [
+"hip_90_90",
+"rock_back"
+]
+},
+{
+"n": "Hold and push",
+"aim": "5 pushes of 10 seconds",
+"weeks": 3,
+"ex": [
+"hip_90_90",
+"figure_four_stretch"
+]
+},
+{
+"n": "Use it",
+"aim": "3 sets of 8",
+"weeks": 3,
+"ex": [
+"cossack_squat",
+"single_leg_deadlift"
+]
+}
+],
+"dose": "5 days a week, 5 minutes",
+"mistakes": [
+"Forcing it when bone stops it, some hips are built that way",
+"Letting the knee take the twist"
+],
+"stirs": [
+[
+"cond:femoroacetabular impingement syndrome",
+1.5
+],
+[
+"cond:hip osteoarthritis",
+1.1
+],
+[
+"cond:medial collateral ligament sprain",
+1.1
+]
+],
+"helps": [
+"golf swing",
+"squat depth",
+"less twist on the knee"
+],
+"ev": "expert",
+"src": [
+[
+"Resistance Training Induces Improvements in Range of Motion: A Systematic Review and Meta-Analysis, 2023",
+"https://pubmed.ncbi.nlm.nih.gov/36622555/"
+]
+]
+},
+{
+"id": "g_hip_out",
+"n": "Sit cross-legged with ease",
+"group": "mobility",
+"scope": [
+"mus:piriformis",
+"mus:obturator_internus",
+"mus:obturator_externus",
+"mus:superior_gemellus",
+"mus:inferior_gemellus",
+"mus:quadratus_femoris",
+"mus:gluteus_maximus",
+"mus:adductor_magnus",
+"mus:adductor_longus",
+"mus:adductor_brevis",
+"mus:gracilis",
+"mus:pectineus",
+"jnt:hip"
+],
+"for": "people who want to sit on the floor with children, in prayer or in yoga",
+"needs": [
+[
+"m.hipout",
+3,
+1.0
+],
+[
+"m.hipflex",
+2,
+0.5
+],
+[
+"m.kneebend",
+2,
+0.4
+],
+[
+"s.trunkext",
+1,
+0.3
+]
+],
+"sign": "10 minutes on the floor cross-legged, back upright, no knee pain",
+"weeks": [
+4,
+26
+],
+"path": [
+{
+"n": "High seat",
+"aim": "5 minutes on a firm cushion",
+"weeks": 2,
+"ex": [
+"butterfly_stretch",
+"figure_four_stretch"
+]
+},
+{
+"n": "Lower seat",
+"aim": "3 holds of 60 seconds",
+"weeks": 4,
+"ex": [
+"hip_90_90",
+"butterfly_stretch",
+"frog_stretch"
+]
+},
+{
+"n": "Floor",
+"aim": "10 minutes, change sides",
+"weeks": 4,
+"ex": [
+"hip_90_90",
+"deep_squat_hold"
+]
+}
+],
+"dose": "5 to 7 days a week, 30 to 60 seconds a hold, up to about 10 minutes a week in all",
+"mistakes": [
+"Pushing the knees down with the hands",
+"Half lotus on a sore knee",
+"Same leg in front every time"
+],
+"stirs": [
+[
+"cond:meniscus tear",
+1.4
+],
+[
+"cond:femoroacetabular impingement syndrome",
+1.2
+],
+[
+"cond:pes anserine bursitis",
+1.1
+]
+],
+"helps": [
+"getting up from the floor",
+"dance turnout"
+],
+"ev": "moderate",
+"src": [
+[
+"Optimising the Dose of Static Stretching to Improve Flexibility: A Systematic Review, Meta-analysis and Multivariate Meta-regression, 2025",
+"https://pubmed.ncbi.nlm.nih.gov/39614059/"
+],
+[
+"Chronic effects of stretching on range of motion with consideration of potential moderating variables: A systematic review with meta-analysis, 2024",
+"https://pubmed.ncbi.nlm.nih.gov/37301370/"
+]
+]
+},
+{
+"id": "g_legs_apart",
+"n": "Open my legs wider",
+"group": "mobility",
+"scope": [
+"mus:adductor_magnus",
+"mus:adductor_longus",
+"mus:adductor_brevis",
+"mus:gracilis",
+"mus:pectineus",
+"mus:long_head_of_biceps_femoris",
+"mus:short_head_of_biceps_femoris",
+"mus:semimembranosus",
+"mus:semitendinosus",
+"jnt:hip"
+],
+"for": "dancers, skaters, martial artists, riders and stiff squatters",
+"needs": [
+[
+"m.hipopen",
+3,
+1.0
+],
+[
+"s.hipadd",
+2,
+0.5
+],
+[
+"m.hamstring",
+2,
+0.4
+]
+],
+"sign": "Sit with legs apart at about 90 degrees with an upright back",
+"weeks": [
+6,
+30
+],
+"path": [
+{
+"n": "Easy",
+"aim": "3 holds of 45 seconds",
+"weeks": 3,
+"ex": [
+"butterfly_stretch",
+"frog_stretch"
+]
+},
+{
+"n": "Strong and long",
+"aim": "3 sets of 8",
+"weeks": 5,
+"ex": [
+"cossack_squat",
+"side_lunge",
+"copenhagen"
+]
+},
+{
+"n": "Wide",
+"aim": "4 holds of 60 seconds",
+"weeks": 4,
+"ex": [
+"frog_stretch",
+"cossack_squat"
+]
+}
+],
+"dose": "5 to 7 days a week, 30 to 60 seconds a hold, up to about 10 minutes a week in all",
+"mistakes": [
+"Bouncing",
+"Pushing on when the pubic bone is sore"
+],
+"stirs": [
+[
+"cond:adductor strain",
+1.5
+],
+[
+"cond:pubic related groin pain",
+1.4
+],
+[
+"cond:femoroacetabular impingement syndrome",
+1.2
+]
+],
+"helps": [
+"side split",
+"kicks",
+"cossack squat"
+],
+"ev": "moderate",
+"src": [
+[
+"Optimising the Dose of Static Stretching to Improve Flexibility: A Systematic Review, Meta-analysis and Multivariate Meta-regression, 2025",
+"https://pubmed.ncbi.nlm.nih.gov/39614059/"
+],
+[
+"Chronic effects of stretching on range of motion with consideration of potential moderating variables: A systematic review with meta-analysis, 2024",
+"https://pubmed.ncbi.nlm.nih.gov/37301370/"
+],
+[
+"Strength effects of the Copenhagen adduction exercise vs an adductor squeeze exercise in male football players - A randomized controlled trial, 2025",
+"https://pubmed.ncbi.nlm.nih.gov/39444266/"
+]
+]
+},
+{
+"id": "g_heel_to_buttock",
+"n": "Bring my heel to my buttock",
+"group": "mobility",
+"scope": [
+"mus:rectus_femoris",
+"mus:vastus_lateralis",
+"mus:vastus_medialis",
+"mus:vastus_intermedius",
+"jnt:knee"
+],
+"for": "runners, cyclists and people after a stiff knee",
+"needs": [
+[
+"m.quad",
+2,
+1.0
+],
+[
+"m.kneebend",
+2,
+0.6
+],
+[
+"m.hipext",
+1,
+0.4
+]
+],
+"sign": "Heel touches the buttock lying on the front, hip flat",
+"weeks": [
+3,
+14
+],
+"path": [
+{
+"n": "Side lying",
+"aim": "3 holds of 30 seconds",
+"weeks": 2,
+"ex": [
+"quad_stretch",
+"heel_slide"
+]
+},
+{
+"n": "Longer",
+"aim": "3 holds of 60 seconds",
+"weeks": 3,
+"ex": [
+"quad_stretch",
+"couch_stretch"
+]
+},
+{
+"n": "Loaded",
+"aim": "3 sets of 8",
+"weeks": 3,
+"ex": [
+"rear_foot_split_squat",
+"split_squat"
+]
+}
+],
+"dose": "5 to 7 days a week, 30 to 60 seconds a hold, up to about 10 minutes a week in all",
+"mistakes": [
+"Pulling the foot sideways",
+"Arching the back"
+],
+"stirs": [
+[
+"cond:patellofemoral pain",
+1.2
+],
+[
+"cond:quadriceps tendinopathy",
+1.2
+]
+],
+"helps": [
+"kneeling",
+"split",
+"longer stride"
+],
+"ev": "moderate",
+"src": [
+[
+"Optimising the Dose of Static Stretching to Improve Flexibility: A Systematic Review, Meta-analysis and Multivariate Meta-regression, 2025",
+"https://pubmed.ncbi.nlm.nih.gov/39614059/"
+],
+[
+"Chronic effects of stretching on range of motion with consideration of potential moderating variables: A systematic review with meta-analysis, 2024",
+"https://pubmed.ncbi.nlm.nih.gov/37301370/"
+]
+]
+},
+{
+"id": "g_kneel_heels",
+"n": "Sit back on my heels",
+"group": "mobility",
+"scope": [
+"mus:rectus_femoris",
+"mus:vastus_lateralis",
+"mus:vastus_medialis",
+"mus:vastus_intermedius",
+"jnt:knee",
+"jnt:ankle"
+],
+"for": "people who garden, pray, play on the floor or do martial arts",
+"needs": [
+[
+"m.kneebend",
+3,
+1.0
+],
+[
+"m.quad",
+2,
+0.5
+],
+[
+"m.ankle",
+1,
+0.3
+]
+],
+"sign": "60 seconds sitting on my heels without knee pain",
+"weeks": [
+4,
+20
+],
+"path": [
+{
+"n": "With a pillow",
+"aim": "3 times 30 seconds with a thick pillow on the heels",
+"weeks": 3,
+"ex": [
+"heel_slide",
+"quad_stretch",
+"childs_pose"
+]
+},
+{
+"n": "Thinner",
+"aim": "3 times 45 seconds",
+"weeks": 4,
+"ex": [
+"childs_pose",
+"couch_stretch",
+"rock_back"
+]
+},
+{
+"n": "Full",
+"aim": "2 times 60 seconds",
+"weeks": 3,
+"ex": [
+"childs_pose",
+"deep_squat_hold"
+]
+}
+],
+"dose": "5 days a week, 3 to 5 minutes",
+"mistakes": [
+"Pushing on when the knee swells",
+"Forcing it after a knee replacement, ask first"
+],
+"stirs": [
+[
+"cond:meniscus tear",
+1.4
+],
+[
+"cond:prepatellar bursitis",
+1.6
+],
+[
+"cond:knee osteoarthritis",
+1.1
+]
+],
+"helps": [
+"kneeling work",
+"getting up from the floor"
+],
+"ev": "moderate",
+"src": [
+[
+"Optimising the Dose of Static Stretching to Improve Flexibility: A Systematic Review, Meta-analysis and Multivariate Meta-regression, 2025",
+"https://pubmed.ncbi.nlm.nih.gov/39614059/"
+]
+]
+},
+{
+"id": "g_ankle_bend",
+"n": "Bring my knee further over my toes",
+"group": "mobility",
+"scope": [
+"mus:medial_head_of_gastrocnemius",
+"mus:lateral_head_of_gastrocnemius",
+"mus:soleus",
+"jnt:ankle",
+"ten:achilles"
+],
+"for": "people whose heels lift in a squat, runners, and after an ankle sprain",
+"needs": [
+[
+"m.ankle",
+2,
+1.0
+],
+[
+"s.calf",
+1,
+0.3
+]
+],
+"sign": "Knee touches the wall with the big toe 10 cm away, both sides within 1 cm",
+"weeks": [
+4,
+16
+],
+"path": [
+{
+"n": "Wall",
+"aim": "3 sets of 10 slow",
+"weeks": 2,
+"ex": [
+"knee_to_wall",
+"calf_stretch"
+]
+},
+{
+"n": "Hold",
+"aim": "3 holds of 60 seconds, straight and bent knee",
+"weeks": 4,
+"ex": [
+"calf_stretch",
+"knee_to_wall"
+]
+},
+{
+"n": "Loaded",
+"aim": "3 sets of 12 with a deep stretch",
+"weeks": 3,
+"ex": [
+"single_leg_calf_raise",
+"deep_squat_hold"
+]
+}
+],
+"dose": "5 to 7 days a week, 30 to 60 seconds a hold, up to about 10 minutes a week in all",
+"mistakes": [
+"Letting the arch collapse to get there",
+"Pushing into a pinch at the front of the ankle"
+],
+"stirs": [
+[
+"cond:anterior ankle impingement",
+1.5
+],
+[
+"cond:achilles tendinopathy",
+1.2
+]
+],
+"helps": [
+"squat",
+"stairs down",
+"softer landings"
+],
+"ev": "strong",
+"src": [
+[
+"Does stretching increase ankle dorsiflexion range of motion? A systematic review, 2006",
+"https://pubmed.ncbi.nlm.nih.gov/16926259/"
+],
+[
+"Optimising the Dose of Static Stretching to Improve Flexibility: A Systematic Review, Meta-analysis and Multivariate Meta-regression, 2025",
+"https://pubmed.ncbi.nlm.nih.gov/39614059/"
+]
+]
+},
+{
+"id": "g_bigtoe_up",
+"n": "Bend my big toe up further",
+"group": "mobility",
+"scope": [
+"mus:abductor_hallucis",
+"mus:flexor_digitorum_brevis",
+"mus:medial_head_of_flexor_hallucis_brevis",
+"mus:lateral_head_of_flexor_hallucis_brevis",
+"mus:quadratus_plantae",
+"mus:flexor_hallucis_longus",
+"jnt:big_toe"
+],
+"for": "runners, dancers and heel wearers without a bone block in the joint",
+"needs": [
+[
+"m.bigtoe",
+2,
+1.0
+],
+[
+"s.footarch",
+1,
+0.4
+]
+],
+"sign": "Big toe lifts about 60 degrees by hand and I push off without rolling out",
+"weeks": [
+4,
+16
+],
+"path": [
+{
+"n": "By hand",
+"aim": "3 holds of 30 seconds",
+"weeks": 2,
+"ex": [
+"sole_stretch",
+"ball_foot"
+]
+},
+{
+"n": "Use it",
+"aim": "3 sets of 12 with the toes on a towel",
+"weeks": 4,
+"ex": [
+"calf_raise",
+"short_foot",
+"toe_spread"
+]
+},
+{
+"n": "Lunge",
+"aim": "3 sets of 8",
+"weeks": 3,
+"ex": [
+"split_squat",
+"down_dog",
+"lunge"
+]
+}
+],
+"dose": "5 days a week, 3 minutes",
+"mistakes": [
+"Forcing a joint that is swollen or blocked by bone",
+"Hard bend in thin soles"
+],
+"stirs": [
+[
+"cond:hallux rigidus",
+1.5
+],
+[
+"cond:sesamoiditis",
+1.5
+]
+],
+"helps": [
+"push-off",
+"downward dog",
+"heels"
+],
+"ev": "expert",
+"src": []
+},
+{
+"id": "g_arms_overhead",
+"n": "Lift my arms straight overhead",
+"group": "mobility",
+"scope": [
+"mus:latissimus_dorsi",
+"mus:teres_major",
+"mus:pectoralis_minor",
+"mus:subscapularis",
+"jnt:glenohumeral",
+"jnt:thoracic_spine"
+],
+"for": "people who hang things up, swim, press or do handstands",
+"needs": [
+[
+"m.overhead",
+2,
+1.0
+],
+[
+"m.thorext",
+2,
+0.6
+],
+[
+"s.scap",
+1,
+0.4
+],
+[
+"m.shout",
+1,
+0.3
+]
+],
+"sign": "Lying on the floor with ribs down, both arms rest on the floor overhead",
+"weeks": [
+4,
+20
+],
+"path": [
+{
+"n": "Lie and slide",
+"aim": "3 sets of 10",
+"weeks": 2,
+"ex": [
+"wall_slide",
+"open_book",
+"lat_stretch"
+]
+},
+{
+"n": "Hold",
+"aim": "3 holds of 60 seconds",
+"weeks": 4,
+"ex": [
+"lat_stretch",
+"childs_pose",
+"dead_hang"
+]
+},
+{
+"n": "Load",
+"aim": "3 sets of 8 light",
+"weeks": 4,
+"ex": [
+"overhead_press",
+"pike_push_up",
+"prone_y"
+]
+}
+],
+"dose": "5 to 7 days a week, 30 to 60 seconds a hold, up to about 10 minutes a week in all",
+"mistakes": [
+"Arching the low back",
+"Pushing a frozen shoulder hard"
+],
+"stirs": [
+[
+"cond:subacromial shoulder pain",
+1.3
+],
+[
+"cond:shoulder instability",
+1.2
+],
+[
+"cond:low back pain",
+1.1
+]
+],
+"helps": [
+"overhead press",
+"swimming",
+"pull-ups"
+],
+"ev": "strong",
+"src": [
+[
+"Optimising the Dose of Static Stretching to Improve Flexibility: A Systematic Review, Meta-analysis and Multivariate Meta-regression, 2025",
+"https://pubmed.ncbi.nlm.nih.gov/39614059/"
+],
+[
+"Chronic effects of stretching on range of motion with consideration of potential moderating variables: A systematic review with meta-analysis, 2024",
+"https://pubmed.ncbi.nlm.nih.gov/37301370/"
+],
+[
+"Resistance Training Induces Improvements in Range of Motion: A Systematic Review and Meta-Analysis, 2023",
+"https://pubmed.ncbi.nlm.nih.gov/36622555/"
+]
+]
+},
+{
+"id": "g_hand_up_back",
+"n": "Reach higher up my back",
+"group": "mobility",
+"scope": [
+"mus:infraspinatus",
+"mus:teres_minor",
+"mus:scapular_spinal_part_of_deltoid",
+"jnt:glenohumeral"
+],
+"for": "people who struggle with a bra clasp, belt or back pocket, and throwers",
+"needs": [
+[
+"m.shin",
+2,
+1.0
+],
+[
+"s.cuffin",
+1,
+0.3
+],
+[
+"m.chestopen",
+1,
+0.3
+]
+],
+"sign": "Thumb reaches between the shoulder blades, sides within a hand width",
+"weeks": [
+4,
+20
+],
+"path": [
+{
+"n": "Across",
+"aim": "3 holds of 30 seconds",
+"weeks": 2,
+"ex": [
+"cross_body",
+"sleeper_stretch"
+]
+},
+{
+"n": "Side lying",
+"aim": "3 holds of 45 seconds",
+"weeks": 4,
+"ex": [
+"sleeper_stretch",
+"cross_body"
+]
+},
+{
+"n": "Towel and strength",
+"aim": "3 sets of 10",
+"weeks": 3,
+"ex": [
+"band_turnout",
+"stick_turnout",
+"cross_body"
+]
+}
+],
+"dose": "5 to 7 days a week, 30 to 60 seconds a hold, up to about 10 minutes a week in all",
+"mistakes": [
+"Pulling hard with the towel into sharp pain",
+"Letting the shoulder roll forward"
+],
+"stirs": [
+[
+"cond:subacromial shoulder pain",
+1.4
+],
+[
+"cond:rotator cuff tendinopathy",
+1.2
+],
+[
+"cond:acromioclavicular joint pain",
+1.2
+]
+],
+"helps": [
+"dressing",
+"throwing shoulders"
+],
+"ev": "moderate",
+"src": [
+[
+"Effect of a novel stretching technique on shoulder range of motion in overhead athletes with glenohumeral internal rotation deficits: a randomized controlled trial, 2021",
+"https://pubmed.ncbi.nlm.nih.gov/33941143/"
+],
+[
+"Optimising the Dose of Static Stretching to Improve Flexibility: A Systematic Review, Meta-analysis and Multivariate Meta-regression, 2025",
+"https://pubmed.ncbi.nlm.nih.gov/39614059/"
+]
+]
+},
+{
+"id": "g_arm_turn_out",
+"n": "Turn my arm out further",
+"group": "mobility",
+"scope": [
+"mus:subscapularis",
+"mus:sternocostal_head_of_pectoralis_major",
+"mus:clavicular_head_of_pectoralis_major",
+"mus:abdominal_part_of_pectoralis_major",
+"jnt:glenohumeral"
+],
+"for": "throwers, swimmers and people whose shoulder is stiff after rest",
+"needs": [
+[
+"m.shout",
+2,
+1.0
+],
+[
+"s.cuffout",
+1,
+0.4
+],
+[
+"m.chestopen",
+1,
+0.3
+]
+],
+"sign": "Elbow at my side, the forearm turns out about 60 degrees or more",
+"weeks": [
+4,
+24
+],
+"path": [
+{
+"n": "Stick",
+"aim": "3 holds of 30 seconds",
+"weeks": 3,
+"ex": [
+"stick_turnout",
+"doorway_stretch"
+]
+},
+{
+"n": "Arm up",
+"aim": "3 holds of 45 seconds",
+"weeks": 4,
+"ex": [
+"doorway_stretch",
+"stick_turnout"
+]
+},
+{
+"n": "Strong there",
+"aim": "3 sets of 12",
+"weeks": 3,
+"ex": [
+"band_turnout",
+"face_pull"
+]
+}
+],
+"dose": "5 to 7 days a week, 30 to 60 seconds a hold, up to about 10 minutes a week in all",
+"mistakes": [
+"Forcing it when the shoulder slips out easily",
+"Bending the wrist to cheat"
+],
+"stirs": [
+[
+"cond:shoulder instability",
+1.5
+]
+],
+"helps": [
+"throwing",
+"getting a coat on"
+],
+"ev": "moderate",
+"src": [
+[
+"Optimising the Dose of Static Stretching to Improve Flexibility: A Systematic Review, Meta-analysis and Multivariate Meta-regression, 2025",
+"https://pubmed.ncbi.nlm.nih.gov/39614059/"
+],
+[
+"Chronic effects of stretching on range of motion with consideration of potential moderating variables: A systematic review with meta-analysis, 2024",
+"https://pubmed.ncbi.nlm.nih.gov/37301370/"
+]
+]
+},
+{
+"id": "g_chest_open",
+"n": "Open my chest and front shoulders",
+"group": "mobility",
+"scope": [
+"mus:sternocostal_head_of_pectoralis_major",
+"mus:clavicular_head_of_pectoralis_major",
+"mus:abdominal_part_of_pectoralis_major",
+"mus:pectoralis_minor",
+"mus:clavicular_part_of_deltoid",
+"mus:long_head_of_biceps_brachii",
+"mus:short_head_of_biceps_brachii"
+],
+"for": "people who sit, drive, or press a lot",
+"needs": [
+[
+"m.chestopen",
+2,
+1.0
+],
+[
+"m.thorext",
+2,
+0.4
+],
+[
+"s.scap",
+1,
+0.3
+]
+],
+"sign": "Arms rest on the floor at shoulder height lying down, palms up",
+"weeks": [
+2,
+12
+],
+"path": [
+{
+"n": "Doorway",
+"aim": "3 holds of 30 seconds",
+"weeks": 1,
+"ex": [
+"doorway_stretch",
+"open_book"
+]
+},
+{
+"n": "Longer",
+"aim": "3 holds of 60 seconds",
+"weeks": 3,
+"ex": [
+"doorway_stretch",
+"ball_chest"
+]
+},
+{
+"n": "Strong",
+"aim": "3 sets of 12",
+"weeks": 3,
+"ex": [
+"incline_dumbbell_press",
+"face_pull",
+"prone_t"
+]
+}
+],
+"dose": "5 to 7 days a week, 30 to 60 seconds a hold, up to about 10 minutes a week in all",
+"mistakes": [
+"Hanging into a loose shoulder",
+"Expecting stretching to change posture on its own"
+],
+"stirs": [
+[
+"cond:shoulder instability",
+1.3
+],
+[
+"cond:biceps tendinopathy",
+1.2
+]
+],
+"helps": [
+"overhead reach",
+"breathing freely"
+],
+"ev": "strong",
+"src": [
+[
+"Influence of 8-weeks of supervised static stretching or resistance training of pectoral major muscles on maximal strength, muscle thickness and range of motion, 2024",
+"https://pubmed.ncbi.nlm.nih.gov/38240811/"
+],
+[
+"Optimising the Dose of Static Stretching to Improve Flexibility: A Systematic Review, Meta-analysis and Multivariate Meta-regression, 2025",
+"https://pubmed.ncbi.nlm.nih.gov/39614059/"
+],
+[
+"Practical recommendations on stretching exercise: A Delphi consensus statement of international research experts, 2025",
+"https://pubmed.ncbi.nlm.nih.gov/40513717/"
+]
+]
+},
+{
+"id": "g_wrist_bend",
+"n": "Bend my wrists back to a right angle",
+"group": "mobility",
+"scope": [
+"mus:flexor_digitorum_profundus",
+"mus:humero_ulnar_head_of_flexor_digitorum_superficialis",
+"mus:radial_head_of_flexor_digitorum_superficialis",
+"mus:flexor_carpi_radialis",
+"mus:humeral_head_of_flexor_carpi_ulnaris",
+"jnt:wrist"
+],
+"for": "people who do push-ups, yoga, handstands or type all day",
+"needs": [
+[
+"m.wrist",
+2,
+1.0
+],
+[
+"s.wrist",
+1,
+0.4
+]
+],
+"sign": "Palms flat on a table with straight elbows and forearms upright",
+"weeks": [
+3,
+16
+],
+"path": [
+{
+"n": "Table",
+"aim": "3 holds of 30 seconds",
+"weeks": 2,
+"ex": [
+"wrist_flexor_stretch",
+"wrist_extensor_stretch"
+]
+},
+{
+"n": "Floor",
+"aim": "3 sets of 10 slow rocks",
+"weeks": 3,
+"ex": [
+"wrist_flexor_stretch",
+"down_dog"
+]
+},
+{
+"n": "Lean",
+"aim": "3 holds of 20 seconds",
+"weeks": 3,
+"ex": [
+"plank",
+"down_dog",
+"wrist_curl_up"
+]
+}
+],
+"dose": "5 days a week, 3 to 5 minutes",
+"mistakes": [
+"Pushing into a pinch at the back of the wrist",
+"Skipping it before handstand practice"
+],
+"stirs": [
+[
+"cond:wrist sprain or overload",
+1.5
+],
+[
+"cond:carpal tunnel syndrome",
+1.2
+]
+],
+"helps": [
+"push-up",
+"handstand",
+"front rack"
+],
+"ev": "moderate",
+"src": [
+[
+"Optimising the Dose of Static Stretching to Improve Flexibility: A Systematic Review, Meta-analysis and Multivariate Meta-regression, 2025",
+"https://pubmed.ncbi.nlm.nih.gov/39614059/"
+]
+]
+},
+{
+"id": "g_fingers_open",
+"n": "Keep my fingers and thumbs supple",
+"group": "mobility",
+"scope": [
+"mus:opponens_pollicis",
+"mus:abductor_pollicis_brevis",
+"mus:oblique_head_of_adductor_pollicis",
+"mus:dorsal_interossei_hand",
+"mus:palmar_interossei",
+"mus:lumbrical_hand",
+"mus:flexor_digitorum_profundus",
+"mus:humero_ulnar_head_of_flexor_digitorum_superficialis",
+"mus:radial_head_of_flexor_digitorum_superficialis",
+"mus:flexor_carpi_radialis",
+"mus:humeral_head_of_flexor_carpi_ulnaris",
+"jnt:fingers",
+"jnt:thumb_base"
+],
+"for": "people with stiff morning hands, musicians and hand workers",
+"needs": [
+[
+"m.wrist",
+1,
+0.4
+],
+[
+"s.grip",
+1,
+1.0
+],
+[
+"s.wrist",
+1,
+0.3
+]
+],
+"sign": "Full fist and flat hand within a minute of waking up",
+"weeks": [
+4,
+12
+],
+"path": [
+{
+"n": "Warm and move",
+"aim": "10 slow fists in warm water",
+"weeks": 2,
+"ex": [
+"wrist_flexor_stretch",
+"wrist_extensor_stretch"
+]
+},
+{
+"n": "Strength",
+"aim": "3 sets of 10 soft squeezes and spreads",
+"weeks": 4,
+"ex": [
+"wrist_hold",
+"wrist_curl_up"
+]
+},
+{
+"n": "Keep",
+"aim": "3 days a week",
+"weeks": 3,
+"ex": [
+"forearm_press",
+"wrist_lower"
+]
+}
+],
+"dose": "Every day 5 minutes, strength 3 days a week",
+"mistakes": [
+"Squeezing hard putty with sore joints",
+"Ignoring hot, swollen knuckles, show a doctor"
+],
+"stirs": [
+[
+"cond:trigger finger",
+1.2
+],
+[
+"cond:hand osteoarthritis",
+1.1
+],
+[
+"cond:thumb base osteoarthritis",
+1.2
+]
+],
+"helps": [
+"opening jars",
+"music",
+"handicraft"
+],
+"ev": "moderate",
+"src": [
+[
+"The Effectiveness of Exercise-Based Rehabilitation in People With Hand Osteoarthritis: A Systematic Review With Meta-analysis, 2024",
+"https://pubmed.ncbi.nlm.nih.gov/38506711/"
+]
+]
+},
+{
+"id": "g_jaw_open",
+"n": "Open my mouth wide and easily",
+"group": "mobility",
+"scope": [
+"mus:superficial_part_of_masseter",
+"mus:deep_part_of_masseter",
+"mus:temporalis",
+"jnt:tmj"
+],
+"for": "people with a tight jaw who do not have a locked joint",
+"needs": [
+[
+"m.jaw",
+2,
+1.0
+],
+[
+"r.stress",
+2,
+0.5
+],
+[
+"s.neck",
+1,
+0.2
+]
+],
+"sign": "Three fingers fit between the front teeth, straight and quiet",
+"weeks": [
+3,
+12
+],
+"path": [
+{
+"n": "Rest place",
+"aim": "Tongue up, teeth apart, 6 times a day",
+"weeks": 1,
+"ex": [
+"chin_tuck",
+"head_turns"
+]
+},
+{
+"n": "Open",
+"aim": "10 slow openings, 3 times a day",
+"weeks": 3,
+"ex": [
+"head_turns",
+"neck_tilt"
+]
+},
+{
+"n": "Gentle hold",
+"aim": "5 holds of 20 seconds",
+"weeks": 3,
+"ex": [
+"chin_tuck",
+"neck_tilt"
+]
+}
+],
+"dose": "Short and often, 3 times a day",
+"mistakes": [
+"Forcing a jaw that is locked",
+"Gum all day",
+"Big yawns without support"
+],
+"stirs": [
+[
+"cond:temporomandibular disorder",
+1.3
+]
+],
+"helps": [
+"eating and singing",
+"fewer temple headaches"
+],
+"ev": "weak",
+"src": [
+[
+"Effectiveness of manual therapy, exercise, low-level laser therapy, ultrasound, and transcutaneous electrical nerve stimulation in reducing pain and improving mouth opening in temporomandibular joint disorders: A network meta-analysis of randomized controlled trials, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/42332459/"
+],
+[
+"Therapeutic Exercise Effects on Activity, Participation and Quality of Life in Individuals With Temporomandibular Disorders: A Systematic Review, 2025",
+"https://pubmed.ncbi.nlm.nih.gov/40490989/"
+]
+]
+},
+{
+"id": "g_elbow_straight",
+"n": "Get my elbow fully straight",
+"group": "mobility",
+"scope": [
+"mus:long_head_of_biceps_brachii",
+"mus:short_head_of_biceps_brachii",
+"mus:brachialis",
+"mus:brachioradialis",
+"jnt:elbow"
+],
+"for": "people after a break, a sling, or heavy curling",
+"needs": [
+[
+"s.elbext",
+2,
+1.0
+],
+[
+"s.elbflex",
+1,
+0.3
+]
+],
+"sign": "Both elbows straighten the same amount and hold a bag comfortably",
+"weeks": [
+4,
+20
+],
+"path": [
+{
+"n": "Often",
+"aim": "10 slow bends and straightens, 5 times a day",
+"weeks": 3,
+"ex": [
+"biceps_curl",
+"triceps_band"
+]
+},
+{
+"n": "Long hold",
+"aim": "5 minutes with the arm resting straight",
+"weeks": 4,
+"ex": [
+"triceps_band",
+"wrist_flexor_stretch"
+]
+},
+{
+"n": "Strong at the end",
+"aim": "3 sets of 12",
+"weeks": 3,
+"ex": [
+"triceps_band",
+"dead_hang"
+]
+}
+],
+"dose": "Many short bouts a day, no force",
+"mistakes": [
+"Someone else pushing it hard",
+"Carrying heavy bags to stretch it",
+"Waiting months when it is stuck, ask a doctor"
+],
+"stirs": [
+[
+"cond:cubital tunnel syndrome",
+1.3
+],
+[
+"cond:triceps tendinopathy",
+1.2
+]
+],
+"helps": [
+"push-ups",
+"hanging",
+"dressing"
+],
+"ev": "expert",
+"src": []
+},
+{
+"id": "g_back_loose",
+"n": "Get a looser low back",
+"group": "mobility",
+"scope": [
+"mus:iliocostalis_lumborum",
+"mus:longissimus_thoracis",
+"mus:multifidus_lumborum",
+"mus:quadratus_lumborum",
+"jnt:lumbar_spine"
+],
+"for": "people who feel stiff after sitting, driving or sleep",
+"needs": [
+[
+"m.lumbar",
+2,
+1.0
+],
+[
+"e.trunk",
+1,
+0.3
+],
+[
+"m.hipflex",
+1,
+0.3
+],
+[
+"r.stress",
+1,
+0.2
+]
+],
+"sign": "Hands reach mid shin and I arch back without holding my breath",
+"weeks": [
+2,
+10
+],
+"path": [
+{
+"n": "Rock",
+"aim": "10 slow, twice a day",
+"weeks": 1,
+"ex": [
+"cat_camel",
+"knee_hug",
+"rock_back"
+]
+},
+{
+"n": "All ways",
+"aim": "8 each way",
+"weeks": 2,
+"ex": [
+"cobra",
+"childs_pose",
+"side_bend"
+]
+},
+{
+"n": "Strong and loose",
+"aim": "3 sets of 10",
+"weeks": 3,
+"ex": [
+"romanian_deadlift",
+"back_extension",
+"side_bend"
+]
+}
+],
+"dose": "5 minutes once or twice a day",
+"mistakes": [
+"Hunting for a click",
+"Lying down more because it is stiff"
+],
+"stirs": [
+[
+"cond:low back pain",
+1.1
+],
+[
+"cond:lumbar facet joint pain",
+1.1
+]
+],
+"helps": [
+"socks and shoes",
+"golf",
+"easier mornings"
+],
+"ev": "moderate",
+"src": [
+[
+"WHO guideline for non-surgical management of chronic primary low back pain in adults in primary and community care settings, 2023",
+"https://pubmed.ncbi.nlm.nih.gov/38198579/"
+],
+[
+"Interventions for the Management of Acute and Chronic Low Back Pain: Revision 2021, 2021",
+"https://pubmed.ncbi.nlm.nih.gov/34719942/"
+]
+]
+},
+{
+"id": "g_whole_mobility",
+"n": "Move freely from head to toe",
+"group": "mobility",
+"scope": [
+"sys:whole"
+],
+"for": "anyone who feels stiff and has 10 minutes a day",
+"needs": [
+[
+"m.hamstring",
+2,
+0.7
+],
+[
+"m.hipext",
+2,
+0.7
+],
+[
+"m.ankle",
+2,
+0.6
+],
+[
+"m.thorext",
+2,
+0.7
+],
+[
+"m.overhead",
+2,
+1.0
+],
+[
+"m.hipout",
+2,
+0.5
+],
+[
+"m.neckturn",
+1,
+0.3
+]
+],
+"sign": "A level up on 4 of my mobility tests",
+"weeks": [
+6,
+26
+],
+"path": [
+{
+"n": "Daily five",
+"aim": "1 round of 5 moves, 40 seconds each",
+"weeks": 3,
+"ex": [
+"cat_camel",
+"open_book",
+"hip_flexor_stretch",
+"calf_stretch",
+"doorway_stretch"
+]
+},
+{
+"n": "Weak spots",
+"aim": "2 minutes on each of my 3 stiffest places",
+"weeks": 5,
+"ex": [
+"couch_stretch",
+"lat_stretch",
+"frog_stretch"
+]
+},
+{
+"n": "Load it",
+"aim": "3 sets of 8 through the full range",
+"weeks": 5,
+"ex": [
+"goblet_squat",
+"romanian_deadlift",
+"overhead_press"
+]
+}
+],
+"dose": "10 minutes a day, or strength through full range 2 to 3 times a week, which works about as well",
+"mistakes": [
+"Stretching what is already loose",
+"Trying to become loose everywhere when joints are hypermobile"
+],
+"stirs": [
+[
+"cond:hamstring strain",
+1.1
+]
+],
+"helps": [
+"every sport",
+"easier daily life"
+],
+"ev": "strong",
+"src": [
+[
+"Optimising the Dose of Static Stretching to Improve Flexibility: A Systematic Review, Meta-analysis and Multivariate Meta-regression, 2025",
+"https://pubmed.ncbi.nlm.nih.gov/39614059/"
+],
+[
+"Resistance Training Induces Improvements in Range of Motion: A Systematic Review and Meta-Analysis, 2023",
+"https://pubmed.ncbi.nlm.nih.gov/36622555/"
+],
+[
+"Strength Training versus Stretching for Improving Range of Motion: A Systematic Review and Meta-Analysis, 2021",
+"https://pubmed.ncbi.nlm.nih.gov/33917036/"
+]
+]
+}
+]

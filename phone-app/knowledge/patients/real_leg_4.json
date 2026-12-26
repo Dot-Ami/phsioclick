@@ -1,0 +1,696 @@
+[
+ {
+  "id": "PMC12399844",
+  "title": "A case study of a nonsurgical patient with a medial meniscus tear: A role for gluteal muscle physiotherapy",
+  "year": 2025,
+  "lic": "CC BY-NC",
+  "area": "knee",
+  "age": 32,
+  "sex": "f",
+  "who": [
+   "wh.desk"
+  ],
+  "where": {
+   "kneein": 1
+  },
+  "side": "right",
+  "yes": [
+   "on.twist",
+   "on.lift",
+   "ti.new",
+   "fe.severe",
+   "si.noload",
+   "si.short",
+   "si.jointline",
+   "wo.walk",
+   "wo.squat",
+   "wo.kneel",
+   "wo.stairsup",
+   "wo.stairsdown",
+   "wo.press"
+  ],
+  "no": [
+   "ti.before",
+   "si.swell",
+   "on.gradual"
+  ],
+  "text": "A 32-year-old office worker was carrying an awkward, unbalanced load and twisted sharply on her right leg. At once she had a very strong pain on the inner side of the knee. She can hardly move the knee and cannot put weight on it. Walking, squatting, kneeling and stairs all hurt. The inner joint line is sore when pressed, and bending the knee fully while turning the shin brings on the pain. The knee is not blown up with fluid. She never had trouble with it before. At work she sits with bent knees for about ten hours a day.",
+  "dx": "Tear of the medial meniscus",
+  "accept": [
+   "torn medial meniscus",
+   "meniscal tear",
+   "torn knee cartilage",
+   "posterior horn tear of the medial meniscus"
+  ],
+  "group": "cartilage injury inside the knee",
+  "how": "MRI and a clear course over a year",
+  "urgent": 1,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "No operation: physiotherapy for the thigh, then water exercise and stronger buttock muscles after a setback in week three; movement came back over the year.",
+  "weeks": 52
+ },
+ {
+  "id": "PMC13792323",
+  "title": "The knee replacement that never happened: a case of recovery following structured neuromuscular rehabilitation",
+  "year": 2026,
+  "lic": "CC BY",
+  "area": "knee",
+  "age": 78,
+  "sex": "f",
+  "who": [
+   "wh.cyclist"
+  ],
+  "where": {
+   "kneein": 1,
+   "knees": 1
+  },
+  "side": "both",
+  "yes": [
+   "sp.both",
+   "on.gradual",
+   "ti.long",
+   "ti.worsening",
+   "si.jointline",
+   "wo.press",
+   "ti.night",
+   "fe.severe"
+  ],
+  "no": [
+   "on.fall",
+   "si.kneeloose",
+   "fe.numb",
+   "ge.unsteady",
+   "si.stuck"
+  ],
+  "text": "A 78-year-old woman who still cycles has had pain in both knees for five years, the left worse than the right. It has slowly crept up to 8 out of 10, she takes painkillers at night, and it now gets in the way of everyday life. Injections into the knee helped less each time. She walks without a stick, and the left knee still bends to about 120 degrees. It is slightly sore along the inner joint line. The knees feel firm and the feeling in her legs is normal.",
+  "dx": "Osteoarthritis of the inner side of both knees",
+  "accept": [
+   "knee osteoarthritis",
+   "medial compartment osteoarthritis",
+   "knee arthritis from wear",
+   "gonarthrosis"
+  ],
+  "group": "worn knee joint",
+  "how": "X-ray and MRI",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "She was waiting for a new knee, but balance, control and strength training brought the pain from 8 to 2 or 3 in six weeks and she left the waiting list.",
+  "weeks": 12
+ },
+ {
+  "id": "PMC13542709",
+  "title": "Clinical and MRI Restoration of ACL Continuity Following Functional Complete ACL Rupture in an Adolescent Athlete: A Case Report",
+  "year": 2026,
+  "lic": "CC BY",
+  "area": "knee",
+  "age": 16,
+  "sex": "m",
+  "who": [
+   "wh.kicker"
+  ],
+  "where": {
+   "knees": 1
+  },
+  "side": "right",
+  "yes": [
+   "on.twist",
+   "on.pop",
+   "ti.new",
+   "fe.giveway",
+   "si.swell",
+   "wo.pivot",
+   "si.kneeloose",
+   "si.fullfree",
+   "wo.bendknee"
+  ],
+  "no": [
+   "ti.before",
+   "si.jointline",
+   "fe.catch",
+   "si.bruise",
+   "si.noload",
+   "si.short"
+  ],
+  "text": "A 16-year-old footballer was running backward, planted his right foot and turned quickly. Nobody touched him. He heard and felt a clear pop in the knee and it seemed to give way, yet he played on carefully. Over the next hours it became slightly swollen. A week later he can bend and straighten it fully, with a little pain at the very end of bending, but when he cuts, turns or brakes hard on the pitch it hurts and gives way. Pressing along the joint line is not sore and it does not lock. When someone pulls the shin forward it slides further than on the other knee, with a soft stop.",
+  "dx": "Rupture of the anterior cruciate ligament",
+  "accept": [
+   "ACL tear",
+   "ACL rupture",
+   "torn ACL"
+  ],
+  "group": "ligament injury of the knee",
+  "how": "physical exam and MRI",
+  "urgent": 1,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "No operation; planned rehabilitation. The knee became steady again and a later MRI showed the ligament joined.",
+  "weeks": 39
+ },
+ {
+  "id": "PMC13397978",
+  "title": "Primary Lateral Patellar Dislocation Associated with an Increased Sulcus Angle in an African Child: A Case Report of Synthetic Graft-Assisted Medial Patellofemoral Ligament Reconstruction",
+  "year": 2026,
+  "lic": "CC BY",
+  "area": "knee",
+  "age": 12,
+  "sex": "m",
+  "who": [
+   "wh.kicker"
+  ],
+  "where": {
+   "kneecap": 1,
+   "knees": 1
+  },
+  "side": "right",
+  "yes": [
+   "on.fall",
+   "ti.new",
+   "si.shape",
+   "si.crooked",
+   "si.swell",
+   "wo.press",
+   "fe.loose"
+  ],
+  "no": [
+   "ti.before",
+   "si.hyper",
+   "on.gradual",
+   "ti.long"
+  ],
+  "text": "A 12-year-old boy was hurt in a football game today. His right knee is very painful and looks wrong: the round bone at the front sits on the outer side instead of in the middle. The knee is swollen and sore around that bone. If anyone nudges the bone outward he grabs their hand because he feels it is about to slip. He has never had trouble with this knee, it never slipped before, and his joints are not especially bendy.",
+  "dx": "First dislocation of the kneecap to the outer side",
+  "accept": [
+   "patellar dislocation",
+   "lateral patellar dislocation",
+   "dislocated patella",
+   "medial patellofemoral ligament rupture"
+  ],
+  "group": "kneecap out of place",
+  "how": "X-ray and MRI",
+  "urgent": 3,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "The bone was put back at once, then the torn inner ligament was rebuilt; full activity at six months and no new slip.",
+  "weeks": 26
+ },
+ {
+  "id": "PMC13718293",
+  "title": "Cuboid stress fracture as an uncommon cause of lateral foot pain: Correlation between magnetic resonance imaging and photon-counting computed tomography - A case report",
+  "year": 2026,
+  "lic": "CC BY",
+  "area": "foot",
+  "age": 30,
+  "sex": "m",
+  "who": [
+   "wh.runner",
+   "wh.cyclist"
+  ],
+  "where": {
+   "footside": 1,
+   "foottop": 1
+  },
+  "side": "left",
+  "yes": [
+   "on.load",
+   "on.gradual",
+   "ti.weeks",
+   "ti.worsening",
+   "wo.run",
+   "wo.walk",
+   "ti.nextday",
+   "fe.ache",
+   "wo.press",
+   "si.limp",
+   "si.bony",
+   "be.rest"
+  ],
+  "no": [
+   "on.fall",
+   "si.swell",
+   "si.red",
+   "si.warm",
+   "ti.before",
+   "ge.smoke",
+   "ti.improving"
+  ],
+  "text": "A 30-year-old cyclist took up running last spring and by January was running over 80 km a month with more fast sessions. Then the outer middle part of his left foot began to ache on runs, and when walking the day after. He stopped for a month until it was gone. When he started again it came back stronger, 6 out of 10 running and 3 walking, and now it is there even at rest. The foot is not swollen, red or hot. It is a bit sore on top, near the base of the fourth and fifth toe bones and just behind them. He limps slightly.",
+  "dx": "Stress fracture of the cuboid bone",
+  "accept": [
+   "cuboid stress fracture",
+   "cuboid bone stress injury",
+   "midfoot stress fracture"
+  ],
+  "group": "overloaded bone in the foot",
+  "how": "MRI and CT after a normal ultrasound and X-ray",
+  "urgent": 1,
+  "ordinary": true,
+  "first_wrong": "peroneal tendon problem",
+  "fix": "Weight off the foot, then a slow return from July; he is running again.",
+  "weeks": 26
+ },
+ {
+  "id": "PMC10035271",
+  "title": "Significance of A-waves in Isolated Calf Pain as a Manifestation of Radicular Pain During F-wave Studies: A Case Report",
+  "year": 2023,
+  "lic": "CC BY",
+  "area": "calf",
+  "age": 29,
+  "sex": "f",
+  "who": [
+   "wh.desk"
+  ],
+  "where": {
+   "calves": 1
+  },
+  "side": "left",
+  "yes": [
+   "ti.long",
+   "ti.worsening",
+   "ti.comesgoes",
+   "wo.bend",
+   "wo.sit",
+   "fe.electric",
+   "fe.burn",
+   "fe.tingle",
+   "si.legraise",
+   "be.move",
+   "be.standwalk",
+   "fe.severe"
+  ],
+  "no": [
+   "sp.buttock",
+   "on.fall",
+   "fe.weak",
+   "si.numbpatch",
+   "wo.walk",
+   "wo.press"
+  ],
+  "text": "A 29-year-old bank employee has had pain in her left calf since she was fifteen. At first it came for a moment once a week, when she bent forward to clean. In the last year it is there every day, sometimes strong enough to stop her, now and then with electric shocks, burning or tingling. It is there in the morning after sleep and after long sitting, and it goes away completely when she walks. She has no pain in the back, buttock or hip. Lifting the straight left leg while lying brings the calf pain on. Strength and feeling in the leg are normal and pressing the back is not sore. Nobody has found a cause.",
+  "dx": "S1 nerve root irritation from the low back, felt only in the calf",
+  "accept": [
+   "lumbar radicular pain",
+   "S1 radiculopathy",
+   "sciatica",
+   "lumbar disc related calf pain"
+  ],
+  "group": "leg pain that comes from a nerve in the low back",
+  "how": "raised leg test, MRI with small disc bulges and repeated nerve tests",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": "no cause found by several specialists",
+  "fix": "Tablets and massage of the back did not help; after two sessions of hands-on treatment of the back the calf pain went away and stayed away for over eight months.",
+  "weeks": 130
+ },
+ {
+  "id": "PMC11070185",
+  "title": "S1 Radiculopathy Initially Presenting With Sole Knee Flexion Weakness: A Case Report",
+  "year": 2024,
+  "lic": "CC BY",
+  "area": "thigh",
+  "age": 43,
+  "sex": "f",
+  "who": [
+   "wh.manual",
+   "wh.kneeler"
+  ],
+  "where": {
+   "hamstring-semitendinosus": 1,
+   "calves": 1
+  },
+  "side": "left",
+  "yes": [
+   "on.gradual",
+   "ti.new",
+   "sp.backthigh",
+   "sp.calf",
+   "wo.sit",
+   "si.wkham",
+   "si.wkheelraise",
+   "si.numbpatch",
+   "si.legraise",
+   "ti.worsening"
+  ],
+  "no": [
+   "on.fall",
+   "on.twist",
+   "sp.both",
+   "si.jointline",
+   "be.antiinf"
+  ],
+  "text": "A 43-year-old woman who does manual work with a lot of lifting and kneeling has had pain for ten days down the back of the left leg, from the middle of the thigh to the middle of the calf. It started gently with no injury. Being active or sitting for long makes it worse. At first the only odd thing was that she could not pull the heel back as strongly as on the other side. A few days later pushing the foot down was weak as well, the outer edge of the foot felt dull, and raising the straight leg brought on the pain. The hip and knee themselves move normally.",
+  "dx": "S1 nerve root compression from a disc bulge at L5-S1",
+  "accept": [
+   "S1 radiculopathy",
+   "lumbar disc herniation",
+   "sciatica",
+   "L5-S1 disc prolapse"
+  ],
+  "group": "leg pain that comes from a nerve in the low back",
+  "how": "MRI of the back and an operation",
+  "urgent": 2,
+  "ordinary": true,
+  "first_wrong": "knee or hamstring problem",
+  "fix": "Tablets did not help, so the pressing piece of disc was taken out; pain gone in a day and everything back to normal in four weeks.",
+  "weeks": 7
+ },
+ {
+  "id": "PMC10210293",
+  "title": "Occult proximal femoral fracture with radiating leg pain masquerading as sciatica: a case report",
+  "year": 2023,
+  "lic": "CC BY",
+  "area": "thigh",
+  "age": 51,
+  "sex": "m",
+  "who": [],
+  "where": {
+   "hamstring-semitendinosus": 1,
+   "gluteal-maximus": 1,
+   "lower-back": 1
+  },
+  "side": "left",
+  "yes": [
+   "on.fall",
+   "ti.weeks",
+   "ti.worsening",
+   "sp.buttock",
+   "sp.backthigh",
+   "sp.calf",
+   "sp.foottop",
+   "si.legraise",
+   "fe.severe",
+   "si.limp"
+  ],
+  "no": [
+   "si.wkfootup",
+   "si.wkham",
+   "si.noload",
+   "ge.bladder"
+  ],
+  "text": "A 51-year-old man fell off his bicycle three months ago. The first X-ray looked fine. Since then he has had pain in the low back and left buttock that runs down the back of the thigh, the outer lower leg and onto the top of the foot. It has slowly got worse. Lifting the straight left leg only a little off the bed hurts terribly, and so does letting the bent knee drop out to the side. His leg is not weak. He limps, but he still walks everywhere by himself. Scans of his whole back found nothing that explains it.",
+  "dx": "Hidden fracture at the top of the thigh bone (proximal femur)",
+  "accept": [
+   "occult hip fracture",
+   "occult proximal femoral fracture",
+   "intertrochanteric fracture",
+   "hip fracture not seen on X-ray"
+  ],
+  "group": "broken bone near the hip",
+  "how": "MRI of the hip after normal X-rays",
+  "urgent": 3,
+  "ordinary": false,
+  "first_wrong": "sciatica",
+  "fix": "A screw and plate were put in; walking with a stick after five days and free of pain at one month.",
+  "weeks": 17
+ },
+ {
+  "id": "PMC6885805",
+  "title": "Nontraumatic Anterior Thigh Pain in a NCAA Lacrosse Athlete: A Case Report and Description of a Rectus Femoris Degloving Injury",
+  "year": 2019,
+  "lic": "CC BY",
+  "area": "thigh",
+  "age": 21,
+  "sex": "f",
+  "who": [
+   "wh.kicker"
+  ],
+  "where": {
+   "quad-rectus-femoris": 1
+  },
+  "side": "right",
+  "yes": [
+   "on.gradual",
+   "ti.weeks",
+   "fe.throb",
+   "fe.ache",
+   "ti.night",
+   "wo.press",
+   "si.muscle",
+   "wo.bentsit",
+   "wo.run",
+   "wo.jump"
+  ],
+  "no": [
+   "on.pop",
+   "on.fall",
+   "si.dent",
+   "si.short",
+   "si.wkquad",
+   "ti.improving",
+   "fe.numb"
+  ],
+  "text": "A 21-year-old college lacrosse player has had pain in the front of the right thigh for over a month. It came on slowly during practice, first only as soreness, and she cannot name a moment when it happened. Rest, ice, massage and needling helped a bit, but each time she went back to play it got worse. Now it throbs after games, wakes her at night, and hurts when the leg hangs over the edge of a chair. The front of the thigh is sore over a hand's width, a little above the middle, mostly on the inner part, with no gap. Hip and knee move fully and are strong. Hopping on that leg hurts.",
+  "dx": "Tear inside the rectus femoris muscle (inner part pulled away from the outer)",
+  "accept": [
+   "rectus femoris tear",
+   "quadriceps strain",
+   "rectus femoris degloving injury",
+   "thigh muscle tear"
+  ],
+  "group": "torn thigh muscle",
+  "how": "MRI, which also ruled out a stress fracture",
+  "urgent": 1,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "Two weeks of rest, then gentle and later sport-like strengthening; ready for full activity at six to eight weeks.",
+  "weeks": 8
+ },
+ {
+  "id": "PMC11981373",
+  "title": "Biceps femoris calcific tendinitis as a rare cause of lateral knee pain: a case report",
+  "year": 2025,
+  "lic": "CC BY",
+  "area": "knee",
+  "age": 40,
+  "sex": "f",
+  "who": [],
+  "where": {
+   "kneeout": 1
+  },
+  "side": "right",
+  "yes": [
+   "on.gradual",
+   "ti.new",
+   "ti.worsening",
+   "fe.sharp",
+   "ti.constant",
+   "wo.press",
+   "sp.finger",
+   "si.tendon",
+   "si.resist",
+   "si.bony"
+  ],
+  "no": [
+   "ge.fever",
+   "on.fall",
+   "ti.before",
+   "si.swell",
+   "si.red",
+   "si.short",
+   "si.limp",
+   "fe.grind"
+  ],
+  "text": "A 40-year-old woman has had a sharp pain on the outer side of one knee for a week. It started after normal housework and gets a little worse each day. Moving makes it worse, but it is there at rest too. She can put a finger on it: the bony knob on the outer side just below the knee and the cord that runs to it from the back of the thigh. Pulling the heel back against someone's hand hurts right there. The knee bends and straightens fully, is not swollen or red, and she walks normally. She has no fever and never had knee trouble.",
+  "dx": "Calcific tendinitis of the biceps femoris at the fibula",
+  "accept": [
+   "biceps femoris tendinopathy",
+   "distal hamstring tendinitis",
+   "biceps femoris insertional tendinitis",
+   "calcium deposit in the hamstring tendon"
+  ],
+  "group": "tendon pain on the outer side of the knee",
+  "how": "X-ray and ultrasound, and full relief after washing out the calcium",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "Tablets and physiotherapy did not help enough; washing out the calcium with a needle and one injection took the pain away within a week.",
+  "weeks": 5
+ },
+ {
+  "id": "PMC13490137",
+  "title": "Case Report: A tibial spur causing posterior tibial tendon dysfunction - intraoperative dynamic evidence",
+  "year": 2026,
+  "lic": "CC BY",
+  "area": "ankle",
+  "age": 33,
+  "sex": "m",
+  "who": [
+   "wh.desk",
+   "wh.runner"
+  ],
+  "where": {
+   "anklein": 1
+  },
+  "side": "left",
+  "yes": [
+   "on.twist",
+   "ti.weeks",
+   "ti.before",
+   "si.swell",
+   "wo.press",
+   "si.tendon",
+   "si.wkheelraise",
+   "fe.severe",
+   "si.lump"
+  ],
+  "no": [
+   "be.antiinf",
+   "fe.numb"
+  ],
+  "text": "A 33-year-old office clerk who jogs three times a week twisted his left ankle inward five months ago, with little trouble. Two months ago he twisted it again, much worse, with a lot of swelling, and he could not walk. The outer ligament was then tightened in an operation. But the pain never changed: it is 7 out of 10 and sits on the inner side, around the inner ankle bone and along the cord behind it, where he can feel a small knot. The ankle is still swollen. He cannot rise on his toes on that leg. The back of the ankle is not sore.",
+  "dx": "Posterior tibial tendon damage from a bony spur on the shin bone",
+  "accept": [
+   "posterior tibial tendon dysfunction",
+   "tibialis posterior tendinopathy",
+   "tibialis posterior tendon injury",
+   "posterior tibial tendinitis"
+  ],
+  "group": "tendon problem at the inner ankle",
+  "how": "an injection that took the pain away, MRI, CT and operation",
+  "urgent": 1,
+  "ordinary": true,
+  "first_wrong": "outer ankle ligament injury",
+  "fix": "The spur was removed and the tendon mended; pain 1 out of 10 and a full heel raise at one year.",
+  "weeks": 52
+ },
+ {
+  "id": "PMC11811695",
+  "title": "Hip metastasis presenting as anterior knee pain from nasopharyngeal carcinoma: A case report",
+  "year": 2025,
+  "lic": "CC BY-NC-ND",
+  "area": "knee",
+  "age": 25,
+  "sex": "f",
+  "who": [
+   "ge.cancer"
+  ],
+  "where": {
+   "kneecap": 1,
+   "knees": 1
+  },
+  "side": "right",
+  "yes": [
+   "ti.long",
+   "ge.cancer",
+   "ge.steroid"
+  ],
+  "no": [
+   "on.fall",
+   "si.swell",
+   "si.kneeloose",
+   "sp.many",
+   "ti.before"
+  ],
+  "text": "A 25-year-old woman has had pain at the front of her right knee for four months. She did not injure it, and other joints are quiet. She has lupus, which has been calm for a long time on a small daily steroid tablet. Two years ago she was treated for a cancer behind the nose that had already reached the glands of her neck, with strong medicine and radiation. The knee itself looks normal.",
+  "dx": "Cancer that has spread to the hip bone, felt as pain in the knee",
+  "accept": [
+   "bone metastasis in the hip",
+   "acetabular metastasis",
+   "referred knee pain from a hip tumour",
+   "metastatic cancer of the pelvis"
+  ],
+  "group": "knee pain that comes from the hip",
+  "how": "MRI and bone scan, in someone with known cancer",
+  "urgent": 2,
+  "ordinary": false,
+  "first_wrong": "a problem of the knee itself",
+  "fix": "The cancer in the hip socket was treated with radiation and medicine, and the knee pain slowly went away.",
+  "weeks": null
+ },
+ {
+  "id": "PMC12890343",
+  "title": "A Case Report of Acute Lymphoblastic Leukemia Presenting as Bilateral Knee Pain in a Healthy Runner",
+  "year": 2026,
+  "lic": "CC BY",
+  "area": "knee",
+  "age": 34,
+  "sex": "m",
+  "who": [
+   "wh.runner",
+   "wh.manual"
+  ],
+  "where": {
+   "kneeback": 1
+  },
+  "side": "both",
+  "yes": [
+   "sp.both",
+   "ti.weeks",
+   "ti.comesgoes",
+   "ti.mornshort",
+   "be.antiinf"
+  ],
+  "no": [
+   "ge.fever",
+   "ge.nightsweat",
+   "ge.weightloss",
+   "si.short",
+   "si.swell",
+   "si.warm",
+   "si.kneeloose",
+   "si.red",
+   "si.skin",
+   "on.fall",
+   "fe.weak"
+  ],
+  "text": "A 34-year-old builder who runs a lot and has always been healthy has had pain at the back of both knees for a month. It comes and goes and is worst in the morning after he wakes up. Ibuprofen usually takes it away. He has been to the emergency room twice; the pictures were nearly normal and he was told it came from running and heavy work. The knees move fully, are strong, and are neither red nor hot. He has had no fever, night sweats, weight loss or easy bruising. This time the pain did not go away with the tablets.",
+  "dx": "Acute leukaemia (acute lymphoblastic leukemia) felt as knee pain",
+  "accept": [
+   "leukemia",
+   "acute lymphoblastic leukaemia",
+   "blood cancer",
+   "bone marrow cancer"
+  ],
+  "group": "serious illness of the blood felt in the bones",
+  "how": "blood test",
+  "urgent": 3,
+  "ordinary": false,
+  "first_wrong": "muscle and joint pain from running and work",
+  "fix": "He needed intensive care and chemotherapy; the illness could not be cured.",
+  "weeks": null
+ },
+ {
+  "id": "PMC9474269",
+  "title": "An Experience With an Exoscope System (ORBEYE) for Surgery for Tarsal Tunnel Syndrome: A Case Report",
+  "year": 2022,
+  "lic": "CC BY",
+  "area": "foot",
+  "age": 70,
+  "sex": "m",
+  "who": [
+   "ge.diabetes"
+  ],
+  "where": {
+   "sole": 1,
+   "anklein": 1
+  },
+  "side": "both",
+  "yes": [
+   "sp.both",
+   "ti.long",
+   "fe.numb",
+   "fe.tingle",
+   "si.tapnerve",
+   "sp.shin",
+   "si.numbpatch"
+  ],
+  "no": [
+   "on.fall"
+  ],
+  "text": "A 70-year-old man with diabetes and heart trouble has had pain and numbness under both feet for five years. The strange feeling also runs up the inner half of both lower legs. Tapping behind the inner ankle bone sends a tingle into the sole on both sides. He did not hurt his feet. A numbing injection behind the right inner ankle made the pain and the tingling fade for a while.",
+  "dx": "Tarsal tunnel syndrome in both feet",
+  "accept": [
+   "tibial nerve entrapment at the ankle",
+   "posterior tarsal tunnel syndrome",
+   "posterior tibial nerve compression"
+  ],
+  "group": "nerve pain in the feet",
+  "how": "a numbing injection that stopped it, and improvement after an operation",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "The band over the nerve was opened, first right and then left; better at three months and able to keep a normal daily routine.",
+  "weeks": 12
+ }
+]

@@ -1,0 +1,603 @@
+[
+ {
+  "id": "PMC9793256",
+  "title": "Successful treatment for sports hernia by total extraperitoneal repair with intraperitoneal examination: Report a case",
+  "year": 2022,
+  "lic": "CC BY",
+  "area": "hip",
+  "age": 18,
+  "sex": "m",
+  "who": [
+   "wh.kicker"
+  ],
+  "where": {
+   "groin": 1,
+   "pubic": 0.8,
+   "lowbelly": 0.5
+  },
+  "side": "right",
+  "yes": [
+   "ti.long",
+   "wo.kick",
+   "sp.both",
+   "sp.belly",
+   "be.nothing"
+  ],
+  "no": [
+   "si.lump",
+   "si.swell",
+   "si.bruise",
+   "wo.walk"
+  ],
+  "text": "An 18-year-old who has played football for six years has had pain in the right groin for about two years. It first showed when he kicked the ball. Now he cannot get through a match without it, yet daily life does not bother him. It is worst on the right, but it reaches over the middle to the other side, the pubic bone and the lowest part of the belly muscles. There is no bump, swelling or bruise. Several clinics and many scans found nothing, and pain tablets do not help.",
+  "dx": "Sports hernia (weak back wall of the groin on both sides)",
+  "accept": [
+   "sportsman's hernia",
+   "inguinal hernia",
+   "athletic pubalgia",
+   "inguinal disruption",
+   "sports groin"
+  ],
+  "group": "groin injury from sport",
+  "how": "Seen during keyhole surgery",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": "no cause found on scans",
+  "fix": "Keyhole mesh repair on both sides. No pain after six months and he plays football again.",
+  "weeks": 26
+ },
+ {
+  "id": "PMC13318187",
+  "title": "Stress Fracture of the Pubic Ramus With Associated Osteitis Pubis in a Young Football Player: A Case Report",
+  "year": 2026,
+  "lic": "CC BY",
+  "area": "hip",
+  "age": 21,
+  "sex": "m",
+  "who": [
+   "wh.kicker"
+  ],
+  "where": {
+   "pubic": 1,
+   "groin": 0.8
+  },
+  "side": "left",
+  "yes": [
+   "on.load",
+   "on.gradual",
+   "ti.weeks",
+   "ti.worsening",
+   "wo.run",
+   "wo.kick",
+   "wo.pivot",
+   "wo.walk",
+   "wo.press",
+   "si.bony",
+   "si.resist",
+   "wo.squeezelegs",
+   "wo.oneleg",
+   "si.fullfree"
+  ],
+  "no": [
+   "on.fall",
+   "fe.numb"
+  ],
+  "text": "A 21-year-old semi-professional footballer has had pain at the pubic bone and groin for a month. There was no blow or tear, but his training had gone up sharply. At first it hurt only when he ran, kicked or changed direction. Now everyday activities hurt as well. The bone at the front in the middle is very sore to press. Squeezing the legs together against a hand hurts and standing on one leg is uncomfortable. The hip still moves fully, with pain only at the very end. No numbness or weakness.",
+  "dx": "Stress fracture of the left inferior pubic ramus with osteitis pubis",
+  "accept": [
+   "pubic ramus stress fracture",
+   "osteitis pubis",
+   "pubic bone stress injury",
+   "pelvic stress fracture"
+  ],
+  "group": "pubic bone overload injury",
+  "how": "MRI; the X-ray was normal",
+  "urgent": 1,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "All sport stopped with crutches when needed, then stepwise strength and running. Back to competition at week ten without pain.",
+  "weeks": 10
+ },
+ {
+  "id": "PMC9499158",
+  "title": "Obturator Internus Bursitis Mimicking Groin Pain in a Football Player: A Case Report",
+  "year": 2022,
+  "lic": "CC BY-NC-SA",
+  "area": "hip",
+  "age": 22,
+  "sex": "m",
+  "who": [
+   "wh.kicker"
+  ],
+  "where": {
+   "groin": 1,
+   "gluteal-maximus": 0.7,
+   "quad-rectus-femoris": 0.4
+  },
+  "side": "left",
+  "yes": [
+   "ti.long",
+   "ti.comesgoes",
+   "sp.groin",
+   "sp.frontthigh",
+   "sp.deep",
+   "wo.sprint",
+   "wo.pivot",
+   "wo.jump",
+   "wo.press",
+   "be.rest",
+   "be.press",
+   "be.stretch",
+   "si.wkhipflex",
+   "si.fullfree"
+  ],
+  "no": [],
+  "text": "A 22-year-old professional footballer has had left groin pain that keeps coming back over the last few months. Resting, massage and stretching settle it, but training, sprinting and sharp turns bring it back. Landing from a jump with a twist gives a short stab that eases as he repeats it. The groin itself is where he feels it, also at the front of the thigh, yet the sore spot to press is at the back, deep and close to the sit bone. The hip moves fully. Lifting the bent thigh and turning it outwards against a hand are weaker than on the right and hurt deep in the groin.",
+  "dx": "Obturator internus bursitis with a small tear of the muscle",
+  "accept": [
+   "obturator internus tendinopathy",
+   "obturator internus strain",
+   "deep gluteal bursitis",
+   "deep hip rotator injury"
+  ],
+  "group": "deep hip muscle injury",
+  "how": "MRI showed fluid along the obturator internus tendon",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": "ischiofemoral or labral impingement",
+  "fix": "Rehab alone failed. A guided steroid injection into the tendon sheath, three days of rest and a stepped programme ended the pain. He returned to full football and had no relapse in two years.",
+  "weeks": null
+ },
+ {
+  "id": "PMC11221341",
+  "title": "Nonsurgical Management of Adductor-related groin pain with Ultrasound-Guided Platelet-Rich Plasma Injection and Physical Therapy in a Competitive Soccer Player: A Case Report",
+  "year": 2024,
+  "lic": "CC BY-NC",
+  "area": "hip",
+  "age": 17,
+  "sex": "m",
+  "who": [
+   "wh.kicker"
+  ],
+  "where": {
+   "groin": 1,
+   "pubic": 0.8,
+   "lowbelly": 0.5
+  },
+  "side": "right",
+  "yes": [
+   "on.sprint",
+   "on.stretchhard",
+   "ti.long",
+   "fe.sharp",
+   "fe.severe",
+   "wo.sprint",
+   "wo.kick",
+   "wo.press",
+   "si.resist",
+   "wo.squeezelegs",
+   "wo.situp",
+   "be.rest",
+   "be.cold",
+   "si.tendon"
+  ],
+  "no": [
+   "ti.constant"
+  ],
+  "text": "A 17-year-old competitive footballer overkicked with his right leg in a rushed shot six months ago and at once felt a stabbing pain along the pubic bone. He rested, but it returns every time he sprints or plays again. At rest he has no pain at all, while activity takes it to nine out of ten. It is sore at the top of the inner thigh cord and up to the lowest belly muscle where it joins the pubic bone. Squeezing the legs together and doing half a sit-up both bring it on. Ice and rest help.",
+  "dx": "Adductor-related groin pain (adductor longus injury at the pubic bone)",
+  "accept": [
+   "adductor strain",
+   "adductor tendinopathy",
+   "groin strain",
+   "athletic pubalgia",
+   "sports hernia"
+  ],
+  "group": "groin muscle and tendon injury",
+  "how": "Examination and ultrasound, clear course after treatment",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "A platelet-rich plasma injection followed by a stepped physiotherapy programme. He passed hop and strength tests and went back to football.",
+  "weeks": null
+ },
+ {
+  "id": "PMC10707014",
+  "title": "Improvement of Groin Pain in a Football Player with Femoroacetabular Impingement via a Correction of the Pelvic Position-A Case Report",
+  "year": 2023,
+  "lic": "CC BY",
+  "area": "hip",
+  "age": 19,
+  "sex": "m",
+  "who": [
+   "wh.kicker"
+  ],
+  "where": {
+   "groin": 1
+  },
+  "side": "left",
+  "yes": [
+   "on.sudden",
+   "fe.severe",
+   "fe.ache",
+   "fe.stiff",
+   "wo.kick",
+   "wo.pivot",
+   "si.hipturnin",
+   "si.short",
+   "be.rest"
+  ],
+  "no": [
+   "on.fall",
+   "on.load",
+   "wo.press",
+   "ti.minutes",
+   "si.legshort"
+  ],
+  "text": "A 19-year-old attacking midfielder suddenly got strong left groin pain when shooting and changing direction, eight to nine out of ten. There was no accident, and it came in a quiet stretch of the season with little training. After each session a dull ache and a stiff hip last for hours and are gone the next morning. Nothing is sore to press at the groin or the pubic bone, and the inner thigh muscles are not tender. Bending the hip up, across and turning it inwards brings on the same pain, and the hip turns in less than it should.",
+  "dx": "Femoroacetabular impingement (cam type) of the left hip",
+  "accept": [
+   "hip impingement",
+   "FAI",
+   "cam impingement",
+   "labral irritation from hip impingement"
+  ],
+  "group": "pinching inside the hip joint",
+  "how": "Ultrasound and 3T MRI of the hip shape",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "Exercises to change pelvic tilt and strengthen the trunk and hip. He could train and play without pain, and still could six months later with a heavier load.",
+  "weeks": 12
+ },
+ {
+  "id": "PMC11531089",
+  "title": "Behind the Pain: Understanding and Treating Piriformis Syndrome",
+  "year": 2024,
+  "lic": "CC BY",
+  "area": "hip",
+  "age": 62,
+  "sex": "f",
+  "who": [],
+  "where": {
+   "gluteal-maximus": 1,
+   "kneeback": 0.4,
+   "sole": 0.4
+  },
+  "side": "left",
+  "yes": [
+   "ti.long",
+   "wo.sit",
+   "wo.lieonit",
+   "be.standwalk",
+   "fe.tingle",
+   "sp.buttock",
+   "sp.footouter",
+   "sp.belowknee",
+   "wo.press",
+   "si.muscle",
+   "si.stretchhurt",
+   "si.legraise"
+  ],
+  "no": [
+   "on.fall",
+   "ti.before",
+   "si.limp"
+  ],
+  "text": "A 62-year-old woman has had left buttock pain for ten months. It is moderate, about five out of ten. Sitting and lying on her back make it worse; standing up and walking ease it. When she sits she also gets pins and needles from the back of the knee down to the sole of the foot. She never had much back trouble and did not fall. A deep press in the middle of the buttock hurts, but the bony point at the side of the hip does not. Turning the thigh inwards hurts in the buttock, and lifting the straight leg brings on the pain. Earlier physiotherapy and injections in the buttock did little.",
+  "dx": "Piriformis syndrome",
+  "accept": [
+   "deep gluteal syndrome",
+   "sciatic nerve entrapment by the piriformis",
+   "piriformis muscle pain"
+  ],
+  "group": "sciatic nerve irritated in the buttock",
+  "how": "MRI and CT showed an enlarged piriformis, and a guided injection into it relieved the pain",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "Guided numbing and steroid injection, then botulinum toxin, with home stretching and hip strengthening. She stayed free of symptoms.",
+  "weeks": null
+ },
+ {
+  "id": "PMC12019084",
+  "title": "Physical therapy management of ischiofemoral impingement syndrome: A case report",
+  "year": 2025,
+  "lic": "CC BY-NC",
+  "area": "hip",
+  "age": 21,
+  "sex": "f",
+  "who": [],
+  "where": {
+   "sitbone": 1,
+   "gluteal-maximus": 0.8,
+   "hamstring-semitendinosus": 0.4
+  },
+  "side": "right",
+  "yes": [
+   "on.gradual",
+   "ti.long",
+   "ti.comesgoes",
+   "ti.before",
+   "fe.sharp",
+   "fe.click",
+   "fe.severe",
+   "sp.backthigh",
+   "sp.buttock",
+   "wo.walkfar",
+   "wo.walk",
+   "wo.stand",
+   "be.sitbend",
+   "si.limp",
+   "si.wkhipside",
+   "si.fullfree",
+   "wo.press"
+  ],
+  "no": [
+   "on.fall",
+   "fe.numb",
+   "si.wkfootup"
+  ],
+  "text": "A woman in her early twenties has had bouts of strong pain at the back of the right hip since her early teens. It is sharp, with a snap that others can hear when the hip moves, and it runs down the back of the thigh to the bend of the knee. Walking and being on her feet for long make it worse, above all with long strides. Sitting down eases it. The sore spot is just to the outside of the sit bone. The hip moves fully but hurts at the end when the leg goes back, inwards and turns out. She limps with a short step and her pelvis drops when she stands on that leg.",
+  "dx": "Ischiofemoral impingement",
+  "accept": [
+   "ischiofemoral impingement syndrome",
+   "quadratus femoris impingement",
+   "ischiofemoral bursitis"
+  ],
+  "group": "deep buttock pain from pinched soft tissue",
+  "how": "MRI of the narrowed space, and special walking tests",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": "treated for years as simple recurrent pain with tablets",
+  "fix": "A physiotherapy programme of hip strengthening and gait work took the pain from nine to three, and the limp and snapping tests became normal.",
+  "weeks": null
+ },
+ {
+  "id": "PMC11910112",
+  "title": "Undisplaced transcervical femoral neck stress fracture in a recreational runner: A case report",
+  "year": 2025,
+  "lic": "CC BY-NC-ND",
+  "area": "hip",
+  "age": 52,
+  "sex": "m",
+  "who": [
+   "wh.runner"
+  ],
+  "where": {
+   "groin": 1,
+   "hipfront": 0.6
+  },
+  "side": "right",
+  "yes": [
+   "ti.new",
+   "ti.worsening",
+   "fe.ache",
+   "wo.walk",
+   "wo.press",
+   "be.rest",
+   "si.fullfree",
+   "sp.none"
+  ],
+  "no": [
+   "on.fall",
+   "ge.fever",
+   "ge.steroid",
+   "si.swell",
+   "si.warm",
+   "fe.numb",
+   "fe.weak"
+  ],
+  "text": "A 52-year-old man who has run for ten years has had a dull pain in the right hip and groin for twelve days. It started quite quickly without any fall and gets worse by the day. For nine days walking has been hard. Activity makes it worse and rest or pain tablets help in part. Physiotherapy sessions elsewhere made it clearly worse. The groin is sore to press, but nothing is swollen or hot. The hip goes through its full movement, yet turning it in or out hurts. He has no fever and never took steroid tablets.",
+  "dx": "Femoral neck stress fracture",
+  "accept": [
+   "stress fracture of the hip",
+   "fatigue fracture of the femoral neck",
+   "femoral neck fracture"
+  ],
+  "group": "stress fracture near the hip joint",
+  "how": "MRI; the X-ray was normal",
+  "urgent": 2,
+  "ordinary": false,
+  "first_wrong": "soft tissue hip pain, sent to physiotherapy",
+  "fix": "Three screws were put in. Walking without pain at follow-up, normal activity at six months and symptom free at one year.",
+  "weeks": 26
+ },
+ {
+  "id": "PMC12877701",
+  "title": "Postpartum Sacral Stress Fracture in a Primiparous Woman: A Case Report",
+  "year": 2026,
+  "lic": "CC BY",
+  "area": "back",
+  "age": 32,
+  "sex": "f",
+  "who": [
+   "ge.postbirth",
+   "wh.parent"
+  ],
+  "where": {
+   "sacrum": 1,
+   "gluteal-maximus": 0.6
+  },
+  "side": "left",
+  "yes": [
+   "on.birth",
+   "ti.weeks",
+   "ti.worsening",
+   "sp.deep",
+   "fe.ache",
+   "wo.walk",
+   "wo.stairsup",
+   "wo.lift",
+   "be.rest",
+   "wo.press",
+   "si.limp",
+   "sp.buttock"
+  ],
+  "no": [
+   "ti.night",
+   "on.fall",
+   "on.load",
+   "ti.before",
+   "fe.numb",
+   "fe.weak"
+  ],
+  "text": "A 32-year-old woman began to have low back and left buttock pain eighteen days after an easy birth of her first child. It is getting worse. She feels a deep ache just left of the base of the spine, up to seven out of ten when she walks, climbs stairs or carries the baby. Rest helps a lot and she is not woken by it. She had no fall, no hard exercise and never had this before. The place is very sore to press, and she limps when she steps on the left leg. Her legs feel and work normally. She is breastfeeding.",
+  "dx": "Sacral stress fracture after childbirth",
+  "accept": [
+   "sacral fatigue fracture",
+   "postpartum sacral stress fracture",
+   "sacral insufficiency fracture"
+  ],
+  "group": "stress fracture of the pelvis or sacrum",
+  "how": "MRI; X-rays were normal",
+  "urgent": 1,
+  "ordinary": true,
+  "first_wrong": "sacroiliac joint pain",
+  "fix": "Less weight on the leg, rest, vitamin D and calcium. Much better after four weeks and back to daily life ten weeks after the birth.",
+  "weeks": 8
+ },
+ {
+  "id": "PMC4577311",
+  "title": "Sacral Stress Fracture Mimicking Lumbar Radiculopathy in a Mounted Police Officer: Case Report and Literature Review",
+  "year": 2015,
+  "lic": "",
+  "area": "back",
+  "age": 26,
+  "sex": "f",
+  "who": [],
+  "where": {
+   "sacrum": 1,
+   "lower-back": 0.8,
+   "foottop": 0.4
+  },
+  "side": "right",
+  "yes": [
+   "on.gradual",
+   "on.load",
+   "ti.weeks",
+   "ti.worsening",
+   "ti.endday",
+   "sp.belowknee",
+   "sp.foottop",
+   "fe.numb",
+   "wo.bend",
+   "be.rest",
+   "si.wkbigtoe",
+   "si.legraise",
+   "si.numbpatch",
+   "wo.oneleg",
+   "si.short"
+  ],
+  "no": [
+   "on.fall",
+   "ge.fever",
+   "ge.weightloss"
+  ],
+  "text": "A 26-year-old police officer moved to the horse patrol and began a hard four-month riding course. Within two months a pain grew low in her back and over the base of the spine. Three weeks later numbness and shooting pain began to come and go down the right leg to the toes, along the outer leg and the top of the foot. It is worst at the end of the day, with riding and bending forward, and rest eases it. Standing on the right leg alone hurts sharply. She cannot bend down to touch her knees, the right big toe lifts weakly, and raising the straight leg sets off the leg pain.",
+  "dx": "Right sacral stress fracture irritating the L5 nerve root",
+  "accept": [
+   "sacral fatigue fracture",
+   "sacral stress fracture with sciatica",
+   "sacral insufficiency fracture"
+  ],
+  "group": "stress fracture of the pelvis or sacrum",
+  "how": "MRI of the pelvis",
+  "urgent": 1,
+  "ordinary": true,
+  "first_wrong": "L5 disc compression",
+  "fix": "Riding stopped, anti-inflammatory tablets, then range-of-motion and water exercise. All gone after about six weeks and riding built up again.",
+  "weeks": 6
+ },
+ {
+  "id": "PMC13268618",
+  "title": "Recognizing Sacral Insufficiency Fractures Hidden in Plain Sight: An Illustrative Case Report",
+  "year": 2026,
+  "lic": "CC BY",
+  "area": "back",
+  "age": 86,
+  "sex": "f",
+  "who": [],
+  "where": {
+   "sacrum": 1,
+   "lower-back": 0.8,
+   "gluteal-medius": 0.4
+  },
+  "side": "right",
+  "yes": [
+   "on.fall",
+   "ti.weeks",
+   "fe.severe",
+   "sp.belowknee",
+   "wo.press",
+   "si.bony"
+  ],
+  "no": [
+   "ge.bladder",
+   "fe.weak",
+   "fe.numb",
+   "si.numbpatch",
+   "ge.bothlegs"
+  ],
+  "text": "An 86-year-old woman, healthy until now, tripped and landed on her buttocks two weeks ago. Since then she has had low back pain of nine out of ten that also runs into the right leg. It is sore to press low in the back and at the right hip. She was X-rayed and told nothing was broken. Her legs are strong, feeling is normal everywhere, and she controls urine and stool as before.",
+  "dx": "Sacral insufficiency fracture (both sides of the sacrum)",
+  "accept": [
+   "sacral fracture",
+   "fragility fracture of the pelvis",
+   "sacral fragility fracture",
+   "sacral insufficiency fracture"
+  ],
+  "group": "broken bone in the pelvis or low back from a small fall",
+  "how": "CT and MRI; the pelvis X-ray was normal",
+  "urgent": 2,
+  "ordinary": false,
+  "first_wrong": "X-ray showed no break",
+  "fix": "Screws across the sacrum and both joints beside it. No pain at the check fifteen days later.",
+  "weeks": 4
+ },
+ {
+  "id": "PMC9979938",
+  "title": "Avulsion Fracture of the Anterior Superior Iliac Spine in a Young Athlete Detected by Point-Of-Care Ultrasound",
+  "year": 2022,
+  "lic": "CC BY",
+  "area": "hip",
+  "age": 14,
+  "sex": "m",
+  "who": [
+   "wh.thrower"
+  ],
+  "where": {
+   "hipfront": 1,
+   "groin": 0.7
+  },
+  "side": "right",
+  "yes": [
+   "ti.new",
+   "on.twist",
+   "on.sprint",
+   "si.noload",
+   "wo.walk",
+   "wo.press",
+   "si.bony",
+   "si.short"
+  ],
+  "no": [
+   "fe.tingle"
+  ],
+  "text": "A 14-year-old boy was running in a baseball game and changed direction sharply. At once he had pain at the front of the right hip and groin and could no longer walk on it. He keeps the leg slightly bent and does not let the hip move far because it hurts. The very sore point is the bony corner at the front of the pelvis; the rim further back and the hip joint itself are not sore. No tingling.",
+  "dx": "Avulsion fracture of the right anterior superior iliac spine",
+  "accept": [
+   "ASIS avulsion",
+   "pelvic avulsion fracture",
+   "apophyseal avulsion of the pelvis",
+   "iliac spine avulsion"
+  ],
+  "group": "growth plate pull-off injury of the pelvis",
+  "how": "Ultrasound and X-ray",
+  "urgent": 2,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "No operation as the piece had moved under 4 mm. Crutches without weight on the leg; no trouble at one month.",
+  "weeks": 4
+ }
+]

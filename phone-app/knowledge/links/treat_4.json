@@ -1,0 +1,1434 @@
+[
+{
+"way": "night_splint",
+"for": "nerve",
+"where": "carpal tunnel",
+"does": "function",
+"size": 3.86,
+"unit": "rr",
+"lo": 2.29,
+"hi": 6.51,
+"vs": "no treatment",
+"degree": "medium",
+"ev": "weak",
+"good": 1,
+"real": "in one trial 3.86 times as many people felt better overall (2.29 to 6.51)",
+"conv": false,
+"when": 6.0,
+"lasts": null,
+"dose": "a splint that keeps the wrist straight, worn at night for 6 weeks or more",
+"best": "tingling fingers that wake you at night",
+"not": "thumb muscle getting thin needs a doctor first",
+"say": "A straight wrist splint at night may help tingling fingers, and it is cheap and safe to try.",
+"src": [
+[
+"Splinting for carpal tunnel syndrome, 2023",
+"https://pubmed.ncbi.nlm.nih.gov/36848651/"
+]
+]
+},
+{
+"way": "night_splint",
+"for": "nerve",
+"where": "carpal tunnel, first 3 months",
+"does": "pain",
+"size": 0.37,
+"unit": "d",
+"lo": -0.08,
+"hi": 0.82,
+"vs": "no treatment",
+"degree": "tiny",
+"ev": "against",
+"good": 0,
+"real": "0.37 of 5 points (0.08 worse to 0.82 better), below what people notice",
+"conv": true,
+"when": 6.0,
+"lasts": null,
+"dose": "a wrist splint for under 3 months",
+"best": "-",
+"not": null,
+"say": "In the first weeks a wrist splint may do little; give it at least 6 to 12 weeks.",
+"src": [
+[
+"Splinting for carpal tunnel syndrome, 2023",
+"https://pubmed.ncbi.nlm.nih.gov/36848651/"
+]
+]
+},
+{
+"way": "nerve_glide",
+"for": "nerve",
+"where": "carpal tunnel",
+"does": "pain",
+"size": 0.54,
+"unit": "d",
+"lo": 0.13,
+"hi": 0.95,
+"vs": "other",
+"degree": "small",
+"ev": "weak",
+"good": 1,
+"real": "SMD 0.54 (0.13 to 0.95), very low certainty",
+"conv": false,
+"when": 4.0,
+"lasts": null,
+"dose": "slow nerve glides, a few sets a day",
+"best": "mild tingling without weakness",
+"not": "glides that keep tingling going for hours",
+"say": "Gentle nerve glides may ease carpal tunnel pain, but the proof is weak.",
+"src": [
+[
+"Short-term Effects of Neurodynamic Techniques for Treating Carpal Tunnel Syndrome: A Systematic Review With Meta-analysis, 2021",
+"https://pubmed.ncbi.nlm.nih.gov/34784245/"
+],
+[
+"Exercise and mobilisation interventions for carpal tunnel syndrome, 2012",
+"https://pubmed.ncbi.nlm.nih.gov/22696387/"
+]
+]
+},
+{
+"way": "nerve_glide",
+"for": "nerve",
+"where": "nerve-related neck and arm pain",
+"does": "pain",
+"size": 0.86,
+"unit": "d",
+"lo": 0.29,
+"hi": 1.43,
+"vs": "no treatment",
+"degree": "medium",
+"ev": "moderate",
+"good": 1,
+"real": "1.89 of 10 points (0.64 to 3.14)",
+"conv": true,
+"when": 4.0,
+"lasts": null,
+"dose": "side glides of the neck and arm nerve glides over 2 to 4 weeks",
+"best": "arm pain that changes with neck and arm position",
+"not": "growing weakness or clumsy hands",
+"say": "Nerve glides can ease neck and arm pain that comes from an irritated nerve.",
+"src": [
+[
+"The Effectiveness of Neural Mobilization for Neuromusculoskeletal Conditions: A Systematic Review and Meta-analysis, 2017",
+"https://pubmed.ncbi.nlm.nih.gov/28704626/"
+]
+]
+},
+{
+"way": "nerve_glide",
+"for": "nerve",
+"where": "nerve-related back and leg pain",
+"does": "pain",
+"size": 0.81,
+"unit": "d",
+"lo": null,
+"hi": null,
+"vs": "other",
+"degree": "medium",
+"ev": "moderate",
+"good": 1,
+"real": "1.78 of 10 points better, with better daily function too",
+"conv": true,
+"when": 4.0,
+"lasts": null,
+"dose": "slow leg nerve glides, 10 to 20 a few times a day",
+"best": "leg pain that changes when the knee straightens",
+"not": "growing weakness, numb saddle area",
+"say": "Slow leg nerve glides can ease back pain that runs into the leg.",
+"src": [
+[
+"The Effectiveness of Neural Mobilization for Neuromusculoskeletal Conditions: A Systematic Review and Meta-analysis, 2017",
+"https://pubmed.ncbi.nlm.nih.gov/28704626/"
+]
+]
+},
+{
+"way": "injection",
+"for": "nerve",
+"where": "carpal tunnel, steroid",
+"does": "function",
+"size": 0.62,
+"unit": "d",
+"lo": 0.38,
+"hi": 0.87,
+"vs": "sham",
+"degree": "medium",
+"ev": "moderate",
+"good": 1,
+"real": "symptoms 0.77 (0.59 to 0.94), function 0.62 (0.38 to 0.87) up to 3 months",
+"conv": false,
+"when": 3.0,
+"lasts": 26.0,
+"dose": "one steroid injection by a doctor",
+"best": "mild to moderate tingling that splints did not settle",
+"not": "infection near the wrist",
+"say": "A steroid injection can calm carpal tunnel for up to six months and may delay surgery.",
+"src": [
+[
+"Local corticosteroid injection versus placebo for carpal tunnel syndrome, 2023",
+"https://pubmed.ncbi.nlm.nih.gov/36722795/"
+]
+]
+},
+{
+"way": "surgery",
+"for": "nerve",
+"where": "carpal tunnel",
+"does": "function",
+"size": 2.1,
+"unit": "rr",
+"lo": 1.04,
+"hi": 4.24,
+"vs": "other",
+"degree": "large",
+"ev": "moderate",
+"good": 1,
+"real": "2.10 times as many people improved in the long term (1.04 to 4.24)",
+"conv": false,
+"when": 12.0,
+"lasts": 260.0,
+"dose": "a small operation that opens the tunnel, against a splint",
+"best": "constant numbness, thin thumb muscle, or no gain after months",
+"not": "mild symptoms that are settling",
+"say": "For lasting or severe carpal tunnel, a small operation helps more people than a splint.",
+"src": [
+[
+"Surgical versus non-surgical treatment for carpal tunnel syndrome, 2024",
+"https://pubmed.ncbi.nlm.nih.gov/38189479/"
+],
+[
+"Carpal Tunnel Release Versus Local Corticosteroid Injection for Carpal Tunnel Syndrome: A Meta-Analysis of Randomized Controlled Trials, 2025",
+"https://pubmed.ncbi.nlm.nih.gov/41431704/"
+]
+]
+},
+{
+"way": "load_less",
+"for": "nerve",
+"where": "ulnar nerve at the elbow",
+"does": "function",
+"size": null,
+"unit": "d",
+"lo": null,
+"hi": null,
+"vs": "other",
+"degree": "small",
+"ev": "weak",
+"good": 1,
+"real": "advice alone did as well as advice plus a splint or glides in mild cases",
+"conv": false,
+"when": 6.0,
+"lasts": null,
+"dose": "advice to avoid leaning on the elbow and long deep bending, for 3 months",
+"best": "mild tingling in the ring and little finger",
+"not": "weak grip or thin hand muscles need a doctor",
+"say": "Less leaning on the elbow and less deep bending may settle a mild irritated elbow nerve.",
+"src": [
+[
+"Treatment for ulnar neuropathy at the elbow, 2016",
+"https://pubmed.ncbi.nlm.nih.gov/27845501/"
+]
+]
+},
+{
+"way": "surgery",
+"for": "nerve",
+"where": "ulnar nerve at the elbow, bigger operation",
+"does": "function",
+"size": 0.93,
+"unit": "rr",
+"lo": 0.8,
+"hi": 1.08,
+"vs": "other",
+"degree": "tiny",
+"ev": "against",
+"good": 0,
+"real": "RR 0.93 (0.80 to 1.08), no difference",
+"conv": false,
+"when": 26.0,
+"lasts": null,
+"dose": "moving the nerve against simply freeing it",
+"best": "-",
+"not": null,
+"say": "When surgery is needed for the elbow nerve, the simple operation does as well as the bigger one.",
+"src": [
+[
+"Treatment for ulnar neuropathy at the elbow, 2016",
+"https://pubmed.ncbi.nlm.nih.gov/27845501/"
+]
+]
+},
+{
+"way": "vestibular",
+"for": "nerve",
+"where": "dizziness from the inner ear",
+"does": "function",
+"size": 0.83,
+"unit": "d",
+"lo": 0.64,
+"hi": 1.02,
+"vs": "no treatment",
+"degree": "large",
+"ev": "moderate",
+"good": 1,
+"real": "less dizzy: OR 2.67 (1.85 to 3.86); daily function 0.83 (0.64 to 1.02)",
+"conv": false,
+"when": 4.0,
+"lasts": 26.0,
+"dose": "eye, head and balance exercises 3 times a day for 4 to 6 weeks",
+"best": "dizziness that comes with head turns after an inner ear problem",
+"not": "new dizziness with double vision, slurred speech or weakness",
+"say": "Head and eye exercises can speed up recovery from inner ear dizziness.",
+"src": [
+[
+"Is vestibular rehabilitation effective in improving dizziness and function after unilateral peripheral vestibular hypofunction? An abridged version of a Cochrane Review, 2016",
+"https://pubmed.ncbi.nlm.nih.gov/27406654/"
+],
+[
+"Vestibular Rehabilitation for Peripheral Vestibular Hypofunction: An Updated Clinical Practice Guideline From the Academy of Neurologic Physical Therapy of the American Physical Therapy Association, 2022",
+"https://pubmed.ncbi.nlm.nih.gov/34864777/"
+]
+]
+},
+{
+"way": "vestibular",
+"for": "nerve",
+"where": "short spinning when turning in bed",
+"does": "function",
+"size": 4.42,
+"unit": "or",
+"lo": 2.62,
+"hi": 7.44,
+"vs": "sham",
+"degree": "large",
+"ev": "strong",
+"good": 1,
+"real": "OR 4.42 (2.62 to 7.44); 56 against 21 of 100 people were free of it",
+"conv": false,
+"when": 0.5,
+"lasts": 52.0,
+"dose": "one to three head turning manoeuvres (Epley)",
+"best": "spinning for under a minute when lying down or turning over",
+"not": "neck that cannot turn, recent neck injury",
+"say": "A quick head manoeuvre clears short spinning spells in many people within days.",
+"src": [
+[
+"The Epley (canalith repositioning) manoeuvre for benign paroxysmal positional vertigo, 2014",
+"https://pubmed.ncbi.nlm.nih.gov/25485940/"
+]
+]
+},
+{
+"way": "vestibular",
+"for": "nerve",
+"where": "short spinning, exercises in place of the manoeuvre",
+"does": "function",
+"size": 0.19,
+"unit": "or",
+"lo": null,
+"hi": null,
+"vs": "other",
+"degree": "small",
+"ev": "moderate",
+"good": 0,
+"real": "cure with exercises against the manoeuvre OR 0.19 in the short term",
+"conv": false,
+"when": 1.0,
+"lasts": null,
+"dose": "balance exercises alone against the manoeuvre",
+"best": "-",
+"not": null,
+"say": "For short spinning spells do the head manoeuvre first; exercises alone work much less well.",
+"src": [
+[
+"Is vestibular rehabilitation effective in improving dizziness and function after unilateral peripheral vestibular hypofunction? An abridged version of a Cochrane Review, 2016",
+"https://pubmed.ncbi.nlm.nih.gov/27406654/"
+]
+]
+},
+{
+"way": "strong_slow",
+"for": "nerve",
+"where": "nerve damage from diabetes",
+"does": "balance",
+"size": null,
+"unit": "d",
+"lo": 0.27,
+"hi": 2.0,
+"vs": "no treatment",
+"degree": "medium",
+"ev": "weak",
+"good": 1,
+"real": "balance and walking tests better by 0.27 to 2.00",
+"conv": false,
+"when": 8.0,
+"lasts": null,
+"dose": "balance and leg strength work 2 to 3 times a week for 8 to 12 weeks",
+"best": "numb feet and unsteady walking",
+"not": "open foot wounds",
+"say": "Balance and leg strength work can make people with numb feet steadier.",
+"src": [
+[
+"Exercise and Neuropathy: Systematic Review with Meta-Analysis, 2022",
+"https://pubmed.ncbi.nlm.nih.gov/34964950/"
+],
+[
+"Exercise training and balance function in middle-aged and older adults with diabetic peripheral neuropathy: a GRADE-based systematic review and meta-analysis, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/41810304/"
+]
+]
+},
+{
+"way": "strong_slow",
+"for": "nerve",
+"where": "numb feet, falls",
+"does": "injury_risk",
+"size": 0.93,
+"unit": "rr",
+"lo": null,
+"hi": null,
+"vs": "no treatment",
+"degree": "tiny",
+"ev": "against",
+"good": 0,
+"real": "falls not clearly fewer, RR 0.93",
+"conv": false,
+"when": 26.0,
+"lasts": null,
+"dose": "balance programmes",
+"best": "-",
+"not": null,
+"say": "Steadier does not yet mean fewer falls: for numb feet this has not been shown.",
+"src": [
+[
+"Efficacy of exercise on balance, fear of falling, and risk of falls in patients with diabetic peripheral neuropathy: a systematic review and meta-analysis, 2021",
+"https://pubmed.ncbi.nlm.nih.gov/33905633/"
+]
+]
+},
+{
+"way": "medicine",
+"for": "nerve",
+"where": "sciatica",
+"does": "pain",
+"size": -0.23,
+"unit": "d",
+"lo": -0.55,
+"hi": 0.09,
+"vs": "sham",
+"degree": "tiny",
+"ev": "against",
+"good": 0,
+"real": "0.5 of 10 points worse (1.2 worse to 0.2 better), with more side effects",
+"conv": true,
+"when": 8.0,
+"lasts": null,
+"dose": "pregabalin for up to 8 weeks",
+"best": "-",
+"not": "most people with sciatica",
+"say": "The nerve pain tablet pregabalin did not help sciatica and often made people dizzy.",
+"src": [
+[
+"Trial of Pregabalin for Acute and Chronic Sciatica, 2017",
+"https://pubmed.ncbi.nlm.nih.gov/28328324/"
+]
+]
+},
+{
+"way": "injection",
+"for": "nerve",
+"where": "sciatica",
+"does": "pain",
+"size": 0.22,
+"unit": "d",
+"lo": 0.05,
+"hi": 0.4,
+"vs": "sham",
+"degree": "small",
+"ev": "moderate",
+"good": 1,
+"real": "4.9 of 100 points (1.1 to 8.8); too small for many to notice",
+"conv": true,
+"when": 2.0,
+"lasts": 12.0,
+"dose": "one or more steroid injections near the nerve",
+"best": "bad leg pain that blocks sleep and moving",
+"not": "infection, blood thinners",
+"say": "A steroid injection near the nerve gives a small, short ease of leg pain.",
+"src": [
+[
+"Epidural corticosteroid injections for lumbosacral radicular pain, 2020",
+"https://pubmed.ncbi.nlm.nih.gov/32271952/"
+],
+[
+"Epidural corticosteroid injections in the management of sciatica: a systematic review and meta-analysis, 2012",
+"https://pubmed.ncbi.nlm.nih.gov/23362516/"
+]
+]
+},
+{
+"way": "rest_short",
+"for": "nerve",
+"where": "sciatica, staying in bed",
+"does": "pain",
+"size": 0.0,
+"unit": "d",
+"lo": null,
+"hi": null,
+"vs": "other",
+"degree": "tiny",
+"ev": "against",
+"good": 0,
+"real": "little or no difference for pain and function",
+"conv": false,
+"when": 2.0,
+"lasts": null,
+"dose": "bed rest against staying active",
+"best": "a day or two when moving is unbearable",
+"not": null,
+"say": "Bed rest does not help sciatica more than staying gently active.",
+"src": [
+[
+"Advice to rest in bed versus advice to stay active for acute low-back pain and sciatica, 2010",
+"https://pubmed.ncbi.nlm.nih.gov/20556780/"
+]
+]
+},
+{
+"way": "protect",
+"for": "nerve",
+"where": "new trapped nerve in the neck, collar",
+"does": "pain",
+"size": 0.55,
+"unit": "d",
+"lo": null,
+"hi": null,
+"vs": "no treatment",
+"degree": "medium",
+"ev": "moderate",
+"good": 1,
+"real": "12 of 100 points more pain relief at 6 weeks than waiting",
+"conv": true,
+"when": 3.0,
+"lasts": 6.0,
+"dose": "a half-hard collar for 3 weeks, taken off step by step by week 6",
+"best": "very sore new arm pain from the neck",
+"not": "long use; clumsy hands or unsteady walking",
+"say": "A collar for a few weeks can ease new arm pain from the neck, as much as physiotherapy does.",
+"src": [
+[
+"Cervical collar or physiotherapy versus wait and see policy for recent onset cervical radiculopathy: randomised trial, 2009",
+"https://pubmed.ncbi.nlm.nih.gov/19812130/"
+]
+]
+},
+{
+"way": "control",
+"for": "nerve",
+"where": "new trapped nerve in the neck, physiotherapy",
+"does": "pain",
+"size": 0.55,
+"unit": "d",
+"lo": null,
+"hi": null,
+"vs": "no treatment",
+"degree": "medium",
+"ev": "moderate",
+"good": 1,
+"real": "12 of 100 points more pain relief at 6 weeks than waiting",
+"conv": true,
+"when": 3.0,
+"lasts": 6.0,
+"dose": "twice a week for 6 weeks plus home exercises",
+"best": "new arm pain from the neck",
+"not": "clumsy hands or unsteady walking",
+"say": "Guided neck exercise can ease new arm pain from the neck faster than waiting.",
+"src": [
+[
+"Cervical collar or physiotherapy versus wait and see policy for recent onset cervical radiculopathy: randomised trial, 2009",
+"https://pubmed.ncbi.nlm.nih.gov/19812130/"
+]
+]
+},
+{
+"way": "doctor",
+"for": "nerve",
+"where": "spinal cord squeezed in the neck",
+"does": "function",
+"size": null,
+"unit": "d",
+"lo": null,
+"hi": null,
+"vs": "no treatment",
+"degree": "large",
+"ev": "expert",
+"good": 1,
+"real": "guideline: surgery advised for moderate and severe cases",
+"conv": false,
+"when": null,
+"lasts": null,
+"dose": "an early visit to a spine doctor and a scan",
+"best": "clumsy hands, unsteady walking, new bladder trouble",
+"not": null,
+"say": "Clumsy hands with unsteady walking need a doctor soon, because surgery can stop it from getting worse.",
+"src": [
+[
+"A Clinical Practice Guideline for the Management of Patients With Degenerative Cervical Myelopathy: Recommendations for Patients With Mild, Moderate, and Severe Disease and Nonmyelopathic Patients With Evidence of Cord Compression, 2017",
+"https://pubmed.ncbi.nlm.nih.gov/29164035/"
+]
+]
+},
+{
+"way": "emergency",
+"for": "nerve",
+"where": "pressure on the nerves to bladder and bowel",
+"does": "function",
+"size": 2.3,
+"unit": "or",
+"lo": null,
+"hi": null,
+"vs": "other",
+"degree": "large",
+"ev": "weak",
+"good": 1,
+"real": "about 2.3 times the odds of bladder recovery with surgery within 48 hours",
+"conv": false,
+"when": 0.0,
+"lasts": null,
+"dose": "go to hospital the same day; surgery within 48 hours",
+"best": "new numb saddle area, trouble passing water, loss of bowel control",
+"not": null,
+"say": "New numbness between the legs or trouble passing water with back pain is an emergency.",
+"src": [
+[
+"Reassessing the clock in cauda equina syndrome: a systematic review and meta-analysis of surgical timing and outcomes, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/41991105/"
+]
+]
+},
+{
+"way": "injection",
+"for": "nerve",
+"where": "thickened nerve in the forefoot",
+"does": "pain",
+"size": 0.29,
+"unit": "d",
+"lo": -0.07,
+"hi": 0.65,
+"vs": "other",
+"degree": "tiny",
+"ev": "against",
+"good": 0,
+"real": "6.3 of 100 points (1.6 worse to 14.2 better); injections guided by ultrasound did better",
+"conv": true,
+"when": 13.0,
+"lasts": null,
+"dose": "steroid plus numbing injection against numbing alone",
+"best": "-",
+"not": null,
+"say": "Steroid injections for a sore nerve between the toes did little more than numbing alone.",
+"src": [
+[
+"Treatments for Morton's neuroma, 2024",
+"https://pubmed.ncbi.nlm.nih.gov/38334217/"
+]
+]
+},
+{
+"way": "watch",
+"for": "disc",
+"where": "slipped disc in the low back",
+"does": "function",
+"size": 63.0,
+"unit": "pct",
+"lo": 49.0,
+"hi": 77.0,
+"vs": "other",
+"degree": "large",
+"ev": "moderate",
+"good": 1,
+"real": "63 percent shrank (49 to 77); the biggest ones shrink most often",
+"conv": false,
+"when": 12.0,
+"lasts": null,
+"dose": "time, normal activity and check-ups",
+"best": "leg pain that is slowly easing",
+"not": "growing weakness, bladder or bowel trouble",
+"say": "In about six of ten people a slipped disc shrinks by itself within months.",
+"src": [
+[
+"The incidence of regression after the non-surgical treatment of symptomatic lumbar disc herniation: a systematic review and meta-analysis, 2020",
+"https://pubmed.ncbi.nlm.nih.gov/32778091/"
+],
+[
+"Systematic review and meta-analysis of predictive factors for spontaneous regression in lumbar disc herniation, 2023",
+"https://pubmed.ncbi.nlm.nih.gov/37486886/"
+]
+]
+},
+{
+"way": "strong_slow",
+"for": "disc",
+"where": "slipped disc in the low back",
+"does": "pain",
+"size": 0.68,
+"unit": "d",
+"lo": 0.25,
+"hi": 1.11,
+"vs": "usual care",
+"degree": "medium",
+"ev": "weak",
+"good": 1,
+"real": "SMD 0.68 (0.25 to 1.11), trials differ a lot; leg pain 11 of 100 points better than advice in the short term",
+"conv": false,
+"when": 6.0,
+"lasts": null,
+"dose": "trunk and leg exercise 3 times a week for 4 to 12 weeks",
+"best": "back and leg pain that eases with moving",
+"not": "growing weakness",
+"say": "Exercise can ease pain from a slipped disc.",
+"src": [
+[
+"Effects of Physical Exercise on Pain in Patients With Lumbar Disc Herniation: A Systematic Review and Meta-Analysis of Randomised Controlled Trials, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/42215311/"
+],
+[
+"Advice to Stay Active or Structured Exercise in the Management of Sciatica: A Systematic Review and Meta-analysis, 2015",
+"https://pubmed.ncbi.nlm.nih.gov/26165218/"
+]
+]
+},
+{
+"way": "strong_slow",
+"for": "disc",
+"where": "sciatica, long term",
+"does": "pain",
+"size": 0.09,
+"unit": "d",
+"lo": -0.18,
+"hi": 0.36,
+"vs": "other",
+"degree": "tiny",
+"ev": "against",
+"good": 0,
+"real": "SMD 0.09 (0.18 worse to 0.36 better) in the long term",
+"conv": false,
+"when": 52.0,
+"lasts": null,
+"dose": "physiotherapy against little or other care",
+"best": "-",
+"not": null,
+"say": "A year on, people with sciatica do about equally well with or without physiotherapy.",
+"src": [
+[
+"How effective are physiotherapy interventions in treating people with sciatica? A systematic review and meta-analysis, 2023",
+"https://pubmed.ncbi.nlm.nih.gov/36580149/"
+]
+]
+},
+{
+"way": "traction",
+"for": "disc",
+"where": "slipped disc in the low back",
+"does": "pain",
+"size": 0.44,
+"unit": "d",
+"lo": 0.11,
+"hi": 0.77,
+"vs": "sham",
+"degree": "small",
+"ev": "weak",
+"good": 1,
+"real": "SMD 0.44 (0.11 to 0.77) short term, nothing later",
+"conv": false,
+"when": 3.0,
+"lasts": 6.0,
+"dose": "machine traction over 2 to 6 weeks",
+"best": "leg pain that eases when the back is unloaded",
+"not": "weak bones, pregnancy",
+"say": "Traction may ease disc pain for a few weeks but does not change the disc or the long run.",
+"src": [
+[
+"The effect of mechanical traction on low back pain in patients with herniated intervertebral disks: a systemic review and meta-analysis, 2020",
+"https://pubmed.ncbi.nlm.nih.gov/31456418/"
+]
+]
+},
+{
+"way": "surgery",
+"for": "disc",
+"where": "slipped disc with bad leg pain",
+"does": "pain",
+"size": 0.73,
+"unit": "d",
+"lo": 0.41,
+"hi": 1.05,
+"vs": "other",
+"degree": "large",
+"ev": "moderate",
+"good": 1,
+"real": "16 of 100 points less leg pain in the short term (9 to 23); recovery about twice as fast",
+"conv": true,
+"when": 2.0,
+"lasts": 52.0,
+"dose": "disc surgery after 6 to 12 weeks of bad leg pain",
+"best": "leg pain that will not let go, or growing weakness",
+"not": "back pain without leg pain",
+"say": "Surgery eases bad leg pain faster, but after one to two years people without surgery have caught up.",
+"src": [
+[
+"Surgery or physical activity in the management of sciatica: a systematic review and meta-analysis, 2016",
+"https://pubmed.ncbi.nlm.nih.gov/26210309/"
+],
+[
+"Surgery versus prolonged conservative treatment for sciatica, 2007",
+"https://pubmed.ncbi.nlm.nih.gov/17538084/"
+]
+]
+},
+{
+"way": "surgery",
+"for": "disc",
+"where": "slipped disc, two years on",
+"does": "function",
+"size": 0.0,
+"unit": "d",
+"lo": null,
+"hi": null,
+"vs": "other",
+"degree": "tiny",
+"ev": "against",
+"good": 0,
+"real": "no differences after 1 and 2 years",
+"conv": false,
+"when": 104.0,
+"lasts": null,
+"dose": "early surgery against waiting with good care",
+"best": "-",
+"not": null,
+"say": "Two years later it makes no clear difference whether the disc was operated early or not.",
+"src": [
+[
+"Surgery versus conservative management of sciatica due to a lumbar herniated disc: a systematic review, 2011",
+"https://pubmed.ncbi.nlm.nih.gov/20949289/"
+],
+[
+"Surgery versus prolonged conservative treatment for sciatica, 2007",
+"https://pubmed.ncbi.nlm.nih.gov/17538084/"
+]
+]
+},
+{
+"way": "smoke_stop",
+"for": "disc",
+"where": "slipped disc in the low back",
+"does": "injury_risk",
+"size": 0.79,
+"unit": "rr",
+"lo": 0.71,
+"hi": 0.87,
+"vs": "other",
+"degree": "small",
+"ev": "weak",
+"good": 1,
+"real": "smokers had 1.27 times the risk (1.15 to 1.40); shown here the other way round; seen in groups only",
+"conv": false,
+"when": null,
+"lasts": null,
+"dose": "not smoking",
+"best": "all smokers",
+"not": null,
+"say": "People who do not smoke seem to get a slipped disc less often.",
+"src": [
+[
+"Is smoking a risk factor for lumbar disc herniation?, 2016",
+"https://pubmed.ncbi.nlm.nih.gov/26160690/"
+]
+]
+},
+{
+"way": "strong_light",
+"for": "disc",
+"where": "narrow spinal canal, home exercise alone",
+"does": "function",
+"size": 0.33,
+"unit": "or",
+"lo": 0.12,
+"hi": 0.91,
+"vs": "other",
+"degree": "small",
+"ev": "moderate",
+"good": 0,
+"real": "33 against 56 of 100 people walked and moved clearly better at one year",
+"conv": false,
+"when": 52.0,
+"lasts": null,
+"dose": "home exercise alone against guided training twice a week for 6 weeks",
+"best": "-",
+"not": null,
+"say": "With a narrow spinal canal, guided training did clearly more than exercising alone at home.",
+"src": [
+[
+"Supervised physical therapy versus unsupervised exercise for patients with lumbar spinal stenosis: 1-year follow-up of a randomized controlled trial, 2021",
+"https://pubmed.ncbi.nlm.nih.gov/33423549/"
+]
+]
+},
+{
+"way": "strong_slow",
+"for": "disc",
+"where": "narrow spinal canal",
+"does": "function",
+"size": 3.0,
+"unit": "or",
+"lo": 1.1,
+"hi": 8.1,
+"vs": "other",
+"degree": "medium",
+"ev": "moderate",
+"good": 1,
+"real": "OR 3.0 (1.1 to 8.1) for clear gains; fewer had surgery by one year (7 against 23 percent)",
+"conv": false,
+"when": 6.0,
+"lasts": 52.0,
+"dose": "guided strength, bike or treadmill and hands-on work, twice a week for 6 weeks",
+"best": "leg ache on walking that eases with sitting",
+"not": "bladder trouble, fast growing weakness",
+"say": "Guided training can help people with a narrow spinal canal walk and do more, for up to a year.",
+"src": [
+[
+"Supervised physical therapy versus unsupervised exercise for patients with lumbar spinal stenosis: 1-year follow-up of a randomized controlled trial, 2021",
+"https://pubmed.ncbi.nlm.nih.gov/33423549/"
+],
+[
+"Exercise treatments for lumbar spinal stenosis: A systematic review and intervention component analysis of randomised controlled trials, 2024",
+"https://pubmed.ncbi.nlm.nih.gov/37715644/"
+]
+]
+},
+{
+"way": "aerobic",
+"for": "headache",
+"where": "migraine",
+"does": "pain",
+"size": 0.55,
+"unit": "d",
+"lo": 0.28,
+"hi": 0.81,
+"vs": "other",
+"degree": "medium",
+"ev": "moderate",
+"good": 1,
+"real": "2.2 fewer days a month (1.1 to 3.3) in a network; 0.6 fewer in an older review",
+"conv": true,
+"when": 8.0,
+"lasts": null,
+"dose": "moderate cardio 3 times a week, 30 to 50 minutes",
+"best": "people with regular migraine who can move between attacks",
+"not": "a sudden worst-ever headache",
+"say": "Regular cardio can take away one or two migraine days a month.",
+"src": [
+[
+"What is the efficacy of aerobic exercise versus strength training in the treatment of migraine? A systematic review and network meta-analysis of clinical trials, 2022",
+"https://pubmed.ncbi.nlm.nih.gov/36229774/"
+],
+[
+"The effect of aerobic exercise on the number of migraine days, duration and pain intensity in migraine: a systematic literature review and meta-analysis, 2019",
+"https://pubmed.ncbi.nlm.nih.gov/30764753/"
+],
+[
+"Effects of Different Therapeutic Exercise Modalities on Migraine or Tension-Type Headache: A Systematic Review and Meta-Analysis with a Replicability Analysis, 2022",
+"https://pubmed.ncbi.nlm.nih.gov/34929374/"
+]
+]
+},
+{
+"way": "strong_slow",
+"for": "headache",
+"where": "migraine",
+"does": "pain",
+"size": 0.89,
+"unit": "d",
+"lo": 0.24,
+"hi": 1.54,
+"vs": "other",
+"degree": "medium",
+"ev": "weak",
+"good": 1,
+"real": "3.55 fewer days a month (0.95 to 6.15), few trials",
+"conv": true,
+"when": 8.0,
+"lasts": null,
+"dose": "whole-body or neck and shoulder strength work 2 to 3 times a week",
+"best": "people who prefer weights to cardio",
+"not": null,
+"say": "Strength training may be at least as good as cardio for having fewer migraine days.",
+"src": [
+[
+"What is the efficacy of aerobic exercise versus strength training in the treatment of migraine? A systematic review and network meta-analysis of clinical trials, 2022",
+"https://pubmed.ncbi.nlm.nih.gov/36229774/"
+]
+]
+},
+{
+"way": "strong_slow",
+"for": "headache",
+"where": "tension headache",
+"does": "pain",
+"size": 0.84,
+"unit": "d",
+"lo": 0.01,
+"hi": 1.68,
+"vs": "other",
+"degree": "medium",
+"ev": "weak",
+"good": 1,
+"real": "SMD 0.84 (0.01 to 1.68); office workers doing neck exercise had about half the odds of headache",
+"conv": false,
+"when": 8.0,
+"lasts": null,
+"dose": "neck and shoulder strength work 3 times a week",
+"best": "headache with a tight sore neck, desk workers",
+"not": null,
+"say": "Neck and shoulder strength work can ease tension headaches.",
+"src": [
+[
+"Effects of Different Therapeutic Exercise Modalities on Migraine or Tension-Type Headache: A Systematic Review and Meta-Analysis with a Replicability Analysis, 2022",
+"https://pubmed.ncbi.nlm.nih.gov/34929374/"
+],
+[
+"Effects of neck-exercise and health promotion on headache outcomes in office workers: secondary analysis of the NEXpro stepped wedge cluster randomised controlled trial, 2025",
+"https://pubmed.ncbi.nlm.nih.gov/39939850/"
+]
+]
+},
+{
+"way": "needle",
+"for": "headache",
+"where": "migraine",
+"does": "pain",
+"size": 0.56,
+"unit": "d",
+"lo": null,
+"hi": null,
+"vs": "no treatment",
+"degree": "medium",
+"ev": "moderate",
+"good": 1,
+"real": "SMD 0.56 against no acupuncture; 41 against 17 of 100 people had half as many headaches; smaller gap against fake needles",
+"conv": false,
+"when": 8.0,
+"lasts": 26.0,
+"dose": "acupuncture, at least 6 sessions",
+"best": "people who do not want daily tablets",
+"not": "bleeding disorder",
+"say": "A course of acupuncture can lower how often migraine comes, about as well as preventive tablets.",
+"src": [
+[
+"Acupuncture for the prevention of episodic migraine, 2016",
+"https://pubmed.ncbi.nlm.nih.gov/27351677/"
+]
+]
+},
+{
+"way": "needle",
+"for": "headache",
+"where": "tension headache",
+"does": "pain",
+"size": 2.5,
+"unit": "rr",
+"lo": 2.1,
+"hi": 3.0,
+"vs": "usual care",
+"degree": "medium",
+"ev": "moderate",
+"good": 1,
+"real": "48 against 19 of 100 people had half as many headache days, RR 2.5 (2.1 to 3.0)",
+"conv": false,
+"when": 8.0,
+"lasts": 26.0,
+"dose": "acupuncture, at least 6 sessions",
+"best": "headache on many days a month",
+"not": "bleeding disorder",
+"say": "Acupuncture can halve headache days for some people with frequent tension headaches.",
+"src": [
+[
+"Acupuncture for the prevention of tension-type headache, 2016",
+"https://pubmed.ncbi.nlm.nih.gov/27092807/"
+]
+]
+},
+{
+"way": "manip",
+"for": "headache",
+"where": "tension headache",
+"does": "pain",
+"size": 0.01,
+"unit": "d",
+"lo": null,
+"hi": null,
+"vs": "no treatment",
+"degree": "tiny",
+"ev": "against",
+"good": 0,
+"real": "SMD 0.01 for intensity",
+"conv": false,
+"when": 4.0,
+"lasts": null,
+"dose": "neck manipulation",
+"best": "-",
+"not": null,
+"say": "Neck cracking does not ease tension headache.",
+"src": [
+[
+"Effectiveness of manual therapy in patients with tension-type headache. A systematic review and meta-analysis, 2022",
+"https://pubmed.ncbi.nlm.nih.gov/32924640/"
+]
+]
+},
+{
+"way": "massage_hands",
+"for": "headache",
+"where": "tension headache",
+"does": "pain",
+"size": 0.86,
+"unit": "d",
+"lo": null,
+"hi": null,
+"vs": "no treatment",
+"degree": "medium",
+"ev": "weak",
+"good": 1,
+"real": "SMD 0.86 for intensity, low certainty, no change in how much headache limits life",
+"conv": false,
+"when": 4.0,
+"lasts": null,
+"dose": "hands-on work on neck, jaw and head muscles, once or twice a week",
+"best": "headache with sore neck and jaw muscles",
+"not": null,
+"say": "Hands-on work on sore neck and head muscles may ease tension headache for a while.",
+"src": [
+[
+"Effectiveness of manual therapy in patients with tension-type headache. A systematic review and meta-analysis, 2022",
+"https://pubmed.ncbi.nlm.nih.gov/32924640/"
+]
+]
+},
+{
+"way": "mobil_hands",
+"for": "headache",
+"where": "headache that comes from the neck",
+"does": "pain",
+"size": 1.6,
+"unit": "d",
+"lo": 0.79,
+"hi": 2.4,
+"vs": "sham",
+"degree": "large",
+"ev": "weak",
+"good": 1,
+"real": "SMD 1.60 (0.79 to 2.40) in the first two weeks, small trials",
+"conv": false,
+"when": 2.0,
+"lasts": 4.0,
+"dose": "hands-on work on the upper neck, 4 to 8 sessions",
+"best": "one-sided headache with a stiff upper neck",
+"not": "new severe headache, fever, dizziness with double vision",
+"say": "Hands-on work on the upper neck can ease headache that comes from the neck for some weeks.",
+"src": [
+[
+"Efficacy of nonsurgical interventions for the management of adults with cervicogenic headache: a systematic review and meta-analyses, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/41520459/"
+]
+]
+},
+{
+"way": "mobil_hands",
+"for": "headache",
+"where": "headache that comes from the neck, a year later",
+"does": "pain",
+"size": -0.09,
+"unit": "d",
+"lo": -0.76,
+"hi": 0.59,
+"vs": "other",
+"degree": "tiny",
+"ev": "against",
+"good": 0,
+"real": "SMD 0.09 worse (0.59 better to 0.76 worse) at 12 months",
+"conv": false,
+"when": 52.0,
+"lasts": null,
+"dose": "hands-on work alone",
+"best": "-",
+"not": null,
+"say": "A year later nothing is left of hands-on neck work, so add exercise.",
+"src": [
+[
+"Efficacy of nonsurgical interventions for the management of adults with cervicogenic headache: a systematic review and meta-analyses, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/41520459/"
+]
+]
+},
+{
+"way": "mobil_self",
+"for": "headache",
+"where": "headache that comes from the neck",
+"does": "pain",
+"size": null,
+"unit": "d",
+"lo": null,
+"hi": null,
+"vs": "sham",
+"degree": "medium",
+"ev": "weak",
+"good": 1,
+"real": "turning gained 15 degrees against 5 with a fake version; headache score better at 4 weeks and 12 months",
+"conv": false,
+"when": 4.0,
+"lasts": 52.0,
+"dose": "a towel-assisted neck turn at the top joint, twice a day",
+"best": "a clear loss of turning to one side with the chin down",
+"not": "dizziness or double vision when turning",
+"say": "A simple towel stretch for the top neck joint helped people with neck headache in one trial.",
+"src": [
+[
+"Efficacy of a C1-C2 self-sustained natural apophyseal glide (SNAG) in the management of cervicogenic headache, 2007",
+"https://pubmed.ncbi.nlm.nih.gov/17416124/"
+]
+]
+},
+{
+"way": "control",
+"for": "headache",
+"where": "headache that comes from the neck",
+"does": "pain",
+"size": 1.25,
+"unit": "d",
+"lo": 0.14,
+"hi": 2.35,
+"vs": "usual care",
+"degree": "medium",
+"ev": "weak",
+"good": 1,
+"real": "SMD 1.25 (0.14 to 2.35) at 12 months, two trials",
+"conv": false,
+"when": 6.0,
+"lasts": 52.0,
+"dose": "deep neck and shoulder blade exercises, twice a day for 6 weeks",
+"best": "neck headache with weak deep neck muscles",
+"not": null,
+"say": "Training the deep neck muscles can ease neck headache for up to a year.",
+"src": [
+[
+"Efficacy of nonsurgical interventions for the management of adults with cervicogenic headache: a systematic review and meta-analyses, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/41520459/"
+],
+[
+"A randomized controlled trial of exercise and manipulative therapy for cervicogenic headache, 2002",
+"https://pubmed.ncbi.nlm.nih.gov/12221344/"
+]
+]
+},
+{
+"way": "relax",
+"for": "headache",
+"where": "migraine",
+"does": "pain",
+"size": 0.73,
+"unit": "d",
+"lo": 0.61,
+"hi": 0.84,
+"vs": "no treatment",
+"degree": "medium",
+"ev": "moderate",
+"good": 1,
+"real": "medium effect 0.73 (0.61 to 0.84), lasting over a year",
+"conv": false,
+"when": 8.0,
+"lasts": 52.0,
+"dose": "guided relaxation with body signals (biofeedback), about 10 sessions",
+"best": "migraine linked to stress or bad sleep",
+"not": null,
+"say": "Learning to relax with body signals can make migraine come less often.",
+"src": [
+[
+"Meta-analysis of biofeedback for tension-type headache: efficacy, specificity, and treatment moderators, 2008",
+"https://pubmed.ncbi.nlm.nih.gov/18540732/"
+]
+]
+},
+{
+"way": "talk",
+"for": "headache",
+"where": "migraine",
+"does": "pain",
+"size": 0.02,
+"unit": "d",
+"lo": -0.13,
+"hi": 0.17,
+"vs": "other",
+"degree": "tiny",
+"ev": "against",
+"good": 0,
+"real": "SMD 0.02 (0.13 worse to 0.17 better), very low quality",
+"conv": false,
+"when": 8.0,
+"lasts": null,
+"dose": "talking therapy for migraine",
+"best": "people with stress or low mood on top",
+"not": null,
+"say": "Talking therapy alone has not been shown to cut migraine days.",
+"src": [
+[
+"Psychological therapies for the prevention of migraine in adults, 2019",
+"https://pubmed.ncbi.nlm.nih.gov/31264211/"
+]
+]
+},
+{
+"way": "painkill",
+"for": "headache",
+"where": "headache from too many tablets",
+"does": "pain",
+"size": null,
+"unit": "d",
+"lo": null,
+"hi": null,
+"vs": "other",
+"degree": "medium",
+"ev": "weak",
+"good": -1,
+"real": "adding a preventive medicine worked better than stopping alone; low certainty",
+"conv": false,
+"when": 4.0,
+"lasts": null,
+"dose": "stop or cut painkillers to under 10 to 15 days a month, with a doctor",
+"best": "headache on 15 or more days a month with tablets on most days",
+"not": "stopping strong tablets alone and suddenly",
+"say": "Taking headache tablets on most days can keep the headache going; cutting down with a doctor can help.",
+"src": [
+[
+"Treatment of medication-overuse headache: A systematic review, 2016",
+"https://pubmed.ncbi.nlm.nih.gov/26122645/"
+],
+[
+"Treatment of medication overuse headache--guideline of the EFNS headache panel, 2011",
+"https://pubmed.ncbi.nlm.nih.gov/21834901/"
+]
+]
+},
+{
+"way": "medicine",
+"for": "headache",
+"where": "migraine attack",
+"does": "pain",
+"size": null,
+"unit": "or",
+"lo": null,
+"hi": null,
+"vs": "sham",
+"degree": "large",
+"ev": "strong",
+"good": 1,
+"real": "64 trials, better than placebo and better than the newer tablets at 2 hours",
+"conv": false,
+"when": 0.0,
+"lasts": 0.2,
+"dose": "a triptan early in the attack, by prescription",
+"best": "clear migraine attacks that simple tablets do not stop",
+"not": "heart disease, past stroke",
+"say": "A triptan taken early can stop a migraine attack within two hours for many people.",
+"src": [
+[
+"Comparison of New Pharmacologic Agents With Triptans for Treatment of Migraine: A Systematic Review and Meta-analysis, 2021",
+"https://pubmed.ncbi.nlm.nih.gov/34633423/"
+]
+]
+},
+{
+"way": "weight",
+"for": "headache",
+"where": "migraine with obesity",
+"does": "pain",
+"size": 0.78,
+"unit": "d",
+"lo": null,
+"hi": null,
+"vs": "other",
+"degree": "medium",
+"ev": "weak",
+"good": 1,
+"real": "effect size 0.78 for frequency, before against after",
+"conv": false,
+"when": 13.0,
+"lasts": null,
+"dose": "weight loss by habits or surgery",
+"best": "people with obesity and frequent migraine",
+"not": null,
+"say": "Losing weight can lower migraine frequency in people with obesity.",
+"src": [
+[
+"Effects of Surgical and Non-surgical Weight Loss on Migraine Headache: a Systematic Review and Meta-Analysis, 2020",
+"https://pubmed.ncbi.nlm.nih.gov/32008255/"
+]
+]
+},
+{
+"way": "injection",
+"for": "headache",
+"where": "migraine on most days",
+"does": "pain",
+"size": null,
+"unit": "d",
+"lo": null,
+"hi": null,
+"vs": "sham",
+"degree": "medium",
+"ev": "weak",
+"good": 1,
+"real": "4.46 fewer headache days a month at one month, low certainty",
+"conv": false,
+"when": 4.0,
+"lasts": 4.0,
+"dose": "weekly numbing injections at the back of the head",
+"best": "very frequent migraine under a specialist",
+"not": null,
+"say": "Numbing injections at the back of the head may help very frequent migraine for about a month.",
+"src": [
+[
+"Greater occipital nerve block for the treatment of migraine: An umbrella review, systematic review, and meta-analysis, 2025",
+"https://pubmed.ncbi.nlm.nih.gov/41329694/"
+]
+]
+},
+{
+"way": "manip",
+"for": "headache",
+"where": "migraine",
+"does": "pain",
+"size": 0.35,
+"unit": "d",
+"lo": 0.16,
+"hi": 0.53,
+"vs": "other",
+"degree": "small",
+"ev": "weak",
+"good": 1,
+"real": "g 0.35 (0.16 to 0.53)",
+"conv": false,
+"when": 8.0,
+"lasts": null,
+"dose": "spinal manipulation, once or twice a week for up to 2 months",
+"best": "-",
+"not": "same limits as neck manipulation",
+"say": "Spinal manipulation may cut migraine days a little, but the studies are few and not blind.",
+"src": [
+[
+"The Impact of Spinal Manipulation on Migraine Pain and Disability: A Systematic Review and Meta-Analysis, 2019",
+"https://pubmed.ncbi.nlm.nih.gov/30973196/"
+]
+]
+}
+]

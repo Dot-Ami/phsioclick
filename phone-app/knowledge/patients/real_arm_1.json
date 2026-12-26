@@ -1,0 +1,581 @@
+[
+ {
+  "id": "PMC12949716",
+  "title": "Adhesive Capsulitis in a Postmenopausal Woman With Thyroid Dysfunction",
+  "year": 2026,
+  "lic": "CC BY",
+  "area": "shoulder",
+  "age": 50,
+  "sex": "f",
+  "who": [
+   "ge.thyroid",
+   "ge.menopause",
+   "ge.stress"
+  ],
+  "where": {
+   "deltoid-lateral": 1,
+   "deltoid-anterior": 0.5
+  },
+  "side": "left",
+  "yes": [
+   "on.gradual",
+   "ti.long",
+   "ti.worsening",
+   "fe.ache",
+   "fe.stiff",
+   "sp.upperarm",
+   "wo.overhead",
+   "wo.push",
+   "wo.behind",
+   "si.short",
+   "si.stuck"
+  ],
+  "no": [
+   "on.fall",
+   "fe.tingle",
+   "fe.numb"
+  ],
+  "text": "About a year ago my left shoulder started to hurt a little during my morning yoga. Nothing happened to it, no fall and no old injury. Over the next six months it got steadily worse. Now lifting the arm overhead hurts a lot, I can't do a push-up and I struggle to get my hand behind my back. The pain creeps up to my neck and down the arm, but there is no numbness or tingling. It feels stiff as much as sore, and it does not go further when someone else moves it for me. I have been through the change of life and take hormones for that and for my thyroid. Months of exercises and tablets helped only a bit.",
+  "dx": "Adhesive capsulitis of the shoulder",
+  "accept": [
+   "frozen shoulder",
+   "capsulitis"
+  ],
+  "group": "frozen shoulder or stiff shoulder",
+  "how": "Loss of active and passive movement on exam, MRI without a cuff tear, and quick gain of passive range after stretching the capsule with fluid",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "Fluid injection to stretch the joint capsule with steroid and a nerve block, then physiotherapy the same day. Pain eased at once and range was slowly improving at two weeks.",
+  "weeks": 2
+ },
+ {
+  "id": "PMC12183470",
+  "title": "Distal Clavicle Osteolysis in a 30-Year-Old Male: A Case Report",
+  "year": 2025,
+  "lic": "CC BY",
+  "area": "shoulder",
+  "age": 30,
+  "sex": "m",
+  "who": [
+   "wh.contact",
+   "ge.heavy"
+  ],
+  "where": {
+   "acjoint": 1,
+   "deltoid-lateral": 0.5,
+   "trapezius": 0.4
+  },
+  "side": "right",
+  "yes": [
+   "on.fall",
+   "on.lift",
+   "ti.long",
+   "ti.before",
+   "fe.ache",
+   "fe.weak",
+   "wo.overhead",
+   "wo.across",
+   "wo.lift",
+   "si.fullfree",
+   "sp.shoulder"
+  ],
+  "no": [
+   "ge.fever",
+   "fe.numb",
+   "si.stuck",
+   "si.short",
+   "si.wkshoulder"
+  ],
+  "text": "Six months ago I fell straight onto my right shoulder with my arm tucked in while teaching judo. It calmed down after a month or two, then I hurt it again lifting a heavy patient at work. Since then the pain has not gone. It is worst when I reach high above my head or pull the arm across my chest, and it aches along the top of the shoulder, more so when I wear a heavy lead apron at work. I can still move the arm all the way and my strength is normal when tested, it just hurts. No numbness and no fever. I took anti-inflammatory tablets every day for a month and they did nothing.",
+  "dx": "Distal clavicle osteolysis",
+  "accept": [
+   "weightlifter's shoulder",
+   "osteolysis of the outer end of the collarbone",
+   "acromioclavicular joint osteolysis",
+   "AC joint injury with bone loss"
+  ],
+  "group": "AC joint problem",
+  "how": "X-ray and MRI: widened AC joint with bone loss at the collarbone end, normal cuff",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": "rotator cuff tendonitis",
+  "fix": "The options were advice, anti-inflammatory tablets, a steroid injection and later surgery; care started without an operation.",
+  "weeks": null
+ },
+ {
+  "id": "PMC13053067",
+  "title": "Ultrasound-Guided Calcific Barbotage for Rotator Cuff Calcific Tendinopathy: A Case Report",
+  "year": 2026,
+  "lic": "CC BY",
+  "area": "shoulder",
+  "age": 68,
+  "sex": "f",
+  "who": [],
+  "where": {
+   "deltoid-lateral": 1
+  },
+  "side": "left",
+  "yes": [
+   "on.gradual",
+   "ti.long",
+   "ti.worsening",
+   "fe.stiff",
+   "fe.ache",
+   "fe.severe",
+   "wo.overhead",
+   "wo.armout",
+   "si.short"
+  ],
+  "no": [
+   "on.fall",
+   "si.swell",
+   "si.wasted"
+  ],
+  "text": "My left shoulder has been stiff for about a year, and in the last two months the pain has become severe. It is worst when I lift the arm out to the side. Getting dressed and reaching up are hard. I never fell or knocked it. There is no swelling and the muscles look the same on both sides. I tried anti-inflammatory tablets and a gel, which gave me a rash, and I kept up my exercises both with the therapist and at home. I also had a steroid injection somewhere else. After months of this I still can't lift the arm properly.",
+  "dx": "Calcific tendinopathy of the supraspinatus",
+  "accept": [
+   "calcific tendinitis of the shoulder",
+   "rotator cuff calcification",
+   "calcium deposit in the shoulder tendon"
+  ],
+  "group": "rotator cuff problem",
+  "how": "X-ray showed the calcium in the tendon; full movement within days of washing it out",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "The deposit was broken up and washed out with a needle under ultrasound. Five days later she could lift the arm fully; at two months it had gone on MRI.",
+  "weeks": 8
+ },
+ {
+  "id": "PMC12659715",
+  "title": "Shoulder Calcific Tendinitis Presenting as Septic Arthritis: A Case Report",
+  "year": 2025,
+  "lic": "CC BY",
+  "area": "shoulder",
+  "age": 42,
+  "sex": "m",
+  "who": [],
+  "where": {
+   "deltoid-lateral": 1,
+   "biceps": 0.3
+  },
+  "side": "right",
+  "yes": [
+   "on.gradual",
+   "ti.long",
+   "ti.comesgoes",
+   "ti.worsening",
+   "ge.fever",
+   "fe.severe",
+   "fe.stiff",
+   "sp.upperarm",
+   "wo.overhead",
+   "si.short",
+   "wo.press",
+   "si.jointline"
+  ],
+  "no": [
+   "on.fall",
+   "si.red",
+   "si.swell",
+   "fe.numb"
+  ],
+  "text": "For a year I have had pain on the outside of my right shoulder that comes and goes and runs into the upper arm. It got worse the more I used it and I could not raise the arm above shoulder height. There was no injury. Tablets, physiotherapy and one steroid injection did not fix it. Then, a few days ago, it suddenly flared up terribly. I have a temperature of nearly 39 and chills, and I can hardly move the arm at all. The shoulder is very tender but it is not red or swollen, and my hand feels normal.",
+  "dx": "Acute flare of calcific tendinitis of the supraspinatus with bursitis",
+  "accept": [
+   "calcific tendinitis of the shoulder",
+   "acute calcific tendinopathy",
+   "calcific bursitis"
+  ],
+  "group": "rotator cuff problem",
+  "how": "Joint fluid clean and culture negative, calcium on MRI, confirmed at keyhole surgery",
+  "urgent": 3,
+  "ordinary": true,
+  "first_wrong": "rotator cuff tear, then septic arthritis",
+  "fix": "Antibiotics were stopped once infection was ruled out. The calcium was removed by keyhole surgery and the tendon repaired; pain and movement improved.",
+  "weeks": null
+ },
+ {
+  "id": "PMC13354020",
+  "title": "Complex Intratendinous Pectoralis Major Rupture After Heavy Bench Press",
+  "year": 2026,
+  "lic": "CC BY",
+  "area": "shoulder",
+  "age": 23,
+  "sex": "m",
+  "who": [
+   "wh.lifter"
+  ],
+  "where": {
+   "chest-upper": 1,
+   "armpit": 0.7,
+   "chest-lower": 0.4
+  },
+  "side": "right",
+  "yes": [
+   "on.lift",
+   "on.pop",
+   "ti.new",
+   "fe.sharp",
+   "fe.weak",
+   "si.swell",
+   "si.bruise",
+   "si.shape",
+   "si.lump",
+   "wo.across",
+   "wo.push",
+   "wo.press",
+   "si.muscle",
+   "si.resist"
+  ],
+  "no": [
+   "fe.tingle",
+   "fe.numb"
+  ],
+  "text": "Four days ago I was going for my heaviest ever bench press when I felt something pull and pop across the right side of my chest. It hurt straight away, then it swelled up and a big bruise spread from the side of my chest down to my upper arm. The chest looks different now: the front edge of my armpit has thinned out, the nipple sits lower and there is a soft lump near the armpit. Pulling the arm across my body is weak and sore, turning it inwards a little less so. No tingling or numbness. Ibuprofen helps a bit.",
+  "dx": "Pectoralis major tendon rupture",
+  "accept": [
+   "pec tear",
+   "pectoralis tear",
+   "torn chest muscle",
+   "pectoralis major tear at the muscle-tendon junction"
+  ],
+  "group": "chest muscle tear",
+  "how": "MRI and operation",
+  "urgent": 2,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "The tendon was sewn back to the arm bone 12 days after the injury. The chest shape came back and he had no pain at eight days.",
+  "weeks": null
+ },
+ {
+  "id": "PMC13785917",
+  "title": "Persistent Anterior Elbow Pain Caused by a Partial Distal Biceps Tendon Tear With Bicipitoradial Bursitis: A Case Report",
+  "year": 2026,
+  "lic": "CC BY",
+  "area": "elbow",
+  "age": 47,
+  "sex": "m",
+  "who": [
+   "wh.desk",
+   "ge.gout"
+  ],
+  "where": {
+   "elbowfront": 1,
+   "forearm": 0.3
+  },
+  "side": "right",
+  "yes": [
+   "on.lift",
+   "ti.weeks",
+   "ti.improving",
+   "fe.ache",
+   "wo.twistlid",
+   "wo.lift",
+   "si.swell",
+   "si.tendon",
+   "si.resist",
+   "si.fullfree",
+   "wo.press"
+  ],
+  "no": [
+   "si.bruise",
+   "on.gradual",
+   "si.wkbiceps"
+  ],
+  "text": "I work in an office. Three weeks ago I was shifting a cardboard box and got a sharp pain in my right elbow. At first I could neither straighten nor fully bend it and it was sore all over, and I was told it was probably a sprained ligament. I wore a splint. Now it straightens and bends again, but turning my palm up against any resistance hurts, and so does turning it down while I hold something. The pain is in the front crease of the elbow, right over the cord there, and it is a little puffy. Bending the elbow against my other hand does not hurt. I still can't do my job. I have had gout before.",
+  "dx": "Partial tear of the distal biceps tendon with bicipitoradial bursitis",
+  "accept": [
+   "distal biceps tendinopathy",
+   "partial distal biceps tear",
+   "biceps tendon injury at the elbow",
+   "bicipitoradial bursitis"
+  ],
+  "group": "distal biceps problem",
+  "how": "MRI and operation (about half the tendon torn)",
+  "urgent": 1,
+  "ordinary": true,
+  "first_wrong": "elbow ligament sprain",
+  "fix": "The bursa was removed and the tendon repaired with anchors. No pain with turning at 4.5 months, only rare mild discomfort with heavy lifting years later.",
+  "weeks": 18
+ },
+ {
+  "id": "PMC12313312",
+  "title": "Successful Primary Repair of a Traumatic Distal Biceps Tendon Rupture With the Arthrex Biceps Button System and Platelet-Rich Plasma Therapy",
+  "year": 2025,
+  "lic": "CC BY",
+  "area": "elbow",
+  "age": 48,
+  "sex": "m",
+  "who": [],
+  "where": {
+   "elbowfront": 1,
+   "biceps": 0.7,
+   "elbowin": 0.4
+  },
+  "side": "right",
+  "yes": [
+   "on.lift",
+   "on.pop",
+   "ti.new",
+   "fe.weak",
+   "si.swell",
+   "si.shape",
+   "si.wkbiceps"
+  ],
+  "no": [
+   "on.gradual",
+   "ti.long"
+  ],
+  "text": "I was water skiing with my right arm stretched out in front of me, holding the rope, when I felt a pop at the elbow. It hurt immediately and soon the inner side of the elbow swelled up. The front of my upper arm now looks odd compared with the other side, as if the muscle has moved. Bending the elbow is weak, and turning my palm up or down is weak too. I am right-handed and very active, so I notice it with everything I do.",
+  "dx": "Complete rupture of the distal biceps tendon",
+  "accept": [
+   "distal biceps tear",
+   "torn biceps at the elbow",
+   "distal biceps tendon avulsion"
+  ],
+  "group": "biceps tear",
+  "how": "MRI (4 cm retraction) and operation",
+  "urgent": 2,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "The tendon was fixed back to the forearm bone two and a half weeks later. No pain and near full movement at eight weeks.",
+  "weeks": 8
+ },
+ {
+  "id": "PMC12023867",
+  "title": "Augmented primary repair of chronic partial complex triceps brachii tear in a kabaddi player",
+  "year": 2025,
+  "lic": "CC BY-NC-ND",
+  "area": "elbow",
+  "age": 36,
+  "sex": "m",
+  "who": [
+   "wh.contact"
+  ],
+  "where": {
+   "triceps": 1,
+   "elbowtip": 0.4
+  },
+  "side": "right",
+  "yes": [
+   "on.load",
+   "ti.long",
+   "fe.ache",
+   "fe.weak",
+   "si.dent",
+   "si.wktriceps",
+   "si.fullfree"
+  ],
+  "no": [
+   "fe.numb",
+   "fe.tingle",
+   "si.short"
+  ],
+  "text": "I play kabaddi. Six months ago I strained hard during play and have had pain behind my right elbow ever since. I went to local healers who massaged it. There is now a dip that I can feel at the back of the arm, about a hand's width above the point of the elbow. Pushing the arm straight is clearly weaker than on the left, although the elbow still bends and straightens all the way. The hand feels normal. I have used anabolic steroids in the past. I would like to get back to playing.",
+  "dx": "Chronic partial tear of the triceps",
+  "accept": [
+   "triceps tear",
+   "triceps tendon rupture",
+   "triceps muscle tear"
+  ],
+  "group": "triceps tendon or muscle problem",
+  "how": "MRI and operation",
+  "urgent": 1,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "The tear was sewn and strengthened with a graft. Strength work began after three months and he was back in sport at seven months.",
+  "weeks": 30
+ },
+ {
+  "id": "PMC8978669",
+  "title": "Case Report: Using Telehealth to Treat Triceps Tendinopathy in a Rock Climber",
+  "year": 2022,
+  "lic": "CC BY",
+  "area": "elbow",
+  "age": 38,
+  "sex": "f",
+  "who": [
+   "wh.climber",
+   "ge.postbirth",
+   "wh.parent"
+  ],
+  "where": {
+   "elbowtip": 1,
+   "triceps": 0.6
+  },
+  "side": "right",
+  "yes": [
+   "on.gradual",
+   "on.load",
+   "ti.long",
+   "ti.worsening",
+   "fe.ache",
+   "wo.push",
+   "wo.hang",
+   "wo.press",
+   "si.tendon",
+   "si.resist"
+  ],
+  "no": [
+   "fe.numb",
+   "fe.tingle",
+   "on.fall",
+   "fe.severe"
+  ],
+  "text": "I have climbed boulders for twenty years. For over a year I have had a slight ache at the back of my right elbow, just above the point. I had a baby four months ago and in the last three months I have trained harder and more often, and now the pain is about 4 out of 10 with push-ups, bench press and even wiping the kitchen counter. Hard moves where I hold a bent arm or push sideways set it off. Pressing on the spot hurts, and so does straightening my elbow against my other hand. No numbness or tingling. I have dropped two grades because of it.",
+  "dx": "Triceps tendinopathy",
+  "accept": [
+   "triceps tendinitis",
+   "triceps tendon overload",
+   "posterior tennis elbow"
+  ],
+  "group": "triceps tendon or muscle problem",
+  "how": "Pain on pressing and loading the tendon, and full recovery with a tendon loading programme",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "Ten weeks of home work: slow lowering for the back of the arm, shoulder blade work and less leaning on the elbow. No pain and back at her old grade.",
+  "weeks": 10
+ },
+ {
+  "id": "PMC12618104",
+  "title": "Ten-year follow-up of suprascapular nerve decompression in a competitive volleyball player: a case report",
+  "year": 2025,
+  "lic": "CC BY",
+  "area": "shoulder",
+  "age": 18,
+  "sex": "f",
+  "who": [
+   "wh.thrower",
+   "wh.jumper"
+  ],
+  "where": {
+   "back-infraspinatus": 1,
+   "deltoid-posterior": 0.6
+  },
+  "side": "right",
+  "yes": [
+   "on.gradual",
+   "on.repeat",
+   "ti.weeks",
+   "fe.ache",
+   "fe.weak",
+   "wo.throw",
+   "wo.overhead",
+   "si.wasted",
+   "si.resist"
+  ],
+  "no": [
+   "on.fall",
+   "fe.numb"
+  ],
+  "text": "I play college volleyball and hit with my right arm. For several weeks my right shoulder has hurt so much with hitting that I have had to cut down. Nobody hit it and I did not fall. When I look in the mirror from behind, the flesh over the lower part of my right shoulder blade looks hollow compared with the left. Turning my arm outward against resistance is weak and brings on the pain, and lifting it is a bit weak too. I rested from hitting, took anti-inflammatory tablets and did shoulder blade exercises for three months, and it still hurts.",
+  "dx": "Suprascapular neuropathy at the spinoglenoid notch",
+  "accept": [
+   "suprascapular nerve entrapment",
+   "suprascapular nerve palsy",
+   "infraspinatus nerve compression"
+  ],
+  "group": "nerve problem at the shoulder",
+  "how": "Nerve tests (no signal to the infraspinatus) and open release",
+  "urgent": 1,
+  "ordinary": true,
+  "first_wrong": "cuff impingement",
+  "fix": "The nerve was freed by operation. Pain-free with better strength at 15 weeks and back to volleyball.",
+  "weeks": 15
+ },
+ {
+  "id": "PMC12012925",
+  "title": "Winged scapula after carrying weight under the armpit",
+  "year": 2025,
+  "lic": "CC BY-NC",
+  "area": "shoulder",
+  "age": 30,
+  "sex": "m",
+  "who": [],
+  "where": {
+   "back-infraspinatus": 0.7,
+   "deltoid-posterior": 0.6,
+   "back-teres-major": 0.5
+  },
+  "side": "right",
+  "yes": [
+   "on.lift",
+   "ti.weeks",
+   "fe.ache",
+   "si.wingblade",
+   "wo.overhead",
+   "wo.armout",
+   "wo.push"
+  ],
+  "no": [
+   "fe.numb",
+   "si.wasted"
+  ],
+  "text": "Three months ago I carried a very heavy parcel, about 60 kilos, clamped under my right arm. The next day the shoulder began to hurt, and that same day I noticed that my right shoulder blade was sticking out at the back. It still does. It is there even when I stand still, and it gets much more obvious when I lift the arm forward or to the side. If I lean on a wall and do a push-up, the inner edge and the lower tip of the blade lift right off my back. Otherwise the shoulder muscles look the same on both sides.",
+  "dx": "Long thoracic nerve palsy with weak serratus anterior",
+  "accept": [
+   "long thoracic neuropathy",
+   "winged scapula from serratus palsy",
+   "serratus anterior paralysis"
+  ],
+  "group": "nerve problem at the shoulder",
+  "how": "Ultrasound and electromyography",
+  "urgent": 1,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "Six weeks of physiotherapy, then home exercises. After one year the blade hardly stuck out.",
+  "weeks": 52
+ },
+ {
+  "id": "PMC10919972",
+  "title": "Spinal Accessory Nerve Injury following Spinal Adjustment",
+  "year": 2024,
+  "lic": "CC BY",
+  "area": "shoulder",
+  "age": 43,
+  "sex": "m",
+  "who": [
+   "wh.lifter"
+  ],
+  "where": {
+   "trapezius": 1,
+   "trap-upper": 0.8,
+   "trap-middle": 0.6
+  },
+  "side": "right",
+  "yes": [
+   "on.stretchhard",
+   "ti.weeks",
+   "ti.worsening",
+   "fe.ache",
+   "fe.weak",
+   "si.wasted",
+   "si.wingblade",
+   "si.shape",
+   "si.short",
+   "si.activeonly",
+   "wo.armout"
+  ],
+  "no": [
+   "on.gradual"
+  ],
+  "text": "I lift weights as a hobby. Two months ago my trainer pressed hard with his feet between my shoulder blades while I lay face down with my arms out. It hurt terribly in the chest and I was short of breath for a while. Since then I have been sore between the shoulder blades and my back has slowly changed shape: the right shoulder droops, the flesh above the collarbone and at the side of the neck has shrunk, and the shoulder blade slides outward. I can't raise the arm fully by myself, but it goes better if someone holds the blade in place. A scan showed worn shoulder tendons and I was given exercises for that; the pain got better but the droop got worse.",
+  "dx": "Spinal accessory nerve palsy with trapezius wasting",
+  "accept": [
+   "accessory nerve injury",
+   "cranial nerve 11 palsy",
+   "trapezius palsy",
+   "lateral scapular winging"
+  ],
+  "group": "nerve problem at the shoulder",
+  "how": "MRI (wasted, inflamed trapezius) and nerve tests",
+  "urgent": 1,
+  "ordinary": true,
+  "first_wrong": "rotator cuff tendinopathy",
+  "fix": "Physiotherapy and electrical stimulation. Very good recovery at 18 months, lifting again but lighter than before.",
+  "weeks": 78
+ }
+]

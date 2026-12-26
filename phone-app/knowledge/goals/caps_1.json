@@ -1,0 +1,1898 @@
+{
+ "s.hipext": {
+  "n": "Hip push strength",
+  "test": {
+   "n": "Single-leg bridge",
+   "how": [
+    "Lie on your back, one foot flat, knee bent, the other leg held up.",
+    "Push through the heel until your body is straight from knee to shoulder.",
+    "Lower to just above the floor and go again, one every 2 seconds.",
+    "Stop when you can't reach full height. Count the weaker side."
+   ],
+   "unit": "times",
+   "home": true
+  },
+  "norm": {
+   "m": {
+    "18-39": [
+     0,
+     8,
+     18,
+     28,
+     40
+    ],
+    "40-59": [
+     0,
+     7,
+     15,
+     24,
+     34
+    ],
+    "60+": [
+     0,
+     4,
+     10,
+     17,
+     25
+    ]
+   },
+   "f": {
+    "18-39": [
+     0,
+     7,
+     16,
+     26,
+     37
+    ],
+    "40-59": [
+     0,
+     6,
+     14,
+     22,
+     32
+    ],
+    "60+": [
+     0,
+     4,
+     9,
+     16,
+     23
+    ]
+   }
+  },
+  "main": [
+   "mus:gluteus_maximus",
+   "mus:long_head_of_biceps_femoris",
+   "mus:semimembranosus",
+   "mus:semitendinosus",
+   "mus:adductor_magnus"
+  ],
+  "build": [
+   "strong_slow",
+   "stretch_loaded",
+   "power"
+  ],
+  "gain": {
+   "weeks": 12,
+   "pct": 29,
+   "src": 1
+  },
+  "fade": {
+   "weeks": 4
+  },
+  "why": "Drives you up from a chair, up stairs and forward when you run or lift.",
+  "ev": "weak",
+  "src": [
+   [
+    "The predictive validity of a single leg bridge test for hamstring injuries in Australian Rules Football Players, 2014",
+    "https://pubmed.ncbi.nlm.nih.gov/23918443/"
+   ],
+   [
+    "Resistance exercise for muscular strength in older adults: a meta-analysis, 2010",
+    "https://pubmed.ncbi.nlm.nih.gov/20385254/"
+   ],
+   [
+    "Effect of training cessation on muscular performance: a meta-analysis, 2013",
+    "https://pubmed.ncbi.nlm.nih.gov/23347054/"
+   ]
+  ]
+ },
+ "s.hipflex": {
+  "n": "Knee lift strength",
+  "test": {
+   "n": "Standing high-knee hold",
+   "how": [
+    "Stand tall next to a wall, two fingers on it.",
+    "Lift one knee clearly above hip height without leaning back.",
+    "Hold it there and keep breathing.",
+    "Stop when the knee drops to hip height. Time the weaker side."
+   ],
+   "unit": "seconds",
+   "home": true
+  },
+  "norm": {
+   "m": {
+    "18-39": [
+     0,
+     15,
+     30,
+     50,
+     75
+    ],
+    "40-59": [
+     0,
+     12,
+     25,
+     42,
+     65
+    ],
+    "60+": [
+     0,
+     8,
+     18,
+     30,
+     45
+    ]
+   },
+   "f": {
+    "18-39": [
+     0,
+     14,
+     28,
+     47,
+     70
+    ],
+    "40-59": [
+     0,
+     11,
+     23,
+     39,
+     60
+    ],
+    "60+": [
+     0,
+     7,
+     16,
+     27,
+     42
+    ]
+   }
+  },
+  "main": [
+   "mus:iliacus",
+   "mus:psoas_major",
+   "mus:rectus_femoris",
+   "mus:tensor_fasciae_latae",
+   "mus:sartorius"
+  ],
+  "build": [
+   "strong_slow",
+   "hold"
+  ],
+  "gain": {
+   "weeks": 8,
+   "pct": 25,
+   "src": null
+  },
+  "fade": {
+   "weeks": 4
+  },
+  "why": "Lifts the leg for stairs, kerbs, running and getting into a car.",
+  "ev": "expert",
+  "src": [
+   [
+    "Lower extremity strength and the range of motion in relation to squat depth, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/25964810/"
+   ]
+  ]
+ },
+ "s.hipabd": {
+  "n": "Side of the hip strength",
+  "test": {
+   "n": "Side-lying leg hold",
+   "how": [
+    "Lie on your side, back and heels against a wall, lower knee bent.",
+    "Lift the straight top leg to about 30 degrees, toes pointing forward.",
+    "Hold it with the heel touching the wall.",
+    "Stop when the leg sinks or rolls out. Time the weaker side."
+   ],
+   "unit": "seconds",
+   "home": true
+  },
+  "norm": {
+   "m": {
+    "18-39": [
+     0,
+     35,
+     80,
+     120,
+     165
+    ],
+    "40-59": [
+     0,
+     28,
+     65,
+     100,
+     140
+    ],
+    "60+": [
+     0,
+     15,
+     38,
+     65,
+     95
+    ]
+   },
+   "f": {
+    "18-39": [
+     0,
+     35,
+     80,
+     120,
+     165
+    ],
+    "40-59": [
+     0,
+     28,
+     65,
+     100,
+     140
+    ],
+    "60+": [
+     0,
+     15,
+     38,
+     65,
+     95
+    ]
+   }
+  },
+  "main": [
+   "mus:gluteus_medius",
+   "mus:gluteus_minimus",
+   "mus:tensor_fasciae_latae"
+  ],
+  "build": [
+   "strong_slow",
+   "hold",
+   "control"
+  ],
+  "gain": {
+   "weeks": 8,
+   "pct": 20,
+   "src": 1
+  },
+  "fade": {
+   "weeks": 4
+  },
+  "why": "Keeps the pelvis level each time you stand on one leg, so on every step.",
+  "ev": "moderate",
+  "src": [
+   [
+    "TEST-RETEST RELIABILITY OF TWO CLINICAL TESTS FOR THE ASSESSMENT OF HIP ABDUCTOR ENDURANCE IN HEALTHY FEMALES, 2016",
+    "https://pubmed.ncbi.nlm.nih.gov/26900497/"
+   ],
+   [
+    "Large eccentric strength increase using the Copenhagen Adduction exercise in football: A randomized controlled trial, 2016",
+    "https://pubmed.ncbi.nlm.nih.gov/26589483/"
+   ],
+   [
+    "Different hip rotations influence hip abductor muscles activity during isometric side-lying hip abduction in subjects with gluteus medius weakness, 2014",
+    "https://pubmed.ncbi.nlm.nih.gov/24560168/"
+   ]
+  ]
+ },
+ "s.hipadd": {
+  "n": "Inner thigh strength",
+  "test": {
+   "n": "Inner-thigh side plank, knee on a chair",
+   "how": [
+    "Lie on your side, forearm down, inside of the top knee resting on a sturdy chair.",
+    "Lift your hips until your body is straight. The lower leg hangs free.",
+    "Hold and breathe. Stop at any sharp groin pain.",
+    "Time the weaker side. Start with a few seconds if it is new to you."
+   ],
+   "unit": "seconds",
+   "home": true
+  },
+  "norm": {
+   "m": {
+    "18-39": [
+     0,
+     10,
+     20,
+     35,
+     55
+    ],
+    "40-59": [
+     0,
+     7,
+     16,
+     28,
+     45
+    ],
+    "60+": [
+     0,
+     4,
+     10,
+     18,
+     30
+    ]
+   },
+   "f": {
+    "18-39": [
+     0,
+     8,
+     16,
+     30,
+     48
+    ],
+    "40-59": [
+     0,
+     6,
+     13,
+     24,
+     38
+    ],
+    "60+": [
+     0,
+     3,
+     8,
+     15,
+     25
+    ]
+   }
+  },
+  "main": [
+   "mus:adductor_longus",
+   "mus:adductor_magnus",
+   "mus:adductor_brevis",
+   "mus:gracilis",
+   "mus:pectineus"
+  ],
+  "build": [
+   "hold",
+   "strong_slow",
+   "eccentric"
+  ],
+  "gain": {
+   "weeks": 8,
+   "pct": 36,
+   "src": 0
+  },
+  "fade": {
+   "weeks": 4
+  },
+  "why": "Steadies the leg when you cut, kick, skate or step sideways, and guards the groin.",
+  "ev": "expert",
+  "src": [
+   [
+    "Large eccentric strength increase using the Copenhagen Adduction exercise in football: A randomized controlled trial, 2016",
+    "https://pubmed.ncbi.nlm.nih.gov/26589483/"
+   ],
+   [
+    "Including the Copenhagen Adduction Exercise in the FIFA 11+ Provides Missing Eccentric Hip Adduction Strength Effect in Male Soccer Players: A Randomized Controlled Trial, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/28806100/"
+   ]
+  ]
+ },
+ "s.hiprot": {
+  "n": "Hip turning strength",
+  "test": {
+   "n": "Clamshells with a medium band",
+   "how": [
+    "Lie on your side, knees bent, medium band just above the knees.",
+    "Keep the feet together and lift the top knee as far as it goes.",
+    "Don't let the pelvis roll back. One every 2 seconds.",
+    "Count until you lose height. Take the weaker side."
+   ],
+   "unit": "times",
+   "home": true
+  },
+  "norm": {
+   "m": {
+    "18-39": [
+     0,
+     12,
+     25,
+     40,
+     60
+    ],
+    "40-59": [
+     0,
+     10,
+     21,
+     34,
+     50
+    ],
+    "60+": [
+     0,
+     6,
+     14,
+     24,
+     36
+    ]
+   },
+   "f": {
+    "18-39": [
+     0,
+     12,
+     25,
+     40,
+     60
+    ],
+    "40-59": [
+     0,
+     10,
+     21,
+     34,
+     50
+    ],
+    "60+": [
+     0,
+     6,
+     14,
+     24,
+     36
+    ]
+   }
+  },
+  "main": [
+   "mus:piriformis",
+   "mus:obturator_internus",
+   "mus:superior_gemellus",
+   "mus:inferior_gemellus",
+   "mus:quadratus_femoris",
+   "mus:obturator_externus",
+   "mus:gluteus_maximus",
+   "mus:gluteus_medius"
+  ],
+  "build": [
+   "strong_light",
+   "strong_slow",
+   "control"
+  ],
+  "gain": {
+   "weeks": 8,
+   "pct": 20,
+   "src": null
+  },
+  "fade": {
+   "weeks": 4
+  },
+  "why": "Steers the thigh so the knee stays over the foot when you squat, land or turn.",
+  "ev": "expert",
+  "src": [
+   [
+    "An evaluation of differences in hip external rotation strength and range of motion between female dancers and non-dancers, 2004",
+    "https://pubmed.ncbi.nlm.nih.gov/15562180/"
+   ]
+  ]
+ },
+ "s.kneeext": {
+  "n": "Front thigh strength",
+  "test": {
+   "n": "Chair stands in 30 seconds",
+   "how": [
+    "Put a sturdy chair against a wall. Seat about 43 to 45 cm high.",
+    "Sit in the middle, arms crossed on your chest, feet flat.",
+    "Stand up fully and sit down again as often as you can in 30 seconds.",
+    "Count full stands only. If you need your hands, the score is 0."
+   ],
+   "unit": "times",
+   "home": true
+  },
+  "norm": {
+   "m": {
+    "18-39": [
+     0,
+     16,
+     24,
+     31,
+     38
+    ],
+    "40-59": [
+     0,
+     14,
+     21,
+     28,
+     34
+    ],
+    "60+": [
+     0,
+     12,
+     17,
+     22,
+     28
+    ]
+   },
+   "f": {
+    "18-39": [
+     0,
+     15,
+     22,
+     29,
+     36
+    ],
+    "40-59": [
+     0,
+     13,
+     19,
+     26,
+     32
+    ],
+    "60+": [
+     0,
+     11,
+     15,
+     20,
+     26
+    ]
+   }
+  },
+  "main": [
+   "mus:vastus_lateralis",
+   "mus:vastus_medialis",
+   "mus:vastus_intermedius",
+   "mus:rectus_femoris"
+  ],
+  "build": [
+   "strong_slow",
+   "stretch_loaded",
+   "strong_light"
+  ],
+  "gain": {
+   "weeks": 12,
+   "pct": 33,
+   "src": 2
+  },
+  "fade": {
+   "weeks": 4
+  },
+  "why": "Gets you out of a chair, down stairs and back up from a squat.",
+  "ev": "strong",
+  "src": [
+   [
+    "A 30-s chair-stand test as a measure of lower body strength in community-residing older adults, 1999",
+    "https://pubmed.ncbi.nlm.nih.gov/10380242/"
+   ],
+   [
+    "Health-related physical fitness measures: reference values and reference equations for use in clinical practice, 2014",
+    "https://pubmed.ncbi.nlm.nih.gov/24607837/"
+   ],
+   [
+    "Resistance exercise for muscular strength in older adults: a meta-analysis, 2010",
+    "https://pubmed.ncbi.nlm.nih.gov/20385254/"
+   ],
+   [
+    "Development and validation of criterion-referenced clinically relevant fitness standards for maintaining physical independence in later years, 2013",
+    "https://pubmed.ncbi.nlm.nih.gov/22613940/"
+   ]
+  ]
+ },
+ "s.kneeflex": {
+  "n": "Back thigh strength",
+  "test": {
+   "n": "Single-leg bridge with the heel on a chair",
+   "how": [
+    "Lie on your back, one heel on a sturdy chair, knee slightly bent.",
+    "Cross your arms on your chest, other leg up.",
+    "Push the heel down and lift your hips until the body is straight.",
+    "Touch the floor lightly and repeat. Stop at a cramp or lost height.",
+    "Count the weaker side."
+   ],
+   "unit": "times",
+   "home": true
+  },
+  "norm": {
+   "m": {
+    "18-39": [
+     0,
+     10,
+     20,
+     28,
+     36
+    ],
+    "40-59": [
+     0,
+     8,
+     16,
+     23,
+     30
+    ],
+    "60+": [
+     0,
+     4,
+     10,
+     16,
+     22
+    ]
+   },
+   "f": {
+    "18-39": [
+     0,
+     8,
+     17,
+     25,
+     33
+    ],
+    "40-59": [
+     0,
+     6,
+     13,
+     20,
+     27
+    ],
+    "60+": [
+     0,
+     3,
+     8,
+     13,
+     19
+    ]
+   }
+  },
+  "main": [
+   "mus:long_head_of_biceps_femoris",
+   "mus:short_head_of_biceps_femoris",
+   "mus:semimembranosus",
+   "mus:semitendinosus"
+  ],
+  "build": [
+   "eccentric",
+   "strong_slow",
+   "stretch_loaded"
+  ],
+  "gain": {
+   "weeks": 8,
+   "pct": 20,
+   "src": 1
+  },
+  "fade": {
+   "weeks": 4
+  },
+  "why": "Slows the leg down when you run fast and helps protect the knee.",
+  "ev": "moderate",
+  "src": [
+   [
+    "The predictive validity of a single leg bridge test for hamstring injuries in Australian Rules Football Players, 2014",
+    "https://pubmed.ncbi.nlm.nih.gov/23918443/"
+   ],
+   [
+    "Effect of Nordic Hamstring Exercise Training on Knee Flexors Eccentric Strength and Fascicle Length: A Systematic Review and Meta-Analysis, 2020",
+    "https://pubmed.ncbi.nlm.nih.gov/33049705/"
+   ],
+   [
+    "Single Leg Bridge Test is Not a Valid Clinical Tool to Assess Maximum Hamstring Strength, 2022",
+    "https://pubmed.ncbi.nlm.nih.gov/35693869/"
+   ]
+  ]
+ },
+ "s.calf": {
+  "n": "Calf strength",
+  "test": {
+   "n": "Single-leg heel raises",
+   "how": [
+    "Stand on one leg, fingertips on a wall, knee straight.",
+    "Rise as high as you can, one every 2 seconds.",
+    "Count until you can't reach full height or the knee bends.",
+    "Do both sides and take the lower count."
+   ],
+   "unit": "times",
+   "home": true
+  },
+  "norm": {
+   "m": {
+    "18-39": [
+     0,
+     12,
+     22,
+     30,
+     40
+    ],
+    "40-59": [
+     0,
+     10,
+     19,
+     27,
+     35
+    ],
+    "60+": [
+     0,
+     5,
+     12,
+     19,
+     27
+    ]
+   },
+   "f": {
+    "18-39": [
+     0,
+     10,
+     19,
+     27,
+     36
+    ],
+    "40-59": [
+     0,
+     9,
+     17,
+     25,
+     33
+    ],
+    "60+": [
+     0,
+     5,
+     13,
+     20,
+     27
+    ]
+   }
+  },
+  "main": [
+   "mus:soleus",
+   "mus:medial_head_of_gastrocnemius",
+   "mus:lateral_head_of_gastrocnemius"
+  ],
+  "build": [
+   "strong_slow",
+   "strong_light",
+   "stretch_loaded"
+  ],
+  "gain": {
+   "weeks": 12,
+   "pct": 25,
+   "src": null
+  },
+  "fade": {
+   "weeks": 4
+  },
+  "why": "Pushes you forward with every step and spares the Achilles tendon.",
+  "ev": "strong",
+  "src": [
+   [
+    "Updated reliability and normative values for the standing heel-rise test in healthy adults, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/28886865/"
+   ],
+   [
+    "Triceps surae muscle hypertrophy is greater after standing versus seated calf-raise training, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/38156065/"
+   ]
+  ]
+ },
+ "s.shin": {
+  "n": "Shin strength",
+  "test": {
+   "n": "Toe lifts against a wall",
+   "how": [
+    "Lean your back on a wall, feet 30 cm in front of it, knees straight.",
+    "Lift the front of both feet as high as you can.",
+    "Lower slowly, one every 2 seconds.",
+    "Count until the lift gets clearly lower."
+   ],
+   "unit": "times",
+   "home": true
+  },
+  "norm": {
+   "m": {
+    "18-39": [
+     0,
+     20,
+     35,
+     50,
+     70
+    ],
+    "40-59": [
+     0,
+     16,
+     30,
+     45,
+     60
+    ],
+    "60+": [
+     0,
+     10,
+     20,
+     32,
+     45
+    ]
+   },
+   "f": {
+    "18-39": [
+     0,
+     18,
+     33,
+     47,
+     66
+    ],
+    "40-59": [
+     0,
+     15,
+     28,
+     42,
+     56
+    ],
+    "60+": [
+     0,
+     9,
+     19,
+     30,
+     42
+    ]
+   }
+  },
+  "main": [
+   "mus:tibialis_anterior",
+   "mus:extensor_digitorum_longus",
+   "mus:extensor_hallucis_longus",
+   "mus:fibularis_tertius"
+  ],
+  "build": [
+   "strong_light",
+   "strong_slow"
+  ],
+  "gain": {
+   "weeks": 8,
+   "pct": 30,
+   "src": null
+  },
+  "fade": {
+   "weeks": 4
+  },
+  "why": "Lifts the toes so you don't trip, and brakes the foot on hills.",
+  "ev": "expert",
+  "src": [
+   [
+    "Velocity during Strength and Power Training of the Ankle Plantar and Dorsiflexor Muscles in Older Patients Attending Day Hospital Rehabilitation, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/25802760/"
+   ]
+  ]
+ },
+ "s.footarch": {
+  "n": "Foot arch strength",
+  "test": {
+   "n": "Short foot hold on one leg",
+   "how": [
+    "Stand barefoot on one leg, two fingers on a wall.",
+    "Draw the ball of the foot toward the heel so the arch rises.",
+    "Keep the toes long and flat, no curling.",
+    "Time until the arch drops or the toes claw. Take the weaker side."
+   ],
+   "unit": "seconds",
+   "home": true
+  },
+  "norm": {
+   "m": {
+    "18-39": [
+     0,
+     8,
+     20,
+     35,
+     55
+    ],
+    "40-59": [
+     0,
+     7,
+     17,
+     30,
+     48
+    ],
+    "60+": [
+     0,
+     4,
+     12,
+     22,
+     35
+    ]
+   },
+   "f": {
+    "18-39": [
+     0,
+     8,
+     20,
+     35,
+     55
+    ],
+    "40-59": [
+     0,
+     7,
+     17,
+     30,
+     48
+    ],
+    "60+": [
+     0,
+     4,
+     12,
+     22,
+     35
+    ]
+   }
+  },
+  "main": [
+   "mus:abductor_hallucis",
+   "mus:flexor_digitorum_brevis",
+   "mus:quadratus_plantae",
+   "mus:medial_head_of_flexor_hallucis_brevis",
+   "mus:lateral_head_of_flexor_hallucis_brevis",
+   "mus:tibialis_posterior"
+  ],
+  "build": [
+   "control",
+   "strong_light",
+   "hold"
+  ],
+  "gain": {
+   "weeks": 12,
+   "pct": 30,
+   "src": 0
+  },
+  "fade": {
+   "weeks": 6
+  },
+  "why": "Works as the foot's own spring and helps you stay steady on one leg.",
+  "ev": "weak",
+  "src": [
+   [
+    "Efficacy of a progressive resistance exercise program to increase toe flexor strength in older people, 2016",
+    "https://pubmed.ncbi.nlm.nih.gov/27780109/"
+   ],
+   [
+    "The foot core system: a new paradigm for understanding intrinsic foot muscle function, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/24659509/"
+   ],
+   [
+    "Effect of intrinsic foot muscles training on foot function and dynamic postural balance: A systematic review and meta-analysis, 2022",
+    "https://pubmed.ncbi.nlm.nih.gov/35442981/"
+   ]
+  ]
+ },
+ "s.ankleside": {
+  "n": "Ankle side strength",
+  "test": {
+   "n": "Banded foot turn-outs",
+   "how": [
+    "Sit with the leg straight, medium band around the ball of the foot, fixed on the inner side.",
+    "Turn the sole outward against the band, only the foot moves.",
+    "Return slowly, one every 2 seconds.",
+    "Count until the range gets smaller. Take the weaker side."
+   ],
+   "unit": "times",
+   "home": true
+  },
+  "norm": {
+   "m": {
+    "18-39": [
+     0,
+     15,
+     28,
+     42,
+     60
+    ],
+    "40-59": [
+     0,
+     12,
+     24,
+     36,
+     52
+    ],
+    "60+": [
+     0,
+     8,
+     16,
+     26,
+     38
+    ]
+   },
+   "f": {
+    "18-39": [
+     0,
+     15,
+     28,
+     42,
+     60
+    ],
+    "40-59": [
+     0,
+     12,
+     24,
+     36,
+     52
+    ],
+    "60+": [
+     0,
+     8,
+     16,
+     26,
+     38
+    ]
+   }
+  },
+  "main": [
+   "mus:fibularis_longus",
+   "mus:fibularis_brevis",
+   "mus:tibialis_posterior"
+  ],
+  "build": [
+   "strong_light",
+   "control",
+   "strong_slow"
+  ],
+  "gain": {
+   "weeks": 6,
+   "pct": 20,
+   "src": null
+  },
+  "fade": {
+   "weeks": 4
+  },
+  "why": "Catches the ankle before it rolls over.",
+  "ev": "expert",
+  "src": [
+   [
+    "Strength-training protocols to improve deficits in participants with chronic ankle instability: a randomized controlled trial, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/25365134/"
+   ],
+   [
+    "Balance- and Strength-Training Protocols to Improve Chronic Ankle Instability Deficits, Part I: Assessing Clinical Outcome Measures, 2018",
+    "https://pubmed.ncbi.nlm.nih.gov/29975573/"
+   ]
+  ]
+ },
+ "s.trunkext": {
+  "n": "Back staying power",
+  "test": {
+   "n": "Back hold over the edge of a bed",
+   "how": [
+    "Lie face down, hips at the edge of a firm bed, someone holds your calves.",
+    "Cross your arms on your chest. Keep a chair in front to catch yourself.",
+    "Hold your trunk level with your legs and keep breathing.",
+    "Time until you drop below level.",
+    "Skip it with back pain now, in pregnancy or with high blood pressure that isn't under control."
+   ],
+   "unit": "seconds",
+   "home": true
+  },
+  "norm": {
+   "m": {
+    "18-39": [
+     0,
+     60,
+     110,
+     150,
+     200
+    ],
+    "40-59": [
+     0,
+     45,
+     85,
+     125,
+     165
+    ],
+    "60+": [
+     0,
+     25,
+     55,
+     90,
+     130
+    ]
+   },
+   "f": {
+    "18-39": [
+     0,
+     70,
+     130,
+     180,
+     230
+    ],
+    "40-59": [
+     0,
+     55,
+     100,
+     145,
+     190
+    ],
+    "60+": [
+     0,
+     30,
+     60,
+     100,
+     140
+    ]
+   }
+  },
+  "main": [
+   "mus:longissimus_thoracis",
+   "mus:iliocostalis_lumborum",
+   "mus:multifidus_lumborum",
+   "mus:spinalis_thoracis",
+   "mus:gluteus_maximus"
+  ],
+  "build": [
+   "endur",
+   "hold",
+   "strong_slow"
+  ],
+  "gain": {
+   "weeks": 8,
+   "pct": 25,
+   "src": null
+  },
+  "fade": {
+   "weeks": 4
+  },
+  "why": "Holds you upright for hours and carries the load when you bend and lift.",
+  "ev": "moderate",
+  "src": [
+   [
+    "Endurance times for low back stabilization exercises: clinical targets for testing and training from a normal database, 1999",
+    "https://pubmed.ncbi.nlm.nih.gov/10453772/"
+   ],
+   [
+    "The reliability and validity of the Biering-Sorensen test in asymptomatic subjects and subjects reporting current or previous nonspecific low back pain, 1999",
+    "https://pubmed.ncbi.nlm.nih.gov/10543003/"
+   ],
+   [
+    "Health-related fitness test battery for adults: associations with perceived health, mobility, and back function and symptoms, 1998",
+    "https://pubmed.ncbi.nlm.nih.gov/9596399/"
+   ]
+  ]
+ },
+ "s.trunkflex": {
+  "n": "Front of the trunk strength",
+  "test": {
+   "n": "Front plank",
+   "how": [
+    "Forearms and toes on the floor, elbows under the shoulders.",
+    "Make a straight line from head to heels.",
+    "Breathe normally and hold.",
+    "Stop when your hips sag or lift, or when your back starts to hurt."
+   ],
+   "unit": "seconds",
+   "home": true
+  },
+  "norm": {
+   "m": {
+    "18-39": [
+     0,
+     45,
+     90,
+     140,
+     200
+    ],
+    "40-59": [
+     0,
+     35,
+     70,
+     115,
+     165
+    ],
+    "60+": [
+     0,
+     15,
+     40,
+     70,
+     110
+    ]
+   },
+   "f": {
+    "18-39": [
+     0,
+     30,
+     65,
+     105,
+     150
+    ],
+    "40-59": [
+     0,
+     25,
+     50,
+     85,
+     125
+    ],
+    "60+": [
+     0,
+     12,
+     30,
+     55,
+     90
+    ]
+   }
+  },
+  "main": [
+   "mus:rectus_abdominis",
+   "mus:external_abdominal_oblique",
+   "mus:internal_abdominal_oblique",
+   "mus:transversus_abdominis"
+  ],
+  "build": [
+   "hold",
+   "endur",
+   "strong_slow"
+  ],
+  "gain": {
+   "weeks": 8,
+   "pct": 30,
+   "src": null
+  },
+  "fade": {
+   "weeks": 4
+  },
+  "why": "Links the arms and legs and steadies the back when you push, carry or throw.",
+  "ev": "moderate",
+  "src": [
+   [
+    "Norms for an isometric muscle endurance test, 2014",
+    "https://pubmed.ncbi.nlm.nih.gov/25031677/"
+   ],
+   [
+    "Canadian musculoskeletal fitness norms, 2000",
+    "https://pubmed.ncbi.nlm.nih.gov/11098155/"
+   ]
+  ]
+ },
+ "s.trunkside": {
+  "n": "Side of the trunk strength",
+  "test": {
+   "n": "Side plank",
+   "how": [
+    "Lie on your side, elbow under the shoulder, legs straight, top foot in front.",
+    "Lift your hips into a straight line.",
+    "Hold and breathe.",
+    "Stop when the hips drop or the shoulder hurts. Time the weaker side."
+   ],
+   "unit": "seconds",
+   "home": true
+  },
+  "norm": {
+   "m": {
+    "18-39": [
+     0,
+     40,
+     75,
+     105,
+     140
+    ],
+    "40-59": [
+     0,
+     30,
+     60,
+     90,
+     120
+    ],
+    "60+": [
+     0,
+     12,
+     32,
+     55,
+     80
+    ]
+   },
+   "f": {
+    "18-39": [
+     0,
+     25,
+     55,
+     85,
+     115
+    ],
+    "40-59": [
+     0,
+     18,
+     42,
+     68,
+     95
+    ],
+    "60+": [
+     0,
+     10,
+     24,
+     42,
+     65
+    ]
+   }
+  },
+  "main": [
+   "mus:quadratus_lumborum",
+   "mus:external_abdominal_oblique",
+   "mus:internal_abdominal_oblique",
+   "mus:gluteus_medius"
+  ],
+  "build": [
+   "hold",
+   "endur"
+  ],
+  "gain": {
+   "weeks": 8,
+   "pct": 25,
+   "src": null
+  },
+  "fade": {
+   "weeks": 4
+  },
+  "why": "Keeps you upright when you carry a bag on one side or stand on one leg.",
+  "ev": "moderate",
+  "src": [
+   [
+    "Endurance times for low back stabilization exercises: clinical targets for testing and training from a normal database, 1999",
+    "https://pubmed.ncbi.nlm.nih.gov/10453772/"
+   ],
+   [
+    "Trunk muscle endurance tests: reliability, and gender differences in athletes, 2007",
+    "https://pubmed.ncbi.nlm.nih.gov/17141568/"
+   ],
+   [
+    "Is the Side Bridge Test Valid and Reliable for Assessing Trunk Lateral Flexor Endurance in Recreational Female Athletes?, 2022",
+    "https://pubmed.ncbi.nlm.nih.gov/36101422/"
+   ]
+  ]
+ },
+ "s.trunkrot": {
+  "n": "Resisting a twist",
+  "test": {
+   "n": "Three-point plank",
+   "how": [
+    "Start in a push-up position, feet hip-width apart.",
+    "Lift one hand and lay it on the other shoulder.",
+    "Hold without letting the hips turn or tip.",
+    "Time until the pelvis moves. Take the weaker side.",
+    "Too hard? Put your hands on a sturdy bench and note it."
+   ],
+   "unit": "seconds",
+   "home": true
+  },
+  "norm": {
+   "m": {
+    "18-39": [
+     0,
+     10,
+     20,
+     35,
+     55
+    ],
+    "40-59": [
+     0,
+     8,
+     16,
+     28,
+     45
+    ],
+    "60+": [
+     0,
+     4,
+     10,
+     18,
+     30
+    ]
+   },
+   "f": {
+    "18-39": [
+     0,
+     8,
+     16,
+     30,
+     48
+    ],
+    "40-59": [
+     0,
+     6,
+     13,
+     24,
+     38
+    ],
+    "60+": [
+     0,
+     3,
+     8,
+     15,
+     25
+    ]
+   }
+  },
+  "main": [
+   "mus:internal_abdominal_oblique",
+   "mus:external_abdominal_oblique",
+   "mus:multifidus_lumborum",
+   "mus:transversus_abdominis",
+   "mus:rotatores"
+  ],
+  "build": [
+   "hold",
+   "control"
+  ],
+  "gain": {
+   "weeks": 8,
+   "pct": 25,
+   "src": null
+  },
+  "fade": {
+   "weeks": 4
+  },
+  "why": "Stops the trunk from being pulled round when you carry, throw or run.",
+  "ev": "expert",
+  "src": [
+   [
+    "Surface electromyographic analysis of core trunk and hip muscles during selected rehabilitation exercises in the side-bridge to neutral spine position, 2014",
+    "https://pubmed.ncbi.nlm.nih.gov/25177418/"
+   ]
+  ]
+ },
+ "s.neck": {
+  "n": "Neck strength",
+  "test": {
+   "n": "Chin-tuck head lift hold",
+   "how": [
+    "Lie on your back, knees bent, no pillow.",
+    "Tuck the chin gently, then lift your head about 2.5 cm.",
+    "Keep the tuck and hold.",
+    "Stop when the chin pokes out, the head sinks or it hurts.",
+    "Don't do it soon after a neck injury or if it makes you dizzy."
+   ],
+   "unit": "seconds",
+   "home": true
+  },
+  "norm": {
+   "m": {
+    "18-39": [
+     0,
+     18,
+     35,
+     55,
+     75
+    ],
+    "40-59": [
+     0,
+     18,
+     35,
+     55,
+     75
+    ],
+    "60+": [
+     0,
+     16,
+     33,
+     52,
+     70
+    ]
+   },
+   "f": {
+    "18-39": [
+     0,
+     14,
+     27,
+     42,
+     58
+    ],
+    "40-59": [
+     0,
+     14,
+     27,
+     42,
+     58
+    ],
+    "60+": [
+     0,
+     13,
+     26,
+     40,
+     55
+    ]
+   }
+  },
+  "main": [
+   "mus:longus_colli",
+   "mus:longus_capitis",
+   "mus:sternocleidomastoid",
+   "mus:scalenus_anterior"
+  ],
+  "build": [
+   "endur",
+   "hold",
+   "strong_light"
+  ],
+  "gain": {
+   "weeks": 8,
+   "pct": 30,
+   "src": null
+  },
+  "fade": {
+   "weeks": 4
+  },
+  "why": "Carries the weight of your head all day and steadies it in sport.",
+  "ev": "moderate",
+  "src": [
+   [
+    "The deep neck flexor endurance test: normative data scores in healthy adults, 2011",
+    "https://pubmed.ncbi.nlm.nih.gov/21333948/"
+   ],
+   [
+    "Reliability of a measurement of neck flexor muscle endurance, 2005",
+    "https://pubmed.ncbi.nlm.nih.gov/16305273/"
+   ],
+   [
+    "Effects of strength and endurance training of superficial and deep neck muscles on muscle activities and pain levels of females with chronic neck pain, 2013",
+    "https://pubmed.ncbi.nlm.nih.gov/24259936/"
+   ]
+  ]
+ },
+ "s.push": {
+  "n": "Pushing strength",
+  "test": {
+   "n": "Push-ups in one go",
+   "how": [
+    "Hands a little wider than the shoulders, body straight.",
+    "Men count from the toes, women from the knees, as in the published numbers.",
+    "Lower until the chest is a fist above the floor, then push up fully.",
+    "Count until your form breaks or you have to stop.",
+    "Stop with chest pressure, dizziness or sharp shoulder or wrist pain."
+   ],
+   "unit": "times",
+   "home": true
+  },
+  "norm": {
+   "m": {
+    "18-39": [
+     0,
+     12,
+     20,
+     32,
+     45
+    ],
+    "40-59": [
+     0,
+     8,
+     13,
+     23,
+     35
+    ],
+    "60+": [
+     0,
+     5,
+     10,
+     17,
+     27
+    ]
+   },
+   "f": {
+    "18-39": [
+     0,
+     8,
+     16,
+     27,
+     38
+    ],
+    "40-59": [
+     0,
+     4,
+     10,
+     20,
+     30
+    ],
+    "60+": [
+     0,
+     2,
+     8,
+     15,
+     24
+    ]
+   }
+  },
+  "main": [
+   "mus:sternocostal_head_of_pectoralis_major",
+   "mus:clavicular_head_of_pectoralis_major",
+   "mus:lateral_head_of_triceps_brachii",
+   "mus:long_head_of_triceps_brachii",
+   "mus:medial_head_of_triceps_brachii",
+   "mus:clavicular_part_of_deltoid",
+   "mus:serratus_anterior"
+  ],
+  "build": [
+   "strong_slow",
+   "strong_light",
+   "stretch_loaded"
+  ],
+  "gain": {
+   "weeks": 12,
+   "pct": 24,
+   "src": 2
+  },
+  "fade": {
+   "weeks": 4
+  },
+  "why": "Gets you up from the floor, moves doors and furniture, and carries sport.",
+  "ev": "moderate",
+  "src": [
+   [
+    "Canadian musculoskeletal fitness norms, 2000",
+    "https://pubmed.ncbi.nlm.nih.gov/11098155/"
+   ],
+   [
+    "Low-load bench press and push-up induce similar muscle hypertrophy and strength gain, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/29541130/"
+   ],
+   [
+    "Resistance exercise for muscular strength in older adults: a meta-analysis, 2010",
+    "https://pubmed.ncbi.nlm.nih.gov/20385254/"
+   ],
+   [
+    "Association Between Push-up Exercise Capacity and Future Cardiovascular Events Among Active Adult Men, 2019",
+    "https://pubmed.ncbi.nlm.nih.gov/30768197/"
+   ]
+  ]
+ },
+ "s.press": {
+  "n": "Pushing overhead strength",
+  "test": {
+   "n": "Overhead press, 5 times",
+   "how": [
+    "Use two dumbbells, or two bottles or bags of the same weight.",
+    "Stand tall, press both from the shoulders to straight arms.",
+    "Find the heaviest pair you can press 5 times without leaning back. Go up in small steps.",
+    "Add both hands together, divide by your body weight, times 100."
+   ],
+   "unit": "% of body weight",
+   "home": true
+  },
+  "norm": {
+   "m": {
+    "18-39": [
+     0,
+     15,
+     30,
+     45,
+     65
+    ],
+    "40-59": [
+     0,
+     12,
+     25,
+     38,
+     55
+    ],
+    "60+": [
+     0,
+     8,
+     18,
+     28,
+     40
+    ]
+   },
+   "f": {
+    "18-39": [
+     0,
+     8,
+     18,
+     30,
+     43
+    ],
+    "40-59": [
+     0,
+     6,
+     15,
+     25,
+     36
+    ],
+    "60+": [
+     0,
+     5,
+     11,
+     18,
+     26
+    ]
+   }
+  },
+  "main": [
+   "mus:clavicular_part_of_deltoid",
+   "mus:acromial_part_of_deltoid",
+   "mus:lateral_head_of_triceps_brachii",
+   "mus:long_head_of_triceps_brachii",
+   "mus:serratus_anterior",
+   "mus:descending_part_of_trapezius"
+  ],
+  "build": [
+   "strong_slow",
+   "stretch_loaded"
+  ],
+  "gain": {
+   "weeks": 12,
+   "pct": 20,
+   "src": null
+  },
+  "fade": {
+   "weeks": 4
+  },
+  "why": "Puts things on high shelves and carries over to throwing, climbing and swimming.",
+  "ev": "expert",
+  "src": [
+   [
+    "Muscle activation when performing the chest press and shoulder press on a stable bench vs. a Swiss ball, 2010",
+    "https://pubmed.ncbi.nlm.nih.gov/20300023/"
+   ]
+  ]
+ },
+ "s.row": {
+  "n": "Pulling toward you strength",
+  "test": {
+   "n": "One-arm row, 10 times",
+   "how": [
+    "Lean one hand on a chair or bench, back flat.",
+    "Pull a dumbbell, bag or backpack from a straight arm to your lower ribs.",
+    "Find the heaviest weight you can pull 10 times without twisting.",
+    "Divide it by your body weight, times 100. Take the weaker side."
+   ],
+   "unit": "% of body weight",
+   "home": true
+  },
+  "norm": {
+   "m": {
+    "18-39": [
+     0,
+     12,
+     22,
+     33,
+     45
+    ],
+    "40-59": [
+     0,
+     10,
+     19,
+     29,
+     39
+    ],
+    "60+": [
+     0,
+     7,
+     14,
+     22,
+     30
+    ]
+   },
+   "f": {
+    "18-39": [
+     0,
+     8,
+     15,
+     23,
+     32
+    ],
+    "40-59": [
+     0,
+     7,
+     13,
+     20,
+     28
+    ],
+    "60+": [
+     0,
+     5,
+     10,
+     15,
+     22
+    ]
+   }
+  },
+  "main": [
+   "mus:latissimus_dorsi",
+   "mus:transverse_part_of_trapezius",
+   "mus:rhomboid_major",
+   "mus:scapular_spinal_part_of_deltoid",
+   "mus:long_head_of_biceps_brachii",
+   "mus:brachialis"
+  ],
+  "build": [
+   "strong_slow",
+   "stretch_loaded"
+  ],
+  "gain": {
+   "weeks": 12,
+   "pct": 25,
+   "src": null
+  },
+  "fade": {
+   "weeks": 4
+  },
+  "why": "Balances all the pushing and typing and helps you lift things close.",
+  "ev": "expert",
+  "src": [
+   [
+    "Resistance exercise for muscular strength in older adults: a meta-analysis, 2010",
+    "https://pubmed.ncbi.nlm.nih.gov/20385254/"
+   ]
+  ]
+ },
+ "s.pull": {
+  "n": "Pulling down or up strength",
+  "test": {
+   "n": "Heaviest pull-down, 5 times",
+   "how": [
+    "Use a lat pull-down machine and warm up well.",
+    "Pull the bar to your collarbones 5 times without swinging.",
+    "Divide the heaviest clean set by your body weight, times 100.",
+    "On a bar instead: 5 strict pull-ups count as 100. With an assist band take off what the band carries."
+   ],
+   "unit": "% of body weight",
+   "home": false
+  },
+  "norm": {
+   "m": {
+    "18-39": [
+     0,
+     40,
+     65,
+     90,
+     115
+    ],
+    "40-59": [
+     0,
+     35,
+     58,
+     80,
+     102
+    ],
+    "60+": [
+     0,
+     25,
+     45,
+     63,
+     82
+    ]
+   },
+   "f": {
+    "18-39": [
+     0,
+     25,
+     45,
+     65,
+     90
+    ],
+    "40-59": [
+     0,
+     22,
+     40,
+     57,
+     78
+    ],
+    "60+": [
+     0,
+     16,
+     30,
+     45,
+     60
+    ]
+   }
+  },
+  "main": [
+   "mus:latissimus_dorsi",
+   "mus:teres_major",
+   "mus:long_head_of_biceps_brachii",
+   "mus:short_head_of_biceps_brachii",
+   "mus:brachialis",
+   "mus:ascending_part_of_trapezius"
+  ],
+  "build": [
+   "strong_slow",
+   "eccentric",
+   "stretch_loaded"
+  ],
+  "gain": {
+   "weeks": 12,
+   "pct": 25,
+   "src": 0
+  },
+  "fade": {
+   "weeks": 4
+  },
+  "why": "Lets you hang, climb and pull yourself up.",
+  "ev": "weak",
+  "src": [
+   [
+    "Resistance exercise for muscular strength in older adults: a meta-analysis, 2010",
+    "https://pubmed.ncbi.nlm.nih.gov/20385254/"
+   ],
+   [
+    "Effects of Velocity Loss During Body Mass Prone-Grip Pull-up Training on Strength and Endurance Performance, 2020",
+    "https://pubmed.ncbi.nlm.nih.gov/32213783/"
+   ]
+  ]
+ }
+}

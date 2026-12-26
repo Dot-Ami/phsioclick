@@ -1,0 +1,544 @@
+[
+ {
+  "a": "cond:forward head posture",
+  "b": "cond:neck pain in adults",
+  "sign": 1,
+  "size": 5.0,
+  "unit": "pct",
+  "real": "Adults with neck pain held the head 4.84 degrees further forward (0.1 to 9.5); in teens there was no difference",
+  "degree": "small",
+  "kind": "review",
+  "ev": "weak",
+  "delay": 52.0,
+  "both": true,
+  "say": "Adults with neck pain hold the head slightly further forward. It may be a result, not the cause.",
+  "src": [
+   [
+    "The Relationship Between Forward Head Posture and Neck Pain: a Systematic Review and Meta-Analysis, 2019",
+    "https://pubmed.ncbi.nlm.nih.gov/31773477/"
+   ]
+  ]
+ },
+ {
+  "a": "si.flatfoot",
+  "b": "cond:medial tibial stress syndrome",
+  "sign": 1,
+  "size": 0.28,
+  "unit": "d",
+  "real": "A rolled-in foot raised the risk of shin pain from running a little, 0.28 to 0.33 SD",
+  "degree": "small",
+  "kind": "review",
+  "ev": "moderate",
+  "delay": 26.0,
+  "both": false,
+  "say": "Rolling-in feet go along with a little more shin pain when you train hard.",
+  "src": [
+   [
+    "Foot posture as a risk factor for lower limb overuse injury: a systematic review and meta-analysis, 2014",
+    "https://pubmed.ncbi.nlm.nih.gov/25558288/"
+   ]
+  ]
+ },
+ {
+  "a": "cond:slipped disc",
+  "b": "recovery",
+  "sign": 1,
+  "size": 66.66,
+  "unit": "pct",
+  "real": "About 67% of slipped discs in the low back shrink by themselves, broken-off pieces most often",
+  "degree": "large",
+  "kind": "review",
+  "ev": "moderate",
+  "delay": 40.0,
+  "both": false,
+  "say": "Most slipped discs shrink on their own over months.",
+  "src": [
+   [
+    "Incidence of Spontaneous Resorption of Lumbar Disc Herniation: A Meta-Analysis, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/28072796/"
+   ],
+   [
+    "Incidence of Spontaneous Resorption of Lumbar Disc Herniation: A Meta-analysis, 2024",
+    "https://pubmed.ncbi.nlm.nih.gov/37559207/"
+   ]
+  ]
+ },
+ {
+  "a": "ge.statin",
+  "b": "pain",
+  "sign": 1,
+  "size": 1.03,
+  "unit": "rr",
+  "real": "In blinded trials muscle pain was 1.03 times as common with statins as with dummy pills (27.1% against 26.6%)",
+  "degree": "tiny",
+  "kind": "review",
+  "ev": "strong",
+  "delay": 12.0,
+  "both": false,
+  "say": "Statins rarely cause muscle pain. Never stop them alone: ask your doctor.",
+  "src": [
+   [
+    "Effect of statin therapy on muscle symptoms: an individual participant data meta-analysis of large-scale, randomised, double-blind trials, 2022",
+    "https://pubmed.ncbi.nlm.nih.gov/36049498/"
+   ]
+  ],
+  "myth": "Statins are why your muscles ache"
+ },
+ {
+  "a": "ge.thyroid",
+  "b": "cond:carpal tunnel syndrome",
+  "sign": 1,
+  "size": 2.15,
+  "unit": "or",
+  "real": "An underactive thyroid went with 2.15 times the odds of carpal tunnel syndrome, much less after correcting for other causes",
+  "degree": "medium",
+  "kind": "review",
+  "ev": "weak",
+  "delay": 52.0,
+  "both": false,
+  "say": "Tingling hands are a bit more common with a slow thyroid.",
+  "src": [
+   [
+    "Hypothyroidism and carpal tunnel syndrome: a meta-analysis, 2014",
+    "https://pubmed.ncbi.nlm.nih.gov/25204641/"
+   ]
+  ]
+ },
+ {
+  "a": "life:weight",
+  "b": "cond:carpal tunnel syndrome",
+  "sign": 1,
+  "size": 2.02,
+  "unit": "or",
+  "real": "Obesity went with 2.02 times the odds of carpal tunnel syndrome, overweight 1.47 (1.3 million people)",
+  "degree": "medium",
+  "kind": "review",
+  "ev": "strong",
+  "delay": 260.0,
+  "both": false,
+  "say": "A squeezed wrist nerve is about twice as common in larger bodies.",
+  "src": [
+   [
+    "The effect of excess body mass on the risk of carpal tunnel syndrome: a meta-analysis of 58 studies, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/26395787/"
+   ]
+  ]
+ },
+ {
+  "a": "pain",
+  "b": "s.kneeext",
+  "sign": -1,
+  "size": 10.0,
+  "unit": "pct",
+  "real": "Making a healthy knee sore for a moment cut its strength by 5 to 15%",
+  "degree": "small",
+  "kind": "lab",
+  "ev": "strong",
+  "delay": 0.01,
+  "both": false,
+  "say": "Pain switches part of the muscle off right away. That is why a sore knee feels weak.",
+  "src": [
+   [
+    "Experimental knee pain reduces muscle strength, 2011",
+    "https://pubmed.ncbi.nlm.nih.gov/21146464/"
+   ]
+  ]
+ },
+ {
+  "a": "rest_short",
+  "b": "strength",
+  "sign": -1,
+  "size": 79.0,
+  "unit": "pct",
+  "real": "In bed rest studies strength fell faster than muscle size; shrinking muscle explained 79% of the loss",
+  "degree": "large",
+  "kind": "review",
+  "ev": "strong",
+  "delay": 1.0,
+  "both": false,
+  "say": "Lying in bed weakens muscles fast. Stay as active as is safe.",
+  "src": [
+   [
+    "Nonuniform loss of muscle strength and atrophy during bed rest: a systematic review, 2021",
+    "https://pubmed.ncbi.nlm.nih.gov/33703945/"
+   ]
+  ]
+ },
+ {
+  "a": "pain",
+  "b": "cond:falls",
+  "sign": 1,
+  "size": 1.56,
+  "unit": "or",
+  "real": "Older adults with pain had 1.56 times the odds of falling, with long-lasting pain 1.71",
+  "degree": "small",
+  "kind": "review",
+  "ev": "moderate",
+  "delay": 52.0,
+  "both": false,
+  "say": "Pain can make you unsteady. Balance and strength work help against both.",
+  "src": [
+   [
+    "Pain and the risk for falls in community-dwelling older adults: systematic review and meta-analysis, 2014",
+    "https://pubmed.ncbi.nlm.nih.gov/24036161/"
+   ]
+  ]
+ },
+ {
+  "a": "cond:foot pain",
+  "b": "cond:falls",
+  "sign": 1,
+  "size": 1.95,
+  "unit": "or",
+  "real": "Older people who fall had 1.95 times the odds of foot pain and 1.89 of a bunion",
+  "degree": "small",
+  "kind": "review",
+  "ev": "moderate",
+  "delay": 52.0,
+  "both": false,
+  "say": "Sore feet raise the chance of a fall, so look after them.",
+  "src": [
+   [
+    "Foot problems as a risk factor for falls in community-dwelling older people: A systematic review and meta-analysis, 2018",
+    "https://pubmed.ncbi.nlm.nih.gov/30415759/"
+   ]
+  ]
+ },
+ {
+  "a": "pelvicfloor",
+  "b": "cond:urinary incontinence",
+  "sign": -1,
+  "size": 8.38,
+  "unit": "rr",
+  "real": "Women leaking on coughing or jumping were 8.38 times as likely to be cured with pelvic floor training",
+  "degree": "large",
+  "kind": "review",
+  "ev": "strong",
+  "delay": 12.0,
+  "both": false,
+  "say": "Pelvic floor training is the best first step against leaking.",
+  "src": [
+   [
+    "Pelvic floor muscle training versus no treatment, or inactive control treatments, for urinary incontinence in women: a short version Cochrane systematic review with meta-analysis, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/25408383/"
+   ]
+  ]
+ },
+ {
+  "a": "pelvicfloor",
+  "b": "cond:low back pain",
+  "sign": -1,
+  "size": 0.73,
+  "unit": "d",
+  "real": "Pelvic floor training next to usual care eased back pain by 0.73 SD, low certainty",
+  "degree": "medium",
+  "kind": "review",
+  "ev": "weak",
+  "delay": 8.0,
+  "both": false,
+  "say": "Training the pelvic floor may help a sore back too.",
+  "src": [
+   [
+    "Efficacy of pelvic floor muscle training with physical therapy for low back pain: A systematic review and meta-analysis, 2024",
+    "https://pubmed.ncbi.nlm.nih.gov/39363650/"
+   ],
+   [
+    "Is adding pelvic floor muscle training to an exercise intervention more effective at improving pain in patients with non-specific low back pain? A systematic review of randomized controlled trials, 2021",
+    "https://pubmed.ncbi.nlm.nih.gov/32349867/"
+   ]
+  ]
+ },
+ {
+  "a": "cond:chronic pain",
+  "b": "r.sleep",
+  "sign": -1,
+  "size": 75.3,
+  "unit": "pct",
+  "real": "75.3% of people with long-lasting pain sleep badly",
+  "degree": "large",
+  "kind": "review",
+  "ev": "strong",
+  "delay": 12.0,
+  "both": true,
+  "say": "Long-lasting pain and bad sleep usually go together, so work on both.",
+  "src": [
+   [
+    "Prevalence of sleep disturbances in patients with chronic non-cancer pain: A systematic review and meta-analysis, 2021",
+    "https://pubmed.ncbi.nlm.nih.gov/33827029/"
+   ]
+  ]
+ },
+ {
+  "a": "life:stress",
+  "b": "cond:neck pain",
+  "sign": 1,
+  "size": 2.33,
+  "unit": "or",
+  "real": "Stress or worry went with 2.33 times the odds of lasting neck and arm pain; studies differed a lot",
+  "degree": "medium",
+  "kind": "review",
+  "ev": "weak",
+  "delay": 26.0,
+  "both": true,
+  "say": "Stress and neck pain often go together. Calming down is part of the treatment.",
+  "src": [
+   [
+    "Is there a relationship between psychological stress or anxiety and chronic nonspecific neck-arm pain in adults? A systematic review and meta-analysis, 2016",
+    "https://pubmed.ncbi.nlm.nih.gov/27772562/"
+   ]
+  ]
+ },
+ {
+  "a": "aerobic",
+  "b": "cond:memory decline",
+  "sign": -1,
+  "size": 0.62,
+  "unit": "hr",
+  "real": "Very active people had 0.62 times the rate of memory and thinking decline",
+  "degree": "medium",
+  "kind": "review",
+  "ev": "moderate",
+  "delay": 300.0,
+  "both": false,
+  "say": "Moving a lot helps keep the mind sharp.",
+  "src": [
+   [
+    "Physical activity and risk of cognitive decline: a meta-analysis of prospective studies, 2011",
+    "https://pubmed.ncbi.nlm.nih.gov/20831630/"
+   ]
+  ]
+ },
+ {
+  "a": "walk",
+  "b": "cond:early death",
+  "sign": -1,
+  "size": 0.47,
+  "unit": "hr",
+  "real": "People in the quarter with the most daily steps had 0.47 times the death rate of the quarter with the fewest; the first step up already gave 0.60",
+  "degree": "large",
+  "kind": "review",
+  "ev": "moderate",
+  "delay": 360.0,
+  "both": false,
+  "say": "More steps a day go along with a longer life, and the first extra steps count the most.",
+  "src": [
+   [
+    "Daily steps and all-cause mortality: a meta-analysis of 15 international cohorts, 2022",
+    "https://pubmed.ncbi.nlm.nih.gov/35247352/"
+   ]
+  ]
+ },
+ {
+  "a": "cond:chronic ankle instability",
+  "b": "s.hipabd",
+  "sign": -1,
+  "size": 0.56,
+  "unit": "d",
+  "real": "People with a wobbly ankle had 0.56 SD weaker side-of-hip muscles and 0.62 weaker hip push",
+  "degree": "medium",
+  "kind": "review",
+  "ev": "moderate",
+  "delay": 26.0,
+  "both": false,
+  "say": "A wobbly ankle often comes with a weaker hip on the same leg, so train both.",
+  "src": [
+   [
+    "Hip muscle strength in patients with chronic ankle instability: A systematic review and meta-analysis, 2025",
+    "https://pubmed.ncbi.nlm.nih.gov/40701039/"
+   ],
+   [
+    "Is chronic ankle instability associated with impaired muscle strength? Ankle, knee and hip muscle strength in individuals with chronic ankle instability: a systematic review with meta-analysis, 2020",
+    "https://pubmed.ncbi.nlm.nih.gov/31937576/"
+   ]
+  ]
+ },
+ {
+  "a": "cond:neck pain",
+  "b": "s.neck",
+  "sign": -1,
+  "size": 32.0,
+  "unit": "pct",
+  "real": "People with neck pain had a third less strength bending the neck forward (1.16 against 1.71)",
+  "degree": "medium",
+  "kind": "cross",
+  "ev": "weak",
+  "delay": 26.0,
+  "both": true,
+  "say": "A sore neck is usually a weaker neck. Strengthening helps.",
+  "src": [
+   [
+    "Quantitative cervical flexor strength in healthy subjects and in subjects with mechanical neck pain, 1991",
+    "https://pubmed.ncbi.nlm.nih.gov/1859264/"
+   ],
+   [
+    "Preliminary study of neck muscle size and strength measurements in females with chronic non-specific neck pain and healthy control subjects, 2010",
+    "https://pubmed.ncbi.nlm.nih.gov/20430684/"
+   ]
+  ]
+ },
+ {
+  "a": "cond:knee replacement",
+  "b": "cond:contralateral knee osteoarthritis",
+  "sign": 1,
+  "size": 37.2,
+  "unit": "pct",
+  "real": "37.2% of people with one new knee needed the other knee done within 10 years, mostly when it was worn already",
+  "degree": "medium",
+  "kind": "cohort",
+  "ev": "moderate",
+  "delay": 520.0,
+  "both": false,
+  "say": "After one knee replacement, about a third need the other one too. Strong legs may put it off.",
+  "src": [
+   [
+    "The risk of contralateral total knee arthroplasty after knee replacement for osteoarthritis, 2003",
+    "https://pubmed.ncbi.nlm.nih.gov/12913941/"
+   ]
+  ]
+ },
+ {
+  "a": "cond:hip osteoarthritis",
+  "b": "s.kneeext",
+  "sign": -1,
+  "size": 27.0,
+  "unit": "pct",
+  "real": "Before a hip replacement the thigh on that side was 27% weaker and the hip 18% weaker than the other side",
+  "degree": "medium",
+  "kind": "cohort",
+  "ev": "weak",
+  "delay": 52.0,
+  "both": false,
+  "say": "A worn hip makes the whole leg weaker. The front of the thigh needs training too.",
+  "src": [
+   [
+    "Muscle strength, gait, and balance in 20 patients with hip osteoarthritis followed for 2 years after THA, 2010",
+    "https://pubmed.ncbi.nlm.nih.gov/20367414/"
+   ]
+  ]
+ },
+ {
+  "a": "cond:earlier fracture",
+  "b": "cond:fracture",
+  "sign": 1,
+  "size": 1.86,
+  "unit": "rr",
+  "real": "An earlier break raised the risk of another 1.86 times",
+  "degree": "small",
+  "kind": "review",
+  "ev": "strong",
+  "delay": 260.0,
+  "both": false,
+  "say": "One break after a small fall is a sign to check your bones.",
+  "src": [
+   [
+    "A meta-analysis of previous fracture and subsequent fracture risk, 2004",
+    "https://pubmed.ncbi.nlm.nih.gov/15268886/"
+   ],
+   [
+    "Previous fracture and subsequent fracture risk: a meta-analysis to update FRAX, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/37566158/"
+   ]
+  ]
+ },
+ {
+  "a": "control",
+  "b": "b.single",
+  "sign": 1,
+  "size": 0.41,
+  "unit": "d",
+  "real": "Foot and ankle exercises improved balance by 0.41 SD and ankle strength by 0.35 in older people",
+  "degree": "small",
+  "kind": "review",
+  "ev": "weak",
+  "delay": 10.0,
+  "both": false,
+  "say": "Exercising feet and ankles helps you stand steadier.",
+  "src": [
+   [
+    "The Effects of Ankle and Foot Exercises on Ankle Strength, Balance, and Falls in Older People: A Systematic Review and Meta-Analysis, 2025",
+    "https://pubmed.ncbi.nlm.nih.gov/39657220/"
+   ]
+  ]
+ },
+ {
+  "a": "life:smoking",
+  "b": "cond:infection after surgery",
+  "sign": 1,
+  "size": 2.1,
+  "unit": "rr",
+  "real": "Smokers got an infection after bone surgery about 2.10 to 2.20 times as often",
+  "degree": "medium",
+  "kind": "review",
+  "ev": "strong",
+  "delay": 4.0,
+  "both": false,
+  "say": "Stopping smoking weeks before an operation helps it heal.",
+  "src": [
+   [
+    "Fracture, nonunion and postoperative infection risk in the smoking orthopaedic patient: a systematic review and meta-analysis, 2021",
+    "https://pubmed.ncbi.nlm.nih.gov/34909221/"
+   ]
+  ]
+ },
+ {
+  "a": "life:hydration",
+  "b": "strength",
+  "sign": 1,
+  "size": 8.3,
+  "unit": "pct",
+  "real": "Being clearly dried out cut muscle staying power by 8.3%",
+  "degree": "small",
+  "kind": "review",
+  "ev": "moderate",
+  "delay": 0.05,
+  "both": false,
+  "say": "Training clearly thirsty costs some staying power. Drink to thirst.",
+  "src": [
+   [
+    "Effect of Hypohydration on Muscle Endurance, Strength, Anaerobic Power and Capacity and Vertical Jumping Ability: A Meta-Analysis, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/26178327/"
+   ]
+  ]
+ },
+ {
+  "a": "life:hydration",
+  "b": "fitness",
+  "sign": 1,
+  "size": 0.0,
+  "unit": "pct",
+  "real": "Losing about 2% of body weight as sweat made no real difference in time trials (0.06%); drinking to thirst worked best",
+  "degree": "tiny",
+  "kind": "review",
+  "ev": "against",
+  "delay": 0.05,
+  "both": false,
+  "say": "You need not drink ahead of thirst. Drinking when thirsty is enough for most sessions.",
+  "src": [
+   [
+    "Effect of exercise-induced dehydration on time-trial exercise performance: a meta-analysis, 2011",
+    "https://pubmed.ncbi.nlm.nih.gov/21454440/"
+   ]
+  ],
+  "myth": "Lose 2 percent water and your performance collapses"
+ },
+ {
+  "a": "cond:creatine",
+  "b": "c.muscle",
+  "sign": 1,
+  "size": 0.35,
+  "unit": "d",
+  "real": "Older adults who took creatine while lifting gained 1.37 kg more lean mass and 0.35 SD more chest strength",
+  "degree": "small",
+  "kind": "review",
+  "ev": "strong",
+  "delay": 12.0,
+  "both": false,
+  "say": "Creatine next to strength training can help older people get stronger. Ask your doctor if you have kidney trouble.",
+  "src": [
+   [
+    "Effect of creatine supplementation during resistance training on lean tissue mass and muscular strength in older adults: a meta-analysis, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/29138605/"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,958 @@
+[
+{
+"way": "strong_slow",
+"for": "tendon",
+"where": "any",
+"does": "pain",
+"size": 0.5,
+"unit": "d",
+"lo": 0.15,
+"hi": 0.84,
+"vs": "other",
+"degree": "medium",
+"ev": "moderate",
+"good": 1,
+"real": "programmes with added load beat body weight only by 0.50 (0.15 to 0.84) across 110 studies",
+"conv": false,
+"when": 12.0,
+"lasts": 52.0,
+"dose": "added weight on top of body weight, less often than daily, 12 weeks",
+"best": "long-standing sore tendon that settles within a day after exercise",
+"not": "a fresh tear or a hot swollen tendon",
+"say": "Slow strength work with added weight often helps a sore tendon more than body weight alone.",
+"src": [
+[
+"Effect of resistance exercise dose components for tendinopathy management: a systematic review with meta-analysis, 2023",
+"https://pubmed.ncbi.nlm.nih.gov/37169370/"
+]
+]
+},
+{
+"way": "strong_slow",
+"for": "tendon",
+"where": "patellar tendinopathy",
+"does": "function",
+"size": 0.54,
+"unit": "d",
+"lo": 0.06,
+"hi": 0.96,
+"vs": "other",
+"degree": "medium",
+"ev": "moderate",
+"good": 1,
+"real": "9 points better (1 to 16) on a 0 to 100 knee tendon score than painful eccentrics",
+"conv": true,
+"when": 24.0,
+"lasts": null,
+"dose": "4 stages from holds to slow heavy to jumps, 24 weeks, pain kept low",
+"best": "jumpers and runners with pain just under the kneecap",
+"not": null,
+"say": "Building load in steps, with little pain, can work better for a sore kneecap tendon than painful lowering exercises.",
+"src": [
+[
+"Effectiveness of progressive tendon-loading exercise therapy in patients with patellar tendinopathy: a randomised clinical trial, 2021",
+"https://pubmed.ncbi.nlm.nih.gov/33219115/"
+]
+]
+},
+{
+"way": "strong_slow",
+"for": "tendon",
+"where": "plantar heel pain",
+"does": "pain",
+"size": 0.71,
+"unit": "d",
+"lo": 0.15,
+"hi": 1.28,
+"vs": "other",
+"degree": "medium",
+"ev": "weak",
+"good": 1,
+"real": "29 points better (6 to 52) on the foot function index at 3 months, no difference at 1, 6 and 12 months",
+"conv": true,
+"when": 12.0,
+"lasts": 12.0,
+"dose": "heel raises with a towel under the toes, 3 s up, 2 s hold, 3 s down, every other day, 3 to 5 sets from 12 down to 8 repeats",
+"best": "heel pain for more than 3 months",
+"not": "a suspected heel bone stress break",
+"say": "Heavy slow heel raises can bring quicker relief than stretching at 3 months, and by 6 to 12 months both do about the same.",
+"src": [
+[
+"High-load strength training improves outcome in patients with plantar fasciitis: A randomized controlled trial with 12-month follow-up, 2015",
+"https://pubmed.ncbi.nlm.nih.gov/25145882/"
+]
+]
+},
+{
+"way": "strong_slow",
+"for": "tendon",
+"where": "gluteal tendinopathy",
+"does": "pain",
+"size": 1.3,
+"unit": "d",
+"lo": 0.9,
+"hi": 1.7,
+"vs": "no treatment",
+"degree": "large",
+"ev": "moderate",
+"good": 1,
+"real": "pain 1.5 against 3.8 out of 10 at 8 weeks; 77 percent against 29 percent much better",
+"conv": true,
+"when": 8.0,
+"lasts": 52.0,
+"dose": "14 sessions over 8 weeks of hip strengthening plus advice on which positions squeeze the tendon",
+"best": "women in midlife with pain on the outside of the hip",
+"not": null,
+"say": "Hip strengthening plus advice on what squeezes the tendon helped far more people than waiting did.",
+"src": [
+[
+"Education plus exercise versus corticosteroid injection use versus a wait and see approach on global outcome and pain from gluteal tendinopathy: prospective, single blinded, randomised clinical trial, 2018",
+"https://pubmed.ncbi.nlm.nih.gov/29720374/"
+]
+]
+},
+{
+"way": "strong_slow",
+"for": "tendon",
+"where": "achilles tendinopathy",
+"does": "function",
+"size": 0.0,
+"unit": "d",
+"lo": null,
+"hi": null,
+"vs": "other",
+"degree": "tiny",
+"ev": "against",
+"good": 0,
+"real": "same gains in both groups at 12 and 52 weeks; more people stuck to heavy slow (92 against 78 percent)",
+"conv": false,
+"when": 12.0,
+"lasts": 52.0,
+"dose": "heavy slow resistance 3 times a week against daily lowering, 12 weeks",
+"best": "people who want three sessions a week and not two a day",
+"not": null,
+"say": "Slow heavy calf work and daily lowering work equally well for the Achilles, so the one you will keep doing is the better one.",
+"src": [
+[
+"Heavy Slow Resistance Versus Eccentric Training as Treatment for Achilles Tendinopathy: A Randomized Controlled Trial, 2015",
+"https://pubmed.ncbi.nlm.nih.gov/26018970/"
+]
+]
+},
+{
+"way": "strong_slow",
+"for": "tendon",
+"where": "rotator cuff tendinopathy",
+"does": "pain",
+"size": 0.94,
+"unit": "d",
+"lo": 0.19,
+"hi": 1.69,
+"vs": "no treatment",
+"degree": "large",
+"ev": "weak",
+"good": 1,
+"real": "SMD 0.94 (0.19 to 1.69) against no exercise",
+"conv": false,
+"when": 8.0,
+"lasts": null,
+"dose": "shoulder exercise that targets the cuff and shoulder blade, 6 to 12 weeks",
+"best": "sore shoulder with full passive movement",
+"not": "sudden loss of strength after a fall",
+"say": "Exercise often eases a sore shoulder tendon compared with doing nothing, though the studies are small.",
+"src": [
+[
+"Effectiveness of conservative interventions including exercise, manual therapy and medical management in adults with shoulder impingement: a systematic review and meta-analysis of RCTs, 2017",
+"https://pubmed.ncbi.nlm.nih.gov/28630217/"
+]
+]
+},
+{
+"way": "teach",
+"for": "tendon",
+"where": "rotator cuff disorder",
+"does": "function",
+"size": 0.0,
+"unit": "d",
+"lo": -0.23,
+"hi": 0.16,
+"vs": "other",
+"degree": "tiny",
+"ev": "against",
+"good": 0,
+"real": "0.66 points apart (99 percent interval 3.2 worse to 4.5 better) on a 0 to 100 shoulder score over 12 months",
+"conv": true,
+"when": 8.0,
+"lasts": 52.0,
+"dose": "one good advice session with a simple home plan against up to 6 physio sessions",
+"best": "people who will do a simple plan by themselves",
+"not": null,
+"say": "For a sore cuff, one good advice session with home exercises did as well as six guided sessions.",
+"src": [
+[
+"Progressive exercise compared with best practice advice, with or without corticosteroid injection, for the treatment of patients with rotator cuff disorders (GRASP): a multicentre, pragmatic, 2 × 2 factorial, randomised controlled trial, 2021",
+"https://pubmed.ncbi.nlm.nih.gov/34265255/"
+],
+[
+"Progressive exercise compared with best-practice advice, with or without corticosteroid injection, for rotator cuff disorders: the GRASP factorial RCT, 2021",
+"https://pubmed.ncbi.nlm.nih.gov/34382931/"
+]
+]
+},
+{
+"way": "eccentric",
+"for": "tendon",
+"where": "achilles tendinopathy",
+"does": "function",
+"size": 1.1,
+"unit": "d",
+"lo": 0.65,
+"hi": 1.6,
+"vs": "no treatment",
+"degree": "large",
+"ev": "weak",
+"good": 1,
+"real": "20.6 points better (11.7 to 29.5) on a 0 to 100 Achilles score, one study",
+"conv": true,
+"when": 12.0,
+"lasts": null,
+"dose": "3 sets of 15 slow heel drops with straight and with bent knee, twice a day, 12 weeks",
+"best": "pain in the middle of the Achilles",
+"not": "pain right at the heel bone when the heel drops below the step",
+"say": "Slow heel drops may help a sore Achilles much more than leaving it alone.",
+"src": [
+[
+"Efficacy of heavy eccentric calf training for treating mid-portion Achilles tendinopathy: a systematic review and meta-analysis, 2019",
+"https://pubmed.ncbi.nlm.nih.gov/30636702/"
+],
+[
+"Exercise, orthoses and splinting for treating Achilles tendinopathy: a systematic review with meta-analysis, 2018",
+"https://pubmed.ncbi.nlm.nih.gov/30170996/"
+]
+]
+},
+{
+"way": "eccentric",
+"for": "tendon",
+"where": "achilles tendinopathy",
+"does": "pain",
+"size": 0.0,
+"unit": "d",
+"lo": null,
+"hi": null,
+"vs": "other",
+"degree": "tiny",
+"ev": "against",
+"good": 0,
+"real": "other exercise came out 5.7 points (0.8 to 10.5) ahead, too small to matter",
+"conv": false,
+"when": 12.0,
+"lasts": null,
+"dose": "heel drops against other loading exercise",
+"best": "-",
+"not": null,
+"say": "Heel drops are not better than other ways of loading the Achilles.",
+"src": [
+[
+"Efficacy of heavy eccentric calf training for treating mid-portion Achilles tendinopathy: a systematic review and meta-analysis, 2019",
+"https://pubmed.ncbi.nlm.nih.gov/30636702/"
+],
+[
+"Which treatment is most effective for patients with Achilles tendinopathy? A living systematic review with network meta-analysis of 29 randomised controlled trials, 2021",
+"https://pubmed.ncbi.nlm.nih.gov/32522732/"
+]
+]
+},
+{
+"way": "eccentric",
+"for": "tendon",
+"where": "tennis elbow",
+"does": "pain",
+"size": 1.12,
+"unit": "d",
+"lo": 0.31,
+"hi": 1.93,
+"vs": "other",
+"degree": "large",
+"ev": "weak",
+"good": 1,
+"real": "ES 1.12 (0.31 to 1.93) short term, long term unclear",
+"conv": false,
+"when": 8.0,
+"lasts": null,
+"dose": "slow lowering of the wrist with a weight or rubber bar, 3 sets of 10 to 15 daily, 6 to 12 weeks",
+"best": "elbow pain that has lasted more than 6 weeks",
+"not": null,
+"say": "Slow lowering exercise can ease tennis elbow in the first months; what it does later is unclear.",
+"src": [
+[
+"Effectiveness of eccentric strengthening in the treatment of lateral elbow tendinopathy: A systematic review with meta-analysis, 2021",
+"https://pubmed.ncbi.nlm.nih.gov/32284219/"
+]
+]
+},
+{
+"way": "hold",
+"for": "tendon",
+"where": "any",
+"does": "pain",
+"size": 0.0,
+"unit": "d",
+"lo": null,
+"hi": null,
+"vs": "other",
+"degree": "tiny",
+"ev": "against",
+"good": 0,
+"real": "ten trials, no advantage right after or within 12 weeks",
+"conv": false,
+"when": 12.0,
+"lasts": null,
+"dose": "holds of 30 to 45 seconds against normal slow repeats",
+"best": "people who get some relief from holds and want to train in season",
+"not": null,
+"say": "Holding without moving is a fine start, but it is not better for tendons than normal slow strength work.",
+"src": [
+[
+"Effectiveness of isometric exercise in the management of tendinopathy: a systematic review and meta-analysis of randomised trials, 2020",
+"https://pubmed.ncbi.nlm.nih.gov/32818059/"
+]
+]
+},
+{
+"way": "hold",
+"for": "tendon",
+"where": "patellar tendinopathy",
+"does": "pain",
+"size": 1.5,
+"unit": "d",
+"lo": null,
+"hi": null,
+"vs": "other",
+"degree": "large",
+"ev": "weak",
+"good": 1,
+"real": "six volleyball players: 7.0 to 0.2 out of 10 after holds, 6.3 to 3.8 after normal repeats (crossover)",
+"conv": true,
+"when": 0.0,
+"lasts": 0.01,
+"dose": "5 holds of 45 seconds at 70 percent of full effort",
+"best": "a quick calm-down before training or a match",
+"not": null,
+"say": "Long hard holds can calm a sore kneecap tendon for about 45 minutes in some people.",
+"src": [
+[
+"Isometric exercise induces analgesia and reduces inhibition in patellar tendinopathy, 2015",
+"https://pubmed.ncbi.nlm.nih.gov/25979840/"
+]
+]
+},
+{
+"way": "load_plan",
+"for": "tendon",
+"where": "achilles tendinopathy",
+"does": "function",
+"size": 0.0,
+"unit": "d",
+"lo": null,
+"hi": null,
+"vs": "other",
+"degree": "tiny",
+"ev": "moderate",
+"good": 0,
+"real": "recovery was the same whether people kept training or rested for 6 weeks",
+"conv": false,
+"when": 6.0,
+"lasts": 52.0,
+"dose": "keep running and jumping while pain stays at 5 of 10 or less and is gone by the next morning",
+"best": "people who fear they must stop their sport",
+"not": "pain that climbs week by week",
+"say": "You can often keep doing your sport while the Achilles heals, if the pain stays low and is gone the next morning.",
+"src": [
+[
+"Continued sports activity, using a pain-monitoring model, during rehabilitation in patients with Achilles tendinopathy: a randomized controlled study, 2007",
+"https://pubmed.ncbi.nlm.nih.gov/17307888/"
+]
+]
+},
+{
+"way": "load_less",
+"for": "tendon",
+"where": "gluteal tendinopathy",
+"does": "function",
+"size": 2.63,
+"unit": "rr",
+"lo": 1.78,
+"hi": 3.88,
+"vs": "no treatment",
+"degree": "large",
+"ev": "moderate",
+"good": 1,
+"real": "77 percent against 29 percent much better at 8 weeks",
+"conv": false,
+"when": 8.0,
+"lasts": 52.0,
+"dose": "stop crossing the legs, hanging on one hip and side lying on it, plus hip exercise",
+"best": "pain on the outside of the hip that hurts at night",
+"not": null,
+"say": "Cutting out the positions that squeeze the hip tendon, together with exercise, helped about three in four people within 8 weeks.",
+"src": [
+[
+"Education plus exercise versus corticosteroid injection use versus a wait and see approach on global outcome and pain from gluteal tendinopathy: prospective, single blinded, randomised clinical trial, 2018",
+"https://pubmed.ncbi.nlm.nih.gov/29720374/"
+]
+]
+},
+{
+"way": "rest_short",
+"for": "tendon",
+"where": "achilles tendinopathy",
+"does": "function",
+"size": 0.0,
+"unit": "d",
+"lo": null,
+"hi": null,
+"vs": "other",
+"degree": "tiny",
+"ev": "against",
+"good": 0,
+"real": "no difference between 6 weeks of rest from sport and carrying on with pain watched",
+"conv": false,
+"when": 6.0,
+"lasts": null,
+"dose": "6 weeks without running or jumping before going back",
+"best": "-",
+"not": "most people: long rest makes the tendon less ready",
+"say": "Fully resting a sore Achilles for weeks did not speed up healing.",
+"src": [
+[
+"Continued sports activity, using a pain-monitoring model, during rehabilitation in patients with Achilles tendinopathy: a randomized controlled study, 2007",
+"https://pubmed.ncbi.nlm.nih.gov/17307888/"
+]
+]
+},
+{
+"way": "watch",
+"for": "tendon",
+"where": "tennis elbow",
+"does": "function",
+"size": 0.91,
+"unit": "rr",
+"lo": 0.79,
+"hi": 1.04,
+"vs": "other",
+"degree": "tiny",
+"ev": "moderate",
+"good": 0,
+"real": "83 percent much better at 1 year with waiting, 91 percent with physiotherapy, 69 percent with injection",
+"conv": false,
+"when": 52.0,
+"lasts": null,
+"dose": "advice and time only",
+"best": "people who can wait and are able to change what stirs it up",
+"not": "loss of strength or a sudden pop",
+"say": "About four in five people with tennis elbow are much better within a year, even without treatment.",
+"src": [
+[
+"Corticosteroid injections, physiotherapy, or a wait-and-see policy for lateral epicondylitis: a randomised controlled trial, 2002",
+"https://pubmed.ncbi.nlm.nih.gov/11879861/"
+]
+]
+},
+{
+"way": "watch",
+"for": "tendon",
+"where": "gluteal tendinopathy",
+"does": "function",
+"size": 0.38,
+"unit": "rr",
+"lo": 0.26,
+"hi": 0.56,
+"vs": "other",
+"degree": "large",
+"ev": "moderate",
+"good": -1,
+"real": "29 percent much better with waiting, 77 percent with exercise and advice",
+"conv": false,
+"when": 8.0,
+"lasts": null,
+"dose": "waiting with a single information visit",
+"best": "-",
+"not": "people who sleep badly from it",
+"say": "Waiting alone helps few people with side of hip pain in the first two months.",
+"src": [
+[
+"Education plus exercise versus corticosteroid injection use versus a wait and see approach on global outcome and pain from gluteal tendinopathy: prospective, single blinded, randomised clinical trial, 2018",
+"https://pubmed.ncbi.nlm.nih.gov/29720374/"
+]
+]
+},
+{
+"way": "injection",
+"for": "tendon",
+"where": "tennis elbow",
+"does": "pain",
+"size": 1.44,
+"unit": "d",
+"lo": 1.17,
+"hi": 1.71,
+"vs": "no treatment",
+"degree": "large",
+"ev": "strong",
+"good": 1,
+"real": "SMD 1.44 (1.17 to 1.71) in the short term, worse than no injection after 3 to 12 months",
+"conv": false,
+"when": 1.0,
+"lasts": 8.0,
+"dose": "one steroid injection",
+"best": "short relief for a must-do event",
+"not": "people who want the best result in a year",
+"say": "A steroid injection can ease tennis elbow quickly, but the relief does not last.",
+"src": [
+[
+"Efficacy and safety of corticosteroid injections and other injections for management of tendinopathy: a systematic review of randomised controlled trials, 2010",
+"https://pubmed.ncbi.nlm.nih.gov/20970844/"
+]
+]
+},
+{
+"way": "injection",
+"for": "tendon",
+"where": "tennis elbow",
+"does": "relapse",
+"size": 4.35,
+"unit": "rr",
+"lo": 1.96,
+"hi": 10.0,
+"vs": "sham",
+"degree": "large",
+"ev": "strong",
+"good": -1,
+"real": "54 percent against 12 percent had it come back within a year",
+"conv": false,
+"when": 52.0,
+"lasts": null,
+"dose": "one steroid injection against a dummy injection",
+"best": "-",
+"not": "anyone who can manage without it",
+"say": "After a steroid injection for tennis elbow the pain came back in about half of the people, against one in eight without it.",
+"src": [
+[
+"Effect of corticosteroid injection, physiotherapy, or both on clinical outcomes in patients with unilateral lateral epicondylalgia: a randomized controlled trial, 2013",
+"https://pubmed.ncbi.nlm.nih.gov/23385272/"
+],
+[
+"Efficacy and safety of corticosteroid injections and other injections for management of tendinopathy: a systematic review of randomised controlled trials, 2010",
+"https://pubmed.ncbi.nlm.nih.gov/20970844/"
+]
+]
+},
+{
+"way": "injection",
+"for": "tendon",
+"where": "gluteal tendinopathy",
+"does": "function",
+"size": 1.99,
+"unit": "rr",
+"lo": 1.31,
+"hi": 3.03,
+"vs": "no treatment",
+"degree": "medium",
+"ev": "moderate",
+"good": 1,
+"real": "58 percent against 29 percent much better at 8 weeks",
+"conv": false,
+"when": 8.0,
+"lasts": 26.0,
+"dose": "one steroid injection",
+"best": "severe side of hip pain that stops sleep and exercise",
+"not": "people who have not tried exercise and advice first",
+"say": "An injection helped the outside of the hip more than waiting, but less than exercise with advice.",
+"src": [
+[
+"Education plus exercise versus corticosteroid injection use versus a wait and see approach on global outcome and pain from gluteal tendinopathy: prospective, single blinded, randomised clinical trial, 2018",
+"https://pubmed.ncbi.nlm.nih.gov/29720374/"
+]
+]
+},
+{
+"way": "shockwave",
+"for": "tendon",
+"where": "plantar heel pain",
+"does": "pain",
+"size": 1.31,
+"unit": "d",
+"lo": 0.61,
+"hi": 2.01,
+"vs": "sham",
+"degree": "large",
+"ev": "moderate",
+"good": 1,
+"real": "SMD 1.31 (0.61 to 2.01) for first-step pain in the medium term",
+"conv": false,
+"when": 12.0,
+"lasts": 52.0,
+"dose": "3 to 5 weekly sessions",
+"best": "heel pain that stays after 3 months of stretching and load",
+"not": "pregnancy, blood thinners, over a growth plate",
+"say": "Shockwave can help stubborn heel pain when the basics have not been enough.",
+"src": [
+[
+"Management of plantar heel pain: a best practice guide informed by a systematic review, expert clinical reasoning and patient values, 2021",
+"https://pubmed.ncbi.nlm.nih.gov/33785535/"
+],
+[
+"Comparative efficacy and acceptability of different intensity levels of extracorporeal shock wave therapy in adults with plantar heel pain: A systematic review and network meta-analysis, 2025",
+"https://pubmed.ncbi.nlm.nih.gov/40709373/"
+]
+]
+},
+{
+"way": "shockwave",
+"for": "tendon",
+"where": "rotator cuff tendinopathy",
+"does": "pain",
+"size": 0.35,
+"unit": "d",
+"lo": 0.08,
+"hi": 0.64,
+"vs": "sham",
+"degree": "small",
+"ev": "against",
+"good": 0,
+"real": "0.78 points of 10 better (0.17 to 1.4), below the 1.5 points people notice",
+"conv": true,
+"when": 12.0,
+"lasts": null,
+"dose": "3 to 5 sessions, with or without chalk in the tendon",
+"best": "-",
+"not": "people who hope to skip exercise",
+"say": "Shockwave made hardly any difference that people would notice in a sore shoulder tendon.",
+"src": [
+[
+"Shock wave therapy for rotator cuff disease with or without calcification, 2020",
+"https://pubmed.ncbi.nlm.nih.gov/32128761/"
+]
+]
+},
+{
+"way": "surgery",
+"for": "tendon",
+"where": "subacromial shoulder pain",
+"does": "pain",
+"size": 0.12,
+"unit": "d",
+"lo": -0.15,
+"hi": 0.38,
+"vs": "sham",
+"degree": "tiny",
+"ev": "against",
+"good": 0,
+"real": "0.26 points of 10 better (0.33 worse to 0.84 better) at one year, high certainty",
+"conv": true,
+"when": 52.0,
+"lasts": null,
+"dose": "shaving bone above the tendon (decompression)",
+"best": "-",
+"not": "nearly everyone with an ordinary sore shoulder tendon",
+"say": "Shaving the bone above a sore shoulder tendon does not work better than a pretend operation.",
+"src": [
+[
+"Subacromial decompression surgery for rotator cuff disease, 2019",
+"https://pubmed.ncbi.nlm.nih.gov/30707445/"
+],
+[
+"Arthroscopic subacromial decompression for subacromial shoulder pain (CSAW): a multicentre, pragmatic, parallel group, placebo-controlled, three-group, randomised surgical trial, 2018",
+"https://pubmed.ncbi.nlm.nih.gov/29169668/"
+]
+]
+},
+{
+"way": "stretch",
+"for": "tendon",
+"where": "plantar heel pain",
+"does": "pain",
+"size": 1.21,
+"unit": "d",
+"lo": 0.78,
+"hi": 1.63,
+"vs": "other",
+"degree": "large",
+"ev": "moderate",
+"good": 1,
+"real": "SMD 1.21 (0.78 to 1.63) for first-step pain in the short term",
+"conv": false,
+"when": 8.0,
+"lasts": null,
+"dose": "pull the toes back for 10 seconds, 10 times, 3 times a day, before the first steps",
+"best": "sharp first steps in the morning",
+"not": null,
+"say": "Pulling the toes back before the first steps can take the edge off morning heel pain.",
+"src": [
+[
+"Management of plantar heel pain: a best practice guide informed by a systematic review, expert clinical reasoning and patient values, 2021",
+"https://pubmed.ncbi.nlm.nih.gov/33785535/"
+]
+]
+},
+{
+"way": "stretch",
+"for": "tendon",
+"where": "achilles tendinopathy",
+"does": "pain",
+"size": 0.0,
+"unit": "d",
+"lo": null,
+"hi": null,
+"vs": "other",
+"degree": "tiny",
+"ev": "weak",
+"good": 0,
+"real": "low level evidence of no difference",
+"conv": false,
+"when": 12.0,
+"lasts": null,
+"dose": "calf stretching against lowering exercise",
+"best": "people who cannot yet load the calf",
+"not": "pain right at the heel bone",
+"say": "For the Achilles, heel drops did not clearly beat calf stretching, but the studies are few and weak.",
+"src": [
+[
+"Exercise, orthoses and splinting for treating Achilles tendinopathy: a systematic review with meta-analysis, 2018",
+"https://pubmed.ncbi.nlm.nih.gov/30170996/"
+]
+]
+},
+{
+"way": "tape",
+"for": "tendon",
+"where": "plantar heel pain",
+"does": "pain",
+"size": 0.47,
+"unit": "d",
+"lo": 0.05,
+"hi": 0.88,
+"vs": "sham",
+"degree": "small",
+"ev": "moderate",
+"good": 1,
+"real": "SMD 0.47 (0.05 to 0.88) for first-step pain",
+"conv": false,
+"when": 1.0,
+"lasts": 2.0,
+"dose": "low-dye tape under the arch, changed every few days for 1 to 2 weeks",
+"best": "a quick start while exercise takes effect",
+"not": "skin that reacts to tape",
+"say": "Taping the arch can ease heel pain for a week or two.",
+"src": [
+[
+"Management of plantar heel pain: a best practice guide informed by a systematic review, expert clinical reasoning and patient values, 2021",
+"https://pubmed.ncbi.nlm.nih.gov/33785535/"
+]
+]
+},
+{
+"way": "insole",
+"for": "tendon",
+"where": "plantar heel pain",
+"does": "pain",
+"size": 0.27,
+"unit": "d",
+"lo": 0.06,
+"hi": 0.48,
+"vs": "sham",
+"degree": "small",
+"ev": "moderate",
+"good": 1,
+"real": "SMD 0.27 (0.06 to 0.48) from 7 to 12 weeks, nothing clear before or after",
+"conv": false,
+"when": 12.0,
+"lasts": null,
+"dose": "a ready-made or custom arch insole worn daily",
+"best": "people who stand all day",
+"not": null,
+"say": "Insoles can take a little off heel pain in the middle months; costly custom ones did no better than ready-made ones.",
+"src": [
+[
+"Foot orthoses for plantar heel pain: a systematic review and meta-analysis, 2018",
+"https://pubmed.ncbi.nlm.nih.gov/28935689/"
+]
+]
+},
+{
+"way": "insole",
+"for": "tendon",
+"where": "achilles tendinopathy",
+"does": "pain",
+"size": 0.4,
+"unit": "d",
+"lo": 0.1,
+"hi": 0.75,
+"vs": "sham",
+"degree": "small",
+"ev": "weak",
+"good": 1,
+"real": "0.9 points of 10 better (0.2 to 1.7) than sham lifts, less than people usually notice",
+"conv": true,
+"when": 12.0,
+"lasts": null,
+"dose": "12 mm heel lifts in both shoes, 12 weeks",
+"best": "pain in the middle of the Achilles, along with calf work",
+"not": null,
+"say": "Heel lifts may ease a sore Achilles a little; arch insoles do not seem to.",
+"src": [
+[
+"Efficacy of Heel Lifts for Managing Midportion Achilles Tendinopathy (The LIFT Trial): A Participant- and Outcome Assessor-Blinded Randomized Controlled Trial, 2025",
+"https://pubmed.ncbi.nlm.nih.gov/40875590/"
+],
+[
+"Exercise, orthoses and splinting for treating Achilles tendinopathy: a systematic review with meta-analysis, 2018",
+"https://pubmed.ncbi.nlm.nih.gov/30170996/"
+]
+]
+},
+{
+"way": "night_splint",
+"for": "tendon",
+"where": "achilles tendinopathy",
+"does": "pain",
+"size": 0.0,
+"unit": "d",
+"lo": null,
+"hi": null,
+"vs": "other",
+"degree": "tiny",
+"ev": "against",
+"good": 0,
+"real": "no added benefit, reviewers advise against it",
+"conv": false,
+"when": 12.0,
+"lasts": null,
+"dose": "splint at night on top of loading exercise",
+"best": "-",
+"not": "people who already do calf loading",
+"say": "Adding a night splint to calf exercise did not help a sore Achilles further.",
+"src": [
+[
+"Exercise, orthoses and splinting for treating Achilles tendinopathy: a systematic review with meta-analysis, 2018",
+"https://pubmed.ncbi.nlm.nih.gov/30170996/"
+]
+]
+},
+{
+"way": "antiinf",
+"for": "tendon",
+"where": "sore shoulder tendon",
+"does": "pain",
+"size": 0.29,
+"unit": "d",
+"lo": 0.05,
+"hi": 0.53,
+"vs": "sham",
+"degree": "small",
+"ev": "weak",
+"good": 1,
+"real": "SMD 0.29 (0.05 to 0.53) against placebo",
+"conv": false,
+"when": 1.0,
+"lasts": null,
+"dose": "anti-inflammatory tablets for 1 to 4 weeks",
+"best": "a flare that blocks sleep or exercise",
+"not": "stomach ulcer, kidney or heart disease, blood thinners, late pregnancy",
+"say": "Anti-inflammatory tablets can take a little off shoulder pain for a few weeks; ask a pharmacist first.",
+"src": [
+[
+"Effectiveness of conservative interventions including exercise, manual therapy and medical management in adults with shoulder impingement: a systematic review and meta-analysis of RCTs, 2017",
+"https://pubmed.ncbi.nlm.nih.gov/28630217/"
+]
+]
+},
+{
+"way": "mobil_hands",
+"for": "tendon",
+"where": "sore shoulder tendon",
+"does": "pain",
+"size": 0.35,
+"unit": "d",
+"lo": 0.01,
+"hi": 0.69,
+"vs": "sham",
+"degree": "small",
+"ev": "weak",
+"good": 1,
+"real": "SMD 0.35 (0.01 to 0.69); in one good trial hands-on plus exercise beat placebo by only 7 of 100 points",
+"conv": false,
+"when": 4.0,
+"lasts": 6.0,
+"dose": "hands-on shoulder joint work, 4 to 8 sessions",
+"best": "people who want short relief so they can exercise",
+"not": null,
+"say": "Hands-on work may ease a sore shoulder a little and for a short time.",
+"src": [
+[
+"Effectiveness of conservative interventions including exercise, manual therapy and medical management in adults with shoulder impingement: a systematic review and meta-analysis of RCTs, 2017",
+"https://pubmed.ncbi.nlm.nih.gov/28630217/"
+],
+[
+"Manual therapy and exercise for rotator cuff disease, 2016",
+"https://pubmed.ncbi.nlm.nih.gov/27283590/"
+]
+]
+},
+{
+"way": "massage_hands",
+"for": "tendon",
+"where": "tennis elbow",
+"does": "pain",
+"size": 0.3,
+"unit": "d",
+"lo": -0.7,
+"hi": 1.3,
+"vs": "other",
+"degree": "small",
+"ev": "against",
+"good": 0,
+"real": "6.6 points of 100 better (15 worse to 29 better), so nothing clear",
+"conv": true,
+"when": 5.0,
+"lasts": null,
+"dose": "deep rubbing across the tendon added to other physio",
+"best": "-",
+"not": "people who bruise easily",
+"say": "Deep rubbing across the tendon has not been shown to add anything for tennis elbow.",
+"src": [
+[
+"Deep transverse friction massage for treating lateral elbow or lateral knee tendinitis, 2014",
+"https://pubmed.ncbi.nlm.nih.gov/25380079/"
+]
+]
+},
+{
+"way": "medicine",
+"for": "tendon",
+"where": "any",
+"does": "pain",
+"size": null,
+"unit": "d",
+"lo": null,
+"hi": null,
+"vs": "sham",
+"degree": "small",
+"ev": "weak",
+"good": 1,
+"real": "review of 10 trials found them better than placebo up to 6 months; no pooled number",
+"conv": false,
+"when": 12.0,
+"lasts": 26.0,
+"dose": "a nitrate patch on the tendon, by prescription, up to 6 months",
+"best": "long-standing tendon pain that load alone did not fix",
+"not": "people who take erection tablets or get bad headaches from nitrates",
+"say": "Nitrate patches may help some stubborn tendons; a doctor has to prescribe them.",
+"src": [
+[
+"Topical glyceryl trinitrate for the treatment of tendinopathies: a systematic review, 2019",
+"https://pubmed.ncbi.nlm.nih.gov/30301735/"
+]
+]
+}
+]

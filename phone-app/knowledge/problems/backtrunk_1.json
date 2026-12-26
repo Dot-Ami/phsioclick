@@ -1,0 +1,2350 @@
+[
+ {
+  "id": "lb_acute",
+  "n": "Sudden ordinary back pain",
+  "med": "Acute non-specific low back pain",
+  "area": "lowback",
+  "st": [
+   "mus:multifidus_lumborum",
+   "mus:iliocostalis_lumborum",
+   "jnt:lumbar_facet",
+   "dsc:l4l5"
+  ],
+  "kind": "joint",
+  "freq": 150,
+  "who": {
+   "child": 0.1,
+   "teen": 0.4,
+   "young": 1.05,
+   "mid": 1.25,
+   "fifty": 1.15,
+   "old": 0.8
+  },
+  "risk": {
+   "wh.manual": 1.6,
+   "wh.driver": 1.3,
+   "wh.parent": 1.3,
+   "ge.heavy": 1.15,
+   "ge.smoke": 1.25
+  },
+  "where": {
+   "lower-back": 0.75,
+   "spinelow": 0.4,
+   "sacrum": 0.22,
+   "gluteal-maximus": 0.1
+  },
+  "f": {
+   "ti.new": 0.78,
+   "ti.weeks": 0.2,
+   "ti.long": 0.02,
+   "ti.before": 0.45,
+   "ti.comesgoes": 0.15,
+   "ti.improving": 0.48,
+   "ti.worsening": 0.08,
+   "ti.constant": 0.1,
+   "ti.night": 0.18,
+   "ti.mornshort": 0.38,
+   "ti.mornlong": 0.05,
+   "on.lift": 0.27,
+   "on.sudden": 0.27,
+   "on.load": 0.22,
+   "on.gradual": 0.12,
+   "on.twist": 0.13,
+   "on.woke": 0.14,
+   "on.fall": 0.03,
+   "sp.none": 0.6,
+   "sp.buttock": 0.22,
+   "sp.belowknee": 0.02,
+   "sp.wide": 0.5,
+   "fe.sharp": 0.5,
+   "fe.stiff": 0.58,
+   "fe.severe": 0.22,
+   "wo.bend": 0.65,
+   "wo.twisttrunk": 0.48,
+   "wo.rollbed": 0.45,
+   "wo.risechair": 0.45,
+   "wo.cough": 0.15,
+   "be.move": 0.48,
+   "be.heat": 0.4,
+   "ge.fever": 0.01
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "Something in the low back is irritated and the muscles around it guard it. It is rarely a sign of damage and most of the pain usually fades within six weeks.",
+  "time": [
+   1,
+   6
+  ],
+  "helps": [
+   [
+    "watch",
+    0.6,
+    "strong"
+   ],
+   [
+    "teach",
+    0.4,
+    "moderate"
+   ],
+   [
+    "load_less",
+    0.35,
+    "moderate"
+   ],
+   [
+    "walk",
+    0.3,
+    "moderate"
+   ],
+   [
+    "heat",
+    0.35,
+    "moderate"
+   ],
+   [
+    "antiinf",
+    0.25,
+    "moderate"
+   ],
+   [
+    "manip",
+    0.2,
+    "weak"
+   ],
+   [
+    "massage_hands",
+    0.15,
+    "weak"
+   ],
+   [
+    "direction",
+    0.1,
+    "moderate"
+   ],
+   [
+    "painkill",
+    0.0,
+    "against"
+   ],
+   [
+    "rest_short",
+    -0.2,
+    "moderate"
+   ],
+   [
+    "brace",
+    0.0,
+    "against"
+   ],
+   [
+    "traction",
+    0.0,
+    "against"
+   ]
+  ],
+  "avoid": [
+   "Staying in bed for more than a day or two",
+   "Heavy lifts from the floor in the first days"
+  ],
+  "knock": [
+   [
+    "mus:multifidus_lumborum",
+    "weak",
+    0.25,
+    "moderate"
+   ],
+   [
+    "lb_repeat",
+    "raises",
+    0.35,
+    "strong"
+   ],
+   [
+    "mus:gluteus_maximus",
+    "lessuse",
+    0.15,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "lb_strain_es",
+   "lb_disc_new",
+   "lb_lock",
+   "lb_repeat"
+  ],
+  "src": [
+   [
+    "The clinical course of acute, subacute and persistent low back pain: a systematic review and meta-analysis, 2024",
+    "https://pubmed.ncbi.nlm.nih.gov/38253366/"
+   ],
+   [
+    "Noninvasive treatments for acute, subacute, and chronic low back pain: guideline from the American College of Physicians, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/28192789/"
+   ],
+   [
+    "Paracetamol for low back pain, Cochrane review, 2016",
+    "https://pubmed.ncbi.nlm.nih.gov/27271789/"
+   ]
+  ]
+ },
+ {
+  "id": "lb_repeat",
+  "n": "Back pain that keeps coming back",
+  "med": "Recurrent non-specific low back pain",
+  "area": "lowback",
+  "st": [
+   "mus:multifidus_lumborum",
+   "mus:longissimus_thoracis",
+   "jnt:lumbar_facet",
+   "dsc:l5s1"
+  ],
+  "kind": "joint",
+  "freq": 110,
+  "who": {
+   "child": 0.1,
+   "teen": 0.4,
+   "young": 0.85,
+   "mid": 1.25,
+   "fifty": 1.25,
+   "old": 0.85
+  },
+  "risk": {
+   "wh.manual": 1.5,
+   "wh.driver": 1.4,
+   "wh.inactive": 1.25,
+   "ge.heavy": 1.2,
+   "ge.smoke": 1.3
+  },
+  "where": {
+   "lower-back": 0.75,
+   "spinelow": 0.4,
+   "sacrum": 0.25,
+   "gluteal-maximus": 0.12
+  },
+  "f": {
+   "ti.comesgoes": 0.92,
+   "ti.before": 0.97,
+   "ti.new": 0.5,
+   "ti.weeks": 0.3,
+   "ti.long": 0.2,
+   "ti.improving": 0.35,
+   "ti.worsening": 0.1,
+   "ti.constant": 0.04,
+   "ti.night": 0.13,
+   "ti.mornshort": 0.4,
+   "ti.stress": 0.32,
+   "ti.nextday": 0.33,
+   "on.gradual": 0.2,
+   "on.sudden": 0.25,
+   "on.lift": 0.22,
+   "on.posture": 0.27,
+   "on.load": 0.32,
+   "on.woke": 0.12,
+   "sp.none": 0.6,
+   "sp.buttock": 0.22,
+   "sp.belowknee": 0.03,
+   "fe.ache": 0.7,
+   "fe.stiff": 0.55,
+   "fe.sharp": 0.35,
+   "fe.severe": 0.12,
+   "wo.bend": 0.55,
+   "wo.lift": 0.5,
+   "wo.sit": 0.42,
+   "wo.stand": 0.32,
+   "wo.cough": 0.1,
+   "be.move": 0.52,
+   "be.heat": 0.35,
+   "ge.sleepbad": 0.3
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "The back settles in between but is easily set off again. Regular walking and getting stronger make new bouts less likely, though not impossible.",
+  "time": [
+   2,
+   12
+  ],
+  "helps": [
+   [
+    "walk",
+    0.45,
+    "moderate"
+   ],
+   [
+    "teach",
+    0.35,
+    "moderate"
+   ],
+   [
+    "strong_slow",
+    0.45,
+    "moderate"
+   ],
+   [
+    "control",
+    0.35,
+    "moderate"
+   ],
+   [
+    "aerobic",
+    0.3,
+    "moderate"
+   ],
+   [
+    "load_plan",
+    0.35,
+    "moderate"
+   ],
+   [
+    "habit",
+    0.15,
+    "weak"
+   ],
+   [
+    "manip",
+    0.15,
+    "weak"
+   ],
+   [
+    "brace",
+    0.0,
+    "against"
+   ],
+   [
+    "insole",
+    0.0,
+    "against"
+   ],
+   [
+    "painkill",
+    0.0,
+    "against"
+   ]
+  ],
+  "avoid": [
+   "Stopping all training after each bout"
+  ],
+  "knock": [
+   [
+    "mus:multifidus_lumborum",
+    "weak",
+    0.35,
+    "moderate"
+   ],
+   [
+    "lb_long",
+    "raises",
+    0.25,
+    "moderate"
+   ],
+   [
+    "mus:gluteus_maximus",
+    "weak",
+    0.15,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "lb_acute",
+   "lb_long",
+   "lb_flex",
+   "lb_facet"
+  ],
+  "src": [
+   [
+    "Walking and education for the prevention of low back pain recurrence (WalkBack), randomised trial, 2024",
+    "https://pubmed.ncbi.nlm.nih.gov/38908392/"
+   ],
+   [
+    "Exercise therapy for chronic low back pain, Cochrane review, 2021",
+    "https://pubmed.ncbi.nlm.nih.gov/34580864/"
+   ],
+   [
+    "Noninvasive treatments for acute, subacute, and chronic low back pain: guideline from the American College of Physicians, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/28192789/"
+   ]
+  ]
+ },
+ {
+  "id": "lb_long",
+  "n": "Long-standing back pain",
+  "med": "Chronic primary low back pain",
+  "area": "lowback",
+  "st": [
+   "mus:multifidus_lumborum",
+   "mus:iliocostalis_lumborum",
+   "jnt:lumbar_facet",
+   "dsc:l4l5"
+  ],
+  "kind": "pain-system",
+  "freq": 95,
+  "who": {
+   "child": 0.1,
+   "teen": 0.3,
+   "young": 0.7,
+   "mid": 1.1,
+   "fifty": 1.35,
+   "old": 1.15,
+   "f": 1.15
+  },
+  "risk": {
+   "wh.manual": 1.5,
+   "wh.inactive": 1.4,
+   "ge.heavy": 1.3,
+   "ge.smoke": 1.4,
+   "on.surgery": 1.4
+  },
+  "where": {
+   "lower-back": 0.78,
+   "spinelow": 0.42,
+   "sacrum": 0.3,
+   "gluteal-maximus": 0.18,
+   "trap-lower": 0.08
+  },
+  "f": {
+   "ti.long": 0.97,
+   "ti.new": 0.01,
+   "ti.weeks": 0.02,
+   "ti.comesgoes": 0.35,
+   "ti.before": 0.45,
+   "ti.improving": 0.06,
+   "ti.worsening": 0.14,
+   "ti.constant": 0.3,
+   "ti.night": 0.28,
+   "ti.mornshort": 0.42,
+   "ti.mornlong": 0.1,
+   "ti.stress": 0.42,
+   "ti.nextday": 0.42,
+   "ti.endday": 0.35,
+   "on.gradual": 0.55,
+   "on.lift": 0.12,
+   "on.sudden": 0.12,
+   "sp.none": 0.45,
+   "sp.wide": 0.6,
+   "sp.buttock": 0.3,
+   "sp.belowknee": 0.05,
+   "sp.many": 0.2,
+   "fe.ache": 0.75,
+   "fe.stiff": 0.5,
+   "wo.bend": 0.45,
+   "wo.sit": 0.48,
+   "wo.stand": 0.45,
+   "be.move": 0.38,
+   "be.nothing": 0.15,
+   "ge.sleepbad": 0.5,
+   "ge.stress": 0.4,
+   "ge.tired": 0.22
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "The back has stayed sore long after any first strain should have healed. Strength, sleep, mood, fear of moving and the alarm system of the body all turn the volume up or down.",
+  "time": [
+   8,
+   52
+  ],
+  "helps": [
+   [
+    "strong_slow",
+    0.45,
+    "strong"
+   ],
+   [
+    "control",
+    0.4,
+    "moderate"
+   ],
+   [
+    "aerobic",
+    0.35,
+    "moderate"
+   ],
+   [
+    "walk",
+    0.35,
+    "moderate"
+   ],
+   [
+    "teach",
+    0.35,
+    "moderate"
+   ],
+   [
+    "talk",
+    0.4,
+    "moderate"
+   ],
+   [
+    "load_plan",
+    0.35,
+    "moderate"
+   ],
+   [
+    "manip",
+    0.2,
+    "moderate"
+   ],
+   [
+    "needle",
+    0.15,
+    "weak"
+   ],
+   [
+    "massage_hands",
+    0.15,
+    "weak"
+   ],
+   [
+    "antiinf",
+    0.2,
+    "weak"
+   ],
+   [
+    "sleep",
+    0.2,
+    "weak"
+   ],
+   [
+    "relax",
+    0.2,
+    "weak"
+   ],
+   [
+    "brace",
+    0.0,
+    "against"
+   ],
+   [
+    "traction",
+    0.0,
+    "against"
+   ],
+   [
+    "painkill",
+    0.0,
+    "against"
+   ],
+   [
+    "injection",
+    0.0,
+    "against"
+   ],
+   [
+    "surgery",
+    0.05,
+    "moderate"
+   ]
+  ],
+  "avoid": [
+   "Waiting for zero pain before you start to move",
+   "Repeated scans when nothing has changed"
+  ],
+  "knock": [
+   [
+    "mus:multifidus_lumborum",
+    "weak",
+    0.4,
+    "moderate"
+   ],
+   [
+    "mus:gluteus_maximus",
+    "weak",
+    0.2,
+    "weak"
+   ],
+   [
+    "sys:central_pain",
+    "overload",
+    0.3,
+    "moderate"
+   ],
+   [
+    "mus:iliocostalis_lumborum",
+    "tight",
+    0.3,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "lb_sens",
+   "lb_repeat",
+   "lb_facet",
+   "lb_axspa"
+  ],
+  "src": [
+   [
+    "WHO guideline for non-surgical management of chronic primary low back pain in adults, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/38198579/"
+   ],
+   [
+    "Exercise therapy for chronic low back pain, Cochrane review, 2021",
+    "https://pubmed.ncbi.nlm.nih.gov/34580864/"
+   ],
+   [
+    "Noninvasive treatments for acute, subacute, and chronic low back pain: guideline from the American College of Physicians, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/28192789/"
+   ]
+  ]
+ },
+ {
+  "id": "lb_flex",
+  "n": "Back pain from bending and sitting",
+  "med": "Non-specific low back pain, flexion pattern",
+  "area": "lowback",
+  "st": [
+   "mus:multifidus_lumborum",
+   "mus:longissimus_thoracis",
+   "lig:interspinous",
+   "dsc:l5s1"
+  ],
+  "kind": "joint",
+  "freq": 65,
+  "who": {
+   "child": 0.2,
+   "teen": 0.9,
+   "young": 1.4,
+   "mid": 1.25,
+   "fifty": 0.8,
+   "old": 0.5,
+   "f": 0.9
+  },
+  "risk": {
+   "wh.desk": 1.5,
+   "wh.driver": 1.8,
+   "wh.cyclist": 1.6,
+   "wh.rower": 2.2,
+   "wh.manual": 1.3
+  },
+  "where": {
+   "lower-back": 0.75,
+   "spinelow": 0.4,
+   "sacrum": 0.25
+  },
+  "f": {
+   "wo.bend": 0.85,
+   "wo.sit": 0.82,
+   "wo.socks": 0.42,
+   "wo.lift": 0.5,
+   "wo.arch": 0.08,
+   "wo.stand": 0.13,
+   "wo.walk": 0.07,
+   "wo.cough": 0.1,
+   "wo.rollbed": 0.13,
+   "wo.risechair": 0.35,
+   "wo.car": 0.28,
+   "be.standwalk": 0.72,
+   "be.sitbend": 0.03,
+   "be.move": 0.55,
+   "be.lie": 0.3,
+   "on.posture": 0.48,
+   "on.gradual": 0.55,
+   "on.lift": 0.1,
+   "on.sudden": 0.06,
+   "on.repeat": 0.27,
+   "ti.new": 0.2,
+   "ti.weeks": 0.35,
+   "ti.long": 0.45,
+   "ti.comesgoes": 0.42,
+   "ti.minutes": 0.5,
+   "ti.mornshort": 0.35,
+   "ti.night": 0.06,
+   "sp.none": 0.72,
+   "sp.buttock": 0.12,
+   "sp.belowknee": 0.01,
+   "fe.ache": 0.72,
+   "fe.sharp": 0.2
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "The back is irritated by many hours or many repeats in a bent position. Getting up often and building strength in bending usually calms it.",
+  "time": [
+   3,
+   16
+  ],
+  "helps": [
+   [
+    "habit",
+    0.4,
+    "moderate"
+   ],
+   [
+    "direction",
+    0.35,
+    "moderate"
+   ],
+   [
+    "strong_slow",
+    0.4,
+    "moderate"
+   ],
+   [
+    "control",
+    0.4,
+    "moderate"
+   ],
+   [
+    "walk",
+    0.35,
+    "moderate"
+   ],
+   [
+    "teach",
+    0.35,
+    "moderate"
+   ],
+   [
+    "load_plan",
+    0.35,
+    "moderate"
+   ],
+   [
+    "setup",
+    0.15,
+    "weak"
+   ],
+   [
+    "posture_vary",
+    0.2,
+    "weak"
+   ],
+   [
+    "tape",
+    0.0,
+    "against"
+   ],
+   [
+    "brace",
+    0.0,
+    "against"
+   ]
+  ],
+  "avoid": [
+   "Long sitting without a break",
+   "Many deep bends under load on a sore day"
+  ],
+  "knock": [
+   [
+    "mus:multifidus_lumborum",
+    "weak",
+    0.25,
+    "weak"
+   ],
+   [
+    "mus:gluteus_maximus",
+    "lessuse",
+    0.2,
+    "weak"
+   ],
+   [
+    "lb_disc",
+    "raises",
+    0.1,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "lb_disc",
+   "lb_ext",
+   "lb_repeat"
+  ],
+  "src": [
+   [
+    "Effectiveness of the McKenzie method for treating low back pain: review with meta-analysis, 2018",
+    "https://pubmed.ncbi.nlm.nih.gov/29602304/"
+   ],
+   [
+    "Motor control exercise for chronic non-specific low back pain, Cochrane review, 2016",
+    "https://pubmed.ncbi.nlm.nih.gov/26742533/"
+   ]
+  ]
+ },
+ {
+  "id": "lb_ext",
+  "n": "Back pain from standing and leaning back",
+  "med": "Non-specific low back pain, extension pattern",
+  "area": "lowback",
+  "st": [
+   "mus:multifidus_lumborum",
+   "mus:iliocostalis_lumborum",
+   "jnt:lumbar_facet"
+  ],
+  "kind": "joint",
+  "freq": 36,
+  "who": {
+   "child": 0.3,
+   "teen": 1.1,
+   "young": 1.0,
+   "mid": 1.0,
+   "fifty": 1.1,
+   "old": 1.0,
+   "f": 1.2
+  },
+  "risk": {
+   "wh.stander": 2,
+   "wh.dancer": 2,
+   "wh.swimmer": 1.3,
+   "ge.pregnant": 1.6,
+   "ge.heavy": 1.2
+  },
+  "where": {
+   "lower-back": 0.75,
+   "spinelow": 0.42,
+   "sacrum": 0.3
+  },
+  "f": {
+   "wo.arch": 0.82,
+   "wo.stand": 0.8,
+   "wo.walk": 0.32,
+   "wo.walkfar": 0.38,
+   "wo.overhead": 0.28,
+   "wo.sit": 0.07,
+   "wo.bend": 0.1,
+   "wo.cough": 0.05,
+   "wo.rollbed": 0.14,
+   "wo.risechair": 0.14,
+   "wo.twisttrunk": 0.18,
+   "wo.run": 0.22,
+   "be.sitbend": 0.78,
+   "be.standwalk": 0.04,
+   "be.lie": 0.35,
+   "on.gradual": 0.6,
+   "on.sudden": 0.06,
+   "on.lift": 0.06,
+   "on.load": 0.25,
+   "ti.new": 0.12,
+   "ti.weeks": 0.33,
+   "ti.long": 0.55,
+   "ti.endday": 0.45,
+   "ti.minutes": 0.6,
+   "ti.night": 0.05,
+   "ti.mornshort": 0.2,
+   "sp.none": 0.7,
+   "sp.buttock": 0.15,
+   "sp.belowknee": 0.02,
+   "fe.ache": 0.72,
+   "fe.tight": 0.5
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "The back is irritated by standing and by arching. Short sits, bending breaks and stronger belly and hip muscles usually give it more room.",
+  "time": [
+   3,
+   20
+  ],
+  "helps": [
+   [
+    "control",
+    0.4,
+    "moderate"
+   ],
+   [
+    "strong_slow",
+    0.4,
+    "moderate"
+   ],
+   [
+    "range",
+    0.25,
+    "weak"
+   ],
+   [
+    "habit",
+    0.3,
+    "weak"
+   ],
+   [
+    "teach",
+    0.3,
+    "moderate"
+   ],
+   [
+    "walk",
+    0.2,
+    "weak"
+   ],
+   [
+    "endur",
+    0.3,
+    "weak"
+   ],
+   [
+    "brace",
+    0.0,
+    "against"
+   ],
+   [
+    "insole",
+    0.0,
+    "against"
+   ]
+  ],
+  "avoid": [
+   "Long standing on one spot",
+   "Many back bends on a sore day"
+  ],
+  "knock": [
+   [
+    "mus:rectus_abdominis",
+    "lessuse",
+    0.15,
+    "weak"
+   ],
+   [
+    "mus:iliocostalis_lumborum",
+    "overload",
+    0.3,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "lb_facet",
+   "lb_flex",
+   "lb_spondylolysis",
+   "lb_stenosis"
+  ],
+  "src": [
+   [
+    "Motor control exercise for chronic non-specific low back pain, Cochrane review, 2016",
+    "https://pubmed.ncbi.nlm.nih.gov/26742533/"
+   ],
+   [
+    "WHO guideline for non-surgical management of chronic primary low back pain in adults, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/38198579/"
+   ]
+  ]
+ },
+ {
+  "id": "lb_morning",
+  "n": "Worn, stiff morning back",
+  "med": "Lumbar spondylosis",
+  "area": "lowback",
+  "st": [
+   "jnt:lumbar_facet",
+   "dsc:l4l5",
+   "dsc:l5s1",
+   "mus:multifidus_lumborum"
+  ],
+  "kind": "cartilage",
+  "freq": 45,
+  "who": {
+   "child": 0.02,
+   "teen": 0.05,
+   "young": 0.15,
+   "mid": 0.7,
+   "fifty": 1.7,
+   "old": 2.1
+  },
+  "risk": {
+   "wh.manual": 1.4,
+   "ge.heavy": 1.3,
+   "ge.menopause": 1.2,
+   "ge.family": 1.2
+  },
+  "where": {
+   "lower-back": 0.75,
+   "spinelow": 0.45,
+   "sacrum": 0.28,
+   "gluteal-maximus": 0.12
+  },
+  "f": {
+   "ti.mornshort": 0.85,
+   "ti.mornlong": 0.12,
+   "ti.warmsup": 0.75,
+   "ti.new": 0.04,
+   "ti.weeks": 0.16,
+   "ti.long": 0.8,
+   "ti.comesgoes": 0.45,
+   "ti.back": 0.42,
+   "ti.weather": 0.3,
+   "ti.night": 0.1,
+   "ti.nextday": 0.4,
+   "on.gradual": 0.82,
+   "on.sudden": 0.04,
+   "on.lift": 0.04,
+   "on.woke": 0.22,
+   "on.posture": 0.2,
+   "sp.none": 0.6,
+   "sp.buttock": 0.22,
+   "sp.belowknee": 0.04,
+   "fe.stiff": 0.9,
+   "fe.ache": 0.75,
+   "fe.sharp": 0.13,
+   "fe.grind": 0.18,
+   "wo.risechair": 0.45,
+   "wo.sit": 0.28,
+   "wo.bend": 0.4,
+   "wo.arch": 0.33,
+   "wo.stand": 0.35,
+   "be.move": 0.7,
+   "be.heat": 0.5,
+   "si.short": 0.42,
+   "ge.fever": 0.01,
+   "be.antiinf": 0.22
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "The joints and discs have worn with the years, which is normal, and they feel rusty after rest. Moving loosens them, and the wear seen on a scan says little about the pain.",
+  "time": [
+   6,
+   40
+  ],
+  "helps": [
+   [
+    "range",
+    0.35,
+    "moderate"
+   ],
+   [
+    "strong_slow",
+    0.4,
+    "moderate"
+   ],
+   [
+    "walk",
+    0.35,
+    "moderate"
+   ],
+   [
+    "aerobic",
+    0.3,
+    "moderate"
+   ],
+   [
+    "heat",
+    0.3,
+    "weak"
+   ],
+   [
+    "teach",
+    0.3,
+    "moderate"
+   ],
+   [
+    "manip",
+    0.15,
+    "weak"
+   ],
+   [
+    "antiinf",
+    0.2,
+    "weak"
+   ],
+   [
+    "weight",
+    0.15,
+    "weak"
+   ],
+   [
+    "injection",
+    0.0,
+    "against"
+   ],
+   [
+    "brace",
+    0.0,
+    "against"
+   ]
+  ],
+  "avoid": [
+   "Resting because the scan shows wear"
+  ],
+  "knock": [
+   [
+    "jnt:lumbar_facet",
+    "stiff",
+    0.4,
+    "moderate"
+   ],
+   [
+    "mus:multifidus_lumborum",
+    "weak",
+    0.3,
+    "moderate"
+   ],
+   [
+    "lb_stenosis",
+    "raises",
+    0.15,
+    "moderate"
+   ],
+   [
+    "jnt:hip",
+    "stiff",
+    0.15,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "lb_axspa",
+   "lb_facet",
+   "lb_long"
+  ],
+  "src": [
+   [
+    "What low back pain is and why we need to pay attention, Lancet, 2018",
+    "https://pubmed.ncbi.nlm.nih.gov/29573870/"
+   ],
+   [
+    "WHO guideline for non-surgical management of chronic primary low back pain in adults, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/38198579/"
+   ]
+  ]
+ },
+ {
+  "id": "lb_sens",
+  "n": "Back pain with an overactive alarm system",
+  "med": "Chronic low back pain with nociplastic features",
+  "area": "lowback",
+  "st": [
+   "sys:central_pain",
+   "mus:multifidus_lumborum",
+   "mus:iliocostalis_lumborum"
+  ],
+  "kind": "pain-system",
+  "freq": 25,
+  "who": {
+   "child": 0.05,
+   "teen": 0.3,
+   "young": 0.8,
+   "mid": 1.25,
+   "fifty": 1.3,
+   "old": 0.8,
+   "f": 1.45
+  },
+  "risk": {
+   "wh.inactive": 1.5,
+   "ge.heavy": 1.2,
+   "on.surgery": 1.7,
+   "ge.smoke": 1.3
+  },
+  "where": {
+   "lower-back": 0.75,
+   "sacrum": 0.35,
+   "gluteal-maximus": 0.3,
+   "trap-lower": 0.22,
+   "trap-middle": 0.15
+  },
+  "f": {
+   "ti.long": 0.97,
+   "ti.new": 0.01,
+   "ti.weeks": 0.02,
+   "ti.constant": 0.62,
+   "ti.comesgoes": 0.15,
+   "ti.stress": 0.7,
+   "ti.night": 0.42,
+   "ti.mornlong": 0.22,
+   "ti.nextday": 0.65,
+   "ti.minutes": 0.1,
+   "ti.improving": 0.03,
+   "on.gradual": 0.55,
+   "sp.wide": 0.85,
+   "sp.finger": 0.06,
+   "sp.moves": 0.35,
+   "sp.both": 0.5,
+   "sp.many": 0.62,
+   "sp.none": 0.15,
+   "fe.ache": 0.75,
+   "fe.burn": 0.32,
+   "fe.heavy": 0.35,
+   "fe.severe": 0.32,
+   "wo.everything": 0.5,
+   "wo.touch": 0.2,
+   "wo.press": 0.65,
+   "wo.lift": 0.5,
+   "be.rest": 0.22,
+   "be.nothing": 0.35,
+   "be.antiinf": 0.05,
+   "ge.sleepbad": 0.82,
+   "ge.stress": 0.72,
+   "ge.tired": 0.72
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "The alarm system of the body has become too sensitive, so normal touch and movement hurt. The pain is real, and it can calm down with steady movement, sleep and less stress.",
+  "time": [
+   12,
+   104
+  ],
+  "helps": [
+   [
+    "teach",
+    0.4,
+    "moderate"
+   ],
+   [
+    "aerobic",
+    0.4,
+    "moderate"
+   ],
+   [
+    "talk",
+    0.45,
+    "moderate"
+   ],
+   [
+    "load_plan",
+    0.4,
+    "moderate"
+   ],
+   [
+    "sleep",
+    0.3,
+    "weak"
+   ],
+   [
+    "strong_light",
+    0.35,
+    "moderate"
+   ],
+   [
+    "relax",
+    0.25,
+    "weak"
+   ],
+   [
+    "medicine",
+    0.2,
+    "moderate"
+   ],
+   [
+    "painkill",
+    0.0,
+    "against"
+   ],
+   [
+    "injection",
+    0.0,
+    "against"
+   ],
+   [
+    "surgery",
+    -0.2,
+    "moderate"
+   ],
+   [
+    "brace",
+    0.0,
+    "against"
+   ]
+  ],
+  "avoid": [
+   "Pushing hard on good days and crashing afterwards",
+   "More and more scans and passive treatments"
+  ],
+  "knock": [
+   [
+    "sys:central_pain",
+    "overload",
+    0.7,
+    "moderate"
+   ],
+   [
+    "mus:multifidus_lumborum",
+    "weak",
+    0.25,
+    "weak"
+   ],
+   [
+    "mus:vastus_lateralis",
+    "lessuse",
+    0.2,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "lb_long",
+   "lb_axspa",
+   "Fibromyalgia"
+  ],
+  "src": [
+   [
+    "WHO guideline for non-surgical management of chronic primary low back pain in adults, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/38198579/"
+   ],
+   [
+    "Noninvasive treatments for acute, subacute, and chronic low back pain: guideline from the American College of Physicians, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/28192789/"
+   ]
+  ]
+ },
+ {
+  "id": "lb_disc",
+  "n": "A sore disc without leg pain",
+  "med": "Discogenic low back pain",
+  "area": "lowback",
+  "st": [
+   "dsc:l5s1",
+   "dsc:l4l5",
+   "mus:multifidus_lumborum"
+  ],
+  "kind": "disc",
+  "freq": 38,
+  "who": {
+   "child": 0.05,
+   "teen": 0.5,
+   "young": 1.3,
+   "mid": 1.6,
+   "fifty": 0.9,
+   "old": 0.35,
+   "f": 0.9
+  },
+  "risk": {
+   "wh.manual": 1.6,
+   "wh.lifter": 1.3,
+   "wh.driver": 1.6,
+   "ge.smoke": 1.5,
+   "ge.family": 1.8,
+   "ge.heavy": 1.2
+  },
+  "where": {
+   "spinelow": 0.62,
+   "lower-back": 0.6,
+   "sacrum": 0.3,
+   "gluteal-maximus": 0.12
+  },
+  "f": {
+   "wo.bend": 0.78,
+   "wo.sit": 0.75,
+   "wo.lift": 0.7,
+   "wo.cough": 0.42,
+   "wo.risechair": 0.62,
+   "wo.socks": 0.6,
+   "wo.car": 0.4,
+   "wo.arch": 0.16,
+   "wo.stand": 0.28,
+   "wo.walk": 0.13,
+   "be.standwalk": 0.45,
+   "be.sitbend": 0.05,
+   "be.lie": 0.5,
+   "be.move": 0.35,
+   "on.lift": 0.33,
+   "on.gradual": 0.4,
+   "on.sudden": 0.15,
+   "on.posture": 0.16,
+   "on.repeat": 0.22,
+   "ti.new": 0.1,
+   "ti.weeks": 0.3,
+   "ti.long": 0.6,
+   "ti.before": 0.65,
+   "ti.nextday": 0.52,
+   "ti.mornshort": 0.48,
+   "ti.night": 0.18,
+   "sp.deep": 0.62,
+   "sp.both": 0.4,
+   "sp.finger": 0.13,
+   "sp.buttock": 0.35,
+   "sp.belowknee": 0.05,
+   "fe.ache": 0.75,
+   "si.legraise": 0.08
+  },
+  "tests": [
+   {
+    "t": "Repeated movements in one direction draw the pain to the middle of the back",
+    "x": "clinic",
+    "sens": 0.43,
+    "spec": 0.86,
+    "src": 0
+   }
+  ],
+  "urgent": 0,
+  "why": "One of the cushions between the back bones is irritated and dislikes being pressed while bent. Discs can calm down, and a worn disc on a scan is common in people without pain.",
+  "time": [
+   6,
+   40
+  ],
+  "helps": [
+   [
+    "direction",
+    0.35,
+    "moderate"
+   ],
+   [
+    "strong_slow",
+    0.4,
+    "moderate"
+   ],
+   [
+    "control",
+    0.35,
+    "moderate"
+   ],
+   [
+    "walk",
+    0.35,
+    "moderate"
+   ],
+   [
+    "load_plan",
+    0.4,
+    "moderate"
+   ],
+   [
+    "teach",
+    0.35,
+    "moderate"
+   ],
+   [
+    "habit",
+    0.25,
+    "weak"
+   ],
+   [
+    "antiinf",
+    0.2,
+    "moderate"
+   ],
+   [
+    "manip",
+    0.15,
+    "weak"
+   ],
+   [
+    "injection",
+    0.0,
+    "against"
+   ],
+   [
+    "surgery",
+    0.1,
+    "moderate"
+   ],
+   [
+    "traction",
+    0.0,
+    "against"
+   ],
+   [
+    "brace",
+    0.0,
+    "against"
+   ]
+  ],
+  "avoid": [
+   "Heavy lifting with a bent back in the first weeks",
+   "Hours of sitting without a break"
+  ],
+  "knock": [
+   [
+    "mus:multifidus_lumborum",
+    "weak",
+    0.4,
+    "moderate"
+   ],
+   [
+    "nrv:l5",
+    "sore",
+    0.15,
+    "moderate"
+   ],
+   [
+    "nrv:s1",
+    "sore",
+    0.15,
+    "moderate"
+   ],
+   [
+    "jnt:lumbar_facet",
+    "overload",
+    0.2,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "lb_flex",
+   "lb_facet",
+   "lb_si",
+   "lb_modic"
+  ],
+  "src": [
+   [
+    "Low back pain of disc, sacroiliac joint, or facet joint origin: a diagnostic accuracy systematic review, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/37096189/"
+   ],
+   [
+    "Effectiveness of the McKenzie method for treating low back pain: review with meta-analysis, 2018",
+    "https://pubmed.ncbi.nlm.nih.gov/29602304/"
+   ],
+   [
+    "Is lumbar fusion necessary for chronic low back pain with degenerative disk disease? Meta-analysis, 2021",
+    "https://pubmed.ncbi.nlm.nih.gov/33253955/"
+   ]
+  ]
+ },
+ {
+  "id": "lb_disc_new",
+  "n": "Sudden disc strain in the low back",
+  "med": "Acute annular tear, lumbar disc",
+  "area": "lowback",
+  "st": [
+   "dsc:l5s1",
+   "dsc:l4l5",
+   "mus:multifidus_lumborum",
+   "mus:quadratus_lumborum"
+  ],
+  "kind": "disc",
+  "freq": 17,
+  "who": {
+   "child": 0.02,
+   "teen": 0.4,
+   "young": 1.4,
+   "mid": 1.65,
+   "fifty": 0.8,
+   "old": 0.25,
+   "f": 0.85
+  },
+  "risk": {
+   "wh.manual": 1.8,
+   "wh.lifter": 1.6,
+   "ge.smoke": 1.4,
+   "wh.driver": 1.4,
+   "ge.family": 1.6
+  },
+  "where": {
+   "spinelow": 0.65,
+   "lower-back": 0.6,
+   "sacrum": 0.3,
+   "gluteal-maximus": 0.18
+  },
+  "f": {
+   "ti.new": 0.8,
+   "ti.weeks": 0.18,
+   "ti.long": 0.02,
+   "ti.before": 0.5,
+   "ti.improving": 0.35,
+   "ti.night": 0.33,
+   "on.lift": 0.62,
+   "on.sudden": 0.22,
+   "on.pop": 0.22,
+   "on.twist": 0.15,
+   "on.gradual": 0.06,
+   "on.woke": 0.1,
+   "wo.cough": 0.72,
+   "wo.bend": 0.9,
+   "wo.sit": 0.85,
+   "wo.risechair": 0.78,
+   "wo.socks": 0.8,
+   "wo.stand": 0.3,
+   "wo.arch": 0.3,
+   "be.lie": 0.58,
+   "be.standwalk": 0.33,
+   "be.move": 0.22,
+   "sp.deep": 0.6,
+   "sp.both": 0.42,
+   "sp.buttock": 0.42,
+   "sp.belowknee": 0.06,
+   "fe.sharp": 0.7,
+   "fe.severe": 0.55,
+   "fe.cramp": 0.32,
+   "si.shape": 0.25,
+   "si.short": 0.72,
+   "si.legraise": 0.15,
+   "ge.bladder": 0.005
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "The outer ring of a disc was strained, often in one lift. It can hurt fiercely for some days, and in most people it settles over weeks without an operation.",
+  "time": [
+   3,
+   12
+  ],
+  "helps": [
+   [
+    "watch",
+    0.5,
+    "moderate"
+   ],
+   [
+    "teach",
+    0.4,
+    "moderate"
+   ],
+   [
+    "load_less",
+    0.4,
+    "moderate"
+   ],
+   [
+    "walk",
+    0.3,
+    "moderate"
+   ],
+   [
+    "direction",
+    0.3,
+    "moderate"
+   ],
+   [
+    "antiinf",
+    0.25,
+    "moderate"
+   ],
+   [
+    "heat",
+    0.25,
+    "weak"
+   ],
+   [
+    "load_plan",
+    0.35,
+    "moderate"
+   ],
+   [
+    "strong_slow",
+    0.3,
+    "weak"
+   ],
+   [
+    "traction",
+    0.0,
+    "against"
+   ],
+   [
+    "brace",
+    0.0,
+    "weak"
+   ],
+   [
+    "injection",
+    0.05,
+    "weak"
+   ],
+   [
+    "surgery",
+    0.0,
+    "against"
+   ]
+  ],
+  "avoid": [
+   "Lifting from the floor in the first weeks",
+   "Long car rides and deep sofas in the first days"
+  ],
+  "knock": [
+   [
+    "mus:multifidus_lumborum",
+    "weak",
+    0.4,
+    "moderate"
+   ],
+   [
+    "nrv:l5",
+    "sore",
+    0.2,
+    "moderate"
+   ],
+   [
+    "lb_disc",
+    "raises",
+    0.3,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "lb_acute",
+   "lb_strain_es",
+   "lb_lock",
+   "Lumbar radiculopathy"
+  ],
+  "src": [
+   [
+    "Low back pain of disc, sacroiliac joint, or facet joint origin: a diagnostic accuracy systematic review, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/37096189/"
+   ],
+   [
+    "The clinical course of acute, subacute and persistent low back pain: a systematic review and meta-analysis, 2024",
+    "https://pubmed.ncbi.nlm.nih.gov/38253366/"
+   ]
+  ]
+ },
+ {
+  "id": "lb_facet",
+  "n": "Sore small joints of the low back",
+  "med": "Lumbar facet joint pain",
+  "area": "lowback",
+  "st": [
+   "jnt:lumbar_facet",
+   "mus:multifidus_lumborum"
+  ],
+  "kind": "joint",
+  "freq": 40,
+  "who": {
+   "child": 0.02,
+   "teen": 0.2,
+   "young": 0.4,
+   "mid": 0.9,
+   "fifty": 1.5,
+   "old": 1.6,
+   "f": 1.1
+  },
+  "risk": {
+   "ge.heavy": 1.2,
+   "wh.manual": 1.2,
+   "ge.menopause": 1.2
+  },
+  "where": {
+   "lower-back": 0.8,
+   "spinelow": 0.25,
+   "sacrum": 0.25,
+   "gluteal-maximus": 0.28,
+   "hamstring-biceps-femoris": 0.1
+  },
+  "f": {
+   "wo.arch": 0.65,
+   "wo.twisttrunk": 0.6,
+   "wo.rollbed": 0.45,
+   "wo.stand": 0.48,
+   "wo.risechair": 0.45,
+   "wo.sit": 0.25,
+   "wo.bend": 0.25,
+   "wo.cough": 0.06,
+   "wo.walk": 0.25,
+   "be.sitbend": 0.36,
+   "be.move": 0.5,
+   "be.lie": 0.3,
+   "on.gradual": 0.68,
+   "on.lift": 0.06,
+   "on.sudden": 0.13,
+   "on.twist": 0.12,
+   "ti.new": 0.1,
+   "ti.weeks": 0.25,
+   "ti.long": 0.65,
+   "ti.mornshort": 0.55,
+   "ti.warmsup": 0.45,
+   "ti.comesgoes": 0.5,
+   "ti.night": 0.12,
+   "sp.finger": 0.42,
+   "sp.both": 0.28,
+   "sp.buttock": 0.48,
+   "sp.outerthigh": 0.22,
+   "sp.backthigh": 0.22,
+   "sp.belowknee": 0.04,
+   "fe.ache": 0.7,
+   "fe.sharp": 0.45,
+   "fe.stiff": 0.6,
+   "si.jointline": 0.4,
+   "si.short": 0.38
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "The small joints at the back of the spine are irritated, mostly on one side. They dislike arching and turning, and they usually feel better with regular movement.",
+  "time": [
+   4,
+   30
+  ],
+  "helps": [
+   [
+    "range",
+    0.35,
+    "weak"
+   ],
+   [
+    "strong_slow",
+    0.4,
+    "moderate"
+   ],
+   [
+    "control",
+    0.35,
+    "moderate"
+   ],
+   [
+    "manip",
+    0.25,
+    "weak"
+   ],
+   [
+    "mobil_hands",
+    0.25,
+    "weak"
+   ],
+   [
+    "walk",
+    0.3,
+    "moderate"
+   ],
+   [
+    "teach",
+    0.3,
+    "moderate"
+   ],
+   [
+    "heat",
+    0.2,
+    "weak"
+   ],
+   [
+    "antiinf",
+    0.2,
+    "weak"
+   ],
+   [
+    "injection",
+    0.1,
+    "weak"
+   ],
+   [
+    "brace",
+    0.0,
+    "against"
+   ]
+  ],
+  "avoid": [
+   "Many repeated arches on a sore day"
+  ],
+  "knock": [
+   [
+    "mus:multifidus_lumborum",
+    "weak",
+    0.35,
+    "moderate"
+   ],
+   [
+    "mus:iliocostalis_lumborum",
+    "tight",
+    0.3,
+    "weak"
+   ],
+   [
+    "jnt:hip",
+    "stiff",
+    0.15,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "lb_ext",
+   "lb_si",
+   "lb_disc",
+   "lb_morning"
+  ],
+  "src": [
+   [
+    "Low back pain of disc, sacroiliac joint, or facet joint origin: a diagnostic accuracy systematic review, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/37096189/"
+   ],
+   [
+    "Consensus practice guidelines on interventions for lumbar facet joint pain, 2020",
+    "https://pubmed.ncbi.nlm.nih.gov/32245841/"
+   ],
+   [
+    "Effect of radiofrequency denervation on pain intensity among patients with chronic low back pain: the MINT trials, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/28672319/"
+   ]
+  ]
+ },
+ {
+  "id": "lb_lock",
+  "n": "Locked back, stuck and crooked",
+  "med": "Acute locked back, lumbago with protective shift",
+  "area": "lowback",
+  "st": [
+   "jnt:lumbar_facet",
+   "mus:multifidus_lumborum",
+   "mus:quadratus_lumborum",
+   "mus:iliocostalis_lumborum"
+  ],
+  "kind": "joint",
+  "freq": 14,
+  "who": {
+   "child": 0.05,
+   "teen": 0.4,
+   "young": 1.2,
+   "mid": 1.45,
+   "fifty": 1.0,
+   "old": 0.5,
+   "f": 0.9
+  },
+  "risk": {
+   "wh.manual": 1.4,
+   "wh.desk": 1.1,
+   "wh.driver": 1.3
+  },
+  "where": {
+   "lower-back": 0.8,
+   "spinelow": 0.4,
+   "sacrum": 0.2,
+   "gluteal-maximus": 0.12
+  },
+  "f": {
+   "ti.new": 0.92,
+   "ti.weeks": 0.07,
+   "ti.long": 0.01,
+   "ti.before": 0.6,
+   "ti.improving": 0.55,
+   "on.sudden": 0.5,
+   "on.twist": 0.3,
+   "on.lift": 0.27,
+   "on.woke": 0.15,
+   "on.gradual": 0.03,
+   "on.load": 0.12,
+   "fe.catch": 0.7,
+   "fe.severe": 0.7,
+   "fe.sharp": 0.78,
+   "fe.cramp": 0.5,
+   "fe.stiff": 0.6,
+   "si.stuck": 0.5,
+   "si.short": 0.85,
+   "si.shape": 0.35,
+   "wo.everything": 0.5,
+   "wo.risechair": 0.82,
+   "wo.rollbed": 0.8,
+   "wo.arch": 0.72,
+   "wo.bend": 0.62,
+   "wo.socks": 0.75,
+   "wo.cough": 0.32,
+   "be.lie": 0.5,
+   "be.heat": 0.5,
+   "be.move": 0.3,
+   "sp.none": 0.65,
+   "sp.belowknee": 0.02,
+   "ge.fever": 0.01
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "A small joint got irritated and the muscles clamped down to protect it. It feels frightening, but the cramp usually lets go within days.",
+  "time": [
+   1,
+   3
+  ],
+  "helps": [
+   [
+    "watch",
+    0.6,
+    "moderate"
+   ],
+   [
+    "manip",
+    0.3,
+    "weak"
+   ],
+   [
+    "mobil_hands",
+    0.25,
+    "weak"
+   ],
+   [
+    "heat",
+    0.35,
+    "moderate"
+   ],
+   [
+    "range",
+    0.35,
+    "weak"
+   ],
+   [
+    "teach",
+    0.4,
+    "moderate"
+   ],
+   [
+    "walk",
+    0.25,
+    "weak"
+   ],
+   [
+    "antiinf",
+    0.25,
+    "moderate"
+   ],
+   [
+    "rest_short",
+    -0.1,
+    "moderate"
+   ],
+   [
+    "brace",
+    0.05,
+    "weak"
+   ],
+   [
+    "painkill",
+    0.0,
+    "against"
+   ]
+  ],
+  "avoid": [
+   "Forcing the back straight",
+   "Lying still all day"
+  ],
+  "knock": [
+   [
+    "mus:quadratus_lumborum",
+    "tight",
+    0.5,
+    "weak"
+   ],
+   [
+    "mus:multifidus_lumborum",
+    "weak",
+    0.3,
+    "moderate"
+   ],
+   [
+    "lb_repeat",
+    "raises",
+    0.3,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "lb_acute",
+   "lb_disc_new",
+   "lb_facet"
+  ],
+  "src": [
+   [
+    "Superficial heat or cold for low back pain, Cochrane review, 2006",
+    "https://pubmed.ncbi.nlm.nih.gov/16437495/"
+   ],
+   [
+    "Noninvasive treatments for acute, subacute, and chronic low back pain: guideline from the American College of Physicians, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/28192789/"
+   ]
+  ]
+ },
+ {
+  "id": "lb_si",
+  "n": "Sore joint at the pelvis back",
+  "med": "Sacroiliac joint pain",
+  "area": "lowback",
+  "st": [
+   "jnt:sacroiliac",
+   "lig:posterior_sacroiliac",
+   "mus:gluteus_maximus",
+   "mus:multifidus_lumborum"
+  ],
+  "kind": "joint",
+  "freq": 30,
+  "who": {
+   "child": 0.05,
+   "teen": 0.4,
+   "young": 1.1,
+   "mid": 1.2,
+   "fifty": 1.0,
+   "old": 1.0,
+   "f": 1.5
+  },
+  "risk": {
+   "ge.pregnant": 2.5,
+   "ge.postbirth": 4,
+   "on.surgery": 2,
+   "wh.runner": 1.2
+  },
+  "where": {
+   "sacrum": 0.85,
+   "gluteal-maximus": 0.42,
+   "lower-back": 0.18,
+   "groin": 0.1,
+   "hamstring-biceps-femoris": 0.1
+  },
+  "f": {
+   "sp.finger": 0.55,
+   "sp.both": 0.12,
+   "sp.buttock": 0.7,
+   "sp.groin": 0.2,
+   "sp.backthigh": 0.32,
+   "sp.belowknee": 0.08,
+   "wo.oneleg": 0.45,
+   "wo.stairsup": 0.4,
+   "wo.rollbed": 0.6,
+   "wo.risechair": 0.58,
+   "wo.car": 0.42,
+   "wo.stand": 0.42,
+   "wo.walk": 0.35,
+   "wo.sit": 0.38,
+   "wo.bend": 0.3,
+   "wo.arch": 0.28,
+   "wo.crosslegs": 0.25,
+   "wo.cough": 0.06,
+   "on.gradual": 0.48,
+   "on.fall": 0.2,
+   "on.twist": 0.14,
+   "on.lift": 0.1,
+   "on.sudden": 0.1,
+   "ti.new": 0.1,
+   "ti.weeks": 0.3,
+   "ti.long": 0.6,
+   "ti.mornshort": 0.35,
+   "ti.mornlong": 0.07,
+   "ti.nightturn": 0.42,
+   "fe.sharp": 0.5,
+   "si.bony": 0.4,
+   "si.jointline": 0.55,
+   "be.support": 0.22
+  },
+  "tests": [
+   {
+    "t": "Three or more of five pressure tests on the joint hurt",
+    "x": "clinic",
+    "sens": 0.79,
+    "spec": 0.63,
+    "src": 0
+   },
+   {
+    "t": "No pain in the middle of the low back",
+    "x": "self",
+    "sens": 0.79,
+    "spec": 0.68,
+    "src": 1
+   }
+  ],
+  "urgent": 0,
+  "why": "The joint between the spine and the pelvis is irritated and dislikes loads on one leg. It does not slip out of place, and stronger hip and trunk muscles usually help.",
+  "time": [
+   4,
+   30
+  ],
+  "helps": [
+   [
+    "strong_slow",
+    0.35,
+    "moderate"
+   ],
+   [
+    "control",
+    0.35,
+    "moderate"
+   ],
+   [
+    "load_plan",
+    0.3,
+    "weak"
+   ],
+   [
+    "teach",
+    0.3,
+    "moderate"
+   ],
+   [
+    "manip",
+    0.2,
+    "weak"
+   ],
+   [
+    "mobil_hands",
+    0.2,
+    "weak"
+   ],
+   [
+    "brace",
+    0.2,
+    "weak"
+   ],
+   [
+    "antiinf",
+    0.2,
+    "weak"
+   ],
+   [
+    "injection",
+    0.15,
+    "weak"
+   ],
+   [
+    "surgery",
+    0.05,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Long standing on one leg",
+   "Uneven jumps and lunges on a sore day"
+  ],
+  "knock": [
+   [
+    "mus:gluteus_medius",
+    "weak",
+    0.3,
+    "weak"
+   ],
+   [
+    "mus:gluteus_maximus",
+    "weak",
+    0.3,
+    "weak"
+   ],
+   [
+    "mus:multifidus_lumborum",
+    "weak",
+    0.25,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "lb_facet",
+   "lb_axspa",
+   "lb_disc",
+   "Deep gluteal syndrome"
+  ],
+  "src": [
+   [
+    "Diagnostic accuracy of clusters of pain provocation tests for detecting sacroiliac joint pain: meta-analysis, 2021",
+    "https://pubmed.ncbi.nlm.nih.gov/34210160/"
+   ],
+   [
+    "Low back pain of disc, sacroiliac joint, or facet joint origin: a diagnostic accuracy systematic review, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/37096189/"
+   ],
+   [
+    "Effect of radiofrequency denervation on pain intensity among patients with chronic low back pain: the MINT trials, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/28672319/"
+   ]
+  ]
+ },
+ {
+  "id": "lb_modic",
+  "n": "Irritated bone beside a disc",
+  "med": "Active endplate changes, Modic type 1",
+  "area": "lowback",
+  "st": [
+   "bon:lumbar_vertebra",
+   "dsc:l5s1",
+   "dsc:l4l5"
+  ],
+  "kind": "disc",
+  "freq": 6,
+  "who": {
+   "child": 0.02,
+   "teen": 0.1,
+   "young": 0.7,
+   "mid": 1.5,
+   "fifty": 1.4,
+   "old": 0.7
+  },
+  "risk": {
+   "wh.manual": 1.6,
+   "ge.smoke": 1.6,
+   "ge.heavy": 1.3,
+   "on.surgery": 1.6
+  },
+  "where": {
+   "spinelow": 0.72,
+   "lower-back": 0.55,
+   "sacrum": 0.3
+  },
+  "f": {
+   "ti.long": 0.92,
+   "ti.weeks": 0.07,
+   "ti.new": 0.01,
+   "ti.night": 0.5,
+   "ti.mornlong": 0.4,
+   "ti.mornshort": 0.4,
+   "ti.constant": 0.42,
+   "ti.comesgoes": 0.15,
+   "ti.nextday": 0.6,
+   "ti.worsening": 0.25,
+   "ti.improving": 0.06,
+   "on.gradual": 0.62,
+   "on.lift": 0.15,
+   "sp.deep": 0.75,
+   "sp.both": 0.45,
+   "sp.finger": 0.2,
+   "sp.buttock": 0.3,
+   "sp.belowknee": 0.06,
+   "wo.bend": 0.65,
+   "wo.lift": 0.7,
+   "wo.arch": 0.5,
+   "wo.sit": 0.55,
+   "wo.stand": 0.52,
+   "wo.cough": 0.25,
+   "wo.run": 0.28,
+   "be.lie": 0.4,
+   "be.antiinf": 0.42,
+   "be.move": 0.25,
+   "be.standwalk": 0.2,
+   "fe.ache": 0.85,
+   "fe.severe": 0.3,
+   "ge.fever": 0.01,
+   "ge.sleepbad": 0.5
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "The bone next to a worn disc is irritated, which often gives deep pain at night and in the morning. It tends to calm down slowly, over months.",
+  "time": [
+   16,
+   78
+  ],
+  "helps": [
+   [
+    "load_plan",
+    0.3,
+    "expert"
+   ],
+   [
+    "strong_slow",
+    0.3,
+    "weak"
+   ],
+   [
+    "walk",
+    0.25,
+    "weak"
+   ],
+   [
+    "teach",
+    0.3,
+    "weak"
+   ],
+   [
+    "antiinf",
+    0.3,
+    "weak"
+   ],
+   [
+    "smoke_stop",
+    0.15,
+    "weak"
+   ],
+   [
+    "injection",
+    0.15,
+    "weak"
+   ],
+   [
+    "medicine",
+    0.05,
+    "moderate"
+   ],
+   [
+    "surgery",
+    0.1,
+    "weak"
+   ],
+   [
+    "brace",
+    0.05,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Heavy lifting and hard landings while nights are bad"
+  ],
+  "knock": [
+   [
+    "mus:multifidus_lumborum",
+    "weak",
+    0.4,
+    "moderate"
+   ],
+   [
+    "dsc:l5s1",
+    "stiff",
+    0.4,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "lb_disc",
+   "lb_axspa",
+   "lb_infect"
+  ],
+  "src": [
+   [
+    "Efficacy of antibiotic treatment in chronic low back pain and Modic changes (AIM study), 2019",
+    "https://pubmed.ncbi.nlm.nih.gov/31619437/"
+   ],
+   [
+    "Low back pain of disc, sacroiliac joint, or facet joint origin: a diagnostic accuracy systematic review, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/37096189/"
+   ]
+  ]
+ }
+]

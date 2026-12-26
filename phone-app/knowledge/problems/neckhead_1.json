@@ -1,0 +1,2169 @@
+[
+ {
+  "id": "nk_ordinary_new",
+  "n": "Ordinary neck pain, new",
+  "med": "Acute non-specific neck pain with stiffness",
+  "area": "neck",
+  "st": [
+   "jnt:cervical_facet",
+   "mus:levator_scapulae",
+   "mus:semispinalis_colli",
+   "mus:descending_part_of_trapezius"
+  ],
+  "kind": "joint",
+  "freq": 170,
+  "who": {
+   "child": 0.1,
+   "teen": 0.6,
+   "young": 1.15,
+   "mid": 1.2,
+   "fifty": 1.05,
+   "old": 0.7,
+   "f": 1.15
+  },
+  "risk": {
+   "wh.desk": 1.2,
+   "ge.smoke": 1.2,
+   "wh.driver": 1.2
+  },
+  "where": {
+   "neck:back": 0.8,
+   "trapezius": 0.38,
+   "skullbase": 0.16,
+   "trap-upper": 0.14
+  },
+  "f": {
+   "wo.turnneck": 0.72,
+   "wo.lookup": 0.36,
+   "wo.lookdown": 0.38,
+   "wo.sit": 0.28,
+   "wo.everything": 0.1,
+   "wo.rollbed": 0.2,
+   "si.short": 0.5,
+   "si.stuck": 0.13,
+   "si.fullfree": 0.36,
+   "si.muscle": 0.42,
+   "sp.head": 0.15,
+   "sp.shoulderblade": 0.15,
+   "sp.shoulder": 0.14,
+   "sp.upperarm": 0.05,
+   "sp.belowelbow": 0.03,
+   "fe.ache": 0.66,
+   "fe.stiff": 0.6,
+   "fe.tight": 0.5,
+   "fe.sharp": 0.32,
+   "fe.tingle": 0.05,
+   "fe.numb": 0.03,
+   "fe.severe": 0.1,
+   "on.woke": 0.2,
+   "on.posture": 0.24,
+   "on.sudden": 0.18,
+   "on.gradual": 0.28,
+   "on.fall": 0.03,
+   "ti.new": 0.55,
+   "ti.weeks": 0.41,
+   "ti.long": 0.04,
+   "ti.before": 0.5,
+   "ti.improving": 0.4,
+   "ti.worsening": 0.08,
+   "be.heat": 0.4,
+   "be.move": 0.36
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "The joints and muscles at the back of the neck are irritated and guard the movement. No single damaged part can be found in most people, and that is normal.",
+  "time": [
+   2,
+   8
+  ],
+  "helps": [
+   [
+    "teach",
+    0.45,
+    "moderate"
+   ],
+   [
+    "range",
+    0.5,
+    "moderate"
+   ],
+   [
+    "watch",
+    0.4,
+    "moderate"
+   ],
+   [
+    "manip",
+    0.35,
+    "moderate"
+   ],
+   [
+    "mobil_hands",
+    0.35,
+    "moderate"
+   ],
+   [
+    "strong_light",
+    0.3,
+    "weak"
+   ],
+   [
+    "antiinf",
+    0.25,
+    "weak"
+   ],
+   [
+    "painkill",
+    0.12,
+    "weak"
+   ],
+   [
+    "heat",
+    0.2,
+    "weak"
+   ],
+   [
+    "massage_hands",
+    0.15,
+    "weak"
+   ],
+   [
+    "brace",
+    -0.1,
+    "weak"
+   ],
+   [
+    "tape",
+    0.05,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Resting in a collar",
+   "Pushing hard into the sharp pain"
+  ],
+  "knock": [
+   [
+    "mus:longus_colli",
+    "weak",
+    0.25,
+    "moderate"
+   ],
+   [
+    "mus:descending_part_of_trapezius",
+    "tight",
+    0.35,
+    "moderate"
+   ],
+   [
+    "nk_ordinary_long",
+    "raises",
+    0.35,
+    "moderate"
+   ],
+   [
+    "hd_neck",
+    "raises",
+    0.15,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "nk_wry",
+   "nk_facet",
+   "nk_ordinary_long",
+   "nk_desk"
+  ],
+  "src": [
+   [
+    "Neck Pain: Revision 2017, clinical practice guidelines, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/28666405/"
+   ],
+   [
+    "Prognosis of acute idiopathic neck pain is poor, meta-analysis, 2011",
+    "https://pubmed.ncbi.nlm.nih.gov/21458776/"
+   ],
+   [
+    "Spinal manipulation, medication, or home exercise with advice for acute and subacute neck pain, 2012",
+    "https://pubmed.ncbi.nlm.nih.gov/22213489/"
+   ]
+  ]
+ },
+ {
+  "id": "nk_ordinary_long",
+  "n": "Long-lasting ordinary neck pain",
+  "med": "Chronic non-specific neck pain",
+  "area": "neck",
+  "st": [
+   "mus:longus_colli",
+   "mus:longus_capitis",
+   "mus:multifidus_colli",
+   "mus:semispinalis_colli",
+   "jnt:cervical_facet"
+  ],
+  "kind": "pain-system",
+  "freq": 175,
+  "who": {
+   "child": 0.02,
+   "teen": 0.35,
+   "young": 0.85,
+   "mid": 1.25,
+   "fifty": 1.3,
+   "old": 0.9,
+   "f": 1.25
+  },
+  "risk": {
+   "ge.smoke": 1.3,
+   "wh.inactive": 1.3,
+   "wh.desk": 1.2,
+   "ge.heavy": 1.15
+  },
+  "where": {
+   "neck:back": 0.8,
+   "trapezius": 0.5,
+   "trap-upper": 0.22,
+   "skullbase": 0.2
+  },
+  "f": {
+   "wo.turnneck": 0.55,
+   "wo.lookup": 0.36,
+   "wo.lookdown": 0.5,
+   "wo.sit": 0.44,
+   "wo.type": 0.26,
+   "wo.lift": 0.3,
+   "si.short": 0.36,
+   "si.stuck": 0.09,
+   "si.fullfree": 0.48,
+   "si.muscle": 0.55,
+   "si.jointline": 0.18,
+   "sp.head": 0.32,
+   "sp.shoulderblade": 0.2,
+   "sp.shoulder": 0.2,
+   "sp.wide": 0.52,
+   "sp.both": 0.5,
+   "sp.belowelbow": 0.05,
+   "fe.ache": 0.75,
+   "fe.stiff": 0.52,
+   "fe.tight": 0.58,
+   "fe.heavy": 0.22,
+   "fe.sharp": 0.2,
+   "fe.tingle": 0.1,
+   "on.gradual": 0.6,
+   "on.fall": 0.08,
+   "on.sudden": 0.08,
+   "ti.new": 0.0,
+   "ti.weeks": 0.04,
+   "ti.long": 0.96,
+   "ti.comesgoes": 0.5,
+   "ti.stress": 0.42,
+   "ti.improving": 0.07,
+   "ge.sleepbad": 0.44,
+   "ge.stress": 0.42,
+   "ge.tired": 0.2
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "The neck stayed sensitive after the first strain, and the deep neck muscles tire early. Pain at this stage says more about sensitivity than about damage.",
+  "time": [
+   8,
+   52
+  ],
+  "helps": [
+   [
+    "strong_slow",
+    0.5,
+    "moderate"
+   ],
+   [
+    "endur",
+    0.45,
+    "moderate"
+   ],
+   [
+    "control",
+    0.4,
+    "moderate"
+   ],
+   [
+    "mobil_hands",
+    0.3,
+    "moderate"
+   ],
+   [
+    "manip",
+    0.3,
+    "moderate"
+   ],
+   [
+    "needle",
+    0.2,
+    "weak"
+   ],
+   [
+    "teach",
+    0.35,
+    "weak"
+   ],
+   [
+    "talk",
+    0.3,
+    "moderate"
+   ],
+   [
+    "aerobic",
+    0.3,
+    "weak"
+   ],
+   [
+    "sleep",
+    0.3,
+    "weak"
+   ],
+   [
+    "stretch",
+    0.05,
+    "moderate"
+   ],
+   [
+    "massage_hands",
+    0.08,
+    "moderate"
+   ],
+   [
+    "setup",
+    0.1,
+    "weak"
+   ],
+   [
+    "traction",
+    0.1,
+    "weak"
+   ],
+   [
+    "tape",
+    0.05,
+    "weak"
+   ],
+   [
+    "brace",
+    -0.2,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Waiting for zero pain before moving",
+   "A collar"
+  ],
+  "knock": [
+   [
+    "mus:longus_colli",
+    "weak",
+    0.5,
+    "moderate"
+   ],
+   [
+    "mus:longus_capitis",
+    "weak",
+    0.45,
+    "moderate"
+   ],
+   [
+    "mus:sternocleidomastoid",
+    "overload",
+    0.4,
+    "moderate"
+   ],
+   [
+    "mus:descending_part_of_trapezius",
+    "sore",
+    0.4,
+    "moderate"
+   ],
+   [
+    "hd_neck",
+    "raises",
+    0.25,
+    "moderate"
+   ],
+   [
+    "hd_tension_daily",
+    "raises",
+    0.2,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "nk_facet",
+   "nk_trapezius",
+   "nk_worn",
+   "nk_desk"
+  ],
+  "src": [
+   [
+    "Neck Pain: Revision 2017, clinical practice guidelines, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/28666405/"
+   ],
+   [
+    "Exercises for mechanical neck disorders, Cochrane review, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/25629215/"
+   ],
+   [
+    "Massage for neck pain, Cochrane review, 2024",
+    "https://pubmed.ncbi.nlm.nih.gov/38415786/"
+   ]
+  ]
+ },
+ {
+  "id": "nk_desk",
+  "n": "Neck ache from desk or phone",
+  "med": "Work-related neck pain, posture-provoked",
+  "area": "neck",
+  "st": [
+   "mus:descending_part_of_trapezius",
+   "mus:semispinalis_colli",
+   "mus:splenius_capitis",
+   "mus:levator_scapulae"
+  ],
+  "kind": "muscle",
+  "freq": 85,
+  "who": {
+   "child": 0.05,
+   "teen": 1.0,
+   "young": 1.5,
+   "mid": 1.35,
+   "fifty": 0.85,
+   "old": 0.15,
+   "f": 1.25
+  },
+  "risk": {
+   "wh.desk": 2.1,
+   "wh.hands": 1.5,
+   "wh.driver": 1.4,
+   "wh.inactive": 1.2
+  },
+  "where": {
+   "trapezius": 0.62,
+   "neck:back": 0.68,
+   "trap-upper": 0.3,
+   "skullbase": 0.17
+  },
+  "f": {
+   "wo.sit": 0.7,
+   "wo.lookdown": 0.68,
+   "wo.type": 0.62,
+   "wo.turnneck": 0.27,
+   "wo.lookup": 0.14,
+   "wo.lift": 0.12,
+   "si.short": 0.14,
+   "si.stuck": 0.02,
+   "si.fullfree": 0.74,
+   "si.muscle": 0.65,
+   "sp.head": 0.2,
+   "sp.wide": 0.52,
+   "sp.both": 0.55,
+   "sp.belowelbow": 0.03,
+   "fe.ache": 0.7,
+   "fe.tight": 0.7,
+   "fe.heavy": 0.3,
+   "fe.sharp": 0.1,
+   "fe.stiff": 0.45,
+   "on.posture": 0.75,
+   "on.gradual": 0.6,
+   "on.repeat": 0.3,
+   "on.woke": 0.04,
+   "on.newgear": 0.1,
+   "on.fall": 0.01,
+   "ti.endday": 0.68,
+   "ti.worsewith": 0.65,
+   "ti.minutes": 0.45,
+   "ti.stress": 0.4,
+   "ti.night": 0.06,
+   "ti.weeks": 0.4,
+   "ti.long": 0.45,
+   "be.move": 0.68,
+   "be.rest": 0.42,
+   "be.stretch": 0.45
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "The muscles that hold the head get tired when they hold one position for hours. No posture is bad by itself, but staying in one too long is.",
+  "time": [
+   2,
+   12
+  ],
+  "helps": [
+   [
+    "strong_slow",
+    0.55,
+    "moderate"
+   ],
+   [
+    "strong_light",
+    0.45,
+    "moderate"
+   ],
+   [
+    "habit",
+    0.35,
+    "weak"
+   ],
+   [
+    "posture_vary",
+    0.3,
+    "weak"
+   ],
+   [
+    "walk",
+    0.25,
+    "weak"
+   ],
+   [
+    "setup",
+    0.12,
+    "weak"
+   ],
+   [
+    "teach",
+    0.25,
+    "weak"
+   ],
+   [
+    "stretch",
+    0.12,
+    "weak"
+   ],
+   [
+    "massage_hands",
+    0.1,
+    "weak"
+   ],
+   [
+    "tape",
+    0.05,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Sitting still for hours, even in a perfect position"
+  ],
+  "knock": [
+   [
+    "mus:descending_part_of_trapezius",
+    "overload",
+    0.45,
+    "moderate"
+   ],
+   [
+    "mus:semispinalis_colli",
+    "sore",
+    0.4,
+    "weak"
+   ],
+   [
+    "hd_tension_some",
+    "raises",
+    0.25,
+    "moderate"
+   ],
+   [
+    "nk_ordinary_long",
+    "raises",
+    0.3,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "nk_trapezius",
+   "nk_ordinary_long",
+   "hd_tension_some"
+  ],
+  "src": [
+   [
+    "The influence of exercise in office workers with chronic neck pain, meta-analysis, 2024",
+    "https://pubmed.ncbi.nlm.nih.gov/38219373/"
+   ],
+   [
+    "Effectiveness of ergonomic interventions on low back pain and neck pain, systematic review, 2010",
+    "https://pubmed.ncbi.nlm.nih.gov/20360197/"
+   ],
+   [
+    "Exercises for mechanical neck disorders, Cochrane review, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/25629215/"
+   ]
+  ]
+ },
+ {
+  "id": "nk_wry",
+  "n": "Stuck neck on waking",
+  "med": "Acute torticollis (wry neck, acute locked facet)",
+  "area": "neck",
+  "st": [
+   "jnt:cervical_facet",
+   "mus:levator_scapulae",
+   "mus:sternocleidomastoid",
+   "mus:splenius_colli"
+  ],
+  "kind": "joint",
+  "freq": 55,
+  "who": {
+   "child": 0.5,
+   "teen": 1.6,
+   "young": 1.7,
+   "mid": 1.1,
+   "fifty": 0.55,
+   "old": 0.2
+  },
+  "risk": {},
+  "where": {
+   "neck:back": 0.88,
+   "trapezius": 0.25,
+   "neck:front": 0.1,
+   "trap-upper": 0.15
+  },
+  "f": {
+   "wo.turnneck": 0.95,
+   "wo.lookup": 0.6,
+   "wo.lookdown": 0.45,
+   "wo.everything": 0.35,
+   "wo.rollbed": 0.45,
+   "wo.sit": 0.12,
+   "si.short": 0.93,
+   "si.stuck": 0.48,
+   "si.fullfree": 0.02,
+   "si.stretchhurt": 0.5,
+   "si.shape": 0.12,
+   "sp.none": 0.62,
+   "sp.head": 0.09,
+   "sp.shoulderblade": 0.22,
+   "sp.both": 0.04,
+   "sp.finger": 0.5,
+   "sp.belowelbow": 0.01,
+   "fe.sharp": 0.74,
+   "fe.severe": 0.36,
+   "fe.stiff": 0.72,
+   "fe.catch": 0.25,
+   "fe.tingle": 0.02,
+   "on.woke": 0.66,
+   "on.sudden": 0.36,
+   "on.gradual": 0.03,
+   "on.fall": 0.02,
+   "ti.new": 0.96,
+   "ti.weeks": 0.04,
+   "ti.long": 0.0,
+   "ti.before": 0.45,
+   "ti.improving": 0.5,
+   "ti.nightturn": 0.35,
+   "be.heat": 0.45,
+   "be.move": 0.2,
+   "ge.fever": 0.01
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "One small neck joint or its muscles cramp up after an odd sleeping position or quick turn. It feels alarming but nearly always loosens by itself.",
+  "time": [
+   1,
+   2
+  ],
+  "helps": [
+   [
+    "watch",
+    0.7,
+    "expert"
+   ],
+   [
+    "range",
+    0.5,
+    "expert"
+   ],
+   [
+    "heat",
+    0.35,
+    "expert"
+   ],
+   [
+    "mobil_hands",
+    0.35,
+    "weak"
+   ],
+   [
+    "manip",
+    0.3,
+    "weak"
+   ],
+   [
+    "antiinf",
+    0.3,
+    "expert"
+   ],
+   [
+    "painkill",
+    0.2,
+    "expert"
+   ],
+   [
+    "needle",
+    0.15,
+    "weak"
+   ],
+   [
+    "brace",
+    -0.1,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Forcing the head to the blocked side",
+   "Someone jerking the neck without training"
+  ],
+  "knock": [
+   [
+    "mus:sternocleidomastoid",
+    "tight",
+    0.5,
+    "weak"
+   ],
+   [
+    "mus:levator_scapulae",
+    "tight",
+    0.5,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "nk_ordinary_new",
+   "nk_facet",
+   "nk_child_lock",
+   "nk_dystonia"
+  ],
+  "src": [
+   [
+    "Neck Pain: Revision 2017, clinical practice guidelines, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/28666405/"
+   ]
+  ]
+ },
+ {
+  "id": "nk_facet",
+  "n": "Sore small neck joints",
+  "med": "Cervical facet joint pain",
+  "area": "neck",
+  "st": [
+   "jnt:cervical_facet",
+   "mus:multifidus_colli"
+  ],
+  "kind": "joint",
+  "freq": 75,
+  "who": {
+   "child": 0.02,
+   "teen": 0.2,
+   "young": 0.7,
+   "mid": 1.2,
+   "fifty": 1.4,
+   "old": 1.15,
+   "f": 1.1
+  },
+  "risk": {
+   "wh.contact": 1.3,
+   "wh.manual": 1.2
+  },
+  "where": {
+   "neck:back": 0.85,
+   "trapezius": 0.36,
+   "skullbase": 0.22,
+   "back-infraspinatus": 0.1,
+   "trap-upper": 0.18
+  },
+  "f": {
+   "wo.turnneck": 0.78,
+   "wo.lookup": 0.76,
+   "wo.lookdown": 0.2,
+   "wo.arch": 0.2,
+   "wo.overhead": 0.28,
+   "wo.press": 0.72,
+   "wo.sit": 0.18,
+   "si.jointline": 0.55,
+   "si.short": 0.55,
+   "si.stuck": 0.28,
+   "si.fullfree": 0.28,
+   "si.muscle": 0.2,
+   "sp.finger": 0.62,
+   "sp.both": 0.2,
+   "sp.head": 0.32,
+   "sp.shoulderblade": 0.36,
+   "sp.shoulder": 0.32,
+   "sp.belowelbow": 0.03,
+   "fe.sharp": 0.5,
+   "fe.ache": 0.62,
+   "fe.catch": 0.2,
+   "fe.click": 0.25,
+   "fe.tight": 0.3,
+   "on.fall": 0.25,
+   "on.gradual": 0.45,
+   "on.woke": 0.1,
+   "ti.new": 0.12,
+   "ti.weeks": 0.32,
+   "ti.long": 0.56,
+   "ti.mornshort": 0.45,
+   "ti.minutes": 0.45,
+   "be.lie": 0.35,
+   "be.heat": 0.32
+  },
+  "tests": [
+   {
+    "t": "Pressing on the small joints beside the spine brings on the known pain",
+    "x": "clinic",
+    "sens": 0.94,
+    "spec": 0.75,
+    "src": 0
+   },
+   {
+    "t": "Three signs together: stiff joint, tender joint and pain on looking up and turning",
+    "x": "clinic",
+    "sens": 0.79,
+    "spec": 0.84,
+    "src": 0
+   }
+  ],
+  "urgent": 0,
+  "why": "The small joints on one side of the neck are irritated and dislike being closed, as when you look up and turn. Scans often show nothing useful.",
+  "time": [
+   4,
+   26
+  ],
+  "helps": [
+   [
+    "mobil_hands",
+    0.35,
+    "moderate"
+   ],
+   [
+    "manip",
+    0.35,
+    "moderate"
+   ],
+   [
+    "strong_slow",
+    0.4,
+    "moderate"
+   ],
+   [
+    "range",
+    0.35,
+    "weak"
+   ],
+   [
+    "control",
+    0.35,
+    "moderate"
+   ],
+   [
+    "mobil_self",
+    0.3,
+    "weak"
+   ],
+   [
+    "heat",
+    0.15,
+    "weak"
+   ],
+   [
+    "injection",
+    0.1,
+    "weak"
+   ],
+   [
+    "massage_hands",
+    0.1,
+    "weak"
+   ],
+   [
+    "load_plan",
+    0.25,
+    "expert"
+   ]
+  ],
+  "avoid": [
+   "Long overhead work with the head tipped back while it is sore"
+  ],
+  "knock": [
+   [
+    "mus:multifidus_colli",
+    "weak",
+    0.4,
+    "moderate"
+   ],
+   [
+    "mus:longus_colli",
+    "weak",
+    0.35,
+    "moderate"
+   ],
+   [
+    "hd_neck",
+    "raises",
+    0.3,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "nk_disc",
+   "nk_levator",
+   "nk_worn",
+   "Cervical nerve root pain"
+  ],
+  "src": [
+   [
+    "Derivation of a clinical decision guide in the diagnosis of cervical facet joint pain, 2014",
+    "https://pubmed.ncbi.nlm.nih.gov/24662813/"
+   ],
+   [
+    "Neck Pain: Revision 2017, clinical practice guidelines, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/28666405/"
+   ],
+   [
+    "Manipulation and mobilisation for neck pain, Cochrane review, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/26397370/"
+   ]
+  ]
+ },
+ {
+  "id": "nk_disc",
+  "n": "Sore neck disc without arm nerve",
+  "med": "Cervical discogenic pain",
+  "area": "neck",
+  "st": [
+   "dsc:c5c6",
+   "dsc:c6c7",
+   "mus:multifidus_colli"
+  ],
+  "kind": "disc",
+  "freq": 35,
+  "who": {
+   "child": 0.0,
+   "teen": 0.1,
+   "young": 0.8,
+   "mid": 1.7,
+   "fifty": 1.3,
+   "old": 0.5
+  },
+  "risk": {
+   "ge.smoke": 1.4,
+   "wh.driver": 1.4,
+   "wh.manual": 1.3
+  },
+  "where": {
+   "neck:back": 0.68,
+   "trap-middle": 0.42,
+   "spinemid": 0.24,
+   "trap-upper": 0.34,
+   "trapezius": 0.28
+  },
+  "f": {
+   "wo.lookdown": 0.72,
+   "wo.sit": 0.58,
+   "wo.turnneck": 0.52,
+   "wo.lookup": 0.36,
+   "wo.cough": 0.3,
+   "wo.lift": 0.4,
+   "wo.press": 0.3,
+   "wo.type": 0.36,
+   "wo.rollbed": 0.25,
+   "si.jointline": 0.12,
+   "si.short": 0.45,
+   "si.fullfree": 0.32,
+   "sp.shoulderblade": 0.62,
+   "sp.deep": 0.62,
+   "sp.finger": 0.14,
+   "sp.wide": 0.55,
+   "sp.both": 0.38,
+   "sp.head": 0.18,
+   "sp.upperarm": 0.14,
+   "sp.belowelbow": 0.08,
+   "fe.ache": 0.76,
+   "fe.sharp": 0.35,
+   "fe.burn": 0.16,
+   "fe.tingle": 0.12,
+   "on.gradual": 0.48,
+   "on.lift": 0.16,
+   "on.sudden": 0.16,
+   "ti.long": 0.55,
+   "ti.worsewith": 0.5,
+   "ti.night": 0.24,
+   "be.lie": 0.52,
+   "be.support": 0.18,
+   "be.move": 0.25
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "A disc between two neck bones can be sore without touching a nerve. It usually hurts deep and dull, often between the shoulder blades, and calms down over months.",
+  "time": [
+   6,
+   40
+  ],
+  "helps": [
+   [
+    "teach",
+    0.35,
+    "expert"
+   ],
+   [
+    "strong_slow",
+    0.35,
+    "weak"
+   ],
+   [
+    "direction",
+    0.3,
+    "weak"
+   ],
+   [
+    "range",
+    0.3,
+    "weak"
+   ],
+   [
+    "posture_vary",
+    0.25,
+    "expert"
+   ],
+   [
+    "traction",
+    0.15,
+    "weak"
+   ],
+   [
+    "mobil_hands",
+    0.2,
+    "weak"
+   ],
+   [
+    "antiinf",
+    0.2,
+    "weak"
+   ],
+   [
+    "load_plan",
+    0.35,
+    "expert"
+   ],
+   [
+    "injection",
+    0.05,
+    "weak"
+   ],
+   [
+    "surgery",
+    0.05,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Long spells with the chin on the chest",
+   "Heavy overhead lifts in a flare"
+  ],
+  "knock": [
+   [
+    "mus:longus_colli",
+    "weak",
+    0.35,
+    "weak"
+   ],
+   [
+    "mus:rhomboid_major",
+    "sore",
+    0.4,
+    "weak"
+   ],
+   [
+    "jnt:thoracic_spine",
+    "stiff",
+    0.2,
+    "weak"
+   ]
+  ],
+  "alike": [
+   "nk_facet",
+   "Cervical nerve root pain C6 or C7",
+   "nk_ordinary_long",
+   "Pain between the shoulder blades"
+  ],
+  "src": [
+   [
+    "Neck Pain: Revision 2017, clinical practice guidelines, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/28666405/"
+   ]
+  ]
+ },
+ {
+  "id": "nk_worn",
+  "n": "Worn, stiff neck joints",
+  "med": "Cervical spondylosis (osteoarthritis of the neck)",
+  "area": "neck",
+  "st": [
+   "jnt:cervical_facet",
+   "dsc:c5c6",
+   "bon:cervical_vertebra"
+  ],
+  "kind": "cartilage",
+  "freq": 75,
+  "who": {
+   "child": 0.0,
+   "teen": 0.0,
+   "young": 0.07,
+   "mid": 0.6,
+   "fifty": 1.75,
+   "old": 2.35,
+   "f": 1.1
+  },
+  "risk": {
+   "wh.manual": 1.4,
+   "ge.smoke": 1.2
+  },
+  "where": {
+   "neck:back": 0.85,
+   "trapezius": 0.36,
+   "skullbase": 0.25,
+   "spinemid": 0.08
+  },
+  "f": {
+   "wo.turnneck": 0.76,
+   "wo.lookup": 0.62,
+   "wo.lookdown": 0.3,
+   "wo.overhead": 0.22,
+   "si.short": 0.82,
+   "si.stuck": 0.5,
+   "si.fullfree": 0.1,
+   "si.hump": 0.15,
+   "si.jointline": 0.3,
+   "si.muscle": 0.25,
+   "sp.head": 0.25,
+   "sp.shoulderblade": 0.16,
+   "sp.both": 0.6,
+   "sp.belowelbow": 0.06,
+   "sp.many": 0.25,
+   "fe.stiff": 0.82,
+   "fe.grind": 0.56,
+   "fe.click": 0.35,
+   "fe.ache": 0.66,
+   "fe.sharp": 0.2,
+   "fe.tight": 0.32,
+   "on.gradual": 0.82,
+   "on.woke": 0.06,
+   "on.fall": 0.04,
+   "on.sudden": 0.04,
+   "ti.new": 0.04,
+   "ti.long": 0.85,
+   "ti.mornshort": 0.6,
+   "ti.mornlong": 0.07,
+   "ti.weather": 0.36,
+   "ti.warmsup": 0.45,
+   "ti.comesgoes": 0.45,
+   "be.heat": 0.48,
+   "be.move": 0.42,
+   "ge.clumsy": 0.03
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "Neck joints and discs change with age, as skin does, and the neck turns less far. Many people with the same changes on a scan have no pain at all.",
+  "time": [
+   6,
+   52
+  ],
+  "helps": [
+   [
+    "range",
+    0.4,
+    "weak"
+   ],
+   [
+    "strong_slow",
+    0.45,
+    "moderate"
+   ],
+   [
+    "mobil_hands",
+    0.3,
+    "weak"
+   ],
+   [
+    "heat",
+    0.25,
+    "weak"
+   ],
+   [
+    "aerobic",
+    0.25,
+    "weak"
+   ],
+   [
+    "teach",
+    0.35,
+    "expert"
+   ],
+   [
+    "antiinf",
+    0.25,
+    "weak"
+   ],
+   [
+    "massage_hands",
+    0.1,
+    "weak"
+   ],
+   [
+    "brace",
+    -0.1,
+    "expert"
+   ],
+   [
+    "surgery",
+    0.05,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Giving up turning the head",
+   "Thrusts to the neck when bones are thin"
+  ],
+  "knock": [
+   [
+    "jnt:cervical_facet",
+    "stiff",
+    0.6,
+    "strong"
+   ],
+   [
+    "mus:multifidus_colli",
+    "weak",
+    0.35,
+    "weak"
+   ],
+   [
+    "nk_cord_slow",
+    "raises",
+    0.1,
+    "moderate"
+   ],
+   [
+    "Cervical nerve root pain",
+    "raises",
+    0.2,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "nk_facet",
+   "nk_ordinary_long",
+   "nk_cord_slow",
+   "nk_inflam"
+  ],
+  "src": [
+   [
+    "Neck Pain: Revision 2017, clinical practice guidelines, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/28666405/"
+   ],
+   [
+    "Exercises for mechanical neck disorders, Cochrane review, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/25629215/"
+   ]
+  ]
+ },
+ {
+  "id": "nk_whip_new",
+  "n": "Whiplash, first weeks",
+  "med": "Acute whiplash-associated disorder, grade I to II",
+  "area": "neck",
+  "st": [
+   "jnt:cervical_facet",
+   "lig:anterior_longitudinal",
+   "mus:sternocleidomastoid",
+   "mus:splenius_capitis",
+   "mus:longus_colli"
+  ],
+  "kind": "ligament",
+  "freq": 40,
+  "who": {
+   "child": 0.15,
+   "teen": 0.8,
+   "young": 1.6,
+   "mid": 1.2,
+   "fifty": 0.8,
+   "old": 0.4,
+   "f": 1.2
+  },
+  "risk": {
+   "wh.driver": 1.6,
+   "wh.contact": 1.8
+  },
+  "where": {
+   "neck:back": 0.88,
+   "trapezius": 0.45,
+   "skullbase": 0.3,
+   "trap-upper": 0.25,
+   "neck:front": 0.16
+  },
+  "f": {
+   "on.fall": 0.95,
+   "on.gradual": 0.02,
+   "on.woke": 0.08,
+   "on.posture": 0.01,
+   "on.pop": 0.05,
+   "wo.turnneck": 0.85,
+   "wo.lookup": 0.62,
+   "wo.lookdown": 0.56,
+   "wo.everything": 0.4,
+   "wo.lift": 0.35,
+   "wo.sit": 0.3,
+   "si.short": 0.72,
+   "si.stuck": 0.15,
+   "si.fullfree": 0.15,
+   "si.bony": 0.12,
+   "si.muscle": 0.55,
+   "si.numbpatch": 0.02,
+   "sp.head": 0.52,
+   "sp.shoulderblade": 0.3,
+   "sp.both": 0.62,
+   "sp.belowelbow": 0.05,
+   "fe.stiff": 0.78,
+   "fe.ache": 0.72,
+   "fe.sharp": 0.4,
+   "fe.severe": 0.22,
+   "fe.tingle": 0.1,
+   "fe.numb": 0.05,
+   "ti.new": 0.6,
+   "ti.weeks": 0.4,
+   "ti.long": 0.0,
+   "ti.night": 0.32,
+   "ge.headnew": 0.35,
+   "ge.dizzy": 0.2,
+   "ge.sleepbad": 0.42,
+   "ge.stress": 0.3
+  },
+  "tests": [
+   {
+    "t": "Safety check after a crash (Canadian C-spine rule): can you turn your head 45 degrees both ways, no high-risk facts",
+    "x": "clinic",
+    "sens": 1.0,
+    "spec": 0.43,
+    "src": 2
+   }
+  ],
+  "urgent": 0,
+  "why": "The head was thrown back and forth and the soft parts of the neck were strained. Moving gently from the start does better than resting it.",
+  "time": [
+   3,
+   14
+  ],
+  "helps": [
+   [
+    "teach",
+    0.4,
+    "moderate"
+   ],
+   [
+    "range",
+    0.5,
+    "moderate"
+   ],
+   [
+    "strong_light",
+    0.35,
+    "weak"
+   ],
+   [
+    "load_plan",
+    0.35,
+    "weak"
+   ],
+   [
+    "mobil_hands",
+    0.25,
+    "weak"
+   ],
+   [
+    "painkill",
+    0.2,
+    "weak"
+   ],
+   [
+    "antiinf",
+    0.2,
+    "weak"
+   ],
+   [
+    "manip",
+    0.1,
+    "weak"
+   ],
+   [
+    "rest_short",
+    -0.1,
+    "moderate"
+   ],
+   [
+    "brace",
+    -0.3,
+    "moderate"
+   ]
+  ],
+  "avoid": [
+   "A soft collar for days on end",
+   "Contact sport until the neck turns freely"
+  ],
+  "knock": [
+   [
+    "mus:longus_colli",
+    "weak",
+    0.45,
+    "moderate"
+   ],
+   [
+    "mus:sternocleidomastoid",
+    "sore",
+    0.45,
+    "weak"
+   ],
+   [
+    "hd_neck",
+    "raises",
+    0.35,
+    "moderate"
+   ],
+   [
+    "hd_neck_dizzy",
+    "raises",
+    0.2,
+    "moderate"
+   ],
+   [
+    "nk_whip_long",
+    "raises",
+    0.45,
+    "strong"
+   ],
+   [
+    "hd_concussion_new",
+    "raises",
+    0.15,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "nk_strain",
+   "nk_fracture",
+   "nk_whip_nerve",
+   "hd_concussion_new"
+  ],
+  "src": [
+   [
+    "Neck Pain: Revision 2017, clinical practice guidelines, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/28666405/"
+   ],
+   [
+    "Conservative management for acute whiplash associated disorder II, meta-analysis, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/26196127/"
+   ],
+   [
+    "The Canadian C-spine rule for radiography in alert and stable trauma patients, 2001",
+    "https://pubmed.ncbi.nlm.nih.gov/11597285/"
+   ]
+  ]
+ },
+ {
+  "id": "nk_whip_long",
+  "n": "Whiplash that lasts for months",
+  "med": "Chronic whiplash-associated disorder",
+  "area": "neck",
+  "st": [
+   "jnt:cervical_facet",
+   "mus:longus_colli",
+   "mus:multifidus_colli",
+   "mus:sternocleidomastoid"
+  ],
+  "kind": "pain-system",
+  "freq": 30,
+  "who": {
+   "child": 0.02,
+   "teen": 0.35,
+   "young": 1.2,
+   "mid": 1.5,
+   "fifty": 1.0,
+   "old": 0.4,
+   "f": 1.35
+  },
+  "risk": {
+   "wh.driver": 1.4
+  },
+  "where": {
+   "neck:back": 0.88,
+   "trapezius": 0.58,
+   "skullbase": 0.42,
+   "trap-upper": 0.38,
+   "head": 0.2
+  },
+  "f": {
+   "on.fall": 0.94,
+   "on.gradual": 0.03,
+   "on.posture": 0.02,
+   "wo.turnneck": 0.72,
+   "wo.lookup": 0.55,
+   "wo.lookdown": 0.58,
+   "wo.sit": 0.52,
+   "wo.lift": 0.52,
+   "wo.overhead": 0.36,
+   "wo.everything": 0.32,
+   "wo.touch": 0.12,
+   "si.short": 0.55,
+   "si.fullfree": 0.22,
+   "si.muscle": 0.55,
+   "sp.head": 0.6,
+   "sp.shoulderblade": 0.4,
+   "sp.wide": 0.66,
+   "sp.both": 0.66,
+   "sp.upperarm": 0.2,
+   "sp.belowelbow": 0.12,
+   "fe.stiff": 0.68,
+   "fe.tingle": 0.24,
+   "fe.heavy": 0.32,
+   "fe.severe": 0.22,
+   "ti.new": 0.0,
+   "ti.weeks": 0.03,
+   "ti.long": 0.97,
+   "ti.nextday": 0.52,
+   "ti.constant": 0.28,
+   "ti.improving": 0.08,
+   "ge.dizzy": 0.28,
+   "ge.sleepbad": 0.62,
+   "ge.stress": 0.55,
+   "ge.tired": 0.42
+  },
+  "tests": [],
+  "urgent": 1,
+  "why": "The neck healed but stayed over-sensitive, and the steadying muscles never got their strength back. Sleep, worry and pain often keep each other going.",
+  "time": [
+   12,
+   104
+  ],
+  "helps": [
+   [
+    "teach",
+    0.35,
+    "moderate"
+   ],
+   [
+    "strong_slow",
+    0.35,
+    "moderate"
+   ],
+   [
+    "control",
+    0.35,
+    "moderate"
+   ],
+   [
+    "load_plan",
+    0.35,
+    "weak"
+   ],
+   [
+    "talk",
+    0.35,
+    "moderate"
+   ],
+   [
+    "aerobic",
+    0.25,
+    "weak"
+   ],
+   [
+    "sleep",
+    0.3,
+    "weak"
+   ],
+   [
+    "mobil_hands",
+    0.15,
+    "weak"
+   ],
+   [
+    "needle",
+    0.05,
+    "moderate"
+   ],
+   [
+    "massage_hands",
+    0.08,
+    "weak"
+   ],
+   [
+    "manip",
+    0.1,
+    "weak"
+   ],
+   [
+    "brace",
+    -0.3,
+    "moderate"
+   ]
+  ],
+  "avoid": [
+   "Boom and bust days",
+   "Living in a collar"
+  ],
+  "knock": [
+   [
+    "mus:longus_colli",
+    "weak",
+    0.55,
+    "moderate"
+   ],
+   [
+    "mus:multifidus_colli",
+    "weak",
+    0.45,
+    "moderate"
+   ],
+   [
+    "sys:sleep",
+    "overload",
+    0.45,
+    "moderate"
+   ],
+   [
+    "hd_neck",
+    "raises",
+    0.4,
+    "moderate"
+   ],
+   [
+    "hd_neck_dizzy",
+    "raises",
+    0.25,
+    "moderate"
+   ],
+   [
+    "hd_jaw_muscle",
+    "raises",
+    0.2,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "nk_ordinary_long",
+   "hd_concussion_long",
+   "nk_facet",
+   "Fibromyalgia"
+  ],
+  "src": [
+   [
+    "Comprehensive physiotherapy exercise programme or advice for chronic whiplash (PROMISE), 2014",
+    "https://pubmed.ncbi.nlm.nih.gov/24703832/"
+   ],
+   [
+    "Course and prognostic factors of whiplash, systematic review, 2008",
+    "https://pubmed.ncbi.nlm.nih.gov/18407412/"
+   ],
+   [
+    "Neck Pain: Revision 2017, clinical practice guidelines, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/28666405/"
+   ]
+  ]
+ },
+ {
+  "id": "nk_trapezius",
+  "n": "Sore top-of-shoulder muscle",
+  "med": "Trapezius myalgia, upper fibres",
+  "area": "neck",
+  "st": [
+   "mus:descending_part_of_trapezius"
+  ],
+  "kind": "muscle",
+  "freq": 55,
+  "who": {
+   "child": 0.05,
+   "teen": 0.5,
+   "young": 1.25,
+   "mid": 1.35,
+   "fifty": 1.05,
+   "old": 0.4,
+   "f": 1.45
+  },
+  "risk": {
+   "wh.desk": 1.6,
+   "wh.hands": 1.8,
+   "wh.parent": 1.4,
+   "wh.stander": 1.1
+  },
+  "where": {
+   "trapezius": 0.95,
+   "trap-upper": 0.34,
+   "neck:back": 0.24
+  },
+  "f": {
+   "si.muscle": 0.88,
+   "si.fullfree": 0.8,
+   "si.short": 0.08,
+   "si.stuck": 0.01,
+   "si.jointline": 0.02,
+   "si.resist": 0.35,
+   "si.stretchhurt": 0.45,
+   "wo.press": 0.86,
+   "wo.turnneck": 0.2,
+   "wo.lookup": 0.06,
+   "wo.lookdown": 0.3,
+   "wo.type": 0.44,
+   "wo.sit": 0.4,
+   "wo.lift": 0.42,
+   "wo.overhead": 0.26,
+   "sp.head": 0.2,
+   "sp.shoulderblade": 0.1,
+   "sp.none": 0.55,
+   "sp.both": 0.6,
+   "sp.belowelbow": 0.02,
+   "fe.tight": 0.78,
+   "fe.knot": 0.64,
+   "fe.ache": 0.7,
+   "fe.sharp": 0.1,
+   "fe.heavy": 0.36,
+   "fe.burn": 0.2,
+   "on.gradual": 0.68,
+   "on.repeat": 0.45,
+   "on.posture": 0.42,
+   "ti.stress": 0.52,
+   "ti.endday": 0.56,
+   "ti.long": 0.62,
+   "be.press": 0.62,
+   "be.heat": 0.5,
+   "be.move": 0.42
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "The muscle that lifts the shoulder is overworked by long, low effort, such as typing or carrying. It gets sore and tired, not torn.",
+  "time": [
+   4,
+   14
+  ],
+  "helps": [
+   [
+    "strong_slow",
+    0.65,
+    "moderate"
+   ],
+   [
+    "strong_light",
+    0.4,
+    "moderate"
+   ],
+   [
+    "aerobic",
+    0.15,
+    "moderate"
+   ],
+   [
+    "habit",
+    0.3,
+    "weak"
+   ],
+   [
+    "heat",
+    0.2,
+    "weak"
+   ],
+   [
+    "press",
+    0.2,
+    "weak"
+   ],
+   [
+    "massage_hands",
+    0.15,
+    "weak"
+   ],
+   [
+    "needle",
+    0.2,
+    "weak"
+   ],
+   [
+    "relax",
+    0.2,
+    "weak"
+   ],
+   [
+    "setup",
+    0.12,
+    "weak"
+   ],
+   [
+    "tape",
+    0.08,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Carrying a heavy bag on the same shoulder every day while it is sore"
+  ],
+  "knock": [
+   [
+    "mus:levator_scapulae",
+    "overload",
+    0.35,
+    "weak"
+   ],
+   [
+    "mus:ascending_part_of_trapezius",
+    "weak",
+    0.25,
+    "weak"
+   ],
+   [
+    "hd_tension_some",
+    "raises",
+    0.25,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "nk_desk",
+   "nk_levator",
+   "nk_ordinary_long",
+   "Shoulder top joint pain"
+  ],
+  "src": [
+   [
+    "Effect of two contrasting types of physical exercise on chronic neck muscle pain, 2008",
+    "https://pubmed.ncbi.nlm.nih.gov/18163419/"
+   ],
+   [
+    "The influence of exercise in office workers with chronic neck pain, meta-analysis, 2024",
+    "https://pubmed.ncbi.nlm.nih.gov/38219373/"
+   ],
+   [
+    "Dry needling versus physical modalities for trigger points in neck pain, meta-analysis, 2025",
+    "https://pubmed.ncbi.nlm.nih.gov/41316611/"
+   ]
+  ]
+ },
+ {
+  "id": "nk_levator",
+  "n": "Sore neck-to-shoulder-blade muscle",
+  "med": "Levator scapulae myofascial pain",
+  "area": "neck",
+  "st": [
+   "mus:levator_scapulae"
+  ],
+  "kind": "muscle",
+  "freq": 25,
+  "who": {
+   "child": 0.05,
+   "teen": 0.6,
+   "young": 1.3,
+   "mid": 1.3,
+   "fifty": 1.0,
+   "old": 0.4,
+   "f": 1.2
+  },
+  "risk": {
+   "wh.desk": 1.4,
+   "wh.swimmer": 1.4,
+   "wh.parent": 1.4
+  },
+  "where": {
+   "trap-upper": 0.68,
+   "neck:back": 0.6,
+   "trapezius": 0.42,
+   "back-infraspinatus": 0.1
+  },
+  "f": {
+   "wo.turnneck": 0.7,
+   "wo.lookdown": 0.6,
+   "wo.lookup": 0.18,
+   "wo.lift": 0.36,
+   "wo.press": 0.82,
+   "wo.type": 0.3,
+   "wo.sit": 0.35,
+   "si.muscle": 0.84,
+   "si.stretchhurt": 0.7,
+   "si.resist": 0.36,
+   "si.jointline": 0.06,
+   "si.short": 0.36,
+   "si.stuck": 0.04,
+   "si.fullfree": 0.46,
+   "sp.shoulderblade": 0.6,
+   "sp.finger": 0.56,
+   "sp.both": 0.14,
+   "sp.head": 0.1,
+   "sp.belowelbow": 0.02,
+   "fe.tight": 0.66,
+   "fe.knot": 0.66,
+   "fe.sharp": 0.32,
+   "fe.stiff": 0.5,
+   "fe.tingle": 0.03,
+   "on.posture": 0.36,
+   "on.gradual": 0.45,
+   "on.woke": 0.18,
+   "on.load": 0.28,
+   "ti.new": 0.28,
+   "ti.weeks": 0.4,
+   "ti.before": 0.42,
+   "be.press": 0.55,
+   "be.stretch": 0.42,
+   "be.heat": 0.44
+  },
+  "tests": [],
+  "urgent": 0,
+  "why": "The strap from the neck to the inner corner of the shoulder blade is sore from holding, carrying or a twisted sleeping position.",
+  "time": [
+   2,
+   10
+  ],
+  "helps": [
+   [
+    "strong_slow",
+    0.45,
+    "moderate"
+   ],
+   [
+    "range",
+    0.35,
+    "weak"
+   ],
+   [
+    "stretch",
+    0.2,
+    "weak"
+   ],
+   [
+    "press",
+    0.25,
+    "weak"
+   ],
+   [
+    "massage_hands",
+    0.2,
+    "weak"
+   ],
+   [
+    "needle",
+    0.2,
+    "weak"
+   ],
+   [
+    "heat",
+    0.2,
+    "weak"
+   ],
+   [
+    "load_less",
+    0.3,
+    "expert"
+   ],
+   [
+    "tape",
+    0.05,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Pinning a phone between ear and shoulder"
+  ],
+  "knock": [
+   [
+    "mus:descending_part_of_trapezius",
+    "overload",
+    0.3,
+    "weak"
+   ],
+   [
+    "mus:rhomboid_minor",
+    "sore",
+    0.3,
+    "weak"
+   ],
+   [
+    "jnt:scapulothoracic",
+    "stiff",
+    0.15,
+    "expert"
+   ]
+  ],
+  "alike": [
+   "nk_trapezius",
+   "nk_facet",
+   "nk_wry",
+   "Dorsal scapular nerve irritation"
+  ],
+  "src": [
+   [
+    "Dry needling versus physical modalities for trigger points in neck pain, meta-analysis, 2025",
+    "https://pubmed.ncbi.nlm.nih.gov/41316611/"
+   ],
+   [
+    "Neck Pain: Revision 2017, clinical practice guidelines, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/28666405/"
+   ]
+  ]
+ },
+ {
+  "id": "nk_whip_nerve",
+  "n": "Whiplash with arm nerve signs",
+  "med": "Whiplash-associated disorder, grade III",
+  "area": "neck",
+  "st": [
+   "nrv:c6",
+   "nrv:c7",
+   "dsc:c5c6",
+   "jnt:cervical_facet"
+  ],
+  "kind": "nerve",
+  "freq": 3,
+  "who": {
+   "child": 0.05,
+   "teen": 0.5,
+   "young": 1.2,
+   "mid": 1.5,
+   "fifty": 1.2,
+   "old": 0.5
+  },
+  "risk": {
+   "wh.driver": 1.6,
+   "wh.contact": 2.0
+  },
+  "where": {
+   "neck:back": 0.75,
+   "trapezius": 0.35,
+   "forearm": 0.3,
+   "back-infraspinatus": 0.2,
+   "triceps": 0.2
+  },
+  "f": {
+   "on.fall": 0.95,
+   "on.gradual": 0.03,
+   "sp.belowelbow": 0.7,
+   "sp.upperarm": 0.58,
+   "sp.shoulderblade": 0.48,
+   "sp.head": 0.36,
+   "sp.thumbside": 0.3,
+   "sp.middle": 0.3,
+   "sp.littleside": 0.18,
+   "sp.both": 0.14,
+   "fe.tingle": 0.72,
+   "fe.numb": 0.52,
+   "fe.electric": 0.48,
+   "fe.weak": 0.45,
+   "fe.burn": 0.35,
+   "fe.severe": 0.36,
+   "si.numbpatch": 0.5,
+   "si.wktriceps": 0.24,
+   "si.wkgrip": 0.36,
+   "si.wkbiceps": 0.14,
+   "si.wkwrist": 0.18,
+   "si.necktilt": 0.45,
+   "si.short": 0.7,
+   "si.fullfree": 0.08,
+   "wo.turnneck": 0.8,
+   "wo.lookup": 0.72,
+   "wo.cough": 0.32,
+   "be.handhead": 0.22,
+   "ti.new": 0.45,
+   "ti.weeks": 0.4,
+   "ti.long": 0.15,
+   "ti.night": 0.48,
+   "ge.clumsy": 0.07
+  },
+  "tests": [],
+  "urgent": 2,
+  "why": "After the jolt, a nerve in the neck is pinched or swollen, so the arm tingles or feels weak. A doctor should check it before you train it.",
+  "time": [
+   6,
+   30
+  ],
+  "helps": [
+   [
+    "doctor",
+    0.8,
+    "expert"
+   ],
+   [
+    "teach",
+    0.35,
+    "expert"
+   ],
+   [
+    "range",
+    0.3,
+    "weak"
+   ],
+   [
+    "nerve_glide",
+    0.25,
+    "weak"
+   ],
+   [
+    "strong_light",
+    0.3,
+    "weak"
+   ],
+   [
+    "medicine",
+    0.2,
+    "weak"
+   ],
+   [
+    "manip",
+    -0.2,
+    "expert"
+   ],
+   [
+    "brace",
+    0.05,
+    "weak"
+   ],
+   [
+    "surgery",
+    0.2,
+    "weak"
+   ]
+  ],
+  "avoid": [
+   "Any thrust to the neck before it is checked",
+   "Lifting overhead with a weak arm"
+  ],
+  "knock": [
+   [
+    "nrv:c7",
+    "numb",
+    0.5,
+    "moderate"
+   ],
+   [
+    "nrv:c6",
+    "weak",
+    0.4,
+    "moderate"
+   ],
+   [
+    "nk_whip_long",
+    "raises",
+    0.55,
+    "moderate"
+   ]
+  ],
+  "alike": [
+   "nk_whip_new",
+   "Cervical nerve root pain C6 or C7",
+   "nk_fracture",
+   "nk_cord_sudden"
+  ],
+  "src": [
+   [
+    "Neck Pain: Revision 2017, clinical practice guidelines, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/28666405/"
+   ],
+   [
+    "Course and prognostic factors of whiplash, systematic review, 2008",
+    "https://pubmed.ncbi.nlm.nih.gov/18407412/"
+   ]
+  ]
+ }
+]

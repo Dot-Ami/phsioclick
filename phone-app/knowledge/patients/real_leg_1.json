@@ -1,0 +1,668 @@
+[
+ {
+  "id": "PMC12048112",
+  "title": "Plantar Fasciitis: An Autobiographical Case Report From the Perspective of an Athlete and Physician",
+  "year": 2025,
+  "lic": "CC BY",
+  "area": "foot",
+  "age": 44,
+  "sex": "m",
+  "who": [
+   "wh.runner",
+   "wh.cyclist"
+  ],
+  "where": {
+   "heel": 1,
+   "sole": 1,
+   "arch": 1
+  },
+  "side": "both",
+  "yes": [
+   "sp.both",
+   "on.newgear",
+   "on.gradual",
+   "ti.long",
+   "ti.worsening",
+   "wo.run",
+   "wo.firststeps",
+   "wo.stairsdown",
+   "wo.stand",
+   "wo.press",
+   "fe.ache",
+   "fe.tight",
+   "fe.severe",
+   "ti.nextday",
+   "ti.warmsup",
+   "si.swell"
+  ],
+  "no": [
+   "on.fall",
+   "be.rest",
+   "be.antiinf"
+  ],
+  "text": "A man in his forties who has run and cycled hard for thirty years bought a new pair of springy, stiff-plated racing shoes. After the first run the undersides of both feet were sore all over. He kept using them once or twice a week. Running downhill hurt his heels and pulled across the arch, and after one long hilly race his feet were puffy and hurt 8 out of 10. Over nine months it crept up until the first steps each morning hurt, standing at work hurt, and he could not run in any shoe. Each run begins very sore and loosens a little after ten minutes. Two weeks of complete rest and painkillers changed nothing. The sorest point is under the inner front part of the heel.",
+  "dx": "Plantar fasciitis, both feet",
+  "accept": [
+   "plantar fasciopathy",
+   "plantar heel pain",
+   "plantar fasciosis"
+  ],
+  "group": "overload pain under the heel",
+  "how": "physical exam and a clear course over two years",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "Cushioned supportive shoes, inserts, calf and foot loading, slow warm-ups and steady running instead of long rest. Mild after a year, pain-free after two.",
+  "weeks": 104
+ },
+ {
+  "id": "PMC11327842",
+  "title": "Comprehensive Management of Patellofemoral Pain Syndrome in a Recreational Long-Distance Runner: A Case Report",
+  "year": 2024,
+  "lic": "CC BY",
+  "area": "knee",
+  "age": 21,
+  "sex": "f",
+  "who": [
+   "wh.runner"
+  ],
+  "where": {
+   "kneecap": 1,
+   "knees": 1
+  },
+  "side": "both",
+  "yes": [
+   "sp.both",
+   "on.gradual",
+   "ti.long",
+   "wo.run",
+   "wo.stairsup",
+   "wo.risechair",
+   "wo.sit",
+   "wo.bentsit",
+   "wo.squat",
+   "be.rest",
+   "si.wkquad",
+   "sp.deep"
+  ],
+  "no": [
+   "on.fall",
+   "on.twist"
+  ],
+  "text": "A 21-year-old woman who runs long distances for fun has had aching behind both kneecaps for six months. It came on over about a month and she cannot remember any knock or twist. Running gets it up to 7 out of 10, and it is about 3 at rest. Climbing stairs, getting out of a chair, deep squats and sitting with bent knees for longer than half an hour all bring it on. It settles if she rests and keeps getting up to straighten her legs. Her legs feel weaker and less steady than they used to.",
+  "dx": "Patellofemoral pain syndrome",
+  "accept": [
+   "runner's knee",
+   "anterior knee pain",
+   "patellofemoral joint pain",
+   "chondromalacia patellae"
+  ],
+  "group": "pain from the kneecap joint",
+  "how": "physical exam and improvement with a planned exercise programme",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "Hip and thigh strengthening, balance work and guided return to running; pain, strength and joint sense improved clearly.",
+  "weeks": 6
+ },
+ {
+  "id": "PMC13537924",
+  "title": "Calcific Patellar Tendinopathy. A Case Report Integrating Diagnostic Ultrasound Throughout a Multi-Modal Treatment Approach",
+  "year": 2026,
+  "lic": "CC BY-NC",
+  "area": "knee",
+  "age": 46,
+  "sex": "f",
+  "who": [
+   "wh.lifter"
+  ],
+  "where": {
+   "kneebelow": 1,
+   "kneecap": 1
+  },
+  "side": "left",
+  "yes": [
+   "on.load",
+   "on.gradual",
+   "ti.weeks",
+   "wo.squat",
+   "wo.stairsup",
+   "wo.stairsdown",
+   "wo.run",
+   "wo.jump",
+   "wo.press",
+   "si.resist",
+   "si.tendon",
+   "si.wkquad",
+   "sp.finger",
+   "wo.stand"
+  ],
+  "no": [
+   "on.fall",
+   "on.twist",
+   "si.swell",
+   "fe.numb",
+   "fe.giveway",
+   "si.kneeloose",
+   "si.legraise",
+   "wo.bend"
+  ],
+  "text": "A 46-year-old woman who trains hard with weights added more squats to her week. Over the next six weeks a pain grew at the front of the left knee, now up to 7 out of 10. Squats, lunges, stairs, jogging and jumping all bring it on. There was no fall or twist. The knee is not swollen and does not feel loose. When she presses with a thumb right at the lower tip of the kneecap she finds the exact pain, and pushing the shin out against her hand hurts there too. When she squats she leans away from the left leg.",
+  "dx": "Calcific patellar tendinopathy with a partial tear",
+  "accept": [
+   "patellar tendinopathy",
+   "jumper's knee",
+   "patellar tendinitis",
+   "patellar tendinosis"
+  ],
+  "group": "pain from the tendon below the kneecap",
+  "how": "ultrasound, repeated over 11 months",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "Needling of the tendon under ultrasound, manual treatment and heavy slow strength work twice a week; squatting, jumping and jogging without pain at three months.",
+  "weeks": 12
+ },
+ {
+  "id": "PMC12129631",
+  "title": "Patellar Tendinopathy Responding to Spinal Treatment: A Case Report Using Mechanical Diagnosis and Therapy",
+  "year": 2025,
+  "lic": "CC BY-NC",
+  "area": "knee",
+  "age": 45,
+  "sex": "m",
+  "who": [
+   "wh.runner",
+   "wh.stander"
+  ],
+  "where": {
+   "kneecap": 1,
+   "kneebelow": 1
+  },
+  "side": "right",
+  "yes": [
+   "ti.long",
+   "ti.before",
+   "ti.comesgoes",
+   "wo.sit",
+   "wo.risechair",
+   "wo.squat",
+   "wo.run",
+   "ti.nextday",
+   "be.press",
+   "be.support",
+   "si.fullfree",
+   "wo.jump",
+   "wo.bendknee",
+   "ti.worsewith"
+  ],
+  "no": [
+   "on.fall",
+   "si.resist",
+   "si.swell",
+   "si.short",
+   "ti.constant"
+  ],
+  "text": "A 45-year-old fire security worker is training for a marathon, about 60 km a week. For a year he has had pain at the lower edge of the right kneecap, and he has had similar bouts for ten years. It hurts when he sits long, when he first walks after sitting, when he squats, on long or fast runs, and the morning after running. Massage, a strap under the kneecap and keeping the leg straight help. The knee bends and straightens fully and pushing against his hand does not hurt. He also gets low back pain now and then after heavy lifting. Oddly, ten slow press-ups with the hips left on the floor, arching the back, make his squats and hops on that leg hurt less straight away; curling up brings the pain back.",
+  "dx": "Knee pain referred from the lumbar spine (lumbar derangement)",
+  "accept": [
+   "referred pain from the low back",
+   "lumbar disc derangement with knee pain",
+   "lumbar radicular or somatic referred pain to the knee"
+  ],
+  "group": "pain felt at the knee that comes from the back",
+  "how": "repeated back movements that switched the knee pain on and off, and lasting relief after back treatment",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": "patellar tendinopathy",
+  "fix": "Back extension exercises several times a day and a supported sitting posture; pain-free running within weeks, still well at six months.",
+  "weeks": 4
+ },
+ {
+  "id": "PMC13829995",
+  "title": "Step-Width Gait Retraining for Persistent Iliotibial Band Syndrome in a Recreational Runner: A Prospective Case Report",
+  "year": 2026,
+  "lic": "CC BY-NC",
+  "area": "knee",
+  "age": 24,
+  "sex": "m",
+  "who": [
+   "wh.runner"
+  ],
+  "where": {
+   "kneeout": 1
+  },
+  "side": "right",
+  "yes": [
+   "on.gradual",
+   "ti.long",
+   "wo.run",
+   "wo.stairsdown",
+   "ti.worsewith",
+   "fe.sharp",
+   "sp.finger",
+   "wo.press",
+   "si.bony",
+   "si.legshort",
+   "si.fullfree"
+  ],
+  "no": [
+   "on.fall",
+   "wo.sprint",
+   "si.swell",
+   "si.short",
+   "si.kneeloose",
+   "si.wkhipside"
+  ],
+  "text": "A 24-year-old who has run for years on roads has had a sharp pain on the outer side of the right knee for six months. It builds the longer he runs, is worse downhill and on weeks with more distance, and strangely is worse at a slow jog than when sprinting. He can cover it with one finger: a bony bump just below the joint on the outer front of the shin. The knee moves fully, is not swollen and feels stable. Filmed from behind, his feet land on or across the middle line, and his right leg measures a little shorter.",
+  "dx": "Iliotibial band syndrome",
+  "accept": [
+   "IT band syndrome",
+   "iliotibial band friction syndrome",
+   "distal iliotibial band insertional pain"
+  ],
+  "group": "overload pain on the outer knee in a runner",
+  "how": "physical exam by two physiotherapists and recovery after changing the running step",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "Eight weeks of learning to run with a wider step; pain fell from about 5 to 0 out of 10 and stayed away at 16 weeks.",
+  "weeks": 8
+ },
+ {
+  "id": "PMC11417438",
+  "title": "Physical Therapy Perspectives for Medial Tibial Stress Syndrome in a Novice Runner: A Case Report",
+  "year": 2024,
+  "lic": "CC BY",
+  "area": "shin",
+  "age": 22,
+  "sex": "m",
+  "who": [
+   "wh.runner"
+  ],
+  "where": {
+   "shininner": 1
+  },
+  "side": "both",
+  "yes": [
+   "sp.both",
+   "on.load",
+   "on.gradual",
+   "on.newgear",
+   "ti.long",
+   "wo.run",
+   "wo.walk",
+   "ti.distance",
+   "wo.press",
+   "be.rest",
+   "fe.tight",
+   "si.short"
+  ],
+  "no": [
+   "on.fall",
+   "si.swell"
+  ],
+  "text": "A 22-year-old took up running half a year ago, four or five days a week on hard concrete. Pain began along the inner edge of both shin bones after about a kilometre. He rested four days and it came back after 700 metres. He pushed on for two or three weeks, then had to stop altogether. Now even walking hurts there, 8 out of 10, and pressing along the inner shin is very sore on both sides. His calves are tight and the ankles do not bend up as far as they should. Rest calms it, but it returns as soon as he runs.",
+  "dx": "Medial tibial stress syndrome",
+  "accept": [
+   "shin splints",
+   "tibial periostitis",
+   "medial tibial stress"
+  ],
+  "group": "overload of the shin bone",
+  "how": "physical exam, X-ray without a break, and recovery with rehabilitation",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "A stepwise programme of relative rest, calf stretching, taping, strength work and return to running; pain and movement improved.",
+  "weeks": 6
+ },
+ {
+  "id": "PMC13398187",
+  "title": "Successful Treatment of Hamstring Tendinopathy in a Nonathlete with Ultrasound-Guided Injection to the Ischial Tuberosity: A Case Report",
+  "year": 2026,
+  "lic": "CC BY",
+  "area": "thigh",
+  "age": 25,
+  "sex": "f",
+  "who": [
+   "wh.desk"
+  ],
+  "where": {
+   "sitbone": 1,
+   "hamstring-semitendinosus": 1,
+   "gluteal-maximus": 1
+  },
+  "side": "both",
+  "yes": [
+   "sp.both",
+   "sp.buttock",
+   "sp.backthigh",
+   "wo.sit",
+   "wo.bend",
+   "wo.press",
+   "si.bony",
+   "fe.severe",
+   "on.repeat",
+   "si.stretchhurt"
+  ],
+  "no": [
+   "on.fall",
+   "on.sprint",
+   "si.legraise",
+   "fe.numb",
+   "wh.runner"
+  ],
+  "text": "A woman in her twenties used to work in a huge shopping centre and walked over 20,000 steps a day in high heels. An ache started deep at the bottom of both buttocks, so she changed to a desk job, but sitting made it just as bad. The pain runs from the buttocks into the back of both thighs and is worse when she bends forward at the hip. After sitting a while in a waiting room it flares up to 10 out of 10. She does no sport. Pressing on the bones she sits on is the sorest point. Two injections into the deep buttock muscle only helped for a short time.",
+  "dx": "Proximal hamstring tendinopathy, both sides",
+  "accept": [
+   "hamstring insertional tendinopathy",
+   "high hamstring tendinopathy",
+   "ischial tuberosity pain"
+  ],
+  "group": "tendon pain at the sit bone",
+  "how": "exam tests, ultrasound and quick relief from an injection at the sit bone",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": "piriformis syndrome",
+  "fix": "Repeated injections at the sit bone with stretching, hip lifts and less sitting; pain went from 10 to 0 or 1 with little trouble in daily life.",
+  "weeks": 40
+ },
+ {
+  "id": "PMC8146853",
+  "title": "Can Haglund's Syndrome Be Misdiagnosed as Low Back Pain? Findings from a Case Report in Physical Therapy Direct Access",
+  "year": 2021,
+  "lic": "CC BY",
+  "area": "foot",
+  "age": 41,
+  "sex": "m",
+  "who": [
+   "wh.runner",
+   "wh.manual"
+  ],
+  "where": {
+   "heel": 1,
+   "achilles": 1,
+   "calves": 1
+  },
+  "side": "right",
+  "yes": [
+   "on.load",
+   "on.gradual",
+   "ti.long",
+   "ti.worsening",
+   "fe.burn",
+   "sp.deep",
+   "sp.calf",
+   "sp.backthigh",
+   "fe.severe",
+   "si.swell",
+   "si.red",
+   "si.lump",
+   "wo.press",
+   "wo.tiptoe",
+   "wo.run",
+   "si.wkheelraise"
+  ],
+  "no": [
+   "on.fall",
+   "ge.weightloss",
+   "si.legraise",
+   "fe.numb",
+   "ge.cancer",
+   "be.antiinf",
+   "wo.bend",
+   "si.wkfootup"
+  ],
+  "text": "A 41-year-old factory worker and long-time marathon runner has had pain for six months that started at the back of the right heel. When he raised his distance from 50 to 80 km a week it spread: it now burns deep along the whole leg, 8 out of 10 at the heel, 6 in the calf and 3 in the thigh and low back. Painkillers and four weeks of massage and electrical treatment on his back did not help. Moving his back does not bring it on. At the back of the heel, slightly to the outer side, there is a hard bump that is red, swollen and very sore. Rising on both toes hurts after a while, and on that leg alone he manages only two.",
+  "dx": "Haglund's syndrome (bony bump, bursitis and Achilles insertion pain)",
+  "accept": [
+   "Haglund deformity",
+   "retrocalcaneal bursitis",
+   "insertional Achilles tendinopathy"
+  ],
+  "group": "pain at the back of the heel where the big tendon attaches",
+  "how": "X-ray and MRI, then keyhole surgery",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": "low back pain with referred leg pain",
+  "fix": "Keyhole removal of the bump and bursa, then three months of rehabilitation; running again at three months and a marathon at one year.",
+  "weeks": 13
+ },
+ {
+  "id": "PMC5671838",
+  "title": "Effect of polydeoxyribonucleotide injection on pes anserine bursitis: A case report",
+  "year": 2017,
+  "lic": "CC BY",
+  "area": "knee",
+  "age": 50,
+  "sex": "f",
+  "who": [
+   "ge.thyroid"
+  ],
+  "where": {
+   "kneein": 1
+  },
+  "side": "left",
+  "yes": [
+   "ti.long",
+   "wo.stairsup",
+   "wo.stairsdown",
+   "wo.walk",
+   "wo.press",
+   "si.swell",
+   "si.short",
+   "si.stretchhurt",
+   "si.wkham",
+   "fe.severe",
+   "wo.bendknee"
+  ],
+  "no": [
+   "be.antiinf"
+  ],
+  "text": "A 50-year-old woman has a long-lasting pain on the inner side of the left knee, a little below the joint, with a soft puffy area there. Stairs make it much worse, and lately it is so sore, 7 out of 10, that she can hardly walk. Pressing the inner top of the shin bone is very tender. Stretching the back of the thigh pulls on the same spot, bending the knee against resistance feels weak and painful, and the knee does not move as far as it did. Anti-inflammatory tablets, a wrap and physiotherapy have not helped. She has an underactive thyroid.",
+  "dx": "Pes anserine bursitis",
+  "accept": [
+   "pes anserinus bursitis",
+   "goosefoot bursitis",
+   "pes anserine tendinopathy",
+   "anserine syndrome"
+  ],
+  "group": "soft tissue pain on the inner side below the knee",
+  "how": "ultrasound and relief after an injection into the bursa",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "One ultrasound-guided injection into the bursa; no pain after two weeks and still well after eight months.",
+  "weeks": 2
+ },
+ {
+  "id": "PMC13005906",
+  "title": "The Eye Cannot See What the Brain Does Not Know: A Report of Two Cases of Morton's Neuroma",
+  "year": 2026,
+  "lic": "CC BY",
+  "area": "foot",
+  "age": 40,
+  "sex": "m",
+  "who": [],
+  "where": {
+   "ballfoot": 1,
+   "toes": 1
+  },
+  "side": "left",
+  "yes": [
+   "ti.long",
+   "fe.burn",
+   "fe.numb",
+   "wo.press",
+   "sp.finger"
+  ],
+  "no": [
+   "on.fall",
+   "be.shoesoff"
+  ],
+  "text": "A 40-year-old man has had pain for a long time in the front of the left foot. It burns and goes numb between the bases of the third and fourth toes. He can point to the exact place, and pressing deep between those two bones brings on just the pain he knows. Wider, softer shoes made no difference. Nothing about his work or health explains it, and there was no injury. A nerve test he had earlier was normal and he has already seen other doctors without getting better.",
+  "dx": "Morton's neuroma, third web space",
+  "accept": [
+   "interdigital neuroma",
+   "intermetatarsal neuroma",
+   "plantar digital nerve compression"
+  ],
+  "group": "forefoot nerve pain",
+  "how": "operation and full relief afterwards",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "The thickened nerve was removed through the top of the foot; the pain was gone within weeks.",
+  "weeks": 4
+ },
+ {
+  "id": "PMC12268303",
+  "title": "Ultrasound-Guided Diagnosis of Intermetatarsal Bursitis Mimicking Morton's Neuroma: A Case Report",
+  "year": 2025,
+  "lic": "CC BY",
+  "area": "foot",
+  "age": 60,
+  "sex": "f",
+  "who": [
+   "ge.cancer"
+  ],
+  "where": {
+   "ballfoot": 1,
+   "toes": 1
+  },
+  "side": "unknown",
+  "yes": [
+   "ti.long",
+   "fe.electric",
+   "wo.walk",
+   "wo.run",
+   "wo.tightshoes",
+   "wo.press",
+   "fe.severe",
+   "si.shape"
+  ],
+  "no": [
+   "si.red",
+   "ti.mornlong"
+  ],
+  "text": "A 60-year-old woman, treated in the past for cancer of the ovary, has had pain under the ball of one foot for about a year. It sits between the second, third and fourth toes and feels like an electric shock. Walking, running and narrow shoes bring it on, and it feels as if there is something lying in the shoe. Pressing there hurts 8 out of 10, and squeezing the front of the foot together brings on the shock with a click. The bones at the base of the toes seem to have dropped towards the sole.",
+  "dx": "Intermetatarsal bursitis",
+  "accept": [
+   "intermetatarsal bursa",
+   "forefoot bursitis",
+   "interdigital bursitis"
+  ],
+  "group": "forefoot pain between the toe bones",
+  "how": "ultrasound showing a fluid-filled bursa and no thickened nerve, normal blood tests",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": "Morton's neuroma",
+  "fix": "One steroid injection and insoles with a pad behind the ball of the foot; pain fell from 8 to 2 out of 10 in a month.",
+  "weeks": 4
+ },
+ {
+  "id": "PMC12121967",
+  "title": "Delayed Diagnosis of Calcaneal Stress Fracture: A Case Report",
+  "year": 2025,
+  "lic": "CC BY",
+  "area": "foot",
+  "age": 57,
+  "sex": "f",
+  "who": [
+   "wh.inactive",
+   "ge.thyroid",
+   "ge.smoke"
+  ],
+  "where": {
+   "heel": 1
+  },
+  "side": "left",
+  "yes": [
+   "on.sudden",
+   "ti.new",
+   "sp.deep",
+   "fe.ache",
+   "wo.walk",
+   "wo.stand",
+   "wo.press",
+   "si.bony",
+   "si.red",
+   "si.swell",
+   "ti.worsening"
+  ],
+  "no": [
+   "wo.firststeps",
+   "fe.sharp",
+   "si.shape",
+   "fe.numb",
+   "si.tendon",
+   "wh.runner"
+  ],
+  "text": "A 57-year-old woman who smokes, takes thyroid tablets and uses a steroid inhaler for asthma stepped off a low footstep at home and felt pain in the left heel. There was no real fall. It is a deep ache right over the heel bone, most on the inner back part, with slight redness. It gets worse the more she stands and walks, and it is not especially bad with the first steps in the morning. She was told it was a soft tissue injury and sent home, but a week later it was worse with some swelling. She hardly exercises.",
+  "dx": "Stress fracture of the heel bone (calcaneus)",
+  "accept": [
+   "calcaneal stress fracture",
+   "calcaneal insufficiency fracture",
+   "heel bone fracture"
+  ],
+  "group": "broken or overloaded bone in the foot",
+  "how": "MRI after normal X-rays",
+  "urgent": 1,
+  "ordinary": true,
+  "first_wrong": "soft tissue injury",
+  "fix": "No weight on the foot and a walking boot for four to six weeks; much better at six weeks.",
+  "weeks": 6
+ },
+ {
+  "id": "PMC10239071",
+  "title": "Acute Rupture of the Plantar Fascia in a Soccer Player",
+  "year": 2023,
+  "lic": "CC BY",
+  "area": "foot",
+  "age": 22,
+  "sex": "m",
+  "who": [
+   "wh.kicker"
+  ],
+  "where": {
+   "sole": 1,
+   "heel": 1
+  },
+  "side": "right",
+  "yes": [
+   "on.twist",
+   "on.pop",
+   "on.sprint",
+   "ti.new",
+   "fe.sharp",
+   "si.noload",
+   "si.limp",
+   "si.swell",
+   "si.bruise",
+   "wo.press",
+   "si.stretchhurt",
+   "si.fullfree",
+   "wo.jump"
+  ],
+  "no": [
+   "ti.before",
+   "on.injection",
+   "on.gradual"
+  ],
+  "text": "A 22-year-old footballer jumped for a ball and, as he landed, felt something pop under his right foot with a sharp pain through the sole and heel. He could not put weight on it and had to leave the pitch. The sole is now swollen and bruised, and pressing along it is very sore. Bending the big toe up stretches the sole and hurts badly. The ankle still moves fully and does not feel loose. He has high arches. He never had heel pain or injections in that foot before.",
+  "dx": "Acute rupture of the plantar fascia",
+  "accept": [
+   "plantar fascia tear",
+   "plantar fascia rupture",
+   "partial tear of the plantar fascia"
+  ],
+  "group": "sudden soft tissue injury of the sole",
+  "how": "MRI three days after the injury",
+  "urgent": 1,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "Two weeks in a boot, then daily physiotherapy with loading and balance work; back to football.",
+  "weeks": 9
+ }
+]

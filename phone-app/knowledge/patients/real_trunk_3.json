@@ -1,0 +1,569 @@
+[
+ {
+  "id": "PMC12294765",
+  "title": "Bertolotti Syndrome: Surgical Treatment in a Middle-Aged Triathlete-A Case Report",
+  "year": 2025,
+  "lic": "CC BY",
+  "area": "back",
+  "age": 48,
+  "sex": "f",
+  "who": [
+   "wh.runner",
+   "wh.swimmer",
+   "wh.cyclist"
+  ],
+  "where": {
+   "gluteal-maximus": 1,
+   "sacrum": 0.6
+  },
+  "side": "left",
+  "yes": [
+   "ti.long",
+   "wo.run",
+   "sp.buttock",
+   "wo.press"
+  ],
+  "no": [
+   "fe.numb",
+   "fe.weak",
+   "si.short",
+   "be.press"
+  ],
+  "text": "A 48-year-old healthy triathlete has had pain at the top of the left buttock for two years, mostly while she runs, swims or trains. The spot where the spine meets the pelvis on the left is mildly sore to press. She is as supple as before, and strength and feeling in her legs are normal. Physiotherapy, hands-on treatment, manipulation and several injections in the low back and the joint beside it each helped for a few weeks at most. She can no longer train as she wants.",
+  "dx": "Bertolotti syndrome (an extra joint between the last lumbar vertebra and the pelvis)",
+  "accept": [
+   "lumbosacral transitional vertebra pain",
+   "transitional vertebra syndrome",
+   "L5/S1 pseudoarthrosis pain"
+  ],
+  "group": "low back or sacroiliac joint pain",
+  "how": "CT plus injections into the extra joint that took the pain away for a short time",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": "sacroiliac joint or facet joint pain",
+  "fix": "The enlarged bony arm of L5 was trimmed in an operation. After six months she was marathon training again, and at one year the pain was at least 70% less.",
+  "weeks": 26
+ },
+ {
+  "id": "PMC7056333",
+  "title": "Thoracolumbar Junction Syndrome Accompanying Renal Artery Stenosis: A Case Report",
+  "year": 2020,
+  "lic": "CC BY-NC",
+  "area": "back",
+  "age": 54,
+  "sex": "m",
+  "who": [],
+  "where": {
+   "flank": 1,
+   "lower-back": 0.8
+  },
+  "side": "left",
+  "yes": [
+   "ti.new",
+   "fe.sharp",
+   "fe.severe",
+   "ti.constant",
+   "wo.touch",
+   "wo.press",
+   "si.muscle",
+   "be.nothing"
+  ],
+  "no": [
+   "ge.urine"
+  ],
+  "text": "A 54-year-old man with high blood pressure has had sharp pain in the left side of the back under the ribs, down to the rim of the pelvis, for a week. He calls it ten out of ten and it hardly lets up; tablets from a local clinic did little. His urine was checked and is clear, and he never had stones. A blood vessel to the kidney was then treated and the pain dropped by half, but it was back the day after he went home. Rolling a fold of skin over the flank and the pelvic rim between the fingers is very painful, and the deep muscles beside the lowest chest vertebrae on the left are sore.",
+  "dx": "Thoracolumbar junction syndrome (Maigne syndrome)",
+  "accept": [
+   "Maigne syndrome",
+   "thoracolumbar facet referred pain",
+   "dorsal ramus syndrome",
+   "cluneal nerve irritation from the thoracolumbar junction"
+  ],
+  "group": "referred pain from the spine joints or back muscles",
+  "how": "Complete relief after injections at T10 to T12",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": "narrowed kidney artery, treated with a stent",
+  "fix": "Three injections into the deep back muscles at T10 to T12. The pain went away fully and had not come back months later.",
+  "weeks": 3
+ },
+ {
+  "id": "PMC12558745",
+  "title": "Improvement of Myofascial Lower Back Pain During Standing and Forward Bending Through Manual Physiotherapy to Increase Ankle Dorsiflexion: A Case Report",
+  "year": 2025,
+  "lic": "CC BY",
+  "area": "back",
+  "age": 18,
+  "sex": "m",
+  "who": [
+   "wh.thrower"
+  ],
+  "where": {
+   "lower-back": 1
+  },
+  "side": "right",
+  "yes": [
+   "ti.long",
+   "ti.comesgoes",
+   "ti.before",
+   "sp.finger",
+   "wo.bend",
+   "wo.stand",
+   "wo.lift",
+   "wo.twisttrunk",
+   "si.muscle",
+   "wo.press"
+  ],
+  "no": [],
+  "text": "An 18-year-old javelin thrower has had bouts of low back pain for about three years. The first came at a competition. This time it returned while he twisted his trunk at a meet. It sits on the right, and he can point with one finger to the top rim of the pelvis where the side muscle of the low back ends. Standing, bending forward and picking things up off the floor bring it on, so he squats down instead. The long back muscles are sore to press. He sprained an ankle in the past and that ankle bends less than it should.",
+  "dx": "Myofascial low back pain (quadratus lumborum and back extensors)",
+  "accept": [
+   "quadratus lumborum strain",
+   "muscular low back pain",
+   "non-specific low back pain",
+   "mechanical low back pain",
+   "lumbar muscle strain"
+  ],
+  "group": "ordinary low back pain",
+  "how": "Normal strength and leg tests, pain gone right after hands-on treatment, still gone at seven months",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": "lumbar disc disease",
+  "fix": "Hands-on treatment to make the stiff right ankle bend more. Forward bending became painless at once and stayed so at seven months.",
+  "weeks": 4
+ },
+ {
+  "id": "PMC10729626",
+  "title": "Surgical Repair for Rhomboid Major Tear: A Case Report",
+  "year": 2023,
+  "lic": "CC BY-NC",
+  "area": "upback",
+  "age": 28,
+  "sex": "m",
+  "who": [
+   "wh.manual"
+  ],
+  "where": {
+   "trap-middle": 1,
+   "back-infraspinatus": 0.5
+  },
+  "side": "right",
+  "yes": [
+   "on.lift",
+   "ti.weeks",
+   "wo.overhead",
+   "wo.armout",
+   "wo.press",
+   "si.dent",
+   "si.shape",
+   "si.muscle"
+  ],
+  "no": [
+   "si.short",
+   "be.antiinf"
+  ],
+  "text": "A 28-year-old man carried a heavy box with his arms held up high two months ago. Since then he has had pain between the spine and the right shoulder blade. An X-ray was normal, and two months of anti-inflammatory tablets and taking it easier made no difference. He can lift the arm all the way, but lifting it forwards or to the side makes the pain worse. The inner edge of the shoulder blade is sore. In the mirror the lower tip of that blade sits further from the spine than on the left, and there is a small hollow beside it. Work and sport are still disturbed.",
+  "dx": "Tear of the right rhomboid major muscle",
+  "accept": [
+   "rhomboid tear",
+   "rhomboid strain",
+   "rhomboid rupture"
+  ],
+  "group": "muscle injury between the shoulder blades",
+  "how": "MRI and operation",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": "simple muscle injury around the shoulder blade",
+  "fix": "The torn muscle was stitched back to the shoulder blade. Heavy work again at six months, no pain at one year.",
+  "weeks": 26
+ },
+ {
+  "id": "PMC6928675",
+  "title": "Acute Traumatic Tear of the Gluteus Medius and Gluteus Minimus in a Marathon Runner",
+  "year": 2019,
+  "lic": "CC BY",
+  "area": "hip",
+  "age": 78,
+  "sex": "m",
+  "who": [
+   "wh.runner"
+  ],
+  "where": {
+   "gluteal-medius": 1,
+   "groin": 0.4
+  },
+  "side": "right",
+  "yes": [
+   "on.twist",
+   "on.pop",
+   "ti.long",
+   "ti.worsening",
+   "wo.run",
+   "wo.press",
+   "si.bony",
+   "wo.openlegs",
+   "si.fullfree",
+   "sp.groin"
+  ],
+  "no": [
+   "si.limp",
+   "ti.before",
+   "fe.numb",
+   "si.shape"
+  ],
+  "text": "A 78-year-old marathon runner was out with his dog a year ago when his right leg was forced outwards. He felt a pop and a sudden pull in the groin. That first pain settled, but the hip stayed sore. He did physiotherapy with little gain and went on running, even a marathon. Now the pain on the outside of the hip has grown so strong that he had to stop. The bony point on the outer hip is sore to press and lifting the leg out to the side hurts. The hip still moves fully, the leg looks normal and he walks without a limp.",
+  "dx": "Full tear of the right gluteus medius and minimus tendons",
+  "accept": [
+   "gluteus medius tear",
+   "hip abductor tendon tear",
+   "gluteal tendon tear",
+   "gluteal tendinopathy"
+  ],
+  "group": "tendon problem on the outer hip",
+  "how": "MRI and keyhole surgery",
+  "urgent": 1,
+  "ordinary": true,
+  "first_wrong": "psoas muscle strain",
+  "fix": "Injection helped little. The tendons were sewn back by keyhole surgery; four miles without pain at six months and a marathon at ten and a half months.",
+  "weeks": 45
+ },
+ {
+  "id": "PMC13435302",
+  "title": "Idiopathic Avascular Necrosis of the Femoral Head in an Older Adult: A Case Report",
+  "year": 2026,
+  "lic": "CC BY",
+  "area": "hip",
+  "age": 65,
+  "sex": "m",
+  "who": [],
+  "where": {
+   "groin": 1,
+   "gluteal-medius": 0.6
+  },
+  "side": "right",
+  "yes": [
+   "on.gradual",
+   "ti.worsening",
+   "ti.weeks",
+   "ti.constant",
+   "fe.ache",
+   "sp.knee",
+   "ti.mornshort",
+   "wo.stand",
+   "wo.walkfar",
+   "wo.stairsdown",
+   "wo.stairsup",
+   "wo.car",
+   "wo.socks",
+   "wo.press",
+   "si.limp",
+   "si.wkhipside",
+   "si.short",
+   "si.hipturnin",
+   "wo.run"
+  ],
+  "no": [
+   "on.fall",
+   "ge.steroid",
+   "ge.diabetes",
+   "ti.night",
+   "fe.tingle",
+   "fe.weak",
+   "si.legraise",
+   "ge.smoke",
+   "be.heat"
+  ],
+  "text": "A 65-year-old retired taxi driver who used to swim, garden and dance has limped more and more over three months. There is a dull pain in the right groin and hip all the time, about four out of ten, that sometimes sharpens and runs to the knee when he puts weight on it. He is stiff for a quarter of an hour in the morning. Standing over twenty minutes, stairs (down is worst), getting in and out of the car and putting on socks are hard. The right hip bends and turns in much less than the left, and the pelvis drops when he stands on it. No fall, no steroid tablets, little alcohol. He sleeps through the night.",
+  "dx": "Avascular necrosis of the femoral head",
+  "accept": [
+   "osteonecrosis of the hip",
+   "femoral head necrosis",
+   "avascular necrosis of the hip"
+  ],
+  "group": "hip joint damage",
+  "how": "X-ray and MRI",
+  "urgent": 1,
+  "ordinary": false,
+  "first_wrong": null,
+  "fix": "A hip replacement. Normal activity within three months and no real pain at six months.",
+  "weeks": 26
+ },
+ {
+  "id": "PMC13309084",
+  "title": "Septic Arthritis of the Hip in a Young Athlete: A Diagnostic Delay Caused by Cognitive Bias",
+  "year": 2026,
+  "lic": "CC BY",
+  "area": "hip",
+  "age": 21,
+  "sex": "m",
+  "who": [
+   "wh.kicker",
+   "wh.contact"
+  ],
+  "where": {
+   "groin": 1,
+   "hipfront": 0.7
+  },
+  "side": "left",
+  "yes": [
+   "on.sudden",
+   "ti.new",
+   "ti.worsening",
+   "fe.severe",
+   "si.noload",
+   "si.limp",
+   "si.short",
+   "wo.walk",
+   "ge.fever"
+  ],
+  "no": [
+   "on.fall",
+   "on.twist",
+   "on.injection",
+   "ge.steroid"
+  ],
+  "text": "A 21-year-old rugby player felt slight discomfort in the left hip before a match and still played. There was no knock or twist that he remembers. The next day the pain shot up and he could not put weight on the leg. He feels a bit warm, 37.8 degrees. The hip bends only about two thirds of the way before pain stops it. Rest and anti-inflammatory tablets in hospital made it much better for a few days, but within hours of going home the strong pain was back and he could not walk again.",
+  "dx": "Septic arthritis of the hip",
+  "accept": [
+   "hip joint infection",
+   "infected hip",
+   "bacterial arthritis of the hip"
+  ],
+  "group": "infection or inflammation in the hip joint",
+  "how": "Joint fluid grew Staphylococcus aureus",
+  "urgent": 3,
+  "ordinary": false,
+  "first_wrong": "sports injury of the hip",
+  "fix": "Antibiotics and a keyhole wash-out of the joint. Back to competitive rugby after twenty weeks.",
+  "weeks": 20
+ },
+ {
+  "id": "PMC11302394",
+  "title": "Pulmonary Embolism Presenting As Shoulder and Back Pain: A Case Report",
+  "year": 2024,
+  "lic": "CC BY",
+  "area": "upback",
+  "age": 70,
+  "sex": "f",
+  "who": [],
+  "where": {
+   "back-infraspinatus": 1,
+   "back-lats": 0.8,
+   "deltoid-posterior": 0.6
+  },
+  "side": "left",
+  "yes": [
+   "on.sudden",
+   "ti.new",
+   "ti.worsening",
+   "fe.severe",
+   "fe.sharp",
+   "sp.shoulder",
+   "wo.press",
+   "on.surgery",
+   "be.nothing"
+  ],
+  "no": [
+   "on.fall",
+   "wo.breath",
+   "wo.cough",
+   "ge.breathless",
+   "ge.fever",
+   "si.short",
+   "si.swell",
+   "si.bruise"
+  ],
+  "text": "A 70-year-old woman has had left shoulder and back pain for three days without any knock. Pain tablets worked at first; for the last twelve hours nothing holds it, it is ten out of ten, sharp, and she cannot lie still. Two weeks ago she had keyhole surgery for a stomach hernia and went home after two days. She is not short of breath, has no cough and no fever, and breathing in does not hurt. Her legs are not swollen. The left shoulder looks normal and moves all the way. The back of the chest on the left is sore over a wide area when pressed deeply.",
+  "dx": "Pulmonary embolism with lung infarction",
+  "accept": [
+   "blood clot in the lung",
+   "lung clot",
+   "pulmonary infarction"
+  ],
+  "group": "heart, vessel or lung emergency",
+  "how": "CT scan of the lung vessels",
+  "urgent": 3,
+  "ordinary": false,
+  "first_wrong": "chest infection or pneumonia",
+  "fix": "Blood thinners by injection, then tablets for three months, oxygen and antibiotics. She recovered and went home.",
+  "weeks": 13
+ },
+ {
+  "id": "PMC13476709",
+  "title": "Osteoid osteoma of the femoral neck as a rare cause of hip pain in a 50-year-old male: A case report",
+  "year": 2026,
+  "lic": "CC BY-NC-ND",
+  "area": "hip",
+  "age": 50,
+  "sex": "m",
+  "who": [],
+  "where": {
+   "groin": 1,
+   "quad-rectus-femoris": 0.6
+  },
+  "side": "right",
+  "yes": [
+   "ti.long",
+   "sp.frontthigh",
+   "be.antiinf",
+   "si.fullfree"
+  ],
+  "no": [
+   "on.fall",
+   "ti.night",
+   "si.legraise",
+   "si.short"
+  ],
+  "text": "A 50-year-old man has had pain in the right groin and the front of the thigh for eight months. He did not fall or hurt it. Six weeks of physiotherapy made no difference. He takes tablets every day: plain paracetamol hardly helps, but anti-inflammatory tablets help a great deal. He is not clearly worse at night. The hip moves almost fully and nearly without pain; only bending it up, across and inwards brings on the groin pain. A steroid injection near the hip did nothing.",
+  "dx": "Osteoid osteoma of the femoral neck",
+  "accept": [
+   "osteoid osteoma",
+   "benign bone tumour of the hip",
+   "osteoblastoma"
+  ],
+  "group": "small benign bone tumour",
+  "how": "CT showed the core and a tissue sample confirmed it",
+  "urgent": 1,
+  "ordinary": false,
+  "first_wrong": "hip impingement or a labral tear",
+  "fix": "CT-guided heat treatment of the spot removed all symptoms.",
+  "weeks": null
+ },
+ {
+  "id": "PMC11902969",
+  "title": "Delayed slipped capital femoral epiphysis with hypothyroidism in children: A case report",
+  "year": 2025,
+  "lic": "CC BY",
+  "area": "hip",
+  "age": 14,
+  "sex": "m",
+  "who": [],
+  "where": {
+   "groin": 1,
+   "hipfront": 0.7
+  },
+  "side": "left",
+  "yes": [
+   "on.sudden",
+   "ti.weeks",
+   "ti.worsening",
+   "fe.ache",
+   "wo.walk",
+   "wo.run",
+   "si.noload",
+   "si.short",
+   "si.hipturnin"
+  ],
+  "no": [
+   "on.fall",
+   "be.rest"
+  ],
+  "text": "A 14-year-old boy, small and light for his age, suddenly felt a dull pain in the left hip while running at school. A week later it came back and rest no longer helped. Over three weeks it grew stronger and spoiled his walking, but he told nobody. Cupping treatment did not help. By six weeks he could not walk on it at all. The hip bends, turns inwards and goes out to the side less than the other one. There was no fall and he takes no medicine.",
+  "dx": "Slipped capital femoral epiphysis (left), with an underactive thyroid",
+  "accept": [
+   "slipped upper femoral epiphysis",
+   "SCFE",
+   "SUFE",
+   "slipped growth plate of the hip"
+  ],
+  "group": "growing hip problem",
+  "how": "X-ray, CT and MRI; blood tests showed the thyroid problem",
+  "urgent": 3,
+  "ordinary": false,
+  "first_wrong": "treated with cupping as a simple hip ache",
+  "fix": "The bone was put back and pinned, thyroid hormone was started. Healed at eight weeks, normal activity after five and a half months, no trouble at two years.",
+  "weeks": 24
+ },
+ {
+  "id": "PMC9643034",
+  "title": "Spinal Cord Infarction Presenting as Right-Sided Upper Back Pain: A Case Report",
+  "year": 2022,
+  "lic": "CC BY",
+  "area": "upback",
+  "age": 39,
+  "sex": "m",
+  "who": [
+   "ge.smoke"
+  ],
+  "where": {
+   "trap-middle": 1,
+   "back-infraspinatus": 0.7
+  },
+  "side": "right",
+  "yes": [
+   "on.sudden",
+   "ti.new",
+   "fe.severe",
+   "fe.tight",
+   "sp.shoulderblade",
+   "sp.upperarm",
+   "sp.both",
+   "ge.bladder",
+   "si.wkgrip",
+   "si.numbpatch",
+   "ge.clumsy",
+   "fe.weak"
+  ],
+  "no": [
+   "on.fall",
+   "ge.fever"
+  ],
+  "text": "A 39-year-old man who smokes and has high blood pressure suddenly got a strong squeezing pain at the back of the chest on the right, one hour before he sought help. It spread between the shoulder blades and down both arms to the elbows, eight out of ten. There had been no knock. At first his arms and legs worked normally. The pain stayed, and on the next day his left leg became weak, both hands gripped badly, the skin of the trunk felt dull, and he could not pass urine.",
+  "dx": "Spinal cord infarction (stroke of the spinal cord) from C5 to T2",
+  "accept": [
+   "spinal cord stroke",
+   "anterior spinal artery syndrome",
+   "spinal cord ischaemia"
+  ],
+  "group": "spinal cord emergency",
+  "how": "MRI after a CT scan ruled out a tear in the main artery",
+  "urgent": 3,
+  "ordinary": false,
+  "first_wrong": "heart or main artery disease",
+  "fix": "Intensive care, then rehab. He still had weak hands and needed a catheter when he went to the rehabilitation centre.",
+  "weeks": null
+ },
+ {
+  "id": "PMC12609735",
+  "title": "Misdiagnosed mid-back pain by Stanford type B aortic dissection masquerading as musculoskeletal origin",
+  "year": 2025,
+  "lic": "CC BY-NC-SA",
+  "area": "upback",
+  "age": 40,
+  "sex": "m",
+  "who": [],
+  "where": {
+   "spinemid": 1,
+   "trap-lower": 0.7
+  },
+  "side": "both",
+  "yes": [
+   "on.sudden",
+   "fe.severe",
+   "ti.new",
+   "be.nothing"
+  ],
+  "no": [
+   "on.fall",
+   "on.lift",
+   "on.twist",
+   "on.load",
+   "ge.smoke",
+   "wo.press"
+  ],
+  "text": "A 40-year-old man went to a back clinic because of very strong pain in the middle of his back. It came on all of a sudden. He had not fallen, had not carried anything heavy and had not hurt himself in sport. He does not smoke, never had an operation and as far as he knows has normal blood pressure. The back looks normal, and pressing and moving it shows nothing special. He was given pain medicine while the doctors looked for the cause.",
+  "dx": "Aortic dissection (type B, in the chest and belly part of the main artery)",
+  "accept": [
+   "tear in the main artery",
+   "aortic tear",
+   "acute aortic syndrome"
+  ],
+  "group": "heart or vessel emergency",
+  "how": "MRI of the back showed it by chance, then a CT scan of the vessels",
+  "urgent": 3,
+  "ordinary": false,
+  "first_wrong": "muscle or joint pain of the back",
+  "fix": "A stent was placed inside the aorta. The back pain faded after the procedure and later scans were good.",
+  "weeks": null
+ }
+]

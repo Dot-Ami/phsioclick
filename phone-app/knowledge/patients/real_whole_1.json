@@ -1,0 +1,598 @@
+[
+ {
+  "id": "PMC12125002",
+  "title": "Bilateral Sever’s Disease in Identical Twin Sisters: A Case Report",
+  "year": 2025,
+  "lic": "CC BY",
+  "area": "foot",
+  "age": 10,
+  "sex": "f",
+  "who": [
+   "wh.child",
+   "wh.female"
+  ],
+  "where": {
+   "heel": 1
+  },
+  "side": "both",
+  "yes": [
+   "sp.both",
+   "on.gradual",
+   "ti.long",
+   "ti.worsening",
+   "wo.walk",
+   "wo.run",
+   "be.rest",
+   "si.heelsqueeze",
+   "si.fullfree",
+   "si.flatfoot",
+   "si.bony"
+  ],
+  "no": [
+   "wo.firststeps",
+   "on.fall",
+   "ge.fever",
+   "si.red",
+   "ti.constant",
+   "on.ill"
+  ],
+  "text": "A ten-year-old girl has had sore heels on both sides for about seven months. It crept in slowly and has been getting worse. Walking and playing bring it on. When she sits still nothing hurts, and the first steps out of bed are fine too. She never fell or hurt her feet, has not been ill, and does no particular sport. Her mother says that squeezing the back of the heel from both sides makes her wince. The skin is not red. Her ankles and toes move all the way, her arches are a little low, and she walks normally but slower than her friends. Oddly, her sister has exactly the same trouble.",
+  "dx": "Sever's disease (calcaneal apophysitis), both heels",
+  "accept": [
+   "calcaneal apophysitis",
+   "Sever disease",
+   "heel growth plate irritation",
+   "calcaneal apophyseal injury"
+  ],
+  "group": "growth plate overuse problem of the heel",
+  "how": "Physical examination with heel squeeze and X-ray",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "Heel cushions, ice, calf stretches, pacing of activity and simple pain relief. The report does not follow the outcome over time.",
+  "weeks": null
+ },
+ {
+  "id": "PMC12557585",
+  "title": "Diagnostic value of ultrasound in Osgood-Schlatter disease: A case report of a 13-year-old athlete",
+  "year": 2025,
+  "lic": "CC BY-NC-ND",
+  "area": "knee",
+  "age": 13,
+  "sex": "m",
+  "who": [
+   "wh.teen",
+   "wh.kicker"
+  ],
+  "where": {
+   "kneebelow": 1
+  },
+  "side": "right",
+  "yes": [
+   "sp.finger",
+   "sp.none",
+   "on.gradual",
+   "ti.weeks",
+   "ti.worsening",
+   "wo.run",
+   "wo.kick",
+   "si.swell",
+   "si.red",
+   "si.bony",
+   "si.fullfree"
+  ],
+  "no": [
+   "on.fall",
+   "fe.giveway",
+   "si.stuck",
+   "sp.both"
+  ],
+  "text": "A thirteen-year-old boy who plays football for fun has had pain at the front of his right knee for three months. He can point to it: the bony bump just under the kneecap. That bump looks swollen and a bit red and is sore to press. The more sport he does, the worse it gets, and it has slowly become worse over the months. He did not fall or get kicked. The knee itself bends and straightens all the way, does not puff up as a whole and feels steady. The other knee is fine.",
+  "dx": "Osgood-Schlatter disease with bursitis under the patellar tendon",
+  "accept": [
+   "Osgood-Schlatter",
+   "tibial tuberosity apophysitis",
+   "traction apophysitis of the tibial tubercle"
+  ],
+  "group": "growth plate or tendon overuse at the front of the knee",
+  "how": "Ultrasound compared with the other knee, and examination",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "Rest from sport, stretching and strengthening with a physiotherapist and simple pain tablets.",
+  "weeks": null
+ },
+ {
+  "id": "PMC12410119",
+  "title": "Kohler Disease With Concurrent Avascular Necrosis of the Medial Cuneiform: A Report of Two Cases",
+  "year": 2025,
+  "lic": "CC BY",
+  "area": "foot",
+  "age": 8,
+  "sex": "m",
+  "who": [
+   "wh.child"
+  ],
+  "where": {
+   "foottop": 1,
+   "arch": 1
+  },
+  "side": "right",
+  "yes": [
+   "on.gradual",
+   "ti.long",
+   "ti.worsening",
+   "wo.walk",
+   "wo.run",
+   "si.limp"
+  ],
+  "no": [
+   "on.fall",
+   "ge.fever"
+  ],
+  "text": "An eight-year-old boy has had pain in the middle of his right foot for about six months. All that time he has limped, and he puts his weight on the outer edge of the foot to spare the inner side. His mother sees that walking and playing are getting harder for him. She does not remember an accident. He was treated for a hip that had not formed well when he was small, but the hip is not what bothers him now. He is otherwise well.",
+  "dx": "Kohler disease (loss of blood supply to the navicular bone of the foot)",
+  "accept": [
+   "Köhler disease",
+   "avascular necrosis of the navicular",
+   "osteonecrosis of the tarsal navicular",
+   "osteochondrosis of the navicular"
+  ],
+  "group": "childhood bone growth problem of the midfoot",
+  "how": "X-ray and follow-up X-rays",
+  "urgent": 1,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "Walking boot and less load; the pain was gone about eight weeks later and he returned to full play.",
+  "weeks": 8
+ },
+ {
+  "id": "PMC11604349",
+  "title": "A Rare Atypical Case of a Pulled Elbow in an Infant",
+  "year": 2024,
+  "lic": "CC BY",
+  "area": "elbow",
+  "age": 0,
+  "sex": "f",
+  "who": [
+   "wh.child",
+   "wh.female"
+  ],
+  "where": {
+   "elbow": 1
+  },
+  "side": "right",
+  "yes": [
+   "ti.new",
+   "on.sudden",
+   "on.stretchhard",
+   "si.short"
+  ],
+  "no": [
+   "si.swell",
+   "si.bruise",
+   "si.crooked",
+   "on.fall",
+   "ge.fever"
+  ],
+  "text": "The mother of a six-month-old baby girl tells this. She rolled her sleeping daughter from her right side onto her back, and the right arm stayed trapped behind the baby. The girl began to cry and since then she will not use that arm at all. She lies quietly with the arm straight along her body, palm turned down. When the elbow is touched or someone tries to bend it, she cries. There is no swelling, no bruise and nothing looks bent. She did not fall and nobody tugged her by the hand. She is well otherwise and it never happened before.",
+  "dx": "Pulled elbow (radial head subluxation)",
+  "accept": [
+   "nursemaid's elbow",
+   "radial head subluxation",
+   "annular ligament displacement"
+  ],
+  "group": "elbow joint slipped out of place in a small child",
+  "how": "A clunk felt on closed reduction with immediate use of the arm; X-ray normal",
+  "urgent": 2,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "The elbow was put back by turning the palm up and bending it; a clunk was felt and she used the arm again at once.",
+  "weeks": 0
+ },
+ {
+  "id": "PMC11336839",
+  "title": "Point-of-care ultrasound detection of anterior inferior iliac spine avulsion fracture in an adolescent: A case report",
+  "year": 2024,
+  "lic": "CC BY-NC",
+  "area": "hip",
+  "age": 14,
+  "sex": "m",
+  "who": [
+   "wh.teen",
+   "wh.runner"
+  ],
+  "where": {
+   "groin": 1,
+   "hipfront": 1
+  },
+  "side": "left",
+  "yes": [
+   "on.sprint",
+   "on.sudden",
+   "ti.new",
+   "fe.severe",
+   "ti.night",
+   "wo.walk",
+   "wo.run",
+   "be.rest",
+   "si.bony",
+   "fe.sharp"
+  ],
+  "no": [
+   "ge.bellypain",
+   "on.gradual"
+  ],
+  "text": "A slim fourteen-year-old boy was running a short sprint two days ago when a fierce pain hit the front of his left hip as he set off. He had to stop straight away. Walking hurts; resting helps, and the only really comfortable way to lie is with the hip bent, so he sleeps that way. Stretching the leg back or out to the side makes it worse. The sorest spot is on bone, low at the front of the pelvis near the groin. He has no belly or testicle pain. He was told it was a muscle strain and given tablets, but he still limps about.",
+  "dx": "Avulsion fracture of the anterior inferior iliac spine",
+  "accept": [
+   "AIIS avulsion fracture",
+   "pelvic apophyseal avulsion",
+   "rectus femoris bony avulsion",
+   "avulsion fracture of the pelvis"
+  ],
+  "group": "muscle pulled off its bone at the pelvis",
+  "how": "Ultrasound and then CT",
+  "urgent": 2,
+  "ordinary": true,
+  "first_wrong": "muscle injury",
+  "fix": "Four weeks of rest with the hip bent. At three months the bone had healed and he had no pain or stiffness, then sport was built up.",
+  "weeks": 13
+ },
+ {
+  "id": "PMC13816512",
+  "title": "Medial Discoid Meniscus in a Pediatric Patient: A Case Report",
+  "year": 2026,
+  "lic": "CC BY",
+  "area": "knee",
+  "age": 9,
+  "sex": "m",
+  "who": [
+   "wh.child"
+  ],
+  "where": {
+   "kneein": 1,
+   "knees": 1
+  },
+  "side": "right",
+  "yes": [
+   "ti.long",
+   "on.load",
+   "fe.catch",
+   "si.swell",
+   "si.stuck",
+   "si.short",
+   "wo.straightknee",
+   "si.limp",
+   "wo.run"
+  ],
+  "no": [
+   "ge.fever"
+  ],
+  "text": "A sporty nine-year-old boy has had trouble with his right knee for four months, since a session of sport. The knee hurts and stays puffy. Sometimes it locks, and now it will not go straight: it stops a little short, as if something is in the way, also when a parent gently tries to push it down. Bending is limited as well, to about a right angle. He walks with a limp. There were no knee problems before, and nobody in the family has the same.",
+  "dx": "Torn discoid medial meniscus",
+  "accept": [
+   "discoid meniscus",
+   "discoid meniscus tear",
+   "medial meniscus tear",
+   "locked knee from meniscus tear"
+  ],
+  "group": "meniscus problem",
+  "how": "MRI and keyhole surgery",
+  "urgent": 1,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "The meniscus was stitched, and later reshaped in a second keyhole operation because the knee still did not go fully straight.",
+  "weeks": 26
+ },
+ {
+  "id": "PMC10972649",
+  "title": "Bilateral Cubonavicular and Synchronous Talocalcaneal Tarsal Coalition with Stress Response—Case Report and Review of Literature",
+  "year": 2023,
+  "lic": "open access",
+  "area": "foot",
+  "age": 17,
+  "sex": "m",
+  "who": [
+   "wh.teen"
+  ],
+  "where": {
+   "foottop": 1,
+   "arch": 1
+  },
+  "side": "both",
+  "yes": [
+   "sp.both",
+   "on.gradual",
+   "ti.long",
+   "fe.ache",
+   "fe.stiff",
+   "wo.stand",
+   "wo.run",
+   "si.flatfoot",
+   "si.short",
+   "si.stuck"
+  ],
+  "no": [
+   "on.fall",
+   "si.red",
+   "on.surgery"
+  ],
+  "text": "A seventeen-year-old boy has had stiff, aching feet for a year and a half. It is in the middle of both feet, the right one worse, and it came on slowly. Long standing and sport bring on a dull ache. He never injured them. His arches are flat on both sides. When someone holds his heel and tries to tilt the foot inwards and outwards, it hardly moves on either side, though that does not really hurt. The skin looks normal. One spot on top of the right midfoot is sore to press.",
+  "dx": "Tarsal coalition (cuboid-navicular on both sides, and talocalcaneal on the left)",
+  "accept": [
+   "tarsal coalition",
+   "bridge between foot bones",
+   "cubonavicular coalition",
+   "peroneal spastic flatfoot"
+  ],
+  "group": "stiff flat foot from joined foot bones",
+  "how": "X-ray and MRI",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "Rest at first, then changes in activity, pain relief and insoles.",
+  "weeks": null
+ },
+ {
+  "id": "PMC13265683",
+  "title": "Arthroscopic treatment of osteochondritis dissecans of the capitellum in an early adolescent swimmer: a case report",
+  "year": 2026,
+  "lic": "CC BY-NC-ND",
+  "area": "elbow",
+  "age": 11,
+  "sex": "f",
+  "who": [
+   "wh.child",
+   "wh.female",
+   "wh.swimmer"
+  ],
+  "where": {
+   "elbowout": 1,
+   "elbowtip": 1
+  },
+  "side": "left",
+  "yes": [
+   "ti.weeks",
+   "on.sudden",
+   "fe.click",
+   "fe.catch",
+   "ti.worsening",
+   "wo.pull",
+   "wo.lift",
+   "si.short",
+   "si.jointline"
+  ],
+  "no": [
+   "on.fall"
+  ],
+  "text": "An eleven-year-old girl swims in competitions, about ten hours a week. Two months ago her left elbow started to hurt during a swim, without any knock. The pain is at the back and outer side. It clicks and pops painfully and sometimes locks. Pulling through the water, opening doors and lifting her school bag all set it off. A month of rest in a splint did not help; it even got worse. The elbow bends all the way, but it does not go quite as straight as the other one. The soft spot on the outer side is tender.",
+  "dx": "Osteochondritis dissecans of the capitellum, with loose bodies",
+  "accept": [
+   "OCD of the elbow",
+   "osteochondritis dissecans elbow",
+   "osteochondral lesion of the capitellum",
+   "loose body in the elbow"
+  ],
+  "group": "cartilage and bone damage inside the elbow",
+  "how": "X-ray, MRI and keyhole surgery",
+  "urgent": 1,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "Loose pieces were taken out and the damaged spot cleaned by keyhole surgery; at follow-up she had no pain and full use.",
+  "weeks": null
+ },
+ {
+  "id": "PMC12331197",
+  "title": "Patience in Practice: A Nonoperative Approach to Osteochondritis Dissecans",
+  "year": 2025,
+  "lic": "CC BY",
+  "area": "knee",
+  "age": 14,
+  "sex": "m",
+  "who": [
+   "wh.teen",
+   "wh.kicker"
+  ],
+  "where": {
+   "kneein": 1
+  },
+  "side": "left",
+  "yes": [
+   "on.twist",
+   "ti.new",
+   "wo.run",
+   "wo.bendknee",
+   "si.swellslow",
+   "be.rest",
+   "si.fullfree",
+   "si.jointline"
+  ],
+  "no": [
+   "si.stuck",
+   "fe.catch"
+  ],
+  "text": "A fourteen-year-old boy planted his left leg awkwardly while running in a football match ten days ago. Since then the lower inner side of the knee has hurt, mild to moderate. It is tender there and only slightly puffy, and it bends and straightens fully. He was told it was a mild ligament sprain. Rest helped, but as soon as he tried football again the pain came back and the knee swelled up. Now bending it all the way hurts most. Weeks later it is much better as long as he does no sport.",
+  "dx": "Osteochondritis dissecans of the medial femoral condyle",
+  "accept": [
+   "OCD of the knee",
+   "osteochondral lesion of the knee",
+   "juvenile osteochondritis dissecans",
+   "osteochondral injury femoral condyle"
+  ],
+  "group": "cartilage and bone damage inside the knee",
+  "how": "MRI, repeated",
+  "urgent": 1,
+  "ordinary": true,
+  "first_wrong": "mild inner ligament sprain and kneecap trouble",
+  "fix": "No sport, then low-impact strengthening with a physiotherapist; fully free of symptoms and back to football at nine months, without an operation.",
+  "weeks": 39
+ },
+ {
+  "id": "PMC12885782",
+  "title": "Manual therapy for postpartum symphysis pubis diastasis: a case report",
+  "year": 2026,
+  "lic": "CC BY-NC-ND",
+  "area": "hip",
+  "age": 32,
+  "sex": "f",
+  "who": [
+   "wh.female",
+   "wh.young"
+  ],
+  "where": {
+   "pubic": 1,
+   "sacrum": 1
+  },
+  "side": "both",
+  "yes": [
+   "on.birth",
+   "ge.postbirth",
+   "ti.new",
+   "fe.severe",
+   "fe.ache",
+   "ti.constant",
+   "sp.both",
+   "wo.stand",
+   "wo.walk",
+   "wo.stairsup",
+   "wo.lift",
+   "si.wkhipflex",
+   "si.limp",
+   "si.bony",
+   "fe.weak",
+   "sp.groin"
+  ],
+  "no": [
+   "ge.fever"
+  ],
+  "text": "A thirty-two-year-old woman had her first baby twelve days ago. The birth was normal, but the head was stuck low in the pelvis for about an hour. The next day both hips hurt when she moved, and walking and passing urine were hard. Now there is a constant dull ache, sometimes crushing, about eight out of ten, over the pubic bone and at the back of the pelvis on both sides. Standing, stairs, carrying and walking all make it worse. She waddles, feels unstable on her feet, and can hardly lift her legs. The pubic bone is very sore to touch.",
+  "dx": "Pubic symphysis diastasis after birth",
+  "accept": [
+   "symphysis pubis diastasis",
+   "separated pubic bones",
+   "postpartum pubic symphysis separation",
+   "pelvic girdle pain after birth"
+  ],
+  "group": "pelvic joint pain after birth",
+  "how": "X-ray showing a 25 mm gap, CT later",
+  "urgent": 2,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "Hands-on treatment of the pelvis, exercise and rest. The gap shrank to about 10 mm and the pain was gone one month later.",
+  "weeks": 9
+ },
+ {
+  "id": "PMC13298401",
+  "title": "Bilateral Transient Osteoporosis of the Hip in Pregnancy: Diagnostic Challenges, MRI-Based Approach, and Multidisciplinary Management",
+  "year": 2026,
+  "lic": "CC BY",
+  "area": "hip",
+  "age": 35,
+  "sex": "f",
+  "who": [
+   "wh.female",
+   "wh.mid",
+   "ge.pregnant"
+  ],
+  "where": {
+   "groin": 1,
+   "hipfront": 1
+  },
+  "side": "both",
+  "yes": [
+   "ge.pregnant",
+   "sp.both",
+   "on.gradual",
+   "on.sudden",
+   "ti.weeks",
+   "ti.worsening",
+   "ti.night",
+   "fe.giveway",
+   "si.noload",
+   "wo.walk",
+   "sp.knee",
+   "fe.severe",
+   "ge.diabetes",
+   "ge.sleepbad"
+  ],
+  "no": [
+   "ge.fever",
+   "on.fall",
+   "ti.before",
+   "ge.thinbones",
+   "ge.smoke"
+  ],
+  "text": "A thirty-five-year-old woman is in the last weeks of her first pregnancy. At about 32 weeks her left hip suddenly began to hurt, without a fall. It grew worse until she could not put weight on that leg and needed crutches. Two weeks later the right hip started as well, and then both knees, and now she uses a wheelchair. The pain keeps her awake and her legs feel as if they give way. She has no fever and feels well apart from diabetes of pregnancy. She never had hip or back problems before and has never broken a bone. She is slim.",
+  "dx": "Transient osteoporosis of both hips",
+  "accept": [
+   "transient osteoporosis of the hip",
+   "bone marrow oedema syndrome of the hip"
+  ],
+  "group": "weakened hip bone in pregnancy",
+  "how": "MRI after an ultrasound that showed fluid; bone density scan",
+  "urgent": 2,
+  "ordinary": false,
+  "first_wrong": "inflammation of the hip joint (coxitis)",
+  "fix": "Weight kept off the legs, delivery, then a graded physiotherapy programme with crutches; she recovered over the following months.",
+  "weeks": null
+ },
+ {
+  "id": "PMC12877701",
+  "title": "Postpartum Sacral Stress Fracture in a Primiparous Woman: A Case Report",
+  "year": 2026,
+  "lic": "CC BY",
+  "area": "low back",
+  "age": 32,
+  "sex": "f",
+  "who": [
+   "wh.female",
+   "wh.young",
+   "wh.parent"
+  ],
+  "where": {
+   "sacrum": 1,
+   "gluteal-maximus": 1
+  },
+  "side": "left",
+  "yes": [
+   "ge.postbirth",
+   "on.birth",
+   "on.gradual",
+   "ti.weeks",
+   "ti.worsening",
+   "fe.ache",
+   "sp.deep",
+   "sp.buttock",
+   "wo.walk",
+   "wo.stairsup",
+   "wo.lift",
+   "be.rest",
+   "si.limp",
+   "si.bony"
+  ],
+  "no": [
+   "ti.night",
+   "on.fall",
+   "ti.before",
+   "fe.numb",
+   "fe.weak",
+   "on.load"
+  ],
+  "text": "A thirty-two-year-old woman had her first baby by a normal birth. Eighteen days later a deep ache started low in her back and left buttock, beside the base of the spine, and it has been getting worse. Walking, stairs and carrying the baby bring it on, up to seven out of ten. Rest takes most of it away and it does not wake her. She limps because putting weight on the left leg hurts. She did not fall or train hard, and she never had this before. Her legs feel strong and nothing is numb. She is breastfeeding.",
+  "dx": "Stress fracture of the sacrum after birth",
+  "accept": [
+   "sacral stress fracture",
+   "postpartum sacral fracture",
+   "sacral fatigue fracture",
+   "sacral insufficiency fracture"
+  ],
+  "group": "stress fracture of the pelvis",
+  "how": "MRI",
+  "urgent": 1,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "Less weight-bearing for two weeks, simple pain relief, calcium and vitamin D. Much better at four weeks and symptom-free ten weeks after the birth.",
+  "weeks": 7
+ }
+]

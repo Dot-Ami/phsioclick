@@ -1,0 +1,2364 @@
+[
+{
+"id": "g_walk_30",
+"n": "Walk 30 minutes without stopping",
+"group": "endurance",
+"scope": [
+"org:heart",
+"mus:medial_head_of_gastrocnemius",
+"mus:lateral_head_of_gastrocnemius",
+"mus:soleus",
+"mus:gluteus_maximus"
+],
+"for": "anyone starting from little, also after illness when cleared",
+"needs": [
+[
+"a.base",
+1,
+1.0
+],
+[
+"e.legs",
+1,
+0.5
+],
+[
+"b.moving",
+1,
+0.2
+]
+],
+"sign": "30 minutes at a pace where I breathe harder but can still talk",
+"weeks": [
+2,
+12
+],
+"path": [
+{
+"n": "Short and often",
+"aim": "3 walks of 5 to 10 minutes a day",
+"weeks": 2,
+"ex": [
+"walk",
+"sit_to_stand"
+]
+},
+{
+"n": "Join up",
+"aim": "1 walk of 20 minutes a day",
+"weeks": 3,
+"ex": [
+"walk",
+"calf_raise"
+]
+},
+{
+"n": "Full",
+"aim": "30 minutes, 5 days a week",
+"weeks": 3,
+"ex": [
+"walk",
+"step_up"
+]
+}
+],
+"dose": "5 days a week, about 150 minutes in all",
+"mistakes": [
+"One long walk and then 4 days of rest",
+"Going on with pressure in the chest, stop and get help"
+],
+"stirs": [
+[
+"cond:plantar heel pain",
+1.2
+],
+[
+"cond:knee osteoarthritis",
+1.1
+]
+],
+"helps": [
+"blood pressure and blood sugar",
+"mood and sleep"
+],
+"ev": "strong",
+"src": [
+[
+"World Health Organization 2020 guidelines on physical activity and sedentary behaviour, 2020",
+"https://pubmed.ncbi.nlm.nih.gov/33239350/"
+],
+[
+"Effects of frequency, intensity, duration and volume of walking interventions on CVD risk factors: a systematic review and meta-regression analysis of randomised controlled trials among inactive healthy adults, 2018",
+"https://pubmed.ncbi.nlm.nih.gov/29858464/"
+]
+]
+},
+{
+"id": "g_steps_7000",
+"n": "Walk 7,000 steps a day",
+"group": "endurance",
+"scope": [
+"org:heart",
+"mus:medial_head_of_gastrocnemius",
+"mus:lateral_head_of_gastrocnemius",
+"mus:soleus"
+],
+"for": "people who sit most of the day",
+"needs": [
+[
+"a.base",
+1,
+1.0
+],
+[
+"e.legs",
+1,
+0.4
+],
+[
+"r.stress",
+1,
+0.2
+]
+],
+"sign": "A 7-day average of 7,000 steps",
+"weeks": [
+3,
+16
+],
+"path": [
+{
+"n": "Count",
+"aim": "Find my true average for a week",
+"weeks": 1,
+"ex": [
+"walk"
+]
+},
+{
+"n": "Add 1,000",
+"aim": "One 10-minute walk a day more",
+"weeks": 3,
+"ex": [
+"walk",
+"step_up"
+]
+},
+{
+"n": "Add again",
+"aim": "Another 1,000 every 2 weeks",
+"weeks": 5,
+"ex": [
+"walk",
+"calf_raise"
+]
+}
+],
+"dose": "Every day, 1,000 more every 2 weeks, 7,000 is a good target and more is fine",
+"mistakes": [
+"Doubling in one week",
+"Saving all steps for the weekend"
+],
+"stirs": [
+[
+"cond:plantar heel pain",
+1.4
+],
+[
+"cond:bone stress injury",
+1.1
+],
+[
+"cond:knee osteoarthritis",
+1.1
+]
+],
+"helps": [
+"heart health",
+"fewer falls",
+"weight"
+],
+"ev": "strong",
+"src": [
+[
+"Daily steps and health outcomes in adults: a systematic review and dose-response meta-analysis, 2025",
+"https://pubmed.ncbi.nlm.nih.gov/40713949/"
+]
+]
+},
+{
+"id": "g_run_first_mile",
+"n": "Run my first mile without stopping",
+"group": "endurance",
+"scope": [
+"org:heart",
+"mus:medial_head_of_gastrocnemius",
+"mus:lateral_head_of_gastrocnemius",
+"mus:soleus",
+"mus:rectus_femoris",
+"mus:vastus_lateralis",
+"mus:vastus_medialis",
+"mus:vastus_intermedius"
+],
+"for": "anyone who walks 30 minutes with ease",
+"needs": [
+[
+"a.base",
+2,
+1.0
+],
+[
+"e.legs",
+1,
+0.5
+],
+[
+"t.impact",
+1,
+0.6
+],
+[
+"s.calf",
+1,
+0.4
+],
+[
+"k.run",
+1,
+0.3
+]
+],
+"sign": "1.6 km at a pace where I can still speak",
+"weeks": [
+4,
+14
+],
+"path": [
+{
+"n": "Walk and run",
+"aim": "8 rounds of 1 minute run, 2 minutes walk",
+"weeks": 2,
+"ex": [
+"walk",
+"run"
+]
+},
+{
+"n": "Longer",
+"aim": "6 rounds of 2 to 3 minutes run",
+"weeks": 3,
+"ex": [
+"run",
+"calf_raise"
+]
+},
+{
+"n": "Join",
+"aim": "2 rounds of 6 minutes, then one of 11",
+"weeks": 3,
+"ex": [
+"run",
+"single_leg_bridge"
+]
+}
+],
+"dose": "3 times a week, a day between",
+"mistakes": [
+"Too fast",
+"New shoes and new distance in the same week"
+],
+"stirs": [
+[
+"cond:medial tibial stress syndrome",
+1.8
+],
+[
+"cond:patellofemoral pain",
+1.4
+],
+[
+"cond:plantar heel pain",
+1.3
+],
+[
+"cond:achilles tendinopathy",
+1.3
+]
+],
+"helps": [
+"the first 5 km",
+"stairs without puffing"
+],
+"ev": "moderate",
+"src": [
+[
+"No effect of a graded training program on the number of running-related injuries in novice runners: a randomized controlled trial, 2008",
+"https://pubmed.ncbi.nlm.nih.gov/17940147/"
+],
+[
+"Preventive interventions for medial tibial stress syndrome: Systematic review and meta-analysis, 2025",
+"https://pubmed.ncbi.nlm.nih.gov/40633262/"
+]
+]
+},
+{
+"id": "g_run_5k_first",
+"n": "Run my first 5 km",
+"group": "endurance",
+"scope": [
+"org:heart",
+"mus:medial_head_of_gastrocnemius",
+"mus:lateral_head_of_gastrocnemius",
+"mus:soleus",
+"mus:rectus_femoris",
+"mus:vastus_lateralis",
+"mus:vastus_medialis",
+"mus:vastus_intermedius",
+"mus:gluteus_maximus"
+],
+"for": "adults and teens who can walk 30 minutes",
+"needs": [
+[
+"a.base",
+2,
+1.0
+],
+[
+"e.legs",
+2,
+0.5
+],
+[
+"t.impact",
+2,
+0.6
+],
+[
+"s.calf",
+2,
+0.5
+],
+[
+"k.run",
+1,
+0.3
+],
+[
+"r.sleep",
+1,
+0.2
+]
+],
+"sign": "5 km without walking, any time",
+"weeks": [
+8,
+20
+],
+"path": [
+{
+"n": "Walk and run",
+"aim": "25 minutes, 1 to 2 minutes run at a time",
+"weeks": 3,
+"ex": [
+"walk",
+"run",
+"calf_raise"
+]
+},
+{
+"n": "Longer runs",
+"aim": "3 runs of 5 to 8 minutes",
+"weeks": 4,
+"ex": [
+"run",
+"single_leg_calf_raise",
+"step_up"
+]
+},
+{
+"n": "Join up",
+"aim": "One run of 20, then 25 to 35 minutes",
+"weeks": 4,
+"ex": [
+"run",
+"side_plank",
+"single_leg_bridge"
+]
+}
+],
+"dose": "3 runs a week, 1 to 2 short strength sessions",
+"mistakes": [
+"Racing each run",
+"Skipping the walk breaks out of pride",
+"Running on through shin pain on one spot"
+],
+"stirs": [
+[
+"cond:medial tibial stress syndrome",
+2.0
+],
+[
+"cond:patellofemoral pain",
+1.5
+],
+[
+"cond:achilles tendinopathy",
+1.4
+],
+[
+"cond:iliotibial band syndrome",
+1.3
+]
+],
+"helps": [
+"heart and sleep",
+"10 km"
+],
+"ev": "moderate",
+"src": [
+[
+"No effect of a graded training program on the number of running-related injuries in novice runners: a randomized controlled trial, 2008",
+"https://pubmed.ncbi.nlm.nih.gov/17940147/"
+],
+[
+"How much running is too much? Identifying high-risk running sessions in a 5200-person cohort study, 2025",
+"https://pubmed.ncbi.nlm.nih.gov/40623829/"
+],
+[
+"World Health Organization 2020 guidelines on physical activity and sedentary behaviour, 2020",
+"https://pubmed.ncbi.nlm.nih.gov/33239350/"
+]
+]
+},
+{
+"id": "g_run_5k_30",
+"n": "Run 5 km in under 30 minutes",
+"group": "endurance",
+"scope": [
+"org:heart",
+"mus:medial_head_of_gastrocnemius",
+"mus:lateral_head_of_gastrocnemius",
+"mus:soleus",
+"mus:rectus_femoris",
+"mus:vastus_lateralis",
+"mus:vastus_medialis",
+"mus:vastus_intermedius"
+],
+"for": "runners who can already run 5 km",
+"needs": [
+[
+"a.base",
+2,
+0.9
+],
+[
+"a.max",
+2,
+1.0
+],
+[
+"e.legs",
+2,
+0.4
+],
+[
+"s.calf",
+2,
+0.4
+],
+[
+"t.impact",
+2,
+0.4
+]
+],
+"sign": "5 km at 6:00 per km or faster",
+"weeks": [
+6,
+24
+],
+"path": [
+{
+"n": "More easy running",
+"aim": "3 runs, 15 km a week",
+"weeks": 4,
+"ex": [
+"run",
+"calf_raise"
+]
+},
+{
+"n": "One faster day",
+"aim": "6 times 2 minutes quick, 2 minutes easy",
+"weeks": 5,
+"ex": [
+"run",
+"step_up",
+"single_leg_calf_raise"
+]
+},
+{
+"n": "Race pace",
+"aim": "3 times 1.5 km at 5:55 per km",
+"weeks": 3,
+"ex": [
+"run",
+"plank"
+]
+}
+],
+"dose": "3 to 4 runs a week, most of them easy enough to talk, longest run never more than about 10 percent beyond the longest of the last 30 days",
+"mistakes": [
+"Every run at the same middling effort",
+"Adding speed and distance together"
+],
+"stirs": [
+[
+"cond:medial tibial stress syndrome",
+1.5
+],
+[
+"cond:achilles tendinopathy",
+1.4
+],
+[
+"cond:patellofemoral pain",
+1.3
+],
+[
+"cond:calf strain",
+1.4
+]
+],
+"helps": [
+"10 km",
+"football stamina"
+],
+"ev": "moderate",
+"src": [
+[
+"Effectiveness of High-Intensity Interval Training (HIT) and Continuous Endurance Training for VO2max Improvements: A Systematic Review and Meta-Analysis of Controlled Trials, 2015",
+"https://pubmed.ncbi.nlm.nih.gov/26243014/"
+],
+[
+"How much running is too much? Identifying high-risk running sessions in a 5200-person cohort study, 2025",
+"https://pubmed.ncbi.nlm.nih.gov/40623829/"
+]
+]
+},
+{
+"id": "g_run_5k_22",
+"n": "Run 5 km in under 22 minutes",
+"group": "endurance",
+"scope": [
+"org:heart",
+"mus:medial_head_of_gastrocnemius",
+"mus:lateral_head_of_gastrocnemius",
+"mus:soleus",
+"mus:rectus_femoris",
+"mus:vastus_lateralis",
+"mus:vastus_medialis",
+"mus:vastus_intermedius",
+"mus:long_head_of_biceps_femoris",
+"mus:short_head_of_biceps_femoris",
+"mus:semimembranosus",
+"mus:semitendinosus"
+],
+"for": "trained runners at 24 to 25 minutes",
+"needs": [
+[
+"a.max",
+3,
+1.0
+],
+[
+"a.base",
+3,
+0.8
+],
+[
+"a.anaerobic",
+2,
+0.5
+],
+[
+"s.calf",
+3,
+0.4
+],
+[
+"c.fat",
+2,
+0.3
+],
+[
+"k.run",
+2,
+0.3
+]
+],
+"sign": "5 km at 4:24 per km",
+"weeks": [
+12,
+60
+],
+"path": [
+{
+"n": "Base",
+"aim": "4 runs, 30 to 40 km a week",
+"weeks": 6,
+"ex": [
+"run",
+"single_leg_calf_raise",
+"single_leg_deadlift"
+]
+},
+{
+"n": "Intervals",
+"aim": "5 times 1 km at 4:20, 2 minutes easy between",
+"weeks": 8,
+"ex": [
+"run",
+"rear_foot_split_squat"
+]
+},
+{
+"n": "Sharpen",
+"aim": "8 times 400 meters, 90 seconds easy",
+"weeks": 4,
+"ex": [
+"run",
+"pogo_hops"
+]
+},
+{
+"n": "Taper",
+"aim": "Half the distance",
+"weeks": 1,
+"ex": [
+"run"
+]
+}
+],
+"dose": "4 to 5 runs a week, 1 to 2 hard days, about 80 percent easy",
+"mistakes": [
+"Hard days back to back",
+"Losing weight on purpose in the hard block"
+],
+"stirs": [
+[
+"cond:achilles tendinopathy",
+1.6
+],
+[
+"cond:calf strain",
+1.6
+],
+[
+"cond:medial tibial stress syndrome",
+1.5
+],
+[
+"cond:bone stress injury",
+1.5
+],
+[
+"cond:hamstring strain",
+1.4
+]
+],
+"helps": [
+"10 km and half marathon"
+],
+"ev": "moderate",
+"src": [
+[
+"Does polarized training improve performance in recreational runners?, 2014",
+"https://pubmed.ncbi.nlm.nih.gov/23752040/"
+],
+[
+"Effectiveness of High-Intensity Interval Training (HIT) and Continuous Endurance Training for VO2max Improvements: A Systematic Review and Meta-Analysis of Controlled Trials, 2015",
+"https://pubmed.ncbi.nlm.nih.gov/26243014/"
+],
+[
+"Effects of Strength Training on the Physiological Determinants of Middle- and Long-Distance Running Performance: A Systematic Review, 2018",
+"https://pubmed.ncbi.nlm.nih.gov/29249083/"
+]
+]
+},
+{
+"id": "g_run_mile_fast",
+"n": "Run a faster mile",
+"group": "endurance",
+"scope": [
+"org:heart",
+"mus:medial_head_of_gastrocnemius",
+"mus:lateral_head_of_gastrocnemius",
+"mus:soleus",
+"mus:long_head_of_biceps_femoris",
+"mus:short_head_of_biceps_femoris",
+"mus:semimembranosus",
+"mus:semitendinosus"
+],
+"for": "runners who want speed without long distance",
+"needs": [
+[
+"a.anaerobic",
+3,
+1.0
+],
+[
+"a.max",
+3,
+0.9
+],
+[
+"p.sprint",
+2,
+0.4
+],
+[
+"s.calf",
+3,
+0.4
+],
+[
+"k.run",
+2,
+0.3
+]
+],
+"sign": "A timed mile 20 to 30 seconds faster than my last",
+"weeks": [
+8,
+30
+],
+"path": [
+{
+"n": "Base",
+"aim": "3 easy runs and 6 short strides",
+"weeks": 4,
+"ex": [
+"run",
+"high_knees"
+]
+},
+{
+"n": "Intervals",
+"aim": "6 times 400 meters at goal pace",
+"weeks": 6,
+"ex": [
+"run",
+"single_leg_calf_raise",
+"nordic_curl"
+]
+},
+{
+"n": "Sharp",
+"aim": "4 times 300 meters a little faster",
+"weeks": 3,
+"ex": [
+"run",
+"pogo_hops"
+]
+}
+],
+"dose": "4 runs a week, 1 to 2 of them fast",
+"mistakes": [
+"Sprinting the first 200 meters",
+"Spikes on day one"
+],
+"stirs": [
+[
+"cond:calf strain",
+1.8
+],
+[
+"cond:achilles tendinopathy",
+1.7
+],
+[
+"cond:hamstring strain",
+1.6
+]
+],
+"helps": [
+"5 km",
+"football"
+],
+"ev": "moderate",
+"src": [
+[
+"Effectiveness of High-Intensity Interval Training (HIT) and Continuous Endurance Training for VO2max Improvements: A Systematic Review and Meta-Analysis of Controlled Trials, 2015",
+"https://pubmed.ncbi.nlm.nih.gov/26243014/"
+],
+[
+"Aerobic high-intensity intervals improve VO2max more than moderate training, 2007",
+"https://pubmed.ncbi.nlm.nih.gov/17414804/"
+]
+]
+},
+{
+"id": "g_run_10k_first",
+"n": "Run my first 10 km",
+"group": "endurance",
+"scope": [
+"org:heart",
+"mus:medial_head_of_gastrocnemius",
+"mus:lateral_head_of_gastrocnemius",
+"mus:soleus",
+"mus:rectus_femoris",
+"mus:vastus_lateralis",
+"mus:vastus_medialis",
+"mus:vastus_intermedius",
+"mus:gluteus_maximus"
+],
+"for": "runners at ease with 5 km",
+"needs": [
+[
+"a.base",
+2,
+1.0
+],
+[
+"e.legs",
+2,
+0.6
+],
+[
+"t.impact",
+2,
+0.7
+],
+[
+"s.calf",
+2,
+0.5
+],
+[
+"s.hipabd",
+2,
+0.3
+],
+[
+"r.fuel",
+2,
+0.2
+]
+],
+"sign": "10 km without walking, able to walk normally the next day",
+"weeks": [
+6,
+20
+],
+"path": [
+{
+"n": "Steady",
+"aim": "3 runs a week, longest 6 to 7 km",
+"weeks": 4,
+"ex": [
+"run",
+"single_leg_calf_raise"
+]
+},
+{
+"n": "Longer",
+"aim": "Longest run up to 9 km",
+"weeks": 5,
+"ex": [
+"run",
+"step_down",
+"side_plank"
+]
+},
+{
+"n": "Ready",
+"aim": "One easier week, then 10 km",
+"weeks": 2,
+"ex": [
+"run",
+"balance"
+]
+}
+],
+"dose": "3 to 4 runs a week, most of them easy enough to talk, longest run never more than about 10 percent beyond the longest of the last 30 days",
+"mistakes": [
+"Adding a second new thing such as hills in the same week",
+"No strength work"
+],
+"stirs": [
+[
+"cond:iliotibial band syndrome",
+1.7
+],
+[
+"cond:patellofemoral pain",
+1.5
+],
+[
+"cond:medial tibial stress syndrome",
+1.6
+],
+[
+"cond:achilles tendinopathy",
+1.5
+],
+[
+"cond:plantar heel pain",
+1.4
+]
+],
+"helps": [
+"half marathon",
+"heart health"
+],
+"ev": "moderate",
+"src": [
+[
+"How much running is too much? Identifying high-risk running sessions in a 5200-person cohort study, 2025",
+"https://pubmed.ncbi.nlm.nih.gov/40623829/"
+],
+[
+"No effect of a graded training program on the number of running-related injuries in novice runners: a randomized controlled trial, 2008",
+"https://pubmed.ncbi.nlm.nih.gov/17940147/"
+],
+[
+"Effects of Strength Training on the Physiological Determinants of Middle- and Long-Distance Running Performance: A Systematic Review, 2018",
+"https://pubmed.ncbi.nlm.nih.gov/29249083/"
+]
+]
+},
+{
+"id": "g_run_10k_50",
+"n": "Run 10 km in under 50 minutes",
+"group": "endurance",
+"scope": [
+"org:heart",
+"mus:medial_head_of_gastrocnemius",
+"mus:lateral_head_of_gastrocnemius",
+"mus:soleus",
+"mus:rectus_femoris",
+"mus:vastus_lateralis",
+"mus:vastus_medialis",
+"mus:vastus_intermedius"
+],
+"for": "runners at 54 to 58 minutes",
+"needs": [
+[
+"a.max",
+3,
+1.0
+],
+[
+"a.base",
+3,
+0.9
+],
+[
+"e.legs",
+2,
+0.4
+],
+[
+"s.calf",
+2,
+0.4
+],
+[
+"k.run",
+2,
+0.3
+]
+],
+"sign": "10 km at 4:59 per km",
+"weeks": [
+10,
+52
+],
+"path": [
+{
+"n": "Base",
+"aim": "4 runs, 30 km a week",
+"weeks": 5,
+"ex": [
+"run",
+"single_leg_calf_raise"
+]
+},
+{
+"n": "Threshold and intervals",
+"aim": "One day 3 times 10 minutes brisk, one day 5 times 1 km",
+"weeks": 7,
+"ex": [
+"run",
+"barbell_squat"
+]
+},
+{
+"n": "Race pace",
+"aim": "2 times 4 km at 5:00",
+"weeks": 3,
+"ex": [
+"run",
+"plank"
+]
+},
+{
+"n": "Taper",
+"aim": "Half the distance",
+"weeks": 1,
+"ex": [
+"run"
+]
+}
+],
+"dose": "4 runs a week, about 77 to 80 percent of the time easy",
+"mistakes": [
+"No easy days",
+"Judging fitness by each training run"
+],
+"stirs": [
+[
+"cond:achilles tendinopathy",
+1.6
+],
+[
+"cond:iliotibial band syndrome",
+1.5
+],
+[
+"cond:medial tibial stress syndrome",
+1.4
+],
+[
+"cond:calf strain",
+1.5
+]
+],
+"helps": [
+"half marathon"
+],
+"ev": "moderate",
+"src": [
+[
+"Does polarized training improve performance in recreational runners?, 2014",
+"https://pubmed.ncbi.nlm.nih.gov/23752040/"
+],
+[
+"Effects of Strength Training on the Physiological Determinants of Middle- and Long-Distance Running Performance: A Systematic Review, 2018",
+"https://pubmed.ncbi.nlm.nih.gov/29249083/"
+],
+[
+"Effects of tapering on performance: a meta-analysis, 2007",
+"https://pubmed.ncbi.nlm.nih.gov/17762369/"
+]
+]
+},
+{
+"id": "g_half_first",
+"n": "Run my first half marathon",
+"group": "endurance",
+"scope": [
+"org:heart",
+"mus:medial_head_of_gastrocnemius",
+"mus:lateral_head_of_gastrocnemius",
+"mus:soleus",
+"mus:rectus_femoris",
+"mus:vastus_lateralis",
+"mus:vastus_medialis",
+"mus:vastus_intermedius",
+"mus:gluteus_maximus"
+],
+"for": "runners who do 10 km each week",
+"needs": [
+[
+"a.base",
+3,
+1.0
+],
+[
+"e.legs",
+3,
+0.6
+],
+[
+"t.impact",
+3,
+0.7
+],
+[
+"s.calf",
+3,
+0.5
+],
+[
+"r.fuel",
+2,
+0.5
+],
+[
+"r.sleep",
+2,
+0.4
+]
+],
+"sign": "21.1 km, steady, no limping after",
+"weeks": [
+10,
+30
+],
+"path": [
+{
+"n": "Base",
+"aim": "3 to 4 runs, 25 km a week",
+"weeks": 4,
+"ex": [
+"run",
+"step_up",
+"single_leg_calf_raise"
+]
+},
+{
+"n": "Build",
+"aim": "Longest run from 12 to 18 km",
+"weeks": 7,
+"ex": [
+"run",
+"single_leg_deadlift",
+"side_plank"
+]
+},
+{
+"n": "Taper",
+"aim": "40 to 60 percent less distance, keep a little speed",
+"weeks": 2,
+"ex": [
+"run",
+"balance"
+]
+}
+],
+"dose": "3 to 4 runs a week, most of them easy enough to talk, longest run never more than about 10 percent beyond the longest of the last 30 days",
+"mistakes": [
+"Long run faster than race pace",
+"New shoes on race day",
+"Pushing through pain in one bone"
+],
+"stirs": [
+[
+"cond:iliotibial band syndrome",
+2.0
+],
+[
+"cond:achilles tendinopathy",
+1.7
+],
+[
+"cond:plantar heel pain",
+1.6
+],
+[
+"cond:bone stress injury",
+1.8
+],
+[
+"cond:patellofemoral pain",
+1.6
+],
+[
+"cond:foot blisters",
+2.0
+]
+],
+"helps": [
+"marathon",
+"heart fitness"
+],
+"ev": "moderate",
+"src": [
+[
+"Training for a (half-)marathon: Training volume and longest endurance run related to performance and running injuries, 2020",
+"https://pubmed.ncbi.nlm.nih.gov/32421886/"
+],
+[
+"How much running is too much? Identifying high-risk running sessions in a 5200-person cohort study, 2025",
+"https://pubmed.ncbi.nlm.nih.gov/40623829/"
+],
+[
+"Effects of tapering on performance: a meta-analysis, 2007",
+"https://pubmed.ncbi.nlm.nih.gov/17762369/"
+]
+]
+},
+{
+"id": "g_half_2h",
+"n": "Run a half marathon in under 2 hours",
+"group": "endurance",
+"scope": [
+"org:heart",
+"mus:medial_head_of_gastrocnemius",
+"mus:lateral_head_of_gastrocnemius",
+"mus:soleus",
+"mus:rectus_femoris",
+"mus:vastus_lateralis",
+"mus:vastus_medialis",
+"mus:vastus_intermedius"
+],
+"for": "runners with one half marathon behind them",
+"needs": [
+[
+"a.base",
+3,
+1.0
+],
+[
+"a.max",
+3,
+0.8
+],
+[
+"e.legs",
+3,
+0.5
+],
+[
+"r.fuel",
+2,
+0.4
+],
+[
+"s.calf",
+3,
+0.4
+]
+],
+"sign": "21.1 km at 5:41 per km",
+"weeks": [
+10,
+40
+],
+"path": [
+{
+"n": "Base",
+"aim": "4 runs, 35 km a week",
+"weeks": 5,
+"ex": [
+"run",
+"single_leg_calf_raise"
+]
+},
+{
+"n": "Threshold",
+"aim": "One day 2 times 15 minutes at 5:30",
+"weeks": 6,
+"ex": [
+"run",
+"rear_foot_split_squat"
+]
+},
+{
+"n": "Race pace",
+"aim": "Last 6 km of the long run at 5:40",
+"weeks": 4,
+"ex": [
+"run",
+"plank"
+]
+},
+{
+"n": "Taper",
+"aim": "2 weeks, half the distance",
+"weeks": 2,
+"ex": [
+"run"
+]
+}
+],
+"dose": "4 runs a week, longest run up to 18 to 21 km, food on runs above 75 to 90 minutes",
+"mistakes": [
+"Starting the race too fast",
+"Trying new gels on the day"
+],
+"stirs": [
+[
+"cond:iliotibial band syndrome",
+1.8
+],
+[
+"cond:achilles tendinopathy",
+1.7
+],
+[
+"cond:bone stress injury",
+1.6
+]
+],
+"helps": [
+"marathon"
+],
+"ev": "moderate",
+"src": [
+[
+"Training for a (half-)marathon: Training volume and longest endurance run related to performance and running injuries, 2020",
+"https://pubmed.ncbi.nlm.nih.gov/32421886/"
+],
+[
+"Effects of tapering on performance: a meta-analysis, 2007",
+"https://pubmed.ncbi.nlm.nih.gov/17762369/"
+],
+[
+"American College of Sports Medicine Joint Position Statement. Nutrition and Athletic Performance, 2016",
+"https://pubmed.ncbi.nlm.nih.gov/26891166/"
+]
+]
+},
+{
+"id": "g_marathon_first",
+"n": "Run my first marathon",
+"group": "endurance",
+"scope": [
+"org:heart",
+"mus:medial_head_of_gastrocnemius",
+"mus:lateral_head_of_gastrocnemius",
+"mus:soleus",
+"mus:rectus_femoris",
+"mus:vastus_lateralis",
+"mus:vastus_medialis",
+"mus:vastus_intermedius",
+"mus:gluteus_maximus"
+],
+"for": "adults with a year of steady running and a half marathon behind them",
+"needs": [
+[
+"a.base",
+3,
+1.0
+],
+[
+"e.legs",
+3,
+0.8
+],
+[
+"t.impact",
+3,
+0.8
+],
+[
+"s.calf",
+3,
+0.6
+],
+[
+"t.bone",
+3,
+0.5
+],
+[
+"r.fuel",
+3,
+0.7
+],
+[
+"r.sleep",
+2,
+0.5
+]
+],
+"sign": "42.2 km, finished upright and well fed",
+"weeks": [
+16,
+40
+],
+"path": [
+{
+"n": "Base",
+"aim": "4 runs, 35 to 40 km a week",
+"weeks": 6,
+"ex": [
+"run",
+"single_leg_calf_raise",
+"step_down"
+]
+},
+{
+"n": "Build",
+"aim": "Longest run from 18 to 30 km, an easier week every fourth",
+"weeks": 10,
+"ex": [
+"run",
+"rear_foot_split_squat",
+"side_plank"
+]
+},
+{
+"n": "Taper",
+"aim": "2 weeks, 40 to 60 percent less distance",
+"weeks": 2,
+"ex": [
+"run",
+"balance"
+]
+}
+],
+"dose": "4 runs a week, 1 to 2 strength days, 30 to 60 g of carbohydrate per hour on long runs",
+"mistakes": [
+"Jumping from 20 to 30 km",
+"Losing weight on purpose while training",
+"Painkillers to get through long runs"
+],
+"stirs": [
+[
+"cond:bone stress injury",
+2.4
+],
+[
+"cond:iliotibial band syndrome",
+2.1
+],
+[
+"cond:achilles tendinopathy",
+1.9
+],
+[
+"cond:plantar heel pain",
+1.8
+],
+[
+"cond:relative energy deficiency in sport",
+1.8
+],
+[
+"cond:foot blisters",
+2.5
+]
+],
+"helps": [
+"endurance for every sport"
+],
+"ev": "moderate",
+"src": [
+[
+"An evaluation of the training determinants of marathon performance: A meta-analysis with meta-regression, 2020",
+"https://pubmed.ncbi.nlm.nih.gov/31704026/"
+],
+[
+"How much running is too much? Identifying high-risk running sessions in a 5200-person cohort study, 2025",
+"https://pubmed.ncbi.nlm.nih.gov/40623829/"
+],
+[
+"American College of Sports Medicine Joint Position Statement. Nutrition and Athletic Performance, 2016",
+"https://pubmed.ncbi.nlm.nih.gov/26891166/"
+]
+]
+},
+{
+"id": "g_marathon_4h",
+"n": "Run a marathon in under 4 hours",
+"group": "endurance",
+"scope": [
+"org:heart",
+"mus:medial_head_of_gastrocnemius",
+"mus:lateral_head_of_gastrocnemius",
+"mus:soleus",
+"mus:rectus_femoris",
+"mus:vastus_lateralis",
+"mus:vastus_medialis",
+"mus:vastus_intermedius"
+],
+"for": "runners with a marathon behind them and a half in about 1:50",
+"needs": [
+[
+"a.base",
+4,
+1.0
+],
+[
+"a.max",
+3,
+0.7
+],
+[
+"e.legs",
+3,
+0.7
+],
+[
+"t.impact",
+3,
+0.7
+],
+[
+"r.fuel",
+3,
+0.7
+],
+[
+"r.sleep",
+3,
+0.4
+]
+],
+"sign": "42.2 km at 5:41 per km",
+"weeks": [
+16,
+60
+],
+"path": [
+{
+"n": "Base",
+"aim": "4 to 5 runs, 45 km a week",
+"weeks": 6,
+"ex": [
+"run",
+"single_leg_calf_raise",
+"single_leg_deadlift"
+]
+},
+{
+"n": "Build",
+"aim": "50 to 60 km a week, 3 to 4 long runs near 30 km",
+"weeks": 10,
+"ex": [
+"run",
+"barbell_squat",
+"side_plank"
+]
+},
+{
+"n": "Race pace",
+"aim": "Last 10 km of long runs at 5:40",
+"weeks": 3,
+"ex": [
+"run",
+"plank"
+]
+},
+{
+"n": "Taper",
+"aim": "2 weeks",
+"weeks": 2,
+"ex": [
+"run"
+]
+}
+],
+"dose": "4 to 5 runs a week, about 80 percent easy, food practised on each long run",
+"mistakes": [
+"More distance than sleep and food can carry",
+"Long runs too fast"
+],
+"stirs": [
+[
+"cond:bone stress injury",
+2.4
+],
+[
+"cond:achilles tendinopathy",
+2.0
+],
+[
+"cond:iliotibial band syndrome",
+2.0
+],
+[
+"cond:relative energy deficiency in sport",
+2.0
+]
+],
+"helps": [
+"ultra distance"
+],
+"ev": "moderate",
+"src": [
+[
+"An evaluation of the training determinants of marathon performance: A meta-analysis with meta-regression, 2020",
+"https://pubmed.ncbi.nlm.nih.gov/31704026/"
+],
+[
+"Effects of tapering on performance: a meta-analysis, 2007",
+"https://pubmed.ncbi.nlm.nih.gov/17762369/"
+],
+[
+"American College of Sports Medicine Joint Position Statement. Nutrition and Athletic Performance, 2016",
+"https://pubmed.ncbi.nlm.nih.gov/26891166/"
+]
+]
+},
+{
+"id": "g_ultra_50k",
+"n": "Run 50 km on trails",
+"group": "endurance",
+"scope": [
+"org:heart",
+"mus:rectus_femoris",
+"mus:vastus_lateralis",
+"mus:vastus_medialis",
+"mus:vastus_intermedius",
+"mus:medial_head_of_gastrocnemius",
+"mus:lateral_head_of_gastrocnemius",
+"mus:soleus",
+"mus:gluteus_medius",
+"mus:gluteus_minimus"
+],
+"for": "adults with a marathon and calm legs downhill",
+"needs": [
+[
+"a.base",
+4,
+1.0
+],
+[
+"e.legs",
+4,
+0.8
+],
+[
+"t.impact",
+3,
+0.7
+],
+[
+"b.moving",
+3,
+0.5
+],
+[
+"s.kneeext",
+3,
+0.5
+],
+[
+"r.fuel",
+3,
+0.8
+],
+[
+"r.sleep",
+3,
+0.5
+]
+],
+"sign": "50 km with food going down well and feet whole",
+"weeks": [
+16,
+52
+],
+"path": [
+{
+"n": "Base",
+"aim": "45 to 55 km a week, half on trail",
+"weeks": 6,
+"ex": [
+"run",
+"step_down",
+"single_leg_calf_raise"
+]
+},
+{
+"n": "Hills down and up",
+"aim": "One hill day, one long day of 3 to 5 hours",
+"weeks": 9,
+"ex": [
+"run",
+"rear_foot_split_squat",
+"walk"
+]
+},
+{
+"n": "Rehearse",
+"aim": "Race food, shoes and pack",
+"weeks": 4,
+"ex": [
+"run",
+"walk",
+"balance"
+]
+},
+{
+"n": "Taper",
+"aim": "2 weeks",
+"weeks": 2,
+"ex": [
+"run"
+]
+}
+],
+"dose": "4 to 5 runs a week, 1 to 2 strength days, 60 g of carbohydrate per hour or more when it lasts over 2.5 hours",
+"mistakes": [
+"Drinking far more than thirst",
+"Never training downhill",
+"Cutting food in the big weeks"
+],
+"stirs": [
+[
+"cond:bone stress injury",
+2.5
+],
+[
+"cond:lateral ankle sprain",
+1.8
+],
+[
+"cond:iliotibial band syndrome",
+1.9
+],
+[
+"cond:relative energy deficiency in sport",
+2.2
+],
+[
+"cond:foot blisters",
+3.0
+],
+[
+"cond:nocturnal leg cramps",
+1.5
+]
+],
+"helps": [
+"long hikes",
+"patience"
+],
+"ev": "weak",
+"src": [
+[
+"From Maximal Capacity to Physiological Durability: Determinants of Ultramarathon Performance, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/43097295/"
+],
+[
+"American College of Sports Medicine Joint Position Statement. Nutrition and Athletic Performance, 2016",
+"https://pubmed.ncbi.nlm.nih.gov/26891166/"
+],
+[
+"How much running is too much? Identifying high-risk running sessions in a 5200-person cohort study, 2025",
+"https://pubmed.ncbi.nlm.nih.gov/40623829/"
+]
+]
+},
+{
+"id": "g_run_injury_free",
+"n": "Run a whole year without a break",
+"group": "endurance",
+"scope": [
+"mus:medial_head_of_gastrocnemius",
+"mus:lateral_head_of_gastrocnemius",
+"mus:soleus",
+"mus:rectus_femoris",
+"mus:vastus_lateralis",
+"mus:vastus_medialis",
+"mus:vastus_intermedius",
+"mus:gluteus_medius",
+"mus:gluteus_minimus",
+"mus:abductor_hallucis",
+"mus:flexor_digitorum_brevis",
+"mus:medial_head_of_flexor_hallucis_brevis",
+"mus:lateral_head_of_flexor_hallucis_brevis",
+"mus:quadratus_plantae",
+"mus:flexor_hallucis_longus"
+],
+"for": "runners who get hurt again and again",
+"needs": [
+[
+"e.legs",
+2,
+0.6
+],
+[
+"s.calf",
+3,
+0.8
+],
+[
+"s.hipabd",
+2,
+0.5
+],
+[
+"t.impact",
+3,
+1.0
+],
+[
+"s.footarch",
+2,
+0.4
+],
+[
+"r.sleep",
+2,
+0.4
+],
+[
+"r.fuel",
+2,
+0.4
+]
+],
+"sign": "12 months with no gap of more than 7 days from injury",
+"weeks": [
+40,
+60
+],
+"path": [
+{
+"n": "Steady",
+"aim": "No run more than 10 percent longer than the longest of 30 days",
+"weeks": 8,
+"ex": [
+"run",
+"single_leg_calf_raise",
+"short_foot"
+]
+},
+{
+"n": "Stronger",
+"aim": "2 strength days a week",
+"weeks": 12,
+"ex": [
+"run",
+"barbell_squat",
+"single_leg_calf_raise",
+"side_leg_raise"
+]
+},
+{
+"n": "Keep",
+"aim": "1 strength day, an easier week every fourth",
+"weeks": 28,
+"ex": [
+"run",
+"rear_foot_split_squat",
+"pogo_hops"
+]
+}
+],
+"dose": "3 to 5 runs a week, 1 to 2 strength days, foot work 3 times a week",
+"mistakes": [
+"Jumping back to the old distance after a break",
+"Only changing shoes"
+],
+"stirs": [
+[
+"cond:achilles tendinopathy",
+1.2
+],
+[
+"cond:bone stress injury",
+1.2
+]
+],
+"helps": [
+"every distance goal"
+],
+"ev": "moderate",
+"src": [
+[
+"How much running is too much? Identifying high-risk running sessions in a 5200-person cohort study, 2025",
+"https://pubmed.ncbi.nlm.nih.gov/40623829/"
+],
+[
+"Foot Core Training to Prevent Running-Related Injuries: A Survival Analysis of a Single-Blind, Randomized Controlled Trial, 2020",
+"https://pubmed.ncbi.nlm.nih.gov/33156692/"
+],
+[
+"Excessive progression in weekly running distance and risk of running-related injuries: an association which varies according to type of injury, 2014",
+"https://pubmed.ncbi.nlm.nih.gov/25155475/"
+]
+]
+},
+{
+"id": "g_vo2_top",
+"n": "Raise my top fitness by a level",
+"group": "endurance",
+"scope": [
+"org:heart",
+"org:lungs"
+],
+"for": "healthy adults, ask a doctor first with heart trouble or chest symptoms",
+"needs": [
+[
+"a.max",
+3,
+1.0
+],
+[
+"a.base",
+2,
+0.6
+],
+[
+"r.sleep",
+2,
+0.3
+]
+],
+"sign": "12-minute run or watch VO2max up by about 10 percent",
+"weeks": [
+8,
+20
+],
+"path": [
+{
+"n": "Base",
+"aim": "3 easy sessions of 30 to 45 minutes",
+"weeks": 3,
+"ex": [
+"walk",
+"run",
+"step_up"
+]
+},
+{
+"n": "Four by four",
+"aim": "4 times 4 minutes hard, 3 minutes easy",
+"weeks": 7,
+"ex": [
+"run",
+"burpee",
+"rope_skip"
+]
+}
+],
+"dose": "2 to 3 hard sessions a week, 1 to 2 easy ones, 8 weeks or more",
+"mistakes": [
+"All-out from the first minute",
+"Hard sessions on tired, ill or feverish days"
+],
+"stirs": [
+[
+"cond:medial tibial stress syndrome",
+1.3
+],
+[
+"cond:achilles tendinopathy",
+1.3
+]
+],
+"helps": [
+"every endurance sport",
+"longer health"
+],
+"ev": "strong",
+"src": [
+[
+"Aerobic high-intensity intervals improve VO2max more than moderate training, 2007",
+"https://pubmed.ncbi.nlm.nih.gov/17414804/"
+],
+[
+"Effectiveness of High-Intensity Interval Training (HIT) and Continuous Endurance Training for VO2max Improvements: A Systematic Review and Meta-Analysis of Controlled Trials, 2015",
+"https://pubmed.ncbi.nlm.nih.gov/26243014/"
+],
+[
+"Association of Cardiorespiratory Fitness With Long-term Mortality Among Adults Undergoing Exercise Treadmill Testing, 2018",
+"https://pubmed.ncbi.nlm.nih.gov/30646252/"
+]
+]
+},
+{
+"id": "g_repeat_efforts",
+"n": "Recover faster between hard bursts",
+"group": "endurance",
+"scope": [
+"org:heart",
+"mus:rectus_femoris",
+"mus:vastus_lateralis",
+"mus:vastus_medialis",
+"mus:vastus_intermedius",
+"mus:long_head_of_biceps_femoris",
+"mus:short_head_of_biceps_femoris",
+"mus:semimembranosus",
+"mus:semitendinosus"
+],
+"for": "team sport and fight athletes",
+"needs": [
+[
+"a.anaerobic",
+3,
+1.0
+],
+[
+"a.max",
+3,
+0.8
+],
+[
+"p.sprint",
+2,
+0.5
+],
+[
+"e.legs",
+3,
+0.4
+]
+],
+"sign": "8 sprints of 30 meters every 30 seconds, last one within 5 percent of the best",
+"weeks": [
+5,
+16
+],
+"path": [
+{
+"n": "Base",
+"aim": "2 sets of 6 minutes, 15 seconds on, 15 off",
+"weeks": 3,
+"ex": [
+"run",
+"rope_skip"
+]
+},
+{
+"n": "Bursts",
+"aim": "2 sets of 6 sprints of 30 meters",
+"weeks": 3,
+"ex": [
+"run",
+"skater_hop",
+"nordic_curl"
+]
+},
+{
+"n": "Sport mix",
+"aim": "3 sets of 5 with turns",
+"weeks": 3,
+"ex": [
+"run",
+"burpee",
+"mountain_climber"
+]
+}
+],
+"dose": "2 times a week",
+"mistakes": [
+"Using it when speed is the goal",
+"No strength work"
+],
+"stirs": [
+[
+"cond:hamstring strain",
+1.9
+],
+[
+"cond:calf strain",
+1.4
+],
+[
+"cond:adductor strain",
+1.4
+]
+],
+"helps": [
+"football, basketball, martial arts"
+],
+"ev": "moderate",
+"src": [
+[
+"The Effect of Combined Strength, Plyometric, and Sprint Training on Repeated Sprint Ability in Team-Sport Athletes: A Systematic Review and Meta-Analysis, 2024",
+"https://pubmed.ncbi.nlm.nih.gov/39649565/"
+],
+[
+"Effectiveness of High-Intensity Interval Training (HIT) and Continuous Endurance Training for VO2max Improvements: A Systematic Review and Meta-Analysis of Controlled Trials, 2015",
+"https://pubmed.ncbi.nlm.nih.gov/26243014/"
+]
+]
+},
+{
+"id": "g_wallsit_2min",
+"n": "Hold a wall sit for 2 minutes",
+"group": "endurance",
+"scope": [
+"mus:rectus_femoris",
+"mus:vastus_lateralis",
+"mus:vastus_medialis",
+"mus:vastus_intermedius"
+],
+"for": "skiers, cyclists and people who want strong legs without equipment",
+"needs": [
+[
+"e.legs",
+3,
+1.0
+],
+[
+"s.kneeext",
+2,
+0.6
+]
+],
+"sign": "2 minutes with thighs level, breathing the whole time",
+"weeks": [
+3,
+14
+],
+"path": [
+{
+"n": "High",
+"aim": "4 holds of 30 seconds at a half bend",
+"weeks": 1,
+"ex": [
+"wall_sit"
+]
+},
+{
+"n": "Lower",
+"aim": "4 holds of 45 seconds",
+"weeks": 3,
+"ex": [
+"wall_sit",
+"split_squat"
+]
+},
+{
+"n": "Long",
+"aim": "4 holds of 2 minutes, 2 minutes rest",
+"weeks": 4,
+"ex": [
+"wall_sit",
+"goblet_squat"
+]
+}
+],
+"dose": "3 times a week, 4 holds",
+"mistakes": [
+"Holding the breath, it drives blood pressure up",
+"Pushing into sharp kneecap pain"
+],
+"stirs": [
+[
+"cond:patellofemoral pain",
+1.3
+],
+[
+"cond:quadriceps tendinopathy",
+1.2
+]
+],
+"helps": [
+"skiing",
+"blood pressure"
+],
+"ev": "moderate",
+"src": [
+[
+"The effects of isometric wall squat exercise on heart rate and blood pressure in a normotensive population, 2014",
+"https://pubmed.ncbi.nlm.nih.gov/23879248/"
+],
+[
+"Exercise training and resting blood pressure: a large-scale pairwise and network meta-analysis of randomised controlled trials, 2023",
+"https://pubmed.ncbi.nlm.nih.gov/37491419/"
+]
+]
+},
+{
+"id": "g_back_endurance",
+"n": "Hold my back level for 2 minutes",
+"group": "endurance",
+"scope": [
+"mus:iliocostalis_lumborum",
+"mus:longissimus_thoracis",
+"mus:multifidus_lumborum",
+"mus:gluteus_maximus",
+"mus:long_head_of_biceps_femoris",
+"mus:short_head_of_biceps_femoris",
+"mus:semimembranosus",
+"mus:semitendinosus"
+],
+"for": "people who bend or stand long at work, rowers and those with past back pain",
+"needs": [
+[
+"e.trunk",
+3,
+0.8
+],
+[
+"s.trunkext",
+3,
+1.0
+],
+[
+"s.hipext",
+2,
+0.4
+]
+],
+"sign": "2 minutes with legs fixed and trunk level over the edge of a bed or bench",
+"weeks": [
+4,
+16
+],
+"path": [
+{
+"n": "Bird dog and bridge",
+"aim": "3 sets of 8 holds of 8 seconds",
+"weeks": 2,
+"ex": [
+"bird_dog",
+"glute_bridge"
+]
+},
+{
+"n": "Short holds",
+"aim": "5 holds of 20 seconds",
+"weeks": 3,
+"ex": [
+"back_extension",
+"plank"
+]
+},
+{
+"n": "Long holds",
+"aim": "3 holds of 45 to 60 seconds",
+"weeks": 4,
+"ex": [
+"back_extension",
+"romanian_deadlift"
+]
+}
+],
+"dose": "3 times a week",
+"mistakes": [
+"Arching up high instead of level",
+"Doing it in the first hour after waking with a stiff back"
+],
+"stirs": [
+[
+"cond:low back pain",
+1.2
+],
+[
+"cond:lumbar facet joint pain",
+1.3
+]
+],
+"helps": [
+"nursing, building, gardening",
+"rowing"
+],
+"ev": "moderate",
+"src": [
+[
+"WHO guideline for non-surgical management of chronic primary low back pain in adults in primary and community care settings, 2023",
+"https://pubmed.ncbi.nlm.nih.gov/38198579/"
+],
+[
+"Interventions for the Management of Acute and Chronic Low Back Pain: Revision 2021, 2021",
+"https://pubmed.ncbi.nlm.nih.gov/34719942/"
+]
+]
+},
+{
+"id": "g_arms_endurance",
+"n": "Give my arms and shoulders more staying power",
+"group": "endurance",
+"scope": [
+"mus:acromial_part_of_deltoid",
+"mus:supraspinatus",
+"mus:infraspinatus",
+"mus:teres_minor",
+"mus:subscapularis",
+"mus:long_head_of_biceps_brachii",
+"mus:short_head_of_biceps_brachii",
+"mus:extensor_carpi_radialis_longus",
+"mus:extensor_carpi_radialis_brevis",
+"mus:extensor_digitorum",
+"mus:humeral_head_of_extensor_carpi_ulnaris"
+],
+"for": "hairdressers, painters, musicians, swimmers, wheelchair users",
+"needs": [
+[
+"e.arms",
+3,
+1.0
+],
+[
+"s.scap",
+2,
+0.5
+],
+[
+"s.grip",
+2,
+0.3
+],
+[
+"s.cuffout",
+2,
+0.4
+]
+],
+"sign": "20 minutes of overhead or outstretched work with no burning",
+"weeks": [
+4,
+14
+],
+"path": [
+{
+"n": "Light and long",
+"aim": "3 sets of 20",
+"weeks": 2,
+"ex": [
+"light_raise",
+"band_row",
+"wall_slide"
+]
+},
+{
+"n": "Hold",
+"aim": "4 holds of 40 seconds",
+"weeks": 3,
+"ex": [
+"lateral_raise",
+"prone_y",
+"farmer_carry"
+]
+},
+{
+"n": "Work pace",
+"aim": "3 rounds of 5 moves with no rest",
+"weeks": 4,
+"ex": [
+"light_raise",
+"band_turnout",
+"push_up_incline",
+"wrist_lower"
+]
+}
+],
+"dose": "3 times a week, 15 minutes",
+"mistakes": [
+"Only heavy weights",
+"Same task all day with no small breaks"
+],
+"stirs": [
+[
+"cond:subacromial shoulder pain",
+1.3
+],
+[
+"cond:tennis elbow",
+1.3
+],
+[
+"cond:neck pain",
+1.2
+]
+],
+"helps": [
+"work with the hands",
+"swimming",
+"music"
+],
+"ev": "moderate",
+"src": [
+[
+"Strength and Hypertrophy Adaptations Between Low- vs. High-Load Resistance Training: A Systematic Review and Meta-analysis, 2017",
+"https://pubmed.ncbi.nlm.nih.gov/28834797/"
+],
+[
+"Effectiveness of small daily amounts of progressive resistance training for frequent neck/shoulder pain: randomised controlled trial, 2011",
+"https://pubmed.ncbi.nlm.nih.gov/21177034/"
+]
+]
+}
+]

@@ -1,0 +1,537 @@
+[
+ {
+  "a": "life:sleep",
+  "b": "pain",
+  "sign": 1,
+  "size": 0.62,
+  "unit": "d",
+  "real": "Experimental sleep loss raised pain in healthy people by 0.62 SD against rested groups; partial sleep loss raised spontaneous pain by about 0.3",
+  "degree": "medium",
+  "kind": "review",
+  "ev": "moderate",
+  "delay": 0.1,
+  "both": true,
+  "say": "A short night can turn the volume of pain up the next day, and pain can spoil the next night.",
+  "src": [
+   [
+    "The effect of sleep deprivation on pain perception in healthy subjects: a meta-analysis, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/26498229/"
+   ],
+   [
+    "The differential effects of sleep deprivation on pain perception in individuals with or without chronic pain: A systematic review and meta-analysis, 2022",
+    "https://pubmed.ncbi.nlm.nih.gov/36334461/"
+   ]
+  ]
+ },
+ {
+  "a": "life:sleep",
+  "b": "injury_risk",
+  "sign": 1,
+  "size": 1.7,
+  "unit": "rr",
+  "real": "Teen athletes sleeping under 8 hours a night were 1.7 times as likely to have had an injury",
+  "degree": "small",
+  "kind": "cross",
+  "ev": "weak",
+  "delay": 4.0,
+  "both": false,
+  "say": "Teens who train and often sleep under 8 hours seem to get hurt more often.",
+  "src": [
+   [
+    "Chronic lack of sleep is associated with increased sports injuries in adolescent athletes, 2014",
+    "https://pubmed.ncbi.nlm.nih.gov/25028798/"
+   ]
+  ]
+ },
+ {
+  "a": "life:sleep",
+  "b": "muscle_growth",
+  "sign": -1,
+  "size": 18.0,
+  "unit": "pct",
+  "real": "One night without any sleep cut muscle protein building by 18% in 13 young adults; cortisol rose 21% and testosterone fell 24%",
+  "degree": "small",
+  "kind": "trial",
+  "ev": "weak",
+  "delay": 0.1,
+  "both": false,
+  "say": "A night without sleep can slow muscle building for a day. One bad night does not undo your training.",
+  "src": [
+   [
+    "The effect of acute sleep deprivation on skeletal muscle protein synthesis and the hormonal environment, 2021",
+    "https://pubmed.ncbi.nlm.nih.gov/33400856/"
+   ]
+  ]
+ },
+ {
+  "a": "life:sleep",
+  "b": "c.muscle",
+  "sign": -1,
+  "size": 55.0,
+  "unit": "pct",
+  "real": "During a 14 day diet, 5.5 instead of 8.5 hours in bed cut the share of weight lost as fat by 55%, so more lean mass was lost",
+  "degree": "medium",
+  "kind": "trial",
+  "ev": "weak",
+  "delay": 2.0,
+  "both": false,
+  "say": "If you eat less while sleeping too little, more of the weight you lose can be muscle.",
+  "src": [
+   [
+    "Insufficient sleep undermines dietary efforts to reduce adiposity, 2010",
+    "https://pubmed.ncbi.nlm.nih.gov/20921542/"
+   ]
+  ]
+ },
+ {
+  "a": "life:sleep",
+  "b": "mood",
+  "sign": -1,
+  "size": 0.53,
+  "unit": "d",
+  "real": "65 trials: better sleep improved mental health by 0.53 SD and depression by 0.63",
+  "degree": "medium",
+  "kind": "review",
+  "ev": "strong",
+  "delay": 6.0,
+  "both": true,
+  "say": "Sleeping better often lifts mood, and a better mood often helps sleep.",
+  "src": [
+   [
+    "Improving sleep quality leads to better mental health: A meta-analysis of randomised controlled trials, 2021",
+    "https://pubmed.ncbi.nlm.nih.gov/34607184/"
+   ]
+  ]
+ },
+ {
+  "a": "life:sleep",
+  "b": "cond:depression",
+  "sign": 1,
+  "size": 2.83,
+  "unit": "or",
+  "real": "Insomnia at the start raised the odds of a later depression 2.8 times (10 studies)",
+  "degree": "large",
+  "kind": "review",
+  "ev": "strong",
+  "delay": 52.0,
+  "both": true,
+  "say": "Months of bad sleep can come before a low mood, so sleep is worth treating early.",
+  "src": [
+   [
+    "Insomnia as a predictor of mental disorders: A systematic review and meta-analysis, 2019",
+    "https://pubmed.ncbi.nlm.nih.gov/30537570/"
+   ]
+  ]
+ },
+ {
+  "a": "life:sleep",
+  "b": "sp.many",
+  "sign": 1,
+  "size": 4.55,
+  "unit": "or",
+  "real": "Pain-free people in the worst third of sleep had 4.55 times the odds of pain at several sites 5 years later, with a very wide range (1.3 to 16)",
+  "degree": "large",
+  "kind": "cohort",
+  "ev": "weak",
+  "delay": 260.0,
+  "both": true,
+  "say": "Years of poor sleep can go along with pain in more places later on.",
+  "src": [
+   [
+    "Sleep as a predictive factor for the onset and resolution of multi-site pain: a 5-year prospective study, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/25055982/"
+   ]
+  ]
+ },
+ {
+  "a": "life:stress",
+  "b": "recovery",
+  "sign": -1,
+  "size": 0.42,
+  "unit": "r",
+  "real": "Stress and slower wound healing went together with r 0.42 across studies",
+  "degree": "medium",
+  "kind": "review",
+  "ev": "moderate",
+  "delay": 2.0,
+  "both": false,
+  "say": "In stressful weeks the body often repairs itself more slowly.",
+  "src": [
+   [
+    "Psychological stress and wound healing in humans: a systematic review and meta-analysis, 2009",
+    "https://pubmed.ncbi.nlm.nih.gov/19686881/"
+   ]
+  ]
+ },
+ {
+  "a": "life:stress",
+  "b": "injury_risk",
+  "sign": 1,
+  "size": 0.27,
+  "unit": "r",
+  "real": "Stress responses r 0.27 and past stressful events r 0.13 with sports injury",
+  "degree": "small",
+  "kind": "review",
+  "ev": "moderate",
+  "delay": 2.0,
+  "both": false,
+  "say": "People under a lot of stress get hurt in sport somewhat more often.",
+  "src": [
+   [
+    "Psychosocial Factors and Sport Injuries: Meta-analyses for Prediction and Prevention, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/27406221/"
+   ]
+  ]
+ },
+ {
+  "a": "life:mood",
+  "b": "cond:low back pain",
+  "sign": 1,
+  "size": 1.59,
+  "unit": "or",
+  "real": "Signs of depression raised the odds of a new bout of low back pain 1.59 times",
+  "degree": "small",
+  "kind": "review",
+  "ev": "moderate",
+  "delay": 52.0,
+  "both": true,
+  "say": "Low mood can make a new bout of back pain more likely. It works the other way round too.",
+  "src": [
+   [
+    "Symptoms of Depression and Risk of New Episodes of Low Back Pain: A Systematic Review and Meta-Analysis, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/25989342/"
+   ]
+  ]
+ },
+ {
+  "a": "life:fear",
+  "b": "recovery",
+  "sign": -1,
+  "size": 2.17,
+  "unit": "or",
+  "real": "People who expected a poor recovery had 2.17 times the odds of still being off work after 12 weeks",
+  "degree": "medium",
+  "kind": "review",
+  "ev": "moderate",
+  "delay": 12.0,
+  "both": false,
+  "say": "What you expect matters: people who expect to recover from back pain often get back sooner.",
+  "src": [
+   [
+    "Expectations about recovery from acute non-specific low back pain predict absence from usual work due to chronic low back pain: a systematic review, 2012",
+    "https://pubmed.ncbi.nlm.nih.gov/22884183/"
+   ]
+  ]
+ },
+ {
+  "a": "life:sitting",
+  "b": "cond:low back pain",
+  "sign": 1,
+  "size": 1.42,
+  "unit": "or",
+  "real": "Long sitting time went with 1.42 times the odds of low back pain in adults; most studies were a single moment in time and an older review found no link",
+  "degree": "small",
+  "kind": "review",
+  "ev": "weak",
+  "delay": 26.0,
+  "both": false,
+  "say": "Sitting long goes along with a bit more back pain, but it is unclear that sitting is the cause.",
+  "src": [
+   [
+    "Association between sedentary behavior and low back pain; A systematic review and meta-analysis, 2021",
+    "https://pubmed.ncbi.nlm.nih.gov/35079583/"
+   ],
+   [
+    "Sedentary lifestyle as a risk factor for low back pain: a systematic review, 2009",
+    "https://pubmed.ncbi.nlm.nih.gov/19301029/"
+   ]
+  ]
+ },
+ {
+  "a": "life:sitting",
+  "b": "cond:neck pain",
+  "sign": 1,
+  "size": 1.5,
+  "unit": "or",
+  "real": "Sedentary habits OR 1.5 for neck pain; pure sitting time was not clearly linked (OR 1.33, 0.86 to 2.07)",
+  "degree": "small",
+  "kind": "review",
+  "ev": "weak",
+  "delay": 26.0,
+  "both": false,
+  "say": "People who move little report more neck pain. Moving often is a safe bet.",
+  "src": [
+   [
+    "Sedentary behavior and neck pain in adults: A systematic review and meta-analysis, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/37775083/"
+   ]
+  ]
+ },
+ {
+  "a": "life:job",
+  "b": "cond:low back pain",
+  "sign": 1,
+  "size": 2.03,
+  "unit": "or",
+  "real": "Long driving time went with 2.03 times the odds of low back pain",
+  "degree": "medium",
+  "kind": "review",
+  "ev": "weak",
+  "delay": 52.0,
+  "both": false,
+  "say": "Hours of driving go along with more back pain. Short breaks to walk are worth trying.",
+  "src": [
+   [
+    "Association between sedentary behavior and low back pain; A systematic review and meta-analysis, 2021",
+    "https://pubmed.ncbi.nlm.nih.gov/35079583/"
+   ]
+  ]
+ },
+ {
+  "a": "life:load_jump",
+  "b": "cond:running-related injury",
+  "sign": 1,
+  "size": 1.59,
+  "unit": "hr",
+  "real": "Raising weekly running distance by over 30% in 2 weeks: hazard ratio 1.59 for distance-related injuries, range 0.96 to 2.66",
+  "degree": "small",
+  "kind": "cohort",
+  "ev": "weak",
+  "delay": 2.0,
+  "both": false,
+  "say": "Big jumps in weekly running distance can raise the chance of an overuse injury.",
+  "src": [
+   [
+    "Excessive progression in weekly running distance and risk of running-related injuries: an association which varies according to type of injury, 2014",
+    "https://pubmed.ncbi.nlm.nih.gov/25155475/"
+   ],
+   [
+    "IS THERE EVIDENCE FOR AN ASSOCIATION BETWEEN CHANGES IN TRAINING LOAD AND RUNNING-RELATED INJURIES? A SYSTEMATIC REVIEW, 2018",
+    "https://pubmed.ncbi.nlm.nih.gov/30534459/"
+   ]
+  ]
+ },
+ {
+  "a": "life:load_jump",
+  "b": "injury_risk",
+  "sign": 1,
+  "size": 0.35,
+  "unit": "d",
+  "real": "A high short-term to long-term load ratio went with more injuries in team sports, g 0.35, but studies differed a lot",
+  "degree": "small",
+  "kind": "review",
+  "ev": "weak",
+  "delay": 1.0,
+  "both": false,
+  "say": "Weeks much harder than your usual ones go along with somewhat more injuries.",
+  "src": [
+   [
+    "Acute:chronic workload ratio and load management for team sports: a multilevel meta-analysis, 2026",
+    "https://pubmed.ncbi.nlm.nih.gov/42662491/"
+   ]
+  ]
+ },
+ {
+  "a": "load_plan",
+  "b": "cond:running-related injury",
+  "sign": -1,
+  "size": 0.0,
+  "unit": "rr",
+  "real": "532 new runners: 20.8% hurt with the 10% rule and 20.3% without",
+  "degree": "tiny",
+  "kind": "trial",
+  "ev": "against",
+  "delay": 13.0,
+  "both": false,
+  "say": "The famous 10 percent a week rule did not prevent injuries in new runners. Avoiding big leaps still makes sense.",
+  "src": [
+   [
+    "No effect of a graded training program on the number of running-related injuries in novice runners: a randomized controlled trial, 2008",
+    "https://pubmed.ncbi.nlm.nih.gov/17940147/"
+   ]
+  ],
+  "myth": "Never add more than 10 percent a week"
+ },
+ {
+  "a": "life:energy",
+  "b": "muscle_growth",
+  "sign": -1,
+  "size": 0.57,
+  "unit": "d",
+  "real": "Lifting while eating too little gave less lean mass gain (0.57 SD less); strength gains were similar",
+  "degree": "medium",
+  "kind": "review",
+  "ev": "moderate",
+  "delay": 8.0,
+  "both": false,
+  "say": "Eating much less than you burn makes it hard to gain muscle, but you can still get stronger.",
+  "src": [
+   [
+    "Energy deficiency impairs resistance training gains in lean mass but not strength: A meta-analysis and meta-regression, 2022",
+    "https://pubmed.ncbi.nlm.nih.gov/34623696/"
+   ]
+  ]
+ },
+ {
+  "a": "life:load_jump",
+  "b": "cond:overuse running injury",
+  "sign": 1,
+  "size": 2.28,
+  "unit": "hr",
+  "real": "5205 runners: one run more than twice as long as the longest of the last 30 days raised the injury rate 2.28 times; even 10 to 30% longer gave 1.64",
+  "degree": "medium",
+  "kind": "cohort",
+  "ev": "moderate",
+  "delay": 1.0,
+  "both": false,
+  "say": "One single run far longer than your longest of the last month can raise the chance of getting hurt.",
+  "src": [
+   [
+    "How much running is too much? Identifying high-risk running sessions in a 5200-person cohort study, 2025",
+    "https://pubmed.ncbi.nlm.nih.gov/40623829/"
+   ]
+  ]
+ },
+ {
+  "a": "life:protein",
+  "b": "muscle_growth",
+  "sign": 1,
+  "size": 0.22,
+  "unit": "d",
+  "real": "More protein a day during strength training: lean mass up by 0.22 SD (62 studies)",
+  "degree": "small",
+  "kind": "review",
+  "ev": "moderate",
+  "delay": 8.0,
+  "both": false,
+  "say": "Enough protein adds a little extra muscle on top of what the training gives you.",
+  "src": [
+   [
+    "Systematic review and meta-analysis of protein intake to support muscle mass and function in healthy adults, 2022",
+    "https://pubmed.ncbi.nlm.nih.gov/35187864/"
+   ]
+  ]
+ },
+ {
+  "a": "life:protein",
+  "b": "c.muscle",
+  "sign": 1,
+  "size": 0.0,
+  "unit": "d",
+  "real": "49 trials: above about 1.6 g per kg body weight a day, extra protein gave no more lean mass",
+  "degree": "tiny",
+  "kind": "review",
+  "ev": "against",
+  "delay": 10.0,
+  "both": false,
+  "say": "Beyond about 1.6 grams per kilo a day, more protein does not seem to build more muscle.",
+  "src": [
+   [
+    "A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults, 2018",
+    "https://pubmed.ncbi.nlm.nih.gov/28698222/"
+   ]
+  ],
+  "myth": "The more protein, the more muscle"
+ },
+ {
+  "a": "life:energy",
+  "b": "t.bone",
+  "sign": -1,
+  "size": 4.5,
+  "unit": "rr",
+  "real": "Bone injuries were about 4.5 times as common in elite runners whose periods had stopped or whose testosterone was low",
+  "degree": "large",
+  "kind": "cross",
+  "ev": "weak",
+  "delay": 12.0,
+  "both": false,
+  "say": "Training hard while eating too little can weaken bones. Missing periods are a warning sign to act on.",
+  "src": [
+   [
+    "Low Energy Availability Is Difficult to Assess but Outcomes Have Large Impact on Bone Injury Rates in Elite Distance Athletes, 2018",
+    "https://pubmed.ncbi.nlm.nih.gov/29252050/"
+   ]
+  ]
+ },
+ {
+  "a": "life:sitting",
+  "b": "injury_risk",
+  "sign": 1,
+  "size": 0.0,
+  "unit": "hr",
+  "real": "1 million people: sitting over 8 hours a day did not raise the risk of early death in those moving 60 to 75 minutes a day (hazard ratio 1.04, 0.99 to 1.10)",
+  "degree": "tiny",
+  "kind": "review",
+  "ev": "against",
+  "delay": 520.0,
+  "both": false,
+  "say": "If you move an hour or more a day, long sitting seems to do much less harm.",
+  "src": [
+   [
+    "Does physical activity attenuate, or even eliminate, the detrimental association of sitting time with mortality? A harmonised meta-analysis of data from more than 1 million men and women, 2016",
+    "https://pubmed.ncbi.nlm.nih.gov/27475271/"
+   ]
+  ],
+  "myth": "Sitting is the new smoking, whatever else you do"
+ },
+ {
+  "a": "life:alcohol",
+  "b": "muscle_growth",
+  "sign": -1,
+  "size": 24.0,
+  "unit": "pct",
+  "real": "About 12 drinks after training cut muscle protein building by 24% even with protein, and by 37% without",
+  "degree": "medium",
+  "kind": "trial",
+  "ev": "weak",
+  "delay": 0.3,
+  "both": false,
+  "say": "Heavy drinking after training can hold back muscle building that day.",
+  "src": [
+   [
+    "Alcohol ingestion impairs maximal post-exercise rates of myofibrillar protein synthesis following a single bout of concurrent training, 2014",
+    "https://pubmed.ncbi.nlm.nih.gov/24533082/"
+   ]
+  ]
+ },
+ {
+  "a": "life:smoking",
+  "b": "cond:low back pain",
+  "sign": 1,
+  "size": 1.79,
+  "unit": "or",
+  "real": "Smokers: chronic low back pain 1.79 times the odds, any in the past year 1.33",
+  "degree": "small",
+  "kind": "review",
+  "ev": "moderate",
+  "delay": 52.0,
+  "both": false,
+  "say": "People who smoke have long-lasting back pain more often. Stopping is good for the whole body.",
+  "src": [
+   [
+    "The association between smoking and low back pain: a meta-analysis, 2010",
+    "https://pubmed.ncbi.nlm.nih.gov/20102998/"
+   ]
+  ]
+ },
+ {
+  "a": "life:smoking",
+  "b": "c.muscle",
+  "sign": -1,
+  "size": 1.12,
+  "unit": "or",
+  "real": "Smokers had 1.12 times the odds of low muscle mass in old age",
+  "degree": "tiny",
+  "kind": "review",
+  "ev": "weak",
+  "delay": 520.0,
+  "both": false,
+  "say": "Smoking goes along with slightly less muscle later in life.",
+  "src": [
+   [
+    "Relation between cigarette smoking and sarcopenia: meta-analysis, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/25536323/"
+   ]
+  ]
+ }
+]

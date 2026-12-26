@@ -1,0 +1,604 @@
+[
+ {
+  "a": "life:weight",
+  "b": "cond:low back pain",
+  "sign": 1,
+  "size": 1.43,
+  "unit": "or",
+  "real": "Obesity went with 1.43 times the odds of chronic low back pain; in twin studies the link got weaker once genes were counted",
+  "degree": "small",
+  "kind": "review",
+  "ev": "moderate",
+  "delay": 52.0,
+  "both": false,
+  "say": "Heavier bodies report somewhat more lasting back pain, but weight is only one of many parts.",
+  "src": [
+   [
+    "The association between obesity and low back pain: a meta-analysis, 2010",
+    "https://pubmed.ncbi.nlm.nih.gov/20007994/"
+   ],
+   [
+    "The relationship between obesity, low back pain, and lumbar disc degeneration when genetics and the environment are considered: a systematic review of twin studies, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/25661432/"
+   ]
+  ]
+ },
+ {
+  "a": "life:weight",
+  "b": "cond:knee osteoarthritis",
+  "sign": 1,
+  "size": 3.91,
+  "unit": "or",
+  "real": "Obesity raised the odds of knee arthritis 3.9 times, overweight 2.0 times. Every kilo lost took about 40 newtons (four times the kilo) off the knee per step",
+  "degree": "large",
+  "kind": "review",
+  "ev": "strong",
+  "delay": 520.0,
+  "both": false,
+  "say": "Body weight matters a lot for knees: each kilo less takes about four kilos off every step.",
+  "src": [
+   [
+    "What if we prevent obesity? Risk reduction in knee osteoarthritis estimated through a meta-analysis of observational studies, 2011",
+    "https://pubmed.ncbi.nlm.nih.gov/21425246/"
+   ],
+   [
+    "Weight loss reduces knee-joint loads in overweight and obese older adults with knee osteoarthritis, 2005",
+    "https://pubmed.ncbi.nlm.nih.gov/15986358/"
+   ]
+  ]
+ },
+ {
+  "a": "life:weight",
+  "b": "cond:hip osteoarthritis",
+  "sign": 1,
+  "size": 0.0,
+  "unit": "or",
+  "real": "Over 6.6 years a high weight raised the odds of new knee arthritis 3.3 times but was not linked to new hip arthritis",
+  "degree": "tiny",
+  "kind": "cohort",
+  "ev": "against",
+  "delay": 340.0,
+  "both": false,
+  "say": "Weight matters clearly for knees, much less clearly for hips.",
+  "src": [
+   [
+    "Body mass index associated with onset and progression of osteoarthritis of the knee but not of the hip: the Rotterdam Study, 2007",
+    "https://pubmed.ncbi.nlm.nih.gov/16837490/"
+   ]
+  ],
+  "myth": "Extra weight wears out every joint equally"
+ },
+ {
+  "a": "weight",
+  "b": "cond:knee osteoarthritis",
+  "sign": -1,
+  "size": 0.37,
+  "unit": "d",
+  "real": "Losing weight with diet plus exercise cut knee arthritis pain by 0.37 SD; diet alone did not clearly cut pain",
+  "degree": "small",
+  "kind": "review",
+  "ev": "moderate",
+  "delay": 26.0,
+  "both": false,
+  "say": "Losing weight together with exercise can ease a sore, worn knee.",
+  "src": [
+   [
+    "Diet-induced weight loss alone or combined with exercise in overweight or obese people with knee osteoarthritis: A systematic review and meta-analysis, 2019",
+    "https://pubmed.ncbi.nlm.nih.gov/30072112/"
+   ]
+  ]
+ },
+ {
+  "a": "life:weight",
+  "b": "tendon",
+  "sign": 1,
+  "size": 3.77,
+  "unit": "or",
+  "real": "Obesity went with up to 3.77 times the odds of tendon disease or tears, study quality mixed",
+  "degree": "large",
+  "kind": "review",
+  "ev": "weak",
+  "delay": 104.0,
+  "both": false,
+  "say": "Tendon trouble is more common in larger bodies. Tendons can still get stronger with training.",
+  "src": [
+   [
+    "Obesity Increases the Risk of Tendinopathy, Tendon Tear and Rupture, and Postoperative Complications: A Systematic Review of Clinical Studies, 2020",
+    "https://pubmed.ncbi.nlm.nih.gov/32732565/"
+   ]
+  ]
+ },
+ {
+  "a": "ge.diabetes",
+  "b": "tendon",
+  "sign": 1,
+  "size": 3.67,
+  "unit": "or",
+  "real": "Tendon trouble was 3.67 times as likely in people with diabetes",
+  "degree": "large",
+  "kind": "review",
+  "ev": "moderate",
+  "delay": 260.0,
+  "both": false,
+  "say": "High blood sugar can make tendons stiffer and slower to heal, so build load slowly.",
+  "src": [
+   [
+    "Is there an association between tendinopathy and diabetes mellitus? A systematic review with meta-analysis, 2016",
+    "https://pubmed.ncbi.nlm.nih.gov/26598716/"
+   ]
+  ]
+ },
+ {
+  "a": "ge.diabetes",
+  "b": "cond:adhesive capsulitis",
+  "sign": 1,
+  "size": 3.69,
+  "unit": "or",
+  "real": "Odds of frozen shoulder 3.69 times in case-control studies; 1.3 to 1.7 times in cohorts",
+  "degree": "large",
+  "kind": "review",
+  "ev": "moderate",
+  "delay": 260.0,
+  "both": false,
+  "say": "A frozen shoulder is clearly more common with diabetes.",
+  "src": [
+   [
+    "Diabetes as a risk factor for the onset of frozen shoulder: a systematic review and meta-analysis, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/36599641/"
+   ]
+  ]
+ },
+ {
+  "a": "ge.diabetes",
+  "b": "cond:carpal tunnel syndrome",
+  "sign": 1,
+  "size": 1.97,
+  "unit": "or",
+  "real": "Diabetes went with 1.97 times the odds of carpal tunnel syndrome (25 studies)",
+  "degree": "small",
+  "kind": "review",
+  "ev": "moderate",
+  "delay": 260.0,
+  "both": false,
+  "say": "Tingling hands from a squeezed wrist nerve are about twice as common with diabetes.",
+  "src": [
+   [
+    "Diabetes as a risk factor for carpal tunnel syndrome: a systematic review and meta-analysis, 2016",
+    "https://pubmed.ncbi.nlm.nih.gov/26173490/"
+   ]
+  ]
+ },
+ {
+  "a": "ge.diabetes",
+  "b": "cond:low back pain",
+  "sign": 1,
+  "size": 1.35,
+  "unit": "or",
+  "real": "Diabetes went with 1.35 times the odds of low back pain and 1.24 of neck pain",
+  "degree": "small",
+  "kind": "review",
+  "ev": "weak",
+  "delay": 52.0,
+  "both": false,
+  "say": "Back and neck pain are a little more common with diabetes, though it may not be the cause.",
+  "src": [
+   [
+    "Is there an association between diabetes and neck and back pain? A systematic review with meta-analyses, 2019",
+    "https://pubmed.ncbi.nlm.nih.gov/30789940/"
+   ]
+  ]
+ },
+ {
+  "a": "ge.diabetes",
+  "b": "cond:hip fracture",
+  "sign": 1,
+  "size": 1.38,
+  "unit": "rr",
+  "real": "Hip fracture risk 1.38 times in type 2 and about 7 times in type 1 diabetes, even with normal bone scans in type 2",
+  "degree": "small",
+  "kind": "review",
+  "ev": "strong",
+  "delay": 520.0,
+  "both": false,
+  "say": "With diabetes bones can break more easily than a bone scan shows. Strength and balance work count.",
+  "src": [
+   [
+    "Discrepancies in bone mineral density and fracture risk in patients with type 1 and type 2 diabetes--a meta-analysis, 2007",
+    "https://pubmed.ncbi.nlm.nih.gov/17068657/"
+   ]
+  ]
+ },
+ {
+  "a": "life:menopause",
+  "b": "c.muscle",
+  "sign": -1,
+  "size": 0.14,
+  "unit": "d",
+  "real": "Women with an early menopause had slightly less muscle for their size, 0.14 SD",
+  "degree": "tiny",
+  "kind": "review",
+  "ev": "weak",
+  "delay": 260.0,
+  "both": false,
+  "say": "After an early menopause muscle can be slightly lower. Strength training works at any age.",
+  "src": [
+   [
+    "Early menopause and premature ovarian insufficiency may increase the risk of sarcopenia: A systematic review and meta-analysis, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/37331156/"
+   ]
+  ]
+ },
+ {
+  "a": "strong_slow",
+  "b": "t.bone",
+  "sign": 1,
+  "size": 0.31,
+  "unit": "d",
+  "real": "After menopause strength training raised bone density in the spine by 0.31 SD and the hip by 0.30",
+  "degree": "small",
+  "kind": "review",
+  "ev": "moderate",
+  "delay": 52.0,
+  "both": false,
+  "say": "Lifting weights can help keep bones strong after menopause.",
+  "src": [
+   [
+    "The effects of differing resistance training modes on the preservation of bone mineral density in postmenopausal women: a meta-analysis, 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/25603795/"
+   ]
+  ]
+ },
+ {
+  "a": "life:age",
+  "b": "strength",
+  "sign": -1,
+  "size": 3.4,
+  "unit": "pct",
+  "real": "After 70, leg strength fell about 3.4% a year in white men and 2.6% in white women, three times faster than muscle size",
+  "degree": "small",
+  "kind": "cohort",
+  "ev": "strong",
+  "delay": 52.0,
+  "both": false,
+  "say": "Without training, strength slips away with age faster than muscle size does. Training slows this.",
+  "src": [
+   [
+    "The loss of skeletal muscle strength, mass, and quality in older adults: the health, aging and body composition study, 2006",
+    "https://pubmed.ncbi.nlm.nih.gov/17077199/"
+   ]
+  ]
+ },
+ {
+  "a": "strong_slow",
+  "b": "strength",
+  "sign": 1,
+  "size": 0.68,
+  "unit": "d",
+  "real": "In 41 trials with older adults, strength training raised strength by 0.68 SD",
+  "degree": "medium",
+  "kind": "review",
+  "ev": "strong",
+  "delay": 10.0,
+  "both": false,
+  "say": "It is never too late: older people clearly get stronger with strength training.",
+  "src": [
+   [
+    "Systematic review of progressive resistance strength training in older adults, 2004",
+    "https://pubmed.ncbi.nlm.nih.gov/14718486/"
+   ]
+  ]
+ },
+ {
+  "a": "life:age",
+  "b": "cond:hamstring strain",
+  "sign": 1,
+  "size": 1.6,
+  "unit": "d",
+  "real": "Players who tore a hamstring were clearly older, 1.6 SD across studies",
+  "degree": "large",
+  "kind": "review",
+  "ev": "moderate",
+  "delay": 52.0,
+  "both": false,
+  "say": "Hamstring strains get more common with age, so keep the back of the thigh strong.",
+  "src": [
+   [
+    "Recalibrating the risk of hamstring strain injury (HSI): A 2020 systematic review and meta-analysis of risk factors for index and recurrent hamstring strain injury in sport, 2020",
+    "https://pubmed.ncbi.nlm.nih.gov/32299793/"
+   ]
+  ]
+ },
+ {
+  "a": "life:fitness",
+  "b": "injury_risk",
+  "sign": -1,
+  "size": 1.31,
+  "unit": "hr",
+  "real": "Army recruits who failed the starting fitness test were hurt 1.31 times as often as those who passed",
+  "degree": "small",
+  "kind": "cohort",
+  "ev": "moderate",
+  "delay": 10.0,
+  "both": false,
+  "say": "People who start hard training unfit get hurt more often. Build a base first.",
+  "src": [
+   [
+    "Effect of pre-accession physical fitness on training injuries among US Army recruits, 2013",
+    "https://pubmed.ncbi.nlm.nih.gov/22927579/"
+   ]
+  ]
+ },
+ {
+  "a": "a.max",
+  "b": "cond:early death",
+  "sign": -1,
+  "size": 0.87,
+  "unit": "rr",
+  "real": "Each step of fitness (1 km per hour faster running) went with 13% fewer deaths, rate ratio 0.87",
+  "degree": "small",
+  "kind": "review",
+  "ev": "strong",
+  "delay": 520.0,
+  "both": false,
+  "say": "Fitter people tend to live longer, and even a small gain in fitness counts.",
+  "src": [
+   [
+    "Cardiorespiratory fitness as a quantitative predictor of all-cause mortality and cardiovascular events in healthy men and women: a meta-analysis, 2009",
+    "https://pubmed.ncbi.nlm.nih.gov/19454641/"
+   ]
+  ]
+ },
+ {
+  "a": "life:shoes",
+  "b": "cond:running-related injury",
+  "sign": 1,
+  "size": 1.52,
+  "unit": "hr",
+  "real": "848 runners: hard shoes gave a 1.52 times higher injury rate than soft ones, clearest in lighter runners",
+  "degree": "small",
+  "kind": "trial",
+  "ev": "moderate",
+  "delay": 10.0,
+  "both": false,
+  "say": "Softer running shoes can lower the chance of injury a little, mostly in lighter runners.",
+  "src": [
+   [
+    "Shoe Cushioning Influences the Running Injury Risk According to Body Mass: A Randomized Controlled Trial Involving 848 Recreational Runners, 2020",
+    "https://pubmed.ncbi.nlm.nih.gov/31877062/"
+   ]
+  ]
+ },
+ {
+  "a": "life:shoes",
+  "b": "injury_risk",
+  "sign": -1,
+  "size": 0.0,
+  "unit": "rr",
+  "real": "Trials found little or no difference between shoe types: cushioned against minimalist 0.77 (0.59 to 1.01), low certainty",
+  "degree": "tiny",
+  "kind": "review",
+  "ev": "against",
+  "delay": 13.0,
+  "both": false,
+  "say": "No type of running shoe is proven to keep everyone injury free. Comfort is a fair guide.",
+  "src": [
+   [
+    "Running shoes for preventing lower limb running injuries in adults, 2022",
+    "https://pubmed.ncbi.nlm.nih.gov/35993829/"
+   ]
+  ],
+  "myth": "The right running shoe type prevents injury"
+ },
+ {
+  "a": "insole",
+  "b": "injury_risk",
+  "sign": -1,
+  "size": 0.72,
+  "unit": "rr",
+  "real": "Foot orthoses cut overall injuries to 0.72 and stress fractures to 0.59 of the usual rate, mostly in soldiers",
+  "degree": "small",
+  "kind": "review",
+  "ev": "moderate",
+  "delay": 10.0,
+  "both": false,
+  "say": "Insoles can lower the chance of overuse injury during very hard marching or running blocks.",
+  "src": [
+   [
+    "Effectiveness of foot orthoses and shock-absorbing insoles for the prevention of injury: a systematic review and meta-analysis, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/27919918/"
+   ]
+  ]
+ },
+ {
+  "a": "shoes",
+  "b": "s.footarch",
+  "sign": 1,
+  "size": 0.54,
+  "unit": "d",
+  "real": "Runners who slowly moved to minimalist shoes grew foot muscle by 0.54 SD and leg muscle by 0.62",
+  "degree": "medium",
+  "kind": "trial",
+  "ev": "weak",
+  "delay": 26.0,
+  "both": false,
+  "say": "Thin, flexible shoes can make foot muscles stronger if you change over slowly.",
+  "src": [
+   [
+    "Effects of training in minimalist shoes on the intrinsic and extrinsic foot muscle volume, 2016",
+    "https://pubmed.ncbi.nlm.nih.gov/27195735/"
+   ]
+  ]
+ },
+ {
+  "a": "life:shoes",
+  "b": "jnt:knee",
+  "sign": 1,
+  "size": 0.83,
+  "unit": "d",
+  "real": "High heels raised the bending load on the knee by 0.83 SD compared with low heels",
+  "degree": "large",
+  "kind": "review",
+  "ev": "weak",
+  "delay": 0.01,
+  "both": false,
+  "say": "High heels put more bending load on the knee while you wear them.",
+  "src": [
+   [
+    "Increased knee flexion and varus moments during gait with high-heeled shoes: A systematic review and meta-analysis, 2021",
+    "https://pubmed.ncbi.nlm.nih.gov/33548909/"
+   ]
+  ]
+ },
+ {
+  "a": "ge.diabetes",
+  "b": "strength",
+  "sign": -1,
+  "size": 8.0,
+  "unit": "pct",
+  "real": "Older men with type 2 diabetes pushed 84 kg with the legs, men without it 91 kg, about 8% less",
+  "degree": "small",
+  "kind": "cross",
+  "ev": "weak",
+  "delay": 260.0,
+  "both": false,
+  "say": "Diabetes can go along with weaker legs. Strength work helps both muscle and blood sugar.",
+  "src": [
+   [
+    "Patients with type 2 diabetes show a greater decline in muscle mass, muscle strength, and functional capacity with aging, 2013",
+    "https://pubmed.ncbi.nlm.nih.gov/23537893/"
+   ]
+  ]
+ },
+ {
+  "a": "life:warmup",
+  "b": "injury_risk",
+  "sign": -1,
+  "size": 0.6,
+  "unit": "rr",
+  "real": "Warm-up style prevention programmes in teen team sports: injury rate 0.60 of usual, 0.68 after allowing for missing studies",
+  "degree": "small",
+  "kind": "review",
+  "ev": "strong",
+  "delay": 10.0,
+  "both": false,
+  "say": "A 10 to 20 minute warm-up with balance, strength and landing drills can cut injuries clearly.",
+  "src": [
+   [
+    "The Efficacy of Injury Prevention Programs in Adolescent Team Sports: A Meta-analysis, 2016",
+    "https://pubmed.ncbi.nlm.nih.gov/26673035/"
+   ]
+  ]
+ },
+ {
+  "a": "life:shoes",
+  "b": "cond:hallux valgus",
+  "sign": 1,
+  "size": 2.7,
+  "unit": "or",
+  "real": "Women who wore very narrow toe boxes in their twenties had 2.70 times the odds of a bunion later",
+  "degree": "medium",
+  "kind": "cross",
+  "ev": "weak",
+  "delay": 1000.0,
+  "both": false,
+  "say": "Years of very narrow shoes go along with more bunions.",
+  "src": [
+   [
+    "Epidemiology of Shoe Wearing Patterns Over Time in Older Women: Associations With Foot Pain and Hallux Valgus, 2016",
+    "https://pubmed.ncbi.nlm.nih.gov/26834078/"
+   ]
+  ]
+ },
+ {
+  "a": "shoes",
+  "b": "cond:running-related injury",
+  "sign": -1,
+  "size": 0.55,
+  "unit": "hr",
+  "real": "372 runners: motion control shoes gave 0.55 times the injury rate, clearest in runners with rolled-in feet (0.34)",
+  "degree": "small",
+  "kind": "trial",
+  "ev": "weak",
+  "delay": 26.0,
+  "both": false,
+  "say": "If your feet roll in a lot, a more supportive running shoe may lower the chance of injury.",
+  "src": [
+   [
+    "Injury risk in runners using standard or motion control shoes: a randomised controlled trial with participant and assessor blinding, 2016",
+    "https://pubmed.ncbi.nlm.nih.gov/26746907/"
+   ]
+  ]
+ },
+ {
+  "a": "life:protein",
+  "b": "bone",
+  "sign": 1,
+  "size": 0.52,
+  "unit": "pct",
+  "real": "More protein: spine bone density 0.52% higher, hip no different",
+  "degree": "tiny",
+  "kind": "review",
+  "ev": "weak",
+  "delay": 52.0,
+  "both": false,
+  "say": "Protein does not harm bones and may help them a tiny bit.",
+  "src": [
+   [
+    "Dietary protein and bone health: a systematic review and meta-analysis from the National Osteoporosis Foundation, 2017",
+    "https://pubmed.ncbi.nlm.nih.gov/28404575/"
+   ],
+   [
+    "Dietary protein and bone health: a systematic review and meta-analysis, 2009",
+    "https://pubmed.ncbi.nlm.nih.gov/19889822/"
+   ]
+  ]
+ },
+ {
+  "a": "life:menopause",
+  "b": "bone",
+  "sign": -1,
+  "size": 10.6,
+  "unit": "pct",
+  "real": "Over the 10 years around the last period the spine lost 10.6% of its bone density, 7.4% of it within 3 years",
+  "degree": "medium",
+  "kind": "cohort",
+  "ev": "strong",
+  "delay": 520.0,
+  "both": false,
+  "say": "Bone thins fastest around the last period. That is a good time to start strength work.",
+  "src": [
+   [
+    "Bone mineral density loss in relation to the final menstrual period in a multiethnic cohort: results from the Study of Women's Health Across the Nation (SWAN), 2012",
+    "https://pubmed.ncbi.nlm.nih.gov/21976317/"
+   ],
+   [
+    "Bone mineral density changes during the menopause transition in a multiethnic cohort of women, 2008",
+    "https://pubmed.ncbi.nlm.nih.gov/18160467/"
+   ]
+  ]
+ },
+ {
+  "a": "life:menopause",
+  "b": "sp.many",
+  "sign": 1,
+  "size": 71.0,
+  "unit": "pct",
+  "real": "71% of women around the last period report muscle or joint pain; another review found 40% before it starts",
+  "degree": "medium",
+  "kind": "review",
+  "ev": "weak",
+  "delay": 52.0,
+  "both": false,
+  "say": "Sore joints and muscles are very common around the menopause. It often gets better with training and sleep.",
+  "src": [
+   [
+    "Musculoskeletal Pain during the Menopausal Transition: A Systematic Review and Meta-Analysis, 2020",
+    "https://pubmed.ncbi.nlm.nih.gov/33299396/"
+   ],
+   [
+    "Musculoskeletal Manifestations of Perimenopause: A Systematic Review and Meta-Analysis of 93,021 Women, 2026",
+    "https://pubmed.ncbi.nlm.nih.gov/41523660/"
+   ]
+  ]
+ }
+]

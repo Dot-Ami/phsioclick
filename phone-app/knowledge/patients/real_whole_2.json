@@ -1,0 +1,633 @@
+[
+ {
+  "id": "PMC12859815",
+  "title": "Recognition of Juvenile Ankylosing Spondylitis in an Adolescent Female Presenting to a Chiropractor",
+  "year": 2026,
+  "lic": "CC BY",
+  "area": "low back",
+  "age": 15,
+  "sex": "f",
+  "who": [
+   "wh.teen",
+   "wh.female",
+   "wh.kicker",
+   "wh.runner"
+  ],
+  "where": {
+   "lower-back": 1,
+   "sacrum": 1,
+   "gluteal-maximus": 1
+  },
+  "side": "both",
+  "yes": [
+   "on.gradual",
+   "ti.long",
+   "ti.worsening",
+   "ti.mornlong",
+   "ti.night",
+   "fe.stiff",
+   "fe.ache",
+   "sp.both",
+   "sp.buttock",
+   "si.short",
+   "wo.bend"
+  ],
+  "no": [
+   "ge.family",
+   "ge.rash",
+   "ge.bowel",
+   "ge.eye",
+   "fe.numb",
+   "fe.weak",
+   "si.limp",
+   "be.antiinf"
+  ],
+  "text": "A fifteen-year-old girl has had pain across the very bottom of her back and the top of both buttocks for three years. It crept in, got worse after a small skiing fall a year ago, and is now there every day, up to seven out of ten. In the mornings her back is stiff and sore for one to two hours, and some nights the pain wakes her. She used to play football and run track but now can hardly exercise. She has been to many doctors, two rounds of physiotherapy, yoga and injections at the hip, and nothing lasted. Bending the back is limited and hurts; squeezing the pelvis together hurts on both sides. Her legs feel normal.",
+  "dx": "Juvenile ankylosing spondylitis (axial spondyloarthritis)",
+  "accept": [
+   "axial spondyloarthritis",
+   "juvenile spondyloarthritis",
+   "sacroiliitis",
+   "enthesitis-related arthritis",
+   "inflammatory back pain"
+  ],
+  "group": "inflammatory back disease",
+  "how": "MRI of the pelvis and specialist review",
+  "urgent": 1,
+  "ordinary": false,
+  "first_wrong": "mild disc bulges and snapping hips",
+  "fix": "A biologic drug was started by the rheumatologist. She soon walked several miles a day, and MRI showed less inflammation after four months.",
+  "weeks": 26
+ },
+ {
+  "id": "PMC12906391",
+  "title": "A Case Report of Piriformis Syndrome With Axial Spondyloarthritis in a Young Male Patient Presenting With Buttock Pain",
+  "year": 2026,
+  "lic": "CC BY",
+  "area": "low back",
+  "age": 25,
+  "sex": "m",
+  "who": [
+   "wh.young",
+   "wh.manual"
+  ],
+  "where": {
+   "gluteal-maximus": 1,
+   "lower-back": 1
+  },
+  "side": "both",
+  "yes": [
+   "ti.comesgoes",
+   "on.gradual",
+   "ti.long",
+   "ti.worsening",
+   "on.load",
+   "wo.lift",
+   "sp.buttock",
+   "sp.moves",
+   "fe.stiff",
+   "si.muscle",
+   "be.antiinf"
+  ],
+  "no": [
+   "on.fall"
+  ],
+  "text": "A man in his mid-twenties has had low back pain that comes and goes for more than a year. At first it was mild and he ignored it. Then he took a job with heavy lifting and it became worse. His back is stiff in the mornings, and the pain sits in one buttock and then in the other. Pressing deep into the buttock hurts, and because of that he was told a tight buttock muscle was to blame. Rest and physical treatment did not hold it back and it keeps getting worse. Tablets such as ibuprofen clearly help, but never fully.",
+  "dx": "Axial spondyloarthritis with sacroiliitis",
+  "accept": [
+   "ankylosing spondylitis",
+   "sacroiliitis",
+   "inflammatory back pain"
+  ],
+  "group": "inflammatory back disease",
+  "how": "Blood tests and MRI and CT of the sacroiliac joints",
+  "urgent": 1,
+  "ordinary": false,
+  "first_wrong": "piriformis syndrome",
+  "fix": "A biologic drug with an anti-inflammatory tablet took most of the pain away, and MRI three months later showed much less inflammation.",
+  "weeks": 12
+ },
+ {
+  "id": "PMC11320678",
+  "title": "Spinal Gout: An Unusual Cause of Low Back Pain",
+  "year": 2024,
+  "lic": "CC BY-NC",
+  "area": "low back",
+  "age": 35,
+  "sex": "m",
+  "who": [
+   "wh.mid",
+   "ge.gout"
+  ],
+  "where": {
+   "lower-back": 1,
+   "spinelow": 1
+  },
+  "side": "right",
+  "yes": [
+   "on.sudden",
+   "ti.new",
+   "fe.severe",
+   "fe.cramp",
+   "wo.everything",
+   "sp.belowknee",
+   "ge.gout",
+   "ge.fever",
+   "si.noload",
+   "be.nothing",
+   "sp.many",
+   "ti.before"
+  ],
+  "no": [
+   "on.fall",
+   "ge.bladder",
+   "ge.saddle",
+   "ge.cancer",
+   "ge.weightloss",
+   "ge.nightsweat",
+   "fe.numb",
+   "fe.weak"
+  ],
+  "text": "A thirty-five-year-old hotel manager was at work last night when his low back seized up. The spasms are so strong that he cannot stand, and even turning in bed is torture. The pain runs down his right leg. There was no fall or lift. In the past weeks his right knee and ankle were sore too, in the way his joints have flared before, and his left knee is puffy. By the evening he is feverish. His legs feel strong, nothing is numb, and he passes urine and stool as usual. Strong painkillers hardly touch it. He takes no illegal drugs and has not lost weight.",
+  "dx": "Gout of the facet joints of the lumbar spine",
+  "accept": [
+   "spinal gout",
+   "axial gout",
+   "gouty facet arthritis",
+   "acute gout flare in the back"
+  ],
+  "group": "crystal inflammation in the spine",
+  "how": "Dual-energy CT showing urate, with high uric acid and quick response to steroids",
+  "urgent": 3,
+  "ordinary": false,
+  "first_wrong": "infected or worn facet joint",
+  "fix": "Steroids took away about 80% of the pain within a day and he could walk. He then started tablets to lower uric acid; one flare followed two weeks later.",
+  "weeks": 4
+ },
+ {
+  "id": "PMC12603964",
+  "title": "An Unusual Initial Presentation of Gout at the Wrist: Extensor Tenosynovitis With Dual-Energy CT and MRI Correlation",
+  "year": 2025,
+  "lic": "CC BY",
+  "area": "wrist",
+  "age": 34,
+  "sex": "m",
+  "who": [
+   "wh.young",
+   "ge.smoke",
+   "ge.family"
+  ],
+  "where": {
+   "wrist": 1
+  },
+  "side": "right",
+  "yes": [
+   "ti.long",
+   "ti.comesgoes",
+   "si.lump",
+   "si.short",
+   "wo.bendwrist",
+   "ge.family",
+   "ge.smoke",
+   "on.gradual",
+   "si.tendon"
+  ],
+  "no": [
+   "sp.many",
+   "si.red",
+   "si.warm",
+   "si.wkwrist",
+   "on.fall"
+  ],
+  "text": "A thirty-four-year-old right-handed man has had a sore right wrist for four years, in bouts. For the last two years there has also been a lump on the back of the wrist. It slides: when he bends his fingers it moves toward the hand, when he stretches them it moves back up. He can cock his wrist back normally with his fingers curled, but not with his fingers straight, then it stops. It is not hot, red or very tender now, and his fingers all straighten. No other joint bothers him. He smokes. His father has had attacks of a very painful big toe joint.",
+  "dx": "Gouty tenosynovitis of the extensor tendons of the wrist",
+  "accept": [
+   "tophaceous gout of the wrist",
+   "gout of the wrist",
+   "extensor tenosynovitis from gout"
+  ],
+  "group": "inflamed tendon sheath on the back of the wrist",
+  "how": "Dual-energy CT, MRI and tissue taken at operation",
+  "urgent": 1,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "The chalky deposits and inflamed sheath were removed; after rehabilitation the wrist moved fully again.",
+  "weeks": null
+ },
+ {
+  "id": "PMC13844144",
+  "title": "Diverse radiological patterns in crowned dens syndrome: Three case reports",
+  "year": 2026,
+  "lic": "CC BY",
+  "area": "neck",
+  "age": 72,
+  "sex": "m",
+  "who": [
+   "wh.old"
+  ],
+  "where": {
+   "skullbase": 1,
+   "neck:back": 1
+  },
+  "side": "both",
+  "yes": [
+   "on.sudden",
+   "ti.new",
+   "wo.turnneck",
+   "wo.lookdown",
+   "wo.lookup",
+   "si.short",
+   "fe.severe",
+   "fe.stiff",
+   "si.bony"
+  ],
+  "no": [
+   "on.fall",
+   "ge.fever",
+   "ge.headnew",
+   "fe.numb",
+   "fe.weak",
+   "ge.bladder",
+   "ti.before",
+   "ge.gout"
+  ],
+  "text": "A healthy seventy-two-year-old man has had the worst neck pain of his life since yesterday. It came out of nowhere: no fall, no draught, no heavy work. It sits high up at the back, just under the skull, and that spot is very sore to press. He can hardly nod, look up, or turn his head more than a little to either side. He has no fever, no headache, no sickness, and his arms and legs feel normal. He was told it was wear and tear and took anti-inflammatory tablets for three days without any relief.",
+  "dx": "Crowned dens syndrome (calcium crystal inflammation around the top neck bones)",
+  "accept": [
+   "crowned dens syndrome",
+   "pseudogout of the neck",
+   "CPPD of the cervical spine",
+   "calcium pyrophosphate arthritis of the atlantoaxial joint"
+  ],
+  "group": "crystal inflammation in the neck",
+  "how": "CT of the neck with raised inflammation in the blood and quick response to steroids",
+  "urgent": 2,
+  "ordinary": false,
+  "first_wrong": "wear and tear of the neck (cervical spondylosis)",
+  "fix": "A short course of steroids cleared the pain and stiffness within a week. It came back once after three months and settled the same way.",
+  "weeks": 1
+ },
+ {
+  "id": "PMC7667614",
+  "title": "Scapular Spine Stress Fracture Following Reverse Total Shoulder Arthroplasty: Successful Management with Low-Intensity Pulsed Ultrasound",
+  "year": 2020,
+  "lic": "CC BY",
+  "area": "shoulder",
+  "age": 60,
+  "sex": "f",
+  "who": [
+   "wh.fifty",
+   "wh.female",
+   "ge.menopause"
+  ],
+  "where": {
+   "deltoid-posterior": 1,
+   "back-infraspinatus": 1
+  },
+  "side": "left",
+  "yes": [
+   "on.surgery",
+   "on.sudden",
+   "ti.long",
+   "fe.severe",
+   "si.bony",
+   "si.short",
+   "si.wkshoulder",
+   "wo.overhead",
+   "ge.clot"
+  ],
+  "no": [
+   "on.fall",
+   "ge.fever"
+  ],
+  "text": "A sixty-year-old woman had her worn left shoulder replaced. The first months went well. Then, five months after the operation, a strong pain came on suddenly at the top and back of that shoulder, over the ridge of the shoulder blade. She had not fallen or knocked it. X-rays were said to look fine, yet the pain has stayed for months. She can lift the arm only a little way up and cannot turn it outward at all, so she needs help with dressing and cannot reach overhead. She walks with a stick and has worn joints in both hands.",
+  "dx": "Stress fracture of the scapular spine after reverse shoulder replacement",
+  "accept": [
+   "scapular spine stress fracture",
+   "acromial stress fracture",
+   "scapular spine fracture",
+   "acromion fracture after reverse shoulder arthroplasty"
+  ],
+  "group": "stress fracture of the shoulder blade",
+  "how": "Repeat CT",
+  "urgent": 1,
+  "ordinary": true,
+  "first_wrong": "pain without a finding on X-ray and first CT",
+  "fix": "Sling, then daily ultrasound bone treatment for three months with gradual exercise. The pain went and the arm could be lifted to 130 degrees.",
+  "weeks": 13
+ },
+ {
+  "id": "PMC13450194",
+  "title": "Lateral Scapular Winging and Shoulder Pain Following Posterior Fossa Surgery: A Case Report",
+  "year": 2026,
+  "lic": "CC BY",
+  "area": "shoulder",
+  "age": 36,
+  "sex": "m",
+  "who": [
+   "wh.mid",
+   "wh.desk"
+  ],
+  "where": {
+   "trapezius": 1,
+   "deltoid-posterior": 1,
+   "back-infraspinatus": 1
+  },
+  "side": "right",
+  "yes": [
+   "on.surgery",
+   "ti.weeks",
+   "ti.worsening",
+   "fe.loose",
+   "fe.click",
+   "si.wingblade",
+   "si.shape",
+   "fe.weak",
+   "be.rest",
+   "ge.cancer",
+   "si.wkshoulder"
+  ],
+  "no": [
+   "on.fall",
+   "ti.before",
+   "ti.constant"
+  ],
+  "text": "A thirty-six-year-old office worker had a brain tumour removed two months ago, lying face down for about four hours. Soon after, his right shoulder began to hurt when he moves it, and it has become worse. At rest it is quiet. The whole shoulder hangs lower than the left one, and the shoulder blade sticks out at the back, which he never saw before. The joint pops and cracks and feels as if it wants to slip out. He never hurt that shoulder in his life. He still works long hours at the computer.",
+  "dx": "Spinal accessory nerve injury with trapezius weakness",
+  "accept": [
+   "accessory nerve palsy",
+   "trapezius palsy",
+   "cranial nerve XI injury",
+   "lateral scapular winging from trapezius paralysis"
+  ],
+  "group": "nerve injury with a winged shoulder blade",
+  "how": "Nerve and muscle tests, ultrasound and MRI of the muscle",
+  "urgent": 1,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "Physiotherapy to strengthen the other shoulder blade muscles. The pain eased by four months but the weakness had hardly changed; nerve repair stayed an option.",
+  "weeks": null
+ },
+ {
+  "id": "PMC13290015",
+  "title": "Right Lateral Femoral Cutaneous Nerve Neuropathy After Surgery for Perforated Appendicitis: A Case Report",
+  "year": 2026,
+  "lic": "CC BY",
+  "area": "thigh",
+  "age": 70,
+  "sex": "m",
+  "who": [
+   "wh.old",
+   "ge.diabetes",
+   "ge.heavy"
+  ],
+  "where": {
+   "quad-rectus-femoris": 1,
+   "quad-vastus-lateralis": 1
+  },
+  "side": "right",
+  "yes": [
+   "on.surgery",
+   "ti.new",
+   "fe.numb",
+   "si.numbpatch",
+   "fe.nopain",
+   "sp.outerthigh",
+   "sp.frontthigh",
+   "ge.diabetes",
+   "ge.heavy",
+   "ti.improving",
+   "on.sudden"
+  ],
+  "no": [
+   "fe.weak",
+   "fe.burn",
+   "si.limp",
+   "sp.belowknee",
+   "ge.bladder"
+  ],
+  "text": "A seventy-year-old man with diabetes and a big belly had an emergency operation for a burst appendix. The day after, he noticed that the skin on the front and outer side of his right thigh had gone numb, from the hip to halfway down. It bothers him a lot but it does not hurt, burn or prickle. His leg is as strong as before and he walks normally. Below the knee everything feels right. Two weeks later the numb area is still there, but clearly less annoying.",
+  "dx": "Injury of the lateral femoral cutaneous nerve after surgery (meralgia paresthetica)",
+  "accept": [
+   "meralgia paresthetica",
+   "lateral femoral cutaneous nerve neuropathy",
+   "lateral cutaneous nerve of thigh compression"
+  ],
+  "group": "pinched skin nerve of the thigh",
+  "how": "Examination and full recovery over time",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "No treatment. It was all gone six weeks after the operation.",
+  "weeks": 6
+ },
+ {
+  "id": "PMC10162351",
+  "title": "Undiagnosed Osteoporotic Vertebral Fractures in an Octogenarian During the Coronavirus Disease Pandemic",
+  "year": 2023,
+  "lic": "CC BY",
+  "area": "low back",
+  "age": 87,
+  "sex": "f",
+  "who": [
+   "wh.old",
+   "wh.female",
+   "ge.thinbones"
+  ],
+  "where": {
+   "spinelow": 1,
+   "spinemid": 1,
+   "lower-back": 1
+  },
+  "side": "both",
+  "yes": [
+   "on.gradual",
+   "ti.long",
+   "ti.worsening",
+   "ti.constant",
+   "wo.walk",
+   "be.lie",
+   "ge.thinbones",
+   "si.hump",
+   "si.limp",
+   "si.bony",
+   "ge.weightloss",
+   "si.short",
+   "ge.thyroid",
+   "ge.badeating",
+   "wo.risechair",
+   "fe.weak"
+  ],
+  "no": [
+   "on.fall"
+  ],
+  "text": "An eighty-seven-year-old woman has had low back pain for two years that began by itself, without a fall. At first it came and went; for six months it has been there all the time, about seven out of ten. Moving makes it worse and lying flat on her back eases it. Her upper back has become very rounded, she walks badly and needs help to get up. Tapping on the bones low in her back hurts at several levels. She has known thin bones but took her tablets irregularly in recent years. She was in hospital for two weeks with a lung infection, eats little and lost a few pounds. She was told it was worn joints.",
+  "dx": "Multiple osteoporotic compression fractures of the spine",
+  "accept": [
+   "vertebral compression fracture",
+   "osteoporotic vertebral fracture",
+   "collapsed vertebra"
+  ],
+  "group": "broken vertebra from thin bones",
+  "how": "X-ray, MRI and bone density scan",
+  "urgent": 2,
+  "ordinary": true,
+  "first_wrong": "worn joints in the low back",
+  "fix": "Brace, gentle movement and core work, bone medicine and fall prevention. After 12 visits pain fell from 7 to 2 and she could walk a few blocks.",
+  "weeks": null
+ },
+ {
+  "id": "PMC7868724",
+  "title": "Atypical femoral fracture as the cause of greater trochanteric pain syndrome – a case report",
+  "year": 2021,
+  "lic": "CC BY-NC-ND",
+  "area": "hip",
+  "age": 63,
+  "sex": "f",
+  "who": [
+   "wh.fifty",
+   "wh.female",
+   "ge.menopause"
+  ],
+  "where": {
+   "gluteal-medius": 1,
+   "quad-vastus-lateralis": 1
+  },
+  "side": null,
+  "yes": [
+   "on.gradual",
+   "ti.long",
+   "ti.worsening",
+   "wo.stand",
+   "wo.walk",
+   "ge.thinbones",
+   "ge.thyroid",
+   "si.bony",
+   "si.tendon",
+   "on.load"
+  ],
+  "no": [
+   "on.fall",
+   "sp.both",
+   "si.limp",
+   "wo.oneleg",
+   "wo.squat"
+  ],
+  "text": "A sixty-three-year-old woman has had pain on the outer side of one hip for a year. It started without a fall in a summer when she was very active, and slowly grew. Standing and walking on slopes bring it on; cycling is fine. The bony point on the outer hip is very sore to press. She can squat, and she can stand on that leg without the hip dropping. She has thin bones and has taken a monthly bone tablet for nine years, and also takes thyroid tablets. She was told it was an irritated hip tendon, but an injection and months of physiotherapy changed nothing, and it is getting worse.",
+  "dx": "Atypical stress fracture of the thigh bone (lateral femoral cortex)",
+  "accept": [
+   "atypical femoral fracture",
+   "femoral stress fracture",
+   "femoral insufficiency fracture",
+   "bisphosphonate-related femur fracture"
+  ],
+  "group": "stress fracture of the upper thigh bone",
+  "how": "X-ray and MRI, looked at again",
+  "urgent": 2,
+  "ordinary": false,
+  "first_wrong": "greater trochanteric pain syndrome (gluteal tendon trouble)",
+  "fix": "Less weight on the leg did not heal it, so a long nail was put in the bone. A year later the hip was free of pain.",
+  "weeks": null
+ },
+ {
+  "id": "PMC12524096",
+  "title": "Innovative Dynamic Ultrasound Diagnosis of First Rib Stress Fracture in an Adolescent Athlete—A Case Report",
+  "year": 2025,
+  "lic": "CC BY",
+  "area": "upper back",
+  "age": 12,
+  "sex": "m",
+  "who": [
+   "wh.child",
+   "wh.thrower"
+  ],
+  "where": {
+   "trap-upper": 1,
+   "trap-middle": 1
+  },
+  "side": "right",
+  "yes": [
+   "on.gradual",
+   "ti.weeks",
+   "ti.worsening",
+   "wo.throw",
+   "on.repeat",
+   "si.wingblade",
+   "fe.click",
+   "fe.ache",
+   "sp.shoulderblade",
+   "fe.weak",
+   "ti.worsewith",
+   "si.bony",
+   "sp.deep"
+  ],
+  "no": [
+   "fe.severe",
+   "fe.numb",
+   "fe.tingle",
+   "wo.turnneck",
+   "on.fall"
+  ],
+  "text": "A twelve-year-old baseball pitcher throws four times a week plus games at weekends, often more than seventy balls. For some weeks his right shoulder blade has been sticking out, and his coach thought his back was crooked. There is a loud snap when he cocks his arm back to throw, mostly without pain. Deep behind the top of the shoulder blade, near the spine, there is a dull ache all the time, only about two out of ten. After three or four innings his throws lose speed and aim, and the arm feels weak. Pressing hard high up beside the base of the neck at the back gives exactly his pain. His neck turns freely and his hand feels normal.",
+  "dx": "Stress fracture of the first rib",
+  "accept": [
+   "first rib stress fracture",
+   "rib stress fracture",
+   "first rib fatigue fracture"
+  ],
+  "group": "stress fracture near the shoulder girdle",
+  "how": "X-ray and ultrasound, later X-ray showing healing",
+  "urgent": 1,
+  "ordinary": true,
+  "first_wrong": "crooked spine (scoliosis)",
+  "fix": "Sling and no throwing for four weeks, then a step-by-step throwing plan with shoulder blade strengthening. Healed at 12 weeks and back to pitching.",
+  "weeks": 12
+ },
+ {
+  "id": "PMC12009635",
+  "title": "Spontaneous Resolution of Early-Onset Pediatric Trigger Thumb: A Case Study",
+  "year": 2025,
+  "lic": "CC BY",
+  "area": "hand",
+  "age": 4,
+  "sex": "f",
+  "who": [
+   "wh.child",
+   "wh.female"
+  ],
+  "where": {
+   "thumb": 1
+  },
+  "side": "left",
+  "yes": [
+   "on.child",
+   "ti.long",
+   "si.stuck",
+   "si.lump",
+   "si.short",
+   "fe.catch",
+   "si.crooked"
+  ],
+  "no": [
+   "on.fall",
+   "on.ill",
+   "si.red",
+   "ge.fever"
+  ],
+  "text": "The parents of a four-year-old girl say that the end joint of her left thumb is stuck in a bent position. They first noticed it when she was four months old. In the first months it still opened now and then and went back again; since nine months of age it has been fixed. She cannot straighten it, and they cannot straighten it for her either. At the base of the thumb, on the palm side, they can feel a small hard lump. She never injured it and has always been healthy. Recently it surprised them by opening for two hours and then locking again.",
+  "dx": "Trigger thumb of childhood",
+  "accept": [
+   "pediatric trigger thumb",
+   "congenital trigger thumb",
+   "stenosing tenosynovitis of the thumb",
+   "locked trigger thumb"
+  ],
+  "group": "thumb tendon catching in its sheath",
+  "how": "Examination, a lump at the pulley and course over time",
+  "urgent": 0,
+  "ordinary": true,
+  "first_wrong": null,
+  "fix": "A splint, day and then night, for about six weeks. The thumb opened fully within a year and no operation was needed.",
+  "weeks": 52
+ }
+]
