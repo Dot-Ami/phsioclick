@@ -68,6 +68,8 @@ Tried on 180 messages written by AI writers that had not seen the rules, half wo
 | Fixed words alone: a warning or a list of danger signs to tick | 65 of 90 | 5 warnings, 42 lists of 90 |
 | With the second reader | 90 of 90 | 0 of 90 |
 
+The fixed words alone miss new ways of saying it. In the last check a fresh tester typed 266 worrying sentences and 91 got no warning (some were aimed at gaps already found). Those are repaired and kept in `tests/words5.json`. Then I typed 39 new ones, and 8 still got none. So the readers matter, and nobody should count on the app to notice a danger sign.
+
 They are not real people, so expect less in real life. When the second reader can't be reached, the fixed words decide and the message is read again later.
 
 Run them again:
@@ -89,7 +91,7 @@ HANDS=1 node s2.cjs 11 4000     # invented people, does every plan respect every
 READ=1 UNDO=1 node fuzz_rooms.cjs 3 400 7   # random taps over many issues at once, many Undos, a second reader that is wrong, late or broken
 GL=1 node pick3.cjs            # taps all over the 3D body: right part, right side
 GL=1 bash all.sh gl_b new_a3    # the moving exercises, the finer spots and the views in 3D
-bash all.sh rooms new_a new_b new_c new_d   # one script per group of repairs
+bash all.sh rooms new_a new_b new_c new_d fix_safe fix_weeks fix_screens fix_engine words5   # one script per group of repairs
 node taps_d.cjs                 # random taps through whole sessions: put off, carried on, reloaded
 GL=1 node walk_d.cjs 3 390 844 light out/walk   # a picture of every screen, for a look by eye
 node ../brain/reader/risk_unseen.cjs   # pregnancy, weak bones, operations and more, by the fixed words alone

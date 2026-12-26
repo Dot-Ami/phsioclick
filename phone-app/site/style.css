@@ -44,7 +44,7 @@ nav .dot{position:absolute;top:9px;left:calc(50% + 9px);width:10px;height:10px;b
 .go:disabled{opacity:.45;cursor:default}.go.alt{background:var(--card);color:var(--ink)}
 .link{color:inherit;text-decoration:underline;text-underline-offset:3px;font-weight:600;min-height:44px;padding:0 4px}
 .pain{display:grid;gap:4px}.pain div{display:flex;justify-content:space-between;align-items:baseline}.pain output{font-size:1.625rem;font-weight:800}
-input[type=range]{width:100%;height:44px;accent-color:var(--tape);margin:0}
+input[type=range]{width:100%;height:44px;accent-color:light-dark(#c9185a,#ff6a9a);margin:0}
 .hint{position:absolute;left:0;right:0;bottom:14px;display:flex;justify-content:center;gap:8px;padding:0 18px}.hint #dayb{background:var(--mark);color:var(--onmark)}.hint button{color:#fff;background:var(--field2);border-radius:99px;padding:0 20px;font-weight:700}
 
 /* coach */
@@ -109,7 +109,7 @@ label.f{display:grid;gap:4px;font-weight:600}
 .saved.un span{text-decoration:line-through}
 #body .sheet{max-height:62%}#body #hello{max-height:96%}
 .near{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 -18px;padding:0 18px;align-items:center}.near>*{flex:none}
-.stick{position:sticky;bottom:-18px;background:var(--bg);padding:8px 0 18px;margin-bottom:-18px}
+.stick{position:sticky;bottom:-18px;background:var(--bg);padding:8px 18px 18px;margin:0 -18px -18px;z-index:1}
 .sheet .chip{padding:0 13px}
 
 /* the working behind a choice */

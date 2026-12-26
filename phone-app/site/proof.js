@@ -325,7 +325,7 @@ const MV = {
   split_squat: { way: 'load', hard: 3, r: ['hip', 'knee', 'thigh'], no: ['puffy.lock'], noSay: 'A knee that catches or locks should be examined before one leg carries it all.', hits: ['squat', 'stairs'], aim: ['squat', 'run', 'stairs'], does: 'loads one leg at a time' },
   step_up: { way: 'load', hard: 3, r: ['hip', 'knee'], no: ['puffy.lock'], noSay: 'A knee that catches or locks should be examined before one leg carries it all.', hits: ['stairs'], aim: ['stairs', 'run'], does: 'trains stairs themselves, one leg at a time' },
   heel_slide: { way: 'move', hard: 1, r: ['knee'], hits: ['straight'], does: 'bends and straightens the knee with no weight on it' },
-  quad_stretch: { way: 'stretch', hard: 1, r: ['knee', 'thigh'], hits: ['squat'], does: 'stretches the front of the thigh' },
+  quad_stretch: { way: 'stretch', hard: 1, r: ['knee', 'thigh'], hits: ['squat', 'sit'], does: 'stretches the front of the thigh' },
   roll_thigh: { way: 'press', hard: 1, r: ['knee', 'thigh'], no: NOPRESS, noSay: 'You feel tingling or numbness, so no hard pressure there.', does: 'calms the front of the thigh for a while' },
   thigh_squeeze: { way: 'hold', hard: 1, r: ['thigh', 'knee'], hits: [], aim: ['stairs', 'squat', 'walk'], does: 'keeps the front of the thigh working while the knee stays still' },
   heel_dig: { way: 'hold', hard: 1, r: ['thigh'], hits: [], does: 'keeps the back of the thigh working without pulling on it' },

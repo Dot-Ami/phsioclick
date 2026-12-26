@@ -55,6 +55,8 @@ const all = (...ids) => x => ids.every(i => x.has.has(i)) && ids;
 const touchy = x => [x.c.scores.at(-1)?.pain >= 7 && 'pain.now', x.has.has('settle.next') && 'settle.next', x.has.has('settle.hours') && 'settle.hours', x.has.has('rest.most') && 'rest.most', x.has.has('rest.some') && 'rest.some'].filter(Boolean);
 // The conclusion each rule draws, for the short version on top of the card.
 const SO = { bonehip: 'That can be a stress fracture in the hip. It gets checked before anything else.', bone: 'That can be a stress fracture. It gets checked before anything else.', touchy: 'It flares easily, so I start with the gentlest kind of work.', steady: 'It settles fast, so it can take real work.', quiet: 'It is quiet at rest, so it can take some real work.', nextday: 'That is a bit more than it can handle, so I start light.', jump: 'It got more than it was ready for. Ease off a little, then build it up.', fresh: 'It may be a fresh strain. No pulling or hard pressing on it for now.', long: 'Waiting has had its chance. Old problems need building up.', tight: 'Tight is a feeling. It doesn’t tell me the muscle is short.', notshort: 'Nothing is short, so stretching has little to fix.', short: 'There is movement to win back, so stretching earns a place.', stuck: 'The joint itself is stiff, so moving it comes before strength.', free: 'The joint isn’t fully stuck. What is missing is strength or comfort.', weak: 'Only strength work changes that.', knot: 'Steady pressure often calms a sore spot for a while.', pressyes: 'Pressing opens a short window. Use it right before your exercises.', pressno: 'Pressing isn’t worth your time here.', pressbad: 'No deep tissue work on that spot.', nerve: 'That can come from a nerve. Gentle work only for now: no long stretches, no hard pressing, no weights.', checked: 'A nerve may be involved, but it has been checked. Strength work can come in slowly.', still: 'Staying in one position is part of it, so move often.', morning: 'It likes to be moved.', hotstiff: 'Gentle movement only. Forcing a joint like this can slow it down.', newneck: 'New neck and back pain mostly settles in weeks. Keep moving.' };
+// Both questions about how it reacts were skipped: the careful start stays, but nobody said that it flares.
+const dunno = c => c.a?.settle === 'skip' && c.a?.rest === 'skip';
 function calm(c) {
   const d = { ...c, a: { ...c.a }, scores: [...c.scores] }, say = [], step = (on, f, s) => { if (on && K.touch(d) === 'high') { f(); say.push(s); } };
   step(d.a.settle === 'next', () => { d.a.settle = 'hours'; }, 'it settles by the next morning');
@@ -404,7 +406,7 @@ function level(c, rec, x, mine) {
   if (rec.limits) return { n: 1, base: 1, say: 'Too much for the limits you were given.', when: 'once they lift your limits' };
   if (nerve(x) && !nerveSeen(x)) return { n: 1, base: 1, say: 'Too much until your strength and feeling have been checked.', when: 'once ' + CHECKED };
   if (fresh(x)) return { n: 1, base: 1, say: 'Too much for a fresh strain.', when: 'after the first two weeks' };
-  if (base === 1) return { n: 1, base: 1, say: 'Too much while it flares this easily.', when: 'when ' + calm(c) };
+  if (base === 1) return dunno(c) ? { n: 1, base: 1, say: 'Too much while I don’t know how it reacts.', when: 'once you tell me how fast it settles after a flare' } : { n: 1, base: 1, say: 'Too much while it flares this easily.', when: 'when ' + calm(c) };
   const low = mine.some(y => y.v.k === 'dose' && ['load', 'hold', 'move', 'stretch'].includes(y.t.way) || y.v.see && y.t.how === 'days'), n0 = low ? base - 1 : base, h = held(c, rec), { all, good } = runOf(c, rec), rough = all.length > 0 && !good.length, out = (n, say = low ? 'A step too hard after what happened last time.' : 'A step too hard for now.', when = 'after two good weeks of sessions') => ({ n: Math.max(1, Math.min(3, n)), base: n0, say, when });
   if (!h) return hadBreak(c) ? out(1, 'A step too hard right after a stress fracture.') : out(rough ? n0 - 1 : n0);
   // what they earned by doing the work stays theirs, as long as the answers behind it have not become worse
@@ -413,6 +415,7 @@ function level(c, rec, x, mine) {
   if (h.now != null && now >= h.now + 2) return out(Math.min(stay, h.n - 1), 'A step too hard while the pain is going up.', 'when the pain is back down');
   if (bads >= 2) return out(Math.min(stay, h.n - 1), `A step too hard after ${bads} rough sessions in a row.`);
   if (last > 42) return out(Math.min(stay, h.n - 1), 'A step too hard after a few weeks off.');
+  if (c.same) return out(Math.min(stay, h.n)); // one that fits, in place of one that was paused: never a step up on the quiet
   return out(can && gw ? h.n + 1 : can && calmer ? Math.min(n0, h.n + 1) : stay);
 }
 const soreOf = c => [].concat(c.a?.worse || []).filter(v => !['skip', 'none'].includes(v));
@@ -539,7 +542,7 @@ function others(c, rec) {
       if (y.nv && half(y, id) && (v.hard > 1 && ['load', 'hold'].includes(v.way) || on && ['press', 'stretch'].includes(v.way) || id === 'wall_sit')) return no(NERVESAY(o), 'once ' + CHECKED, 'nerve');
       if (y.fr && on && (['load', 'stretch', 'press'].includes(v.way) || STAND.has(id) && v.way === 'hold' || leans(id, o))) return no(isGone(o) ? `Your ${spotOf(o)} strain is less than two weeks old, even if it feels fine. Nothing that loads, pulls or presses on it.` : `Your ${spotOf(o)} has a fresh strain. Nothing that loads, pulls or presses on it.`, 'after the first two weeks', 'fresh');
       if (isGone(o)) continue;
-      if (y.t === 'high' && on && leans(id, o)) return no(`Your ${spotOf(o)} flares easily, and this one leans on it.`, 'when it has calmed down', 'other');
+      if (y.t === 'high' && on && leans(id, o)) return no(dunno(o) ? `I don’t know yet how your ${spotOf(o)} reacts, and this one leans on it.` : `Your ${spotOf(o)} flares easily, and this one leans on it.`, 'when it has calmed down', 'other');
       const g = on && y.gate(id); if (g && g !== true && !g.soft && !g.pick) return no(g.say === 'A step too hard for now.' ? `Too hard for your ${spotOf(o)} for now.` : warn ? g.say : /^A step too hard /.test(g.say) ? g.say.replace('too hard', `too hard for your ${spotOf(o)}`) : `Your ${spotOf(o)} has a say too. ${g.say}`, g.when, warn ? 'warn' : 'other'); }
     return null; };
   // the same for the lifts they do at the gym
@@ -561,9 +564,9 @@ const LIFTKEY = /running|sprint|jump|squat|lunge|deadlift|leg press|leg curl|cur
 const ownList = (o, n) => n !== 'Cycling' && (root.PROOF.LIFTS[o.region] || []).some(([m]) => m !== 'Cycling' && kin(m, n));
 function ownLift(o, touch, n) {
   const sore = new Set(soreOf(o)), high = touch === 'high', sp = spotOf(o), row = (root.PROOF.LIFTS[o.region] || []).find(([m, hits]) => m !== 'Cycling' && kin(m, n) && (hits.some(h => sore.has(h)) || sore.has('all'))), hit = row && (row[1].find(h => sore.has(h)) || 'all');
-  if (hit || n !== 'Cycling' && touches(o, n) && [...sore].some(k => SETOFF[k]?.test(n))) return high ? ['Pause', `It sets off your ${sp}, which flares easily.`] : ['Change', `It also sets off your ${sp}. Go lighter, and stop well before it hurts.`];
+  if (hit || n !== 'Cycling' && touches(o, n) && [...sore].some(k => SETOFF[k]?.test(n))) return high && !dunno(o) ? ['Pause', `It sets off your ${sp}, which flares easily.`] : ['Change', `It also sets off your ${sp}. Go lighter, and stop well before it hurts.`];
   if ((o.hurts || []).some(m => kin(m, n))) return ['Change', `You told me this made your ${sp} worse. Go lighter, and do less of it.`];
-  if (high && touches(o, n)) return ['Change', `Your ${sp} flares easily. Go lighter, and stop well before it hurts.`];
+  if (high && touches(o, n)) return ['Change', `${dunno(o) ? `I don’t know yet how your ${sp} reacts.` : `Your ${sp} flares easily.`} Go lighter, and stop well before it hurts.`];
   return null;
 }
 // Rounding and twisting the back is what a thin spine bone tolerates least.
@@ -600,7 +603,7 @@ function gates(c, rec, x, mine = triesFor(c, rec).map(t => ({ t, v: verdict(t) }
     if (lockSign(x) && id === 'quad_stretch') return no('It bends the knee all the way, and yours catches or locks.', 'once someone has looked at it');
     if (v.no?.some(k => isSo(k) && !(k === 'puffy.lock' && c.lockAt))) return no(v.noSay || 'It doesn’t suit what you told me.');
     if (rec.health === 'limit') return null;
-    const hit = (v.hits || []).filter(h => sore.has(h)); if (hit.length && v.way === 'stretch' && (L.n < 3 || id === 'knee_hug')) return no(`It holds you right in what sets it off: ${wordOf(c, hit[0])}.`, 'once that eases');
+    const hit = (v.hits || []).filter(h => sore.has(h)); if (hit.length && v.way === 'stretch' && (L.n < 3 || ['knee_hug', 'quad_stretch'].includes(id))) return no(`It holds you right in what sets it off: ${wordOf(c, hit[0])}.`, 'once that eases');
     if (v.hard > L.n) return no(L.say, L.when, 1);
     if (hit.length && nv) return no(`It goes toward what sets it off (${wordOf(c, hit[0])}), and a nerve may be involved.`, 'when the tingling or travelling pain has settled', 1);
     if (hit.length && L.n < 3 && v.hard > 1) return no(`It goes straight into what hurts: ${wordOf(c, hit[0])}.`, 'once that eases', 1);
@@ -644,7 +647,8 @@ function choose(c, rec, prefs = rec.prefs || {}) {
     if (y) { s += 1; why.push(`You told me ${y.t.what.toLowerCase()} helped.`); }
     if (good > 1) { s += 1; why.push(`You did it ${good} times and it felt fine.`); }
     const r = pros(e).find(r => r.facts.length) || pros(e)[0], role = v.role?.[top?.id] || v.does; if (role) why.unshift(cap(role) + '.');
-    if (hit.length && L.n === 3 && v.way === 'load') why.push(`It trains the exact thing that hurts (${wordOf(c, hit[0])}), at a weight you can handle.`); else if (sore.length && !sore.includes('all') && !hit.length && v.hits && v.way !== 'press' && !(to && gate.sore.has(aim))) why.push(`It stays away from what sets it off (${wordOf(c, sore[0])}).`);
+    if (hit.length && L.n === 3 && v.way === 'load') why.push(`It trains the exact thing that hurts (${wordOf(c, hit[0])}), at a weight you can handle.`); else if (sore.length && !sore.includes('all') && !hit.length && v.hits && v.way !== 'press' && !(to && gate.sore.has(aim))) why.push(`It stays away from what sets it off (${and(sore.map(h => wordOf(c, h)))}).`);
+    else if (hit.length) why.push(`It comes close to what sets it off (${and(hit.map(h => wordOf(c, h)))}), so go only as far as it feels fine.`);
     if (to) { const goal = yours((c.limit || c.a.limit).toLowerCase()); s += 1; why.push(gate.sore.has(aim) && !hit.length ? `It builds you up for this again, without the part that hurts: ${goal}.` : `It is a step back toward: ${goal}.`); }
     out.push({ id, s, way: v.way, why, because: r ? { say: r.say, facts: r.facts } : null, hard: v.hard });
   }
@@ -677,7 +681,7 @@ function lifts(c, rec) {
   const L = root.PROOF.LIFTS[c.region] || [], w = weigh(c, rec), has = K.clues(c, rec), e = w.by.load, sore = new Set(soreOf(c)), high = w.t === 'high', nv = nerve({ has }) && !nerveSeen({ c, has }), lock = lockSign({ c, has }), warns = warnsOf(rec), sb = bone({ c, rec, has }), mine = triesFor(c, rec).map(t => ({ t, v: verdict(t) })), over = mine.some(y => y.t.way === 'load' && y.v.k === 'dose');
   const wide = others(c, rec), G = gates(c, rec, ctx(c, rec), mine), just = !sb && healing(c, rec);
   const wait = sb ? c.bone === 'found' ? `The ${c.boneIs || 'stress fracture'} has to heal first.` : BONESAY(c) : rec.health === 'limit' ? 'A doctor limits your exercise. Ask them first.' : nv ? 'Something may be irritating a nerve. Have your strength and feeling checked before you load it.' : fresh({ has }) ? 'It is a fresh strain. Give it the first two weeks.' : e.role === 'later' ? cons(e).find(r => r.until === e.first)?.say || cons(e)[0]?.say : '';
-  const soft = high ? 'It flares easily, so go lighter and stop well before it hurts.' : e.role === 'skip' ? `${cons(e)[0]?.say || 'Weights have little to offer here right now.'} Go lighter for now.` : '';
+  const soft = high ? `${dunno(c) ? 'I don’t know yet how it reacts' : 'It flares easily'}, so go lighter and stop well before it hurts.` : e.role === 'skip' ? `${cons(e)[0]?.say || 'Weights have little to offer here right now.'} Go lighter for now.` : '';
   return L.map(([n, hits, change]) => { const all = [], put = (d, say, x) => { if (say) all.push([d, say, x]); }, h = hits.find(x => sore.has(x)) || (sore.has('all') ? 'all' : null), bike = n === 'Cycling', w2 = bike ? null : wide.lift(n), hit = IMPACT.test(n);
     const hurt = mine.find(y => y.t.result === 'worse' && LIFTRE[n]?.test(y.t.what || '')) || (c.hurts || []).includes(n) && { t: { what: n }, v: {} };
     if (wait && (!bike || rec.health === 'limit')) put('Pause', wait); if (w2?.[0] === 'Pause') put(...w2);
@@ -686,7 +690,7 @@ function lifts(c, rec) {
     if (rec.limits) { const stop = limitLift(rec, n) || !bike && (hit || HEAVY.test(n)); put(stop ? 'Pause' : 'Change', stop ? 'You were given limits. Ask them before you go back to this one.' : 'Keep it light, inside the limits you were given.'); }
     if (hurt) put(hurt.v.see ? 'Pause' : 'Change', `You told me ${hurt.t.what.toLowerCase()} made it worse. ${hurt.v.see ? 'Have it looked at first.' : 'Go lighter, and do less of it if it is sorer the next morning.'}`, { told: 1 });
     if (lock && LOCKLIFT.test(n)) put('Pause', 'Have the catching or locking looked at first.');
-    if (h) high ? put('Pause', `This sets it off for you: ${wordOf(c, h)}. And it flares easily.`) : put('Change', `This sets it off for you: ${wordOf(c, h)}. ${change}`);
+    if (h) high ? put('Pause', `This sets it off for you: ${wordOf(c, h)}.${dunno(c) ? '' : ' And it flares easily.'}`) : put('Change', `This sets it off for you: ${wordOf(c, h)}. ${change}`);
     if (w2?.[0] === 'Change') put(...w2); const g = !bike && !soft && !over && (LIFTMOVE[n] || []).map(G).find(q => q && q !== true && !q.soft && !q.pick); if (g) put('Change', /^A step too hard/.test(g.say) ? `The home version is still ${g.say[0].toLowerCase()}${g.say.slice(1).replace(/\.$/, '')}. Go lighter, and stop well before it hurts.` : `${g.say} Go lighter, and stop well before it hurts.`);
     if (!bike) { put('Change', soft); if (over) put('Change', 'Strength work was too much for this spot last time. Start lighter than you think you need.'); }
     const [d, say, x] = strictest(all) || ['Keep', 'Nothing you told me says to stop.']; return { n, do: d, say, ...x }; }).sort((a, b) => 'PCK'.indexOf(a.do[0]) - 'PCK'.indexOf(b.do[0]));
