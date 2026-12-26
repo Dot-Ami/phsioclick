@@ -90,9 +90,9 @@ const boneWait = (rec, but) => (rec.complaints || []).some(c => c.id !== but?.id
 const STAND = new Set(Object.keys(root.PROOF.MV).filter(id => root.PROOF.MV[id].stands)), HIPBONE = new Set(['glute_bridge', 'pillow_squeeze', 'knee_hug', 'rock_back', 'heel_dig']);
 // Done on the feet, going by its own text: a move with a sitting way ("Sit or stand tall") is not one of them.
 const TEXTOF = id => { const i = root.MOVEINFO?.[id] || {}; return [i.setup, i.do, i.how, K.MOVES[id]?.how].flat(2).filter(Boolean).join(' '); }, MAYSIT = /\b(sit or stand|stand or sit)\b/i;
-const FEET = new Set(Object.keys(root.PROOF.MV).filter(id => STAND.has(id) || /\bstand(ing)?\b|walk your feet back/i.test(TEXTOF(id)) && !MAYSIT.test(TEXTOF(id)))), onFeet = id => FEET.has(id);
+const FEET = new Set(Object.keys(root.PROOF.MV).filter(id => STAND.has(id) || /\bstand(ing)?\b|walk your feet back/i.test(TEXTOF(id)) && !MAYSIT.test(TEXTOF(id)))), onFeet = id => FEET.has(id) || !MV[id] && acts(id).has('stands');
 // What stays still while a bone waits. A leg: everything done on the feet. An arm or shoulder: everything that works or leans on the arm. The trunk: everything that works it, and every hard move.
-const boneStops = (id, o) => { const on = worksOn(id, o.region), way = MV[id].way; if (['arm', 'shoulder'].includes(o.region)) return worksOn(id, 'arm') || worksOn(id, 'shoulder') || ONHANDS.has(id); if (['neck', 'upback', 'chest', 'belly', 'back'].includes(o.region)) return on || MV[id].hard > 1 || o.region === 'back' && onFeet(id) && way !== 'move'; return onFeet(id) || o.region === 'hip' && HIPBONE.has(id) || on && way !== 'move'; };
+const boneStops = (id, o) => { const on = worksOn(id, o.region), { way, hard } = ALL[id]; if (['arm', 'shoulder'].includes(o.region)) return worksOn(id, 'arm') || worksOn(id, 'shoulder') || onHands(id); if (['neck', 'upback', 'chest', 'belly', 'back'].includes(o.region)) return on || hard > 1 || o.region === 'back' && onFeet(id) && way !== 'move'; return onFeet(id) || o.region === 'hip' && HIPBONE.has(id) || on && way !== 'move'; };
 // A broken bone they told me about that belongs to no issue is kept in rec.risks under "brk.". It holds what uses that part the way an issue does.
 const looseBones = rec => Object.entries(rec.risks || {}).filter(([k, x]) => k.startsWith('brk.') && !x.off && x.st).map(([k, x]) => ({ id: k, region: x.region, side: x.side || '', boneOf: x.name, boneIs: x.is, bone: x.st, status: 'active', title: x.name, zones: [], a: {}, scores: [], loose: 1 }));
 const LEGLIFT = /squat|lunge|leg press|running|sprint|jump|deadlift|carries|hip thrust/i, IMPACT = /running|sprint|jump/i;
@@ -381,6 +381,8 @@ function testOk(c, rec, id) {
 // ---------- 6. which exercises, and why not the others ----------
 // way: what kind it is. hits: which sore directions it goes into. hard: 1 easy to 3 hard. ok: when a pressing or stretching move is safe to offer.
 const MV = root.PROOF.MV;
+// Every exercise and home test there is a record for. The newer ones are only looked up by name, to rule them out: nothing here ever picks from this list.
+const ALL = { ...root.PROOF.ALSO, ...root.PROOF.TESTED, ...MV }, NOACTS = new Set(), acts = id => (MV[id] ? root.PROOF.ACTS[id] : ALL[id]?.acts) || NOACTS, does = (id, ...l) => l.some(k => acts(id).has(k)), isTest = id => !!root.PROOF.TESTED[id];
 const AIM = [[/shelf|overhead|reach/i, 'overhead'], [/press|push|bench/i, 'press'], [/stair/i, 'stairs'], [/squat|leg day/i, 'squat'], [/run|jump/i, 'run'], [/over my shoulder/i, 'turn'], [/lift|floor|bag/i, 'lift'], [/grip/i, 'grip'], [/walk/i, 'walk'], [/sit|desk|drive/i, 'sit']];
 // If they named the exact exercise, that counts for that exercise, not just for its kind.
 const NAMED = { band_row: /\brow(s|ing)?\b(?! machine)/i, light_raise: /\b(lateral|front|side|arm|delt) raises?\b/i, push_up_incline: /\b(push|press).?ups?\b/i, overhead_press: /\b((overhead|shoulder|military) press\w*|ohp)\b/i, band_turnout: /\b(external rotation\w*|turn.?outs?)\b/i, chin_tuck: /\bchin tucks?\b/i, glute_bridge: /\b(bridges?|hip thrusts?)\b/i, hip_hinge: /\b(dead ?lifts?|deadlifting|rdls?|good ?mornings?|hinges?)\b/i, split_squat: /\b(lunges?|split squats?|bulgarians?)\b/i, sit_to_stand: /(?<!split )\bsquat(s|ting)?\b/i, wall_sit: /\bwall sits?\b/i, step_up: /\bstep.?ups?\b/i, calf_raise: /\b(calf|heel) (raises?|drops?)\b/i, bird_dog: /\bbird.?dogs?\b/i, cat_camel: /\bcat.?(and.?)?(cow|camel)\b/i, doorway_stretch: /\bdoor(way| ?frame)?\b/i, hamstring_stretch: /\b(toe touch\w*|hamstring stretch\w*)\b/i, calf_stretch: /\bcalf stretch\w*\b/i, wall_slide: /\bwall slides?\b/i, walk: /\bwalk(s|ing)?\b/i };
@@ -397,8 +399,26 @@ function runOf(c, rec) {
   const h = held(c, rec), all = rec.sessions.filter(s => (s.cid ? s.cid === c.id : onIt(c, rec)?.id === s.rid) && (!h?.at || dayOf(s.at) >= dayOf(h.at)) && (!hadBreak(c) || dayOf(s.at) >= dayOf(c.boneAt)) && Date.now() - new Date(s.at).getTime() < 42 * DAY && (!(s.of > s.res.length * 2) || isBad(s))), good = all.slice(all.findLastIndex(isBad) + 1); return { all, good };
 }
 // Two good weeks: four or more sessions over ten days or more at this level, none too much and no worse the next morning. A bad one starts the count again.
-const goodWeeks = (c, rec) => { const g = runOf(c, rec).good; return g.length >= 4 && new Date(g.at(-1).at) - new Date(g[0].at) >= 10 * DAY; };
+const goodWeeks = (c, rec) => { const g = sinceBreak(runOf(c, rec).good); return g.length >= 4 && new Date(g.at(-1).at) - new Date(g[0].at) >= 10 * DAY; };
 const ctx = (c, rec) => ({ c, rec, has: K.clues(c, rec), t: K.touch(c), pats: K.judge(c, rec).filter(j => j.n >= 2) }), levelOf = (c, rec) => level(c, rec, ctx(c, rec), triesFor(c, rec).map(t => ({ t, v: verdict(t) }))).n;
+// ---------- time away: one rule for the routine of an issue, the general one and the plan of a goal ----------
+// By the days since the last session of that plan. After two weeks the first session is about half as much, after six weeks it starts easy again. CSCCa and NSCA joint guidelines on return after inactivity, Strength and Conditioning Journal, June 2019 (nsca.com): breaks of two weeks and more, half the amount in the first week. Mujika and Padilla 2000 (10.2165/00007256-200030030-00001): after more than four weeks what was gained lately is gone.
+// told: they said they would be away, so ten days are enough.
+const AWAY = { some: 14, told: 10, long: 42 }, TRIP = /\b(holidays?|vacation|trip|travel\w*|cruise|camping|honeymoon|abroad|going away|be away|away (?:for|until|from|next))\b/i, isTrip = t => TRIP.test(t) && !/\b(?:love|like|hate|enjoy)\w* (?:to )?travel|\btravel\w* (?:a lot|often)|\b(?:last|two|three|\d+) years?\b/i.test(t);
+const tripTold = (rec, from) => (window.MEM?.facts?.(rec, true) || []).some(n => !n.wrong && ['event', 'other', 'training', 'work', 'goal'].includes(n.kind) && isTrip(`${n.text} ${n.words || ''}`) && daysAgo(n.at) <= daysAgo(from) + 21);
+// Only what came after the last long gap: a good session from before a break is no reason to add something now.
+const sinceBreak = ss => { let i = ss.length - 1; while (i > 0 && daysAgo(ss[i - 1].at) - daysAgo(ss[i].at) < AWAY.some) i--; return ss.slice(Math.max(0, i)); };
+const awaySay = n => n < 21 ? `${n} days` : n < 70 ? `${Math.round(n / 7)} weeks` : `${Math.round(n / 30.4)} months`;
+// Makes a plan smaller once for each break, and says so in its note. Gives back 1 for a step back, 2 for an easy start, 0 when nothing changed.
+function afterBreak(rec, r) {
+  const last = r?.items?.length && rec.sessions.findLast(s => s.rid === r.id); if (!last) return 0; const n = daysAgo(last.at), told = n >= AWAY.told && tripTold(rec, last.at), k = n >= AWAY.long ? 2 : n >= (told ? AWAY.told : AWAY.some) ? 1 : 0; if (!k || r.away?.at === last.at && r.away.k >= k) return 0;
+  if (k > 1) for (const [from, to] of Object.entries(r.took || {})) { const i = r.items.findIndex(x => x.id === to); if (i < 0 || !(ALL[to]?.hard > ALL[from]?.hard) || r.items.some(x => x.id === from)) continue; r.items[i] = { ...r.items[i], ...(r.had?.[from] || {}), id: from }; delete r.took[from]; const j = r.ids?.indexOf(to) ?? -1; if (j >= 0) r.ids[j] = from; } // a step up goes back to the one before it
+  for (const x of r.items) { if (['press', 'stretch'].includes(ALL[x.id]?.way)) continue; delete x.ok; const mins = K.MOVES[x.id]?.mins; if (mins) { x.secs = Math.max(Math.min(300, x.secs), Math.round(x.secs * (k > 1 ? .5 : .75) / 60) * 60); continue; }
+    x.sets = Math.max(1, k > 1 ? Math.min(2, x.sets - 1) : x.sets - 1); if (x.reps) x.reps = Math.max(Math.min(5, x.reps), Math.round(x.reps * (k > 1 ? .6 : .75))); else if (x.secs) x.secs = Math.max(Math.min(10, x.secs), Math.round(x.secs * (k > 1 ? .6 : .75) / 5) * 5); }
+  r.away = { at: last.at, k }; r.note = `${told ? 'Welcome back from your time away. ' : ''}Your last session here was ${awaySay(n)} ago, so ${k > 1 ? 'you start easy again' : 'the first ones are smaller'}. After two good sessions it goes up again.`; delete r.news; return k;
+}
+// The first two sessions after a break: no next part of a plan yet.
+const justBack = (rec, r) => !!r?.away && rec.sessions.filter(s => s.rid === r.id && s.at > r.away.at).length < 2;
 // How hard the moves may be today: 1 easy to 3 hard, and why.
 function level(c, rec, x, mine) {
   const open = rec.stop && !rec.stop.cleared, base = open ? 1 : { high: 1, medium: 2, low: 3 }[x.t];
@@ -414,7 +434,7 @@ function level(c, rec, x, mine) {
   const r = onIt(c, rec), run = r ? rec.sessions.filter(s => s.rid === r.id) : [], bads = run.length - 1 - run.findLastIndex(s => !isBad(s)), last = Math.min(daysAgo(h.at), daysAgo(rec.sessions.findLast(s => s.cid ? s.cid === c.id : r?.id === s.rid)?.at));
   if (h.now != null && now >= h.now + 2) return out(Math.min(stay, h.n - 1), 'A step too hard while the pain is going up.', 'when the pain is back down');
   if (bads >= 2) return out(Math.min(stay, h.n - 1), `A step too hard after ${bads} rough sessions in a row.`);
-  if (last > 42) return out(Math.min(stay, h.n - 1), 'A step too hard after a few weeks off.');
+  if (last > AWAY.long) return out(Math.min(stay, h.n - 1), 'A step too hard after a few weeks off.');
   if (c.same) return out(Math.min(stay, h.n)); // one that fits, in place of one that was paused: never a step up on the quiet
   return out(can && gw ? h.n + 1 : can && calmer ? Math.min(n0, h.n + 1) : stay);
 }
@@ -423,7 +443,7 @@ const wordOf = (c, v) => { const q = Q(c, 'worse'); return yours((optsOf(q, c).f
 const SIDEOF = { front: ['quad_stretch', 'roll_thigh', 'thigh_squeeze'], back: ['hamstring_stretch', 'roll_hamstring', 'heel_dig'] };
 // ---- one check that every plan goes through, whichever problem it is for: what everything else that is open says about this move.
 const LEGHALF = ['back', 'hip', 'thigh', 'knee', 'shin'], TRUNK = ['neck', 'upback', 'back', 'chest', 'belly'];
-const LOCKNO = new Set(['split_squat', 'step_up', 'hip_hinge', 'quad_stretch']), LOCKLIFT = /lunge|running|sprint|jump|squat|leg press/i, HEAVY = /squat|deadlift|lunge|press|dips|hip thrust|pull-ups|carries/i, worksOn = (id, region) => !!MV[id]?.works?.includes(region);
+const LOCKNO = new Set(['split_squat', 'step_up', 'hip_hinge', 'quad_stretch']), LOCKLIFT = /lunge|running|sprint|jump|squat|leg press/i, HEAVY = /squat|deadlift|lunge|press|dips|hip thrust|pull-ups|carries/i, worksOn = (id, region) => !!ALL[id]?.works?.includes(region);
 // A bone that has just healed: easy steps only for six weeks, unless two good weeks have earned the next one sooner.
 const healing = (o, rec) => hadBreak(o) && daysAgo(o.boneAt) < 42 && (isGone(o) || !(o.lvl > 1 && dayOf(o.lvlAt) >= dayOf(o.boneAt) && daysAgo(o.boneAt) > 9) && !goodWeeks(o, rec)), HEALED = o => `The bone in your ${spotOf(o)} has only just healed.`, NERVESAY = o => `Something may be irritating a nerve in your ${spotOf(o)}. Have your strength and feeling checked first.`, LOCKSAY = o => `Your ${spotOf(o)} catches or locks. Have that looked at first.`;
 // Warnings that are still open, and whether a move works the part one of them is about.
@@ -514,7 +534,7 @@ const LIMWAY = [
 ];
 const LIMNAME = Object.fromEntries(LIMWAY.flatMap(x => x[1])), limName = k => LIMNAME[k] || (k.startsWith('m:') ? K.MOVES[k.slice(2)]?.name : k.startsWith('g:') ? k.slice(2) : '') || '';
 const limC = new Map(), limitsOf = rec => { const l = rec.limits; if (!l) return []; if (l.ok) return (l.no || []).filter(k => k !== 'none'); if (!limC.has(l.text)) limC.set(l.text, readLimits(l.text)); return [...new Set([...(l.no || []), ...limC.get(l.text)])].filter(k => k !== 'none'); }, LEGS4 = ['hip', 'thigh', 'knee', 'shin'];
-const limitsOpen = rec => !!rec.limits && !rec.limits.ok, KNEELS = new Set(['cat_camel', 'bird_dog', 'rock_back', 'hip_flexor_stretch']), ONHANDS = new Set(['cat_camel', 'bird_dog', 'rock_back']), is = (...l) => id => l.includes(id);
+const limitsOpen = rec => !!rec.limits && !rec.limits.ok, KNEELS = new Set(['cat_camel', 'bird_dog', 'rock_back', 'hip_flexor_stretch']), ONHANDS = new Set(['cat_camel', 'bird_dog', 'rock_back']), onHands = id => ONHANDS.has(id) || !MV[id] && acts(id).has('hands'), is = (...l) => id => l.includes(id);
 const LIMMOVE = {
   none: () => true, own: () => true, walkonly: id => id !== 'walk', gentle: id => !(id === 'walk' || ['move', 'stretch'].includes(MV[id].way)), impact: () => false, walk: is('walk'),
   leg: id => onFeet(id) || LEGS4.some(r => worksOn(id, r)) || KNEELS.has(id), arm: id => ['arm', 'shoulder'].some(r => worksOn(id, r)) || ONHANDS.has(id), stand: id => onFeet(id),
@@ -525,32 +545,143 @@ const LIMMOVE = {
   arch: is('cat_camel', 'chair_extension', 'glute_bridge', 'roll_upper_back', 'overhead_press'), twist: is('head_turns', 'stick_turnout', 'band_turnout', 'cross_body'), core: id => worksOn(id, 'belly') || ['bird_dog', 'glute_bridge', 'cat_camel'].includes(id), stretch: id => MV[id].way === 'stretch', press: id => MV[id].way === 'press', grip: is('wrist_hold', 'wrist_lower', 'band_row', 'hip_hinge'), lift: is('wrist_lower', 'hip_hinge', 'light_raise', 'overhead_press'),
 };
 const LIMLIFT = { hip: /squat|lunge|deadlift|leg press|row|cycling/i, arch: /overhead|hip thrust|deadlift|bench/i, none: /./, own: /./, walkonly: /./, gentle: /./, impact: /running|sprint|jump/i, walk: /running|sprint|jump/i, leg: /squat|lunge|leg|running|sprint|jump|deadlift|carries|hip thrust|calf|cycling|swim/i, arm: /press|dips|raise|row|pull|curl|carries|deadlift|swim/i, stand: /squat|lunge|running|sprint|jump|deadlift|carries|calf/i, squat: /squat|lunge|leg press|step/i, knee: /squat|lunge|leg press|cycling|running|sprint|jump|deadlift/i, kneel: /lunge/i, calf: /running|sprint|jump|calf/i, over: /overhead|raise|pull-ups|swim/i, push: /bench|overhead press|dips|push/i, pull: /row|pull/i, bend: /deadlift|row|squat/i, neck: /shrug|carries|overhead|row|pull|deadlift|squat/i, back: /deadlift|squat|row|carries|overhead/i, lie: /bench|hip thrust/i, twist: /swim|golf/i, core: /squat|deadlift|press|carries|row|pull|sprint|jump/i, grip: /deadlift|row|pull|curl|carries/i, lift: /squat|deadlift|press|raise|row|curl|carries|dips|thrust|pull-ups/i };
-const limitNo = (rec, id) => limitsOf(rec).some(k => k === 'm:' + id || LIMMOVE[k]?.(id)), limitLift = (rec, n) => limitsOf(rec).some(k => LIMLIFT[k]?.test(n) || k === 'g:' + n || k.startsWith('m:') && NAMED[k.slice(2)]?.test(n)), LIMSAY = 'The limits you were given rule this one out.';
+// The same limits, read from what an exercise does to the body. The newer exercises and the tests have only these; in a goal plan the older ones answer to both.
+const LIMACT = {
+  none: () => true, own: () => true, walkonly: id => id !== 'walk', gentle: id => id !== 'walk' && !(['move', 'stretch'].includes(ALL[id].way) && ALL[id].hard === 1 && !does(id, 'weight')), impact: id => does(id, 'jar', 'fast'), walk: id => id === 'walk' || does(id, 'long', 'jar'),
+  leg: id => does(id, 'stands', 'kneel', 'toes') || LEGS4.some(r => worksOn(id, r)), arm: id => ['arm', 'shoulder'].some(r => worksOn(id, r)) || does(id, 'hands', 'grip'), stand: id => does(id, 'stands'), hip: id => does(id, 'deephip', 'squat'), squat: id => does(id, 'squat'), knee: id => does(id, 'knee', 'deep', 'squat', 'kneel'), kneel: id => does(id, 'kneel'), calf: id => does(id, 'calf', 'jar'),
+  over: id => does(id, 'over', 'hang'), push: id => does(id, 'push', 'hands'), pull: id => does(id, 'pull', 'hang'), grip: id => does(id, 'grip', 'hang'), lift: id => does(id, 'weight', 'heavy', 'spine'), neck: id => worksOn(id, 'neck') || does(id, 'over', 'headlow'), back: id => id !== 'walk' && ['back', 'upback'].some(r => worksOn(id, r)), bend: id => does(id, 'round', 'hinge', 'spine', 'squat'), twist: id => does(id, 'twist'),
+  core: id => worksOn(id, 'belly') || does(id, 'brace', 'situp'), lie: id => does(id, 'flat'), arch: id => does(id, 'arch', 'over'), stretch: id => ALL[id].way === 'stretch', press: () => false,
+};
+const limitNo = (rec, id, goal) => limitsOf(rec).some(k => k === 'm:' + id || MV[id] && LIMMOVE[k]?.(id) || (goal || !MV[id]) && (LIMACT[k]?.(id) || k.startsWith('g:') && !!ALL[id].lift && kin(k.slice(2), ALL[id].lift))), limitLift = (rec, n) => limitsOf(rec).some(k => LIMLIFT[k]?.test(n) || k === 'g:' + n || k.startsWith('m:') && NAMED[k.slice(2)]?.test(n)), LIMSAY = 'The limits you were given rule this one out.';
 // On hands and knees the wrist, the shoulder and the knee carry the body.
-const leans = (id, o) => (ONHANDS.has(id) || ['roll_thigh', 'roll_hamstring', 'roll_calf'].includes(id)) && ['arm', 'shoulder', 'knee'].includes(o.region);
+const leans = (id, o) => (onHands(id) || ['roll_thigh', 'roll_hamstring', 'roll_calf'].includes(id)) && ['arm', 'shoulder', 'knee'].includes(o.region);
 const DOS = ['Pause', 'Change', 'Keep'], strictest = l => l.filter(Boolean).reduce((a, b) => !a || DOS.indexOf(b[0]) < DOS.indexOf(a[0]) ? b : a, null);
-function others(c, rec) {
+// ---------- goal plans and home tests ----------
+// The rules in others() judge every exercise, the older and the newer ones alike. These come on top, for what only goal plans and tests ask of a body: jumping, running, hanging, carrying, heavy bars, and all somebody has.
+// What is known about the whole person counts here too, also when only the goal itself tells it: whoever picks a pregnancy goal is pregnant, whoever picks a goal for a new hip has one.
+const stood = id => STAND.has(id) || !MV[id] && acts(id).has('stands'), ARMHALF = ['neck', 'shoulder', 'arm', 'upback', 'chest'], lockTurns = id => does(id, 'deep', 'jar', 'squat', 'one') || worksOn(id, 'knee') && ALL[id].hard > 1;
+// A jump or a run goes through all of these. The parts next to a sore one carry its load too.
+const JARS = ['shin', 'knee', 'thigh', 'hip', 'back', 'belly', 'neck', 'chest', 'upback'], NEXTTO = { shin: ['knee'], knee: ['thigh', 'shin'], thigh: ['knee', 'hip'], hip: ['thigh', 'back'], back: ['hip', 'upback', 'belly'], belly: ['back', 'hip'], upback: ['neck', 'shoulder', 'back', 'chest'], neck: ['shoulder', 'upback'], shoulder: ['neck', 'arm', 'upback', 'chest'], arm: ['shoulder'], chest: ['shoulder', 'upback'] };
+// What somebody says sets a spot off, as something an exercise does. It counts wherever the exercise is aimed: lifting strains a belly although nobody calls it a belly exercise.
+const SETSOFF = { lift: ['weight', 'heavy', 'spine'], cough: ['brace', 'situp', 'spine', 'heavy'], breath: ['brace', 'sweat', 'heavy'], situp: ['situp', 'brace'], bend: ['round', 'hinge', 'spine'], hinge: ['hinge'], arch: ['arch'], run: ['jar'], jump: ['jar'], sprint: ['jar', 'fast'], first: ['jar'], walk: ['jar', 'long'], squat: ['squat', 'deep'], stairs: ['one', 'squat', 'jar'], uneven: ['one', 'jar'], overhead: ['over', 'hang'], press: ['push', 'hands'], all: ['over', 'hang', 'push', 'pull', 'hands'], behind: ['behind'], grip: ['grip', 'hang'], type: ['hands'], lying: ['side'], up: ['headlow', 'over'], socks: ['deephip'], stand: ['jar', 'long'], twist: ['twist'], turn: ['twist'] }, setsOff = (o, k) => k === 'twist' && ['knee', 'arm'].includes(o.region) ? o.region === 'knee' ? ['jar', 'one'] : [] : k === 'turn' && o.region !== 'neck' ? ['twist'] : SETSOFF[k] || [];
+const PLACES = { shoulder: /shoulders?|rotator|cuff|collar ?bone|(?<!hip )labrum(?!.*\bhip)/, neck: /\bneck|cervical/, upback: /upper back|\bribs?\b/, chest: /chest|\bribs?\b|breast|\bheart|bypass|lumpectomy|mastectomy/, arm: /\barms?\b|elbow|wrist|\bhands?\b|finger|thumb|carpal|forearm|\b(?:bi|tri)ceps/, belly: /belly|stomach|hernia|appendi|gall ?bladder|c.?section|caesarean|abdom|bowel|womb|hysterect|spleen|prostate|kidney|tummy/, back: /\b(?:my|the|low|lower) back\b|spin(?:e|al)|lumbar|dis[ck]s?\b/, hip: /\bhips?\b|groin|pelvi/, thigh: /thigh|hamstring|\bquads?\b|femur/, knee: /knee|\b[amp]cl\b|menisc/, shin: /\bshins?\b|ankle|\bfoot\b|\bfeet\b|heel|achilles|\bcal(?:f|ves)\b|\btoes?\b|bunion|tibia/ };
+const placesIn = t => Object.keys(PLACES).filter(r => PLACES[r].test(String(t || '').toLowerCase()));
+// How many weeks along, as far as they said. null: no idea.
+function bumpWeeks(rec) { const l = (window.MEM?.risksOf?.(rec).baby || []).map(n => { const s = `${n.text} ${n.words || ''}`.toLowerCase(), m = s.match(/\b(\d{1,2}) ?(week|wk|month)s?\b/), w = m ? +m[1] * (m[2] === 'month' ? 4.35 : 1) : /\bfirst trimester\b/.test(s) ? 8 : null; return w == null ? null : w + Math.max(0, daysAgo(n.at)) / 7; }).filter(w => w != null); return l.length ? Math.max(...l) : null; }
+const careOf = g => root.GOALPLAN?.CARE?.[g?.goal], titleOf = g => root.KB?.goals?.goals[g.goal]?.n || g.n, OPDAYS = 92;
+// Operations that are still in their first weeks. How many weeks that is depends on what was done (OPS in health.js): a hand six weeks, a belly twelve, a joint three months.
+const firstOps = (rec, l = [], ago, txt) => root.HEALTH ? root.HEALTH.firstOps(rec, l).map(x => ({ l: x.o?.parts?.length ? x.o.parts : placesIn(txt(x.n)), weeks: x.d / 7, till: x.o?.first <= 45 ? 'six weeks' : x.o?.first <= 62 ? 'two months' : '' })) : l.filter(n => ago(n) <= OPDAYS).map(n => ({ l: placesIn(txt(n)), weeks: ago(n) / 7 }));
+// What the path of this goal names up to now, with the week of the path in which each one comes in.
+function ownOf(g) { const m = new Map(); let w = 0; for (const p of g ? (root.KB?.goals?.goals[g.goal]?.path || []).slice(0, (g.step || 0) + 1) : []) { for (const id of p.ex) if (!m.has(id)) m.set(id, w); w += p.weeks || 4; } return m; }
+// Everything about the whole person that rules exercises out, read once for each question.
+function bodyOf(rec, goal) {
+  const M = window.MEM, R = M?.risksOf?.(rec) || {}, ago = n => window.THINK?.agoOf?.(n) ?? daysAgo(n.at), txt = n => `${n.text} ${n.words || ''}`, open = (rec.goals || []).filter(g => g.st === 'on'), mine = goal?.goal ? goal : null, known = [...open, ...(mine && !open.some(g => g.id === mine.id) ? [mine] : [])].map(g => ({ g, c: careOf(g) })).filter(x => x.c), early = x => (x.g.step || 0) < (x.c.free ?? 0), w = bumpWeeks(rec);
+  return {
+    baby: !!R.baby || known.some(x => x.c.baby), flat: w == null || w >= 13, // from the middle third on, and when nobody said how far
+    frail: !!(R.bones || R.steroid), blood: !!R.blood, heart: !!R.heart || known.some(x => x.c.heart), cancer: (R.cancer || []).some(n => ago(n) < 1825) || known.some(x => x.c.cancer), young: !!M?.minor?.(rec), light: !!M?.minor?.(rec) || eatsSaid(rec) || !!R.baby || known.some(x => x.c.baby),
+    ops: [...firstOps(rec, R.op, ago, txt), ...known.filter(x => x.c.op && (early(x) || x.g === mine)).map(x => ({ l: [x.c.op], g: x.g, late: !early(x) }))],
+    hurt: (R.hurt || []).filter(n => ago(n) < 14).map(n => placesIn(txt(n))), back: known.filter(x => x.c.rest && early(x)), team: known.some(x => (x.c.heart || x.c.cancer) && early(x)),
+    own: ownOf(mine), mine,
+  };
+}
+// Told once, an eating disorder stays known after its warning is closed. goals.js writes it down (rec.risks.eat); it goes only when the person takes it off their page.
+const EATS = /\b(anorexi\w*|bulimi\w*|eating disorder\w*|orthorexi\w*|purging)\b/i, EATWHY = /^(Thank you for telling me\. What you describe matters more|You eat very little on purpose)/;
+function eatsSaid(rec) {
+  const x = rec.risks?.eat; if (x && !x.off) return true; const since = x?.off ? x.w || 0 : 0, s = rec.stop ? [rec.stop, ...(rec.stop.also || [])] : [];
+  return s.some(q => q.level === 'eating' && (q.t || 1) > since) || !since && (rec.closed || []).some(k => EATWHY.test(k)) || (rec.notes || []).some(n => EATS.test(n.text || '') && (n.t || 1) > since && !isPast(n));
+}
+const isPast = n => n.gone || n.off || n.status === 'ended';
+function goalRules(rec, goal, l, no) {
+  let B = null; const last = o => +(window.MEM?.lastGiven?.(rec, o)?.n ?? o.scores?.at(-1)?.pain ?? 0) || 0;
+  return (id, v) => {
+    B ||= bodyOf(rec, goal); const own = B.own.has(id), T = isTest(id), tough = v.hard > 1;
+    // Under 18: bones and tendons still grow, and the tests and numbers are those of grown-ups.
+    if (B.young && (does(id, 'heavy', 'max') || root.KB?.tags?.[id]?.level > 2 || T && tough)) return no('You are under 18, so nothing heavy, and no tests of all you can do.', 'with a coach or physio next to you', 'young');
+    // Talk of weight, fat and food helps nobody who is pregnant, growing or was ill from it.
+    if (B.light && does(id, 'body')) return no('I leave out measuring weight, fat and food for you.', '', 'body');
+    // A pregnancy: falls, straining and pressure on the belly. Flat on the back the womb can press on the big vein, from the middle third on.
+    if (B.baby && (does(id, 'jar', 'fast', 'fall', 'heavy', 'hang', 'brace', 'situp', 'front', 'onbelly', 'max') || root.KB?.tags?.[id]?.level > 2 || root.KB?.tags?.[id]?.loads?.belly > 2)) return no('In pregnancy I leave out jumps, falls, breath holding, sit-ups, weights on the belly and lying on your front.', 'once your midwife or doctor says it is fine', 'baby');
+    if (B.baby && B.flat && does(id, 'flat')) return no('In pregnancy I leave out lying flat on your back after the first three months.', 'after the birth', 'baby');
+    // Weak bones, and steroid pills that thin them and weaken tendons: a rounded, twisted or jarred spine breaks first, and so does a hip in a fall.
+    if (B.frail && does(id, 'round', 'twist', 'jar', 'fast', 'heavy', 'fall', 'situp', 'max')) return no('You told me about weak bones, steroid pills or a break in your spine, so nothing that rounds, twists or jars the back, nothing heavy, and nothing where a fall is likely.', FRAILTILL, 'frail');
+    // Blood thinners or a bleeding problem: a fall or a hard knock bleeds inside. Load itself is fine.
+    if (B.blood && does(id, 'fall')) return no('You told me about blood thinners, a clot or easy bleeding, so nothing where a fall or a hard knock is likely.', 'once your doctor says it is fine', 'blood');
+    // Heart trouble or a stroke: a held breath and all-out effort push the pressure up the most.
+    if (B.team && T && tough) return no('First your team tells you how hard you may go. Then you can test it.', 'when your team says so', 'heart');
+    if (B.heart && does(id, 'heavy', 'brace', 'fast', 'max', 'headlow', 'jar')) return no('You told me about your heart, so nothing all out and nothing that makes you hold your breath.', 'once your doctor says hard effort is fine', 'heart');
+    // Cancer now or in the last years: bones can be thinner than anybody knows, from the illness or the treatment.
+    if (B.cancer && does(id, 'heavy', 'jar', 'fast', 'fall', 'max')) return no('You told me about cancer, so nothing heavy and no jumps or falls.', 'once your team says it is fine', 'cancer');
+    // An operation: "you may start" means easy steps, for three months, and least of all with the part that was operated on. Only the path made for that operation may name more, not before its week has come, and never a jump, a heavy load or one of the hardest.
+    for (const o of B.ops) { const harsh = does(id, 'jar', 'heavy', 'fast', 'fall', 'hang', 'max'), on = o.l.some(r => worksOn(id, r)); if (own && (o.g?.id === B.mine?.id && o.g || !harsh && v.hard < 3 && careOf(B.mine)?.op && o.l.includes(careOf(B.mine).op) && o.weeks >= B.own.get(id))) continue;
+      if (o.late) { if (on && (tough || does(id, 'deep', 'kneel', 'over', 'hands')) || o.l.includes('belly') && does(id, 'front', 'situp')) return no('It works the part that was operated on, and this path does not name it.', 'when this goal is reached', 'op'); continue; }
+      const part = o.g ? `You are still in an early part of “${titleOf(o.g)}”, so ` : 'After an operation ';
+      if (on && (T || tough || v.way !== 'move' || does(id, 'over', 'hands', 'weight', 'push', 'pull')) || o.l.includes('belly') && does(id, 'situp', 'brace', 'spine', 'weight', 'front')) return no(o.g ? `${part}the part that heals only does what that part of the path names.` : 'It works the part that was operated on, and that still has to heal.', o.g ? 'when you reach the last part of that goal' : `${o.till || 'three months'} after the operation, or when your surgeon says so`, 'op');
+      if (tough || harsh || does(id, 'brace', 'spine')) return no(`${part}only easy steps${o.g ? '' : ` for the first ${o.till || 'three months'}`}.`, o.g ? 'when you reach the last part of that goal' : `${o.till || 'three months'} after the operation, or when your surgeon says so`, 'op'); }
+    // Something they told me they hurt in the last two weeks, that is no issue of its own.
+    for (const p of B.hurt) if (does(id, 'jar', 'fast', 'max') || tough && p.some(r => worksOn(id, r))) return no('You told me you hurt something less than two weeks ago, so nothing that jars or loads it.', 'after the first two weeks', 'fresh');
+    // On the way back from an injury, in the early parts of that path: no other plan may hurry ahead of it.
+    for (const { g } of B.back) if (g.id !== B.mine?.id && (does(id, 'jar', 'fast', 'max') || (T ? tough : v.hard > 2) && (careOf(g).rest === 'all' || worksOn(id, careOf(g).rest)))) return no(`You are still in an early part of “${titleOf(g)}”, so no jumps, sprints or hard work there yet.`, 'when you reach the last part of that goal', 'back');
+    for (const y of l) { const o = y.o, on = worksOn(id, o.region), sp = spotOf(o);
+      // Any break that still heals: a jump, a fall, a hang or a heavy load shakes it, wherever it is. Ribs and a collarbone also feel every brace, twist and lying on them, a wrist every grip.
+      if (y.b && (does(id, 'jar', 'fast', 'fall', 'hang', 'heavy', 'max') || ARMHALF.includes(o.region) && does(id, 'grip', 'weight', 'hands', 'brace', 'twist', 'side', 'front', 'onbelly', 'push', 'pull') || ['back', 'belly'].includes(o.region) && does(id, 'brace', 'spine', 'twist', 'round', 'situp', 'front', 'weight') || LEGHALF.includes(o.region) && does(id, 'stands', 'kneel', 'toes'))) return no(BONESAY(o), 'once ' + LOOKBONE, 'bone'); if (o.loose) continue;
+      if (y.h && (does(id, 'jar', 'fast', 'heavy', 'fall', 'max') || T && on)) return no(`${HEALED(o)} No jumps, heavy loads or tests with it yet.`, 'after two good weeks of sessions', 'healed');
+      if (y.nv && (half(y, id) && (does(id, 'jar', 'hang', 'heavy', 'weight', 'fast') || T && on) || ['neck', 'back'].includes(o.region) && does(id, 'jar', 'fast', 'heavy', 'hang'))) return no(NERVESAY(o), 'once ' + CHECKED, 'nerve'); if (y.lock && (lockTurns(id) || T && on)) return no(LOCKSAY(o), 'once someone has looked at it', 'lock');
+      if (isGone(o)) { if (y.fr && JARS.includes(o.region) && does(id, 'jar', 'fast')) return no(`Your ${sp} strain is less than two weeks old, even if it feels fine. No jumps or runs yet.`, 'after the first two weeks', 'fresh'); continue; }
+      // Sore, fresh or quick to flare: nothing goes through it with a bang, nothing works it, and nothing works the parts next to it hard.
+      const hot = soreNext(rec, y, id, v, on, no); if (hot) return hot;
+      if (v.lift && (o.hurts || []).some(m => kin(m, v.lift))) return no(`You told me this kind of lift made your ${sp} worse.`, 'once that has calmed down', 'sets'); }
+    return null; };
+  function half(y, id) { return LEGHALF.includes(y.o.region) ? stood(id) || LEGHALF.some(r => worksOn(id, r)) : ARMHALF.some(r => worksOn(id, r)); }
+}
+// What their saved health facts hold back (health.js): one check for issue routines, goal plans, home tests and gym lifts.
+// A rule about one part counts for what loads that part: works it, jars it, or leans, hangs or carries on it. The careful path made for the same thing may name its own steps once their week has come, never a jump, a heavy load or a test.
+const HARSH = ['jar', 'fast', 'heavy', 'fall', 'hang', 'max'], loadsPart = (id, l) => !l?.length || l.some(p => worksOn(id, p) || JARS.includes(p) && does(id, 'jar', 'fast') || ['shoulder', 'arm', 'upback', 'chest', 'neck'].includes(p) && does(id, 'hang', 'hands', 'push', 'pull', 'grip', 'weight') || LEGHALF.includes(p) && stood(id) && does(id, 'heavy', 'fall'));
+function careNo(rec, goal, no, own1) {
+  const R = root.HEALTH?.rules(rec) || []; if (!R.length) return () => null; const g = goal?.goal ? goal : null, C = careOf(g), own = ownOf(g);
+  return (id, v) => { for (const r of R) { if (r.first && !own1) continue; const harsh = does(id, ...HARSH), a = [...r.no].filter(k => !(id === 'walk' && ['sweat', 'long'].includes(k) && !r.no.has('stands')));
+    if (own.has(id) && !harsh && r.weeks >= own.get(id) && (r.goal === g.goal || C?.op && (r.op?.includes(C.op) || r.birth && C.op === 'belly'))) continue;
+    if ((a.length && does(id, ...a) || a.some(k => k.endsWith('+') && v.hard > 1 && does(id, k.slice(0, -1)))) && loadsPart(id, r.part) || r.way && v.way === r.way || r.hard && v.hard > r.hard || r.hardpart && v.hard > r.hardpart && loadsPart(id, r.part)) return no(r.say, r.when, 'care'); } return null; };
+}
+// The same for a lift at the gym. Which lifts jar, and which ones press the breath out of them.
+const BIGLIFT = /deadlift|squat|overhead press|carries|leg press|bench/i, HANGLIFT = /pull-ups|dips/i, LIFTPARTS = { shoulder: /press|dips|pull|raise|row|bench/i, arm: /curl|press|pull|row|dips|raise|bench/i };
+function careLift(rec, n) {
+  return strictest((root.HEALTH?.rules(rec) || []).filter(r => !r.part?.length || r.part.some(p => (LIFTPARTS[p] || LEGLIFT).test(n))).map(r => IMPACT.test(n) && (r.no.has('jar') || r.no.has('fast')) || HANGLIFT.test(n) && r.no.has('hang') || BIGLIFT.test(n) && r.no.has('heavy') && (r.no.has('brace') || r.no.has('spine') || r.hard === 1) ? ['Pause', r.say] : !IMPACT.test(n) && n !== 'Cycling' && r.no.has('heavy') ? ['Change', `${r.say} Go light, and breathe out as you lift.`] : null));
+}
+// A move done with one arm or leg only (ONE in knowledge.js) has nothing to do with a sore place on the other side. These still load both: both hands hold the stick, the other thumb does the pressing, and rolling on the floor leans on both arms.
+const PAIRED = ['shoulder', 'arm', 'hip', 'thigh', 'knee', 'shin'], BOTH = { stick_turnout: ['shoulder', 'arm'], thumb_traps: ['shoulder', 'arm'], forearm_press: ['shoulder', 'arm'], roll_thigh: ['shoulder', 'arm'], roll_hamstring: ['shoulder', 'arm'], roll_calf: ['shoulder', 'arm'] };
+const otherSide = (id, o, c) => !!c && ['left', 'right'].includes(c.side) && ['left', 'right'].includes(o.side) && o.side !== c.side && PAIRED.includes(o.region) && !!K.ONE?.has(id) && !BOTH[id]?.includes(o.region);
+// A sore neighbour: one rule for issue routines and goal plans, so two pages never disagree about the same exercise on the same day. Nothing goes through a sore, fresh or touchy place with a bang, nothing works it, nothing works the parts next to it hard, and nothing goes into what sets it off. Only a move that is not hard and that the own rules of that place have nothing against stays, while the place is calm.
+function soreNext(rec, y, id, v, on, no) {
+  const o = y.o, sp = spotOf(o), pain = +(window.MEM?.lastGiven?.(rec, o)?.n ?? o.scores?.at(-1)?.pain ?? 0) || 0, young = y.fr || o.a?.since === 'new', hot = y.fr || y.t === 'high' || pain >= 5, tillHot = y.fr ? 'after the first two weeks' : 'when it has calmed down', T = isTest(id);
+  if ((hot || young) && (JARS.includes(o.region) || on) && does(id, 'jar', 'fast')) return no(`Jumps and runs go through your ${sp}, and that is ${y.fr || young ? 'still fresh' : 'sore or quick to flare right now'}.`, tillHot, 'hot');
+  if (hot && on && (v.hard > 1 || T || does(id, 'hang', 'heavy'))) return no(`It works your ${sp}, and that is ${y.fr ? 'still fresh' : 'sore or quick to flare right now'}.`, tillHot, 'hot');
+  if (hot && v.hard > 2 && NEXTTO[o.region]?.some(r => worksOn(id, r))) return no(`It works the parts next to your ${sp} hard, and that is ${y.fr ? 'still fresh' : 'sore right now'}.`, tillHot, 'hot');
+  if (on && !hot && !T && v.hard < 3 && MV[id] && y.gate && !y.gate(id)) return null; const mild = y.t === 'low' && pain < 3 && !on && !does(id, 'heavy', 'jar'), k = !mild && soreOf(o).find(k => setsOff(o, k).some(a => acts(id).has(a)) || T && on && v.hits.includes(k));
+  return k ? no(`It goes into what sets off your ${sp}: ${wordOf(o, k)}.`, 'once that eases', 'sets') : null;
+}
+function others(c, rec, goal) {
   const l = (rec.complaints || []).filter(o => o.id !== c?.id).map(o => { const x = ctx(o, rec), b = boneOpen(o, rec), h = !b && healing(o, rec); const fr = !!fresh(x); if (isGone(o)) return b || h || fr ? { o, b, h, fr } : null; return { o, b, h, t: x.t, nv: !nerveSeen(x) && !!nerve(x), lock: lockSign(x), fr, gate: gates(o, rec, x, undefined, true) }; }).filter(Boolean).concat(looseBones(rec).map(o => ({ o, b: true }))).sort((a, b) => !!b.b - !!a.b || !!b.nv - !!a.nv);
-  const no = (say, when, k) => ({ say, when, k }), half = (y, id) => LEGHALF.includes(y.o.region) ? STAND.has(id) || LEGHALF.some(r => worksOn(id, r)) : !['back', 'hip', 'thigh', 'knee', 'shin'].some(r => MV[id].r?.includes(r)) || id === 'hip_hinge';
-  const f = id => { const v = MV[id]; if (!v) return null; const warn = rec.stop && !rec.stop.cleared; if (rec.limits && limitNo(rec, id)) return no(LIMSAY, 'once they lift your limits', 'limits');
+  const no = (say, when, k) => ({ say, when, k }), half = (y, id) => LEGHALF.includes(y.o.region) ? stood(id) || LEGHALF.some(r => worksOn(id, r)) : !MV[id] ? ARMHALF.some(r => worksOn(id, r)) : !['back', 'hip', 'thigh', 'knee', 'shin'].some(r => MV[id].r?.includes(r)) || id === 'hip_hinge', more = c ? null : goalRules(rec, goal, l, no), care = careNo(rec, goal, no, !!c);
+  const f = id => { const v = ALL[id]; if (!v) return no('I have no safety rules for this one yet, so I leave it out.', '', 'unknown'); const warn = rec.stop && !rec.stop.cleared; if (rec.limits && (limitNo(rec, id, goal) || goal && rec.limits.no?.includes('none'))) return no(LIMSAY, 'once they lift your limits', 'limits'); const told = care(id, v); if (told) return told; if (!c && v.way === 'press' && rec.nopress === 'yes') return no('You told me something makes hard pressing risky for you.', 'once a doctor or pharmacist says it is fine', 'press');
     if (!c && ROUNDS.has(id) && window.MEM?.risksOf && ['bones', 'steroid'].some(k => window.MEM.risksOf(rec)[k])) return no(FRAILNO, FRAILTILL, 'frail');
     if (!c && warn && v.hard > 1) return no(`Too much while ${warnFrom(rec)} is still open.`, WARNTILL, 'warn'); if (!c && ['press', 'stretch'].includes(v.way) && warned(rec, id)) return no(WARNNO(rec), WARNTILL, 'warn'); if (!c && rec.limits && v.hard > 1) return no('Too much for the limits you were given.', 'once they lift your limits', 'limits');
-    for (const y of l) { const o = y.o, on = worksOn(id, o.region);
+    for (const y of l) { const o = y.o, far = otherSide(id, o, c), on = !far && worksOn(id, o.region);
       if (y.b && boneStops(id, o)) return no(BONESAY(o), 'once ' + LOOKBONE, 'bone'); if (o.loose) continue;
-      if (y.h && (STAND.has(id) || on) && v.hard > 1) return no(`${HEALED(o)} One easy step at a time.`, 'after two good weeks of sessions', 'healed');
-      if (y.lock && LOCKNO.has(id)) return no(LOCKSAY(o), 'once someone has looked at it', 'lock');
-      if (y.nv && half(y, id) && (v.hard > 1 && ['load', 'hold'].includes(v.way) || on && ['press', 'stretch'].includes(v.way) || id === 'wall_sit')) return no(NERVESAY(o), 'once ' + CHECKED, 'nerve');
-      if (y.fr && on && (['load', 'stretch', 'press'].includes(v.way) || STAND.has(id) && v.way === 'hold' || leans(id, o))) return no(isGone(o) ? `Your ${spotOf(o)} strain is less than two weeks old, even if it feels fine. Nothing that loads, pulls or presses on it.` : `Your ${spotOf(o)} has a fresh strain. Nothing that loads, pulls or presses on it.`, 'after the first two weeks', 'fresh');
+      if (y.h && (stood(id) || on) && v.hard > 1) return no(`${HEALED(o)} One easy step at a time.`, 'after two good weeks of sessions', 'healed');
+      if (y.lock && (LOCKNO.has(id) || !MV[id] && lockTurns(id))) return no(LOCKSAY(o), 'once someone has looked at it', 'lock');
+      if (y.nv && half(y, id) && (v.hard > 1 && (!MV[id] || ['load', 'hold'].includes(v.way)) || on && ['press', 'stretch'].includes(v.way) || id === 'wall_sit')) return no(NERVESAY(o), 'once ' + CHECKED, 'nerve');
+      if (y.fr && on && (['load', 'stretch', 'press'].includes(v.way) || stood(id) && v.way === 'hold' || leans(id, o))) return no(isGone(o) ? `Your ${spotOf(o)} strain is less than two weeks old, even if it feels fine. Nothing that loads, pulls or presses on it.` : `Your ${spotOf(o)} has a fresh strain. Nothing that loads, pulls or presses on it.`, 'after the first two weeks', 'fresh');
       if (isGone(o)) continue;
       if (y.t === 'high' && on && leans(id, o)) return no(dunno(o) ? `I don’t know yet how your ${spotOf(o)} reacts, and this one leans on it.` : `Your ${spotOf(o)} flares easily, and this one leans on it.`, 'when it has calmed down', 'other');
-      const g = on && y.gate(id); if (g && g !== true && !g.soft && !g.pick) return no(g.say === 'A step too hard for now.' ? `Too hard for your ${spotOf(o)} for now.` : warn ? g.say : /^A step too hard /.test(g.say) ? g.say.replace('too hard', `too hard for your ${spotOf(o)}`) : `Your ${spotOf(o)} has a say too. ${g.say}`, g.when, warn ? 'warn' : 'other'); }
-    return null; };
+      const g = on && y.gate(id); if (g && g !== true && !g.soft && !g.pick) return no(g.say === 'A step too hard for now.' ? `Too hard for your ${spotOf(o)} for now.` : warn ? g.say : /^A step too hard /.test(g.say) ? g.say.replace('too hard', `too hard for your ${spotOf(o)}`) : `Your ${spotOf(o)} has a say too. ${g.say}`, g.when, warn ? 'warn' : 'other');
+      const hot = c && !far && soreNext(rec, y, id, v, on, no); if (hot) return hot; }
+    return more && (goal || !MV[id]) ? more(id, v) : null; };
   // the same for the lifts they do at the gym
-  f.lift = n => strictest(l.map(y => { const o = y.o, leg = LEGLIFT.test(n);
+  f.lift = n => strictest([careLift(rec, n)].concat(l.map(y => { const o = y.o, leg = LEGLIFT.test(n);
     if (y.b && (['arm', 'shoulder'].includes(o.region) ? touches(o, n) : leg || o.loose && touches(o, n))) return ['Pause', BONESAY(o)]; if (o.loose) return null; const h = y.h && leg && (IMPACT.test(n) ? ['Pause', `${HEALED(o)} Go back to running and jumping only the way they told you.`] : ['Change', `${HEALED(o)} Go light, and follow any limits they gave you.`]); const strain = y.fr && touches(o, n) && ['Pause', isGone(o) ? `Your ${spotOf(o)} strain is less than two weeks old. Give it the first two weeks.` : `Your ${spotOf(o)} has a fresh strain. Give it the first two weeks.`]; if (isGone(o) || h && h[0] === 'Pause') return strictest([h, strain]);
     if (y.lock && LOCKLIFT.test(n)) return ['Pause', LOCKSAY(o)];
     const same = LEGHALF.includes(o.region) ? leg || /row|curl|press/i.test(n) && /leg|bent/i.test(n) : !leg || /deadlift|carries/i.test(n); if (y.nv && same && n !== 'Cycling') return ['Pause', NERVESAY(o)];
-    if (strain) return strain; const own = ownLift(o, y.t, n); return strictest([h, own]); }));
+    if (strain) return strain; const own = ownLift(o, y.t, n); return strictest([h, own]); })));
   f.list = l; return f;
 }
 // Which gym lifts a spot has to work in, beyond the short list shown for it: carrying loads the grip, the back and the belly, pull-ups and sprints brace the belly, and a bench press is a chest press.
@@ -577,7 +708,7 @@ const offFeet = rec => limitsOf(rec).some(k => ['leg', 'stand'].includes(k)) || 
 const seated = (rec, e) => e?.setup && rec && MAYSIT.test([e.setup].flat().join(' ')) && offFeet(rec) ? { ...e, setup: [].concat(e.setup).map(t => t.replace(/\b(Sit or stand|Stand or sit)\b( tall)?/, 'Sit$2 on a chair')) } : e;
 // What rules a move out for this person today. Returns null when it is fine, true when it has nothing to do with their spot. soft: a reason to pick something else, not a reason to stop.
 // May this person do this move for this issue today? The same rules as for a plan.
-const mayDo = (id, c, rec) => c ? gates(c, rec, ctx(c, rec))(id) === null : !others(null, rec)(id);
+const mayDo = (id, c, rec) => c ? gates(c, rec, ctx(c, rec))(id) === null : !others(null, rec, 1)(id);
 function gates(c, rec, x, mine = triesFor(c, rec).map(t => ({ t, v: verdict(t) })), solo) {
   const has = x.has, prefs = rec.prefs || {}, nv = !!nerve(x), fr = !!fresh(x), L = level(c, rec, x, mine), sore = new Set(soreOf(c)), zone = (c.zones || []).join(' '), front = c.region === 'thigh' && /\bquad/.test(zone) && !/hamstring/.test(zone), back = c.region === 'thigh' && /hamstring/.test(zone) && !/\bquad/.test(zone);
   const spent = new Set(mine.filter(y => y.t.moves && y.v.k === 'failed').flatMap(y => y.t.moves)), felt = {}, badAt = {}; for (const s of rec.sessions) for (const r of s.res.filter(r => !r.by)) { (felt[r.id] ||= []).push(r.felt); if (r.felt === 'bad') badAt[r.id] = s.at.slice(0, 10); }
@@ -586,7 +717,7 @@ function gates(c, rec, x, mine = triesFor(c, rec).map(t => ({ t, v: verdict(t) }
   const isSo = k => has.has(k) || (k === 'feel.tingling or numb' || k === 'where.tingle') && (has.has('hand.numb') || has.has('hand.weak')) || k === 'where.far' && has.has('hand.far');
   const frail = !!window.MEM?.risksOf && ['bones', 'steroid'].some(k => window.MEM.risksOf(rec)[k]);
   const gate = id => {
-    const v = MV[id], m = K.MOVES[id], no = (say, when, late) => ({ say, when, late }); if (armOff && !solo) return true; if (sorebone) return no(c.boneOf ? BONESAY(c) : 'That sore spot on the bone comes first.', 'once ' + LOOKBONE); if (nvOpen && id === 'wall_sit') return no('It works the leg hard, and a nerve may be involved.', 'once ' + CHECKED);
+    const v = ALL[id], m = K.MOVES[id] || {}, no = (say, when, late) => ({ say, when, late }); if (armOff && !solo) return true; if (sorebone) return no(c.boneOf ? BONESAY(c) : 'That sore spot on the bone comes first.', 'once ' + LOOKBONE); if (nvOpen && id === 'wall_sit') return no('It works the leg hard, and a nerve may be involved.', 'once ' + CHECKED);
     if (v.only && !v.only.some(isSo) || front && SIDEOF.back.includes(id) || back && SIDEOF.front.includes(id)) return true;
     if ((prefs.avoid || []).includes(id)) return { ...no('You asked me to leave it out.'), pick: 1 };
     const y = named(id, mine); if (y?.t.result === 'worse') return no(`You told me ${y.t.what.toLowerCase()} made it worse.`, 'only if the rest feels easy, and lighter'); if (y?.v.k === 'failed') return { ...no(`You gave ${y.t.what.toLowerCase()} a fair try and nothing changed.`), soft: 1 };
@@ -594,7 +725,7 @@ function gates(c, rec, x, mine = triesFor(c, rec).map(t => ({ t, v: verdict(t) }
     if (frail && ROUNDS.has(id)) return no(FRAILNO, FRAILTILL);
     if (rec.health === 'limit' && id !== 'walk') return no('A doctor limits your exercise.', 'once they say more is fine');
     if (v.way === 'press' && rec.nopress === 'yes') return no('You told me something makes hard pressing risky for you.', 'once a doctor or pharmacist says it is fine');
-    if (m.need && (prefs.noKit && window.MEM?.owns(rec, m.need) !== true || window.MEM?.owns(rec, m.need) === false)) return { ...no(`It needs a ${m.need}, and you told me you have ${prefs.noKit ? 'no equipment' : 'none'}.`), pick: 1 };
+    if (m.need && window.MEM?.hasKit(rec, m.need) === false) return { ...no(`It needs a ${m.need}, and you told me you have ${prefs.noKit ? 'no equipment' : 'none'}.`), pick: 1 };
     if (['press', 'stretch'].includes(v.way) && warned(rec, id)) return no(WARNNO(rec), WARNTILL);
     const wide = rest(id); if (wide) return wide;
     if (['press', 'stretch'].includes(v.way) && nv) return no('Something may be irritating a nerve, so no long holds or hard pressure for now.', 'when that has settled');
@@ -814,5 +945,5 @@ function readAnswer(t, k, text) {
 const setOff = l => { const w = l.filter(f => f.t.startsWith('it is set off by ')), r = l.filter(f => !w.includes(f)); return [...(w.length ? ['it is set off by ' + and(w.map(f => f.t.slice(17)))] : []), ...r.map(f => f.t)]; };
 // "Running made it worse": something they do, not a treatment they tried.
 const DOES = ['Running', 'Sprinting', 'Jumping', 'Cycling', 'Shrugs and heavy carries'], hearHurts = text => text.split(/(?<=[.!?\n])\s+|\n+|,\s*|\b(?:but|and then|although|though)\b/i).flatMap(p => p && !NOTME.test(p) && !/\?\s*$/.test(p) && !/\b(did(n['’]?t| not)|does(n['’]?t| not)|never|don['’]?t) (make|flare|hurt|aggravate)/i.test(p) && howWent(p).result === 'worse' ? DOES.filter(n => LIFTRE[n].test(p)) : []);
-root.WHY = { noTest, limMiss, offFeet, seated, onFeet, boneAt, looseBones, boneStops, mayDo, limName, LIMWAY, limitsOpen, readLimits, limitEnd, limitsOf, limitNo, guards: (c, rec) => guards(c, rec), worksOn, lockOpen, lockSay: LOCKSAY, signsOf: (c, rec) => signsOf({ c, has: K.clues(c, rec) }), hadBreak, healing, stillThere, setOff, boneWait, boneOpen, boneSign: (c, rec) => boneSign({ c, rec, has: K.clues(c, rec) }), nerveSign: (c, rec) => !!nerve({ c, has: K.clues(c, rec) }), boneSay: BONESAY, nerveSay: NERVESAY, spotOf, spotAt, others, pause, daysAgo, nerveOpen, goodWeeks, held, hearHurts, STAND, testOk, didIt, trains, saysTrains, levelOf, sameSide, plainFirst, WAYS, ROLES, RANK, GRADES, STUDY, TRY, TRYWAYS, TRYQ, RESULTS, RULES, told, weigh, pros, cons, headline, versus, nextQ, worth, skipped, moved, flips, trail, choose, lifts, verdict, tryNext, tryLine, triesFor, learned, unknown, own, hearTries, readAnswer, whoDid, namedIn, FAIR, and };
+root.WHY = { afterBreak, justBack, sinceBreak, AWAY, placesIn, eatsSaid, bodyOf, recordOf: id => ALL[id] || null, does, noTest, limMiss, offFeet, seated, onFeet, boneAt, looseBones, boneStops, mayDo, limName, LIMWAY, limitsOpen, readLimits, limitEnd, limitsOf, limitNo, guards: (c, rec) => guards(c, rec), worksOn, lockOpen, lockSay: LOCKSAY, signsOf: (c, rec) => signsOf({ c, has: K.clues(c, rec) }), hadBreak, healing, stillThere, setOff, boneWait, boneOpen, boneSign: (c, rec) => boneSign({ c, rec, has: K.clues(c, rec) }), nerveSign: (c, rec) => !!nerve({ c, has: K.clues(c, rec) }), boneSay: BONESAY, nerveSay: NERVESAY, spotOf, spotAt, others, pause, daysAgo, nerveOpen, goodWeeks, held, hearHurts, STAND, testOk, didIt, trains, saysTrains, levelOf, sameSide, plainFirst, WAYS, ROLES, RANK, GRADES, STUDY, TRY, TRYWAYS, TRYQ, RESULTS, RULES, told, weigh, pros, cons, headline, versus, nextQ, worth, skipped, moved, flips, trail, choose, lifts, verdict, tryNext, tryLine, triesFor, learned, unknown, own, hearTries, readAnswer, whoDid, namedIn, FAIR, and };
 })(typeof window !== 'undefined' ? window : globalThis);

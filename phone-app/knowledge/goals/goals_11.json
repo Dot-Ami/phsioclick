@@ -1,1555 +1,1921 @@
 [
- {
-  "id": "g_floor_up",
-  "n": "Get up from the floor with ease",
-  "group": "daily",
-  "scope": [
-   "mus:vastus_lateralis",
-   "mus:vastus_medialis",
-   "mus:vastus_intermedius",
-   "mus:rectus_femoris",
-   "mus:gluteus_maximus",
-   "mus:rectus_abdominis",
-   "mus:external_abdominal_oblique",
-   "mus:internal_abdominal_oblique",
-   "mus:transversus_abdominis",
-   "mus:long_head_of_triceps_brachii",
-   "mus:lateral_head_of_triceps_brachii",
-   "mus:medial_head_of_triceps_brachii",
-   "jnt:hip",
-   "jnt:knee"
-  ],
-  "for": "adults who need furniture to get up",
-  "needs": [
-   [
-    "s.kneeext",
-    2,
-    0.9
-   ],
-   [
-    "s.hipext",
-    2,
-    0.7
-   ],
-   [
-    "m.hipflex",
-    2,
-    0.5
-   ],
-   [
-    "b.moving",
-    2,
-    0.6
-   ],
-   [
-    "s.push",
-    1,
-    0.4
-   ],
-   [
-    "m.kneebend",
-    1,
-    0.4
-   ]
-  ],
-  "sign": "Down and up again with one hand or none, 3 times in a row",
-  "weeks": [
-   4,
-   16
-  ],
-  "path": [
-   {
-    "n": "With a chair",
-    "aim": "Practise next to a firm chair, 3 times a day",
-    "weeks": 3,
-    "ex": [
-     "sit_to_stand",
-     "wall_press",
-     "step_up",
-     "glute_bridge"
-    ]
-   },
-   {
-    "n": "Half kneel",
-    "aim": "Up from one knee, 3 sets of 5 a side, on a cushion",
-    "weeks": 4,
-    "ex": [
-     "split_squat",
-     "rock_back",
-     "push_up_incline",
-     "hip_hinge"
-    ]
-   },
-   {
-    "n": "No hands",
-    "aim": "3 sets of 3, slow both ways",
-    "weeks": 5,
-    "ex": [
-     "reverse_lunge",
-     "goblet_squat",
-     "deep_squat_hold",
-     "plank"
-    ]
-   }
-  ],
-  "dose": "Daily practice, strength twice a week",
-  "mistakes": [
-   "Practising alone if you have fallen lately",
-   "Hard floor under a sore knee"
-  ],
-  "stirs": [
-   [
-    "cond:patellofemoral pain",
-    1.3
-   ],
-   [
-    "cond:prepatellar bursitis",
-    1.3
-   ],
-   [
-    "cond:knee osteoarthritis",
-    1.2
-   ]
-  ],
-  "helps": [
-   "falls and what comes after",
-   "playing with children"
-  ],
-  "ev": "moderate",
-  "src": [
-   [
-    "Are interventions effective in improving the ability of older adults to rise from the floor independently? A mixed method systematic review, 2020",
-    "https://pubmed.ncbi.nlm.nih.gov/30512983/"
-   ],
-   [
-    "Ability to sit and rise from the floor as a predictor of all-cause mortality, 2014",
-    "https://pubmed.ncbi.nlm.nih.gov/23242910/"
-   ],
-   [
-    "Sitting-rising test scores predict natural and cardiovascular causes of deaths in middle-aged and older men and women, 2026",
-    "https://pubmed.ncbi.nlm.nih.gov/40569873/"
-   ]
-  ]
- },
- {
-  "id": "g_chair_low",
-  "n": "Stand up from a low sofa without hands",
-  "group": "daily",
-  "scope": [
-   "mus:vastus_lateralis",
-   "mus:vastus_medialis",
-   "mus:vastus_intermedius",
-   "mus:rectus_femoris",
-   "mus:gluteus_maximus"
-  ],
-  "for": "older adults and anyone weak after illness",
-  "needs": [
-   [
-    "s.kneeext",
-    1,
-    1.0
-   ],
-   [
-    "s.hipext",
-    1,
-    0.6
-   ],
-   [
-    "b.moving",
-    1,
-    0.4
-   ],
-   [
-    "k.hinge",
-    1,
-    0.3
-   ]
-  ],
-  "sign": "5 stands from knee height, arms crossed, under 12 seconds",
-  "weeks": [
-   4,
-   12
-  ],
-  "path": [
-   {
-    "n": "High seat",
-    "aim": "Add cushions, 3 sets of 8",
-    "weeks": 3,
-    "ex": [
-     "sit_to_stand",
-     "chair_extension"
-    ]
-   },
-   {
-    "n": "Normal chair",
-    "aim": "3 sets of 10, lower for 3 seconds",
-    "weeks": 4,
-    "ex": [
-     "sit_to_stand",
-     "glute_bridge",
-     "heel_hold"
-    ]
-   },
-   {
-    "n": "Low seat",
-    "aim": "3 sets of 8, then hold 2 to 5 kg",
-    "weeks": 4,
-    "ex": [
-     "goblet_squat",
-     "step_up",
-     "calf_raise"
-    ]
-   }
-  ],
-  "dose": "3 to 4 times a week",
-  "mistakes": [
-   "Falling into the chair",
-   "Feet too far forward"
-  ],
-  "stirs": [
-   [
-    "cond:knee osteoarthritis",
-    1.2
-   ],
-   [
-    "cond:patellofemoral pain",
-    1.2
-   ]
-  ],
-  "helps": [
-   "stairs, toilet, car"
-  ],
-  "ev": "strong",
-  "src": [
-   [
-    "A 30-s chair-stand test as a measure of lower body strength in community-residing older adults, 1999",
-    "https://pubmed.ncbi.nlm.nih.gov/10380242/"
-   ],
-   [
-    "International Exercise Recommendations in Older Adults (ICFSR): Expert Consensus Guidelines, 2021",
-    "https://pubmed.ncbi.nlm.nih.gov/34409961/"
-   ],
-   [
-    "Comparison of Power Training vs Traditional Strength Training on Physical Function in Older Adults: A Systematic Review and Meta-analysis, 2022",
-    "https://pubmed.ncbi.nlm.nih.gov/35544136/"
-   ]
-  ]
- },
- {
-  "id": "g_no_falls",
-  "n": "Stay on my feet after 65",
-  "group": "daily",
-  "scope": [
-   "mus:gluteus_medius",
-   "mus:gluteus_minimus",
-   "mus:gluteus_maximus",
-   "mus:vastus_lateralis",
-   "mus:vastus_medialis",
-   "mus:vastus_intermedius",
-   "mus:rectus_femoris",
-   "mus:soleus",
-   "mus:medial_head_of_gastrocnemius",
-   "mus:lateral_head_of_gastrocnemius",
-   "mus:tibialis_anterior",
-   "mus:tibialis_posterior",
-   "mus:fibularis_longus",
-   "mus:fibularis_brevis",
-   "sys:balance"
-  ],
-  "for": "adults over 65, above all after a fall. Two falls in a year? See a doctor too",
-  "needs": [
-   [
-    "b.single",
-    2,
-    1.0
-   ],
-   [
-    "b.moving",
-    2,
-    1.0
-   ],
-   [
-    "s.kneeext",
-    2,
-    0.7
-   ],
-   [
-    "s.hipabd",
-    2,
-    0.5
-   ],
-   [
-    "s.calf",
-    2,
-    0.5
-   ]
-  ],
-  "sign": "30 seconds on one leg near a wall and a year without a fall",
-  "weeks": [
-   8,
-   30
-  ],
-  "path": [
-   {
-    "n": "Safe start",
-    "aim": "Next to a kitchen counter, 15 minutes, 3 days",
-    "weeks": 4,
-    "ex": [
-     "sit_to_stand",
-     "calf_raise",
-     "balance",
-     "side_leg_raise"
-    ]
-   },
-   {
-    "n": "Move the challenge",
-    "aim": "Steps to all sides, turns, heel to toe walking",
-    "weeks": 8,
-    "ex": [
-     "step_up",
-     "balance",
-     "toe_raise",
-     "band_walk"
-    ]
-   },
-   {
-    "n": "Keep on",
-    "aim": "3 hours a week in all, tai chi or a group counts",
-    "weeks": 12,
-    "ex": [
-     "single_leg_calf_raise",
-     "side_lunge",
-     "goblet_squat",
-     "walk"
-    ]
-   }
-  ],
-  "dose": "3 hours a week in total, for good",
-  "mistakes": [
-   "Only sitting exercises",
-   "Stopping after 8 weeks",
-   "Old glasses, loose rugs, dim light"
-  ],
-  "stirs": [
-   [
-    "cond:low back pain",
-    1.1
-   ]
-  ],
-  "helps": [
-   "confidence",
-   "broken bones"
-  ],
-  "ev": "strong",
-  "src": [
-   [
-    "Exercise for preventing falls in older people living in the community, 2019",
-    "https://pubmed.ncbi.nlm.nih.gov/30703272/"
-   ],
-   [
-    "Tai Chi for fall prevention and balance improvement in older adults: a systematic review and meta-analysis of randomized controlled trials, 2023",
-    "https://pubmed.ncbi.nlm.nih.gov/37736087/"
-   ]
-  ]
- },
- {
-  "id": "g_walk_fast_old",
-  "n": "Walk fast enough for the crossing",
-  "group": "daily",
-  "scope": [
-   "mus:soleus",
-   "mus:medial_head_of_gastrocnemius",
-   "mus:lateral_head_of_gastrocnemius",
-   "mus:gluteus_maximus",
-   "mus:psoas_major",
-   "mus:iliacus",
-   "mus:rectus_femoris",
-   "mus:vastus_lateralis",
-   "mus:vastus_medialis",
-   "mus:vastus_intermedius"
-  ],
-  "for": "older adults who feel slow",
-  "needs": [
-   [
-    "a.base",
-    1,
-    0.7
-   ],
-   [
-    "s.calf",
-    2,
-    0.8
-   ],
-   [
-    "p.jump",
-    1,
-    0.5
-   ],
-   [
-    "s.hipflex",
-    2,
-    0.4
-   ],
-   [
-    "s.hipext",
-    2,
-    0.5
-   ],
-   [
-    "b.moving",
-    1,
-    0.5
-   ]
-  ],
-  "sign": "1.2 meters a second: 10 meters in just over 8 seconds",
-  "weeks": [
-   6,
-   16
-  ],
-  "path": [
-   {
-    "n": "Strong calves and hips",
-    "aim": "3 days, 3 sets of 10",
-    "weeks": 4,
-    "ex": [
-     "calf_raise",
-     "sit_to_stand",
-     "standing_march",
-     "glute_bridge"
-    ]
-   },
-   {
-    "n": "Quick up",
-    "aim": "Push up fast, down slow, 3 sets of 8",
-    "weeks": 4,
-    "ex": [
-     "step_up",
-     "calf_raise",
-     "sit_to_stand",
-     "high_knees"
-    ]
-   },
-   {
-    "n": "Fast bits",
-    "aim": "6 to 10 times 30 seconds brisk in each walk",
-    "weeks": 4,
-    "ex": [
-     "walk",
-     "step_up",
-     "single_leg_calf_raise"
-    ]
-   }
-  ],
-  "dose": "3 days strength, walk most days",
-  "mistakes": [
-   "Long slow walks only"
-  ],
-  "stirs": [
-   [
-    "cond:achilles tendinopathy",
-    1.2
-   ],
-   [
-    "cond:plantar heel pain",
-    1.2
-   ]
-  ],
-  "helps": [
-   "independence",
-   "heart"
-  ],
-  "ev": "moderate",
-  "src": [
-   [
-    "Gait speed and survival in older adults, 2011",
-    "https://pubmed.ncbi.nlm.nih.gov/21205966/"
-   ],
-   [
-    "Comparison of Power Training vs Traditional Strength Training on Physical Function in Older Adults: A Systematic Review and Meta-analysis, 2022",
-    "https://pubmed.ncbi.nlm.nih.gov/35544136/"
-   ],
-   [
-    "Comfortable and maximum walking speed of adults aged 20-79 years: reference values and determinants, 1997",
-    "https://pubmed.ncbi.nlm.nih.gov/9143432/"
-   ]
-  ]
- },
- {
-  "id": "g_independent_80",
-  "n": "Look after myself at 80",
-  "group": "daily",
-  "scope": [
-   "mus:vastus_lateralis",
-   "mus:vastus_medialis",
-   "mus:vastus_intermedius",
-   "mus:rectus_femoris",
-   "mus:gluteus_maximus",
-   "mus:flexor_digitorum_profundus",
-   "mus:humero_ulnar_head_of_flexor_digitorum_superficialis",
-   "mus:flexor_pollicis_longus",
-   "mus:iliocostalis_lumborum",
-   "mus:longissimus_thoracis",
-   "mus:multifidus_lumborum",
-   "mus:quadratus_lumborum",
-   "mus:soleus",
-   "mus:medial_head_of_gastrocnemius",
-   "mus:lateral_head_of_gastrocnemius",
-   "sys:balance"
-  ],
-  "for": "anyone from 50 on who plans ahead",
-  "needs": [
-   [
-    "s.kneeext",
-    2,
-    0.9
-   ],
-   [
-    "s.grip",
-    2,
-    0.7
-   ],
-   [
-    "b.single",
-    2,
-    0.7
-   ],
-   [
-    "a.base",
-    2,
-    0.8
-   ],
-   [
-    "c.muscle",
-    2,
-    0.6
-   ],
-   [
-    "t.bone",
-    2,
-    0.5
-   ],
-   [
-    "m.overhead",
-    1,
-    0.3
-   ]
-  ],
-  "sign": "You pass four home checks: chair stands, one-leg stand, grip and a 6-minute walk",
-  "weeks": [
-   12,
-   52
-  ],
-  "path": [
-   {
-    "n": "Test and start",
-    "aim": "Do the four checks, train your two lowest",
-    "weeks": 4,
-    "ex": [
-     "sit_to_stand",
-     "dead_hang",
-     "balance",
-     "walk"
-    ]
-   },
-   {
-    "n": "Get strong",
-    "aim": "2 days, 3 sets of 8",
-    "weeks": 12,
-    "ex": [
-     "deadlift",
-     "step_up",
-     "one_arm_row",
-     "overhead_press",
-     "farmer_carry"
-    ]
-   },
-   {
-    "n": "Keep it broad",
-    "aim": "2 strength days, some balance, some fast work, daily walks",
-    "weeks": 26,
-    "ex": [
-     "goblet_squat",
-     "calf_raise",
-     "suitcase_carry",
-     "pogo_hops"
-    ]
-   }
-  ],
-  "dose": "2 strength days a week for life, 7,000 steps on most days",
-  "mistakes": [
-   "Taking it easy because of age",
-   "Too little protein"
-  ],
-  "stirs": [
-   [
-    "cond:knee osteoarthritis",
-    1.1
-   ],
-   [
-    "cond:subacromial shoulder pain",
-    1.1
-   ]
-  ],
-  "helps": [
-   "falls, sugar, heart and mind"
-  ],
-  "ev": "strong",
-  "src": [
-   [
-    "International Exercise Recommendations in Older Adults (ICFSR): Expert Consensus Guidelines, 2021",
-    "https://pubmed.ncbi.nlm.nih.gov/34409961/"
-   ],
-   [
-    "Development and validation of criterion-referenced clinically relevant fitness standards for maintaining physical independence in later years, 2013",
-    "https://pubmed.ncbi.nlm.nih.gov/22613940/"
-   ],
-   [
-    "Evidence-based recommendations for optimal dietary protein intake in older people: a position paper from the PROT-AGE Study Group, 2013",
-    "https://pubmed.ncbi.nlm.nih.gov/23867520/"
-   ]
-  ]
- },
- {
-  "id": "g_bones_strong",
-  "n": "Keep my bones strong",
-  "group": "daily",
-  "scope": [
-   "sys:bone",
-   "mus:gluteus_maximus",
-   "mus:vastus_lateralis",
-   "mus:vastus_medialis",
-   "mus:vastus_intermedius",
-   "mus:rectus_femoris",
-   "mus:iliocostalis_lumborum",
-   "mus:longissimus_thoracis",
-   "mus:multifidus_lumborum",
-   "mus:quadratus_lumborum"
-  ],
-  "for": "adults with thinning bones or early menopause. With known osteoporosis or an earlier spine break, start with a trained coach",
-  "needs": [
-   [
-    "t.bone",
-    2,
-    1.0
-   ],
-   [
-    "s.trunkext",
-    2,
-    0.6
-   ],
-   [
-    "s.hipext",
-    2,
-    0.7
-   ],
-   [
-    "t.impact",
-    1,
-    0.5
-   ],
-   [
-    "r.fuel",
-    2,
-    0.5
-   ],
-   [
-    "b.single",
-    2,
-    0.5
-   ]
-  ],
-  "sign": "Bone scan steady or better after a year, and no fall",
-  "weeks": [
-   26,
-   78
-  ],
-  "path": [
-   {
-    "n": "Learn to lift",
-    "aim": "2 days, light, good form",
-    "weeks": 6,
-    "ex": [
-     "hip_hinge",
-     "goblet_squat",
-     "overhead_press",
-     "calf_raise"
-    ]
-   },
-   {
-    "n": "Heavy",
-    "aim": "2 days, 5 sets of 5, hard but clean",
-    "weeks": 16,
-    "ex": [
-     "deadlift",
-     "squat",
-     "overhead_press",
-     "one_arm_row"
-    ]
-   },
-   {
-    "n": "Add impact",
-    "aim": "10 to 50 firm stamps or small hops, 3 days, if cleared",
-    "weeks": 20,
-    "ex": [
-     "pogo_hops",
-     "deadlift",
-     "barbell_squat",
-     "back_extension"
-    ]
-   }
-  ],
-  "dose": "2 days a week, 30 to 45 minutes, plus protein, calcium and vitamin D from food or on advice",
-  "mistakes": [
-   "Walking only",
-   "Loaded forward bends with thin spine bones"
-  ],
-  "stirs": [
-   [
-    "cond:low back pain",
-    1.1
-   ],
-   [
-    "cond:gluteal tendinopathy",
-    1.1
-   ]
-  ],
-  "helps": [
-   "fewer falls, taller posture"
-  ],
-  "ev": "moderate",
-  "src": [
-   [
-    "High-Intensity Resistance and Impact Training Improves Bone Mineral Density and Physical Function in Postmenopausal Women With Osteopenia and Osteoporosis: The LIFTMOR Randomized Controlled Trial, 2018",
-    "https://pubmed.ncbi.nlm.nih.gov/28975661/"
-   ],
-   [
-    "Optimal resistance training parameters for improving bone mineral density in postmenopausal women: a systematic review and meta-analysis, 2025",
-    "https://pubmed.ncbi.nlm.nih.gov/40420105/"
-   ],
-   [
-    "Exercise for preventing and treating osteoporosis in postmenopausal women, 2011",
-    "https://pubmed.ncbi.nlm.nih.gov/21735380/"
-   ]
-  ]
- },
- {
-  "id": "g_groceries",
-  "n": "Carry the shopping up the stairs",
-  "group": "daily",
-  "scope": [
-   "mus:flexor_digitorum_profundus",
-   "mus:humero_ulnar_head_of_flexor_digitorum_superficialis",
-   "mus:flexor_pollicis_longus",
-   "mus:serratus_anterior",
-   "mus:descending_part_of_trapezius",
-   "mus:transverse_part_of_trapezius",
-   "mus:ascending_part_of_trapezius",
-   "mus:rhomboid_major",
-   "mus:rhomboid_minor",
-   "mus:vastus_lateralis",
-   "mus:vastus_medialis",
-   "mus:vastus_intermedius",
-   "mus:rectus_femoris",
-   "mus:gluteus_maximus",
-   "mus:rectus_abdominis",
-   "mus:external_abdominal_oblique",
-   "mus:internal_abdominal_oblique",
-   "mus:transversus_abdominis"
-  ],
-  "for": "anyone who has to stop halfway",
-  "needs": [
-   [
-    "s.grip",
-    1,
-    0.7
-   ],
-   [
-    "e.carry",
-    2,
-    1.0
-   ],
-   [
-    "e.legs",
-    1,
-    0.6
-   ],
-   [
-    "s.trunkside",
-    1,
-    0.4
-   ],
-   [
-    "s.kneeext",
-    1,
-    0.5
-   ]
-  ],
-  "sign": "8 kg in each hand up two flights",
-  "weeks": [
-   3,
-   10
-  ],
-  "path": [
-   {
-    "n": "Light carries",
-    "aim": "3 times 20 meters, 3 to 5 kg a side",
-    "weeks": 2,
-    "ex": [
-     "farmer_carry",
-     "step_up",
-     "sit_to_stand"
-    ]
-   },
-   {
-    "n": "Heavier",
-    "aim": "4 times 30 meters, 6 to 8 kg a side",
-    "weeks": 3,
-    "ex": [
-     "farmer_carry",
-     "suitcase_carry",
-     "split_squat"
-    ]
-   },
-   {
-    "n": "With stairs",
-    "aim": "2 flights, 3 times",
-    "weeks": 3,
-    "ex": [
-     "farmer_carry",
-     "step_up",
-     "goblet_squat"
-    ]
-   }
-  ],
-  "dose": "2 to 3 times a week",
-  "mistakes": [
-   "All in one hand each time",
-   "Bag loops cutting into the fingers"
-  ],
-  "stirs": [
-   [
-    "cond:tennis elbow",
-    1.2
-   ],
-   [
-    "cond:neck pain",
-    1.1
-   ]
-  ],
-  "helps": [
-   "grip and trunk"
-  ],
-  "ev": "weak",
-  "src": [
-   [
-    "Could questions on activities of daily living estimate grip strength of older adults living independently in the community?, 2012",
-    "https://pubmed.ncbi.nlm.nih.gov/22523686/"
-   ],
-   [
-    "Resistance training prescription for muscle strength and hypertrophy in healthy adults: a systematic review and Bayesian network meta-analysis, 2023",
-    "https://pubmed.ncbi.nlm.nih.gov/37414459/"
-   ]
-  ]
- },
- {
-  "id": "g_lift_child",
-  "n": "Lift and carry my child without back pain",
-  "group": "daily",
-  "scope": [
-   "mus:iliocostalis_lumborum",
-   "mus:longissimus_thoracis",
-   "mus:multifidus_lumborum",
-   "mus:quadratus_lumborum",
-   "mus:gluteus_maximus",
-   "mus:vastus_lateralis",
-   "mus:vastus_medialis",
-   "mus:vastus_intermedius",
-   "mus:rectus_femoris",
-   "mus:long_head_of_biceps_brachii",
-   "mus:short_head_of_biceps_brachii",
-   "mus:brachialis",
-   "mus:rectus_abdominis",
-   "mus:external_abdominal_oblique",
-   "mus:internal_abdominal_oblique",
-   "mus:transversus_abdominis"
-  ],
-  "for": "parents, grandparents and child carers",
-  "needs": [
-   [
-    "s.hipext",
-    2,
-    0.8
-   ],
-   [
-    "k.hinge",
-    2,
-    0.8
-   ],
-   [
-    "e.carry",
-    2,
-    0.7
-   ],
-   [
-    "s.trunkext",
-    2,
-    0.6
-   ],
-   [
-    "s.wrist",
-    2,
-    0.4
-   ],
-   [
-    "r.sleep",
-    2,
-    0.3
-   ]
-  ],
-  "sign": "Floor to arms 10 times with your child or the same weight, no ache that night",
-  "weeks": [
-   4,
-   14
-  ],
-  "path": [
-   {
-    "n": "Pattern",
-    "aim": "Hinge and half kneel with a cushion, 3 sets of 8",
-    "weeks": 2,
-    "ex": [
-     "hip_hinge",
-     "sit_to_stand",
-     "glute_bridge",
-     "bird_dog"
-    ]
-   },
-   {
-    "n": "Load",
-    "aim": "Backpack or weights, 3 sets of 8",
-    "weeks": 4,
-    "ex": [
-     "goblet_squat",
-     "deadlift",
-     "one_arm_row",
-     "suitcase_carry"
-    ]
-   },
-   {
-    "n": "Heavier than the child",
-    "aim": "3 sets of 5, a bit above your child's weight",
-    "weeks": 5,
-    "ex": [
-     "deadlift",
-     "split_squat",
-     "farmer_carry",
-     "wrist_curl_up"
-    ]
-   }
-  ],
-  "dose": "2 times 20 minutes a week, switch the carrying side",
-  "mistakes": [
-   "Always the same hip",
-   "Bent wrists under the armpits"
-  ],
-  "stirs": [
-   [
-    "cond:low back pain",
-    1.3
-   ],
-   [
-    "cond:de quervain tenosynovitis",
-    1.5
-   ],
-   [
-    "cond:pelvic organ prolapse",
-    1.1
-   ]
-  ],
-  "helps": [
-   "play time",
-   "sleep"
-  ],
-  "ev": "expert",
-  "src": [
-   [
-    "To Flex or Not to Flex? Is There a Relationship Between Lumbar Spine Flexion During Lifting and Low Back Pain? A Systematic Review With Meta-analysis, 2020",
-    "https://pubmed.ncbi.nlm.nih.gov/31775556/"
-   ],
-   [
-    "Interventions for the Management of Acute and Chronic Low Back Pain: Revision 2021, 2021",
-    "https://pubmed.ncbi.nlm.nih.gov/34719942/"
-   ]
-  ]
- },
- {
-  "id": "g_play_floor",
-  "n": "Play on the floor with the kids",
-  "group": "daily",
-  "scope": [
-   "jnt:hip",
-   "jnt:knee",
-   "mus:vastus_lateralis",
-   "mus:vastus_medialis",
-   "mus:vastus_intermedius",
-   "mus:rectus_femoris",
-   "mus:gluteus_maximus"
-  ],
-  "for": "parents and grandparents",
-  "needs": [
-   [
-    "m.kneebend",
-    2,
-    0.6
-   ],
-   [
-    "m.hipflex",
-    2,
-    0.6
-   ],
-   [
-    "s.kneeext",
-    2,
-    0.6
-   ],
-   [
-    "a.base",
-    1,
-    0.4
-   ],
-   [
-    "b.moving",
-    1,
-    0.4
-   ]
-  ],
-  "sign": "20 minutes down there, up again without a groan",
-  "weeks": [
-   4,
-   12
-  ],
-  "path": [
-   {
-    "n": "Get comfy",
-    "aim": "5 minutes a day of floor sitting in 3 ways",
-    "weeks": 2,
-    "ex": [
-     "butterfly_stretch",
-     "rock_back",
-     "childs_pose",
-     "hip_90_90"
-    ]
-   },
-   {
-    "n": "Up and down",
-    "aim": "5 times a day down and up",
-    "weeks": 4,
-    "ex": [
-     "split_squat",
-     "deep_squat_hold",
-     "frog_stretch",
-     "glute_bridge"
-    ]
-   },
-   {
-    "n": "Chase",
-    "aim": "Short runs and crawls, 10 minutes, twice a week",
-    "weeks": 3,
-    "ex": [
-     "high_knees",
-     "mountain_climber",
-     "reverse_lunge"
-    ]
-   }
-  ],
-  "dose": "A few minutes daily",
-  "mistakes": [
-   "Kneeling on a hard floor for long"
-  ],
-  "stirs": [
-   [
-    "cond:patellofemoral pain",
-    1.2
-   ],
-   [
-    "cond:prepatellar bursitis",
-    1.4
-   ]
-  ],
-  "helps": [
-   "hips, knees and joy"
-  ],
-  "ev": "expert",
-  "src": [
-   [
-    "Strength Training versus Stretching for Improving Range of Motion: A Systematic Review and Meta-Analysis, 2021",
-    "https://pubmed.ncbi.nlm.nih.gov/33917036/"
-   ],
-   [
-    "Ability to sit and rise from the floor as a predictor of all-cause mortality, 2014",
-    "https://pubmed.ncbi.nlm.nih.gov/23242910/"
-   ]
-  ]
- },
- {
-  "id": "g_garden_day",
-  "n": "Work in the garden for half a day",
-  "group": "daily",
-  "scope": [
-   "mus:iliocostalis_lumborum",
-   "mus:longissimus_thoracis",
-   "mus:multifidus_lumborum",
-   "mus:quadratus_lumborum",
-   "mus:gluteus_maximus",
-   "mus:vastus_lateralis",
-   "mus:vastus_medialis",
-   "mus:vastus_intermedius",
-   "mus:rectus_femoris",
-   "mus:flexor_digitorum_profundus",
-   "mus:humero_ulnar_head_of_flexor_digitorum_superficialis",
-   "mus:flexor_pollicis_longus",
-   "mus:supraspinatus",
-   "mus:infraspinatus",
-   "mus:teres_minor",
-   "mus:subscapularis"
-  ],
-  "for": "gardeners who pay for it the next day",
-  "needs": [
-   [
-    "e.trunk",
-    2,
-    0.8
-   ],
-   [
-    "k.hinge",
-    2,
-    0.7
-   ],
-   [
-    "s.hipext",
-    2,
-    0.6
-   ],
-   [
-    "s.grip",
-    2,
-    0.5
-   ],
-   [
-    "e.legs",
-    2,
-    0.5
-   ]
-  ],
-  "sign": "4 hours of mixed jobs, no more than a mild ache next day",
-  "weeks": [
-   4,
-   12
-  ],
-  "path": [
-   {
-    "n": "Prepare",
-    "aim": "2 days, 3 sets of 10",
-    "weeks": 3,
-    "ex": [
-     "hip_hinge",
-     "sit_to_stand",
-     "band_row",
-     "bird_dog"
-    ]
-   },
-   {
-    "n": "Load",
-    "aim": "3 sets of 8 to 10, some carrying",
-    "weeks": 4,
-    "ex": [
-     "deadlift",
-     "split_squat",
-     "farmer_carry",
-     "back_extension"
-    ]
-   },
-   {
-    "n": "Jobs in turns",
-    "aim": "Change the job every 20 to 30 minutes",
-    "weeks": 3,
-    "ex": [
-     "suitcase_carry",
-     "one_arm_row",
-     "deep_squat_hold"
-    ]
-   }
-  ],
-  "dose": "2 strength days from late winter on",
-  "mistakes": [
-   "First sunny day, six hours of digging",
-   "One posture for an hour"
-  ],
-  "stirs": [
-   [
-    "cond:low back pain",
-    1.6
-   ],
-   [
-    "cond:tennis elbow",
-    1.5
-   ],
-   [
-    "cond:prepatellar bursitis",
-    1.4
-   ],
-   [
-    "cond:carpal tunnel syndrome",
-    1.2
-   ]
-  ],
-  "helps": [
-   "mood",
-   "daily movement"
-  ],
-  "ev": "expert",
-  "src": [
-   [
-    "The impact of gardening on well-being, mental health, and quality of life: an umbrella review and meta-analysis, 2024",
-    "https://pubmed.ncbi.nlm.nih.gov/38287430/"
-   ],
-   [
-    "Interventions for the Management of Acute and Chronic Low Back Pain: Revision 2021, 2021",
-    "https://pubmed.ncbi.nlm.nih.gov/34719942/"
-   ]
-  ]
- },
- {
-  "id": "g_shelf_overhead",
-  "n": "Reach and lift to the top shelf",
-  "group": "daily",
-  "scope": [
-   "mus:supraspinatus",
-   "mus:infraspinatus",
-   "mus:teres_minor",
-   "mus:subscapularis",
-   "mus:clavicular_part_of_deltoid",
-   "mus:acromial_part_of_deltoid",
-   "mus:scapular_spinal_part_of_deltoid",
-   "mus:serratus_anterior",
-   "mus:descending_part_of_trapezius",
-   "mus:transverse_part_of_trapezius",
-   "mus:ascending_part_of_trapezius",
-   "mus:rhomboid_major",
-   "mus:rhomboid_minor",
-   "jnt:glenohumeral",
-   "jnt:thoracic"
-  ],
-  "for": "anyone who avoids the top shelf",
-  "needs": [
-   [
-    "m.overhead",
-    2,
-    1.0
-   ],
-   [
-    "s.press",
-    1,
-    0.8
-   ],
-   [
-    "s.scap",
-    2,
-    0.5
-   ],
-   [
-    "m.thorext",
-    1,
-    0.3
-   ]
-  ],
-  "sign": "5 kg with both hands to a shelf above your head, 5 times",
-  "weeks": [
-   4,
-   14
-  ],
-  "path": [
-   {
-    "n": "Reach",
-    "aim": "2 sets of 10, daily",
-    "weeks": 3,
-    "ex": [
-     "wall_slide",
-     "light_raise",
-     "lat_stretch"
-    ]
-   },
-   {
-    "n": "Light load",
-    "aim": "3 sets of 10, 1 to 3 kg",
-    "weeks": 4,
-    "ex": [
-     "band_turnout",
-     "overhead_press",
-     "push_up_incline",
-     "prone_y"
-    ]
-   },
-   {
-    "n": "Real load",
-    "aim": "3 sets of 6 to 8",
-    "weeks": 4,
-    "ex": [
-     "overhead_press",
-     "one_arm_row",
-     "lateral_raise"
-    ]
-   }
-  ],
-  "dose": "3 times a week",
-  "mistakes": [
-   "Arching the back to get higher",
-   "Jerky lifts"
-  ],
-  "stirs": [
-   [
-    "cond:subacromial shoulder pain",
-    1.4
-   ],
-   [
-    "cond:rotator cuff tendinopathy",
-    1.4
-   ]
-  ],
-  "helps": [
-   "hair, coat, washing line"
-  ],
-  "ev": "moderate",
-  "src": [
-   [
-    "Rotator Cuff Tendinopathy Diagnosis, Nonsurgical Medical Care, and Rehabilitation: A Clinical Practice Guideline, 2025",
-    "https://pubmed.ncbi.nlm.nih.gov/40165544/"
-   ],
-   [
-    "Strength Training versus Stretching for Improving Range of Motion: A Systematic Review and Meta-Analysis, 2021",
-    "https://pubmed.ncbi.nlm.nih.gov/33917036/"
-   ]
-  ]
- },
- {
-  "id": "g_jars_open",
-  "n": "Open jars and use my hands with ease",
-  "group": "daily",
-  "scope": [
-   "mus:flexor_digitorum_profundus",
-   "mus:humero_ulnar_head_of_flexor_digitorum_superficialis",
-   "mus:flexor_pollicis_longus",
-   "mus:extensor_carpi_radialis_brevis",
-   "mus:extensor_carpi_radialis_longus",
-   "mus:flexor_carpi_radialis",
-   "jnt:thumb_base",
-   "jnt:fingers"
-  ],
-  "for": "people with weak or stiff hands",
-  "needs": [
-   [
-    "s.grip",
-    1,
-    1.0
-   ],
-   [
-    "s.wrist",
-    1,
-    0.6
-   ],
-   [
-    "s.elbflex",
-    1,
-    0.3
-   ]
-  ],
-  "sign": "A normal jar open on the first try, with a grippy cloth if you like",
-  "weeks": [
-   6,
-   14
-  ],
-  "path": [
-   {
-    "n": "Warm and move",
-    "aim": "Warm water, open and close, 5 minutes a day",
-    "weeks": 2,
-    "ex": [
-     "wrist_hold",
-     "wrist_flexor_stretch",
-     "wrist_extensor_stretch"
-    ]
-   },
-   {
-    "n": "Squeeze and twist",
-    "aim": "3 sets of 10, soft ball or towel",
-    "weeks": 4,
-    "ex": [
-     "wrist_curl_up",
-     "wrist_lower",
-     "hammer_curl"
-    ]
-   },
-   {
-    "n": "Hold",
-    "aim": "Carry and hold for 20 to 40 seconds",
-    "weeks": 5,
-    "ex": [
-     "farmer_carry",
-     "dead_hang",
-     "wrist_curl_up"
-    ]
-   }
-  ],
-  "dose": "3 times a week, no pain above 3 of 10",
-  "mistakes": [
-   "Hard squeezing all day long",
-   "Ignoring a hot, swollen joint"
-  ],
-  "stirs": [
-   [
-    "cond:hand osteoarthritis",
-    1.1
-   ],
-   [
-    "cond:trigger finger",
-    1.3
-   ],
-   [
-    "cond:tennis elbow",
-    1.2
-   ]
-  ],
-  "helps": [
-   "grip in later life"
-  ],
-  "ev": "moderate",
-  "src": [
-   [
-    "The Effectiveness of Exercise-Based Rehabilitation in People With Hand Osteoarthritis: A Systematic Review With Meta-analysis, 2024",
-    "https://pubmed.ncbi.nlm.nih.gov/38506711/"
-   ],
-   [
-    "Hand-Focused Strength and Proprioceptive Training for Improving Grip Strength and Manual Dexterity in Healthy Adults: A Systematic Review and Meta-Analysis, 2025",
-    "https://pubmed.ncbi.nlm.nih.gov/41095962/"
-   ],
-   [
-    "Could questions on activities of daily living estimate grip strength of older adults living independently in the community?, 2012",
-    "https://pubmed.ncbi.nlm.nih.gov/22523686/"
-   ]
-  ]
- },
- {
-  "id": "g_pregnancy_fit",
-  "n": "Stay fit through my pregnancy",
-  "group": "daily",
-  "scope": [
-   "mus:pubococcygeus",
-   "mus:iliococcygeus",
-   "mus:coccygeus",
-   "mus:iliocostalis_lumborum",
-   "mus:longissimus_thoracis",
-   "mus:multifidus_lumborum",
-   "mus:quadratus_lumborum",
-   "mus:gluteus_maximus",
-   "org:heart"
-  ],
-  "for": "people with a healthy pregnancy and an okay from their midwife or doctor",
-  "needs": [
-   [
-    "a.base",
-    2,
-    0.9
-   ],
-   [
-    "s.pelvicfloor",
-    2,
-    0.7
-   ],
-   [
-    "s.hipext",
-    2,
-    0.5
-   ],
-   [
-    "s.trunkext",
-    2,
-    0.4
-   ],
-   [
-    "k.breathbrace",
-    2,
-    0.5
-   ],
-   [
-    "r.sleep",
-    2,
-    0.4
-   ]
-  ],
-  "sign": "150 minutes a week of talk-pace movement on at least 3 days",
-  "weeks": [
-   12,
-   36
-  ],
-  "path": [
-   {
-    "n": "First third",
-    "aim": "Keep what you know, talk pace, rest when sick",
-    "weeks": 10,
-    "ex": [
-     "walk",
-     "goblet_squat",
-     "band_row",
-     "glute_bridge"
-    ]
-   },
-   {
-    "n": "Middle",
-    "aim": "2 strength days, pelvic floor daily, side lying in place of long back lying",
-    "weeks": 14,
-    "ex": [
-     "sit_to_stand",
-     "one_arm_row",
-     "bird_dog",
-     "clamshell"
-    ]
-   },
-   {
-    "n": "Last third",
-    "aim": "Shorter and lighter, breathing and hips",
-    "weeks": 12,
-    "ex": [
-     "walk",
-     "cat_camel",
-     "sit_to_stand",
-     "butterfly_stretch"
-    ]
-   }
-  ],
-  "dose": "3 to 5 days a week. Stop and call with bleeding, fluid loss, chest pain, dizziness or regular tightening",
-  "mistakes": [
-   "Contact sport and falls",
-   "Hot rooms",
-   "New personal records"
-  ],
-  "stirs": [
-   [
-    "cond:sacroiliac joint pain",
-    1.1
-   ]
-  ],
-  "helps": [
-   "mood, sugar, back and birth recovery"
-  ],
-  "ev": "strong",
-  "src": [
-   [
-    "2019 Canadian guideline for physical activity throughout pregnancy, 2018",
-    "https://pubmed.ncbi.nlm.nih.gov/30337460/"
-   ],
-   [
-    "Pelvic floor muscle training versus no treatment, or inactive control treatments, for urinary incontinence in women, 2018",
-    "https://pubmed.ncbi.nlm.nih.gov/30288727/"
-   ]
-  ]
- }
+{
+"id": "g_floor_up",
+"n": "Get up from the floor with ease",
+"group": "daily",
+"scope": [
+"mus:vastus_lateralis",
+"mus:vastus_medialis",
+"mus:vastus_intermedius",
+"mus:rectus_femoris",
+"mus:gluteus_maximus",
+"mus:rectus_abdominis",
+"mus:external_abdominal_oblique",
+"mus:internal_abdominal_oblique",
+"mus:transversus_abdominis",
+"mus:long_head_of_triceps_brachii",
+"mus:lateral_head_of_triceps_brachii",
+"mus:medial_head_of_triceps_brachii",
+"jnt:hip",
+"jnt:knee"
+],
+"for": "adults who need furniture to get up",
+"needs": [
+[
+"s.kneeext",
+2,
+0.9
+],
+[
+"s.hipext",
+2,
+0.7
+],
+[
+"m.hipflex",
+2,
+0.5
+],
+[
+"b.moving",
+2,
+0.6
+],
+[
+"s.push",
+1,
+0.4
+],
+[
+"m.kneebend",
+1,
+0.4
+]
+],
+"sign": "Down and up again with one hand or none, 3 times in a row",
+"weeks": [
+4,
+16
+],
+"path": [
+{
+"n": "With a chair",
+"aim": "Practise next to a firm chair, 3 times a day",
+"weeks": 3,
+"ex": [
+"sit_to_stand",
+"wall_press",
+"step_up",
+"glute_bridge"
+],
+"main": [],
+"do": "Get down to the floor and up again",
+"like": [
+"split_squat",
+"rock_back"
+],
+"per": 3
+},
+{
+"n": "Half kneel",
+"aim": "Up from one knee, 3 sets of 5 a side, on a cushion",
+"weeks": 4,
+"ex": [
+"split_squat",
+"rock_back",
+"push_up_incline",
+"hip_hinge"
+],
+"main": [],
+"do": "Get up from the floor",
+"like": [
+"split_squat",
+"rock_back"
+]
+},
+{
+"n": "No hands",
+"aim": "3 sets of 3, slow both ways",
+"weeks": 5,
+"ex": [
+"reverse_lunge",
+"goblet_squat",
+"deep_squat_hold",
+"plank"
+],
+"main": [],
+"do": "Down to the floor and up",
+"like": [
+"split_squat",
+"rock_back"
+]
+}
+],
+"dose": "Daily practice, strength twice a week",
+"mistakes": [
+"Practising alone if you have fallen lately",
+"Hard floor under a sore knee"
+],
+"stirs": [
+[
+"cond:patellofemoral pain",
+1.3
+],
+[
+"cond:prepatellar bursitis",
+1.3
+],
+[
+"cond:knee osteoarthritis",
+1.2
+]
+],
+"helps": [
+"falls and what comes after",
+"playing with children"
+],
+"ev": "moderate",
+"src": [
+[
+"Are interventions effective in improving the ability of older adults to rise from the floor independently? A mixed method systematic review, 2020",
+"https://pubmed.ncbi.nlm.nih.gov/30512983/"
+],
+[
+"Ability to sit and rise from the floor as a predictor of all-cause mortality, 2014",
+"https://pubmed.ncbi.nlm.nih.gov/23242910/"
+],
+[
+"Sitting-rising test scores predict natural and cardiovascular causes of deaths in middle-aged and older men and women, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/40569873/"
+]
+]
+},
+{
+"id": "g_chair_low",
+"n": "Stand up from a low sofa without hands",
+"group": "daily",
+"scope": [
+"mus:vastus_lateralis",
+"mus:vastus_medialis",
+"mus:vastus_intermedius",
+"mus:rectus_femoris",
+"mus:gluteus_maximus"
+],
+"for": "older adults and anyone weak after illness",
+"needs": [
+[
+"s.kneeext",
+1,
+1
+],
+[
+"s.hipext",
+1,
+0.6
+],
+[
+"b.moving",
+1,
+0.4
+],
+[
+"k.hinge",
+1,
+0.3
+]
+],
+"sign": "5 stands from knee height, arms crossed, under 12 seconds",
+"line": {
+"s.kneeext": {
+"v": 13,
+"is": 1
+}
+},
+"weeks": [
+4,
+12
+],
+"path": [
+{
+"n": "High seat",
+"aim": "Add cushions, 3 sets of 8",
+"weeks": 3,
+"ex": [
+"sit_to_stand",
+"chair_extension"
+],
+"main": [
+"sit_to_stand"
+],
+"amt": {
+"sit_to_stand": [
+3,
+8,
+8
+]
+},
+"way": {
+"sit_to_stand": "Put cushions on the seat, take one away when it gets easy"
+}
+},
+{
+"n": "Normal chair",
+"aim": "3 sets of 10, lower for 3 seconds",
+"weeks": 4,
+"ex": [
+"sit_to_stand",
+"glute_bridge",
+"heel_hold"
+],
+"main": [
+"sit_to_stand"
+],
+"amt": {
+"sit_to_stand": [
+3,
+10,
+10
+]
+},
+"way": {
+"sit_to_stand": "Take 3 seconds for the way down"
+}
+},
+{
+"n": "Low seat",
+"aim": "3 sets of 8, then hold 2 to 5 kg",
+"weeks": 4,
+"ex": [
+"goblet_squat",
+"step_up",
+"calf_raise"
+],
+"main": [
+"goblet_squat"
+],
+"amt": {
+"goblet_squat": [
+3,
+6,
+8
+]
+}
+}
+],
+"dose": "3 to 4 times a week",
+"mistakes": [
+"Falling into the chair",
+"Feet too far forward"
+],
+"stirs": [
+[
+"cond:knee osteoarthritis",
+1.2
+],
+[
+"cond:patellofemoral pain",
+1.2
+]
+],
+"helps": [
+"stairs, toilet, car"
+],
+"ev": "strong",
+"src": [
+[
+"A 30-s chair-stand test as a measure of lower body strength in community-residing older adults, 1999",
+"https://pubmed.ncbi.nlm.nih.gov/10380242/"
+],
+[
+"International Exercise Recommendations in Older Adults (ICFSR): Expert Consensus Guidelines, 2021",
+"https://pubmed.ncbi.nlm.nih.gov/34409961/"
+],
+[
+"Comparison of Power Training vs Traditional Strength Training on Physical Function in Older Adults: A Systematic Review and Meta-analysis, 2022",
+"https://pubmed.ncbi.nlm.nih.gov/35544136/"
+]
+]
+},
+{
+"id": "g_no_falls",
+"n": "Stay on my feet after 65",
+"group": "daily",
+"scope": [
+"mus:gluteus_medius",
+"mus:gluteus_minimus",
+"mus:gluteus_maximus",
+"mus:vastus_lateralis",
+"mus:vastus_medialis",
+"mus:vastus_intermedius",
+"mus:rectus_femoris",
+"mus:soleus",
+"mus:medial_head_of_gastrocnemius",
+"mus:lateral_head_of_gastrocnemius",
+"mus:tibialis_anterior",
+"mus:tibialis_posterior",
+"mus:fibularis_longus",
+"mus:fibularis_brevis",
+"sys:balance"
+],
+"for": "adults over 65, above all after a fall. Two falls in a year? See a doctor too",
+"needs": [
+[
+"b.single",
+2,
+1
+],
+[
+"b.moving",
+2,
+1
+],
+[
+"s.kneeext",
+2,
+0.7
+],
+[
+"s.hipabd",
+2,
+0.5
+],
+[
+"s.calf",
+2,
+0.5
+]
+],
+"sign": "30 seconds on one leg near a wall and a year without a fall",
+"line": {
+"b.single": {
+"v": 30
+}
+},
+"weeks": [
+8,
+30
+],
+"path": [
+{
+"n": "Safe start",
+"aim": "Next to a kitchen counter, 15 minutes, 3 days",
+"weeks": 4,
+"ex": [
+"sit_to_stand",
+"calf_raise",
+"balance",
+"side_leg_raise"
+],
+"main": "all",
+"wk": 3
+},
+{
+"n": "Move the challenge",
+"aim": "Steps to all sides, turns, heel to toe walking",
+"weeks": 8,
+"ex": [
+"step_up",
+"balance",
+"toe_raise",
+"band_walk"
+],
+"main": [],
+"like": [
+"balance",
+"step_up"
+],
+"wk": 3
+},
+{
+"n": "Keep on",
+"aim": "3 hours a week in all, tai chi or a group counts",
+"weeks": 12,
+"ex": [
+"single_leg_calf_raise",
+"side_lunge",
+"goblet_squat",
+"walk"
+],
+"main": [],
+"like": [
+"walk",
+"balance"
+],
+"amt": {
+"walk": [
+1,
+20,
+30
+]
+},
+"wk": 3
+}
+],
+"dose": "3 hours a week in total, for good",
+"mistakes": [
+"Only sitting exercises",
+"Stopping after 8 weeks",
+"Old glasses, loose rugs, dim light"
+],
+"stirs": [
+[
+"cond:low back pain",
+1.1
+]
+],
+"helps": [
+"confidence",
+"broken bones"
+],
+"ev": "strong",
+"src": [
+[
+"Exercise for preventing falls in older people living in the community, 2019",
+"https://pubmed.ncbi.nlm.nih.gov/30703272/"
+],
+[
+"Tai Chi for fall prevention and balance improvement in older adults: a systematic review and meta-analysis of randomized controlled trials, 2023",
+"https://pubmed.ncbi.nlm.nih.gov/37736087/"
+]
+]
+},
+{
+"id": "g_walk_fast_old",
+"n": "Walk fast enough for the crossing",
+"group": "daily",
+"scope": [
+"mus:soleus",
+"mus:medial_head_of_gastrocnemius",
+"mus:lateral_head_of_gastrocnemius",
+"mus:gluteus_maximus",
+"mus:psoas_major",
+"mus:iliacus",
+"mus:rectus_femoris",
+"mus:vastus_lateralis",
+"mus:vastus_medialis",
+"mus:vastus_intermedius"
+],
+"for": "older adults who feel slow",
+"needs": [
+[
+"a.base",
+1,
+0.7
+],
+[
+"s.calf",
+2,
+0.8
+],
+[
+"p.jump",
+1,
+0.5
+],
+[
+"s.hipflex",
+2,
+0.4
+],
+[
+"s.hipext",
+2,
+0.5
+],
+[
+"b.moving",
+1,
+0.5
+]
+],
+"sign": "1.2 meters a second: 10 meters in just over 8 seconds",
+"line": {
+"a.base": {
+"v": 430,
+"is": 1
+}
+},
+"weeks": [
+6,
+16
+],
+"path": [
+{
+"n": "Strong calves and hips",
+"aim": "3 days, 3 sets of 10",
+"weeks": 4,
+"ex": [
+"calf_raise",
+"sit_to_stand",
+"standing_march",
+"glute_bridge"
+],
+"main": "all",
+"wk": 3
+},
+{
+"n": "Quick up",
+"aim": "Push up fast, down slow, 3 sets of 8",
+"weeks": 4,
+"ex": [
+"step_up",
+"calf_raise",
+"sit_to_stand",
+"high_knees"
+],
+"main": [
+"step_up",
+"calf_raise",
+"sit_to_stand"
+],
+"amt": {
+"step_up": [
+3,
+8,
+8
+],
+"calf_raise": [
+3,
+8,
+8
+],
+"sit_to_stand": [
+3,
+8,
+8
+]
+},
+"way": {
+"step_up": "Up fast, down slow",
+"calf_raise": "Up fast, down slow",
+"sit_to_stand": "Up fast, down slow"
+}
+},
+{
+"n": "Fast bits",
+"aim": "6 to 10 times 30 seconds brisk in each walk",
+"weeks": 4,
+"ex": [
+"walk",
+"step_up",
+"single_leg_calf_raise"
+],
+"main": [
+"walk"
+],
+"amt": {
+"walk": [
+1,
+20,
+30
+]
+},
+"way": {
+"walk": "In each walk, 6 to 10 times 30 seconds as brisk as you can"
+}
+}
+],
+"dose": "3 days strength, walk most days",
+"mistakes": [
+"Long slow walks only"
+],
+"stirs": [
+[
+"cond:achilles tendinopathy",
+1.2
+],
+[
+"cond:plantar heel pain",
+1.2
+]
+],
+"helps": [
+"independence",
+"heart"
+],
+"ev": "moderate",
+"src": [
+[
+"Gait speed and survival in older adults, 2011",
+"https://pubmed.ncbi.nlm.nih.gov/21205966/"
+],
+[
+"Comparison of Power Training vs Traditional Strength Training on Physical Function in Older Adults: A Systematic Review and Meta-analysis, 2022",
+"https://pubmed.ncbi.nlm.nih.gov/35544136/"
+],
+[
+"Comfortable and maximum walking speed of adults aged 20-79 years: reference values and determinants, 1997",
+"https://pubmed.ncbi.nlm.nih.gov/9143432/"
+]
+]
+},
+{
+"id": "g_independent_80",
+"n": "Look after myself at 80",
+"group": "daily",
+"scope": [
+"mus:vastus_lateralis",
+"mus:vastus_medialis",
+"mus:vastus_intermedius",
+"mus:rectus_femoris",
+"mus:gluteus_maximus",
+"mus:flexor_digitorum_profundus",
+"mus:humero_ulnar_head_of_flexor_digitorum_superficialis",
+"mus:flexor_pollicis_longus",
+"mus:iliocostalis_lumborum",
+"mus:longissimus_thoracis",
+"mus:multifidus_lumborum",
+"mus:quadratus_lumborum",
+"mus:soleus",
+"mus:medial_head_of_gastrocnemius",
+"mus:lateral_head_of_gastrocnemius",
+"sys:balance"
+],
+"for": "anyone from 50 on who plans ahead",
+"needs": [
+[
+"s.kneeext",
+2,
+0.9
+],
+[
+"s.grip",
+2,
+0.7
+],
+[
+"b.single",
+2,
+0.7
+],
+[
+"a.base",
+2,
+0.8
+],
+[
+"c.muscle",
+2,
+0.6
+],
+[
+"t.bone",
+2,
+0.5
+],
+[
+"m.overhead",
+1,
+0.3
+]
+],
+"sign": "You pass four home checks: chair stands, one-leg stand, grip and a 6-minute walk",
+"line": {
+"s.kneeext": {
+"is": 1
+},
+"b.single": {
+"is": 1
+},
+"s.grip": {
+"is": 1
+},
+"a.base": {
+"is": 1
+}
+},
+"weeks": [
+12,
+52
+],
+"path": [
+{
+"n": "Test and start",
+"aim": "Do the four checks, train your two lowest",
+"weeks": 4,
+"ex": [
+"sit_to_stand",
+"dead_hang",
+"balance",
+"walk"
+],
+"main": [],
+"like": [
+"balance",
+"sit_to_stand"
+],
+"amt": {
+"walk": [
+1,
+10,
+20
+]
+},
+"wk": 7
+},
+{
+"n": "Get strong",
+"aim": "2 days, 3 sets of 8",
+"weeks": 12,
+"ex": [
+"deadlift",
+"step_up",
+"one_arm_row",
+"overhead_press",
+"farmer_carry"
+],
+"main": "all",
+"wk": 2
+},
+{
+"n": "Keep it broad",
+"aim": "2 strength days, some balance, some fast work, daily walks",
+"weeks": 26,
+"ex": [
+"goblet_squat",
+"calf_raise",
+"suitcase_carry",
+"pogo_hops"
+],
+"main": "all"
+}
+],
+"dose": "2 strength days a week for life, 7,000 steps on most days",
+"mistakes": [
+"Taking it easy because of age",
+"Too little protein"
+],
+"stirs": [
+[
+"cond:knee osteoarthritis",
+1.1
+],
+[
+"cond:subacromial shoulder pain",
+1.1
+]
+],
+"helps": [
+"falls, sugar, heart and mind"
+],
+"ev": "strong",
+"src": [
+[
+"International Exercise Recommendations in Older Adults (ICFSR): Expert Consensus Guidelines, 2021",
+"https://pubmed.ncbi.nlm.nih.gov/34409961/"
+],
+[
+"Development and validation of criterion-referenced clinically relevant fitness standards for maintaining physical independence in later years, 2013",
+"https://pubmed.ncbi.nlm.nih.gov/22613940/"
+],
+[
+"Evidence-based recommendations for optimal dietary protein intake in older people: a position paper from the PROT-AGE Study Group, 2013",
+"https://pubmed.ncbi.nlm.nih.gov/23867520/"
+]
+]
+},
+{
+"id": "g_bones_strong",
+"n": "Keep my bones strong",
+"group": "daily",
+"scope": [
+"sys:bone",
+"mus:gluteus_maximus",
+"mus:vastus_lateralis",
+"mus:vastus_medialis",
+"mus:vastus_intermedius",
+"mus:rectus_femoris",
+"mus:iliocostalis_lumborum",
+"mus:longissimus_thoracis",
+"mus:multifidus_lumborum",
+"mus:quadratus_lumborum"
+],
+"for": "adults with thinning bones or early menopause. With known osteoporosis or an earlier spine break, start with a trained coach",
+"needs": [
+[
+"t.bone",
+2,
+1
+],
+[
+"s.trunkext",
+2,
+0.6
+],
+[
+"s.hipext",
+2,
+0.7
+],
+[
+"t.impact",
+1,
+0.5
+],
+[
+"r.fuel",
+2,
+0.5
+],
+[
+"b.single",
+2,
+0.5
+]
+],
+"sign": "Bone scan steady or better after a year, and no fall",
+"weeks": [
+26,
+78
+],
+"path": [
+{
+"n": "Learn to lift",
+"aim": "2 days, light, good form",
+"weeks": 6,
+"ex": [
+"hip_hinge",
+"goblet_squat",
+"overhead_press",
+"calf_raise"
+],
+"main": "all",
+"wk": 2
+},
+{
+"n": "Heavy",
+"aim": "2 days, 5 sets of 5, hard but clean",
+"weeks": 16,
+"ex": [
+"deadlift",
+"squat",
+"overhead_press",
+"one_arm_row"
+],
+"main": [
+"deadlift",
+"squat",
+"overhead_press",
+"one_arm_row"
+],
+"amt": {
+"deadlift": [
+5,
+5,
+5
+],
+"squat": [
+5,
+5,
+5
+],
+"overhead_press": [
+5,
+5,
+5
+],
+"one_arm_row": [
+5,
+5,
+5
+]
+},
+"wk": 2
+},
+{
+"n": "Add impact",
+"aim": "10 to 50 firm stamps or small hops, 3 days, if cleared",
+"weeks": 20,
+"ex": [
+"pogo_hops",
+"deadlift",
+"barbell_squat",
+"back_extension"
+],
+"main": [
+"pogo_hops"
+],
+"amt": {
+"pogo_hops": [
+2,
+10,
+25
+]
+},
+"wk": 3
+}
+],
+"dose": "2 days a week, 30 to 45 minutes, plus protein, calcium and vitamin D from food or on advice",
+"mistakes": [
+"Walking only",
+"Loaded forward bends with thin spine bones"
+],
+"stirs": [
+[
+"cond:low back pain",
+1.1
+],
+[
+"cond:gluteal tendinopathy",
+1.1
+]
+],
+"helps": [
+"fewer falls, taller posture"
+],
+"ev": "moderate",
+"src": [
+[
+"High-Intensity Resistance and Impact Training Improves Bone Mineral Density and Physical Function in Postmenopausal Women With Osteopenia and Osteoporosis: The LIFTMOR Randomized Controlled Trial, 2018",
+"https://pubmed.ncbi.nlm.nih.gov/28975661/"
+],
+[
+"Optimal resistance training parameters for improving bone mineral density in postmenopausal women: a systematic review and meta-analysis, 2025",
+"https://pubmed.ncbi.nlm.nih.gov/40420105/"
+],
+[
+"Exercise for preventing and treating osteoporosis in postmenopausal women, 2011",
+"https://pubmed.ncbi.nlm.nih.gov/21735380/"
+]
+]
+},
+{
+"id": "g_groceries",
+"n": "Carry the shopping up the stairs",
+"group": "daily",
+"scope": [
+"mus:flexor_digitorum_profundus",
+"mus:humero_ulnar_head_of_flexor_digitorum_superficialis",
+"mus:flexor_pollicis_longus",
+"mus:serratus_anterior",
+"mus:descending_part_of_trapezius",
+"mus:transverse_part_of_trapezius",
+"mus:ascending_part_of_trapezius",
+"mus:rhomboid_major",
+"mus:rhomboid_minor",
+"mus:vastus_lateralis",
+"mus:vastus_medialis",
+"mus:vastus_intermedius",
+"mus:rectus_femoris",
+"mus:gluteus_maximus",
+"mus:rectus_abdominis",
+"mus:external_abdominal_oblique",
+"mus:internal_abdominal_oblique",
+"mus:transversus_abdominis"
+],
+"for": "anyone who has to stop halfway",
+"needs": [
+[
+"s.grip",
+1,
+0.7
+],
+[
+"e.carry",
+2,
+1
+],
+[
+"e.legs",
+1,
+0.6
+],
+[
+"s.trunkside",
+1,
+0.4
+],
+[
+"s.kneeext",
+1,
+0.5
+]
+],
+"sign": "8 kg in each hand up two flights",
+"weeks": [
+3,
+10
+],
+"path": [
+{
+"n": "Light carries",
+"aim": "3 times 20 meters, 3 to 5 kg a side",
+"weeks": 2,
+"ex": [
+"farmer_carry",
+"step_up",
+"sit_to_stand"
+],
+"main": [
+"farmer_carry"
+],
+"amt": {
+"farmer_carry": [
+3,
+20,
+20
+]
+}
+},
+{
+"n": "Heavier",
+"aim": "4 times 30 meters, 6 to 8 kg a side",
+"weeks": 3,
+"ex": [
+"farmer_carry",
+"suitcase_carry",
+"split_squat"
+],
+"main": [
+"farmer_carry"
+],
+"amt": {
+"farmer_carry": [
+4,
+30,
+30
+]
+}
+},
+{
+"n": "With stairs",
+"aim": "2 flights, 3 times",
+"weeks": 3,
+"ex": [
+"farmer_carry",
+"step_up",
+"goblet_squat"
+],
+"main": [],
+"do": "With your bags, up the stairs",
+"like": [
+"farmer_carry",
+"step_up"
+]
+}
+],
+"dose": "2 to 3 times a week",
+"mistakes": [
+"All in one hand each time",
+"Bag loops cutting into the fingers"
+],
+"stirs": [
+[
+"cond:tennis elbow",
+1.2
+],
+[
+"cond:neck pain",
+1.1
+]
+],
+"helps": [
+"grip and trunk"
+],
+"ev": "weak",
+"src": [
+[
+"Could questions on activities of daily living estimate grip strength of older adults living independently in the community?, 2012",
+"https://pubmed.ncbi.nlm.nih.gov/22523686/"
+],
+[
+"Resistance training prescription for muscle strength and hypertrophy in healthy adults: a systematic review and Bayesian network meta-analysis, 2023",
+"https://pubmed.ncbi.nlm.nih.gov/37414459/"
+]
+]
+},
+{
+"id": "g_lift_child",
+"n": "Lift and carry my child without back pain",
+"group": "daily",
+"scope": [
+"mus:iliocostalis_lumborum",
+"mus:longissimus_thoracis",
+"mus:multifidus_lumborum",
+"mus:quadratus_lumborum",
+"mus:gluteus_maximus",
+"mus:vastus_lateralis",
+"mus:vastus_medialis",
+"mus:vastus_intermedius",
+"mus:rectus_femoris",
+"mus:long_head_of_biceps_brachii",
+"mus:short_head_of_biceps_brachii",
+"mus:brachialis",
+"mus:rectus_abdominis",
+"mus:external_abdominal_oblique",
+"mus:internal_abdominal_oblique",
+"mus:transversus_abdominis"
+],
+"for": "parents, grandparents and child carers",
+"needs": [
+[
+"s.hipext",
+2,
+0.8
+],
+[
+"k.hinge",
+2,
+0.8
+],
+[
+"e.carry",
+2,
+0.7
+],
+[
+"s.trunkext",
+2,
+0.6
+],
+[
+"s.wrist",
+2,
+0.4
+],
+[
+"r.sleep",
+2,
+0.3
+]
+],
+"sign": "Floor to arms 10 times with your child or the same weight, no ache that night",
+"weeks": [
+4,
+14
+],
+"path": [
+{
+"n": "Pattern",
+"aim": "Hinge and half kneel with a cushion, 3 sets of 8",
+"weeks": 2,
+"ex": [
+"hip_hinge",
+"sit_to_stand",
+"glute_bridge",
+"bird_dog"
+],
+"main": [
+"hip_hinge"
+],
+"amt": {
+"hip_hinge": [
+3,
+8,
+8
+]
+}
+},
+{
+"n": "Load",
+"aim": "Backpack or weights, 3 sets of 8",
+"weeks": 4,
+"ex": [
+"goblet_squat",
+"deadlift",
+"one_arm_row",
+"suitcase_carry"
+],
+"main": "all"
+},
+{
+"n": "Heavier than the child",
+"aim": "3 sets of 5, a bit above your child's weight",
+"weeks": 5,
+"ex": [
+"deadlift",
+"split_squat",
+"farmer_carry",
+"wrist_curl_up"
+],
+"main": [
+"deadlift"
+],
+"amt": {
+"deadlift": [
+3,
+5,
+5
+]
+}
+}
+],
+"dose": "2 times 20 minutes a week, switch the carrying side",
+"mistakes": [
+"Always the same hip",
+"Bent wrists under the armpits"
+],
+"stirs": [
+[
+"cond:low back pain",
+1.3
+],
+[
+"cond:de quervain tenosynovitis",
+1.5
+],
+[
+"cond:pelvic organ prolapse",
+1.1
+]
+],
+"helps": [
+"play time",
+"sleep"
+],
+"ev": "expert",
+"src": [
+[
+"To Flex or Not to Flex? Is There a Relationship Between Lumbar Spine Flexion During Lifting and Low Back Pain? A Systematic Review With Meta-analysis, 2020",
+"https://pubmed.ncbi.nlm.nih.gov/31775556/"
+],
+[
+"Interventions for the Management of Acute and Chronic Low Back Pain: Revision 2021, 2021",
+"https://pubmed.ncbi.nlm.nih.gov/34719942/"
+]
+]
+},
+{
+"id": "g_play_floor",
+"n": "Play on the floor with the kids",
+"group": "daily",
+"scope": [
+"jnt:hip",
+"jnt:knee",
+"mus:vastus_lateralis",
+"mus:vastus_medialis",
+"mus:vastus_intermedius",
+"mus:rectus_femoris",
+"mus:gluteus_maximus"
+],
+"for": "parents and grandparents",
+"needs": [
+[
+"m.kneebend",
+2,
+0.6
+],
+[
+"m.hipflex",
+2,
+0.6
+],
+[
+"s.kneeext",
+2,
+0.6
+],
+[
+"a.base",
+1,
+0.4
+],
+[
+"b.moving",
+1,
+0.4
+]
+],
+"sign": "20 minutes down there, up again without a groan",
+"weeks": [
+4,
+12
+],
+"path": [
+{
+"n": "Get comfy",
+"aim": "5 minutes a day of floor sitting in 3 ways",
+"weeks": 2,
+"ex": [
+"butterfly_stretch",
+"rock_back",
+"childs_pose",
+"hip_90_90"
+],
+"main": [],
+"do": "On the floor",
+"like": [
+"butterfly_stretch",
+"rock_back"
+],
+"wk": 7
+},
+{
+"n": "Up and down",
+"aim": "5 times a day down and up",
+"weeks": 4,
+"ex": [
+"split_squat",
+"deep_squat_hold",
+"frog_stretch",
+"glute_bridge"
+],
+"main": [],
+"do": "Get down to the floor and up again",
+"like": [
+"split_squat",
+"rock_back"
+],
+"per": 5
+},
+{
+"n": "Chase",
+"aim": "Short runs and crawls, 10 minutes, twice a week",
+"weeks": 3,
+"ex": [
+"high_knees",
+"mountain_climber",
+"reverse_lunge"
+],
+"main": [],
+"do": "With the kids",
+"like": [
+"run",
+"rock_back"
+],
+"wk": 2
+}
+],
+"dose": "A few minutes daily",
+"mistakes": [
+"Kneeling on a hard floor for long"
+],
+"stirs": [
+[
+"cond:patellofemoral pain",
+1.2
+],
+[
+"cond:prepatellar bursitis",
+1.4
+]
+],
+"helps": [
+"hips, knees and joy"
+],
+"ev": "expert",
+"src": [
+[
+"Strength Training versus Stretching for Improving Range of Motion: A Systematic Review and Meta-Analysis, 2021",
+"https://pubmed.ncbi.nlm.nih.gov/33917036/"
+],
+[
+"Ability to sit and rise from the floor as a predictor of all-cause mortality, 2014",
+"https://pubmed.ncbi.nlm.nih.gov/23242910/"
+]
+]
+},
+{
+"id": "g_garden_day",
+"n": "Work in the garden for half a day",
+"group": "daily",
+"scope": [
+"mus:iliocostalis_lumborum",
+"mus:longissimus_thoracis",
+"mus:multifidus_lumborum",
+"mus:quadratus_lumborum",
+"mus:gluteus_maximus",
+"mus:vastus_lateralis",
+"mus:vastus_medialis",
+"mus:vastus_intermedius",
+"mus:rectus_femoris",
+"mus:flexor_digitorum_profundus",
+"mus:humero_ulnar_head_of_flexor_digitorum_superficialis",
+"mus:flexor_pollicis_longus",
+"mus:supraspinatus",
+"mus:infraspinatus",
+"mus:teres_minor",
+"mus:subscapularis"
+],
+"for": "gardeners who pay for it the next day",
+"needs": [
+[
+"e.trunk",
+2,
+0.8
+],
+[
+"k.hinge",
+2,
+0.7
+],
+[
+"s.hipext",
+2,
+0.6
+],
+[
+"s.grip",
+2,
+0.5
+],
+[
+"e.legs",
+2,
+0.5
+]
+],
+"sign": "4 hours of mixed jobs, no more than a mild ache next day",
+"weeks": [
+4,
+12
+],
+"path": [
+{
+"n": "Prepare",
+"aim": "2 days, 3 sets of 10",
+"weeks": 3,
+"ex": [
+"hip_hinge",
+"sit_to_stand",
+"band_row",
+"bird_dog"
+],
+"main": "all",
+"wk": 2
+},
+{
+"n": "Load",
+"aim": "3 sets of 8 to 10, some carrying",
+"weeks": 4,
+"ex": [
+"deadlift",
+"split_squat",
+"farmer_carry",
+"back_extension"
+],
+"main": "all"
+},
+{
+"n": "Jobs in turns",
+"aim": "Change the job every 20 to 30 minutes",
+"weeks": 3,
+"ex": [
+"suitcase_carry",
+"one_arm_row",
+"deep_squat_hold"
+],
+"main": [],
+"do": "In the garden",
+"like": [
+"hip_hinge",
+"squat"
+],
+"wk": 2
+}
+],
+"dose": "2 strength days from late winter on",
+"mistakes": [
+"First sunny day, six hours of digging",
+"One posture for an hour"
+],
+"stirs": [
+[
+"cond:low back pain",
+1.6
+],
+[
+"cond:tennis elbow",
+1.5
+],
+[
+"cond:prepatellar bursitis",
+1.4
+],
+[
+"cond:carpal tunnel syndrome",
+1.2
+]
+],
+"helps": [
+"mood",
+"daily movement"
+],
+"ev": "expert",
+"src": [
+[
+"The impact of gardening on well-being, mental health, and quality of life: an umbrella review and meta-analysis, 2024",
+"https://pubmed.ncbi.nlm.nih.gov/38287430/"
+],
+[
+"Interventions for the Management of Acute and Chronic Low Back Pain: Revision 2021, 2021",
+"https://pubmed.ncbi.nlm.nih.gov/34719942/"
+]
+]
+},
+{
+"id": "g_shelf_overhead",
+"n": "Reach and lift to the top shelf",
+"group": "daily",
+"scope": [
+"mus:supraspinatus",
+"mus:infraspinatus",
+"mus:teres_minor",
+"mus:subscapularis",
+"mus:clavicular_part_of_deltoid",
+"mus:acromial_part_of_deltoid",
+"mus:scapular_spinal_part_of_deltoid",
+"mus:serratus_anterior",
+"mus:descending_part_of_trapezius",
+"mus:transverse_part_of_trapezius",
+"mus:ascending_part_of_trapezius",
+"mus:rhomboid_major",
+"mus:rhomboid_minor",
+"jnt:glenohumeral",
+"jnt:thoracic"
+],
+"for": "anyone who avoids the top shelf",
+"needs": [
+[
+"m.overhead",
+2,
+1
+],
+[
+"s.press",
+1,
+0.8
+],
+[
+"s.scap",
+2,
+0.5
+],
+[
+"m.thorext",
+1,
+0.3
+]
+],
+"sign": "5 kg with both hands to a shelf above your head, 5 times",
+"line": {
+"s.press": {
+"m": 7,
+"f": 8
+}
+},
+"weeks": [
+4,
+14
+],
+"path": [
+{
+"n": "Reach",
+"aim": "2 sets of 10, daily",
+"weeks": 3,
+"ex": [
+"wall_slide",
+"light_raise",
+"lat_stretch"
+],
+"main": [
+"wall_slide",
+"light_raise"
+],
+"amt": {
+"wall_slide": [
+2,
+10,
+10
+],
+"light_raise": [
+2,
+10,
+10
+]
+},
+"wk": 7
+},
+{
+"n": "Light load",
+"aim": "3 sets of 10, 1 to 3 kg",
+"weeks": 4,
+"ex": [
+"band_turnout",
+"overhead_press",
+"push_up_incline",
+"prone_y"
+],
+"main": "all"
+},
+{
+"n": "Real load",
+"aim": "3 sets of 6 to 8",
+"weeks": 4,
+"ex": [
+"overhead_press",
+"one_arm_row",
+"lateral_raise"
+],
+"main": [
+"overhead_press"
+],
+"amt": {
+"overhead_press": [
+3,
+6,
+8
+]
+}
+}
+],
+"dose": "3 times a week",
+"mistakes": [
+"Arching the back to get higher",
+"Jerky lifts"
+],
+"stirs": [
+[
+"cond:subacromial shoulder pain",
+1.4
+],
+[
+"cond:rotator cuff tendinopathy",
+1.4
+]
+],
+"helps": [
+"hair, coat, washing line"
+],
+"ev": "moderate",
+"src": [
+[
+"Rotator Cuff Tendinopathy Diagnosis, Nonsurgical Medical Care, and Rehabilitation: A Clinical Practice Guideline, 2025",
+"https://pubmed.ncbi.nlm.nih.gov/40165544/"
+],
+[
+"Strength Training versus Stretching for Improving Range of Motion: A Systematic Review and Meta-Analysis, 2021",
+"https://pubmed.ncbi.nlm.nih.gov/33917036/"
+]
+]
+},
+{
+"id": "g_jars_open",
+"n": "Open jars and use my hands with ease",
+"group": "daily",
+"scope": [
+"mus:flexor_digitorum_profundus",
+"mus:humero_ulnar_head_of_flexor_digitorum_superficialis",
+"mus:flexor_pollicis_longus",
+"mus:extensor_carpi_radialis_brevis",
+"mus:extensor_carpi_radialis_longus",
+"mus:flexor_carpi_radialis",
+"jnt:thumb_base",
+"jnt:fingers"
+],
+"for": "people with weak or stiff hands",
+"needs": [
+[
+"s.grip",
+1,
+1
+],
+[
+"s.wrist",
+1,
+0.6
+],
+[
+"s.elbflex",
+1,
+0.3
+]
+],
+"sign": "A normal jar open on the first try, with a grippy cloth if you like",
+"weeks": [
+6,
+14
+],
+"path": [
+{
+"n": "Warm and move",
+"aim": "Warm water, open and close, 5 minutes a day",
+"weeks": 2,
+"ex": [
+"wrist_hold",
+"wrist_flexor_stretch",
+"wrist_extensor_stretch"
+],
+"main": [],
+"do": "Your hands",
+"like": [],
+"wk": 7
+},
+{
+"n": "Squeeze and twist",
+"aim": "3 sets of 10, soft ball or towel",
+"weeks": 4,
+"ex": [
+"wrist_curl_up",
+"wrist_lower",
+"hammer_curl"
+],
+"main": [
+"wrist_curl_up",
+"wrist_lower"
+],
+"amt": {
+"wrist_curl_up": [
+3,
+10,
+10
+],
+"wrist_lower": [
+3,
+10,
+10
+]
+}
+},
+{
+"n": "Hold",
+"aim": "Carry and hold for 20 to 40 seconds",
+"weeks": 5,
+"ex": [
+"farmer_carry",
+"dead_hang",
+"wrist_curl_up"
+],
+"main": [
+"farmer_carry"
+],
+"amt": {
+"farmer_carry": [
+3,
+20,
+40
+]
+}
+}
+],
+"dose": "3 times a week, no pain above 3 of 10",
+"mistakes": [
+"Hard squeezing all day long",
+"Ignoring a hot, swollen joint"
+],
+"stirs": [
+[
+"cond:hand osteoarthritis",
+1.1
+],
+[
+"cond:trigger finger",
+1.3
+],
+[
+"cond:tennis elbow",
+1.2
+]
+],
+"helps": [
+"grip in later life"
+],
+"ev": "moderate",
+"src": [
+[
+"The Effectiveness of Exercise-Based Rehabilitation in People With Hand Osteoarthritis: A Systematic Review With Meta-analysis, 2024",
+"https://pubmed.ncbi.nlm.nih.gov/38506711/"
+],
+[
+"Hand-Focused Strength and Proprioceptive Training for Improving Grip Strength and Manual Dexterity in Healthy Adults: A Systematic Review and Meta-Analysis, 2025",
+"https://pubmed.ncbi.nlm.nih.gov/41095962/"
+],
+[
+"Could questions on activities of daily living estimate grip strength of older adults living independently in the community?, 2012",
+"https://pubmed.ncbi.nlm.nih.gov/22523686/"
+]
+]
+},
+{
+"id": "g_pregnancy_fit",
+"n": "Stay fit through my pregnancy",
+"group": "daily",
+"scope": [
+"mus:pubococcygeus",
+"mus:iliococcygeus",
+"mus:coccygeus",
+"mus:iliocostalis_lumborum",
+"mus:longissimus_thoracis",
+"mus:multifidus_lumborum",
+"mus:quadratus_lumborum",
+"mus:gluteus_maximus",
+"org:heart"
+],
+"for": "people with a healthy pregnancy and an okay from their midwife or doctor",
+"needs": [
+[
+"a.base",
+2,
+0.9
+],
+[
+"s.pelvicfloor",
+2,
+0.7
+],
+[
+"s.hipext",
+2,
+0.5
+],
+[
+"s.trunkext",
+2,
+0.4
+],
+[
+"k.breathbrace",
+2,
+0.5
+],
+[
+"r.sleep",
+2,
+0.4
+]
+],
+"sign": "150 minutes a week of talk-pace movement on at least 3 days",
+"weeks": [
+12,
+36
+],
+"path": [
+{
+"n": "First third",
+"aim": "Keep what you know, talk pace, rest when sick",
+"weeks": 10,
+"ex": [
+"walk",
+"goblet_squat",
+"band_row",
+"glute_bridge"
+],
+"main": "all",
+"amt": {
+"walk": [
+1,
+20,
+30
+]
+}
+},
+{
+"n": "Middle",
+"aim": "2 strength days, pelvic floor daily, side lying in place of long back lying",
+"weeks": 14,
+"ex": [
+"sit_to_stand",
+"one_arm_row",
+"bird_dog",
+"clamshell"
+],
+"main": "all"
+},
+{
+"n": "Last third",
+"aim": "Shorter and lighter, breathing and hips",
+"weeks": 12,
+"ex": [
+"walk",
+"cat_camel",
+"sit_to_stand",
+"butterfly_stretch"
+],
+"main": "all",
+"amt": {
+"walk": [
+1,
+15,
+25
+]
+}
+}
+],
+"dose": "3 to 5 days a week. Stop and call with bleeding, fluid loss, chest pain, dizziness or regular tightening",
+"mistakes": [
+"Contact sport and falls",
+"Hot rooms",
+"New personal records"
+],
+"stirs": [
+[
+"cond:sacroiliac joint pain",
+1.1
+]
+],
+"helps": [
+"mood, sugar, back and birth recovery"
+],
+"ev": "strong",
+"src": [
+[
+"2019 Canadian guideline for physical activity throughout pregnancy, 2018",
+"https://pubmed.ncbi.nlm.nih.gov/30337460/"
+],
+[
+"Pelvic floor muscle training versus no treatment, or inactive control treatments, for urinary incontinence in women, 2018",
+"https://pubmed.ncbi.nlm.nih.gov/30288727/"
+]
+]
+}
 ]

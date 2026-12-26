@@ -1,1228 +1,1605 @@
 [
- {
-  "id": "g_start_zero",
-  "n": "Go from the sofa to three sessions a week",
-  "group": "heart",
-  "scope": [
-   "org:heart",
-   "sys:circulation",
-   "mus:vastus_lateralis",
-   "mus:vastus_medialis",
-   "mus:vastus_intermedius",
-   "mus:rectus_femoris",
-   "mus:gluteus_maximus"
-  ],
-  "for": "anyone who has not trained for months or years",
-  "needs": [
-   [
-    "a.base",
-    1,
-    1.0
-   ],
-   [
-    "s.kneeext",
-    1,
-    0.6
-   ],
-   [
-    "r.stress",
-    1,
-    0.3
-   ],
-   [
-    "r.sleep",
-    1,
-    0.3
-   ]
-  ],
-  "sign": "Three sessions a week for 6 weeks in a row",
-  "weeks": [
-   6,
-   14
-  ],
-  "path": [
-   {
-    "n": "Show up small",
-    "aim": "10 minutes of walking or chair moves, 3 days a week",
-    "weeks": 2,
-    "ex": [
-     "walk",
-     "sit_to_stand",
-     "wall_press"
-    ]
-   },
-   {
-    "n": "Make it a habit",
-    "aim": "20 minutes, 3 days, same time of day",
-    "weeks": 4,
-    "ex": [
-     "walk",
-     "sit_to_stand",
-     "band_row",
-     "glute_bridge"
-    ]
-   },
-   {
-    "n": "Add a little load",
-    "aim": "30 minutes, 2 days of strength and 1 longer walk",
-    "weeks": 4,
-    "ex": [
-     "goblet_squat",
-     "push_up_incline",
-     "one_arm_row",
-     "walk"
-    ]
-   }
-  ],
-  "dose": "3 times a week, stop while you still feel good",
-  "mistakes": [
-   "Starting with an hour",
-   "Doing seven days in week one and none in week two"
-  ],
-  "stirs": [
-   [
-    "cond:delayed onset muscle soreness",
-    1.5
-   ],
-   [
-    "cond:patellofemoral pain",
-    1.1
-   ]
-  ],
-  "helps": [
-   "mood and sleep",
-   "blood pressure",
-   "every other goal here"
-  ],
-  "ev": "moderate",
-  "src": [
-   [
-    "World Health Organization 2020 guidelines on physical activity and sedentary behaviour, 2020",
-    "https://pubmed.ncbi.nlm.nih.gov/33239350/"
-   ],
-   [
-    "Effectiveness of physical activity interventions for improving depression, anxiety and distress: an overview of systematic reviews, 2023",
-    "https://pubmed.ncbi.nlm.nih.gov/36796860/"
-   ]
-  ]
- },
- {
-  "id": "g_cardio_150",
-  "n": "Move briskly 150 minutes a week",
-  "group": "heart",
-  "scope": [
-   "org:heart",
-   "sys:circulation",
-   "org:lungs",
-   "mus:soleus",
-   "mus:medial_head_of_gastrocnemius",
-   "mus:lateral_head_of_gastrocnemius"
-  ],
-  "for": "adults who can walk 10 minutes without stopping",
-  "needs": [
-   [
-    "a.base",
-    2,
-    1.0
-   ],
-   [
-    "s.calf",
-    1,
-    0.3
-   ],
-   [
-    "e.legs",
-    1,
-    0.4
-   ]
-  ],
-  "sign": "150 minutes of breathing faster in one week, four weeks in a row",
-  "weeks": [
-   4,
-   16
-  ],
-  "path": [
-   {
-    "n": "Find your brisk",
-    "aim": "15 minutes, 4 days, you can talk but not sing",
-    "weeks": 2,
-    "ex": [
-     "walk"
-    ]
-   },
-   {
-    "n": "Add minutes",
-    "aim": "25 minutes, 4 to 5 days",
-    "weeks": 4,
-    "ex": [
-     "walk",
-     "step_up"
-    ]
-   },
-   {
-    "n": "Full amount",
-    "aim": "30 minutes, 5 days, or 75 minutes of harder work",
-    "weeks": 6,
-    "ex": [
-     "walk",
-     "run",
-     "high_knees"
-    ]
-   }
-  ],
-  "dose": "Most days, add about 10 minutes a week",
-  "mistakes": [
-   "Counting slow strolls as brisk",
-   "Leaving out strength work twice a week"
-  ],
-  "stirs": [
-   [
-    "cond:plantar heel pain",
-    1.2
-   ],
-   [
-    "cond:medial tibial stress syndrome",
-    1.2
-   ]
-  ],
-  "helps": [
-   "heart and sugar numbers",
-   "sleep",
-   "weight steady"
-  ],
-  "ev": "strong",
-  "src": [
-   [
-    "World Health Organization 2020 guidelines on physical activity and sedentary behaviour, 2020",
-    "https://pubmed.ncbi.nlm.nih.gov/33239350/"
-   ],
-   [
-    "Effects of frequency, intensity, duration and volume of walking interventions on CVD risk factors: a systematic review and meta-regression analysis of randomised controlled trials among inactive healthy adults, 2018",
-    "https://pubmed.ncbi.nlm.nih.gov/29858464/"
-   ],
-   [
-    "Cardiorespiratory fitness is a strong and consistent predictor of morbidity and mortality among adults: an overview of meta-analyses representing over 20.9 million observations from 199 unique cohort studies, 2024",
-    "https://pubmed.ncbi.nlm.nih.gov/38599681/"
-   ]
-  ]
- },
- {
-  "id": "g_bp_lower",
-  "n": "Lower my blood pressure",
-  "group": "heart",
-  "scope": [
-   "org:heart",
-   "sys:circulation",
-   "mus:vastus_lateralis",
-   "mus:vastus_medialis",
-   "mus:vastus_intermedius",
-   "mus:rectus_femoris"
-  ],
-  "for": "adults with raised blood pressure. Keep your medicine, and ask first if it is 180 over 110 or more",
-  "needs": [
-   [
-    "a.base",
-    2,
-    0.8
-   ],
-   [
-    "e.legs",
-    2,
-    0.7
-   ],
-   [
-    "c.fat",
-    2,
-    0.6
-   ],
-   [
-    "r.stress",
-    2,
-    0.4
-   ],
-   [
-    "r.sleep",
-    2,
-    0.3
-   ]
-  ],
-  "sign": "Average home reading of one week is at least 5 points lower than at the start",
-  "weeks": [
-   6,
-   16
-  ],
-  "path": [
-   {
-    "n": "Walk and measure",
-    "aim": "30 minutes on most days, home readings twice a day for one week",
-    "weeks": 2,
-    "ex": [
-     "walk"
-    ]
-   },
-   {
-    "n": "Wall sits",
-    "aim": "4 times 2 minutes, 2 minutes rest, breathe all the time",
-    "weeks": 4,
-    "ex": [
-     "wall_sit",
-     "walk"
-    ]
-   },
-   {
-    "n": "Add strength",
-    "aim": "2 days a week of light to medium weights",
-    "weeks": 6,
-    "ex": [
-     "wall_sit",
-     "squat",
-     "band_row",
-     "push_up_incline",
-     "walk"
-    ]
-   }
-  ],
-  "dose": "Wall sits 3 days a week, walking on most days",
-  "mistakes": [
-   "Holding your breath",
-   "Stopping tablets on your own",
-   "Judging by one reading"
-  ],
-  "stirs": [
-   [
-    "cond:patellofemoral pain",
-    1.3
-   ],
-   [
-    "cond:knee osteoarthritis",
-    1.1
-   ]
-  ],
-  "helps": [
-   "heart and brain health",
-   "leg staying power"
-  ],
-  "ev": "strong",
-  "src": [
-   [
-    "Exercise training and resting blood pressure: a large-scale pairwise and network meta-analysis of randomised controlled trials, 2023",
-    "https://pubmed.ncbi.nlm.nih.gov/37491419/"
-   ],
-   [
-    "Effects of isometric training based on the entire population on blood pressure regulation: systematic review and meta-analysis of randomized controlled trials, 2026",
-    "https://pubmed.ncbi.nlm.nih.gov/41846839/"
-   ],
-   [
-    "Effects of frequency, intensity, duration and volume of walking interventions on CVD risk factors: a systematic review and meta-regression analysis of randomised controlled trials among inactive healthy adults, 2018",
-    "https://pubmed.ncbi.nlm.nih.gov/29858464/"
-   ]
-  ]
- },
- {
-  "id": "g_rest_pulse",
-  "n": "Bring my resting pulse down",
-  "group": "heart",
-  "scope": [
-   "org:heart",
-   "sys:circulation"
-  ],
-  "for": "people with a normal rhythm who want a fitter heart",
-  "needs": [
-   [
-    "a.max",
-    2,
-    0.9
-   ],
-   [
-    "a.base",
-    2,
-    1.0
-   ],
-   [
-    "r.sleep",
-    2,
-    0.4
-   ],
-   [
-    "r.stress",
-    2,
-    0.4
-   ]
-  ],
-  "sign": "Morning pulse 3 to 6 beats lower, averaged over a week",
-  "weeks": [
-   8,
-   24
-  ],
-  "path": [
-   {
-    "n": "Base",
-    "aim": "30 to 40 easy minutes, 3 days",
-    "weeks": 4,
-    "ex": [
-     "walk"
-    ]
-   },
-   {
-    "n": "Longer",
-    "aim": "45 to 60 easy minutes once a week, plus two shorter ones",
-    "weeks": 4,
-    "ex": [
-     "walk",
-     "run"
-    ]
-   },
-   {
-    "n": "One hard day",
-    "aim": "4 times 4 minutes hard, 3 minutes easy, once a week",
-    "weeks": 6,
-    "ex": [
-     "run",
-     "step_up",
-     "burpee"
-    ]
-   }
-  ],
-  "dose": "3 to 4 times a week, one of them hard at most",
-  "mistakes": [
-   "Every session medium hard",
-   "Checking after coffee or a bad night"
-  ],
-  "stirs": [
-   [
-    "cond:running-related injury",
-    1.3
-   ]
-  ],
-  "helps": [
-   "easier hills",
-   "calmer days"
-  ],
-  "ev": "moderate",
-  "src": [
-   [
-    "Effects of Exercise on the Resting Heart Rate: A Systematic Review and Meta-Analysis of Interventional Studies, 2018",
-    "https://pubmed.ncbi.nlm.nih.gov/30513777/"
-   ],
-   [
-    "Aerobic high-intensity intervals improve VO2max more than moderate training, 2007",
-    "https://pubmed.ncbi.nlm.nih.gov/17414804/"
-   ]
-  ]
- },
- {
-  "id": "g_pulse_recover",
-  "n": "Get my breath back faster",
-  "group": "heart",
-  "scope": [
-   "org:heart",
-   "sys:circulation",
-   "org:lungs"
-  ],
-  "for": "people who puff long after the stairs",
-  "needs": [
-   [
-    "a.max",
-    2,
-    1.0
-   ],
-   [
-    "a.base",
-    2,
-    0.8
-   ],
-   [
-    "a.anaerobic",
-    2,
-    0.5
-   ],
-   [
-    "e.legs",
-    2,
-    0.4
-   ]
-  ],
-  "sign": "You can talk in full sentences one minute after three flights of stairs",
-  "weeks": [
-   6,
-   14
-  ],
-  "path": [
-   {
-    "n": "Easy base",
-    "aim": "30 minutes, 3 days",
-    "weeks": 3,
-    "ex": [
-     "walk"
-    ]
-   },
-   {
-    "n": "Short pushes",
-    "aim": "8 times 1 minute brisk uphill, 1 to 2 minutes easy",
-    "weeks": 4,
-    "ex": [
-     "walk",
-     "step_up",
-     "high_knees"
-    ]
-   },
-   {
-    "n": "Longer pushes",
-    "aim": "4 times 3 to 4 minutes hard, 3 minutes easy",
-    "weeks": 4,
-    "ex": [
-     "run",
-     "step_up",
-     "rope_skip"
-    ]
-   }
-  ],
-  "dose": "2 easy days and 1 or 2 push days a week",
-  "mistakes": [
-   "Going flat out from the first push",
-   "Ignoring new breathlessness. Get that checked"
-  ],
-  "stirs": [
-   [
-    "cond:achilles tendinopathy",
-    1.2
-   ],
-   [
-    "cond:patellofemoral pain",
-    1.2
-   ]
-  ],
-  "helps": [
-   "sport with stops and starts",
-   "stairs"
-  ],
-  "ev": "moderate",
-  "src": [
-   [
-    "Aerobic high-intensity intervals improve VO2max more than moderate training, 2007",
-    "https://pubmed.ncbi.nlm.nih.gov/17414804/"
-   ],
-   [
-    "Effectiveness of High-Intensity Interval Training (HIT) and Continuous Endurance Training for VO2max Improvements: A Systematic Review and Meta-Analysis of Controlled Trials, 2015",
-    "https://pubmed.ncbi.nlm.nih.gov/26243014/"
-   ]
-  ]
- },
- {
-  "id": "g_stairs_four",
-  "n": "Climb four flights without a stop",
-  "group": "heart",
-  "scope": [
-   "org:heart",
-   "sys:circulation",
-   "mus:vastus_lateralis",
-   "mus:vastus_medialis",
-   "mus:vastus_intermedius",
-   "mus:rectus_femoris",
-   "mus:gluteus_maximus",
-   "mus:soleus",
-   "mus:medial_head_of_gastrocnemius",
-   "mus:lateral_head_of_gastrocnemius"
-  ],
-  "for": "anyone who avoids the stairs",
-  "needs": [
-   [
-    "e.legs",
-    2,
-    0.9
-   ],
-   [
-    "a.base",
-    2,
-    0.8
-   ],
-   [
-    "s.kneeext",
-    2,
-    0.7
-   ],
-   [
-    "s.calf",
-    1,
-    0.4
-   ],
-   [
-    "b.moving",
-    1,
-    0.3
-   ]
-  ],
-  "sign": "Four flights in about a minute, able to talk at the top",
-  "weeks": [
-   4,
-   12
-  ],
-  "path": [
-   {
-    "n": "One flight",
-    "aim": "1 flight, 3 to 5 times a day, hand on the rail",
-    "weeks": 2,
-    "ex": [
-     "sit_to_stand",
-     "calf_raise"
-    ]
-   },
-   {
-    "n": "Two flights",
-    "aim": "2 flights, 3 times a day",
-    "weeks": 3,
-    "ex": [
-     "step_up",
-     "calf_raise",
-     "wall_sit"
-    ]
-   },
-   {
-    "n": "Four flights",
-    "aim": "4 flights once a day, brisk",
-    "weeks": 3,
-    "ex": [
-     "step_up",
-     "split_squat",
-     "single_leg_calf_raise"
-    ]
-   }
-  ],
-  "dose": "Most days, plus leg strength twice a week",
-  "mistakes": [
-   "Only going up",
-   "Chest pain or dizziness ignored. Stop and call for help"
-  ],
-  "stirs": [
-   [
-    "cond:patellofemoral pain",
-    1.3
-   ],
-   [
-    "cond:knee osteoarthritis",
-    1.2
-   ]
-  ],
-  "helps": [
-   "heart fitness",
-   "legs for hills"
-  ],
-  "ev": "moderate",
-  "src": [
-   [
-    "Evaluating the Impact of Stair Climbing on Cardiovascular Risk Reduction: A Systematic Review and Meta-analysis, 2026",
-    "https://pubmed.ncbi.nlm.nih.gov/42587225/"
-   ],
-   [
-    "Cardiorespiratory fitness is a strong and consistent predictor of morbidity and mortality among adults: an overview of meta-analyses representing over 20.9 million observations from 199 unique cohort studies, 2024",
-    "https://pubmed.ncbi.nlm.nih.gov/38599681/"
-   ]
-  ]
- },
- {
-  "id": "g_ldl_better",
-  "n": "Improve my cholesterol numbers",
-  "group": "heart",
-  "scope": [
-   "org:heart",
-   "sys:circulation"
-  ],
-  "for": "adults with raised cholesterol, next to food changes and any medicine",
-  "needs": [
-   [
-    "a.base",
-    2,
-    0.9
-   ],
-   [
-    "c.fat",
-    2,
-    0.6
-   ],
-   [
-    "r.fuel",
-    2,
-    0.4
-   ],
-   [
-    "s.hipext",
-    2,
-    0.3
-   ]
-  ],
-  "sign": "Next blood test shows a better LDL or triglyceride number",
-  "weeks": [
-   12,
-   26
-  ],
-  "path": [
-   {
-    "n": "Move often",
-    "aim": "30 minutes, 4 days",
-    "weeks": 4,
-    "ex": [
-     "walk"
-    ]
-   },
-   {
-    "n": "Go further",
-    "aim": "40 to 50 minutes, 4 days, some of it brisk",
-    "weeks": 8,
-    "ex": [
-     "walk",
-     "run"
-    ]
-   },
-   {
-    "n": "Mix in strength",
-    "aim": "2 full body days, 2 to 3 cardio days",
-    "weeks": 12,
-    "ex": [
-     "squat",
-     "one_arm_row",
-     "push_up",
-     "walk"
-    ]
-   }
-  ],
-  "dose": "4 to 5 days a week, test again after 3 months",
-  "mistakes": [
-   "Expecting training alone to do it. Food and genes matter more",
-   "Stopping statins without asking"
-  ],
-  "stirs": [
-   [
-    "cond:plantar heel pain",
-    1.1
-   ]
-  ],
-  "helps": [
-   "blood pressure",
-   "liver fat"
-  ],
-  "ev": "moderate",
-  "src": [
-   [
-    "The Effect of Exercise Training on Blood Lipids: A Systematic Review and Meta-analysis, 2025",
-    "https://pubmed.ncbi.nlm.nih.gov/39331324/"
-   ]
-  ]
- },
- {
-  "id": "g_sugar_steady",
-  "n": "Steady my blood sugar with type 2 diabetes",
-  "group": "heart",
-  "scope": [
-   "sys:circulation",
-   "mus:vastus_lateralis",
-   "mus:vastus_medialis",
-   "mus:vastus_intermedius",
-   "mus:rectus_femoris",
-   "mus:gluteus_maximus",
-   "mus:latissimus_dorsi",
-   "mus:teres_major"
-  ],
-  "for": "adults with type 2 diabetes. On insulin or sulfonylureas, plan for lows with your team first",
-  "needs": [
-   [
-    "a.base",
-    2,
-    0.8
-   ],
-   [
-    "c.muscle",
-    2,
-    0.6
-   ],
-   [
-    "c.fat",
-    2,
-    0.6
-   ],
-   [
-    "s.kneeext",
-    2,
-    0.5
-   ],
-   [
-    "b.single",
-    1,
-    0.3
-   ]
-  ],
-  "sign": "Long-term sugar (HbA1c) is lower at the next check",
-  "weeks": [
-   12,
-   26
-  ],
-  "path": [
-   {
-    "n": "After meals",
-    "aim": "10 to 15 minutes of walking after the biggest meal, daily",
-    "weeks": 2,
-    "ex": [
-     "walk"
-    ]
-   },
-   {
-    "n": "Add muscle work",
-    "aim": "2 days a week, 5 moves, 2 sets of 10",
-    "weeks": 6,
-    "ex": [
-     "sit_to_stand",
-     "band_row",
-     "push_up_incline",
-     "glute_bridge",
-     "calf_raise"
-    ]
-   },
-   {
-    "n": "Both, every week",
-    "aim": "150 minutes of brisk movement and 2 to 3 strength days",
-    "weeks": 12,
-    "ex": [
-     "goblet_squat",
-     "romanian_deadlift",
-     "one_arm_row",
-     "floor_press",
-     "walk"
-    ]
-   }
-  ],
-  "dose": "No more than 2 days without movement",
-  "mistakes": [
-   "No sugar at hand during training",
-   "Not checking your feet for sores"
-  ],
-  "stirs": [
-   [
-    "cond:plantar heel pain",
-    1.2
-   ]
-  ],
-  "helps": [
-   "heart risk",
-   "nerves and feet",
-   "energy"
-  ],
-  "ev": "strong",
-  "src": [
-   [
-    "The Best Exercise Modality and Dose to Reduce Glycosylated Hemoglobin in Patients with Type 2 Diabetes: A Systematic Review with Pairwise, Network, and Dose-Response Meta-Analyses, 2024",
-    "https://pubmed.ncbi.nlm.nih.gov/38916824/"
-   ],
-   [
-    "World Health Organization 2020 guidelines on physical activity and sedentary behaviour, 2020",
-    "https://pubmed.ncbi.nlm.nih.gov/33239350/"
-   ]
-  ]
- },
- {
-  "id": "g_diabetes_avoid",
-  "n": "Keep type 2 diabetes away",
-  "group": "heart",
-  "scope": [
-   "sys:circulation",
-   "org:liver",
-   "mus:vastus_lateralis",
-   "mus:vastus_medialis",
-   "mus:vastus_intermedius",
-   "mus:rectus_femoris",
-   "mus:gluteus_maximus"
-  ],
-  "for": "adults told they have raised sugar or prediabetes",
-  "needs": [
-   [
-    "c.fat",
-    2,
-    1.0
-   ],
-   [
-    "a.base",
-    2,
-    0.8
-   ],
-   [
-    "c.muscle",
-    2,
-    0.4
-   ],
-   [
-    "r.sleep",
-    2,
-    0.3
-   ]
-  ],
-  "sign": "Sugar test back in the normal range, waist down",
-  "weeks": [
-   16,
-   52
-  ],
-  "path": [
-   {
-    "n": "Walk after meals",
-    "aim": "15 minutes, once or twice a day",
-    "weeks": 4,
-    "ex": [
-     "walk"
-    ]
-   },
-   {
-    "n": "Reach 150 minutes",
-    "aim": "30 minutes, 5 days",
-    "weeks": 8,
-    "ex": [
-     "walk",
-     "step_up"
-    ]
-   },
-   {
-    "n": "Add strength",
-    "aim": "2 days a week, whole body",
-    "weeks": 12,
-    "ex": [
-     "squat",
-     "hip_thrust",
-     "one_arm_row",
-     "push_up",
-     "walk"
-    ]
-   }
-  ],
-  "dose": "5 days a week, with food changes if you carry extra weight",
-  "mistakes": [
-   "Waiting for the next yearly test",
-   "Strict diets you cannot keep"
-  ],
-  "stirs": [
-   [
-    "cond:knee osteoarthritis",
-    1.1
-   ]
-  ],
-  "helps": [
-   "heart",
-   "waist",
-   "energy"
-  ],
-  "ev": "strong",
-  "src": [
-   [
-    "Reduction in the incidence of type 2 diabetes with lifestyle intervention or metformin, 2002",
-    "https://pubmed.ncbi.nlm.nih.gov/11832527/"
-   ],
-   [
-    "Efficacy of lifestyle weight loss interventions on regression to normoglycemia and progression to type 2 diabetes in individuals with prediabetes: a systematic review and pairwise and dose-response meta-analyses, 2024",
-    "https://pubmed.ncbi.nlm.nih.gov/39222689/"
-   ]
-  ]
- },
- {
-  "id": "g_liver_fat",
-  "n": "Get fat out of my liver",
-  "group": "heart",
-  "scope": [
-   "org:liver",
-   "sys:circulation"
-  ],
-  "for": "adults told they have a fatty liver",
-  "needs": [
-   [
-    "a.base",
-    2,
-    0.9
-   ],
-   [
-    "c.fat",
-    2,
-    0.9
-   ],
-   [
-    "c.muscle",
-    2,
-    0.4
-   ],
-   [
-    "r.fuel",
-    2,
-    0.3
-   ]
-  ],
-  "sign": "Your next scan or blood test looks better",
-  "weeks": [
-   12,
-   40
-  ],
-  "path": [
-   {
-    "n": "Start",
-    "aim": "30 minutes brisk, 3 days",
-    "weeks": 4,
-    "ex": [
-     "walk"
-    ]
-   },
-   {
-    "n": "Reach the dose",
-    "aim": "150 minutes a week, brisk",
-    "weeks": 8,
-    "ex": [
-     "walk",
-     "run",
-     "step_up"
-    ]
-   },
-   {
-    "n": "Keep and mix",
-    "aim": "Add 2 strength days",
-    "weeks": 12,
-    "ex": [
-     "squat",
-     "band_row",
-     "push_up",
-     "walk"
-    ]
-   }
-  ],
-  "dose": "150 minutes a week or more, less alcohol and fewer sugary drinks",
-  "mistakes": [
-   "Counting only the scale. Liver fat can drop without weight loss"
-  ],
-  "stirs": [
-   [
-    "cond:plantar heel pain",
-    1.1
-   ]
-  ],
-  "helps": [
-   "sugar and cholesterol",
-   "waist"
-  ],
-  "ev": "moderate",
-  "src": [
-   [
-    "Exercise Training Is Associated With Treatment Response in Liver Fat Content by Magnetic Resonance Imaging Independent of Clinically Significant Body Weight Loss in Patients With Nonalcoholic Fatty Liver Disease: A Systematic Review and Meta-Analysis, 2023",
-    "https://pubmed.ncbi.nlm.nih.gov/36705333/"
-   ],
-   [
-    "Combined exercise training and dietary interventions versus independent effect of exercise on ectopic fat in individuals with overweight and obesity: a systematic review, meta-analysis, and meta-regression, 2025",
-    "https://pubmed.ncbi.nlm.nih.gov/40619882/"
-   ],
-   [
-    "Exercise and ectopic fat in type 2 diabetes: A systematic review and meta-analysis, 2017",
-    "https://pubmed.ncbi.nlm.nih.gov/28162956/"
-   ]
-  ]
- },
- {
-  "id": "g_arteries",
-  "n": "Keep my arteries supple",
-  "group": "heart",
-  "scope": [
-   "org:heart",
-   "sys:circulation"
-  ],
-  "for": "adults over 40, above all with raised blood pressure",
-  "needs": [
-   [
-    "a.base",
-    2,
-    1.0
-   ],
-   [
-    "a.max",
-    2,
-    0.6
-   ],
-   [
-    "c.fat",
-    2,
-    0.4
-   ],
-   [
-    "r.stress",
-    2,
-    0.3
-   ]
-  ],
-  "sign": "Lower blood pressure and an easier hill after 3 months",
-  "weeks": [
-   12,
-   40
-  ],
-  "path": [
-   {
-    "n": "Regular walks",
-    "aim": "30 minutes, 4 days",
-    "weeks": 4,
-    "ex": [
-     "walk"
-    ]
-   },
-   {
-    "n": "Brisk and longer",
-    "aim": "40 minutes, 4 days",
-    "weeks": 8,
-    "ex": [
-     "walk",
-     "run"
-    ]
-   },
-   {
-    "n": "Some hard minutes",
-    "aim": "4 times 3 minutes hard once a week",
-    "weeks": 8,
-    "ex": [
-     "run",
-     "step_up",
-     "walk"
-    ]
-   }
-  ],
-  "dose": "4 to 5 days a week, all year",
-  "mistakes": [
-   "Smoking on",
-   "Only lifting very heavy and no cardio"
-  ],
-  "stirs": [
-   [
-    "cond:achilles tendinopathy",
-    1.1
-   ]
-  ],
-  "helps": [
-   "blood pressure",
-   "brain health"
-  ],
-  "ev": "moderate",
-  "src": [
-   [
-    "Exercise training reduces arterial stiffness in adults with hypertension: a systematic review and meta-analysis, 2021",
-    "https://pubmed.ncbi.nlm.nih.gov/32833924/"
-   ],
-   [
-    "Exercise training and resting blood pressure: a large-scale pairwise and network meta-analysis of randomised controlled trials, 2023",
-    "https://pubmed.ncbi.nlm.nih.gov/37491419/"
-   ]
-  ]
- },
- {
-  "id": "g_bike_hour",
-  "n": "Ride a bike for an hour",
-  "group": "heart",
-  "scope": [
-   "org:heart",
-   "sys:circulation",
-   "mus:vastus_lateralis",
-   "mus:vastus_medialis",
-   "mus:vastus_intermedius",
-   "mus:rectus_femoris",
-   "mus:gluteus_maximus"
-  ],
-  "for": "anyone who can balance on a bike, or has an exercise bike",
-  "needs": [
-   [
-    "a.base",
-    2,
-    1.0
-   ],
-   [
-    "e.legs",
-    2,
-    0.8
-   ],
-   [
-    "s.trunkext",
-    1,
-    0.4
-   ],
-   [
-    "s.neck",
-    1,
-    0.2
-   ],
-   [
-    "b.moving",
-    1,
-    0.3
-   ]
-  ],
-  "sign": "60 minutes, easy talk pace, no sore knee, bottom or neck next day",
-  "weeks": [
-   4,
-   12
-  ],
-  "path": [
-   {
-    "n": "Fit and first rides",
-    "aim": "3 rides of 15 minutes, knee slightly bent at the lowest point",
-    "weeks": 2,
-    "ex": [
-     "glute_bridge",
-     "wall_sit"
-    ]
-   },
-   {
-    "n": "Longer",
-    "aim": "2 rides of 25 and 1 of 40 minutes",
-    "weeks": 4,
-    "ex": [
-     "split_squat",
-     "bird_dog"
-    ]
-   },
-   {
-    "n": "The hour",
-    "aim": "1 ride of 60 minutes a week, 2 shorter",
-    "weeks": 4,
-    "ex": [
-     "goblet_squat",
-     "plank",
-     "hip_flexor_stretch"
-    ]
-   }
-  ],
-  "dose": "3 rides a week, about 10 minutes longer each week on one of them",
-  "mistakes": [
-   "Saddle too low",
-   "Heavy gears with slow legs"
-  ],
-  "stirs": [
-   [
-    "cond:patellofemoral pain",
-    1.4
-   ],
-   [
-    "cond:iliotibial band syndrome",
-    1.2
-   ],
-   [
-    "cond:carpal tunnel syndrome",
-    1.1
-   ],
-   [
-    "cond:neck pain",
-    1.2
-   ]
-  ],
-  "helps": [
-   "heart without impact",
-   "sore knees and hips that dislike running"
-  ],
-  "ev": "moderate",
-  "src": [
-   [
-    "Pain and body position on the bicycle in competitive and recreational road cyclists: A retrospective study, 2023",
-    "https://pubmed.ncbi.nlm.nih.gov/34142644/"
-   ],
-   [
-    "Equations to Prescribe Bicycle Saddle Height based on Desired Joint Kinematics and Bicycle Geometry, 2022",
-    "https://pubmed.ncbi.nlm.nih.gov/33691592/"
-   ],
-   [
-    "Cycling injuries of the lower extremity, 2007",
-    "https://pubmed.ncbi.nlm.nih.gov/18063715/"
-   ]
-  ]
- }
+{
+"id": "g_start_zero",
+"n": "Go from the sofa to three sessions a week",
+"group": "heart",
+"scope": [
+"org:heart",
+"sys:circulation",
+"mus:vastus_lateralis",
+"mus:vastus_medialis",
+"mus:vastus_intermedius",
+"mus:rectus_femoris",
+"mus:gluteus_maximus"
+],
+"for": "anyone who has not trained for months or years",
+"needs": [
+[
+"a.base",
+1,
+1
+],
+[
+"s.kneeext",
+1,
+0.6
+],
+[
+"r.stress",
+1,
+0.3
+],
+[
+"r.sleep",
+1,
+0.3
+]
+],
+"sign": "Three sessions a week for 6 weeks in a row",
+"weeks": [
+6,
+14
+],
+"path": [
+{
+"n": "Show up small",
+"aim": "10 minutes of walking or chair moves, 3 days a week",
+"weeks": 2,
+"ex": [
+"walk",
+"sit_to_stand",
+"wall_press"
+],
+"main": "all",
+"amt": {
+"walk": [
+1,
+10,
+10
+]
+},
+"wk": 3
+},
+{
+"n": "Make it a habit",
+"aim": "20 minutes, 3 days, same time of day",
+"weeks": 4,
+"ex": [
+"walk",
+"sit_to_stand",
+"band_row",
+"glute_bridge"
+],
+"main": "all",
+"amt": {
+"walk": [
+1,
+20,
+20
+]
+},
+"wk": 3
+},
+{
+"n": "Add a little load",
+"aim": "30 minutes, 2 days of strength and 1 longer walk",
+"weeks": 4,
+"ex": [
+"goblet_squat",
+"push_up_incline",
+"one_arm_row",
+"walk"
+],
+"main": "all",
+"amt": {
+"walk": [
+1,
+30,
+30
+]
+},
+"wk": 3
+}
+],
+"dose": "3 times a week, stop while you still feel good",
+"mistakes": [
+"Starting with an hour",
+"Doing seven days in week one and none in week two"
+],
+"stirs": [
+[
+"cond:delayed onset muscle soreness",
+1.5
+],
+[
+"cond:patellofemoral pain",
+1.1
+]
+],
+"helps": [
+"mood and sleep",
+"blood pressure",
+"every other goal here"
+],
+"ev": "moderate",
+"src": [
+[
+"World Health Organization 2020 guidelines on physical activity and sedentary behaviour, 2020",
+"https://pubmed.ncbi.nlm.nih.gov/33239350/"
+],
+[
+"Effectiveness of physical activity interventions for improving depression, anxiety and distress: an overview of systematic reviews, 2023",
+"https://pubmed.ncbi.nlm.nih.gov/36796860/"
+]
+]
+},
+{
+"id": "g_cardio_150",
+"n": "Move briskly 150 minutes a week",
+"group": "heart",
+"scope": [
+"org:heart",
+"sys:circulation",
+"org:lungs",
+"mus:soleus",
+"mus:medial_head_of_gastrocnemius",
+"mus:lateral_head_of_gastrocnemius"
+],
+"for": "adults who can walk 10 minutes without stopping",
+"needs": [
+[
+"a.base",
+2,
+1
+],
+[
+"s.calf",
+1,
+0.3
+],
+[
+"e.legs",
+1,
+0.4
+]
+],
+"sign": "150 minutes of breathing faster in one week, four weeks in a row",
+"weeks": [
+4,
+16
+],
+"path": [
+{
+"n": "Find your brisk",
+"aim": "15 minutes, 4 days, you can talk but not sing",
+"weeks": 2,
+"ex": [
+"walk"
+],
+"main": [
+"walk"
+],
+"amt": {
+"walk": [
+1,
+15,
+15
+]
+},
+"wk": 4
+},
+{
+"n": "Add minutes",
+"aim": "25 minutes, 4 to 5 days",
+"weeks": 4,
+"ex": [
+"walk",
+"step_up"
+],
+"main": [
+"walk"
+],
+"amt": {
+"walk": [
+1,
+25,
+25
+]
+},
+"wk": 5
+},
+{
+"n": "Full amount",
+"aim": "30 minutes, 5 days, or 75 minutes of harder work",
+"weeks": 6,
+"ex": [
+"walk",
+"run",
+"high_knees"
+],
+"main": [
+"walk"
+],
+"amt": {
+"walk": [
+1,
+30,
+30
+]
+},
+"wk": 5
+}
+],
+"dose": "Most days, add about 10 minutes a week",
+"mistakes": [
+"Counting slow strolls as brisk",
+"Leaving out strength work twice a week"
+],
+"stirs": [
+[
+"cond:plantar heel pain",
+1.2
+],
+[
+"cond:medial tibial stress syndrome",
+1.2
+]
+],
+"helps": [
+"heart and sugar numbers",
+"sleep",
+"weight steady"
+],
+"ev": "strong",
+"src": [
+[
+"World Health Organization 2020 guidelines on physical activity and sedentary behaviour, 2020",
+"https://pubmed.ncbi.nlm.nih.gov/33239350/"
+],
+[
+"Effects of frequency, intensity, duration and volume of walking interventions on CVD risk factors: a systematic review and meta-regression analysis of randomised controlled trials among inactive healthy adults, 2018",
+"https://pubmed.ncbi.nlm.nih.gov/29858464/"
+],
+[
+"Cardiorespiratory fitness is a strong and consistent predictor of morbidity and mortality among adults: an overview of meta-analyses representing over 20.9 million observations from 199 unique cohort studies, 2024",
+"https://pubmed.ncbi.nlm.nih.gov/38599681/"
+]
+]
+},
+{
+"id": "g_bp_lower",
+"n": "Lower my blood pressure",
+"group": "heart",
+"scope": [
+"org:heart",
+"sys:circulation",
+"mus:vastus_lateralis",
+"mus:vastus_medialis",
+"mus:vastus_intermedius",
+"mus:rectus_femoris"
+],
+"for": "adults with raised blood pressure. Keep your medicine, and ask first if it is 180 over 110 or more",
+"needs": [
+[
+"a.base",
+2,
+0.8
+],
+[
+"e.legs",
+2,
+0.7
+],
+[
+"c.fat",
+2,
+0.6
+],
+[
+"r.stress",
+2,
+0.4
+],
+[
+"r.sleep",
+2,
+0.3
+]
+],
+"sign": "Average home reading of one week is at least 5 points lower than at the start",
+"weeks": [
+6,
+16
+],
+"path": [
+{
+"n": "Walk and measure",
+"aim": "30 minutes on most days, home readings twice a day for one week",
+"weeks": 2,
+"ex": [
+"walk"
+],
+"main": [
+"walk"
+],
+"amt": {
+"walk": [
+1,
+20,
+30
+]
+},
+"wk": 5
+},
+{
+"n": "Wall sits",
+"aim": "4 times 2 minutes, 2 minutes rest, breathe all the time",
+"weeks": 4,
+"ex": [
+"wall_sit",
+"walk"
+],
+"main": [
+"wall_sit"
+],
+"amt": {
+"wall_sit": [
+4,
+45,
+120
+],
+"walk": [
+1,
+20,
+30
+]
+},
+"way": {
+"wall_sit": "Never hold your breath"
+}
+},
+{
+"n": "Add strength",
+"aim": "2 days a week of light to medium weights",
+"weeks": 6,
+"ex": [
+"wall_sit",
+"squat",
+"band_row",
+"push_up_incline",
+"walk"
+],
+"main": "all",
+"amt": {
+"walk": [
+1,
+30,
+30
+]
+},
+"wk": 2
+}
+],
+"dose": "Wall sits 3 days a week, walking on most days",
+"mistakes": [
+"Holding your breath",
+"Stopping tablets on your own",
+"Judging by one reading"
+],
+"stirs": [
+[
+"cond:patellofemoral pain",
+1.3
+],
+[
+"cond:knee osteoarthritis",
+1.1
+]
+],
+"helps": [
+"heart and brain health",
+"leg staying power"
+],
+"ev": "strong",
+"src": [
+[
+"Exercise training and resting blood pressure: a large-scale pairwise and network meta-analysis of randomised controlled trials, 2023",
+"https://pubmed.ncbi.nlm.nih.gov/37491419/"
+],
+[
+"Effects of isometric training based on the entire population on blood pressure regulation: systematic review and meta-analysis of randomized controlled trials, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/41846839/"
+],
+[
+"Effects of frequency, intensity, duration and volume of walking interventions on CVD risk factors: a systematic review and meta-regression analysis of randomised controlled trials among inactive healthy adults, 2018",
+"https://pubmed.ncbi.nlm.nih.gov/29858464/"
+]
+]
+},
+{
+"id": "g_rest_pulse",
+"n": "Bring my resting pulse down",
+"group": "heart",
+"scope": [
+"org:heart",
+"sys:circulation"
+],
+"for": "people with a normal rhythm who want a fitter heart",
+"needs": [
+[
+"a.max",
+2,
+0.9
+],
+[
+"a.base",
+2,
+1
+],
+[
+"r.sleep",
+2,
+0.4
+],
+[
+"r.stress",
+2,
+0.4
+]
+],
+"sign": "Morning pulse 3 to 6 beats lower, averaged over a week",
+"weeks": [
+8,
+24
+],
+"path": [
+{
+"n": "Base",
+"aim": "30 to 40 easy minutes, 3 days",
+"weeks": 4,
+"ex": [
+"walk"
+],
+"main": [
+"walk"
+],
+"amt": {
+"walk": [
+1,
+30,
+40
+]
+},
+"wk": 3
+},
+{
+"n": "Longer",
+"aim": "45 to 60 easy minutes once a week, plus two shorter ones",
+"weeks": 4,
+"ex": [
+"walk",
+"run"
+],
+"main": [
+"walk"
+],
+"amt": {
+"walk": [
+1,
+45,
+60
+]
+},
+"wk": 3
+},
+{
+"n": "One hard day",
+"aim": "4 times 4 minutes hard, 3 minutes easy, once a week",
+"weeks": 6,
+"ex": [
+"run",
+"step_up",
+"burpee"
+],
+"main": [],
+"do": "Walk uphill, ride or run",
+"like": [
+"run",
+"step_up"
+],
+"amt": {
+"run": [
+1,
+20,
+30
+]
+},
+"wk": 1
+}
+],
+"dose": "3 to 4 times a week, one of them hard at most",
+"mistakes": [
+"Every session medium hard",
+"Checking after coffee or a bad night"
+],
+"stirs": [
+[
+"cond:running-related injury",
+1.3
+]
+],
+"helps": [
+"easier hills",
+"calmer days"
+],
+"ev": "moderate",
+"src": [
+[
+"Effects of Exercise on the Resting Heart Rate: A Systematic Review and Meta-Analysis of Interventional Studies, 2018",
+"https://pubmed.ncbi.nlm.nih.gov/30513777/"
+],
+[
+"Aerobic high-intensity intervals improve VO2max more than moderate training, 2007",
+"https://pubmed.ncbi.nlm.nih.gov/17414804/"
+]
+],
+"up": "g_vo2_top"
+},
+{
+"id": "g_pulse_recover",
+"n": "Get my breath back faster",
+"group": "heart",
+"scope": [
+"org:heart",
+"sys:circulation",
+"org:lungs"
+],
+"for": "people who puff long after the stairs",
+"needs": [
+[
+"a.max",
+2,
+1
+],
+[
+"a.base",
+2,
+0.8
+],
+[
+"a.anaerobic",
+2,
+0.5
+],
+[
+"e.legs",
+2,
+0.4
+]
+],
+"sign": "You can talk in full sentences one minute after three flights of stairs",
+"weeks": [
+6,
+14
+],
+"path": [
+{
+"n": "Easy base",
+"aim": "30 minutes, 3 days",
+"weeks": 3,
+"ex": [
+"walk"
+],
+"main": [
+"walk"
+],
+"amt": {
+"walk": [
+1,
+30,
+30
+]
+},
+"wk": 3
+},
+{
+"n": "Short pushes",
+"aim": "8 times 1 minute brisk uphill, 1 to 2 minutes easy",
+"weeks": 4,
+"ex": [
+"walk",
+"step_up",
+"high_knees"
+],
+"main": [],
+"do": "Walk or step uphill",
+"like": [
+"step_up",
+"high_knees"
+],
+"amt": {
+"walk": [
+1,
+20,
+30
+]
+}
+},
+{
+"n": "Longer pushes",
+"aim": "4 times 3 to 4 minutes hard, 3 minutes easy",
+"weeks": 4,
+"ex": [
+"run",
+"step_up",
+"rope_skip"
+],
+"main": [],
+"do": "Uphill, on stairs or running",
+"like": [
+"run",
+"step_up"
+],
+"amt": {
+"run": [
+1,
+20,
+30
+]
+}
+}
+],
+"dose": "2 easy days and 1 or 2 push days a week",
+"mistakes": [
+"Going flat out from the first push",
+"Ignoring new breathlessness. Get that checked"
+],
+"stirs": [
+[
+"cond:achilles tendinopathy",
+1.2
+],
+[
+"cond:patellofemoral pain",
+1.2
+]
+],
+"helps": [
+"sport with stops and starts",
+"stairs"
+],
+"ev": "moderate",
+"src": [
+[
+"Aerobic high-intensity intervals improve VO2max more than moderate training, 2007",
+"https://pubmed.ncbi.nlm.nih.gov/17414804/"
+],
+[
+"Effectiveness of High-Intensity Interval Training (HIT) and Continuous Endurance Training for VO2max Improvements: A Systematic Review and Meta-Analysis of Controlled Trials, 2015",
+"https://pubmed.ncbi.nlm.nih.gov/26243014/"
+]
+]
+},
+{
+"id": "g_stairs_four",
+"n": "Climb four flights without a stop",
+"group": "heart",
+"scope": [
+"org:heart",
+"sys:circulation",
+"mus:vastus_lateralis",
+"mus:vastus_medialis",
+"mus:vastus_intermedius",
+"mus:rectus_femoris",
+"mus:gluteus_maximus",
+"mus:soleus",
+"mus:medial_head_of_gastrocnemius",
+"mus:lateral_head_of_gastrocnemius"
+],
+"for": "anyone who avoids the stairs",
+"needs": [
+[
+"e.legs",
+2,
+0.9
+],
+[
+"a.base",
+2,
+0.8
+],
+[
+"s.kneeext",
+2,
+0.7
+],
+[
+"s.calf",
+1,
+0.4
+],
+[
+"b.moving",
+1,
+0.3
+]
+],
+"sign": "Four flights in about a minute, able to talk at the top",
+"weeks": [
+4,
+12
+],
+"path": [
+{
+"n": "One flight",
+"aim": "1 flight, 3 to 5 times a day, hand on the rail",
+"weeks": 2,
+"ex": [
+"sit_to_stand",
+"calf_raise"
+],
+"main": [],
+"do": "Stairs",
+"like": [
+"step_up"
+],
+"per": 3
+},
+{
+"n": "Two flights",
+"aim": "2 flights, 3 times a day",
+"weeks": 3,
+"ex": [
+"step_up",
+"calf_raise",
+"wall_sit"
+],
+"main": [],
+"do": "Stairs",
+"like": [
+"step_up"
+],
+"per": 3
+},
+{
+"n": "Four flights",
+"aim": "4 flights once a day, brisk",
+"weeks": 3,
+"ex": [
+"step_up",
+"split_squat",
+"single_leg_calf_raise"
+],
+"main": [],
+"do": "Stairs",
+"like": [
+"step_up",
+"high_knees"
+],
+"wk": 7
+}
+],
+"dose": "Most days, plus leg strength twice a week",
+"mistakes": [
+"Only going up",
+"Chest pain or dizziness ignored. Stop and call 911"
+],
+"stirs": [
+[
+"cond:patellofemoral pain",
+1.3
+],
+[
+"cond:knee osteoarthritis",
+1.2
+]
+],
+"helps": [
+"heart fitness",
+"legs for hills"
+],
+"ev": "moderate",
+"src": [
+[
+"Evaluating the Impact of Stair Climbing on Cardiovascular Risk Reduction: A Systematic Review and Meta-analysis, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/42587225/"
+],
+[
+"Cardiorespiratory fitness is a strong and consistent predictor of morbidity and mortality among adults: an overview of meta-analyses representing over 20.9 million observations from 199 unique cohort studies, 2024",
+"https://pubmed.ncbi.nlm.nih.gov/38599681/"
+]
+]
+},
+{
+"id": "g_ldl_better",
+"n": "Improve my cholesterol numbers",
+"group": "heart",
+"scope": [
+"org:heart",
+"sys:circulation"
+],
+"for": "adults with raised cholesterol, next to food changes and any medicine",
+"needs": [
+[
+"a.base",
+2,
+0.9
+],
+[
+"c.fat",
+2,
+0.6
+],
+[
+"r.fuel",
+2,
+0.4
+],
+[
+"s.hipext",
+2,
+0.3
+]
+],
+"sign": "Next blood test shows a better LDL or triglyceride number",
+"weeks": [
+12,
+26
+],
+"path": [
+{
+"n": "Move often",
+"aim": "30 minutes, 4 days",
+"weeks": 4,
+"ex": [
+"walk"
+],
+"main": [
+"walk"
+],
+"amt": {
+"walk": [
+1,
+30,
+30
+]
+},
+"wk": 4
+},
+{
+"n": "Go further",
+"aim": "40 to 50 minutes, 4 days, some of it brisk",
+"weeks": 8,
+"ex": [
+"walk",
+"run"
+],
+"main": [
+"walk"
+],
+"amt": {
+"walk": [
+1,
+40,
+50
+],
+"run": [
+1,
+20,
+30
+]
+},
+"wk": 4
+},
+{
+"n": "Mix in strength",
+"aim": "2 full body days, 2 to 3 cardio days",
+"weeks": 12,
+"ex": [
+"squat",
+"one_arm_row",
+"push_up",
+"walk"
+],
+"main": "all",
+"amt": {
+"walk": [
+1,
+30,
+40
+]
+}
+}
+],
+"dose": "4 to 5 days a week, test again after 3 months",
+"mistakes": [
+"Expecting training alone to do it. Food and genes matter more",
+"Stopping statins without asking"
+],
+"stirs": [
+[
+"cond:plantar heel pain",
+1.1
+]
+],
+"helps": [
+"blood pressure",
+"liver fat"
+],
+"ev": "moderate",
+"src": [
+[
+"The Effect of Exercise Training on Blood Lipids: A Systematic Review and Meta-analysis, 2025",
+"https://pubmed.ncbi.nlm.nih.gov/39331324/"
+]
+]
+},
+{
+"id": "g_sugar_steady",
+"n": "Steady my blood sugar with type 2 diabetes",
+"group": "heart",
+"scope": [
+"sys:circulation",
+"mus:vastus_lateralis",
+"mus:vastus_medialis",
+"mus:vastus_intermedius",
+"mus:rectus_femoris",
+"mus:gluteus_maximus",
+"mus:latissimus_dorsi",
+"mus:teres_major"
+],
+"for": "adults with type 2 diabetes. On insulin or sulfonylureas, plan for lows with your team first",
+"needs": [
+[
+"a.base",
+2,
+0.8
+],
+[
+"c.muscle",
+2,
+0.6
+],
+[
+"c.fat",
+2,
+0.6
+],
+[
+"s.kneeext",
+2,
+0.5
+],
+[
+"b.single",
+1,
+0.3
+]
+],
+"sign": "Long-term sugar (HbA1c) is lower at the next check",
+"weeks": [
+12,
+26
+],
+"path": [
+{
+"n": "After meals",
+"aim": "10 to 15 minutes of walking after the biggest meal, daily",
+"weeks": 2,
+"ex": [
+"walk"
+],
+"main": [
+"walk"
+],
+"amt": {
+"walk": [
+1,
+10,
+15
+]
+},
+"wk": 7
+},
+{
+"n": "Add muscle work",
+"aim": "2 days a week, 5 moves, 2 sets of 10",
+"weeks": 6,
+"ex": [
+"sit_to_stand",
+"band_row",
+"push_up_incline",
+"glute_bridge",
+"calf_raise"
+],
+"main": "all",
+"wk": 2
+},
+{
+"n": "Both, every week",
+"aim": "150 minutes of brisk movement and 2 to 3 strength days",
+"weeks": 12,
+"ex": [
+"goblet_squat",
+"romanian_deadlift",
+"one_arm_row",
+"floor_press",
+"walk"
+],
+"main": "all",
+"amt": {
+"walk": [
+1,
+30,
+30
+]
+}
+}
+],
+"dose": "No more than 2 days without movement",
+"mistakes": [
+"No sugar at hand during training",
+"Not checking your feet for sores"
+],
+"stirs": [
+[
+"cond:plantar heel pain",
+1.2
+]
+],
+"helps": [
+"heart risk",
+"nerves and feet",
+"energy"
+],
+"ev": "strong",
+"src": [
+[
+"The Best Exercise Modality and Dose to Reduce Glycosylated Hemoglobin in Patients with Type 2 Diabetes: A Systematic Review with Pairwise, Network, and Dose-Response Meta-Analyses, 2024",
+"https://pubmed.ncbi.nlm.nih.gov/38916824/"
+],
+[
+"World Health Organization 2020 guidelines on physical activity and sedentary behaviour, 2020",
+"https://pubmed.ncbi.nlm.nih.gov/33239350/"
+]
+]
+},
+{
+"id": "g_diabetes_avoid",
+"n": "Keep type 2 diabetes away",
+"group": "heart",
+"scope": [
+"sys:circulation",
+"org:liver",
+"mus:vastus_lateralis",
+"mus:vastus_medialis",
+"mus:vastus_intermedius",
+"mus:rectus_femoris",
+"mus:gluteus_maximus"
+],
+"for": "adults told they have raised sugar or prediabetes",
+"needs": [
+[
+"c.fat",
+2,
+1
+],
+[
+"a.base",
+2,
+0.8
+],
+[
+"c.muscle",
+2,
+0.4
+],
+[
+"r.sleep",
+2,
+0.3
+]
+],
+"sign": "Sugar test back in the normal range, waist down",
+"weeks": [
+16,
+52
+],
+"path": [
+{
+"n": "Walk after meals",
+"aim": "15 minutes, once or twice a day",
+"weeks": 4,
+"ex": [
+"walk"
+],
+"main": [
+"walk"
+],
+"amt": {
+"walk": [
+1,
+15,
+15
+]
+},
+"wk": 7
+},
+{
+"n": "Reach 150 minutes",
+"aim": "30 minutes, 5 days",
+"weeks": 8,
+"ex": [
+"walk",
+"step_up"
+],
+"main": [
+"walk"
+],
+"amt": {
+"walk": [
+1,
+20,
+30
+]
+},
+"wk": 5
+},
+{
+"n": "Add strength",
+"aim": "2 days a week, whole body",
+"weeks": 12,
+"ex": [
+"squat",
+"hip_thrust",
+"one_arm_row",
+"push_up",
+"walk"
+],
+"main": "all",
+"amt": {
+"walk": [
+1,
+30,
+30
+]
+},
+"wk": 2
+}
+],
+"dose": "5 days a week, with food changes if you carry extra weight",
+"mistakes": [
+"Waiting for the next yearly test",
+"Strict diets you cannot keep"
+],
+"stirs": [
+[
+"cond:knee osteoarthritis",
+1.1
+]
+],
+"helps": [
+"heart",
+"waist",
+"energy"
+],
+"ev": "strong",
+"src": [
+[
+"Reduction in the incidence of type 2 diabetes with lifestyle intervention or metformin, 2002",
+"https://pubmed.ncbi.nlm.nih.gov/11832527/"
+],
+[
+"Efficacy of lifestyle weight loss interventions on regression to normoglycemia and progression to type 2 diabetes in individuals with prediabetes: a systematic review and pairwise and dose-response meta-analyses, 2024",
+"https://pubmed.ncbi.nlm.nih.gov/39222689/"
+]
+]
+},
+{
+"id": "g_liver_fat",
+"n": "Get fat out of my liver",
+"group": "heart",
+"scope": [
+"org:liver",
+"sys:circulation"
+],
+"for": "adults told they have a fatty liver",
+"needs": [
+[
+"a.base",
+2,
+0.9
+],
+[
+"c.fat",
+2,
+0.9
+],
+[
+"c.muscle",
+2,
+0.4
+],
+[
+"r.fuel",
+2,
+0.3
+]
+],
+"sign": "Your next scan or blood test looks better",
+"weeks": [
+12,
+40
+],
+"path": [
+{
+"n": "Start",
+"aim": "30 minutes brisk, 3 days",
+"weeks": 4,
+"ex": [
+"walk"
+],
+"main": [
+"walk"
+],
+"amt": {
+"walk": [
+1,
+30,
+30
+]
+},
+"wk": 3
+},
+{
+"n": "Reach the dose",
+"aim": "150 minutes a week, brisk",
+"weeks": 8,
+"ex": [
+"walk",
+"run",
+"step_up"
+],
+"main": [
+"walk"
+],
+"amt": {
+"walk": [
+1,
+30,
+40
+],
+"run": [
+1,
+20,
+30
+]
+}
+},
+{
+"n": "Keep and mix",
+"aim": "Add 2 strength days",
+"weeks": 12,
+"ex": [
+"squat",
+"band_row",
+"push_up",
+"walk"
+],
+"main": "all",
+"amt": {
+"walk": [
+1,
+30,
+40
+]
+}
+}
+],
+"dose": "150 minutes a week or more, less alcohol and fewer sugary drinks",
+"mistakes": [
+"Counting only the scale. Liver fat can drop without weight loss"
+],
+"stirs": [
+[
+"cond:plantar heel pain",
+1.1
+]
+],
+"helps": [
+"sugar and cholesterol",
+"waist"
+],
+"ev": "moderate",
+"src": [
+[
+"Exercise Training Is Associated With Treatment Response in Liver Fat Content by Magnetic Resonance Imaging Independent of Clinically Significant Body Weight Loss in Patients With Nonalcoholic Fatty Liver Disease: A Systematic Review and Meta-Analysis, 2023",
+"https://pubmed.ncbi.nlm.nih.gov/36705333/"
+],
+[
+"Combined exercise training and dietary interventions versus independent effect of exercise on ectopic fat in individuals with overweight and obesity: a systematic review, meta-analysis, and meta-regression, 2025",
+"https://pubmed.ncbi.nlm.nih.gov/40619882/"
+],
+[
+"Exercise and ectopic fat in type 2 diabetes: A systematic review and meta-analysis, 2017",
+"https://pubmed.ncbi.nlm.nih.gov/28162956/"
+]
+]
+},
+{
+"id": "g_arteries",
+"n": "Keep my arteries supple",
+"group": "heart",
+"scope": [
+"org:heart",
+"sys:circulation"
+],
+"for": "adults over 40, above all with raised blood pressure",
+"needs": [
+[
+"a.base",
+2,
+1
+],
+[
+"a.max",
+2,
+0.6
+],
+[
+"c.fat",
+2,
+0.4
+],
+[
+"r.stress",
+2,
+0.3
+]
+],
+"sign": "Lower blood pressure and an easier hill after 3 months",
+"weeks": [
+12,
+40
+],
+"path": [
+{
+"n": "Regular walks",
+"aim": "30 minutes, 4 days",
+"weeks": 4,
+"ex": [
+"walk"
+],
+"main": [
+"walk"
+],
+"amt": {
+"walk": [
+1,
+30,
+30
+]
+},
+"wk": 4
+},
+{
+"n": "Brisk and longer",
+"aim": "40 minutes, 4 days",
+"weeks": 8,
+"ex": [
+"walk",
+"run"
+],
+"main": [
+"walk"
+],
+"amt": {
+"walk": [
+1,
+40,
+40
+],
+"run": [
+1,
+20,
+30
+]
+},
+"wk": 4
+},
+{
+"n": "Some hard minutes",
+"aim": "4 times 3 minutes hard once a week",
+"weeks": 8,
+"ex": [
+"run",
+"step_up",
+"walk"
+],
+"main": [],
+"do": "Walk uphill, ride or run",
+"like": [
+"run",
+"step_up"
+],
+"amt": {
+"run": [
+1,
+20,
+30
+],
+"walk": [
+1,
+30,
+40
+]
+},
+"wk": 1
+}
+],
+"dose": "4 to 5 days a week, all year",
+"mistakes": [
+"Smoking on",
+"Only lifting very heavy and no cardio"
+],
+"stirs": [
+[
+"cond:achilles tendinopathy",
+1.1
+]
+],
+"helps": [
+"blood pressure",
+"brain health"
+],
+"ev": "moderate",
+"src": [
+[
+"Exercise training reduces arterial stiffness in adults with hypertension: a systematic review and meta-analysis, 2021",
+"https://pubmed.ncbi.nlm.nih.gov/32833924/"
+],
+[
+"Exercise training and resting blood pressure: a large-scale pairwise and network meta-analysis of randomised controlled trials, 2023",
+"https://pubmed.ncbi.nlm.nih.gov/37491419/"
+]
+]
+},
+{
+"id": "g_bike_hour",
+"n": "Ride a bike for an hour",
+"group": "heart",
+"scope": [
+"org:heart",
+"sys:circulation",
+"mus:vastus_lateralis",
+"mus:vastus_medialis",
+"mus:vastus_intermedius",
+"mus:rectus_femoris",
+"mus:gluteus_maximus"
+],
+"for": "anyone who can balance on a bike, or has an exercise bike",
+"needs": [
+[
+"a.base",
+2,
+1
+],
+[
+"e.legs",
+2,
+0.8
+],
+[
+"s.trunkext",
+1,
+0.4
+],
+[
+"s.neck",
+1,
+0.2
+],
+[
+"b.moving",
+1,
+0.3
+]
+],
+"sign": "60 minutes, easy talk pace, no sore knee, bottom or neck next day",
+"weeks": [
+4,
+12
+],
+"path": [
+{
+"n": "Fit and first rides",
+"aim": "3 rides of 15 minutes, knee slightly bent at the lowest point",
+"weeks": 2,
+"ex": [
+"glute_bridge",
+"wall_sit"
+],
+"main": [],
+"do": "Ride",
+"like": [
+"step_up"
+],
+"wk": 3
+},
+{
+"n": "Longer",
+"aim": "2 rides of 25 and 1 of 40 minutes",
+"weeks": 4,
+"ex": [
+"split_squat",
+"bird_dog"
+],
+"main": [],
+"do": "Ride",
+"like": [
+"step_up"
+],
+"wk": 3
+},
+{
+"n": "The hour",
+"aim": "1 ride of 60 minutes a week, 2 shorter",
+"weeks": 4,
+"ex": [
+"goblet_squat",
+"plank",
+"hip_flexor_stretch"
+],
+"main": [],
+"do": "Ride",
+"like": [
+"step_up"
+],
+"wk": 3
+}
+],
+"dose": "3 rides a week, about 10 minutes longer each week on one of them",
+"mistakes": [
+"Saddle too low",
+"Heavy gears with slow legs"
+],
+"stirs": [
+[
+"cond:patellofemoral pain",
+1.4
+],
+[
+"cond:iliotibial band syndrome",
+1.2
+],
+[
+"cond:carpal tunnel syndrome",
+1.1
+],
+[
+"cond:neck pain",
+1.2
+]
+],
+"helps": [
+"heart without impact",
+"sore knees and hips that dislike running"
+],
+"ev": "moderate",
+"src": [
+[
+"Pain and body position on the bicycle in competitive and recreational road cyclists: A retrospective study, 2023",
+"https://pubmed.ncbi.nlm.nih.gov/34142644/"
+],
+[
+"Equations to Prescribe Bicycle Saddle Height based on Desired Joint Kinematics and Bicycle Geometry, 2022",
+"https://pubmed.ncbi.nlm.nih.gov/33691592/"
+],
+[
+"Cycling injuries of the lower extremity, 2007",
+"https://pubmed.ncbi.nlm.nih.gov/18063715/"
+]
+],
+"up": "g_cycle_100"
+}
 ]

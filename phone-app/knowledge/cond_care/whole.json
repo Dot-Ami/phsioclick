@@ -1,0 +1,824 @@
+{
+ "nv_stroke": {
+  "watch": [
+   "a face that droops on one side",
+   "an arm or a leg that suddenly went weak or numb",
+   "speech that is suddenly slurred or strange, or words that will not come",
+   "sudden trouble seeing, or seeing double",
+   "sudden trouble walking or keeping your balance",
+   "a sudden, very strong headache"
+  ],
+  "first": [
+   "Call 911 now, even if it is already getting better or has gone.",
+   "Note the time it began, or when you were last well.",
+   "Do not eat, drink, drive or take aspirin.",
+   "Lie down on your side if you feel sleepy or sick. Do not stay alone."
+  ],
+  "not_yet": [
+   "medicine",
+   "control",
+   "strong_light",
+   "walk",
+   "smoke_stop",
+   "aerobic"
+  ],
+  "no_test": [
+   "Can't lift my arm out to the side with normal strength"
+  ]
+ },
+ "nv_gbs": {
+  "watch": [
+   "weakness that climbs from the feet over days, often with tingling",
+   "legs that within days got too weak for stairs or a chair",
+   "new trouble breathing, swallowing or speaking",
+   "weak legs or arms a few weeks after a gut or chest infection",
+   "a face that droops on one or both sides"
+  ],
+  "first": [
+   "Go to emergency now, even if you can still walk.",
+   "Trouble breathing or swallowing, or you cannot stand: call 911.",
+   "Do not drive yourself, and do not stay alone.",
+   "Tell them about any infection in the past weeks."
+  ],
+  "not_yet": [
+   "medicine",
+   "strong_light",
+   "aerobic",
+   "range"
+  ]
+ },
+ "nv_b12": {
+  "watch": [
+   "tingling in both feet and both hands",
+   "a walk that is a bit unsteady in the dark",
+   "a sore, smooth tongue, or being very pale and tired",
+   "new trouble peeing, or legs that got weak within days: go to emergency now",
+   "tingling with a vegan diet, after stomach surgery, or on metformin or laughing gas",
+   "unsteady legs that are getting worse: be seen today"
+  ],
+  "first": [
+   "Weak legs that came within days, or new trouble peeing: go to emergency now.",
+   "Unsteady legs that are getting worse: be seen today.",
+   "Otherwise see a doctor within days and ask for a B12 blood test.",
+   "Do not take folic acid alone, and use no laughing gas."
+  ],
+  "not_yet": [
+   "fuel",
+   "control",
+   "strong_light"
+  ]
+ },
+ "nv_cidp": {
+  "watch": [
+   "both arms and both legs that get weaker over weeks",
+   "numb feet or hands on both sides",
+   "weakness that climbs within days: go to emergency now",
+   "trouble breathing or swallowing: call 911",
+   "trouble with stairs or getting up from a chair",
+   "falling, or clearly weaker than last week: be seen today"
+  ],
+  "first": [
+   "Trouble breathing or swallowing: call 911. Weakness that climbs within days: go to emergency now.",
+   "Falling, or clearly weaker than last week: be seen today.",
+   "Otherwise see a doctor within days and ask for a nerve specialist.",
+   "No training to exhaustion."
+  ],
+  "not_yet": [
+   "strong_light",
+   "aerobic",
+   "control",
+   "brace"
+  ]
+ },
+ "nv_ms": {
+  "watch": [
+   "numbness or odd feelings that build up over days",
+   "pain in one eye with blurred sight: be seen today",
+   "electric shocks down the back when you bend the neck: be seen today",
+   "signs that hit within minutes, a drooping face or strange speech: call 911",
+   "weakness that still grows, or trouble walking or peeing: be seen today"
+  ],
+  "first": [
+   "Signs that hit within minutes, or a drooping face or strange speech: call 911. Treat it as a stroke.",
+   "Sight that fades in one eye, weakness that still grows, or trouble walking or peeing: be seen today.",
+   "Otherwise see a doctor within days, even if it fades.",
+   "Known MS and a new attack: call your MS team."
+  ],
+  "not_yet": [
+   "aerobic",
+   "strong_light",
+   "control",
+   "pelvicfloor"
+  ]
+ },
+ "nv_mnd": {
+  "watch": [
+   "a hand, foot or arm that gets weak and thin without pain",
+   "muscles that twitch in several places",
+   "speech that slowly gets slurred, or choking on food or drink: be seen today",
+   "short breath when you lie flat, or speech or weakness that changed suddenly: call 911",
+   "a foot that drags or trips: be seen today"
+  ],
+  "first": [
+   "Trouble breathing, or speech or weakness that changed suddenly: call 911.",
+   "Choking on food or drink, or a foot that drags: be seen today.",
+   "Otherwise see a doctor within days and ask for a nerve specialist.",
+   "Do not train weak muscles to exhaustion."
+  ],
+  "not_yet": [
+   "strong_light",
+   "aerobic"
+  ],
+  "note": "Twitching alone is mostly harmless, so it never stands first or alone."
+ },
+ "nv_vasculitis": {
+  "today": 1,
+  "watch": [
+   "a foot or a hand that suddenly drops",
+   "a second nerve that fails days or weeks after the first",
+   "burning pain, then weakness or numbness in the same area",
+   "weakness on one side with a drooping face or strange speech: call 911",
+   "coughing blood, or red or dark urine: go to emergency now",
+   "numb or weak spots with purple skin spots, a fever or weight loss"
+  ],
+  "first": [
+   "Weak on one side with a drooping face or strange speech: call 911.",
+   "Otherwise be seen today and say: one nerve after another stops working.",
+   "Coughing blood, or red or dark urine: go to emergency now.",
+   "No hard training. Watch your step with a foot that drags."
+  ],
+  "not_yet": [
+   "strong_light"
+  ],
+  "why": "Inflamed small blood vessels starve one nerve after another, so a foot drops and later a hand goes numb. Medicine can stop it, and early treatment saves nerves. Be seen today.",
+  "note": "The back list and nv_l5_drop say today for a foot that drags."
+ },
+ "gb_pmr": {
+  "watch": [
+   "sight that dims, doubles or goes, even for a moment: go to emergency now",
+   "one hot joint together with a fever: go to emergency now",
+   "jaw pain when you chew: be seen today",
+   "a new headache or a sore scalp: be seen today",
+   "both shoulders or hips very stiff in the morning, after age 50",
+   "one hot, swollen joint, or a fever: be seen today"
+  ],
+  "first": [
+   "Any change in sight, even if it has passed, or one hot joint with a fever: go to emergency now.",
+   "A new headache, a sore scalp, jaw pain when you chew, or a fever: be seen today.",
+   "Otherwise see a doctor within days and ask for blood tests.",
+   "Do not start or stop steroid tablets on your own."
+  ],
+  "not_yet": [
+   "strong_light",
+   "massage_hands",
+   "teach"
+  ],
+  "note": "The first two lines match hd_gca, which often comes with it."
+ },
+ "gb_ra": {
+  "urgent": 2,
+  "watch": [
+   "morning stiffness that lasts an hour or more",
+   "several swollen joints, also fingers or toes",
+   "weeks of swelling without an injury",
+   "one hot joint with a fever, or feeling really ill: go to emergency now",
+   "a red, painful eye or blurred sight: be seen today"
+  ],
+  "first": [
+   "One hot, swollen joint with a fever, or feeling really ill: go to emergency now.",
+   "A red, painful eye or blurred sight: be seen today.",
+   "Otherwise see a doctor within days and ask for blood tests. Early medicine protects the joints.",
+   "Move gently, but do no hard training on a swollen joint."
+  ],
+  "not_yet": [
+   "strong_slow",
+   "aerobic",
+   "heat"
+  ],
+  "note": "Was 1. The same illness is within days on the shoulder, knee, hip, wrist, elbow and ankle pages."
+ },
+ "gb_psa": {
+  "urgent": 2,
+  "watch": [
+   "psoriasis on the skin, scalp or nails, or in the family",
+   "a whole finger or toe that swells like a sausage",
+   "morning stiffness that lasts an hour or more",
+   "one hot joint with a fever, or feeling really ill: go to emergency now",
+   "a sore heel together with swollen joints",
+   "a red, painful eye or blurred sight: be seen today"
+  ],
+  "first": [
+   "One hot, swollen joint with a fever, or feeling really ill: go to emergency now.",
+   "A red, painful eye or blurred sight: be seen today.",
+   "Otherwise see a doctor within days and ask for blood tests. Early medicine protects the joints.",
+   "Move gently, but do no hard training on a swollen joint."
+  ],
+  "not_yet": [
+   "strong_slow",
+   "aerobic",
+   "injection"
+  ],
+  "note": "Was 1. The same illness is within days on the shoulder, knee, hip, wrist, elbow and ankle pages."
+ },
+ "gb_spa_periph": {
+  "urgent": 2,
+  "watch": [
+   "a swollen knee or ankle without an injury",
+   "sore heels together with swollen joints",
+   "morning stiffness that lasts an hour or more",
+   "one hot joint with a fever, or feeling really ill: go to emergency now",
+   "a red, painful eye or blurred sight: be seen today",
+   "bloody or long lasting diarrhea"
+  ],
+  "first": [
+   "One hot, swollen joint with a fever, or feeling really ill: go to emergency now.",
+   "A red, painful eye or blurred sight: be seen today.",
+   "Otherwise see a doctor within days and ask for blood tests. Early medicine protects the joints.",
+   "Move gently, but do no hard training on a swollen joint."
+  ],
+  "not_yet": [
+   "strong_slow",
+   "aerobic",
+   "injection"
+  ],
+  "note": "Was 1. The same illness is within days on the shoulder, knee, hip, wrist, elbow and ankle pages."
+ },
+ "gb_reactive": {
+  "today": 1,
+  "watch": [
+   "swollen joints one to four weeks after a gut, bladder or sexual infection",
+   "one hot, very sore joint",
+   "a red, painful eye together with swollen joints",
+   "a hot, swollen joint with a fever or feeling ill: go to emergency now",
+   "burning when you pee together with swollen joints"
+  ],
+  "first": [
+   "A hot, swollen joint with a fever, or feeling really ill: go to emergency now.",
+   "Otherwise be seen today. Germs in the joint can look the same.",
+   "Tell the doctor about any gut, bladder or sexual infection.",
+   "Rest the joint until then, and take no leftover antibiotics."
+  ],
+  "not_yet": [
+   "watch",
+   "strong_light",
+   "range",
+   "injection"
+  ],
+  "why": "One to four weeks after a gut, bladder or sexual infection the defence system can inflame a few joints. Be seen today, because germs in the joint can look the same. Most people get better in months.",
+  "note": "The lists say today for a hot, red, swollen joint."
+ },
+ "gb_lupus": {
+  "watch": [
+   "a red rash on the cheeks and nose, worse in the sun",
+   "sore, swollen joints in several places",
+   "a fever, or chest pain when you breathe in: be seen today",
+   "chest pain with short breath, a fit, confusion or weakness on one side: call 911",
+   "newly swollen legs or face, or foamy urine: be seen today",
+   "mouth sores or hair loss"
+  ],
+  "first": [
+   "Chest pain with short breath, a fit, confusion or weakness on one side: call 911.",
+   "Fever, chest pain when you breathe, or newly swollen legs or face: be seen today.",
+   "Otherwise see a doctor within days. Ask for blood and urine tests.",
+   "Keep out of strong sun. Do not stop your medicine on your own."
+  ],
+  "not_yet": [
+   "aerobic",
+   "strong_light"
+  ]
+ },
+ "gb_gout_many": {
+  "urgent": 2,
+  "today": 1,
+  "watch": [
+   "a joint that turned hot, red and very sore overnight",
+   "several hot, swollen joints at the same time",
+   "a first attack, or one that feels different this time",
+   "a hot joint with a wound or an open lump near it: go to emergency now",
+   "fever, chills or feeling ill with it: go to emergency now"
+  ],
+  "first": [
+   "Fever, chills, feeling really ill, or a wound or an open lump at the joint: go to emergency now. It may be an infection in the joint.",
+   "First attack, several joints at once, or it feels different: be seen today.",
+   "If your doctor gave you a plan for attacks, start it now. Do not stop your daily gout medicine on your own.",
+   "Rest the joint. Hold a cold pack in a cloth on it, up to 20 minutes at a time."
+  ],
+  "not_yet": [
+   "injection",
+   "weight"
+  ],
+  "why": "Tiny sharp crystals of uric acid sit in several joints and set them on fire in attacks. Have a hot joint seen today, because an infection can look the same. Long-term tablets that lower uric acid can dissolve the crystals and stop the attacks.",
+  "note": "Was 1. The gout pages of knee, ankle, foot and elbow are today, with the same words."
+ },
+ "gb_cppd_many": {
+  "urgent": 2,
+  "today": 1,
+  "watch": [
+   "an older knee or wrist that turned hot and swollen within a day",
+   "a first attack, or one that feels different this time",
+   "several hot, swollen joints at the same time",
+   "fever, chills or feeling ill with it: go to emergency now",
+   "a hot, swollen joint you cannot use or stand on",
+   "a hot joint after a wound, an operation or an injection there in the last weeks: go to emergency now"
+  ],
+  "first": [
+   "If you have a fever or feel really ill, or had a wound, an operation or an injection at that joint in the last weeks, go to emergency now. It may be an infection in the joint.",
+   "Otherwise be seen today. The fluid in the joint may have to be tested.",
+   "If you know these attacks and have a plan from your doctor, start it now.",
+   "Rest the joint. Hold a cold pack in a cloth on it, up to 20 minutes at a time."
+  ],
+  "not_yet": [
+   "injection",
+   "strong_slow",
+   "range"
+  ],
+  "why": "Calcium crystals in the gristle of older joints can suddenly inflame them, often a knee or a wrist. An infection can look the same, so be seen today. The fluid may need a test.",
+  "note": "Was 1. Same level and words as kn_cppd, wr_cppd and sh_crystal."
+ },
+ "gb_highthyroid": {
+  "watch": [
+   "a racing or skipping heart that comes and goes: be seen today",
+   "weight loss although you eat well",
+   "shaky hands, sweating and feeling hot",
+   "chest pain, short breath, fainting, or a fever with confusion: call 911",
+   "weak thighs on stairs or when you get up",
+   "bulging or sore eyes",
+   "a heart that races or skips at rest and does not calm down within 10 minutes: go to emergency now"
+  ],
+  "first": [
+   "Chest pain, short breath, fainting, or a fever with confusion: call 911.",
+   "A heart that races or skips at rest and does not calm down within 10 minutes: go to emergency now. If it comes and goes: be seen today.",
+   "Otherwise see a doctor within days and ask for a thyroid blood test.",
+   "No hard training, and go easy on coffee and energy drinks."
+  ],
+  "not_yet": [
+   "strong_light",
+   "fuel"
+  ]
+ },
+ "gb_myositis": {
+  "watch": [
+   "trouble lifting the arms or getting up from a chair, on both sides",
+   "weakness that grows week by week",
+   "trouble swallowing or short breath: call 911",
+   "a purple rash on the eyelids or knuckles",
+   "dark, cola-coloured urine: go to emergency now"
+  ],
+  "first": [
+   "Trouble breathing or swallowing: call 911. Dark, cola-coloured urine: go to emergency now.",
+   "Otherwise see a doctor within days. Ask for a muscle blood test (CK).",
+   "Take a cholesterol tablet (statin)? Call your doctor or pharmacist today.",
+   "No hard training until then."
+  ],
+  "not_yet": [
+   "strong_light",
+   "aerobic",
+   "strong_slow",
+   "teach"
+  ]
+ },
+ "gb_myasthenia": {
+  "today": 1,
+  "watch": [
+   "an eyelid that droops more towards evening",
+   "double vision that comes and goes",
+   "chewing, speaking or arms that fade with use and return after rest",
+   "trouble swallowing or breathing: call 911",
+   "a head that gets heavy and falls forward as the day goes on",
+   "a droop, double vision or weakness that came all at once: call 911"
+  ],
+  "first": [
+   "Trouble breathing or swallowing: call 911.",
+   "Droop, double vision or weakness that came all at once: call 911. Treat it as a stroke.",
+   "Otherwise be seen today.",
+   "Do not drive with double vision. Ask a pharmacist before any new medicine."
+  ],
+  "not_yet": [
+   "strong_light",
+   "aerobic",
+   "habit",
+   "rest_short"
+  ],
+  "no_test": [
+   "Can't lift my arm out to the side with normal strength"
+  ],
+  "why": "The signal from nerve to muscle runs out with use, so the eyelids, chewing or arms fade and come back after rest. A new drooping eyelid or double vision must be seen today. Trouble breathing or swallowing is an emergency.",
+  "note": "The neck list calls a new drooping eyelid or double vision an emergency. The second line covers a sudden start."
+ },
+ "gb_rhabdo": {
+  "watch": [
+   "cola-coloured or brown urine after hard effort, heat or a crush",
+   "muscles far more sore and swollen than ever before after training, and too weak to use",
+   "very little or no urine after hard effort or heat",
+   "very sore, swollen muscles and a heart that skips, or feeling faint or confused"
+  ],
+  "first": [
+   "Go to emergency now. Faint, confused, or a heart that skips: call 911.",
+   "Stop all exercise.",
+   "Drink some water on the way, unless you are throwing up.",
+   "Take no ibuprofen, naproxen or aspirin. They strain the kidneys."
+  ],
+  "not_yet": [
+   "medicine",
+   "load_plan",
+   "rest_short"
+  ],
+  "why": "So many muscle cells broke at once that their contents can block the kidneys. Very sore, swollen, weak muscles with cola-coloured urine need a hospital now."
+ },
+ "gb_salts": {
+  "watch": [
+   "cramps and weakness after days of vomiting or diarrhea",
+   "a heart that skips or races, fainting, a fit or confusion: call 911",
+   "cramps while on water tablets or with kidney trouble, or fluids that will not stay down: be seen today",
+   "tingling around the mouth or in the fingers",
+   "muscles so weak that standing is hard: call 911",
+   "cramps with an eating problem"
+  ],
+  "first": [
+   "A heart that skips or races, fainting, a fit, confusion or very weak muscles: call 911.",
+   "Cannot keep fluids down, or on water tablets or with kidney trouble: be seen today.",
+   "Otherwise see a doctor within days for a blood test.",
+   "Take no large doses of potassium or magnesium on your own."
+  ],
+  "not_yet": [
+   "stretch",
+   "fuel"
+  ]
+ },
+ "gb_scleroderma": {
+  "watch": [
+   "fingers that turn white and blue in the cold, with tight, shiny skin",
+   "a finger that stays white or blue, or a fingertip that turns black: go to emergency now",
+   "a dry cough that is new, or less breath on the stairs",
+   "short breath at rest, or chest pain: call 911",
+   "a bad headache or blurred sight with high blood pressure: go to emergency now",
+   "heartburn or trouble swallowing",
+   "a sore on a fingertip: be seen today"
+  ],
+  "first": [
+   "Short breath at rest or chest pain: call 911.",
+   "A bad headache, blurred sight or very high blood pressure: go to emergency now.",
+   "A finger that stays white or blue, or turns black: go to emergency now. A sore on a fingertip: be seen today.",
+   "Otherwise see a doctor within days. Keep your hands and body warm."
+  ],
+  "not_yet": [
+   "stretch",
+   "strong_light",
+   "aerobic"
+  ]
+ },
+ "gb_septic_joint": {
+  "watch": [
+   "a hot, swollen joint with a fever or chills, or you feel really ill",
+   "a hot, swollen joint with terrible pain at the smallest movement",
+   "a hot, swollen joint after an injection, an operation or a wound there",
+   "a hot, swollen joint with diabetes, a weak immune system or an artificial joint",
+   "a child with a fever who will not use an arm or leg"
+  ],
+  "first": [
+   "Go to emergency now, also at night. Do not wait for a fever, it can be missing.",
+   "Confused, faint, breathing fast or too ill to travel: call 911.",
+   "Keep the joint still and put no weight on it.",
+   "Take no leftover antibiotics. The fluid in the joint has to be tested first."
+  ],
+  "not_yet": [
+   "medicine",
+   "surgery",
+   "range"
+  ],
+  "why": "Germs have got into a joint and can destroy it within days. One hot, swollen joint that hurts in every direction needs a hospital now, even without fever."
+ },
+ "gb_gonococcal": {
+  "watch": [
+   "joint pain that moves from joint to joint, with a fever or chills",
+   "small spots or blisters on the hands or feet, with sore joints and a fever",
+   "one hot, swollen joint with a fever or chills",
+   "sore, swollen joints in the weeks after a new sex partner"
+  ],
+  "first": [
+   "Go to emergency now. Confused, faint or a stiff neck: call 911.",
+   "Tell them about new partners. It speeds up the right treatment, and they keep it private.",
+   "No sex until a doctor says it is safe. Partners need a test too.",
+   "Take no leftover antibiotics."
+  ],
+  "not_yet": [
+   "medicine",
+   "rest_short",
+   "range"
+  ]
+ },
+ "gb_bone_infect": {
+  "today": 1,
+  "watch": [
+   "deep pain in one bone day and night that keeps getting worse",
+   "a red, warm, very sore spot over a bone",
+   "a wound, a break or an operation that leaks or does not heal",
+   "confusion or fainting: call 911",
+   "a fever, chills or feeling really ill with deep bone pain: go to emergency now",
+   "deep bone pain with diabetes or a weak immune system",
+   "a child with a fever who will not use an arm or leg: go to emergency now"
+  ],
+  "first": [
+   "Go to emergency now if you have a fever or chills with it, feel really ill, or a child will not use an arm or leg. Confused or faint: call 911.",
+   "Otherwise be seen today. You need blood tests and a scan.",
+   "Rest that arm or leg, and show the doctor every wound.",
+   "Take no leftover antibiotics. The germs have to be tested first."
+  ],
+  "why": "Germs live inside a bone, often under a foot wound, after an operation, or in a child after a fever. Deep, constant pain on one bone with warmth or fever has to be seen today.",
+  "note": "Fault B7. Same level and words as sn_osteomyelitis."
+ },
+ "gb_necro": {
+  "watch": [
+   "red, hot or swollen skin that hurts far worse than it looks",
+   "redness or swelling that spreads from hour to hour",
+   "red, painful skin that turns purple, grey or black, or blisters",
+   "a painful, swollen patch of skin with a fever, a fast heart or feeling faint",
+   "terrible, growing pain in the days after a cut, an operation or an insect bite"
+  ],
+  "first": [
+   "Call 911 now. Say: a skin infection that spreads fast, with terrible pain.",
+   "Keep that part still. Do not rub it.",
+   "If you can, draw a line around the red skin and write the time.",
+   "Take no ibuprofen or naproxen. Do not eat or drink, in case an operation is needed."
+  ],
+  "not_yet": [
+   "surgery",
+   "medicine"
+  ]
+ },
+ "gb_sepsis": {
+  "watch": [
+   "new confusion, slurred speech or being hard to wake",
+   "very fast breathing, or short breath at rest",
+   "skin, lips or tongue that turn blue, grey or blotchy",
+   "extreme shivering or very strong muscle pain with an infection",
+   "no urine for most of a day",
+   "feeling so ill that you think you may die"
+  ],
+  "first": [
+   "Call 911 now. Say: I think it is sepsis.",
+   "Do not wait for morning or for the doctor's office to open.",
+   "Do not stay alone, and do not drive.",
+   "Tell them about any infection, wound or operation, and medicines you take."
+  ],
+  "not_yet": [
+   "medicine",
+   "rest_short"
+  ]
+ },
+ "gb_heart_infect": {
+  "watch": [
+   "a fever for days or weeks with a heart valve problem, an artificial valve or needle use",
+   "a fever for days or weeks with new short breath or swollen legs",
+   "a fever with small dark spots on the fingers, toes or in the eyes",
+   "a fever, then sudden weakness on one side or a drooping face",
+   "night sweats and weight loss for weeks with a heart valve problem"
+  ],
+  "first": [
+   "Go to emergency now. Weakness on one side, short breath or fainting: call 911.",
+   "Tell them about your heart valve or needle use. It speeds up the right treatment.",
+   "Take no leftover antibiotics. The blood has to be tested first.",
+   "No hard effort."
+  ],
+  "not_yet": [
+   "medicine",
+   "surgery"
+  ]
+ },
+ "gb_lyme": {
+  "watch": [
+   "a red ring or patch on the skin that grows over days",
+   "a tick bite, or time in woods or long grass, in the past weeks",
+   "one big, swollen joint, often a knee, without a fever: be seen today",
+   "a face that droops on one side: call 911",
+   "a stiff neck with a fever or a bad headache, or a hot, swollen joint with a fever: go to emergency now",
+   "fainting, or a heart that skips: call 911"
+  ],
+  "first": [
+   "A drooping face: call 911 until a stroke is ruled out. Fainting, or a heart that skips: call 911.",
+   "Fever with a stiff neck or a hot, swollen joint: go to emergency now. A big, swollen joint without a fever: be seen today.",
+   "Otherwise see a doctor or pharmacist within days. Take a photo of the rash.",
+   "Tick still in the skin? Pull it straight out with fine tweezers."
+  ],
+  "not_yet": [
+   "watch",
+   "strong_light"
+  ]
+ },
+ "gb_bone_mets": {
+  "today": 1,
+  "watch": [
+   "new bone pain, and a cancer now or in the past",
+   "deep bone pain that grows week by week, also at rest",
+   "deep bone pain that wakes you every night",
+   "weak, numb or unsteady legs, or new trouble peeing: call 911",
+   "bone pain together with weight loss you did not plan",
+   "sudden sharp bone pain, or a leg or arm that no longer holds: go to emergency now"
+  ],
+  "first": [
+   "Weak, numb or unsteady legs, or new trouble peeing: call 911.",
+   "Sudden sharp pain, or a leg or arm that no longer holds: go to emergency now. The bone may have broken.",
+   "Otherwise call your cancer team or a doctor today and tell them about this pain.",
+   "No heavy lifting, no jumping and no hands-on treatment until a scan."
+  ],
+  "not_yet": [
+   "strong_light",
+   "aerobic",
+   "teach"
+  ],
+  "why": "Cancer cells have settled in a bone, which aches deeply at night and can break. New bone pain after a cancer needs a call to your cancer team or a doctor today, and a scan within days. Treatment often eases the pain well.",
+  "note": "Was within days. Same illness and same speed as lb_tumour, nk_cancer and up_tumour."
+ },
+ "gb_leukaemia": {
+  "urgent": 2,
+  "today": 1,
+  "watch": [
+   "bone pain that wakes a child at night",
+   "many bruises, or tiny red dots on the skin",
+   "fever that comes back or will not go",
+   "hard to wake, or trouble breathing: call 911",
+   "a fever with bruises or red dots, or bleeding that will not stop: go to emergency now",
+   "being very pale and tired, or out of breath on the stairs",
+   "lumps in the neck, armpit or groin",
+   "a child who is very drowsy: go to emergency now"
+  ],
+  "first": [
+   "Fever with bruises or red dots, bleeding that will not stop, or a child who is very drowsy: go to emergency now. Hard to wake or trouble breathing: call 911.",
+   "Otherwise be seen today and ask for a blood test today.",
+   "Give no aspirin or ibuprofen.",
+   "No rough play or contact sport until the result is known."
+  ],
+  "not_yet": [
+   "aerobic"
+  ],
+  "why": "The bone marrow makes too many sick white cells, so bones ache and bruises, fever and paleness appear. Bone pain that wakes a child, with bruises or fever, needs a doctor and a blood test today.",
+  "note": "Was 3, while the text asked for a blood test the same day (fault B7). Fever with bruises, bleeding and drowsiness stay an emergency in the first line."
+ },
+ "gb_jia": {
+  "watch": [
+   "a child with a joint that stays swollen for weeks",
+   "a stiff child in the morning who loosens up later",
+   "a limp without an injury",
+   "one hot, sore joint with a fever, or a child who will not walk: go to emergency now",
+   "a red eye or blurred sight: be seen today",
+   "many bruises, a very pale child, or a fever that keeps coming back: be seen today"
+  ],
+  "first": [
+   "One hot, sore joint with a fever, or a child who will not walk: go to emergency now.",
+   "Many bruises, a very pale child, or a fever that keeps coming back: be seen today.",
+   "Otherwise see a doctor within days. Ask for an eye check too.",
+   "The child may play, but not through pain."
+  ],
+  "not_yet": [
+   "aerobic",
+   "strong_light",
+   "injection"
+  ]
+ },
+ "gb_bleeding_joint": {
+  "watch": [
+   "a joint that swells within hours while you have hemophilia or take blood thinners",
+   "a tight, warm or tingling joint in someone with hemophilia",
+   "a joint that swelled within hours without a real injury and no longer bends or straightens",
+   "a knock to the head or a new headache with hemophilia or blood thinners",
+   "a numb, cold hand or foot below a swollen joint"
+  ],
+  "first": [
+   "Hemophilia: use your factor now, as your plan says, and call your clinic.",
+   "On blood thinners, no factor at home, or no plan: go to emergency now.",
+   "A knock to the head, a bad headache, or a numb, cold hand or foot: call 911.",
+   "Keep the joint still and raised, with ice wrapped in a cloth. Take no aspirin or ibuprofen."
+  ],
+  "not_yet": [
+   "range",
+   "strong_slow"
+  ],
+  "note": "medicine (factor), cold and rest_short stay under what helps now. That is why not_yet is short on this 911 page."
+ },
+ "gb_sickle": {
+  "watch": [
+   "a fever (38 or more) with sickle cell disease",
+   "chest pain or short breath",
+   "sudden weakness on one side, a drooping face or strange speech",
+   "sickle cell pain that your usual plan does not hold",
+   "a painful erection that lasts more than two hours",
+   "being very pale, very tired or drowsy with sickle cell disease"
+  ],
+  "first": [
+   "Chest pain, short breath, weakness on one side, or very drowsy: call 911.",
+   "A fever of 38 or more, being very pale and tired, pain your plan does not hold, or an erection of more than two hours: go to emergency now.",
+   "Mild attack without those? Follow your plan now: painkillers, warmth and plenty to drink.",
+   "Use no ice or cold water. Bring your care plan and tell them it is sickle cell."
+  ],
+  "not_yet": [
+   "walk",
+   "talk",
+   "antiinf"
+  ],
+  "note": "medicine, warmth and drinking stay under what helps now, as patients are taught in their own plan."
+ },
+ "gb_reds": {
+  "watch": [
+   "periods that stop or come far apart",
+   "bone pain in the foot or shin that grows with training",
+   "dizzy spells",
+   "fainting, chest pain, or a heart that skips: call 911",
+   "weight loss, or worry about food all day",
+   "pain deep in the groin, or a leg that hurts to stand on: be seen today",
+   "thoughts of hurting yourself: call or text 988 now"
+  ],
+  "first": [
+   "Fainting, chest pain or a heart that skips: call 911.",
+   "Pain deep in the groin, or a leg that hurts to stand on: be seen today and stop running.",
+   "Otherwise see a doctor within days.",
+   "Cut training until then, and eat regular meals. Thoughts of hurting yourself: call or text 988 now."
+  ],
+  "not_yet": [
+   "strong_slow"
+  ],
+  "note": "The hip list says today for deep groin pain in runners."
+ },
+ "gb_heat_exhaust": {
+  "today": 1,
+  "watch": [
+   "dizzy, sick or weak after effort in the heat",
+   "heavy sweating with pale, cool, damp skin in the heat",
+   "a headache or muscle cramps after effort in the heat",
+   "confusion, odd behaviour, slurred speech, fainting, a fit or very hot skin: call 911",
+   "great thirst and little, dark urine after a hot day",
+   "still ill after 30 minutes of cooling, or throwing up: go to emergency now"
+  ],
+  "first": [
+   "Confused, passed out, a fit, or very hot skin: call 911 and cool the person at once.",
+   "Go to a cool place now. Lie down with your legs up, and take off extra clothes.",
+   "Put cool, wet cloths on the skin and fan it. Sip cool water or a sports drink.",
+   "Not better after 30 minutes, or throwing up: go to emergency now. Better? No sport today, and call 811 if unsure."
+  ],
+  "not_yet": [
+   "watch",
+   "teach"
+  ],
+  "why": "Hard work in the heat has used up fluid and strained the circulation. Cool down now: shade, cool water on the skin, legs up and a drink usually help within half an hour. Confusion means 911.",
+  "box": {
+   "h": "Cool down now",
+   "p": "Stop, go to a cool place, lie down with your legs up, put cool wet cloths on your skin and sip water. Still ill after 30 minutes, or throwing up: go to emergency now. Confused or fainting: call 911. Not sure: call 811."
+  },
+  "note": "Fault B7. The help is first aid right now, not a visit within days. today=1 is the nearest level, and the box says cool down now."
+ },
+ "gb_heat_stroke": {
+  "watch": [
+   "confusion, odd behaviour or slurred speech in the heat",
+   "passing out or a fit in the heat",
+   "very hot skin, dry or sweaty, with a bad headache or throwing up",
+   "an unsteady walk or a collapse after effort in the heat",
+   "fast breathing and a racing heart that do not calm with rest in the shade"
+  ],
+  "first": [
+   "Call 911 now.",
+   "Cool at once, do not wait for the ambulance: a cold bath with someone holding the head above water, or cold water and wet sheets with a fan.",
+   "Put ice wrapped in a cloth on the neck, armpits and groin.",
+   "Give nothing to drink if the person is confused or sleepy, and lay them on their side. Give no fever tablets."
+  ],
+  "not_yet": [
+   "medicine"
+  ],
+  "note": "Cooling (cold) stays under what helps now, next to emergency."
+ },
+ "gb_lowsodium": {
+  "watch": [
+   "a headache and throwing up after hours of exercise with a lot of drinking",
+   "confusion or odd behaviour during or after a long event",
+   "a fit, or being hard to wake, after a long event",
+   "puffy hands and feeling very ill after a long event with a lot of drinking"
+  ],
+  "first": [
+   "Call 911 now. Say: a long event, a lot of drinking, and now ill.",
+   "Drink no more water, tea or sports drinks.",
+   "Sit or lie on your side, and do not stay alone.",
+   "Take no ibuprofen or naproxen."
+  ],
+  "not_yet": [
+   "medicine"
+  ]
+ },
+ "gb_depress": {
+  "urgent": 2,
+  "watch": [
+   "thoughts of ending your life or hurting yourself: call or text 988 now",
+   "a plan, or saying goodbye to people: call or text 988 now",
+   "feeling that others would be better off without you: call or text 988 now",
+   "you already hurt yourself, took something, or are not safe right now: call 911",
+   "low mood or no joy, most days for two weeks",
+   "not eating, sleeping or getting out of bed"
+  ],
+  "first": [
+   "Thoughts of ending your life or hurting yourself: call or text 988 now. It is free, day and night, anywhere in Canada.",
+   "Already hurt yourself, took something, or are not safe right now: call 911.",
+   "Tell someone you trust today, and do not stay alone with it.",
+   "Otherwise book a doctor in the next days. Do not stop your medicine suddenly."
+  ],
+  "call": "988",
+  "why": "Low mood and pain use the same alarm systems, so each makes the other louder. Treating the mood is real treatment for the aches. If you think about ending your life, call or text 988 now, day or night.",
+  "note": "Fault B5. Was 1. The 988 line belongs at the very top of the page, for everyone who opens it."
+ }
+}

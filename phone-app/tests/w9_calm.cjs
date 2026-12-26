@@ -1,0 +1,4 @@
+// the plain signs of the slower pages (no "call 911" behind them), typed: which ones does the danger list call an emergency? For the false alarms. node w9_calm.cjs [level]
+const {lv,why}=require('./words9.cjs'),{arr,care}=require('./w9_list.cjs');const me=t=>'I have '+t.replace(/\byour\b/gi,'my').replace(/\byou are\b/gi,'I am').replace(/\byou have\b/gi,'I have').replace(/\b(kicked|let|eases|calms|makes|wakes|jolts|carry|carries|with|to|for|at|on) you\b/gi,'$1 me').replace(/\byou\b/gi,'I');
+const c={},L=[];for(const x of arr){const r=care[x.id];if(!r?.watch)continue;const u=r.urgent??x.urgent;if(u===3)continue;const g=u===2?(r.today?'today':'days'):'weeks';for(const t of r.watch){if(/: (call|go to|be seen)/.test(t))continue;const a=lv(me(t));(c[g]||={})[a]=(c[g][a]||0)+1;if(a==='emergency'||a==='crisis'||g==='weeks'&&a==='today')L.push(`${g} ${a} | ${x.id} | ${me(t)} | ${why(me(t)).slice(0,110)}`)}}
+console.log(JSON.stringify(c));for(const l of L)console.log(l);

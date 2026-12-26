@@ -21,7 +21,7 @@
 [
 "s.grip",
 3,
-1.0
+1
 ],
 [
 "s.wrist",
@@ -34,7 +34,13 @@
 0.2
 ]
 ],
-"sign": "Jars open without a trick and my grip test is a level higher",
+"sign": "Jars open without a trick and your grip test is a level higher",
+"line": {
+"s.grip": {
+"up": "level",
+"is": 1
+}
+},
 "weeks": [
 6,
 24
@@ -47,7 +53,23 @@
 "ex": [
 "dead_hang",
 "farmer_carry"
+],
+"main": [
+"dead_hang",
+"farmer_carry"
+],
+"amt": {
+"dead_hang": [
+3,
+20,
+20
+],
+"farmer_carry": [
+3,
+20,
+20
 ]
+}
 },
 {
 "n": "Carry",
@@ -57,7 +79,17 @@
 "farmer_carry",
 "suitcase_carry",
 "wrist_curl_up"
+],
+"main": [
+"farmer_carry"
+],
+"amt": {
+"farmer_carry": [
+4,
+30,
+30
 ]
+}
 },
 {
 "n": "Heavy",
@@ -67,6 +99,10 @@
 "farmer_carry",
 "dead_hang",
 "wrist_lower"
+],
+"main": [
+"farmer_carry",
+"dead_hang"
 ]
 }
 ],
@@ -131,7 +167,7 @@
 [
 "s.wrist",
 3,
-1.0
+1
 ],
 [
 "m.wrist",
@@ -144,7 +180,7 @@
 0.4
 ]
 ],
-"sign": "15 slow wrist curls each way with 3 to 5 kg, no pain when I lean on my hands",
+"sign": "15 slow wrist curls each way with 3 to 5 kg, no pain when you lean on your hands",
 "weeks": [
 6,
 20
@@ -157,7 +193,17 @@
 "ex": [
 "wrist_hold",
 "wrist_flexor_stretch"
+],
+"main": [
+"wrist_hold"
+],
+"amt": {
+"wrist_hold": [
+3,
+30,
+30
 ]
+}
 },
 {
 "n": "Lower",
@@ -166,7 +212,23 @@
 "ex": [
 "wrist_lower",
 "wrist_curl_up"
+],
+"main": [
+"wrist_lower",
+"wrist_curl_up"
+],
+"amt": {
+"wrist_lower": [
+3,
+12,
+12
+],
+"wrist_curl_up": [
+3,
+12,
+12
 ]
+}
 },
 {
 "n": "Lean",
@@ -176,7 +238,20 @@
 "plank",
 "down_dog",
 "push_up_incline"
+],
+"main": [
+"plank"
+],
+"amt": {
+"plank": [
+3,
+20,
+20
 ]
+},
+"way": {
+"plank": "On your hands, arms straight"
+}
 }
 ],
 "dose": "3 times a week, 2 to 3 sets",
@@ -238,7 +313,7 @@
 [
 "s.neck",
 3,
-1.0
+1
 ],
 [
 "s.scap",
@@ -252,6 +327,11 @@
 ]
 ],
 "sign": "Head lift hold of 30 seconds lying down and hard pushes in 4 directions without pain",
+"line": {
+"s.neck": {
+"v": 30
+}
+},
 "weeks": [
 6,
 24
@@ -264,7 +344,20 @@
 "ex": [
 "chin_tuck",
 "head_turns"
+],
+"main": [
+"chin_tuck"
+],
+"amt": {
+"chin_tuck": [
+1,
+8,
+10
 ]
+},
+"way": {
+"chin_tuck": "Hold each nod for 10 seconds"
+}
 },
 {
 "n": "Push",
@@ -273,6 +366,12 @@
 "ex": [
 "chin_tuck",
 "band_row"
+],
+"main": [],
+"do": "Push your head against your hand",
+"like": [
+"chin_tuck",
+"neck_tilt"
 ]
 },
 {
@@ -283,7 +382,23 @@
 "shrug",
 "face_pull",
 "chin_tuck"
+],
+"main": [
+"shrug",
+"chin_tuck"
+],
+"amt": {
+"shrug": [
+3,
+10,
+10
+],
+"chin_tuck": [
+3,
+10,
+10
 ]
+}
 }
 ],
 "dose": "3 times a week, 10 to 15 minutes",
@@ -342,7 +457,7 @@
 [
 "s.cuffout",
 3,
-1.0
+1
 ],
 [
 "s.cuffin",
@@ -373,6 +488,9 @@
 "ex": [
 "band_turnout",
 "stick_turnout"
+],
+"main": [
+"band_turnout"
 ]
 },
 {
@@ -382,7 +500,17 @@
 "ex": [
 "band_turnout",
 "prone_t"
+],
+"main": [
+"band_turnout"
+],
+"amt": {
+"band_turnout": [
+3,
+15,
+15
 ]
+}
 },
 {
 "n": "Arm up",
@@ -392,7 +520,20 @@
 "band_turnout",
 "face_pull",
 "prone_y"
+],
+"main": [
+"band_turnout"
+],
+"amt": {
+"band_turnout": [
+3,
+12,
+12
 ]
+},
+"way": {
+"band_turnout": "With the elbow at shoulder height"
+}
 }
 ],
 "dose": "2 to 3 times a week, slow both ways",
@@ -443,7 +584,7 @@
 [
 "s.scap",
 3,
-1.0
+1
 ],
 [
 "e.arms",
@@ -470,7 +611,23 @@
 "wall_slide",
 "band_row",
 "wall_press"
+],
+"main": [
+"wall_slide",
+"band_row"
+],
+"amt": {
+"wall_slide": [
+3,
+10,
+10
+],
+"band_row": [
+3,
+10,
+10
 ]
+}
 },
 {
 "n": "Load",
@@ -480,7 +637,23 @@
 "prone_y",
 "prone_t",
 "push_up"
+],
+"main": [
+"prone_y",
+"prone_t"
+],
+"amt": {
+"prone_y": [
+3,
+12,
+12
+],
+"prone_t": [
+3,
+12,
+12
 ]
+}
 },
 {
 "n": "Overhead",
@@ -490,7 +663,17 @@
 "overhead_press",
 "face_pull",
 "pike_push_up"
+],
+"main": [
+"overhead_press"
+],
+"amt": {
+"overhead_press": [
+3,
+8,
+8
 ]
+}
 }
 ],
 "dose": "3 times a week, 3 sets",
@@ -537,7 +720,7 @@
 [
 "s.kneeflex",
 4,
-1.0
+1
 ],
 [
 "s.hipext",
@@ -563,7 +746,23 @@
 "ex": [
 "single_leg_bridge",
 "hamstring_slide"
+],
+"main": [
+"single_leg_bridge",
+"hamstring_slide"
+],
+"amt": {
+"single_leg_bridge": [
+3,
+8,
+8
+],
+"hamstring_slide": [
+3,
+8,
+8
 ]
+}
 },
 {
 "n": "Short lowers",
@@ -572,7 +771,20 @@
 "ex": [
 "nordic_curl",
 "romanian_deadlift"
+],
+"main": [
+"nordic_curl"
+],
+"amt": {
+"nordic_curl": [
+3,
+4,
+5
 ]
+},
+"way": {
+"nordic_curl": "Catch yourself with your hands"
+}
 },
 {
 "n": "Longer lowers",
@@ -581,7 +793,17 @@
 "ex": [
 "nordic_curl",
 "hamstring_slide"
+],
+"main": [
+"nordic_curl"
+],
+"amt": {
+"nordic_curl": [
+3,
+6,
+8
 ]
+}
 }
 ],
 "dose": "Once or twice a week, 2 to 3 sets, keep it up all season",
@@ -634,7 +856,7 @@
 [
 "s.calf",
 3,
-1.0
+1
 ],
 [
 "t.achilles",
@@ -653,6 +875,12 @@
 ]
 ],
 "sign": "25 full-height raises on each leg, one every 2 seconds",
+"line": {
+"s.calf": {
+"v": 25,
+"is": 1
+}
+},
 "weeks": [
 6,
 24
@@ -665,7 +893,17 @@
 "ex": [
 "calf_raise",
 "heel_hold"
+],
+"main": [
+"calf_raise"
+],
+"amt": {
+"calf_raise": [
+3,
+15,
+20
 ]
+}
 },
 {
 "n": "One leg",
@@ -674,7 +912,17 @@
 "ex": [
 "single_leg_calf_raise",
 "calf_raise"
+],
+"main": [
+"single_leg_calf_raise"
+],
+"amt": {
+"single_leg_calf_raise": [
+3,
+10,
+12
 ]
+}
 },
 {
 "n": "Heavy and deep",
@@ -683,7 +931,20 @@
 "ex": [
 "single_leg_calf_raise",
 "seated_calf_raise"
+],
+"main": [
+"single_leg_calf_raise"
+],
+"amt": {
+"single_leg_calf_raise": [
+4,
+8,
+8
 ]
+},
+"way": {
+"single_leg_calf_raise": "Off a step, with a bag on your back"
+}
 }
 ],
 "dose": "3 times a week, 3 to 4 sets, full height",
@@ -720,6 +981,10 @@
 "Achilles Pain, Stiffness, and Muscle Power Deficits: Midportion Achilles Tendinopathy Revision - 2024, 2024",
 "https://pubmed.ncbi.nlm.nih.gov/39611662/"
 ]
+],
+"own": [
+"single_leg_calf_raise",
+25
 ]
 },
 {
@@ -737,7 +1002,7 @@
 [
 "s.hipabd",
 3,
-1.0
+1
 ],
 [
 "s.trunkside",
@@ -763,7 +1028,23 @@
 "ex": [
 "side_leg_raise",
 "clamshell"
+],
+"main": [
+"side_leg_raise",
+"clamshell"
+],
+"amt": {
+"side_leg_raise": [
+3,
+15,
+15
+],
+"clamshell": [
+3,
+15,
+15
 ]
+}
 },
 {
 "n": "Standing",
@@ -773,7 +1054,17 @@
 "band_walk",
 "step_up",
 "balance"
+],
+"main": [
+"band_walk"
+],
+"amt": {
+"band_walk": [
+3,
+15,
+15
 ]
+}
 },
 {
 "n": "Loaded",
@@ -783,7 +1074,17 @@
 "single_leg_deadlift",
 "side_plank",
 "rear_foot_split_squat"
+],
+"main": [
+"single_leg_deadlift"
+],
+"amt": {
+"single_leg_deadlift": [
+3,
+8,
+8
 ]
+}
 }
 ],
 "dose": "2 to 3 times a week, 3 sets a side",
@@ -835,7 +1136,7 @@
 [
 "s.hipadd",
 3,
-1.0
+1
 ],
 [
 "s.trunkside",
@@ -861,7 +1162,17 @@
 "ex": [
 "pillow_squeeze",
 "thigh_squeeze"
+],
+"main": [
+"pillow_squeeze"
+],
+"amt": {
+"pillow_squeeze": [
+5,
+10,
+10
 ]
+}
 },
 {
 "n": "Short lever",
@@ -870,7 +1181,23 @@
 "ex": [
 "copenhagen",
 "side_lunge"
+],
+"main": [
+"copenhagen"
+],
+"ez": [
+"copenhagen"
+],
+"amt": {
+"copenhagen": [
+3,
+8,
+8
 ]
+},
+"way": {
+"copenhagen": "With your knee on the bench"
+}
 },
 {
 "n": "Long lever",
@@ -879,7 +1206,17 @@
 "ex": [
 "copenhagen",
 "cossack_squat"
+],
+"main": [
+"copenhagen"
+],
+"amt": {
+"copenhagen": [
+3,
+8,
+12
 ]
+}
 }
 ],
 "dose": "2 to 3 times a week before the season, once a week during it",
@@ -913,6 +1250,10 @@
 "Strength effects of the Copenhagen adduction exercise vs an adductor squeeze exercise in male football players - A randomized controlled trial, 2025",
 "https://pubmed.ncbi.nlm.nih.gov/39444266/"
 ]
+],
+"own": [
+"copenhagen",
+10
 ]
 },
 {
@@ -930,7 +1271,7 @@
 [
 "s.hipflex",
 3,
-1.0
+1
 ],
 [
 "e.trunk",
@@ -944,6 +1285,12 @@
 ]
 ],
 "sign": "Stand on one leg and hold the knee above hip height for 30 seconds",
+"line": {
+"s.hipflex": {
+"v": 30,
+"is": 1
+}
+},
 "weeks": [
 6,
 16
@@ -956,7 +1303,17 @@
 "ex": [
 "standing_march",
 "dead_bug"
+],
+"main": [
+"standing_march"
+],
+"amt": {
+"standing_march": [
+3,
+20,
+20
 ]
+}
 },
 {
 "n": "Band",
@@ -965,7 +1322,20 @@
 "ex": [
 "standing_march",
 "leg_lower"
+],
+"main": [
+"standing_march"
+],
+"amt": {
+"standing_march": [
+3,
+10,
+10
 ]
+},
+"way": {
+"standing_march": "With a light weight on your thigh, or against your hand"
+}
 },
 {
 "n": "Fast",
@@ -975,7 +1345,17 @@
 "high_knees",
 "mountain_climber",
 "leg_lower"
+],
+"main": [
+"high_knees"
+],
+"amt": {
+"high_knees": [
+4,
+15,
+15
 ]
+}
 }
 ],
 "dose": "2 to 3 times a week",
@@ -1025,7 +1405,7 @@
 [
 "s.shin",
 3,
-1.0
+1
 ],
 [
 "s.ankleside",
@@ -1039,6 +1419,12 @@
 ]
 ],
 "sign": "25 toe raises with the back on a wall, heels one foot length away",
+"line": {
+"s.shin": {
+"v": 25,
+"is": 1
+}
+},
 "weeks": [
 4,
 12
@@ -1050,7 +1436,17 @@
 "weeks": 1,
 "ex": [
 "toe_raise"
+],
+"main": [
+"toe_raise"
+],
+"amt": {
+"toe_raise": [
+3,
+20,
+25
 ]
+}
 },
 {
 "n": "Wall",
@@ -1059,7 +1455,20 @@
 "ex": [
 "toe_raise",
 "heel_hold"
+],
+"main": [
+"toe_raise"
+],
+"amt": {
+"toe_raise": [
+3,
+15,
+15
 ]
+},
+"way": {
+"toe_raise": "Slower, 3 seconds down"
+}
 },
 {
 "n": "Long and heavy",
@@ -1069,7 +1478,17 @@
 "toe_raise",
 "calf_raise",
 "walk"
+],
+"main": [
+"toe_raise"
+],
+"amt": {
+"toe_raise": [
+3,
+20,
+25
 ]
+}
 }
 ],
 "dose": "3 to 4 times a week",
@@ -1090,10 +1509,14 @@
 "helps": [
 "downhill walking",
 "fewer trips",
-"braking when I run"
+"braking when you run"
 ],
 "ev": "expert",
-"src": []
+"src": [],
+"own": [
+"toe_raise",
+25
+]
 },
 {
 "id": "g_ankle_strong",
@@ -1112,7 +1535,7 @@
 [
 "s.ankleside",
 3,
-1.0
+1
 ],
 [
 "b.single",
@@ -1131,6 +1554,11 @@
 ]
 ],
 "sign": "30 seconds on one leg with closed eyes and 20 quick side hops without a wobble",
+"line": {
+"b.single": {
+"v": 75
+}
+},
 "weeks": [
 6,
 16
@@ -1143,7 +1571,17 @@
 "ex": [
 "balance",
 "calf_raise"
+],
+"main": [
+"balance"
+],
+"amt": {
+"balance": [
+3,
+30,
+45
 ]
+}
 },
 {
 "n": "Loaded",
@@ -1153,7 +1591,17 @@
 "single_leg_calf_raise",
 "band_walk",
 "step_down"
+],
+"main": [
+"single_leg_calf_raise"
+],
+"amt": {
+"single_leg_calf_raise": [
+3,
+12,
+12
 ]
+}
 },
 {
 "n": "Hop",
@@ -1163,7 +1611,17 @@
 "skater_hop",
 "pogo_hops",
 "balance"
+],
+"main": [
+"skater_hop"
+],
+"amt": {
+"skater_hop": [
+3,
+10,
+10
 ]
+}
 }
 ],
 "dose": "3 times a week, 10 to 15 minutes, all season",
@@ -1219,7 +1677,7 @@
 [
 "s.footarch",
 3,
-1.0
+1
 ],
 [
 "s.calf",
@@ -1238,6 +1696,12 @@
 ]
 ],
 "sign": "Short foot held for 30 seconds on one leg, toes relaxed",
+"line": {
+"s.footarch": {
+"v": 30,
+"is": 1
+}
+},
 "weeks": [
 8,
 20
@@ -1250,6 +1714,9 @@
 "ex": [
 "short_foot",
 "toe_spread"
+],
+"main": [
+"short_foot"
 ]
 },
 {
@@ -1259,7 +1726,13 @@
 "ex": [
 "short_foot",
 "balance"
-]
+],
+"main": [
+"short_foot"
+],
+"way": {
+"short_foot": "Hold each one for 20 seconds, standing"
+}
 },
 {
 "n": "Load",
@@ -1269,7 +1742,20 @@
 "single_leg_calf_raise",
 "short_foot",
 "toe_spread"
+],
+"main": [
+"single_leg_calf_raise"
+],
+"amt": {
+"single_leg_calf_raise": [
+3,
+12,
+12
 ]
+},
+"way": {
+"single_leg_calf_raise": "With your toes on a rolled towel"
+}
 }
 ],
 "dose": "3 to 4 times a week, 10 to 20 minutes",
@@ -1295,7 +1781,7 @@
 "helps": [
 "running",
 "balance",
-"long days on my feet"
+"long days on your feet"
 ],
 "ev": "moderate",
 "src": [
@@ -1323,7 +1809,7 @@
 [
 "s.trunkext",
 3,
-1.0
+1
 ],
 [
 "k.hinge",
@@ -1341,7 +1827,12 @@
 0.4
 ]
 ],
-"sign": "15 slow back extensions and a flat-back lift of half my body weight, fine the next day",
+"sign": "15 slow back extensions and a flat-back lift of half your body weight, fine the next day",
+"line": {
+"t.spine": {
+"v": 0.5
+}
+},
 "weeks": [
 8,
 24
@@ -1355,7 +1846,17 @@
 "bird_dog",
 "cat_camel",
 "glute_bridge"
+],
+"main": [
+"bird_dog"
+],
+"amt": {
+"bird_dog": [
+3,
+8,
+8
 ]
+}
 },
 {
 "n": "Extend",
@@ -1364,7 +1865,17 @@
 "ex": [
 "back_extension",
 "romanian_deadlift"
+],
+"main": [
+"back_extension"
+],
+"amt": {
+"back_extension": [
+3,
+10,
+12
 ]
+}
 },
 {
 "n": "Lift",
@@ -1374,7 +1885,17 @@
 "deadlift",
 "back_extension",
 "suitcase_carry"
+],
+"main": [
+"deadlift"
+],
+"amt": {
+"deadlift": [
+3,
+6,
+8
 ]
+}
 }
 ],
 "dose": "2 times a week, 2 to 3 sets",
@@ -1408,6 +1929,10 @@
 "WHO guideline for non-surgical management of chronic primary low back pain in adults in primary and community care settings, 2023",
 "https://pubmed.ncbi.nlm.nih.gov/38198579/"
 ]
+],
+"own": [
+"back_extension",
+15
 ]
 },
 {
@@ -1423,7 +1948,7 @@
 [
 "s.trunkflex",
 3,
-1.0
+1
 ],
 [
 "k.breathbrace",
@@ -1449,7 +1974,17 @@
 "ex": [
 "dead_bug",
 "plank"
+],
+"main": [
+"dead_bug"
+],
+"amt": {
+"dead_bug": [
+3,
+8,
+8
 ]
+}
 },
 {
 "n": "Curl",
@@ -1458,7 +1993,17 @@
 "ex": [
 "curl_up",
 "leg_lower"
+],
+"main": [
+"curl_up"
+],
+"amt": {
+"curl_up": [
+3,
+8,
+12
 ]
+}
 },
 {
 "n": "Long lever",
@@ -1468,7 +2013,17 @@
 "hollow_hold",
 "leg_lower",
 "pallof_press"
+],
+"main": [
+"hollow_hold"
+],
+"amt": {
+"hollow_hold": [
+4,
+20,
+20
 ]
+}
 }
 ],
 "dose": "2 to 3 times a week, 6 to 10 sets",
@@ -1508,6 +2063,10 @@
 "The effect of abdominal exercise on abdominal fat, 2011",
 "https://pubmed.ncbi.nlm.nih.gov/21804427/"
 ]
+],
+"own": [
+"hollow_hold",
+30
 ]
 },
 {
@@ -1524,7 +2083,7 @@
 [
 "s.trunkside",
 3,
-1.0
+1
 ],
 [
 "s.trunkrot",
@@ -1538,6 +2097,12 @@
 ]
 ],
 "sign": "Side plank of 60 seconds a side, equal left and right",
+"line": {
+"s.trunkside": {
+"v": 60,
+"is": 1
+}
+},
 "weeks": [
 5,
 16
@@ -1550,7 +2115,17 @@
 "ex": [
 "side_plank",
 "pallof_press"
+],
+"main": [
+"side_plank"
+],
+"amt": {
+"side_plank": [
+3,
+20,
+20
 ]
+}
 },
 {
 "n": "Feet",
@@ -1559,7 +2134,17 @@
 "ex": [
 "side_plank",
 "suitcase_carry"
+],
+"main": [
+"side_plank"
+],
+"amt": {
+"side_plank": [
+3,
+30,
+30
 ]
+}
 },
 {
 "n": "Loaded",
@@ -1570,7 +2155,17 @@
 "suitcase_carry",
 "pallof_press",
 "copenhagen"
+],
+"main": [
+"side_plank"
+],
+"amt": {
+"side_plank": [
+3,
+30,
+45
 ]
+}
 }
 ],
 "dose": "2 to 3 times a week",
@@ -1599,6 +2194,10 @@
 "American College of Sports Medicine Position Stand. Resistance Training Prescription for Muscle Function, Hypertrophy, and Physical Performance in Healthy Adults: An Overview of Reviews, 2026",
 "https://pubmed.ncbi.nlm.nih.gov/41843416/"
 ]
+],
+"own": [
+"side_plank",
+60
 ]
 },
 {
@@ -1610,12 +2209,12 @@
 "mus:iliococcygeus",
 "mus:coccygeus"
 ],
-"for": "women and men, also after birth or prostate surgery when my team agrees",
+"for": "women and men, also after birth or prostate surgery when your team agrees",
 "needs": [
 [
 "s.pelvicfloor",
 3,
-1.0
+1
 ],
 [
 "k.breathbrace",
@@ -1636,7 +2235,10 @@
 "ex": [
 "glute_bridge",
 "pillow_squeeze"
-]
+],
+"main": [],
+"like": [],
+"per": 3
 },
 {
 "n": "Hold",
@@ -1645,7 +2247,10 @@
 "ex": [
 "glute_bridge",
 "sit_to_stand"
-]
+],
+"main": [],
+"like": [],
+"wk": 7
 },
 {
 "n": "In real life",
@@ -1655,7 +2260,10 @@
 "squat",
 "step_up",
 "calf_raise"
-]
+],
+"main": [],
+"like": [],
+"wk": 7
 }
 ],
 "dose": "Every day, 8 to 12 squeezes, 3 rounds, for at least 3 months",
@@ -1671,7 +2279,7 @@
 ]
 ],
 "helps": [
-"no leaks when I run or laugh",
+"no leaks when you run or laugh",
 "lifting",
 "recovery after birth"
 ],
@@ -1701,7 +2309,7 @@
 [
 "s.breath",
 3,
-1.0
+1
 ],
 [
 "k.breathbrace",
@@ -1709,7 +2317,7 @@
 0.4
 ]
 ],
-"sign": "30 strong breaths through a trainer at half of my best pull, once a day for 6 weeks",
+"sign": "30 strong breaths through a trainer at half of your best pull, once a day for 6 weeks",
 "weeks": [
 5,
 12
@@ -1723,7 +2331,11 @@
 "cat_camel",
 "childs_pose",
 "open_book"
-]
+],
+"main": [],
+"do": "Breathe into the sides of your ribs",
+"like": [],
+"wk": 7
 },
 {
 "n": "Resisted",
@@ -1732,12 +2344,16 @@
 "ex": [
 "dead_bug",
 "walk"
-]
+],
+"main": [],
+"do": "With a breathing trainer",
+"like": [],
+"wk": 7
 }
 ],
 "dose": "5 to 7 days a week for 5 to 6 weeks, then 2 a week",
 "mistakes": [
-"Doing it so hard that I get dizzy",
+"Doing it so hard that you get dizzy",
 "Expecting faster races, results differ between studies"
 ],
 "stirs": [
@@ -1784,12 +2400,12 @@
 [
 "s.elbflex",
 3,
-1.0
+1
 ],
 [
 "s.elbext",
 3,
-1.0
+1
 ],
 [
 "s.grip",
@@ -1815,7 +2431,8 @@
 "ex": [
 "biceps_curl",
 "triceps_band"
-]
+],
+"main": "all"
 },
 {
 "n": "Build",
@@ -1825,7 +2442,8 @@
 "hammer_curl",
 "overhead_triceps",
 "chair_dip"
-]
+],
+"main": "all"
 },
 {
 "n": "Heavy",
@@ -1835,7 +2453,8 @@
 "biceps_curl",
 "floor_press",
 "pull_up"
-]
+],
+"main": "all"
 }
 ],
 "dose": "2 times a week, 6 to 10 sets for each side of the arm",
@@ -1895,7 +2514,7 @@
 [
 "s.hiprot",
 3,
-1.0
+1
 ],
 [
 "s.hipabd",
@@ -1926,7 +2545,17 @@
 "ex": [
 "clamshell",
 "figure_four_stretch"
+],
+"main": [
+"clamshell"
+],
+"amt": {
+"clamshell": [
+3,
+15,
+15
 ]
+}
 },
 {
 "n": "Standing",
@@ -1935,7 +2564,17 @@
 "ex": [
 "single_leg_deadlift",
 "band_walk"
+],
+"main": [
+"single_leg_deadlift"
+],
+"amt": {
+"single_leg_deadlift": [
+3,
+10,
+10
 ]
+}
 },
 {
 "n": "Deep",
@@ -1945,7 +2584,8 @@
 "cossack_squat",
 "single_leg_deadlift",
 "lunge"
-]
+],
+"main": "all"
 }
 ],
 "dose": "2 to 3 times a week",

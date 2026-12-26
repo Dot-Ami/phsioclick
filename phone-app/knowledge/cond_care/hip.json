@@ -1,0 +1,655 @@
+{
+ "hp_osteoid": {
+  "watch": [
+   "a deep ache near the hip that is worst at night",
+   "night pain that soon fades after an anti-inflammatory tablet",
+   "young age, and no injury before it",
+   "a fever, or a leg that cannot carry you: go to emergency now",
+   "a thigh that gets thinner than the other",
+   "weight loss without trying"
+  ],
+  "first": [
+   "See a doctor within days and ask for an X-ray, and for a scan if that looks normal. Bone pain at night needs a picture.",
+   "Fever, or a leg that cannot carry you: go to emergency now.",
+   "No jumping and no hard sport until then."
+  ],
+  "not_yet": [
+   "antiinf",
+   "load_plan",
+   "injection",
+   "strong_slow"
+  ],
+  "note": "Stays at 2: before the scan nobody knows that this growth is the harmless kind."
+ },
+ "hp_psoas_bleed": {
+  "watch": [
+   "sudden deep groin or hip pain while you take a blood thinner",
+   "on a blood thinner, a hip that suddenly hurts to straighten",
+   "on a blood thinner, a front thigh that turns numb or a knee that gives way",
+   "sudden groin pain with feeling faint, pale or cold and sweaty"
+  ],
+  "first": [
+   "Call 911 or go to emergency now. A lot of blood can hide there.",
+   "Say which blood thinner you take and when you took the last one. Do not change it by yourself.",
+   "Lie with the knee bent over a pillow.",
+   "No anti-inflammatory tablets, no heat, no stretching, no massage."
+  ],
+  "not_yet": [
+   "medicine",
+   "surgery",
+   "strong_light"
+  ],
+  "why": "Blood is leaking into the big muscle at the front of the hip, mostly in people on blood thinners. A lot of blood can hide there, and it can press on the nerve that straightens the knee. It needs emergency care now."
+ },
+ "hp_psoas_abscess": {
+  "watch": [
+   "fever or shivering with pain in the low back, groin or hip",
+   "a hip that stays bent and hurts to straighten, and feeling ill with it",
+   "deep hip or groin pain with night sweats and weight loss"
+  ],
+  "first": [
+   "Go to emergency now. Call 911 if you are confused, faint or very ill.",
+   "Do not take leftover antibiotics before your blood is tested.",
+   "Rest with the knee bent. No stretching and no massage."
+  ],
+  "not_yet": [
+   "medicine",
+   "surgery",
+   "strong_light"
+  ]
+ },
+ "hp_troch_break": {
+  "today": 1,
+  "watch": [
+   "a fall on the side of the hip",
+   "a very sore bony bump at the outer hip",
+   "since the fall, a hip that drops when you stand on that leg",
+   "a leg that cannot carry you, or cannot take four steps: call 911",
+   "since the fall, groin pain with each step"
+  ],
+  "first": [
+   "If you cannot stand or take four steps, do not keep trying: call 911.",
+   "If you can walk, have an X-ray today: emergency, or urgent care with X-ray.",
+   "Take weight off with crutches or a walker.",
+   "If the X-ray looks normal but walking still hurts, ask for a scan."
+  ],
+  "not_yet": [
+   "walk",
+   "strong_light",
+   "strong_slow",
+   "control",
+   "fuel"
+  ],
+  "why": "A fall on the side cracked the bony bump where the side hip muscles attach. The crack can run deeper than an X-ray shows, so have it checked the same day."
+ },
+ "hp_testis": {
+  "urgent": 3,
+  "watch": [
+   "testicle pain that came on suddenly",
+   "a sore testicle that sits higher than before or lies sideways",
+   "feeling sick or throwing up with testicle pain",
+   "a swollen, red or very sore testicle",
+   "a sore testicle with fever or burning when you pee"
+  ],
+  "first": [
+   "New pain or swelling in a testicle: go to emergency now. Only a doctor can tell if it is twisted.",
+   "Do not wait to see if it settles, and put no heat on it.",
+   "Do not eat or drink, in case an operation is needed.",
+   "A doctor has already ruled out a twist? Then take the medicine to the end and wear snug underwear."
+  ],
+  "not_yet": [
+   "doctor",
+   "medicine",
+   "brace",
+   "rest_short",
+   "cold",
+   "antiinf"
+  ],
+  "why": "The tube behind the testicle is inflamed, mostly by germs from the bladder or from sex, and that needs antibiotics. A twisted testicle can feel the same and is lost within hours. So go to emergency now, unless a doctor has already looked.",
+  "note": "Raised from 2 to 3 (B2): it cannot be told from a twist at home, and the hip safety list says emergency. The list also puts a dull ache in a testicle at today, so a slow ache may be a bit over-called here."
+ },
+ "hp_testis_twist": {
+  "watch": [
+   "sudden, strong pain in one testicle",
+   "a sore testicle that sits higher than before or lies sideways",
+   "feeling sick or throwing up with testicle pain",
+   "a sore testicle that swelled up within hours",
+   "sudden testicle pain that went away by itself, and came back"
+  ],
+  "first": [
+   "Go to emergency now. Call 911 if nobody can take you at once. The testicle can be saved in the first hours.",
+   "Go even if the pain stops: it can twist again.",
+   "Do not eat or drink, in case an operation is needed.",
+   "Do not try to untwist it, and put no heat on it."
+  ],
+  "not_yet": [
+   "surgery",
+   "painkill"
+  ]
+ },
+ "hp_adductor_rupture": {
+  "today": 1,
+  "watch": [
+   "a pop high in the inner thigh or groin",
+   "a big bruise down the inner thigh",
+   "a gap or lump in the cord near the pubic bone",
+   "a leg that cannot carry you: go to emergency now",
+   "no strength to squeeze the legs together"
+  ],
+  "first": [
+   "Have it looked at today: urgent care or a walk-in clinic.",
+   "If you cannot stand on the leg, go to emergency now. A bone may be broken.",
+   "Do not play on. No stretching and no massage.",
+   "Cool it for up to 20 minutes with ice wrapped in a cloth."
+  ],
+  "not_yet": [
+   "load_plan",
+   "strong_slow",
+   "range",
+   "rest_short"
+  ],
+  "note": "Safety list for the thigh: a pop with bruising or a dent is today. Keep equal with th_ham_strain3 and th_ham_avulsion."
+ },
+ "hp_neck_stress": {
+  "urgent": 2,
+  "today": 1,
+  "watch": [
+   "deep groin pain that running or hopping brings on",
+   "groin pain after more running or marching than usual",
+   "groin pain that now comes with walking or at night",
+   "a leg that suddenly cannot carry you: call 911",
+   "groin pain, with missed periods or eating too little"
+  ],
+  "first": [
+   "If you suddenly cannot stand on the leg, call 911.",
+   "Stop running now and take weight off with crutches.",
+   "Go to emergency or urgent care today. Ask for an MRI if the X-ray looks normal.",
+   "Do not hop or run to test it."
+  ],
+  "not_yet": [
+   "load_plan",
+   "strong_light",
+   "aerobic",
+   "fuel"
+  ],
+  "why": "The neck of the thigh bone has a small crack from more running than the bone could repair. If it goes on, it can break through. So take weight off the leg and have it seen the same day.",
+  "note": "Safety list for the hip says today for deep groin pain with running. 911 only when it breaks through."
+ },
+ "hp_pubic_stress": {
+  "today": 1,
+  "watch": [
+   "a sore spot on the pubic bone that running brings on",
+   "groin pain after more running than usual in the last weeks",
+   "deep groin pain when you stand on that leg",
+   "a leg that suddenly cannot carry you: call 911",
+   "groin pain, with missed periods or eating too little"
+  ],
+  "first": [
+   "If you suddenly cannot stand on the leg, call 911.",
+   "Stop running now. If walking hurts, use crutches.",
+   "See a doctor today: urgent care or a walk-in clinic. Ask for an MRI if the X-ray looks normal.",
+   "Do not hop to test it."
+  ],
+  "not_yet": [
+   "load_plan",
+   "strong_light",
+   "aerobic",
+   "fuel"
+  ],
+  "why": "The pubic bone has a small crack from many miles and too little repair time or food. It heals well when you stop running for a while. A crack in the hip bone feels much the same and can break through, so have it seen the same day.",
+  "note": "Safety list for the hip: groin pain with running is today, because at home it cannot be told from the hip crack."
+ },
+ "hp_fracture": {
+  "watch": [
+   "a fall, and now the leg cannot carry you",
+   "after a fall, a leg that looks shorter or turned out",
+   "strong groin pain since a fall, and you can hardly walk"
+  ],
+  "first": [
+   "Call 911. Do not stand up or try to walk.",
+   "Stay lying the way that hurts least, with pillows beside the leg. Do not straighten it.",
+   "Keep warm with a blanket.",
+   "Do not eat or drink, in case an operation is needed."
+  ],
+  "not_yet": [
+   "surgery",
+   "strong_slow",
+   "control",
+   "walk",
+   "medicine",
+   "fuel"
+  ]
+ },
+ "hp_crack_hidden": {
+  "urgent": 2,
+  "today": 1,
+  "watch": [
+   "groin pain with every step, often after a small fall",
+   "new groin pain with thin bones, or after months of steroid tablets",
+   "a hip X-ray that looked normal, but pain that stays",
+   "a leg that suddenly cannot carry you: call 911",
+   "a leg that looks shorter or turned out: call 911"
+  ],
+  "first": [
+   "If you cannot stand, or the leg looks shorter or turned out, call 911 and do not get up.",
+   "If you can walk, go to emergency today. Ask for a scan if the X-ray looks normal.",
+   "Take weight off with crutches or a walker.",
+   "Go back if the pain stays, even after a normal X-ray."
+  ],
+  "not_yet": [
+   "strong_light",
+   "fuel",
+   "control"
+  ],
+  "why": "A fine crack in weak hip bone may not show on the first X-ray. New groin pain on every step after a small fall needs a doctor the same day, and often a better scan.",
+  "note": "From 3 to today, the same as hp_neck_stress: the person can still walk. 911 as soon as the leg does not carry."
+ },
+ "hp_ramus_break": {
+  "urgent": 2,
+  "today": 1,
+  "watch": [
+   "a small fall, then pain in the groin or at the pubic bone",
+   "since a fall, sharp pain when you roll over or get up",
+   "groin pain after a fall when you are over 65 or have thin bones",
+   "a leg that cannot carry you, or cannot take four steps: call 911",
+   "feeling faint after a fall, above all with a blood thinner: call 911"
+  ],
+  "first": [
+   "If you cannot stand or take four steps, or you feel faint, call 911 and do not get up.",
+   "If you can walk, go to emergency or urgent care with X-ray today. A broken hip can feel the same.",
+   "Take weight off with a walker or crutches. Get up only with help.",
+   "Say if you take a blood thinner."
+  ],
+  "not_yet": [
+   "walk",
+   "strong_light",
+   "control",
+   "fuel"
+  ],
+  "why": "A fall from standing can crack the thin ring of the pelvis when bones are weak. It mostly heals without surgery, but it needs an X-ray the same day and good pain relief to keep you moving.",
+  "note": "From 3 to today for people who can walk. Fall and cannot stand stays 911, as in the safety list."
+ },
+ "hp_avn_early": {
+  "watch": [
+   "a deep groin ache that also comes at rest or at night",
+   "months of steroid tablets, or a lot of alcohol",
+   "an old hip injury, or sickle cell disease",
+   "a sudden stab, and now the leg cannot carry you: go to emergency now",
+   "a hip that hardly turns in"
+  ],
+  "first": [
+   "If the leg suddenly cannot carry you, go to emergency now.",
+   "See a doctor within days and ask for an MRI. A normal X-ray does not rule it out.",
+   "No running, no jumping and no heavy lifting until then.",
+   "Do not stop steroid tablets by yourself."
+  ],
+  "not_yet": [
+   "strong_light",
+   "range"
+  ]
+ },
+ "hp_avn_late": {
+  "watch": [
+   "a hip that hurts with each step and hardly turns",
+   "a leg that got shorter",
+   "a hip that locks or gives way",
+   "a sudden stab, and now the leg cannot carry you: go to emergency now"
+  ],
+  "first": [
+   "If the leg suddenly cannot carry you, go to emergency now.",
+   "See a doctor within days. Ask for an X-ray and a visit to a hip surgeon.",
+   "Use a stick in the hand on the good side. No running and no jumping."
+  ],
+  "not_yet": [
+   "strong_light",
+   "walk"
+  ]
+ },
+ "hp_marrow_swelling": {
+  "watch": [
+   "groin pain that appeared within days, with no injury",
+   "a limp that rest quickly eases",
+   "the last months of a pregnancy, or the weeks after a birth",
+   "a leg that suddenly cannot carry you: go to emergency now"
+  ],
+  "first": [
+   "If the leg suddenly cannot carry you, go to emergency now.",
+   "See a doctor within days and ask about an MRI.",
+   "Take weight off with crutches. No running and no long walks.",
+   "Say if you are pregnant."
+  ],
+  "not_yet": [
+   "watch",
+   "strong_light",
+   "range"
+  ]
+ },
+ "hp_inflamed_joint": {
+  "watch": [
+   "a hip that is stiff for an hour or more in the morning",
+   "pain that moving eases and rest does not",
+   "other swollen joints",
+   "fever, or a hip that hurts with every small movement: go to emergency now",
+   "psoriasis or a bowel illness",
+   "a red, sore eye that cannot stand light: be seen today"
+  ],
+  "first": [
+   "Fever, or a hip that hurts with every small movement: go to emergency now.",
+   "A red, sore eye that cannot stand light: see a doctor today.",
+   "Otherwise see a doctor within days and ask for blood tests.",
+   "Keep moving gently until then."
+  ],
+  "not_yet": [
+   "strong_slow",
+   "injection"
+  ]
+ },
+ "hp_septic": {
+  "watch": [
+   "fever or shivering with strong hip or groin pain",
+   "strong hip pain with even the smallest movement of the leg",
+   "a hip so sore that you cannot stand on the leg",
+   "new strong hip pain after an infection, a needle or an operation"
+  ],
+  "first": [
+   "Go to emergency now, even without a fever. Call 911 if you cannot stand on the leg, or are confused or faint.",
+   "Keep the leg still, the way that hurts least.",
+   "Do not take leftover antibiotics before the joint is tested.",
+   "Do not eat or drink, in case an operation is needed."
+  ],
+  "not_yet": [
+   "medicine",
+   "surgery",
+   "range",
+   "strong_light"
+  ]
+ },
+ "hp_septic_child": {
+  "watch": [
+   "a child who will not stand on the leg",
+   "a limp or hip pain with a fever",
+   "a hip that nobody may move",
+   "a child with a limp who looks ill, pale or sleepy",
+   "a baby who cries when you move one leg, above all with a fever"
+  ],
+  "first": [
+   "Take the child to emergency now. Call 911 if your child is very sleepy, pale or breathes fast.",
+   "Carry your child. No walking, and do not move the hip to test it.",
+   "Give no food or drink, in case an operation is needed.",
+   "Tell them when the fever began and which medicine you gave."
+  ],
+  "not_yet": [
+   "surgery",
+   "medicine"
+  ],
+  "why": "A child with fever who will not stand on the leg or lets nobody move the hip can have germs in the joint. This needs the hospital now."
+ },
+ "hp_synovitis_child": {
+  "today": 1,
+  "watch": [
+   "a child who began to limp in the last days",
+   "a limp some days or weeks after a cold",
+   "a child over nine who limps without an injury: go to emergency now",
+   "a fever, or a child who will not stand on the leg: go to emergency now"
+  ],
+  "first": [
+   "Fever, a child who will not stand on the leg, or a child who looks ill: go to emergency now.",
+   "Otherwise see a doctor today: urgent care or a walk-in clinic.",
+   "A child of nine or older who limps without an injury: go to emergency now and ask for an X-ray of both hips.",
+   "Let the child rest. No sport until the limp is gone."
+  ],
+  "not_yet": [
+   "watch",
+   "rest_short",
+   "antiinf"
+  ],
+  "why": "The lining of the hip is irritated for a few days, often after a cold. It heals by itself, but a doctor must first make sure, the same day, that it is not an infection.",
+  "note": "At home it cannot be told from an infected hip. Over nine: a slipped growth plate (hp_slip)."
+ },
+ "hp_perthes": {
+  "watch": [
+   "a child with a limp that has lasted for weeks",
+   "a hip that hardly turns in or opens",
+   "knee or thigh pain, but a knee that looks fine",
+   "a fever, or a child who will not stand on the leg: go to emergency now",
+   "a child of nine or older with such a limp: go to emergency now"
+  ],
+  "first": [
+   "Fever, a child who will not stand on the leg, or a child of nine or older with this limp: go to emergency now.",
+   "Otherwise see a doctor within days and ask for an X-ray of the hips, even if the knee is what hurts.",
+   "No running and no jumping until then."
+  ],
+  "not_yet": [
+   "watch",
+   "strong_light",
+   "range",
+   "antiinf"
+  ]
+ },
+ "hp_slip": {
+  "watch": [
+   "a limp with hip, thigh or knee pain between nine and sixteen, with no injury",
+   "a teen whose thigh or knee hurts, but the knee looks fine and the hip hardly turns in",
+   "a foot that began to turn out when the teen walks",
+   "a leg that suddenly cannot carry weight"
+  ],
+  "first": [
+   "Go to emergency now, even if walking still works. Ask for an X-ray of both hips.",
+   "No steps on that leg. A wheelchair or being carried is best, crutches if there is nothing else.",
+   "If standing is not possible at all, call 911.",
+   "Do not stretch or turn the leg."
+  ],
+  "not_yet": [
+   "protect",
+   "surgery",
+   "doctor",
+   "strong_light"
+  ],
+  "why": "In a growing teen the ball of the hip can slip off its growth plate. It often hurts in the thigh or knee, so the hip gets missed. Each step can make it slip further, so it needs an emergency room now.",
+  "note": "Stays at 3: hospital guides send every suspected slip to emergency the same day with no weight on the leg."
+ },
+ "hp_symphysis_split": {
+  "urgent": 2,
+  "today": 1,
+  "watch": [
+   "strong pain at the front of the pelvis since a birth in the last days or weeks",
+   "a crack or pop felt during the birth",
+   "sharp pain at the pubic bone with each step or turn in bed",
+   "legs you cannot lift or stand on: call 911",
+   "you cannot pee, you bleed a lot or you have a fever: call 911"
+  ],
+  "first": [
+   "If you cannot stand, cannot pee, bleed a lot or have a fever, call 911 or go to emergency now.",
+   "Otherwise call your maternity unit, midwife or doctor today.",
+   "Keep your knees together when you turn or get up. Let others carry the baby."
+  ],
+  "not_yet": [
+   "strong_light",
+   "walk"
+  ],
+  "why": "The joint at the front of the pelvis opened too far during the birth. Lifting a leg or walking is very painful. Have your maternity unit, midwife or doctor look at it the same day.",
+  "note": "From 3 to today: painful, but not a danger within hours unless the first line fits."
+ },
+ "hp_new_loose": {
+  "watch": [
+   "thigh or groin pain that came back after good years with the new hip",
+   "pain with the first steps after sitting",
+   "a leg that got shorter",
+   "fever, or a scar that is warm, red or leaking: go to emergency now",
+   "a leg that suddenly cannot carry you: go to emergency now"
+  ],
+  "first": [
+   "Fever, a warm or leaking scar, or a leg that suddenly cannot carry you: go to emergency now.",
+   "Otherwise call your surgeon or doctor within days and ask for an X-ray.",
+   "Use a stick or crutches. No running and no heavy loads."
+  ],
+  "not_yet": [
+   "strong_light",
+   "walk",
+   "antiinf"
+  ]
+ },
+ "hp_new_infected": {
+  "watch": [
+   "a scar on the new hip that turns red and hot, opens or leaks",
+   "fever or shivering with pain in the new hip",
+   "new strong pain in a new hip that was doing well, also at rest"
+  ],
+  "first": [
+   "Go to emergency now, if you can to the hospital that put in the hip. Have your surgeon called.",
+   "Call 911 if you are confused, faint or shaking with chills.",
+   "Do not take antibiotics before the joint is tested, unless the hospital says so.",
+   "Cover a leaking scar with a clean, dry cloth."
+  ],
+  "not_yet": [
+   "doctor",
+   "surgery",
+   "medicine",
+   "strong_light"
+  ],
+  "why": "Germs can settle on the metal, weeks or years after the operation. New pain at rest, a hot or leaking scar, or fever needs emergency care now, and your surgeon should know.",
+  "note": "Stays at 3 like the other infected joints. Keep kn_tkr_infect equal."
+ },
+ "hp_new_out": {
+  "watch": [
+   "a new hip and sudden, very strong pain",
+   "a pop in the new hip while bending low or twisting",
+   "a new hip, and the leg suddenly looks shorter or turned",
+   "a new hip, and the leg suddenly cannot carry you"
+  ],
+  "first": [
+   "Call 911. Do not try to stand.",
+   "Stay lying still, with a pillow to support the leg.",
+   "Do not pull or push on the leg.",
+   "Do not eat or drink, in case an operation is needed."
+  ],
+  "not_yet": [
+   "surgery",
+   "brace",
+   "strong_slow",
+   "teach",
+   "control"
+  ]
+ },
+ "hp_avulsion_front": {
+  "today": 1,
+  "watch": [
+   "a pop at the front of the hip during a sprint or kick",
+   "a very sore spot on the front rim of the pelvis",
+   "no strength to lift the knee",
+   "a leg that cannot carry weight: go to emergency now",
+   "a teen who limps since that moment"
+  ],
+  "first": [
+   "If the leg cannot carry weight, go to emergency now. No more steps on it.",
+   "Otherwise have an X-ray today: urgent care with X-ray, or emergency.",
+   "Stop sport and use crutches if walking hurts. No stretching.",
+   "Cool it for up to 20 minutes with ice wrapped in a cloth."
+  ],
+  "not_yet": [
+   "strong_slow",
+   "load_plan",
+   "rest_short"
+  ],
+  "note": "Fresh break in a teen: X-ray the same day, and a slipped hip (hp_slip) must not be missed."
+ },
+ "hp_avulsion_sitbone": {
+  "today": 1,
+  "watch": [
+   "a pop under the buttock during a sprint, a split or a hurdle",
+   "a very sore sit bone, worst when sitting",
+   "no strength to pull the heel back",
+   "a numb leg, or a leg that cannot carry weight: go to emergency now",
+   "a big bruise under the buttock"
+  ],
+  "first": [
+   "If the leg is numb or cannot carry weight, go to emergency now.",
+   "Otherwise have an X-ray today: urgent care with X-ray, or emergency.",
+   "Stop sport and use crutches if walking hurts. No stretching.",
+   "Cool it for up to 20 minutes with ice wrapped in a cloth."
+  ],
+  "not_yet": [
+   "strong_slow",
+   "load_plan",
+   "rest_short"
+  ],
+  "note": "Same rule as hp_avulsion_front."
+ },
+ "hp_slip_sudden": {
+  "watch": [
+   "a child or teen who suddenly cannot stand on the leg",
+   "a teen with bad hip pain whose foot turns out or whose leg looks shorter",
+   "weeks of a limp, or of thigh or knee pain, and now the leg does not carry"
+  ],
+  "first": [
+   "Call 911. Not one step on the leg.",
+   "Stay lying the way that hurts least. Do not move, turn or stretch the hip.",
+   "Give no food or drink, in case an operation is needed."
+  ],
+  "not_yet": [
+   "surgery",
+   "protect"
+  ]
+ },
+ "hp_dislocation": {
+  "watch": [
+   "after a crash or a very hard blow, very strong hip pain and no way to stand",
+   "after a crash or a very hard blow, a leg that is stuck, turned or shorter",
+   "after a blow to the hip, a numb foot, or a foot that will not lift"
+  ],
+  "first": [
+   "Call 911. Do not move the leg.",
+   "Stay lying just as you are, with a blanket for warmth.",
+   "Nobody should try to put it back.",
+   "Do not eat or drink, in case an operation is needed."
+  ],
+  "not_yet": [
+   "surgery",
+   "protect",
+   "strong_slow",
+   "range"
+  ]
+ },
+ "hp_bone_spread": {
+  "watch": [
+   "new hip or thigh pain, and a cancer now or in the past",
+   "a deep bone ache that grows week by week, also at night",
+   "pain each time you put weight on the leg",
+   "a leg that suddenly cannot carry you: call 911",
+   "bone pain with great thirst, hard stools or confusion: call 911"
+  ],
+  "first": [
+   "If the leg suddenly cannot carry you, or you are confused, call 911.",
+   "If you have or had cancer, call your cancer team or a doctor today and tell them about this pain. Ask for an X-ray and a scan.",
+   "Without a cancer before, see a doctor within days if the pain grows or wakes you at night.",
+   "Take weight off with crutches or a stick. No heavy loads, no thrusts and no deep massage."
+  ],
+  "not_yet": [
+   "walk"
+  ],
+  "note": "Raised from within days to today: gb_bone_mets, lb_tumour, nk_cancer and up_tumour are today, and this bone carries the body.",
+  "why": "Cancer cells in the bone make it ache day and night and can make it break. New bone pain after a cancer needs a call to your cancer team or a doctor today, and a scan within days.",
+  "today": 1
+ },
+ "gb_pelvis_artery": {
+  "urgent": 1,
+  "watch": [
+   "a cramp in the buttock or thigh after the same distance each time",
+   "relief within minutes when you just stand still",
+   "smoking or diabetes",
+   "a leg or foot that is suddenly cold, pale, numb or weak: call 911",
+   "foot pain at rest or at night, or a sore that does not heal: be seen today"
+  ],
+  "first": [
+   "A leg that is suddenly cold, pale, numb or weak: call 911.",
+   "Foot pain at rest or at night, or a sore that does not heal: see a doctor today.",
+   "Otherwise book a doctor in the next week or two and ask for a check of the leg arteries and the heart.",
+   "Do not smoke. When it cramps, stop, and go on when it has eased."
+  ],
+  "not_yet": [
+   "aerobic",
+   "strong_light"
+  ],
+  "note": "Lowered from 2 to 1: the same illness is 1 on sn_pad, and the safety list says book for cramps with walking."
+ }
+}

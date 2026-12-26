@@ -23,7 +23,7 @@
 [
 "b.single",
 3,
-1.0
+1
 ],
 [
 "s.ankleside",
@@ -42,6 +42,12 @@
 ]
 ],
 "sign": "20 seconds a side, eyes shut, without putting the foot down",
+"line": {
+"b.single": {
+"v": 65,
+"is": 1
+}
+},
 "weeks": [
 3,
 14
@@ -54,7 +60,17 @@
 "ex": [
 "balance",
 "short_foot"
+],
+"main": [
+"balance"
+],
+"amt": {
+"balance": [
+3,
+30,
+45
 ]
+}
 },
 {
 "n": "Head and arms move",
@@ -63,7 +79,20 @@
 "ex": [
 "balance",
 "single_leg_deadlift"
+],
+"main": [
+"balance"
+],
+"amt": {
+"balance": [
+3,
+30,
+40
 ]
+},
+"way": {
+"balance": "Turn your head slowly, or stand on a cushion"
+}
 },
 {
 "n": "Eyes shut",
@@ -72,7 +101,20 @@
 "ex": [
 "balance",
 "single_leg_calf_raise"
+],
+"main": [
+"balance"
+],
+"amt": {
+"balance": [
+4,
+10,
+20
 ]
+},
+"way": {
+"balance": "Eyes shut, in a corner so you can catch yourself"
+}
 }
 ],
 "dose": "3 times a week, about 10 minutes, for 11 weeks or more for the full effect",
@@ -119,7 +161,7 @@
 [
 "b.moving",
 3,
-1.0
+1
 ],
 [
 "b.single",
@@ -151,6 +193,11 @@
 "balance",
 "walk",
 "step_up"
+],
+"main": [],
+"do": "Walk heel to toe",
+"like": [
+"balance"
 ]
 },
 {
@@ -161,7 +208,20 @@
 "single_leg_deadlift",
 "step_down",
 "lunge"
+],
+"main": [
+"single_leg_deadlift"
+],
+"amt": {
+"single_leg_deadlift": [
+3,
+6,
+6
 ]
+},
+"way": {
+"single_leg_deadlift": "Reach out in 3 directions"
+}
 },
 {
 "n": "Quick",
@@ -171,7 +231,20 @@
 "skater_hop",
 "side_lunge",
 "step_down"
+],
+"main": [
+"skater_hop"
+],
+"amt": {
+"skater_hop": [
+3,
+8,
+8
 ]
+},
+"way": {
+"skater_hop": "Stop and stand still after each one"
+}
 }
 ],
 "dose": "3 times a week, 15 minutes",
@@ -236,7 +309,7 @@
 [
 "k.squat",
 2,
-1.0
+1
 ]
 ],
 "sign": "8 slow single-leg sits to a chair with the knee over the middle toes",
@@ -252,7 +325,20 @@
 "ex": [
 "step_down",
 "side_leg_raise"
+],
+"main": [
+"step_down"
+],
+"amt": {
+"step_down": [
+3,
+8,
+8
 ]
+},
+"way": {
+"step_down": "From a step of 10 cm"
+}
 },
 {
 "n": "Higher step",
@@ -262,7 +348,20 @@
 "step_down",
 "band_walk",
 "single_leg_deadlift"
+],
+"main": [
+"step_down"
+],
+"amt": {
+"step_down": [
+3,
+8,
+8
 ]
+},
+"way": {
+"step_down": "From a step of 20 cm"
+}
 },
 {
 "n": "To a chair",
@@ -272,7 +371,20 @@
 "step_down",
 "sit_to_stand",
 "rear_foot_split_squat"
+],
+"main": [
+"step_down"
+],
+"amt": {
+"step_down": [
+3,
+8,
+8
 ]
+},
+"way": {
+"step_down": "Down to a chair, slowly"
+}
 }
 ],
 "dose": "3 times a week, watch yourself in a mirror or film it",
@@ -329,7 +441,7 @@
 [
 "k.land",
 3,
-1.0
+1
 ],
 [
 "s.kneeext",
@@ -366,7 +478,20 @@
 "squat",
 "pogo_hops",
 "balance"
+],
+"main": [
+"pogo_hops"
+],
+"amt": {
+"pogo_hops": [
+3,
+6,
+6
 ]
+},
+"way": {
+"pogo_hops": "Small hops, and hold each landing"
+}
 },
 {
 "n": "Two feet",
@@ -375,7 +500,23 @@
 "ex": [
 "jump_squat",
 "box_jump"
+],
+"main": [
+"box_jump"
+],
+"ez": [
+"box_jump"
+],
+"amt": {
+"box_jump": [
+3,
+6,
+6
 ]
+},
+"way": {
+"box_jump": "Step up, drop down from a low box, land quietly"
+}
 },
 {
 "n": "One foot and sideways",
@@ -385,7 +526,23 @@
 "skater_hop",
 "box_jump",
 "step_down"
+],
+"main": [
+"skater_hop",
+"box_jump"
+],
+"amt": {
+"skater_hop": [
+3,
+6,
+6
+],
+"box_jump": [
+3,
+6,
+6
 ]
+}
 }
 ],
 "dose": "2 to 3 times a week, 15 to 20 minutes, best as a warm-up all season",
@@ -438,12 +595,12 @@
 "for": "anyone who can lie face down and lean on the forearms",
 "needs": [
 [
-"e.trunk",
+"s.trunkflex",
 2,
-1.0
+1
 ],
 [
-"s.trunkflex",
+"e.trunk",
 1,
 0.5
 ],
@@ -459,6 +616,12 @@
 ]
 ],
 "sign": "60 seconds with a straight line and calm breathing",
+"line": {
+"s.trunkflex": {
+"v": 60,
+"is": 1
+}
+},
 "weeks": [
 2,
 10
@@ -471,7 +634,17 @@
 "ex": [
 "plank",
 "dead_bug"
+],
+"main": [
+"plank"
+],
+"amt": {
+"plank": [
+4,
+20,
+20
 ]
+}
 },
 {
 "n": "Full",
@@ -480,7 +653,17 @@
 "ex": [
 "plank",
 "glute_bridge"
+],
+"main": [
+"plank"
+],
+"amt": {
+"plank": [
+4,
+20,
+30
 ]
+}
 },
 {
 "n": "Join",
@@ -490,7 +673,17 @@
 "plank",
 "side_plank",
 "bird_dog"
+],
+"main": [
+"plank"
+],
+"amt": {
+"plank": [
+2,
+45,
+45
 ]
+}
 }
 ],
 "dose": "3 to 4 times a week, 5 minutes",
@@ -524,6 +717,10 @@
 "American College of Sports Medicine Position Stand. Resistance Training Prescription for Muscle Function, Hypertrophy, and Physical Performance in Healthy Adults: An Overview of Reviews, 2026",
 "https://pubmed.ncbi.nlm.nih.gov/41843416/"
 ]
+],
+"own": [
+"plank",
+60
 ]
 },
 {
@@ -544,7 +741,7 @@
 [
 "s.trunkrot",
 3,
-1.0
+1
 ],
 [
 "s.trunkside",
@@ -570,7 +767,23 @@
 "ex": [
 "dead_bug",
 "bird_dog"
+],
+"main": [
+"dead_bug",
+"bird_dog"
+],
+"amt": {
+"dead_bug": [
+3,
+8,
+8
+],
+"bird_dog": [
+3,
+8,
+8
 ]
+}
 },
 {
 "n": "Standing",
@@ -579,7 +792,17 @@
 "ex": [
 "pallof_press",
 "suitcase_carry"
+],
+"main": [
+"pallof_press"
+],
+"amt": {
+"pallof_press": [
+3,
+10,
+10
 ]
+}
 },
 {
 "n": "Moving",
@@ -590,7 +813,17 @@
 "one_arm_row",
 "side_plank",
 "lunge"
+],
+"main": [
+"pallof_press"
+],
+"amt": {
+"pallof_press": [
+3,
+8,
+8
 ]
+}
 }
 ],
 "dose": "2 to 3 times a week",
@@ -610,7 +843,11 @@
 "carrying"
 ],
 "ev": "expert",
-"src": []
+"src": [],
+"own": [
+"pallof_press",
+10
+]
 },
 {
 "id": "g_brace_breathe",
@@ -630,7 +867,7 @@
 [
 "k.breathbrace",
 2,
-1.0
+1
 ],
 [
 "s.pelvicfloor",
@@ -661,16 +898,42 @@
 "ex": [
 "dead_bug",
 "glute_bridge"
+],
+"main": [
+"dead_bug"
+],
+"amt": {
+"dead_bug": [
+3,
+8,
+8
 ]
+},
+"way": {
+"dead_bug": "Breathe out slowly with each one"
+}
 },
 {
 "n": "With load",
-"aim": "Breathe out as I stand up, 3 sets of 8",
+"aim": "Breathe out as you stand up, 3 sets of 8",
 "weeks": 3,
 "ex": [
 "goblet_squat",
 "hip_hinge"
+],
+"main": [
+"goblet_squat"
+],
+"amt": {
+"goblet_squat": [
+3,
+8,
+8
 ]
+},
+"way": {
+"goblet_squat": "Breathe out as you stand up"
+}
 },
 {
 "n": "Heavier",
@@ -680,7 +943,20 @@
 "deadlift",
 "suitcase_carry",
 "pallof_press"
+],
+"main": [
+"deadlift"
+],
+"amt": {
+"deadlift": [
+3,
+5,
+5
 ]
+},
+"way": {
+"deadlift": "A short brace before each one"
+}
 }
 ],
 "dose": "A few breaths every day, then in each lift",
@@ -724,7 +1000,7 @@
 [
 "s.cuffout",
 3,
-1.0
+1
 ],
 [
 "s.scap",
@@ -760,7 +1036,17 @@
 "ex": [
 "wall_press",
 "band_turnout"
+],
+"main": [
+"wall_press"
+],
+"amt": {
+"wall_press": [
+3,
+20,
+20
 ]
+}
 },
 {
 "n": "Load",
@@ -770,7 +1056,8 @@
 "band_turnout",
 "prone_y",
 "one_arm_row"
-]
+],
+"main": "all"
 },
 {
 "n": "Overhead and floor",
@@ -780,7 +1067,8 @@
 "overhead_press",
 "push_up",
 "face_pull"
-]
+],
+"main": "all"
 }
 ],
 "dose": "3 times a week, 12 weeks at least",
@@ -825,7 +1113,7 @@
 [
 "s.scap",
 3,
-1.0
+1
 ],
 [
 "m.overhead",
@@ -856,7 +1144,23 @@
 "ex": [
 "wall_slide",
 "prone_y"
+],
+"main": [
+"wall_slide",
+"prone_y"
+],
+"amt": {
+"wall_slide": [
+3,
+10,
+10
+],
+"prone_y": [
+3,
+10,
+10
 ]
+}
 },
 {
 "n": "Hold and walk",
@@ -866,6 +1170,11 @@
 "overhead_press",
 "farmer_carry",
 "prone_y"
+],
+"main": [],
+"do": "Hold a light weight straight up and walk",
+"like": [
+"overhead_press"
 ]
 },
 {
@@ -875,7 +1184,17 @@
 "ex": [
 "pike_push_up",
 "down_dog"
+],
+"main": [
+"down_dog"
+],
+"amt": {
+"down_dog": [
+3,
+20,
+20
 ]
+}
 }
 ],
 "dose": "2 to 3 times a week",
@@ -928,7 +1247,7 @@
 [
 "s.neck",
 2,
-1.0
+1
 ],
 [
 "m.neckturn",
@@ -942,6 +1261,12 @@
 ]
 ],
 "sign": "Head lift hold of 25 seconds lying down with the chin tucked",
+"line": {
+"s.neck": {
+"v": 25,
+"is": 1
+}
+},
 "weeks": [
 4,
 12
@@ -953,7 +1278,21 @@
 "weeks": 2,
 "ex": [
 "chin_tuck"
+],
+"main": [
+"chin_tuck"
+],
+"amt": {
+"chin_tuck": [
+1,
+8,
+10
 ]
+},
+"way": {
+"chin_tuck": "Hold each one for 10 seconds"
+},
+"wk": 7
 },
 {
 "n": "Lift",
@@ -962,7 +1301,20 @@
 "ex": [
 "chin_tuck",
 "head_turns"
+],
+"main": [
+"chin_tuck"
+],
+"amt": {
+"chin_tuck": [
+3,
+3,
+3
 ]
+},
+"way": {
+"chin_tuck": "Lying down, lift your head a little and hold for 15 seconds"
+}
 },
 {
 "n": "Arms join in",
@@ -972,7 +1324,17 @@
 "chin_tuck",
 "band_row",
 "prone_t"
+],
+"main": [
+"chin_tuck"
+],
+"amt": {
+"chin_tuck": [
+3,
+10,
+10
 ]
+}
 }
 ],
 "dose": "Nods daily for 2 weeks, then 3 times a week",
@@ -1055,7 +1417,7 @@
 [
 "b.single",
 2,
-1.0
+1
 ],
 [
 "s.footarch",
@@ -1078,7 +1440,8 @@
 "wall_press",
 "band_row",
 "balance"
-]
+],
+"main": "all"
 },
 {
 "n": "Load",
@@ -1089,7 +1452,8 @@
 "one_arm_row",
 "glute_bridge",
 "band_turnout"
-]
+],
+"main": "all"
 },
 {
 "n": "Full range",
@@ -1099,7 +1463,8 @@
 "romanian_deadlift",
 "push_up",
 "single_leg_deadlift"
-]
+],
+"main": "all"
 }
 ],
 "dose": "2 to 3 times a week, small steps up every 2 weeks",
@@ -1154,7 +1519,7 @@
 [
 "p.jump",
 3,
-1.0
+1
 ],
 [
 "s.kneeext",
@@ -1201,7 +1566,23 @@
 "jump_squat",
 "goblet_squat",
 "box_jump"
+],
+"main": [
+"jump_squat",
+"goblet_squat"
+],
+"amt": {
+"jump_squat": [
+3,
+5,
+5
+],
+"goblet_squat": [
+3,
+8,
+8
 ]
+}
 },
 {
 "n": "Load",
@@ -1211,7 +1592,23 @@
 "barbell_squat",
 "jump_squat",
 "pogo_hops"
+],
+"main": [
+"barbell_squat",
+"jump_squat"
+],
+"amt": {
+"barbell_squat": [
+4,
+5,
+5
+],
+"jump_squat": [
+4,
+5,
+5
 ]
+}
 },
 {
 "n": "Peak",
@@ -1221,6 +1618,10 @@
 "box_jump",
 "jump_squat",
 "skater_hop"
+],
+"main": [
+"box_jump",
+"jump_squat"
 ]
 }
 ],
@@ -1233,7 +1634,7 @@
 "stirs": [
 [
 "cond:patellar tendinopathy",
-2.0
+2
 ],
 [
 "cond:achilles tendinopathy",
@@ -1291,7 +1692,7 @@
 [
 "p.jump",
 3,
-1.0
+1
 ],
 [
 "s.hipext",
@@ -1314,7 +1715,13 @@
 0.4
 ]
 ],
-"sign": "A standing long jump as long as I am tall, landing without a step",
+"sign": "A standing long jump as long as you are tall, landing without a step",
+"line": {
+"p.jump": {
+"m": 178,
+"f": 165
+}
+},
 "weeks": [
 6,
 30
@@ -1328,7 +1735,17 @@
 "jump_squat",
 "hip_hinge",
 "kettlebell_swing"
+],
+"main": [
+"jump_squat"
+],
+"amt": {
+"jump_squat": [
+5,
+3,
+3
 ]
+}
 },
 {
 "n": "Strong hips",
@@ -1338,7 +1755,23 @@
 "deadlift",
 "hip_thrust",
 "jump_squat"
+],
+"main": [
+"deadlift",
+"hip_thrust"
+],
+"amt": {
+"deadlift": [
+4,
+5,
+5
+],
+"hip_thrust": [
+4,
+5,
+5
 ]
+}
 },
 {
 "n": "Sharp",
@@ -1348,7 +1781,17 @@
 "jump_squat",
 "box_jump",
 "skater_hop"
+],
+"main": [
+"jump_squat"
+],
+"amt": {
+"jump_squat": [
+6,
+2,
+2
 ]
+}
 }
 ],
 "dose": "2 times a week",
@@ -1405,7 +1848,7 @@
 [
 "p.jump",
 2,
-1.0
+1
 ],
 [
 "k.land",
@@ -1423,7 +1866,7 @@
 0.3
 ]
 ],
-"sign": "10 single jumps onto a knee-high box, landing as tall as I took off",
+"sign": "10 single jumps onto a knee-high box, landing as tall as you took off",
 "weeks": [
 4,
 14
@@ -1436,7 +1879,17 @@
 "ex": [
 "squat",
 "box_jump"
+],
+"main": [
+"box_jump"
+],
+"amt": {
+"box_jump": [
+4,
+5,
+5
 ]
+}
 },
 {
 "n": "Half height",
@@ -1445,7 +1898,17 @@
 "ex": [
 "box_jump",
 "jump_squat"
+],
+"main": [
+"box_jump"
+],
+"amt": {
+"box_jump": [
+4,
+5,
+5
 ]
+}
 },
 {
 "n": "Knee height",
@@ -1454,7 +1917,17 @@
 "ex": [
 "box_jump",
 "goblet_squat"
+],
+"main": [
+"box_jump"
+],
+"amt": {
+"box_jump": [
+5,
+3,
+3
 ]
+}
 }
 ],
 "dose": "1 to 2 times a week, step down, do not jump down",
@@ -1506,7 +1979,7 @@
 [
 "p.sprint",
 3,
-1.0
+1
 ],
 [
 "s.hipext",
@@ -1548,7 +2021,24 @@
 "run",
 "high_knees",
 "nordic_curl"
+],
+"main": [],
+"do": "Sprint",
+"like": [
+"run",
+"jump_squat"
+],
+"amt": {
+"run": [
+1,
+10,
+10
 ]
+},
+"way": {
+"run": "Easy, as a warm-up for the sprints"
+},
+"wk": 2
 },
 {
 "n": "Full speed",
@@ -1558,7 +2048,24 @@
 "run",
 "jump_squat",
 "hip_thrust"
+],
+"main": [],
+"do": "Sprint",
+"like": [
+"run",
+"jump_squat"
+],
+"amt": {
+"run": [
+1,
+10,
+10
 ]
+},
+"way": {
+"run": "Easy, as a warm-up for the sprints"
+},
+"wk": 2
 },
 {
 "n": "Sharpen",
@@ -1568,7 +2075,24 @@
 "run",
 "skater_hop",
 "nordic_curl"
+],
+"main": [],
+"do": "Sprint",
+"like": [
+"run",
+"jump_squat"
+],
+"amt": {
+"run": [
+1,
+10,
+10
 ]
+},
+"way": {
+"run": "Easy, as a warm-up for the sprints"
+},
+"wk": 2
 }
 ],
 "dose": "2 sprint days a week with full rest, 1 to 2 strength days",
@@ -1609,7 +2133,8 @@
 "Including the Nordic hamstring exercise in injury prevention programmes halves the rate of hamstring injuries: a systematic review and meta-analysis of 8459 athletes, 2019",
 "https://pubmed.ncbi.nlm.nih.gov/30808663/"
 ]
-]
+],
+"up": "g_sprint_100m"
 },
 {
 "id": "g_sprint_100m",
@@ -1636,7 +2161,7 @@
 [
 "p.sprint",
 4,
-1.0
+1
 ],
 [
 "s.hipext",
@@ -1664,7 +2189,7 @@
 0.4
 ]
 ],
-"sign": "A timed 100 meters 0.3 to 0.6 seconds faster than my last one",
+"sign": "A timed 100 meters 0.3 to 0.6 seconds faster than your last one",
 "weeks": [
 10,
 40
@@ -1678,7 +2203,24 @@
 "run",
 "barbell_squat",
 "nordic_curl"
+],
+"main": [],
+"do": "Sprint",
+"like": [
+"run",
+"jump_squat"
+],
+"amt": {
+"run": [
+1,
+10,
+10
 ]
+},
+"way": {
+"run": "Easy, as a warm-up for the sprints"
+},
+"wk": 3
 },
 {
 "n": "Top speed",
@@ -1688,7 +2230,24 @@
 "run",
 "hip_thrust",
 "pogo_hops"
+],
+"main": [],
+"do": "Sprint",
+"like": [
+"run",
+"jump_squat"
+],
+"amt": {
+"run": [
+1,
+10,
+10
 ]
+},
+"way": {
+"run": "Easy, as a warm-up for the sprints"
+},
+"wk": 2
 },
 {
 "n": "Hold the speed",
@@ -1698,7 +2257,24 @@
 "run",
 "high_knees",
 "single_leg_bridge"
+],
+"main": [],
+"do": "Sprint",
+"like": [
+"run",
+"jump_squat"
+],
+"amt": {
+"run": [
+1,
+10,
+10
 ]
+},
+"way": {
+"run": "Easy, as a warm-up for the sprints"
+},
+"wk": 2
 },
 {
 "n": "Taper",
@@ -1707,7 +2283,24 @@
 "ex": [
 "run",
 "jump_squat"
+],
+"main": [],
+"do": "Sprint",
+"like": [
+"run",
+"jump_squat"
+],
+"amt": {
+"run": [
+1,
+10,
+10
 ]
+},
+"way": {
+"run": "Easy, as a warm-up for the sprints"
+},
+"wk": 2
 }
 ],
 "dose": "2 to 3 fast days a week, never two in a row",
@@ -1781,7 +2374,7 @@
 [
 "p.agility",
 3,
-1.0
+1
 ],
 [
 "s.kneeext",
@@ -1823,7 +2416,14 @@
 "side_lunge",
 "step_down",
 "skater_hop"
-]
+],
+"main": [],
+"do": "Run and stop",
+"like": [
+"run",
+"skater_hop"
+],
+"wk": 2
 },
 {
 "n": "Turn",
@@ -1833,7 +2433,24 @@
 "skater_hop",
 "copenhagen",
 "run"
+],
+"main": [],
+"do": "Run and turn",
+"like": [
+"run",
+"skater_hop"
+],
+"amt": {
+"run": [
+1,
+10,
+10
 ]
+},
+"way": {
+"run": "Easy, as a warm-up for the turns"
+},
+"wk": 2
 },
 {
 "n": "React",
@@ -1843,7 +2460,24 @@
 "skater_hop",
 "high_knees",
 "run"
+],
+"main": [],
+"do": "Run and turn",
+"like": [
+"run",
+"skater_hop"
+],
+"amt": {
+"run": [
+1,
+10,
+10
 ]
+},
+"way": {
+"run": "Easy, as a warm-up for the turns"
+},
+"wk": 2
 }
 ],
 "dose": "2 times a week, 15 to 20 minutes, fresh legs",
@@ -1905,7 +2539,7 @@
 [
 "t.impact",
 3,
-1.0
+1
 ],
 [
 "s.calf",
@@ -1936,7 +2570,17 @@
 "ex": [
 "pogo_hops",
 "calf_raise"
+],
+"main": [
+"pogo_hops"
+],
+"amt": {
+"pogo_hops": [
+3,
+20,
+20
 ]
+}
 },
 {
 "n": "Rope",
@@ -1945,7 +2589,17 @@
 "ex": [
 "rope_skip",
 "single_leg_calf_raise"
+],
+"main": [
+"rope_skip"
+],
+"amt": {
+"rope_skip": [
+5,
+30,
+45
 ]
+}
 },
 {
 "n": "One foot",
@@ -1955,7 +2609,17 @@
 "pogo_hops",
 "skater_hop",
 "rope_skip"
+],
+"main": [
+"pogo_hops"
+],
+"amt": {
+"pogo_hops": [
+4,
+10,
+15
 ]
+}
 }
 ],
 "dose": "2 times a week, 60 to 100 contacts",
@@ -1966,7 +2630,7 @@
 "stirs": [
 [
 "cond:achilles tendinopathy",
-2.0
+2
 ],
 [
 "cond:medial tibial stress syndrome",
@@ -2019,7 +2683,7 @@
 [
 "p.throw",
 3,
-1.0
+1
 ],
 [
 "s.cuffout",
@@ -2061,7 +2725,14 @@
 "band_turnout",
 "prone_y",
 "face_pull"
-]
+],
+"main": [],
+"do": "Throw",
+"like": [
+"band_turnout",
+"overhead_press"
+],
+"wk": 2
 },
 {
 "n": "Strong body",
@@ -2072,7 +2743,14 @@
 "bench_press",
 "pull_up",
 "pallof_press"
-]
+],
+"main": [],
+"do": "Throw",
+"like": [
+"push_up",
+"overhead_press"
+],
+"wk": 2
 },
 {
 "n": "Fast",
@@ -2082,7 +2760,14 @@
 "kettlebell_swing",
 "push_up",
 "band_turnout"
-]
+],
+"main": [],
+"do": "Throw",
+"like": [
+"push_up",
+"overhead_press"
+],
+"wk": 2
 }
 ],
 "dose": "2 strength days, 2 to 3 throwing days, 1 day without throwing between hard ones",
@@ -2094,7 +2779,7 @@
 "stirs": [
 [
 "cond:rotator cuff tendinopathy",
-2.0
+2
 ],
 [
 "cond:shoulder labral tear",
@@ -2149,7 +2834,7 @@
 [
 "p.lift",
 2,
-1.0
+1
 ],
 [
 "k.hinge",
@@ -2177,7 +2862,7 @@
 0.5
 ]
 ],
-"sign": "5 sets of 20 with a third of my body weight, bell floating to chest height",
+"sign": "5 sets of 20 with a third of your body weight, bell floating to chest height",
 "weeks": [
 5,
 20
@@ -2190,7 +2875,23 @@
 "ex": [
 "hip_hinge",
 "romanian_deadlift"
+],
+"main": [
+"hip_hinge",
+"romanian_deadlift"
+],
+"amt": {
+"hip_hinge": [
+3,
+10,
+10
+],
+"romanian_deadlift": [
+3,
+10,
+10
 ]
+}
 },
 {
 "n": "Swing light",
@@ -2200,7 +2901,17 @@
 "kettlebell_swing",
 "glute_bridge",
 "plank"
+],
+"main": [
+"kettlebell_swing"
+],
+"amt": {
+"kettlebell_swing": [
+5,
+10,
+10
 ]
+}
 },
 {
 "n": "Heavier",
@@ -2210,7 +2921,17 @@
 "kettlebell_swing",
 "hip_thrust",
 "farmer_carry"
+],
+"main": [
+"kettlebell_swing"
+],
+"amt": {
+"kettlebell_swing": [
+5,
+15,
+20
 ]
+}
 }
 ],
 "dose": "2 times a week, 10 to 15 minutes",
@@ -2244,6 +2965,10 @@
 "Kettlebell swing training improves maximal and explosive strength, 2012",
 "https://pubmed.ncbi.nlm.nih.gov/22580981/"
 ]
+],
+"own": [
+"kettlebell_swing",
+20
 ]
 },
 {
@@ -2266,7 +2991,7 @@
 [
 "p.lift",
 3,
-1.0
+1
 ],
 [
 "k.hinge",
@@ -2294,7 +3019,7 @@
 0.3
 ]
 ],
-"sign": "5 single cleans with two thirds of my body weight, caught softly",
+"sign": "5 single cleans with two thirds of your body weight, caught softly",
 "weeks": [
 10,
 40
@@ -2308,7 +3033,14 @@
 "deadlift",
 "shrug",
 "jump_squat"
-]
+],
+"main": [],
+"do": "Pull the bar fast from the floor",
+"like": [
+"deadlift",
+"jump_squat"
+],
+"wk": 2
 },
 {
 "n": "Catch",
@@ -2318,7 +3050,14 @@
 "goblet_squat",
 "jump_squat",
 "wrist_flexor_stretch"
-]
+],
+"main": [],
+"do": "Clean",
+"like": [
+"deadlift",
+"jump_squat"
+],
+"wk": 2
 },
 {
 "n": "Load",
@@ -2328,7 +3067,14 @@
 "deadlift",
 "barbell_squat",
 "box_jump"
-]
+],
+"main": [],
+"do": "Clean",
+"like": [
+"deadlift",
+"jump_squat"
+],
+"wk": 2
 }
 ],
 "dose": "2 to 3 times a week, 3 to 5 sets of 1 to 3, never tired",
@@ -2368,7 +3114,8 @@
 "American College of Sports Medicine Position Stand. Resistance Training Prescription for Muscle Function, Hypertrophy, and Physical Performance in Healthy Adults: An Overview of Reviews, 2026",
 "https://pubmed.ncbi.nlm.nih.gov/41843416/"
 ]
-]
+],
+"gap": "The clean itself is not in this plan. Learn it with a coach at first."
 },
 {
 "id": "g_power_after60",
@@ -2394,7 +3141,7 @@
 [
 "p.jump",
 1,
-1.0
+1
 ],
 [
 "s.calf",
@@ -2413,6 +3160,12 @@
 ]
 ],
 "sign": "5 chair stands in under 10 seconds",
+"line": {
+"s.kneeext": {
+"v": 15,
+"is": 1
+}
+},
 "weeks": [
 8,
 24
@@ -2426,7 +3179,17 @@
 "sit_to_stand",
 "calf_raise",
 "step_up"
+],
+"main": [
+"sit_to_stand"
+],
+"amt": {
+"sit_to_stand": [
+2,
+10,
+10
 ]
+}
 },
 {
 "n": "Up fast, down slow",
@@ -2436,7 +3199,20 @@
 "sit_to_stand",
 "step_up",
 "calf_raise"
+],
+"main": [
+"sit_to_stand"
+],
+"amt": {
+"sit_to_stand": [
+3,
+8,
+8
 ]
+},
+"way": {
+"sit_to_stand": "Up fast, down slow"
+}
 },
 {
 "n": "Loaded and quick",
@@ -2446,7 +3222,20 @@
 "goblet_squat",
 "step_up",
 "pogo_hops"
+],
+"main": [
+"goblet_squat"
+],
+"amt": {
+"goblet_squat": [
+3,
+6,
+6
 ]
+},
+"way": {
+"goblet_squat": "Up fast, down slow"
+}
 }
 ],
 "dose": "2 times a week, 2 days between, stop each set while still fast",

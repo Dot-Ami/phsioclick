@@ -1,0 +1,400 @@
+{
+ "an_fracture": {
+  "urgent": 2,
+  "today": 1,
+  "watch": [
+   "a foot that cannot take 4 steps after a twist or a fall",
+   "a very sore spot right on the ankle bone",
+   "fast swelling and a big bruise after a twist or a fall",
+   "an ankle that is bent the wrong way, or bone showing through the skin: call 911",
+   "a crack you heard or felt in the ankle",
+   "a foot that is cold, pale, blue or numb: call 911"
+  ],
+  "first": [
+   "Call 911 if the ankle is bent out of shape, bone shows through the skin, or the foot is cold, pale, blue or numb. Do not straighten it.",
+   "Otherwise get an X-ray today, at an emergency room or an urgent care clinic.",
+   "Put no weight on it, also not to test it.",
+   "Rest the foot on a pillow. Hold a cold pack in a cloth on it, up to 20 minutes at a time."
+  ],
+  "not_yet": [
+   "range",
+   "strong_slow",
+   "control",
+   "walk"
+  ],
+  "no_test": [],
+  "note": "Was 3. Its own text and the app list for the shin say an X-ray today; a bent, open, cold or numb ankle is 911, and that stands first here and in the app list (LIMB). Walking and movement help only after the bone is safe."
+ },
+ "an_septic": {
+  "watch": [
+   "a hot, swollen ankle with a fever or chills, or you feel really ill",
+   "a hot, swollen ankle that hurts with even the smallest movement",
+   "a hot, swollen ankle after a wound, an operation or an injection there",
+   "a hot, swollen ankle with diabetes, a weak immune system or an artificial joint",
+   "a child or adult with a fever who cannot stand on the foot"
+  ],
+  "first": [
+   "Go to an emergency room now, also at night. Do not wait for a fever, it can be missing.",
+   "Call 911 if you feel confused or faint, breathe fast, or are too ill to travel.",
+   "Keep weight off the foot and keep it still.",
+   "Do not take leftover antibiotics. The fluid in the joint has to be tested first."
+  ],
+  "not_yet": [
+   "medicine",
+   "surgery",
+   "range"
+  ],
+  "no_test": []
+ },
+ "an_talus_stress": {
+  "watch": [
+   "a deep ankle ache that grows week by week with running",
+   "an ache that began after more running or marching than usual",
+   "a \"sprain\" without a twist that will not heal",
+   "the same pain now with walking or at night: be seen today",
+   "missed periods, or eating little while you train a lot"
+  ],
+  "first": [
+   "Stop running and jumping now.",
+   "See a doctor within days and ask about a stress fracture. X-rays often look normal, so ask if you need a scan.",
+   "If it hurts when you walk, be seen today and use crutches.",
+   "Do not hop to test it."
+  ],
+  "not_yet": [
+   "load_plan",
+   "aerobic",
+   "strong_light"
+  ],
+  "no_test": []
+ },
+ "an_sprain_severe": {
+  "today": 1,
+  "watch": [
+   "a pop, then fast swelling and a big bruise",
+   "a foot that cannot take 4 steps",
+   "a very sore spot right on the ankle bone",
+   "an ankle that is bent out of shape, bone that shows through the skin, or a cold, pale, blue or numb foot: call 911",
+   "an ankle that feels loose or slips since the twist"
+  ],
+  "first": [
+   "Call 911 if the ankle is bent out of shape, bone shows through the skin, or the foot is cold, pale, blue or numb. Do not straighten it.",
+   "Otherwise be seen today, because a broken bone has to be ruled out.",
+   "Keep weight off it until then. Rest it with the leg up.",
+   "Hold a cold pack in a cloth on it, up to 20 minutes at a time. No heat and no massage."
+  ],
+  "not_yet": [
+   "control",
+   "strong_slow",
+   "range",
+   "load_plan"
+  ],
+  "no_test": [
+   "Can't do a single heel raise on that side"
+  ],
+  "why": "The outer ankle ligaments tore through. It swells and bruises fast, and a broken bone has to be ruled out today.",
+  "note": "The app list for the shin says today when you cannot take 4 steps or the ankle bones are sore."
+ },
+ "an_sprain_high": {
+  "watch": [
+   "pain above the ankle, between the two shin bones",
+   "a foot that was forced outward when it happened",
+   "a foot that cannot take 4 steps, or a very sore spot on a bone: be seen today",
+   "an ankle that is bent out of shape, bone that shows through the skin, or a cold, pale, blue or numb foot: call 911",
+   "pain up near the outer knee after an ankle twist: be seen today",
+   "a sprain that still hurts at every push-off after two weeks"
+  ],
+  "first": [
+   "Be seen today if you cannot take 4 steps, a bone is very sore, or it also hurts near the outer knee.",
+   "Otherwise see a doctor within days, and say that it hurts above the ankle.",
+   "Walk as little as you can and use crutches. No twisting on that foot.",
+   "Hold a cold pack in a cloth on it, up to 20 minutes at a time."
+  ],
+  "not_yet": [
+   "control",
+   "strong_slow",
+   "load_plan",
+   "tape"
+  ],
+  "no_test": [
+   "Turning the foot out and up brings the pain (dorsiflexion external rotation test)",
+   "Squeezing the two shin bones together at mid calf hurts at the ankle",
+   "Can't do a single heel raise on that side",
+   "Squeezing the heel bone or shin bone hurts"
+  ],
+  "note": "The two partner tests twist or squeeze the bones and should wait until a break is ruled out."
+ },
+ "an_ach_rupture": {
+  "today": 1,
+  "watch": [
+   "a bang at the back of the ankle, as if someone kicked you",
+   "no strength to push off with that foot",
+   "a dent in the big tendon above the heel",
+   "a sudden pain above the heel and a limp ever since, even if the pain soon faded"
+  ],
+  "first": [
+   "Be seen today at an emergency room or urgent care, also if you can still walk. If it happened weeks ago, book a doctor for this week.",
+   "Keep weight off the foot and let it point down. Do not pull it up.",
+   "Hold a cold pack in a cloth on it, up to 20 minutes at a time.",
+   "Do not stretch the calf, and do not rise on your toes to test it."
+  ],
+  "not_yet": [
+   "strong_slow",
+   "load_plan",
+   "power",
+   "insole"
+  ],
+  "no_test": [
+   "Can't do a single heel raise on that side",
+   "Hurts when I push that muscle against my hand"
+  ],
+  "why": "The big tendon above the heel tore, often with a bang like a kick from behind. Pushing off becomes weak or impossible. It needs to be seen today, even if you can still walk.",
+  "note": "Agrees with the goal page and the app list. The calf squeeze test is gentle and may stay, but a normal result at home must not cancel the visit."
+ },
+ "an_ach_drug": {
+  "today": 1,
+  "watch": [
+   "a sore Achilles tendon during or in the months after ciprofloxacin, levofloxacin or moxifloxacin",
+   "both heel tendons sore since such an antibiotic",
+   "a heel tendon that swelled within days of such an antibiotic, without extra training",
+   "a sore tendon after such an antibiotic, and you take steroid tablets or are over 60",
+   "a sudden snap, or no strength to push off"
+  ],
+  "first": [
+   "If you felt a snap or cannot push off, go to an emergency room or urgent care today.",
+   "Call the doctor or pharmacist who gave you the antibiotic today, before the next pill. Take no more of it until you have talked to them. They choose another one if you still need it.",
+   "If you cannot reach them, call 811 today.",
+   "Rest the tendon. No running, jumping, calf stretches or heel raises."
+  ],
+  "not_yet": [
+   "strong_slow",
+   "load_plan"
+  ],
+  "no_test": [
+   "Can't do a single heel raise on that side"
+  ],
+  "why": "Some antibiotics can weaken tendons within days or weeks. The tendon can tear, so call about the medicine today and rest the tendon.",
+  "note": "Same words as the app list for the shin, plus: take no more of it until you have talked. The British agency (MHRA) says to stop at the first tendon pain and call a doctor at once, so the pause is the safe side."
+ },
+ "an_medmal_stress": {
+  "watch": [
+   "one very sore spot on the inner ankle bone",
+   "pain with every jump, landing or sprint for weeks",
+   "swelling over the inner ankle bone",
+   "the same pain now with walking: be seen today",
+   "a sudden sharp pain or crack at the inner ankle: be seen today"
+  ],
+  "first": [
+   "Stop all running and jumping now. This crack can break right through.",
+   "See a doctor within days and ask for a scan. If it hurts when you walk, be seen today and use crutches.",
+   "Do not hop to test it."
+  ],
+  "not_yet": [
+   "load_plan"
+  ],
+  "no_test": []
+ },
+ "an_gout": {
+  "today": 1,
+  "watch": [
+   "an ankle that turned hot, swollen and very sore within a day",
+   "a first attack in this ankle",
+   "an attack that feels different from the ones before, or does not calm down in a few days",
+   "a hot, swollen ankle you cannot move or stand on at all: go to emergency now",
+   "fever, chills or feeling ill with the hot ankle: go to emergency now",
+   "a hot ankle after a wound, an operation or an injection there in the last weeks: go to emergency now"
+  ],
+  "first": [
+   "If you have a fever or feel really ill, cannot move or stand on it at all, or had a wound, an operation or an injection at that ankle in the last weeks, go to an emergency room now. It may be an infection in the joint.",
+   "If this is your first attack, or it feels different this time, be seen today.",
+   "If your doctor gave you a plan for attacks, start it now. Do not stop your daily gout medicine on your own.",
+   "Rest the foot. Hold a cold pack in a cloth on it, up to 20 minutes at a time."
+  ],
+  "not_yet": [
+   "injection",
+   "weight"
+  ],
+  "no_test": [],
+  "why": "Crystals in the ankle joint set off a sudden, hot swelling. The first time, a doctor must rule out an infection the same day.",
+  "note": "Same words and speed as kn_gout."
+ },
+ "an_growthplate": {
+  "today": 1,
+  "watch": [
+   "a growing child with a very sore spot right on the ankle bone",
+   "a child who will not take 4 steps after a twist or a fall",
+   "a child's ankle that swelled up fast after a twist or a fall",
+   "an ankle that is bent the wrong way, or bone showing through the skin: call 911",
+   "a child who still limps the day after a twist",
+   "a foot that is cold, pale, blue or numb: call 911"
+  ],
+  "first": [
+   "Call 911 if the ankle is bent out of shape, bone shows through the skin, or the foot is cold, pale, blue or numb. Do not straighten it.",
+   "Otherwise get an X-ray today, at an emergency room or an urgent care clinic.",
+   "Do not let the child walk or play on it.",
+   "Rest the foot on a pillow. Hold a cold pack in a cloth on it, up to 20 minutes at a time."
+  ],
+  "not_yet": [
+   "walk",
+   "control"
+  ],
+  "no_test": [],
+  "why": "In a growing child the bone near the ankle has a soft growth zone that can crack before a ligament tears. The bone itself is sore, so it needs an X-ray today."
+ },
+ "an_talus_process": {
+  "watch": [
+   "pain just below the outer ankle bone after a hard landing, often on a snowboard",
+   "one very sore spot on the bone below the outer ankle: be seen today",
+   "a \"sprain\" that is no better after two weeks",
+   "a foot that cannot take 4 steps: be seen today"
+  ],
+  "first": [
+   "Be seen today if it is fresh and you cannot take 4 steps, or a bone is very sore.",
+   "Otherwise see a doctor within days. X-rays often miss this break, so ask if you need a CT scan.",
+   "Keep weight off it, and no sport until then.",
+   "Hold a cold pack in a cloth on it, up to 20 minutes at a time."
+  ],
+  "not_yet": [
+   "range",
+   "strong_slow",
+   "control"
+  ],
+  "no_test": []
+ },
+ "gb_sarcoid": {
+  "watch": [
+   "both ankles swollen at the same time",
+   "tender red bumps on the shins",
+   "a fever and deep tiredness with it",
+   "trouble breathing, chest pain or fainting: call 911",
+   "a sore, red eye or blurred sight: be seen today"
+  ],
+  "first": [
+   "Call 911 if you have trouble breathing or chest pain, or you faint.",
+   "A sore, red eye or blurred sight has to be seen today.",
+   "Otherwise see a doctor within days and ask for a chest X-ray.",
+   "Rest with the legs up until then."
+  ],
+  "not_yet": [
+   "watch",
+   "walk"
+  ],
+  "no_test": []
+ },
+ "an_tibant_rupture": {
+  "urgent": 2,
+  "today": 1,
+  "watch": [
+   "a foot that slaps on the floor when you walk",
+   "a new lump in front of the ankle and a foot that is hard to lift",
+   "a dent where the tendon in front of the ankle should be",
+   "a drooping face, an arm that is weak too, or strange speech: call 911",
+   "a pop at the front of the ankle, then a weak foot"
+  ],
+  "first": [
+   "Call 911 if your face droops, an arm is weak too or your speech is strange. That can be a stroke.",
+   "Otherwise be seen today. If it started weeks ago, book a doctor for this week and ask for a scan.",
+   "Wear firm shoes and use a rail, so you do not trip.",
+   "Do not stretch the front of the ankle or test its strength."
+  ],
+  "not_yet": [
+   "strong_slow",
+   "control"
+  ],
+  "no_test": [],
+  "note": "Was 1. A foot that drops is today in the app list for the back, whatever the cause, and early repair is easier."
+ },
+ "an_ach_partial": {
+  "urgent": 2,
+  "watch": [
+   "one very sore spot in the big tendon, with a sharp sting at push-off",
+   "a snap, a feeling like a kick, or a sudden sharp pain in a tendon that was sore before: be seen today",
+   "a tendon with a new lump or dent",
+   "no strength to push off with that foot: be seen today"
+  ],
+  "first": [
+   "If you felt a snap or a kick, or cannot push off, be seen today. The tendon may be torn through.",
+   "Otherwise see a doctor within days and ask if you need a scan.",
+   "No running, jumping, heel raises or calf stretches until then.",
+   "Hold a cold pack in a cloth on it, up to 20 minutes at a time."
+  ],
+  "not_yet": [
+   "strong_slow",
+   "load_plan"
+  ],
+  "no_test": [
+   "Can't do a single heel raise on that side"
+  ],
+  "note": "Was 1. Nobody can tell a partial from a full tear at home; a snap is today in the app list."
+ },
+ "an_ach_old_rupture": {
+  "urgent": 2,
+  "watch": [
+   "a snap at the heel weeks or months ago and a limp ever since",
+   "no strength to push off with that foot",
+   "a dent or a long, thin spot in the big tendon",
+   "a calf that got thinner than the other one",
+   "a new snap, or a foot that got suddenly weaker: be seen today"
+  ],
+  "first": [
+   "See a doctor within days and ask for a scan of the tendon.",
+   "If you felt a new snap or got suddenly weaker, be seen today.",
+   "No running, jumping or calf stretches until then. Hold the rail on stairs."
+  ],
+  "not_yet": [
+   "strong_slow"
+  ],
+  "no_test": [
+   "Can't do a single heel raise on that side"
+  ],
+  "note": "Was 1. Every week of waiting makes the repair harder."
+ },
+ "an_sprain_medial": {
+  "urgent": 2,
+  "watch": [
+   "a foot that was forced outward, then swelling at the inner ankle",
+   "a foot that cannot take 4 steps: be seen today",
+   "a very sore spot right on an ankle bone: be seen today",
+   "an ankle that is bent out of shape, bone that shows through the skin, or a cold, pale, blue or numb foot: call 911",
+   "pain up near the outer knee after an ankle twist: be seen today"
+  ],
+  "first": [
+   "Call 911 if the ankle is bent out of shape, bone shows through the skin, or the foot is cold, pale, blue or numb. Do not straighten it.",
+   "Be seen today if you cannot take 4 steps, a bone is very sore, or it also hurts near the outer knee.",
+   "Otherwise see a doctor within days, because a break often hides with this sprain.",
+   "Walk as little as you can. Hold a cold pack in a cloth on it, up to 20 minutes at a time."
+  ],
+  "not_yet": [
+   "control",
+   "strong_slow",
+   "range",
+   "load_plan"
+  ],
+  "no_test": [],
+  "why": "The foot was forced outwards and the strong ligament on the inside was stretched. A break often hides with it, so have it checked within days. It heals more slowly than an outer sprain.",
+  "note": "Was 1. The strong inner ligament seldom tears alone."
+ },
+ "an_inflam": {
+  "urgent": 2,
+  "watch": [
+   "an ankle that swells without an injury",
+   "morning stiffness that lasts an hour or more",
+   "other joints, fingers or toes that swell too",
+   "one hot ankle with a fever, or feeling really ill: go to emergency now",
+   "psoriasis, or a gut or bladder infection in the weeks before",
+   "a sore, red eye or blurred sight: be seen today"
+  ],
+  "first": [
+   "If one ankle is hot and you have a fever or feel really ill, go to an emergency room now.",
+   "See a doctor within days and ask for blood tests. Early medicine protects the joint.",
+   "A sore, red eye or blurred sight has to be seen today.",
+   "Keep moving gently, but no hard training on a swollen ankle."
+  ],
+  "not_yet": [
+   "strong_slow",
+   "aerobic",
+   "injection"
+  ],
+  "no_test": [],
+  "note": "Was 1, while kn_inflam, ft_ra_fore and ft_dactylitis are 2 for the same illness. wr_ra, wr_psa and el_inflamed go to 2 as well; gb_ra and gb_psa should follow."
+ }
+}

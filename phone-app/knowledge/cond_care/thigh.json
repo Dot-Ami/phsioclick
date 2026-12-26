@@ -1,0 +1,323 @@
+{
+ "th_acs": {
+  "watch": [
+   "a thigh that turned rock hard after a blow, a break or a crush",
+   "pain in the thigh that keeps climbing for hours after a hard blow, and painkillers do not touch it",
+   "thigh pain far worse than the injury looks",
+   "a leg or foot that goes numb or weak after a blow to the thigh",
+   "terrible pain in the thigh when the knee is bent even a little"
+  ],
+  "first": [
+   "Call 911 or go to an emergency room now. Do not drive yourself.",
+   "Take off anything tight, such as a bandage, a sleeve or tight trousers.",
+   "Lie down with the leg flat, level with your heart. No ice, no massage.",
+   "Do not eat or drink. You may need an operation."
+  ],
+  "not_yet": [
+   "surgery"
+  ],
+  "no_test": [
+   "Hurts when that muscle is stretched"
+  ]
+ },
+ "th_fem_break": {
+  "watch": [
+   "a thigh that is bent or out of shape after a fall or a hard blow",
+   "a leg you cannot stand on or lift after a fall or a hard blow",
+   "one leg that looks shorter, or a foot that rolled outward, since a fall",
+   "a thigh that swells fast after a fall or a hard blow",
+   "bone showing through the skin",
+   "pale, cold, sweaty skin or feeling faint after a hard blow"
+  ],
+  "first": [
+   "Call 911. Do not stand up, and do not move or straighten the leg.",
+   "Keep the leg still the way it lies, with rolled blankets or clothes on both sides.",
+   "If it bleeds, press a clean cloth around the wound, not on a bone that sticks out.",
+   "Stay warm, and do not eat or drink."
+  ],
+  "not_yet": [
+   "surgery",
+   "strong_slow",
+   "walk",
+   "fuel"
+  ],
+  "no_test": []
+ },
+ "th_new_hip_break": {
+  "watch": [
+   "sudden strong thigh or groin pain after a fall or a twist on the side of an artificial hip",
+   "a leg with an artificial hip that suddenly cannot carry you",
+   "that leg suddenly looks shorter, or the foot rolled outward",
+   "a thigh that is bent or out of shape",
+   "a crack you heard or felt on the side of an artificial hip"
+  ],
+  "first": [
+   "Call 911. Do not stand on the leg to test it.",
+   "Stay where you are and keep the leg still the way it lies, with blankets or clothes on both sides.",
+   "Say which hip is artificial and which medicines you take, above all blood thinners.",
+   "Do not eat or drink. You may need an operation."
+  ],
+  "not_yet": [
+   "surgery",
+   "protect",
+   "walk",
+   "strong_light",
+   "fuel"
+  ],
+  "no_test": []
+ },
+ "th_dvt": {
+  "urgent": 2,
+  "today": 1,
+  "watch": [
+   "one leg that swells while the other looks normal",
+   "one leg that turned warm or red",
+   "a swollen, heavy, tight calf or thigh without an injury",
+   "sudden short breath, chest pain, coughing up blood or fainting: call 911",
+   "new swelling in one leg after an operation, a birth, days in bed or a long trip, or with cancer or an earlier clot",
+   "a whole leg that turns blue or cold: call 911"
+  ],
+  "first": [
+   "Call 911 if you are suddenly short of breath, have chest pain, cough up blood or faint, or the whole leg turns blue or cold.",
+   "Otherwise be seen today, also at night or on a weekend. An emergency room can scan the leg.",
+   "Do not rub, roll or massage the leg, and do not put on tight stockings.",
+   "Not sure where to go? Call 811 now."
+  ],
+  "not_yet": [
+   "walk",
+   "brace"
+  ],
+  "no_test": [],
+  "why": "A clot blocks the big vein of the leg, so the whole leg swells. A piece can travel to the lungs, so it must be checked the same day.",
+  "note": "Was 3. The app lists (LEGCLOT, WORRY) and the page sn_dvt say today, 911 only with lung signs. Same level as sn_dvt. The look-alike card must also show pages with today=1, or calf pages lose the clot warning. nv_tos_vein (arm clot) should follow the same rule."
+ },
+ "th_dead_leg_bad": {
+  "today": 1,
+  "watch": [
+   "a knee that will not bend to a right angle after a hard blow to the thigh",
+   "a thigh that swells fast and gets clearly thicker than the other",
+   "a blow to the thigh while you take blood thinners",
+   "a rock hard thigh with pain that keeps climbing: call 911",
+   "a leg you can hardly walk on after a hard blow",
+   "a foot that goes numb or cold, or a thigh that keeps swelling while you take blood thinners: call 911"
+  ],
+  "first": [
+   "Call 911 or go to an emergency room now if the thigh gets rock hard, the pain keeps climbing, or the foot goes numb or cold. Also if you take blood thinners and it keeps swelling.",
+   "Otherwise be seen today at urgent care or a walk-in clinic. Tell them if you take blood thinners.",
+   "Rest the leg. Hold a cold pack in a cloth on it, up to 20 minutes at a time.",
+   "No massage, no heat, no alcohol and no hard stretching."
+  ],
+  "not_yet": [
+   "range",
+   "strong_slow",
+   "load_plan"
+  ],
+  "no_test": [
+   "Hurts when that muscle is stretched"
+  ],
+  "note": "Today, as in the knee list: cannot bend to a right angle after a fresh injury. Early bending helps later, once a doctor has ruled out rising pressure."
+ },
+ "th_fem_stress": {
+  "watch": [
+   "a deep thigh ache that starts earlier in every run",
+   "thigh pain that began after a jump in running, marching or dance",
+   "the same ache now with walking or at night: be seen today",
+   "a sudden sharp pain in the thigh, and you cannot stand on the leg: call 911",
+   "missed periods, or eating little while you train a lot"
+  ],
+  "first": [
+   "Stop running and jumping now.",
+   "See a doctor within days and ask about a stress fracture. A first X-ray can look normal.",
+   "If it hurts when you walk, be seen today and use crutches. If you suddenly cannot stand on it, call 911.",
+   "Do not hop to test it."
+  ],
+  "not_yet": [
+   "strong_slow",
+   "load_plan",
+   "aerobic"
+  ],
+  "no_test": []
+ },
+ "th_atypical": {
+  "today": 1,
+  "watch": [
+   "new thigh or groin pain after years on a bone medicine such as Fosamax, Actonel, Aclasta or Prolia",
+   "thigh pain when you stand on that leg, and you take or took such a medicine",
+   "an ache in both thighs, and you take or took such a medicine",
+   "a leg you suddenly cannot stand on: call 911"
+  ],
+  "first": [
+   "Call your doctor today. Say you have new thigh pain and take a bone medicine, and ask for an X-ray of the whole thigh bone.",
+   "Put as little weight on the leg as you can until then. Use crutches or a cane.",
+   "Do not stop or restart the bone medicine on your own.",
+   "If you suddenly cannot stand on the leg, call 911."
+  ],
+  "not_yet": [
+   "strong_light"
+  ],
+  "no_test": [],
+  "why": "After years of some bone medicines the outer side of the thigh bone can slowly crack without a real fall. A dull thigh ache is often the only warning before it breaks, so call your doctor today.",
+  "note": "The crack can become a full break with one step. Sister pages hp_crack_hidden and hp_neck_stress are 3."
+ },
+ "th_sarcoma": {
+  "watch": [
+   "a lump that keeps growing",
+   "a lump bigger than a golf ball",
+   "a lump that sits deep and does not roll under your finger",
+   "a lump that came back after it was taken out",
+   "a lump that hurts at night"
+  ],
+  "first": [
+   "Book a doctor for this week. Say that the lump grows or sits deep.",
+   "Ask for a scan before anyone cuts it, drains it or puts a needle in it.",
+   "Do not massage it, and do not wait to see if it goes away."
+  ],
+  "not_yet": [],
+  "no_test": []
+ },
+ "th_skin_shear": {
+  "watch": [
+   "a wobbly swelling, like a water bag, after a sliding blow or crash",
+   "skin over the swelling that slides around loosely",
+   "a numb patch of skin over the swelling",
+   "a swelling that is still there or grows after a week or two",
+   "skin that turns red, hot or dark, or a fever: be seen today"
+  ],
+  "first": [
+   "See a doctor within days. Say that a sliding blow or crash started it.",
+   "Go today if the skin turns red, hot or dark, or you have a fever.",
+   "Do not prick, squeeze or massage it."
+  ],
+  "not_yet": [
+   "watch",
+   "brace"
+  ],
+  "no_test": []
+ },
+ "nv_femoral": {
+  "today": 1,
+  "watch": [
+   "a knee that buckles on stairs, together with a numb front of the thigh",
+   "a numb strip from the front of the thigh down the inner shin",
+   "no strength to straighten the knee",
+   "a drooping face, a weak arm or strange speech with it: call 911",
+   "sudden groin or thigh pain with a weak knee while you take blood thinners: go to emergency now",
+   "a weak or numb thigh that began right after an operation, an accident or a birth",
+   "both legs weak, numbness between the legs, or trouble peeing: go to emergency now"
+  ],
+  "first": [
+   "Call 911 if your face droops, an arm is weak too or your speech is strange. That can be a stroke.",
+   "Go to an emergency room now if you take blood thinners and it came suddenly, both legs are weak, you are numb between the legs or you have trouble peeing.",
+   "Otherwise be seen today. If you just had an operation, call that hospital too.",
+   "Do not take stairs alone. Use a rail, a cane or an arm to hold on to."
+  ],
+  "not_yet": [
+   "strong_light",
+   "control",
+   "watch",
+   "walk"
+  ],
+  "no_test": [],
+  "note": "The app lists say today for new weakness that gets worse. nv_l5_drop, nv_fibular and an_tibant_rupture belong at the same speed."
+ },
+ "nv_amyotrophy": {
+  "today": 1,
+  "watch": [
+   "very strong thigh pain first, then a weak or thinner thigh",
+   "a leg that gets weaker over days or weeks",
+   "strong thigh pain together with weight loss you did not plan",
+   "both legs weak, numbness between the legs, or trouble peeing: go to emergency now",
+   "strong thigh pain with diabetes, or with great thirst and lots of peeing"
+  ],
+  "first": [
+   "Go to an emergency room now if both legs get weak fast, you are numb between the legs or you have trouble peeing.",
+   "Otherwise be seen today, because a leg that loses strength should not wait. Ask for a blood sugar test.",
+   "Use a rail or a cane, so the weak leg does not drop you."
+  ],
+  "not_yet": [
+   "strong_light",
+   "walk",
+   "watch"
+  ],
+  "no_test": [],
+  "note": "Today because the app lists say so for weakness that is new and gets worse."
+ },
+ "th_ham_strain3": {
+  "today": 1,
+  "watch": [
+   "a pop at the back of the thigh, then a large bruise",
+   "a dent or gap in the muscle",
+   "no strength to pull the heel back",
+   "a leg you can hardly walk on"
+  ],
+  "first": [
+   "Stop, and do not try to run it off.",
+   "Be seen today at urgent care or a walk-in clinic, and ask if you need a scan. If it happened weeks ago, book a doctor for this week.",
+   "Rest it. Hold a cold pack in a cloth on it, up to 20 minutes at a time.",
+   "Do not stretch or massage the back of the thigh."
+  ],
+  "not_yet": [
+   "strong_slow",
+   "load_plan",
+   "eccentric",
+   "range"
+  ],
+  "no_test": [
+   "Hurts when that muscle is stretched",
+   "Hurts when I push that muscle against my hand"
+  ],
+  "note": "The app list for the thigh says today for a pop with bruising or a dent."
+ },
+ "th_ham_avulsion": {
+  "today": 1,
+  "watch": [
+   "a pop at the sit bone in a slip, a split or a sprint",
+   "a very large bruise down the back of the thigh",
+   "no strength to pull the heel back",
+   "sharp pain on the sit bone when you sit, since a slip or a pop",
+   "tingling down the leg or a weak foot"
+  ],
+  "first": [
+   "Be seen today, and say the tendon may be off the bone. If it happened weeks ago, book a doctor for this week. An early scan matters, because early repair works best.",
+   "Use crutches if walking hurts, and sit on the other side.",
+   "Hold a cold pack in a cloth on it, up to 20 minutes at a time.",
+   "Do not stretch the back of the thigh, and do not test its strength."
+  ],
+  "not_yet": [
+   "strong_slow",
+   "load_plan",
+   "range"
+  ],
+  "no_test": [
+   "Hurts when that muscle is stretched",
+   "Hurts when I push that muscle against my hand"
+  ],
+  "note": "The app list for the thigh says today for a pop with bruising or a dent."
+ },
+ "th_rf_tendon": {
+  "urgent": 2,
+  "watch": [
+   "a pop high at the front of the thigh while kicking or sprinting: be seen today",
+   "a dent or lump at the top of the front thigh: be seen today",
+   "no strength to lift the knee up",
+   "a pop and a big bruise that spreads down the thigh: be seen today"
+  ],
+  "first": [
+   "Stop kicking, sprinting and jumping.",
+   "See a doctor within days and ask for a scan. If you felt a pop and have a big bruise or a dent, go today.",
+   "Hold a cold pack in a cloth on it, up to 20 minutes at a time.",
+   "Do not stretch it or test its strength."
+  ],
+  "not_yet": [
+   "strong_slow",
+   "load_plan",
+   "range",
+   "power"
+  ],
+  "no_test": [
+   "Hurts when that muscle is stretched",
+   "Hurts when I push that muscle against my hand"
+  ],
+  "note": "Was 1. A torn tendon that needs a scan before loading should not wait weeks. The app list says today for a pop with bruising."
+ }
+}

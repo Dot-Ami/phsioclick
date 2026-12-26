@@ -1,0 +1,318 @@
+{
+ "be_stuck": {
+  "watch": [
+   "a lump in the groin or belly that is hard and sore and will not go back in",
+   "a hernia lump that turned red, dark or hot",
+   "throwing up, together with a sore lump in the groin or belly",
+   "a sore lump and a swollen belly, with no wind and no stool",
+   "pain at a hernia that keeps climbing"
+  ],
+  "first": [
+   "Call 911 or go to emergency now. The bowel can lose its blood within hours.",
+   "Do not push the lump back in.",
+   "Do not eat or drink, in case an operation is needed.",
+   "Lie down with your knees bent while you wait."
+  ],
+  "not_yet": [
+   "surgery"
+  ]
+ },
+ "be_femoral": {
+  "watch": [
+   "a small lump just below the groin crease",
+   "a lump that comes when you stand or cough",
+   "a lump that is hard or sore and will not go back in: go to emergency now",
+   "throwing up or a swollen belly with it: go to emergency now"
+  ],
+  "first": [
+   "A hard, sore or red lump, one that will not go back in, or throwing up: go to emergency now.",
+   "Otherwise see a doctor within days, even if it does not hurt. This kind gets stuck more often than others.",
+   "No heavy lifting and no hard straining until then."
+  ],
+  "not_yet": [
+   "teach"
+  ]
+ },
+ "be_gall": {
+  "watch": [
+   "strong pain under the right ribs, often after a meal",
+   "pain that goes to the right shoulder blade",
+   "yellow skin or eyes: go to emergency now",
+   "pressure in the chest, trouble breathing or a cold sweat with the pain: call 911",
+   "fever or shivering: go to emergency now",
+   "strong pain that does not let go for hours: go to emergency now"
+  ],
+  "first": [
+   "Pressure in the chest, trouble breathing or a cold sweat with the pain can be the heart: call 911.",
+   "Fever, shivering, yellow skin or eyes, or strong pain that does not stop: go to emergency now.",
+   "If the attack has passed, see a doctor within days and ask about an ultrasound.",
+   "Eat light and low in fat until then."
+  ],
+  "not_yet": [
+   "antiinf",
+   "watch",
+   "weight"
+  ],
+  "note": "Anti-inflammatory tablets do help a proven gallstone attack, but before that it can be an ulcer, which they make worse.",
+  "why": "A stone blocks the exit of the gallbladder for a while, often in the evening after a fatty meal. Fever, yellow skin or pain that does not let go needs emergency care now."
+ },
+ "be_divert": {
+  "today": 1,
+  "watch": [
+   "constant pain low on the left side of the belly",
+   "a sore spot there when you press",
+   "fever or shivering",
+   "a hard or swollen belly, very strong pain or feeling faint: call 911",
+   "a little blood from the bottom",
+   "throwing up, or a lot of blood: go to emergency now"
+  ],
+  "first": [
+   "See a doctor today: urgent care or a walk-in clinic.",
+   "Very strong pain, a hard or swollen belly, throwing up, a lot of blood, or feeling faint: call 911 or go to emergency now.",
+   "Do not take anti-inflammatory tablets such as ibuprofen.",
+   "Drink enough. Eat only light food until you are seen."
+  ],
+  "not_yet": [
+   "watch",
+   "fuel",
+   "weight",
+   "aerobic"
+  ],
+  "why": "A small pouch in the wall of the large bowel is inflamed, nearly always low on the left. Many cases settle without antibiotics, but a doctor must look the same day.",
+  "note": "NHS: urgent same-day advice for constant pain, fever or bleeding; emergency for severe pain with vomiting or a swollen belly."
+ },
+ "be_appendix": {
+  "watch": [
+   "pain that moved from the navel to the low right side",
+   "low belly pain that jolts with each step, bump or cough",
+   "belly pain that keeps climbing for hours",
+   "pain low on the right, with no hunger, feeling sick or throwing up",
+   "pain low on the right, with a fever"
+  ],
+  "first": [
+   "Go to emergency now. Do not drive yourself.",
+   "If the pain suddenly stops and then spreads over the whole belly, call 911.",
+   "Do not eat or drink, in case an operation is needed.",
+   "No laxatives and no hot water bottle on the belly."
+  ],
+  "not_yet": [
+   "surgery",
+   "medicine",
+   "painkill"
+  ],
+  "why": "The appendix is inflamed. The pain often starts around the navel, moves to the low right side within a day and keeps climbing. It can burst, so it needs a hospital now."
+ },
+ "be_ulcer": {
+  "watch": [
+   "black, sticky stool: call 911",
+   "blood or dark bits like coffee when you throw up: call 911",
+   "burning high in the belly that wakes you at night",
+   "many anti-inflammatory tablets or aspirin lately",
+   "a sudden pain like a knife, or feeling faint: call 911",
+   "pressure in the chest, an arm or the jaw: call 911"
+  ],
+  "first": [
+   "Black stool, blood when you throw up, a sudden pain like a knife, or feeling faint: call 911.",
+   "Pressure in the chest, arm or jaw can be the heart: call 911.",
+   "Stop anti-inflammatory tablets such as ibuprofen. If a doctor gave you aspirin or a blood thinner, ask before you stop it.",
+   "See a doctor within days and ask about a test for the stomach germ."
+  ],
+  "not_yet": [
+   "relax",
+   "fuel"
+  ]
+ },
+ "be_pancreas": {
+  "watch": [
+   "very strong pain high in the belly that does not let go",
+   "strong belly pain that bores through to the back",
+   "throwing up again and again, with strong pain high in the belly",
+   "fever or yellow skin with that pain"
+  ],
+  "first": [
+   "Call 911 or go to emergency now. Do not drive yourself.",
+   "Do not eat or drink, and above all no alcohol.",
+   "Sit leaning forward if that eases it while you wait."
+  ],
+  "not_yet": [
+   "medicine",
+   "fuel",
+   "surgery",
+   "painkill"
+  ],
+  "why": "The gland behind the stomach is badly irritated, most often by a gallstone or alcohol. The pain bores through to the back and does not let go. It needs a hospital now."
+ },
+ "be_ovary_twist": {
+  "watch": [
+   "sudden, very strong pain low on one side of the belly",
+   "throwing up, together with strong pain low on one side",
+   "very strong pain low on one side that goes away and comes back"
+  ],
+  "first": [
+   "Go to emergency now. Hours matter for the ovary.",
+   "Call 911 if you feel faint or nobody can take you.",
+   "Say if you are or could be pregnant.",
+   "Do not eat or drink, in case an operation is needed."
+  ],
+  "not_yet": [
+   "surgery",
+   "painkill"
+  ]
+ },
+ "be_pid": {
+  "today": 1,
+  "watch": [
+   "an ache low in the belly on both sides that is not your period",
+   "new or bad-smelling discharge",
+   "pain deep inside during sex",
+   "fever, shivering or strong pain low in the belly, throwing up or feeling faint: go to emergency now",
+   "bleeding between periods or after sex",
+   "a chance that you are pregnant: go to emergency now"
+  ],
+  "first": [
+   "See a doctor today: a walk-in clinic, a sexual health clinic or urgent care.",
+   "Strong pain, fever, throwing up, feeling faint, or a chance that you are pregnant: go to emergency now.",
+   "No sex until you and your partner have been treated."
+  ],
+  "not_yet": [
+   "rest_short",
+   "heat"
+  ],
+  "why": "Germs climbed from the vagina to the womb and tubes. It needs a doctor the same day, because early antibiotics protect the chance of having children later.",
+  "note": "Waiting made trouble with having children three times as likely in one study: https://doi.org/10.1016/s0002-9378(11)90790-x. NHS says urgent appointment."
+ },
+ "be_ibd": {
+  "watch": [
+   "some blood or slime in the stool",
+   "loose stools for weeks, also at night",
+   "weight loss without trying",
+   "six or more bloody stools a day, a lot of blood or feeling faint: go to emergency now",
+   "a fever, or a swollen, hard belly: go to emergency now"
+  ],
+  "first": [
+   "Six or more bloody stools a day, a lot of blood, fever, a swollen hard belly, or feeling faint: go to emergency now.",
+   "Otherwise see a doctor within days and ask for blood and stool tests.",
+   "Do not take anti-inflammatory tablets such as ibuprofen.",
+   "If you already have a bowel medicine, do not stop it by yourself."
+  ],
+  "not_yet": [
+   "aerobic",
+   "talk",
+   "sleep",
+   "fuel"
+  ]
+ },
+ "be_block": {
+  "watch": [
+   "cramps in waves with a belly that gets bigger and tighter",
+   "throwing up with a swollen, cramping belly, above all green or brown",
+   "a swollen, sore belly, with no stool and no wind at all"
+  ],
+  "first": [
+   "Call 911 or go to emergency now.",
+   "Do not eat or drink.",
+   "No laxatives and no belly massage."
+  ],
+  "not_yet": [
+   "surgery",
+   "medicine"
+  ],
+  "why": "Nothing gets through the bowel any more, so it swells and cramps in waves, with vomiting and no wind or stool. It needs a hospital now."
+ },
+ "be_tumour": {
+  "watch": [
+   "some blood in the stool",
+   "a change in your bowels that has lasted for weeks",
+   "weight loss without trying",
+   "a lot of blood, or a swollen belly with throwing up and no wind: go to emergency now",
+   "a lump you can feel in the belly",
+   "being pale, weak and short of breath"
+  ],
+  "first": [
+   "See a doctor within days and name every one of these signs.",
+   "A lot of blood, or a swollen belly with throwing up and no wind: go to emergency now.",
+   "Write down when it began, and whether a parent, brother or sister had bowel cancer."
+  ],
+  "not_yet": [
+   "aerobic",
+   "fuel"
+  ]
+ },
+ "gb_ectopic": {
+  "watch": [
+   "low belly pain with a late period or a positive pregnancy test",
+   "pain low on one side and a chance of being pregnant",
+   "bleeding with low belly pain while you are or could be pregnant",
+   "pain at the tip of the shoulder while you are or could be pregnant",
+   "feeling faint or very pale with low belly pain"
+  ],
+  "first": [
+   "Call 911 or go to emergency now. Do not drive yourself.",
+   "Say that you are or could be pregnant.",
+   "Lie down if you feel faint.",
+   "Do not eat or drink, in case an operation is needed."
+  ],
+  "not_yet": [
+   "medicine",
+   "surgery"
+  ]
+ },
+ "gb_spleen": {
+  "watch": [
+   "strong pain under the left ribs after a blow there, even days later",
+   "sudden pain under the left ribs in the weeks after mono (glandular fever)",
+   "pain at the tip of the left shoulder after a blow to the left side",
+   "feeling faint, pale or cold and sweaty after a blow to the ribs or belly"
+  ],
+  "first": [
+   "Call 911 now. The spleen can bleed inside.",
+   "Lie down and stay still. Do not press on the belly.",
+   "Do not eat or drink, in case an operation is needed."
+  ],
+  "not_yet": [
+   "surgery",
+   "rest_short"
+  ],
+  "why": "The spleen under the left ribs bleeds after a blow, or tears when mono (glandular fever) has made it swell. Pain there with faintness or left shoulder-tip pain needs emergency care now."
+ },
+ "gb_preeclampsia": {
+  "watch": [
+   "a bad headache past 20 weeks of pregnancy or in the weeks after a birth",
+   "spots, flashes or blurred sight while pregnant or after a birth",
+   "pain under the right ribs in late pregnancy",
+   "a face or hands that swell suddenly in late pregnancy",
+   "high blood pressure in this pregnancy, and now you feel unwell"
+  ],
+  "first": [
+   "Go to a hospital with a maternity unit now.",
+   "Call 911 for a seizure, a very bad headache, trouble seeing or trouble breathing.",
+   "Say that you are pregnant or have just given birth.",
+   "Lie on your left side while you wait."
+  ],
+  "not_yet": [
+   "medicine",
+   "painkill"
+  ]
+ },
+ "be_bladder": {
+  "urgent": 2,
+  "watch": [
+   "burning when you pee",
+   "a need to go again and again for a few drops",
+   "fever, shivering, pain in the side or throwing up: be seen today",
+   "no pee at all, or confused or really ill with it: go to emergency now",
+   "blood in the urine",
+   "any of these while you are pregnant, in a man or in a child: be seen today"
+  ],
+  "first": [
+   "If you cannot pee at all, or you are confused or really ill, go to emergency now.",
+   "Fever, shivering, pain in the side or throwing up: see a doctor today. Also today if you are pregnant, a man, or if it is a child.",
+   "Otherwise see a doctor or ask a pharmacist within a day or two. In Alberta a pharmacist can often give the medicine."
+  ],
+  "not_yet": [
+   "watch"
+  ],
+  "why": "Germs irritate the bladder, so passing urine burns and you need to go all the time. Fever, shivering or pain in the side means it may have climbed to the kidney: that needs care the same day.",
+  "note": "Raised from 1 to 2: nobody should wait weeks with this one."
+ }
+}

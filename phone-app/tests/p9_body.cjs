@@ -1,0 +1,19 @@
+// GL=1 node p9_body.cjs name=w:h:scheme:big:state:view:yaw[:arm] ... : the real Body screen in 3D, a picture (out/b/<name>.png) and measurements: does a button lie over a toe or a finger, how wide is the strip, how readable are the buttons (from the pixels).
+process.env.GL='1';process.env.WAIT||='25000';process.env.NOSHIM='1';
+const run=require('./run.cjs'),{seed,day,rec}=require('./h.cjs'),{three,chats}=require('./three.cjs'),fs=require('fs');fs.mkdirSync(__dirname+'/out/b',{recursive:true});
+const R=s=>s==='none'?rec([],{complaints:[],safety:{}}):s==='warn'?{...three(),stop:{level:'today',why:'A pop and swelling can mean a torn ligament.',at:day(),t:Date.now()-36e5,room:'sh',cid:'sh'}}:three();
+const OUT=module.exports=async(l,quiet)=>{const res={};const errs=await run(async p=>{for(const a of l){const [name,o]=a.split('='),[w=390,h=844,scheme='light',big=0,state='three',view='Muscles',yaw=0,arm='']=o.split(':');
+ await p.setViewportSize({width:+w,height:+h});await p.emulateMedia({colorScheme:scheme,reducedMotion:'reduce'});await p.addInitScript(b=>{window.__big=b;window.__sh='+(process.env.SHARP||1)+';const f=()=>document.documentElement.style.setProperty('font-size',window.__big+'%');document.addEventListener('DOMContentLoaded',f)},+big?+big:100);
+ await seed(p,{rec:R(state),chat:undefined,chats:chats()});await p.evaluate(()=>{HUMAN.sharp=+(window.__sh||1)});await p.click('nav [data-go=body]');await p.waitForFunction(()=>document.querySelector('#body.d3'),{timeout:30000});await p.waitForTimeout(500);
+ if(view!=='Muscles')await p.locator(`#views .vchip:has-text("${view}")`).first().click();await p.waitForTimeout(view==='Muscles'?300:1200);
+ await p.evaluate(([y])=>{const V=window.HUMAN.lastBody||window.__V;},[yaw]);
+ // turned the way a finger does it: small drags over the canvas
+ const b=await p.locator('#stage').boundingBox();if(+yaw){const x=b.x+b.width/2,y=b.y+b.height*.3,k=.42*Math.min(1,6.15/4+.15),want=-yaw/k,n=Math.max(1,Math.ceil(Math.abs(want)/120));for(let i=0;i<n;i++){const d=want/n;await p.mouse.move(x-d/2,y);await p.mouse.down();for(let j=1;j<=6;j++)await p.mouse.move(x-d/2+d*j/6,y);await p.mouse.up();await p.waitForTimeout(150)}}
+ if(arm){await p.click('#armb');await p.waitForTimeout(600)}await p.waitForTimeout(500);
+ const f=`${__dirname}/out/b/${name}.png`;await p.screenshot({path:f});
+ res[name]=await p.evaluate(()=>{const q=s=>{const e=document.querySelector(s);if(!e||!e.getClientRects().length)return null;const r=e.getBoundingClientRect();return [r.left,r.top,r.right,r.bottom].map(Math.round)};return {flip:q('#flip'),armb:q('#armb'),armt:document.querySelector('#armt')?.textContent,strip:q('#body header .strip'),header:q('#body header'),stage:q('#stage'),day:q('#dayb'),hint:q('#hintb')}});
+ // what of the body lies under a button: the page without its buttons, warm dots inside their frames (the ground is blue)
+ await p.addStyleTag({content:'.nobtn #flip,.nobtn #armb{visibility:hidden!important}'});await p.evaluate(()=>document.body.classList.add('nobtn'));await p.waitForTimeout(80);const bare=(await p.screenshot()).toString('base64');await p.evaluate(()=>document.body.classList.remove('nobtn'));
+ res[name].under=await p.evaluate(async([b,rs])=>{const i=new Image();i.src='data:image/png;base64,'+b;await i.decode();const c=document.createElement('canvas');c.width=i.width;c.height=i.height;const g=c.getContext('2d',{willReadFrequently:true});g.drawImage(i,0,0);return rs.map(r=>{if(!r)return 0;const d=g.getImageData(r[0],r[1],r[2]-r[0],r[3]-r[1]).data;let n=0;for(let k=0;k<d.length;k+=4)if(d[k]>d[k+2]+8)n++;return n})},[bare,[res[name].flip,res[name].armb]]);
+ if(!quiet)console.log(name,JSON.stringify(res[name]))}},{});if(errs.length)console.log('ERR',errs);return {res,errs}};
+if(require.main===module)OUT(process.argv.slice(2));

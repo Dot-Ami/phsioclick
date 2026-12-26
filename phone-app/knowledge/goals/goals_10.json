@@ -1,1650 +1,1897 @@
 [
- {
-  "id": "g_swim_faster",
-  "n": "Swim faster over 100 to 400 meters",
-  "group": "sport",
-  "scope": [
-   "mus:latissimus_dorsi",
-   "mus:teres_major",
-   "mus:sternocostal_head_of_pectoralis_major",
-   "mus:clavicular_head_of_pectoralis_major",
-   "mus:long_head_of_triceps_brachii",
-   "mus:lateral_head_of_triceps_brachii",
-   "mus:medial_head_of_triceps_brachii",
-   "mus:supraspinatus",
-   "mus:infraspinatus",
-   "mus:teres_minor",
-   "mus:subscapularis",
-   "mus:vastus_lateralis",
-   "mus:vastus_medialis",
-   "mus:vastus_intermedius",
-   "mus:rectus_femoris",
-   "mus:soleus",
-   "mus:medial_head_of_gastrocnemius",
-   "mus:lateral_head_of_gastrocnemius"
-  ],
-  "for": "swimmers with a sound stroke",
-  "needs": [
-   [
-    "s.pull",
-    3,
-    0.8
-   ],
-   [
-    "a.max",
-    3,
-    0.7
-   ],
-   [
-    "e.arms",
-    3,
-    0.7
-   ],
-   [
-    "p.jump",
-    2,
-    0.4
-   ],
-   [
-    "m.overhead",
-    3,
-    0.5
-   ],
-   [
-    "s.cuffout",
-    2,
-    0.5
-   ],
-   [
-    "t.cufftendon",
-    3,
-    0.5
-   ]
-  ],
-  "sign": "Best time down by 2 to 4%",
-  "weeks": [
-   8,
-   20
-  ],
-  "path": [
-   {
-    "n": "Strength on land",
-    "aim": "2 days, 3 sets of 5 to 8",
-    "weeks": 4,
-    "ex": [
-     "pull_up",
-     "band_pulldown",
-     "bench_press",
-     "squat",
-     "band_turnout"
-    ]
-   },
-   {
-    "n": "Speed in water",
-    "aim": "Short fast bits, 8 to 16 times 25 to 50 meters, twice a week",
-    "weeks": 6,
-    "ex": [
-     "pull_up",
-     "jump_squat",
-     "plank",
-     "prone_y"
-    ]
-   },
-   {
-    "n": "Race pace",
-    "aim": "Broken race sets, less volume in the last 2 weeks",
-    "weeks": 4,
-    "ex": [
-     "band_pulldown",
-     "jump_squat",
-     "face_pull"
-    ]
-   }
-  ],
-  "dose": "3 to 5 swims, 2 strength days",
-  "mistakes": [
-   "Paddles with a sore shoulder",
-   "A sudden jump in meters"
-  ],
-  "stirs": [
-   [
-    "cond:rotator cuff tendinopathy",
-    2
-   ],
-   [
-    "cond:subacromial shoulder pain",
-    2
-   ],
-   [
-    "cond:low back pain",
-    1.2
-   ]
-  ],
-  "helps": [
-   "pulling strength"
-  ],
-  "ev": "moderate",
-  "src": [
-   [
-    "Nonspecific Resistance Training and Swimming Performance: Strength or Power? A Systematic Review, 2022",
-    "https://pubmed.ncbi.nlm.nih.gov/32149877/"
-   ],
-   [
-    "Swim-Specific Resistance Training: A Systematic Review, 2019",
-    "https://pubmed.ncbi.nlm.nih.gov/31343554/"
-   ],
-   [
-    "Risk Factors of Overuse Shoulder Injuries in Overhead Athletes: A Systematic Review, 2020",
-    "https://pubmed.ncbi.nlm.nih.gov/32758080/"
-   ]
-  ]
- },
- {
-  "id": "g_cycle_100",
-  "n": "Ride 100 km in a day",
-  "group": "sport",
-  "scope": [
-   "mus:vastus_lateralis",
-   "mus:vastus_medialis",
-   "mus:vastus_intermedius",
-   "mus:rectus_femoris",
-   "mus:gluteus_maximus",
-   "mus:long_head_of_biceps_femoris",
-   "mus:short_head_of_biceps_femoris",
-   "mus:semitendinosus",
-   "mus:semimembranosus",
-   "mus:iliocostalis_lumborum",
-   "mus:longissimus_thoracis",
-   "mus:multifidus_lumborum",
-   "mus:quadratus_lumborum",
-   "org:heart"
-  ],
-  "for": "riders who can do 30 km",
-  "needs": [
-   [
-    "a.base",
-    3,
-    1.0
-   ],
-   [
-    "e.legs",
-    3,
-    0.8
-   ],
-   [
-    "s.trunkext",
-    2,
-    0.5
-   ],
-   [
-    "s.neck",
-    2,
-    0.3
-   ],
-   [
-    "r.fuel",
-    3,
-    0.5
-   ],
-   [
-    "s.grip",
-    1,
-    0.2
-   ]
-  ],
-  "sign": "100 km, eating on the way, fine to walk the next day",
-  "weeks": [
-   8,
-   20
-  ],
-  "path": [
-   {
-    "n": "Steady",
-    "aim": "2 rides of 1 hour, 1 of 2 hours",
-    "weeks": 4,
-    "ex": [
-     "split_squat",
-     "glute_bridge",
-     "bird_dog"
-    ]
-   },
-   {
-    "n": "Longer",
-    "aim": "Weekend ride up by about 10 km each week, every 4th week easier",
-    "weeks": 8,
-    "ex": [
-     "squat",
-     "plank",
-     "hip_flexor_stretch",
-     "chin_tuck"
-    ]
-   },
-   {
-    "n": "Taper and ride",
-    "aim": "Half the volume in the last week",
-    "weeks": 1,
-    "ex": [
-     "walk",
-     "couch_stretch",
-     "cat_camel"
-    ]
-   }
-  ],
-  "dose": "3 rides a week, one long",
-  "mistakes": [
-   "Not eating until hungry",
-   "A new saddle or shoes on the day"
-  ],
-  "stirs": [
-   [
-    "cond:patellofemoral pain",
-    1.6
-   ],
-   [
-    "cond:iliotibial band syndrome",
-    1.4
-   ],
-   [
-    "cond:low back pain",
-    1.4
-   ],
-   [
-    "cond:neck pain",
-    1.4
-   ],
-   [
-    "cond:cubital tunnel syndrome",
-    1.3
-   ]
-  ],
-  "helps": [
-   "heart fitness"
-  ],
-  "ev": "weak",
-  "src": [
-   [
-    "Pain and body position on the bicycle in competitive and recreational road cyclists: A retrospective study, 2023",
-    "https://pubmed.ncbi.nlm.nih.gov/34142644/"
-   ],
-   [
-    "Cycling injuries of the lower extremity, 2007",
-    "https://pubmed.ncbi.nlm.nih.gov/18063715/"
-   ],
-   [
-    "Effects of tapering on performance: a meta-analysis, 2007",
-    "https://pubmed.ncbi.nlm.nih.gov/17762369/"
-   ]
-  ]
- },
- {
-  "id": "g_cycle_hills",
-  "n": "Ride uphill faster",
-  "group": "sport",
-  "scope": [
-   "mus:vastus_lateralis",
-   "mus:vastus_medialis",
-   "mus:vastus_intermedius",
-   "mus:rectus_femoris",
-   "mus:gluteus_maximus",
-   "mus:soleus",
-   "mus:medial_head_of_gastrocnemius",
-   "mus:lateral_head_of_gastrocnemius",
-   "org:heart"
-  ],
-  "for": "regular riders",
-  "needs": [
-   [
-    "a.max",
-    3,
-    1.0
-   ],
-   [
-    "s.kneeext",
-    3,
-    0.6
-   ],
-   [
-    "s.hipext",
-    3,
-    0.5
-   ],
-   [
-    "a.base",
-    3,
-    0.6
-   ],
-   [
-    "c.fat",
-    3,
-    0.3
-   ]
-  ],
-  "sign": "Your test hill 5 to 8% faster",
-  "weeks": [
-   8,
-   16
-  ],
-  "path": [
-   {
-    "n": "Heavy legs",
-    "aim": "2 days, 4 sets of 5 to 8",
-    "weeks": 4,
-    "ex": [
-     "squat",
-     "split_squat",
-     "single_leg_calf_raise",
-     "romanian_deadlift"
-    ]
-   },
-   {
-    "n": "Long pushes",
-    "aim": "4 times 5 to 8 minutes uphill, hard but even, once a week",
-    "weeks": 4,
-    "ex": [
-     "squat",
-     "single_leg_bridge",
-     "plank"
-    ]
-   },
-   {
-    "n": "Hard pushes",
-    "aim": "5 times 3 to 4 minutes, twice a week, 1 strength day kept",
-    "weeks": 4,
-    "ex": [
-     "split_squat",
-     "hip_thrust",
-     "hip_flexor_stretch"
-    ]
-   }
-  ],
-  "dose": "3 to 4 rides, 1 to 2 of them hard",
-  "mistakes": [
-   "Every ride half hard",
-   "Dropping weights in the season"
-  ],
-  "stirs": [
-   [
-    "cond:patellofemoral pain",
-    1.5
-   ],
-   [
-    "cond:low back pain",
-    1.3
-   ],
-   [
-    "cond:quadriceps tendinopathy",
-    1.3
-   ]
-  ],
-  "helps": [
-   "top cardio"
-  ],
-  "ev": "strong",
-  "src": [
-   [
-    "In-season strength maintenance training increases well-trained cyclists' performance, 2010",
-    "https://pubmed.ncbi.nlm.nih.gov/20799042/"
-   ],
-   [
-    "Comparison of Short-Sprint and Heavy Strength Training on Cycling Performance, 2019",
-    "https://pubmed.ncbi.nlm.nih.gov/31555153/"
-   ],
-   [
-    "Aerobic high-intensity intervals improve VO2max more than moderate training, 2007",
-    "https://pubmed.ncbi.nlm.nih.gov/17414804/"
-   ]
-  ]
- },
- {
-  "id": "g_tri_sprint",
-  "n": "Finish my first sprint triathlon",
-  "group": "sport",
-  "scope": [
-   "org:heart",
-   "mus:vastus_lateralis",
-   "mus:vastus_medialis",
-   "mus:vastus_intermedius",
-   "mus:rectus_femoris",
-   "mus:soleus",
-   "mus:medial_head_of_gastrocnemius",
-   "mus:lateral_head_of_gastrocnemius",
-   "mus:gluteus_maximus",
-   "mus:latissimus_dorsi",
-   "mus:teres_major",
-   "mus:supraspinatus",
-   "mus:infraspinatus",
-   "mus:teres_minor",
-   "mus:subscapularis"
-  ],
-  "for": "people who can swim 200 meters, ride 20 minutes and jog 10 minutes",
-  "needs": [
-   [
-    "a.base",
-    3,
-    1.0
-   ],
-   [
-    "e.legs",
-    2,
-    0.7
-   ],
-   [
-    "e.arms",
-    2,
-    0.5
-   ],
-   [
-    "s.calf",
-    2,
-    0.5
-   ],
-   [
-    "k.run",
-    2,
-    0.4
-   ],
-   [
-    "r.fuel",
-    2,
-    0.4
-   ]
-  ],
-  "sign": "750 m swim, 20 km ride, 5 km run, with a smile",
-  "weeks": [
-   10,
-   24
-  ],
-  "path": [
-   {
-    "n": "Learn all three",
-    "aim": "2 short sessions each per week, all easy",
-    "weeks": 5,
-    "ex": [
-     "run",
-     "band_row",
-     "single_leg_calf_raise",
-     "plank"
-    ]
-   },
-   {
-    "n": "Join them",
-    "aim": "One ride with 10 minutes of running after it, weekly",
-    "weeks": 6,
-    "ex": [
-     "run",
-     "split_squat",
-     "band_turnout",
-     "step_down"
-    ]
-   },
-   {
-    "n": "Practise",
-    "aim": "One open water swim with others, one short full practice",
-    "weeks": 3,
-    "ex": [
-     "run",
-     "glute_bridge",
-     "lat_stretch"
-    ]
-   }
-  ],
-  "dose": "5 to 6 short sessions a week, one full rest day",
-  "mistakes": [
-   "Hard runs on tired legs",
-   "No open water practice",
-   "Always the sport you already like"
-  ],
-  "stirs": [
-   [
-    "cond:running-related injury",
-    1.6
-   ],
-   [
-    "cond:achilles tendinopathy",
-    1.5
-   ],
-   [
-    "cond:rotator cuff tendinopathy",
-    1.4
-   ],
-   [
-    "cond:patellofemoral pain",
-    1.4
-   ]
-  ],
-  "helps": [
-   "all-round fitness"
-  ],
-  "ev": "weak",
-  "src": [
-   [
-    "Injury and illness in short-course triathletes: A systematic review, 2024",
-    "https://pubmed.ncbi.nlm.nih.gov/36898525/"
-   ],
-   [
-    "World Health Organization 2020 guidelines on physical activity and sedentary behaviour, 2020",
-    "https://pubmed.ncbi.nlm.nih.gov/33239350/"
-   ]
-  ]
- },
- {
-  "id": "g_row_2k",
-  "n": "Row 2,000 meters faster",
-  "group": "sport",
-  "scope": [
-   "mus:iliocostalis_lumborum",
-   "mus:longissimus_thoracis",
-   "mus:multifidus_lumborum",
-   "mus:quadratus_lumborum",
-   "mus:vastus_lateralis",
-   "mus:vastus_medialis",
-   "mus:vastus_intermedius",
-   "mus:rectus_femoris",
-   "mus:gluteus_maximus",
-   "mus:latissimus_dorsi",
-   "mus:teres_major",
-   "org:heart"
-  ],
-  "for": "people who row on the water or on a machine",
-  "needs": [
-   [
-    "a.max",
-    3,
-    0.9
-   ],
-   [
-    "e.trunk",
-    3,
-    0.7
-   ],
-   [
-    "s.row",
-    3,
-    0.6
-   ],
-   [
-    "s.hipext",
-    3,
-    0.6
-   ],
-   [
-    "a.anaerobic",
-    3,
-    0.7
-   ],
-   [
-    "k.hinge",
-    3,
-    0.5
-   ]
-  ],
-  "sign": "5 to 10 seconds off your 2,000 meters",
-  "weeks": [
-   6,
-   16
-  ],
-  "path": [
-   {
-    "n": "Easy meters and hinge",
-    "aim": "3 easy rows of 30 minutes, 2 strength days",
-    "weeks": 4,
-    "ex": [
-     "deadlift",
-     "one_arm_row",
-     "squat",
-     "back_extension",
-     "plank"
-    ]
-   },
-   {
-    "n": "Power",
-    "aim": "4 to 5 times 1,000 meters, long rests, weekly",
-    "weeks": 5,
-    "ex": [
-     "deadlift",
-     "inverted_row",
-     "kettlebell_swing",
-     "dead_bug"
-    ]
-   },
-   {
-    "n": "Race pace",
-    "aim": "6 times 500 meters, then rest and test",
-    "weeks": 3,
-    "ex": [
-     "romanian_deadlift",
-     "side_plank",
-     "hamstring_stretch"
-    ]
-   }
-  ],
-  "dose": "4 rows a week, one or two hard",
-  "mistakes": [
-   "Rounding hard at the catch when tired",
-   "Long machine sessions from day one"
-  ],
-  "stirs": [
-   [
-    "cond:low back pain",
-    2
-   ],
-   [
-    "cond:rib stress injury",
-    1.8
-   ],
-   [
-    "cond:patellofemoral pain",
-    1.2
-   ]
-  ],
-  "helps": [
-   "back and leg strength",
-   "heart fitness"
-  ],
-  "ev": "moderate",
-  "src": [
-   [
-    "2021 consensus statement for preventing and managing low back pain in elite and subelite adult rowers, 2021",
-    "https://pubmed.ncbi.nlm.nih.gov/33685861/"
-   ],
-   [
-    "Aerobic high-intensity intervals improve VO2max more than moderate training, 2007",
-    "https://pubmed.ncbi.nlm.nih.gov/17414804/"
-   ]
-  ]
- },
- {
-  "id": "g_martial_rounds",
-  "n": "Last all rounds in martial arts",
-  "group": "sport",
-  "scope": [
-   "org:heart",
-   "mus:vastus_lateralis",
-   "mus:vastus_medialis",
-   "mus:vastus_intermedius",
-   "mus:rectus_femoris",
-   "mus:gluteus_maximus",
-   "mus:rectus_abdominis",
-   "mus:external_abdominal_oblique",
-   "mus:internal_abdominal_oblique",
-   "mus:transversus_abdominis",
-   "mus:clavicular_part_of_deltoid",
-   "mus:acromial_part_of_deltoid",
-   "mus:scapular_spinal_part_of_deltoid",
-   "mus:longus_colli",
-   "mus:longus_capitis",
-   "mus:splenius_capitis",
-   "mus:sternocleidomastoid"
-  ],
-  "for": "people who train boxing, kickboxing, karate or mixed styles",
-  "needs": [
-   [
-    "a.anaerobic",
-    3,
-    1.0
-   ],
-   [
-    "a.max",
-    3,
-    0.8
-   ],
-   [
-    "e.arms",
-    3,
-    0.6
-   ],
-   [
-    "s.trunkrot",
-    2,
-    0.5
-   ],
-   [
-    "s.neck",
-    2,
-    0.4
-   ],
-   [
-    "s.wrist",
-    2,
-    0.4
-   ],
-   [
-    "r.fuel",
-    2,
-    0.4
-   ]
-  ],
-  "sign": "Three rounds of 3 minutes, last round as sharp as the first",
-  "weeks": [
-   6,
-   14
-  ],
-  "path": [
-   {
-    "n": "Base",
-    "aim": "2 easy runs or skips of 25 minutes, 2 strength days",
-    "weeks": 4,
-    "ex": [
-     "rope_skip",
-     "push_up",
-     "squat",
-     "inverted_row",
-     "pallof_press"
-    ]
-   },
-   {
-    "n": "Hard bursts",
-    "aim": "8 times 30 seconds flat out, 2 minutes easy, twice a week",
-    "weeks": 4,
-    "ex": [
-     "burpee",
-     "mountain_climber",
-     "jump_squat",
-     "plank"
-    ]
-   },
-   {
-    "n": "Round work",
-    "aim": "Bag or pad rounds, 1 minute rest",
-    "weeks": 3,
-    "ex": [
-     "push_up",
-     "kettlebell_swing",
-     "side_plank",
-     "chin_tuck"
-    ]
-   }
-  ],
-  "dose": "2 bursts a week next to technique",
-  "mistakes": [
-   "Hard sparring each week",
-   "Cutting water to make weight",
-   "Going on after a knock to the head"
-  ],
-  "stirs": [
-   [
-    "cond:wrist sprain or overload",
-    1.6
-   ],
-   [
-    "cond:rotator cuff tendinopathy",
-    1.3
-   ],
-   [
-    "cond:concussion",
-    2
-   ],
-   [
-    "cond:low back pain",
-    1.2
-   ]
-  ],
-  "helps": [
-   "heart fitness",
-   "staying calm under pressure"
-  ],
-  "ev": "moderate",
-  "src": [
-   [
-    "Effects of High-Intensity Interval Training in Combat Sports: A Systematic Review with Meta-Analysis, 2020",
-    "https://pubmed.ncbi.nlm.nih.gov/31904713/"
-   ],
-   [
-    "Consensus statement on concussion in sport: the 6th International Conference on Concussion in Sport-Amsterdam, October 2022, 2023",
-    "https://pubmed.ncbi.nlm.nih.gov/37316210/"
-   ],
-   [
-    "A Systematic Review with Meta-Analysis on the Effects of Plyometric-Jump Training on the Physical Fitness of Combat Sport Athletes, 2023",
-    "https://pubmed.ncbi.nlm.nih.gov/36828318/"
-   ]
-  ]
- },
- {
-  "id": "g_grappling_strong",
-  "n": "Get strong for judo, wrestling or jiu-jitsu",
-  "group": "sport",
-  "scope": [
-   "mus:flexor_digitorum_profundus",
-   "mus:humero_ulnar_head_of_flexor_digitorum_superficialis",
-   "mus:flexor_pollicis_longus",
-   "mus:latissimus_dorsi",
-   "mus:teres_major",
-   "mus:iliocostalis_lumborum",
-   "mus:longissimus_thoracis",
-   "mus:multifidus_lumborum",
-   "mus:quadratus_lumborum",
-   "mus:longus_colli",
-   "mus:longus_capitis",
-   "mus:splenius_capitis",
-   "mus:sternocleidomastoid",
-   "mus:gluteus_maximus",
-   "mus:adductor_longus",
-   "mus:adductor_brevis",
-   "mus:adductor_magnus",
-   "mus:gracilis",
-   "mus:pectineus"
-  ],
-  "for": "people who grapple",
-  "needs": [
-   [
-    "s.grip",
-    3,
-    0.8
-   ],
-   [
-    "s.neck",
-    3,
-    0.7
-   ],
-   [
-    "s.row",
-    3,
-    0.7
-   ],
-   [
-    "s.hipext",
-    3,
-    0.6
-   ],
-   [
-    "s.hipadd",
-    2,
-    0.4
-   ],
-   [
-    "s.trunkrot",
-    3,
-    0.5
-   ],
-   [
-    "m.hipout",
-    2,
-    0.4
-   ]
-  ],
-  "sign": "You hold grips to the end of the last round, neck and back calm",
-  "weeks": [
-   8,
-   18
-  ],
-  "path": [
-   {
-    "n": "Base",
-    "aim": "2 days, 3 sets of 8 to 10",
-    "weeks": 4,
-    "ex": [
-     "deadlift",
-     "inverted_row",
-     "squat",
-     "neck_tilt",
-     "farmer_carry"
-    ]
-   },
-   {
-    "n": "Strong holds",
-    "aim": "Heavy sets of 5, holds of 20 to 40 seconds",
-    "weeks": 5,
-    "ex": [
-     "pull_up",
-     "dead_hang",
-     "hip_thrust",
-     "copenhagen",
-     "suitcase_carry"
-    ]
-   },
-   {
-    "n": "Fast",
-    "aim": "Quick lifts and bursts, less volume",
-    "weeks": 3,
-    "ex": [
-     "kettlebell_swing",
-     "jump_squat",
-     "pull_up",
-     "burpee"
-    ]
-   }
-  ],
-  "dose": "2 strength days next to mat days",
-  "mistakes": [
-   "No neck work",
-   "Not tapping early"
-  ],
-  "stirs": [
-   [
-    "cond:neck pain",
-    1.6
-   ],
-   [
-    "cond:trigger finger",
-    1.2
-   ],
-   [
-    "cond:meniscus tear",
-    1.5
-   ],
-   [
-    "cond:acromioclavicular joint pain",
-    1.5
-   ],
-   [
-    "cond:low back pain",
-    1.3
-   ]
-  ],
-  "helps": [
-   "whole body strength"
-  ],
-  "ev": "weak",
-  "src": [
-   [
-    "A Systematic Review of Strength and Conditioning Protocols for Improving Neck Strength and Reducing Concussion Incidence and Impact Injury Risk in Collision Sports; Is There Evidence?, 2021",
-    "https://pubmed.ncbi.nlm.nih.gov/33462169/"
-   ],
-   [
-    "A Systematic Review with Meta-Analysis on the Effects of Plyometric-Jump Training on the Physical Fitness of Combat Sport Athletes, 2023",
-    "https://pubmed.ncbi.nlm.nih.gov/36828318/"
-   ],
-   [
-    "Resistance training prescription for muscle strength and hypertrophy in healthy adults: a systematic review and Bayesian network meta-analysis, 2023",
-    "https://pubmed.ncbi.nlm.nih.gov/37414459/"
-   ]
-  ]
- },
- {
-  "id": "g_dance_strong",
-  "n": "Dance longer with strong feet and hips",
-  "group": "sport",
-  "scope": [
-   "mus:soleus",
-   "mus:medial_head_of_gastrocnemius",
-   "mus:lateral_head_of_gastrocnemius",
-   "mus:abductor_hallucis",
-   "mus:flexor_digitorum_brevis",
-   "mus:flexor_hallucis_longus",
-   "mus:piriformis",
-   "mus:obturator_internus",
-   "mus:quadratus_femoris",
-   "mus:gluteus_medius",
-   "mus:gluteus_minimus",
-   "mus:gluteus_maximus",
-   "mus:psoas_major",
-   "mus:iliacus",
-   "mus:rectus_femoris"
-  ],
-  "for": "dancers of any style, from social to ballet",
-  "needs": [
-   [
-    "s.calf",
-    3,
-    0.9
-   ],
-   [
-    "s.footarch",
-    3,
-    0.6
-   ],
-   [
-    "s.hiprot",
-    2,
-    0.6
-   ],
-   [
-    "m.hipout",
-    3,
-    0.5
-   ],
-   [
-    "s.hipabd",
-    2,
-    0.5
-   ],
-   [
-    "e.trunk",
-    2,
-    0.5
-   ],
-   [
-    "b.single",
-    3,
-    0.6
-   ],
-   [
-    "r.fuel",
-    3,
-    0.5
-   ]
-  ],
-  "sign": "A full class and evening on your feet, no pain in ankles or hips",
-  "weeks": [
-   6,
-   16
-  ],
-  "path": [
-   {
-    "n": "Feet and hips",
-    "aim": "3 days, 3 sets of 12 to 15",
-    "weeks": 4,
-    "ex": [
-     "calf_raise",
-     "short_foot",
-     "clamshell",
-     "side_leg_raise",
-     "balance"
-    ]
-   },
-   {
-    "n": "One leg",
-    "aim": "3 sets of 10 to 15, slow",
-    "weeks": 5,
-    "ex": [
-     "single_leg_calf_raise",
-     "single_leg_deadlift",
-     "copenhagen",
-     "side_plank",
-     "cossack_squat"
-    ]
-   },
-   {
-    "n": "Jumps and length",
-    "aim": "Small jumps, 3 sets of 20",
-    "weeks": 4,
-    "ex": [
-     "pogo_hops",
-     "hip_90_90",
-     "leg_lower",
-     "single_leg_calf_raise"
-    ]
-   }
-  ],
-  "dose": "3 short sessions a week, after class or on days between",
-  "mistakes": [
-   "Forcing turnout from the knees and feet",
-   "Eating too little",
-   "Only stretching"
-  ],
-  "stirs": [
-   [
-    "cond:hallux rigidus",
-    1.2
-   ],
-   [
-    "cond:achilles tendinopathy",
-    1.5
-   ],
-   [
-    "cond:bone stress injury",
-    1.5
-   ],
-   [
-    "cond:lateral ankle sprain",
-    1.5
-   ],
-   [
-    "cond:relative energy deficiency in sport",
-    1.6
-   ]
-  ],
-  "helps": [
-   "balance",
-   "posture"
-  ],
-  "ev": "moderate",
-  "src": [
-   [
-    "An Injury Prevention Program for Professional Ballet: A Randomized Controlled Investigation, 2020",
-    "https://pubmed.ncbi.nlm.nih.gov/32782904/"
-   ],
-   [
-    "Risk Factors for Lower-Extremity Injuries in Female Ballet Dancers: A Systematic Review, 2021",
-    "https://pubmed.ncbi.nlm.nih.gov/30589745/"
-   ],
-   [
-    "2023 International Olympic Committee's (IOC) consensus statement on Relative Energy Deficiency in Sport (REDs), 2023",
-    "https://pubmed.ncbi.nlm.nih.gov/37752011/"
-   ]
-  ]
- },
- {
-  "id": "g_hike_day",
-  "n": "Hike all day with a pack",
-  "group": "sport",
-  "scope": [
-   "mus:vastus_lateralis",
-   "mus:vastus_medialis",
-   "mus:vastus_intermedius",
-   "mus:rectus_femoris",
-   "mus:soleus",
-   "mus:medial_head_of_gastrocnemius",
-   "mus:lateral_head_of_gastrocnemius",
-   "mus:gluteus_maximus",
-   "mus:iliocostalis_lumborum",
-   "mus:longissimus_thoracis",
-   "mus:multifidus_lumborum",
-   "mus:quadratus_lumborum",
-   "org:heart"
-  ],
-  "for": "walkers who manage 2 hours",
-  "needs": [
-   [
-    "a.base",
-    2,
-    1.0
-   ],
-   [
-    "e.legs",
-    3,
-    0.8
-   ],
-   [
-    "s.calf",
-    2,
-    0.5
-   ],
-   [
-    "e.carry",
-    2,
-    0.5
-   ],
-   [
-    "b.moving",
-    2,
-    0.6
-   ],
-   [
-    "s.kneeext",
-    2,
-    0.6
-   ]
-  ],
-  "sign": "6 hours, 600 meters up and down, 8 kg on the back",
-  "weeks": [
-   6,
-   16
-  ],
-  "path": [
-   {
-    "n": "Longer walks",
-    "aim": "2 walks of 45 minutes, 1 of 90",
-    "weeks": 3,
-    "ex": [
-     "step_up",
-     "calf_raise",
-     "walk"
-    ]
-   },
-   {
-    "n": "Hills and weight",
-    "aim": "Add 3 to 8 kg and stairs or hills, 2 leg days",
-    "weeks": 5,
-    "ex": [
-     "step_down",
-     "split_squat",
-     "single_leg_calf_raise",
-     "suitcase_carry"
-    ]
-   },
-   {
-    "n": "Long day",
-    "aim": "3, 4, then 5 hours, every second weekend",
-    "weeks": 5,
-    "ex": [
-     "step_down",
-     "lunge",
-     "wall_sit",
-     "walk"
-    ]
-   }
-  ],
-  "dose": "1 long walk, 1 hill walk, 2 short strength days",
-  "mistakes": [
-   "Training only uphill. Downhill makes the soreness",
-   "New boots on the big day"
-  ],
-  "stirs": [
-   [
-    "cond:patellofemoral pain",
-    1.5
-   ],
-   [
-    "cond:foot blisters",
-    2
-   ],
-   [
-    "cond:lateral ankle sprain",
-    1.5
-   ],
-   [
-    "cond:plantar heel pain",
-    1.3
-   ]
-  ],
-  "helps": [
-   "heart, legs and head"
-  ],
-  "ev": "moderate",
-  "src": [
-   [
-    "A systematic review of the effects of physical training on load carriage performance, 2012",
-    "https://pubmed.ncbi.nlm.nih.gov/22130400/"
-   ],
-   [
-    "Spending at least 120 minutes a week in nature is associated with good health and wellbeing, 2019",
-    "https://pubmed.ncbi.nlm.nih.gov/31197192/"
-   ]
-  ]
- },
- {
-  "id": "g_trek_week",
-  "n": "Walk a hut tour or pilgrim path for a week",
-  "group": "sport",
-  "scope": [
-   "mus:vastus_lateralis",
-   "mus:vastus_medialis",
-   "mus:vastus_intermedius",
-   "mus:rectus_femoris",
-   "mus:soleus",
-   "mus:medial_head_of_gastrocnemius",
-   "mus:lateral_head_of_gastrocnemius",
-   "mus:gluteus_maximus",
-   "mus:iliocostalis_lumborum",
-   "mus:longissimus_thoracis",
-   "mus:multifidus_lumborum",
-   "mus:quadratus_lumborum",
-   "mus:abductor_hallucis",
-   "mus:flexor_digitorum_brevis",
-   "mus:flexor_hallucis_longus",
-   "org:heart"
-  ],
-  "for": "hikers who can do one full day",
-  "needs": [
-   [
-    "a.base",
-    3,
-    1.0
-   ],
-   [
-    "e.legs",
-    3,
-    0.9
-   ],
-   [
-    "e.carry",
-    3,
-    0.6
-   ],
-   [
-    "s.footarch",
-    2,
-    0.4
-   ],
-   [
-    "t.achilles",
-    2,
-    0.5
-   ],
-   [
-    "r.fuel",
-    2,
-    0.5
-   ]
-  ],
-  "sign": "20 km a day, 6 days in a row, feet and knees fine",
-  "weeks": [
-   10,
-   24
-  ],
-  "path": [
-   {
-    "n": "Base",
-    "aim": "4 walks a week, 25 km in all",
-    "weeks": 4,
-    "ex": [
-     "walk",
-     "step_up",
-     "calf_raise",
-     "short_foot"
-    ]
-   },
-   {
-    "n": "Pack on",
-    "aim": "Up to 40 km a week with your pack at trip weight",
-    "weeks": 6,
-    "ex": [
-     "step_down",
-     "split_squat",
-     "farmer_carry",
-     "single_leg_calf_raise"
-    ]
-   },
-   {
-    "n": "Back to back",
-    "aim": "2 long days in a row, twice, then an easy week",
-    "weeks": 4,
-    "ex": [
-     "walk",
-     "lunge",
-     "calf_stretch",
-     "roll_calf"
-    ]
-   }
-  ],
-  "dose": "4 to 5 days a week, 2 of them with weight",
-  "mistakes": [
-   "A pack over a fifth of your weight",
-   "No back-to-back days before the trip"
-  ],
-  "stirs": [
-   [
-    "cond:foot blisters",
-    2.5
-   ],
-   [
-    "cond:achilles tendinopathy",
-    1.6
-   ],
-   [
-    "cond:bone stress injury",
-    1.4
-   ],
-   [
-    "cond:metatarsalgia",
-    1.6
-   ],
-   [
-    "cond:patellofemoral pain",
-    1.4
-   ]
-  ],
-  "helps": [
-   "head space",
-   "staying power"
-  ],
-  "ev": "weak",
-  "src": [
-   [
-    "A systematic review of the effects of physical training on load carriage performance, 2012",
-    "https://pubmed.ncbi.nlm.nih.gov/22130400/"
-   ],
-   [
-    "Effects of frequency, intensity, duration and volume of walking interventions on CVD risk factors: a systematic review and meta-regression analysis of randomised controlled trials among inactive healthy adults, 2018",
-    "https://pubmed.ncbi.nlm.nih.gov/29858464/"
-   ]
-  ]
- },
- {
-  "id": "g_rugby_ready",
-  "n": "Be ready for contact in rugby or American football",
-  "group": "sport",
-  "scope": [
-   "mus:longus_colli",
-   "mus:longus_capitis",
-   "mus:splenius_capitis",
-   "mus:sternocleidomastoid",
-   "mus:clavicular_part_of_deltoid",
-   "mus:acromial_part_of_deltoid",
-   "mus:scapular_spinal_part_of_deltoid",
-   "mus:vastus_lateralis",
-   "mus:vastus_medialis",
-   "mus:vastus_intermedius",
-   "mus:rectus_femoris",
-   "mus:long_head_of_biceps_femoris",
-   "mus:short_head_of_biceps_femoris",
-   "mus:semitendinosus",
-   "mus:semimembranosus",
-   "mus:gluteus_maximus",
-   "mus:serratus_anterior",
-   "mus:descending_part_of_trapezius",
-   "mus:transverse_part_of_trapezius",
-   "mus:ascending_part_of_trapezius",
-   "mus:rhomboid_major",
-   "mus:rhomboid_minor"
-  ],
-  "for": "adult players",
-  "needs": [
-   [
-    "s.neck",
-    3,
-    0.8
-   ],
-   [
-    "s.kneeflex",
-    3,
-    0.7
-   ],
-   [
-    "s.push",
-    3,
-    0.6
-   ],
-   [
-    "s.row",
-    3,
-    0.5
-   ],
-   [
-    "p.sprint",
-    3,
-    0.6
-   ],
-   [
-    "a.anaerobic",
-    3,
-    0.6
-   ],
-   [
-    "t.cufftendon",
-    3,
-    0.5
-   ]
-  ],
-  "sign": "Full training week in, neck and shoulders calm",
-  "weeks": [
-   8,
-   16
-  ],
-  "path": [
-   {
-    "n": "Strength",
-    "aim": "3 days, 3 to 4 sets of 6 to 8",
-    "weeks": 5,
-    "ex": [
-     "squat",
-     "bench_press",
-     "inverted_row",
-     "nordic_curl",
-     "neck_tilt"
-    ]
-   },
-   {
-    "n": "Power and running",
-    "aim": "Sprints and jumps, 2 days",
-    "weeks": 4,
-    "ex": [
-     "jump_squat",
-     "kettlebell_swing",
-     "copenhagen",
-     "farmer_carry"
-    ]
-   },
-   {
-    "n": "Contact step by step",
-    "aim": "Bags, then half speed, then full tackles",
-    "weeks": 3,
-    "ex": [
-     "push_up",
-     "pull_up",
-     "side_plank",
-     "single_leg_deadlift"
-    ]
-   }
-  ],
-  "dose": "3 gym days before the season, 2 in it, movement warm-up each time",
-  "mistakes": [
-   "Tackling with the head down",
-   "Playing on after a knock to the head"
-  ],
-  "stirs": [
-   [
-    "cond:concussion",
-    2.5
-   ],
-   [
-    "cond:shoulder instability",
-    2
-   ],
-   [
-    "cond:hamstring strain",
-    1.8
-   ],
-   [
-    "cond:cervical radiculopathy",
-    1.3
-   ]
-  ],
-  "helps": [
-   "strength and speed"
-  ],
-  "ev": "strong",
-  "src": [
-   [
-    "Efficacy of a movement control injury prevention programme in adult men's community rugby union: a cluster randomised controlled trial, 2018",
-    "https://pubmed.ncbi.nlm.nih.gov/29055883/"
-   ],
-   [
-    "A Systematic Review of Strength and Conditioning Protocols for Improving Neck Strength and Reducing Concussion Incidence and Impact Injury Risk in Collision Sports; Is There Evidence?, 2021",
-    "https://pubmed.ncbi.nlm.nih.gov/33462169/"
-   ],
-   [
-    "Consensus statement on concussion in sport: the 6th International Conference on Concussion in Sport-Amsterdam, October 2022, 2023",
-    "https://pubmed.ncbi.nlm.nih.gov/37316210/"
-   ]
-  ]
- },
- {
-  "id": "g_surf_ready",
-  "n": "Be fit for a surf week",
-  "group": "sport",
-  "scope": [
-   "mus:clavicular_part_of_deltoid",
-   "mus:acromial_part_of_deltoid",
-   "mus:scapular_spinal_part_of_deltoid",
-   "mus:latissimus_dorsi",
-   "mus:teres_major",
-   "mus:long_head_of_triceps_brachii",
-   "mus:lateral_head_of_triceps_brachii",
-   "mus:medial_head_of_triceps_brachii",
-   "mus:iliocostalis_lumborum",
-   "mus:longissimus_thoracis",
-   "mus:multifidus_lumborum",
-   "mus:quadratus_lumborum",
-   "mus:gluteus_maximus",
-   "jnt:thoracic"
-  ],
-  "for": "surfers and beginners who can swim well",
-  "needs": [
-   [
-    "e.arms",
-    2,
-    0.9
-   ],
-   [
-    "s.push",
-    2,
-    0.6
-   ],
-   [
-    "m.thorext",
-    2,
-    0.6
-   ],
-   [
-    "s.trunkext",
-    2,
-    0.6
-   ],
-   [
-    "b.moving",
-    2,
-    0.6
-   ],
-   [
-    "s.cuffout",
-    2,
-    0.5
-   ]
-  ],
-  "sign": "Two sessions a day for 4 days, shoulders and back fine",
-  "weeks": [
-   5,
-   12
-  ],
-  "path": [
-   {
-    "n": "Paddle base",
-    "aim": "2 days, 3 sets of 15, plus 2 swims",
-    "weeks": 3,
-    "ex": [
-     "band_pulldown",
-     "band_turnout",
-     "back_extension",
-     "push_up_incline"
-    ]
-   },
-   {
-    "n": "Pop-up",
-    "aim": "Fast push-up to stance, 5 sets of 5",
-    "weeks": 4,
-    "ex": [
-     "push_up",
-     "burpee",
-     "cobra",
-     "side_lunge"
-    ]
-   },
-   {
-    "n": "Long sessions",
-    "aim": "Swim or paddle 30 to 45 minutes, twice a week",
-    "weeks": 3,
-    "ex": [
-     "prone_y",
-     "burpee",
-     "cossack_squat",
-     "open_book"
-    ]
-   }
-  ],
-  "dose": "2 strength and 2 swim days a week",
-  "mistakes": [
-   "No swim practice",
-   "Paddling with a craned neck for hours"
-  ],
-  "stirs": [
-   [
-    "cond:rotator cuff tendinopathy",
-    1.6
-   ],
-   [
-    "cond:neck pain",
-    1.4
-   ],
-   [
-    "cond:low back pain",
-    1.4
-   ]
-  ],
-  "helps": [
-   "swimming, balance"
-  ],
-  "ev": "expert",
-  "src": [
-   [
-    "Risk Factors of Overuse Shoulder Injuries in Overhead Athletes: A Systematic Review, 2020",
-    "https://pubmed.ncbi.nlm.nih.gov/32758080/"
-   ],
-   [
-    "An Updated Review of the Epidemiology of Swimming Injuries, 2021",
-    "https://pubmed.ncbi.nlm.nih.gov/33010194/"
-   ]
-  ]
- }
+{
+"id": "g_swim_faster",
+"n": "Swim faster over 100 to 400 meters",
+"group": "sport",
+"scope": [
+"mus:latissimus_dorsi",
+"mus:teres_major",
+"mus:sternocostal_head_of_pectoralis_major",
+"mus:clavicular_head_of_pectoralis_major",
+"mus:long_head_of_triceps_brachii",
+"mus:lateral_head_of_triceps_brachii",
+"mus:medial_head_of_triceps_brachii",
+"mus:supraspinatus",
+"mus:infraspinatus",
+"mus:teres_minor",
+"mus:subscapularis",
+"mus:vastus_lateralis",
+"mus:vastus_medialis",
+"mus:vastus_intermedius",
+"mus:rectus_femoris",
+"mus:soleus",
+"mus:medial_head_of_gastrocnemius",
+"mus:lateral_head_of_gastrocnemius"
+],
+"for": "swimmers with a sound stroke",
+"needs": [
+[
+"s.pull",
+3,
+0.8
+],
+[
+"a.max",
+3,
+0.7
+],
+[
+"e.arms",
+3,
+0.7
+],
+[
+"p.jump",
+2,
+0.4
+],
+[
+"m.overhead",
+3,
+0.5
+],
+[
+"s.cuffout",
+2,
+0.5
+],
+[
+"t.cufftendon",
+3,
+0.5
+]
+],
+"sign": "Best time down by 2 to 4%",
+"weeks": [
+8,
+20
+],
+"path": [
+{
+"n": "Strength on land",
+"aim": "2 days, 3 sets of 5 to 8",
+"weeks": 4,
+"ex": [
+"pull_up",
+"band_pulldown",
+"bench_press",
+"squat",
+"band_turnout"
+],
+"main": "all",
+"wk": 2
+},
+{
+"n": "Speed in water",
+"aim": "Short fast bits, 8 to 16 times 25 to 50 meters, twice a week",
+"weeks": 6,
+"ex": [
+"pull_up",
+"jump_squat",
+"plank",
+"prone_y"
+],
+"main": [],
+"do": "Swim",
+"like": [
+"band_pulldown",
+"prone_y"
+],
+"wk": 2
+},
+{
+"n": "Race pace",
+"aim": "Broken race sets, less volume in the last 2 weeks",
+"weeks": 4,
+"ex": [
+"band_pulldown",
+"jump_squat",
+"face_pull"
+],
+"main": [],
+"do": "Swim",
+"like": [
+"band_pulldown",
+"prone_y"
+],
+"wk": 2
+}
+],
+"dose": "3 to 5 swims, 2 strength days",
+"mistakes": [
+"Paddles with a sore shoulder",
+"A sudden jump in meters"
+],
+"stirs": [
+[
+"cond:rotator cuff tendinopathy",
+2
+],
+[
+"cond:subacromial shoulder pain",
+2
+],
+[
+"cond:low back pain",
+1.2
+]
+],
+"helps": [
+"pulling strength"
+],
+"ev": "moderate",
+"src": [
+[
+"Nonspecific Resistance Training and Swimming Performance: Strength or Power? A Systematic Review, 2022",
+"https://pubmed.ncbi.nlm.nih.gov/32149877/"
+],
+[
+"Swim-Specific Resistance Training: A Systematic Review, 2019",
+"https://pubmed.ncbi.nlm.nih.gov/31343554/"
+],
+[
+"Risk Factors of Overuse Shoulder Injuries in Overhead Athletes: A Systematic Review, 2020",
+"https://pubmed.ncbi.nlm.nih.gov/32758080/"
+]
+]
+},
+{
+"id": "g_cycle_100",
+"n": "Ride 100 km in a day",
+"group": "sport",
+"scope": [
+"mus:vastus_lateralis",
+"mus:vastus_medialis",
+"mus:vastus_intermedius",
+"mus:rectus_femoris",
+"mus:gluteus_maximus",
+"mus:long_head_of_biceps_femoris",
+"mus:short_head_of_biceps_femoris",
+"mus:semitendinosus",
+"mus:semimembranosus",
+"mus:iliocostalis_lumborum",
+"mus:longissimus_thoracis",
+"mus:multifidus_lumborum",
+"mus:quadratus_lumborum",
+"org:heart"
+],
+"for": "riders who can do 30 km",
+"needs": [
+[
+"a.base",
+3,
+1
+],
+[
+"e.legs",
+3,
+0.8
+],
+[
+"s.trunkext",
+2,
+0.5
+],
+[
+"s.neck",
+2,
+0.3
+],
+[
+"r.fuel",
+3,
+0.5
+],
+[
+"s.grip",
+1,
+0.2
+]
+],
+"sign": "100 km, eating on the way, fine to walk the next day",
+"weeks": [
+8,
+20
+],
+"path": [
+{
+"n": "Steady",
+"aim": "2 rides of 1 hour, 1 of 2 hours",
+"weeks": 4,
+"ex": [
+"split_squat",
+"glute_bridge",
+"bird_dog"
+],
+"main": [],
+"do": "Ride",
+"like": [
+"step_up"
+],
+"wk": 3
+},
+{
+"n": "Longer",
+"aim": "Weekend ride up by about 10 km each week, every 4th week easier",
+"weeks": 8,
+"ex": [
+"squat",
+"plank",
+"hip_flexor_stretch",
+"chin_tuck"
+],
+"main": [],
+"do": "Ride",
+"like": [
+"step_up"
+],
+"wk": 1
+},
+{
+"n": "Taper and ride",
+"aim": "Half the volume in the last week",
+"weeks": 1,
+"ex": [
+"walk",
+"couch_stretch",
+"cat_camel"
+],
+"main": [],
+"do": "Ride",
+"like": [
+"step_up"
+],
+"taper": 1,
+"wk": 2
+}
+],
+"dose": "3 rides a week, one long",
+"mistakes": [
+"Not eating until hungry",
+"A new saddle or shoes on the day"
+],
+"stirs": [
+[
+"cond:patellofemoral pain",
+1.6
+],
+[
+"cond:iliotibial band syndrome",
+1.4
+],
+[
+"cond:low back pain",
+1.4
+],
+[
+"cond:neck pain",
+1.4
+],
+[
+"cond:cubital tunnel syndrome",
+1.3
+]
+],
+"helps": [
+"heart fitness"
+],
+"ev": "weak",
+"src": [
+[
+"Pain and body position on the bicycle in competitive and recreational road cyclists: A retrospective study, 2023",
+"https://pubmed.ncbi.nlm.nih.gov/34142644/"
+],
+[
+"Cycling injuries of the lower extremity, 2007",
+"https://pubmed.ncbi.nlm.nih.gov/18063715/"
+],
+[
+"Effects of tapering on performance: a meta-analysis, 2007",
+"https://pubmed.ncbi.nlm.nih.gov/17762369/"
+]
+],
+"up": "g_cycle_hills"
+},
+{
+"id": "g_cycle_hills",
+"n": "Ride uphill faster",
+"group": "sport",
+"scope": [
+"mus:vastus_lateralis",
+"mus:vastus_medialis",
+"mus:vastus_intermedius",
+"mus:rectus_femoris",
+"mus:gluteus_maximus",
+"mus:soleus",
+"mus:medial_head_of_gastrocnemius",
+"mus:lateral_head_of_gastrocnemius",
+"org:heart"
+],
+"for": "regular riders",
+"needs": [
+[
+"a.max",
+3,
+1
+],
+[
+"s.kneeext",
+3,
+0.6
+],
+[
+"s.hipext",
+3,
+0.5
+],
+[
+"a.base",
+3,
+0.6
+],
+[
+"c.fat",
+3,
+0.3
+]
+],
+"sign": "Your test hill 5 to 8% faster",
+"weeks": [
+8,
+16
+],
+"path": [
+{
+"n": "Heavy legs",
+"aim": "2 days, 4 sets of 5 to 8",
+"weeks": 4,
+"ex": [
+"squat",
+"split_squat",
+"single_leg_calf_raise",
+"romanian_deadlift"
+],
+"main": "all",
+"wk": 2
+},
+{
+"n": "Long pushes",
+"aim": "4 times 5 to 8 minutes uphill, hard but even, once a week",
+"weeks": 4,
+"ex": [
+"squat",
+"single_leg_bridge",
+"plank"
+],
+"main": [],
+"do": "Ride",
+"like": [
+"step_up",
+"squat"
+],
+"wk": 1
+},
+{
+"n": "Hard pushes",
+"aim": "5 times 3 to 4 minutes, twice a week, 1 strength day kept",
+"weeks": 4,
+"ex": [
+"split_squat",
+"hip_thrust",
+"hip_flexor_stretch"
+],
+"main": [],
+"do": "Ride",
+"like": [
+"step_up",
+"squat"
+],
+"wk": 2
+}
+],
+"dose": "3 to 4 rides, 1 to 2 of them hard",
+"mistakes": [
+"Every ride half hard",
+"Dropping weights in the season"
+],
+"stirs": [
+[
+"cond:patellofemoral pain",
+1.5
+],
+[
+"cond:low back pain",
+1.3
+],
+[
+"cond:quadriceps tendinopathy",
+1.3
+]
+],
+"helps": [
+"top cardio"
+],
+"ev": "strong",
+"src": [
+[
+"In-season strength maintenance training increases well-trained cyclists' performance, 2010",
+"https://pubmed.ncbi.nlm.nih.gov/20799042/"
+],
+[
+"Comparison of Short-Sprint and Heavy Strength Training on Cycling Performance, 2019",
+"https://pubmed.ncbi.nlm.nih.gov/31555153/"
+],
+[
+"Aerobic high-intensity intervals improve VO2max more than moderate training, 2007",
+"https://pubmed.ncbi.nlm.nih.gov/17414804/"
+]
+]
+},
+{
+"id": "g_tri_sprint",
+"n": "Finish my first sprint triathlon",
+"group": "sport",
+"scope": [
+"org:heart",
+"mus:vastus_lateralis",
+"mus:vastus_medialis",
+"mus:vastus_intermedius",
+"mus:rectus_femoris",
+"mus:soleus",
+"mus:medial_head_of_gastrocnemius",
+"mus:lateral_head_of_gastrocnemius",
+"mus:gluteus_maximus",
+"mus:latissimus_dorsi",
+"mus:teres_major",
+"mus:supraspinatus",
+"mus:infraspinatus",
+"mus:teres_minor",
+"mus:subscapularis"
+],
+"for": "people who can swim 200 meters, ride 20 minutes and jog 10 minutes",
+"needs": [
+[
+"a.base",
+3,
+1
+],
+[
+"e.legs",
+2,
+0.7
+],
+[
+"e.arms",
+2,
+0.5
+],
+[
+"s.calf",
+2,
+0.5
+],
+[
+"k.run",
+2,
+0.4
+],
+[
+"r.fuel",
+2,
+0.4
+]
+],
+"sign": "750 m swim, 20 km ride, 5 km run, with a smile",
+"weeks": [
+10,
+24
+],
+"path": [
+{
+"n": "Learn all three",
+"aim": "2 short sessions each per week, all easy",
+"weeks": 5,
+"ex": [
+"run",
+"band_row",
+"single_leg_calf_raise",
+"plank"
+],
+"main": [],
+"do": "Swim, ride and run",
+"like": [
+"run",
+"band_pulldown"
+],
+"amt": {
+"run": [
+1,
+20,
+30
+]
+},
+"wk": 4
+},
+{
+"n": "Join them",
+"aim": "One ride with 10 minutes of running after it, weekly",
+"weeks": 6,
+"ex": [
+"run",
+"split_squat",
+"band_turnout",
+"step_down"
+],
+"main": [],
+"do": "On the bike and on foot",
+"like": [
+"run",
+"step_up"
+],
+"amt": {
+"run": [
+1,
+20,
+30
+]
+},
+"wk": 1
+},
+{
+"n": "Practise",
+"aim": "One open water swim with others, one short full practice",
+"weeks": 3,
+"ex": [
+"run",
+"glute_bridge",
+"lat_stretch"
+],
+"main": [],
+"do": "Before the race",
+"like": [
+"run",
+"band_pulldown"
+],
+"amt": {
+"run": [
+1,
+20,
+30
+]
+},
+"wk": 1
+}
+],
+"dose": "5 to 6 short sessions a week, one full rest day",
+"mistakes": [
+"Hard runs on tired legs",
+"No open water practice",
+"Always the sport you already like"
+],
+"stirs": [
+[
+"cond:running-related injury",
+1.6
+],
+[
+"cond:achilles tendinopathy",
+1.5
+],
+[
+"cond:rotator cuff tendinopathy",
+1.4
+],
+[
+"cond:patellofemoral pain",
+1.4
+]
+],
+"helps": [
+"all-round fitness"
+],
+"ev": "weak",
+"src": [
+[
+"Injury and illness in short-course triathletes: A systematic review, 2024",
+"https://pubmed.ncbi.nlm.nih.gov/36898525/"
+],
+[
+"World Health Organization 2020 guidelines on physical activity and sedentary behaviour, 2020",
+"https://pubmed.ncbi.nlm.nih.gov/33239350/"
+]
+],
+"gap": "The runs and the strength are in this plan, the swims and rides are not. For a race date, follow a plan of a triathlon club."
+},
+{
+"id": "g_row_2k",
+"n": "Row 2,000 meters faster",
+"group": "sport",
+"scope": [
+"mus:iliocostalis_lumborum",
+"mus:longissimus_thoracis",
+"mus:multifidus_lumborum",
+"mus:quadratus_lumborum",
+"mus:vastus_lateralis",
+"mus:vastus_medialis",
+"mus:vastus_intermedius",
+"mus:rectus_femoris",
+"mus:gluteus_maximus",
+"mus:latissimus_dorsi",
+"mus:teres_major",
+"org:heart"
+],
+"for": "people who row on the water or on a machine",
+"needs": [
+[
+"a.max",
+3,
+0.9
+],
+[
+"e.trunk",
+3,
+0.7
+],
+[
+"s.row",
+3,
+0.6
+],
+[
+"s.hipext",
+3,
+0.6
+],
+[
+"a.anaerobic",
+3,
+0.7
+],
+[
+"k.hinge",
+3,
+0.5
+]
+],
+"sign": "5 to 10 seconds off your 2,000 meters",
+"weeks": [
+6,
+16
+],
+"path": [
+{
+"n": "Easy meters and hinge",
+"aim": "3 easy rows of 30 minutes, 2 strength days",
+"weeks": 4,
+"ex": [
+"deadlift",
+"one_arm_row",
+"squat",
+"back_extension",
+"plank"
+],
+"main": [],
+"do": "Row",
+"like": [
+"band_row",
+"deadlift"
+],
+"wk": 3
+},
+{
+"n": "Power",
+"aim": "4 to 5 times 1,000 meters, long rests, weekly",
+"weeks": 5,
+"ex": [
+"deadlift",
+"inverted_row",
+"kettlebell_swing",
+"dead_bug"
+],
+"main": [],
+"do": "Row",
+"like": [
+"band_row",
+"deadlift"
+],
+"wk": 1
+},
+{
+"n": "Race pace",
+"aim": "6 times 500 meters, then rest and test",
+"weeks": 3,
+"ex": [
+"romanian_deadlift",
+"side_plank",
+"hamstring_stretch"
+],
+"main": [],
+"do": "Row",
+"like": [
+"band_row",
+"deadlift"
+],
+"wk": 2
+}
+],
+"dose": "4 rows a week, one or two hard",
+"mistakes": [
+"Rounding hard at the catch when tired",
+"Long machine sessions from day one"
+],
+"stirs": [
+[
+"cond:low back pain",
+2
+],
+[
+"cond:rib stress injury",
+1.8
+],
+[
+"cond:patellofemoral pain",
+1.2
+]
+],
+"helps": [
+"back and leg strength",
+"heart fitness"
+],
+"ev": "moderate",
+"src": [
+[
+"2021 consensus statement for preventing and managing low back pain in elite and subelite adult rowers, 2021",
+"https://pubmed.ncbi.nlm.nih.gov/33685861/"
+],
+[
+"Aerobic high-intensity intervals improve VO2max more than moderate training, 2007",
+"https://pubmed.ncbi.nlm.nih.gov/17414804/"
+]
+]
+},
+{
+"id": "g_martial_rounds",
+"n": "Last all rounds in martial arts",
+"group": "sport",
+"scope": [
+"org:heart",
+"mus:vastus_lateralis",
+"mus:vastus_medialis",
+"mus:vastus_intermedius",
+"mus:rectus_femoris",
+"mus:gluteus_maximus",
+"mus:rectus_abdominis",
+"mus:external_abdominal_oblique",
+"mus:internal_abdominal_oblique",
+"mus:transversus_abdominis",
+"mus:clavicular_part_of_deltoid",
+"mus:acromial_part_of_deltoid",
+"mus:scapular_spinal_part_of_deltoid",
+"mus:longus_colli",
+"mus:longus_capitis",
+"mus:splenius_capitis",
+"mus:sternocleidomastoid"
+],
+"for": "people who train boxing, kickboxing, karate or mixed styles",
+"needs": [
+[
+"a.anaerobic",
+3,
+1
+],
+[
+"a.max",
+3,
+0.8
+],
+[
+"e.arms",
+3,
+0.6
+],
+[
+"s.trunkrot",
+2,
+0.5
+],
+[
+"s.neck",
+2,
+0.4
+],
+[
+"s.wrist",
+2,
+0.4
+],
+[
+"r.fuel",
+2,
+0.4
+]
+],
+"sign": "Three rounds of 3 minutes, last round as sharp as the first",
+"weeks": [
+6,
+14
+],
+"path": [
+{
+"n": "Base",
+"aim": "2 easy runs or skips of 25 minutes, 2 strength days",
+"weeks": 4,
+"ex": [
+"rope_skip",
+"push_up",
+"squat",
+"inverted_row",
+"pallof_press"
+],
+"main": "all",
+"wk": 3
+},
+{
+"n": "Hard bursts",
+"aim": "8 times 30 seconds flat out, 2 minutes easy, twice a week",
+"weeks": 4,
+"ex": [
+"burpee",
+"mountain_climber",
+"jump_squat",
+"plank"
+],
+"main": [],
+"do": "On the bag, the rope or the bike",
+"like": [
+"burpee",
+"jump_squat"
+],
+"wk": 2
+},
+{
+"n": "Round work",
+"aim": "Bag or pad rounds, 1 minute rest",
+"weeks": 3,
+"ex": [
+"push_up",
+"kettlebell_swing",
+"side_plank",
+"chin_tuck"
+],
+"main": [],
+"do": "On the bag or pads",
+"like": [
+"push_up",
+"jump_squat"
+],
+"wk": 2
+}
+],
+"dose": "2 bursts a week next to technique",
+"mistakes": [
+"Hard sparring each week",
+"Cutting water to make weight",
+"Going on after a knock to the head"
+],
+"stirs": [
+[
+"cond:wrist sprain or overload",
+1.6
+],
+[
+"cond:rotator cuff tendinopathy",
+1.3
+],
+[
+"cond:concussion",
+2
+],
+[
+"cond:low back pain",
+1.2
+]
+],
+"helps": [
+"heart fitness",
+"staying calm under pressure"
+],
+"ev": "moderate",
+"src": [
+[
+"Effects of High-Intensity Interval Training in Combat Sports: A Systematic Review with Meta-Analysis, 2020",
+"https://pubmed.ncbi.nlm.nih.gov/31904713/"
+],
+[
+"Consensus statement on concussion in sport: the 6th International Conference on Concussion in Sport-Amsterdam, October 2022, 2023",
+"https://pubmed.ncbi.nlm.nih.gov/37316210/"
+],
+[
+"A Systematic Review with Meta-Analysis on the Effects of Plyometric-Jump Training on the Physical Fitness of Combat Sport Athletes, 2023",
+"https://pubmed.ncbi.nlm.nih.gov/36828318/"
+]
+]
+},
+{
+"id": "g_grappling_strong",
+"n": "Get strong for judo, wrestling or jiu-jitsu",
+"group": "sport",
+"scope": [
+"mus:flexor_digitorum_profundus",
+"mus:humero_ulnar_head_of_flexor_digitorum_superficialis",
+"mus:flexor_pollicis_longus",
+"mus:latissimus_dorsi",
+"mus:teres_major",
+"mus:iliocostalis_lumborum",
+"mus:longissimus_thoracis",
+"mus:multifidus_lumborum",
+"mus:quadratus_lumborum",
+"mus:longus_colli",
+"mus:longus_capitis",
+"mus:splenius_capitis",
+"mus:sternocleidomastoid",
+"mus:gluteus_maximus",
+"mus:adductor_longus",
+"mus:adductor_brevis",
+"mus:adductor_magnus",
+"mus:gracilis",
+"mus:pectineus"
+],
+"for": "people who grapple",
+"needs": [
+[
+"s.grip",
+3,
+0.8
+],
+[
+"s.neck",
+3,
+0.7
+],
+[
+"s.row",
+3,
+0.7
+],
+[
+"s.hipext",
+3,
+0.6
+],
+[
+"s.hipadd",
+2,
+0.4
+],
+[
+"s.trunkrot",
+3,
+0.5
+],
+[
+"m.hipout",
+2,
+0.4
+]
+],
+"sign": "You hold grips to the end of the last round, neck and back calm",
+"weeks": [
+8,
+18
+],
+"path": [
+{
+"n": "Base",
+"aim": "2 days, 3 sets of 8 to 10",
+"weeks": 4,
+"ex": [
+"deadlift",
+"inverted_row",
+"squat",
+"neck_tilt",
+"farmer_carry"
+],
+"main": "all",
+"wk": 2
+},
+{
+"n": "Strong holds",
+"aim": "Heavy sets of 5, holds of 20 to 40 seconds",
+"weeks": 5,
+"ex": [
+"pull_up",
+"dead_hang",
+"hip_thrust",
+"copenhagen",
+"suitcase_carry"
+],
+"main": "all"
+},
+{
+"n": "Fast",
+"aim": "Quick lifts and bursts, less volume",
+"weeks": 3,
+"ex": [
+"kettlebell_swing",
+"jump_squat",
+"pull_up",
+"burpee"
+],
+"main": "all"
+}
+],
+"dose": "2 strength days next to mat days",
+"mistakes": [
+"No neck work",
+"Not tapping early"
+],
+"stirs": [
+[
+"cond:neck pain",
+1.6
+],
+[
+"cond:trigger finger",
+1.2
+],
+[
+"cond:meniscus tear",
+1.5
+],
+[
+"cond:acromioclavicular joint pain",
+1.5
+],
+[
+"cond:low back pain",
+1.3
+]
+],
+"helps": [
+"whole body strength"
+],
+"ev": "weak",
+"src": [
+[
+"A Systematic Review of Strength and Conditioning Protocols for Improving Neck Strength and Reducing Concussion Incidence and Impact Injury Risk in Collision Sports; Is There Evidence?, 2021",
+"https://pubmed.ncbi.nlm.nih.gov/33462169/"
+],
+[
+"A Systematic Review with Meta-Analysis on the Effects of Plyometric-Jump Training on the Physical Fitness of Combat Sport Athletes, 2023",
+"https://pubmed.ncbi.nlm.nih.gov/36828318/"
+],
+[
+"Resistance training prescription for muscle strength and hypertrophy in healthy adults: a systematic review and Bayesian network meta-analysis, 2023",
+"https://pubmed.ncbi.nlm.nih.gov/37414459/"
+]
+]
+},
+{
+"id": "g_dance_strong",
+"n": "Dance longer with strong feet and hips",
+"group": "sport",
+"scope": [
+"mus:soleus",
+"mus:medial_head_of_gastrocnemius",
+"mus:lateral_head_of_gastrocnemius",
+"mus:abductor_hallucis",
+"mus:flexor_digitorum_brevis",
+"mus:flexor_hallucis_longus",
+"mus:piriformis",
+"mus:obturator_internus",
+"mus:quadratus_femoris",
+"mus:gluteus_medius",
+"mus:gluteus_minimus",
+"mus:gluteus_maximus",
+"mus:psoas_major",
+"mus:iliacus",
+"mus:rectus_femoris"
+],
+"for": "dancers of any style, from social to ballet",
+"needs": [
+[
+"s.calf",
+3,
+0.9
+],
+[
+"s.footarch",
+3,
+0.6
+],
+[
+"s.hiprot",
+2,
+0.6
+],
+[
+"m.hipout",
+3,
+0.5
+],
+[
+"s.hipabd",
+2,
+0.5
+],
+[
+"e.trunk",
+2,
+0.5
+],
+[
+"b.single",
+3,
+0.6
+],
+[
+"r.fuel",
+3,
+0.5
+]
+],
+"sign": "A full class and evening on your feet, no pain in ankles or hips",
+"weeks": [
+6,
+16
+],
+"path": [
+{
+"n": "Feet and hips",
+"aim": "3 days, 3 sets of 12 to 15",
+"weeks": 4,
+"ex": [
+"calf_raise",
+"short_foot",
+"clamshell",
+"side_leg_raise",
+"balance"
+],
+"main": "all",
+"wk": 3
+},
+{
+"n": "One leg",
+"aim": "3 sets of 10 to 15, slow",
+"weeks": 5,
+"ex": [
+"single_leg_calf_raise",
+"single_leg_deadlift",
+"copenhagen",
+"side_plank",
+"cossack_squat"
+],
+"main": "all"
+},
+{
+"n": "Jumps and length",
+"aim": "Small jumps, 3 sets of 20",
+"weeks": 4,
+"ex": [
+"pogo_hops",
+"hip_90_90",
+"leg_lower",
+"single_leg_calf_raise"
+],
+"main": [
+"pogo_hops"
+],
+"amt": {
+"pogo_hops": [
+3,
+15,
+20
+]
+}
+}
+],
+"dose": "3 short sessions a week, after class or on days between",
+"mistakes": [
+"Forcing turnout from the knees and feet",
+"Eating too little",
+"Only stretching"
+],
+"stirs": [
+[
+"cond:hallux rigidus",
+1.2
+],
+[
+"cond:achilles tendinopathy",
+1.5
+],
+[
+"cond:bone stress injury",
+1.5
+],
+[
+"cond:lateral ankle sprain",
+1.5
+],
+[
+"cond:relative energy deficiency in sport",
+1.6
+]
+],
+"helps": [
+"balance",
+"posture"
+],
+"ev": "moderate",
+"src": [
+[
+"An Injury Prevention Program for Professional Ballet: A Randomized Controlled Investigation, 2020",
+"https://pubmed.ncbi.nlm.nih.gov/32782904/"
+],
+[
+"Risk Factors for Lower-Extremity Injuries in Female Ballet Dancers: A Systematic Review, 2021",
+"https://pubmed.ncbi.nlm.nih.gov/30589745/"
+],
+[
+"2023 International Olympic Committee's (IOC) consensus statement on Relative Energy Deficiency in Sport (REDs), 2023",
+"https://pubmed.ncbi.nlm.nih.gov/37752011/"
+]
+]
+},
+{
+"id": "g_hike_day",
+"n": "Hike all day with a pack",
+"group": "sport",
+"scope": [
+"mus:vastus_lateralis",
+"mus:vastus_medialis",
+"mus:vastus_intermedius",
+"mus:rectus_femoris",
+"mus:soleus",
+"mus:medial_head_of_gastrocnemius",
+"mus:lateral_head_of_gastrocnemius",
+"mus:gluteus_maximus",
+"mus:iliocostalis_lumborum",
+"mus:longissimus_thoracis",
+"mus:multifidus_lumborum",
+"mus:quadratus_lumborum",
+"org:heart"
+],
+"for": "walkers who manage 2 hours",
+"needs": [
+[
+"a.base",
+2,
+1
+],
+[
+"e.legs",
+3,
+0.8
+],
+[
+"s.calf",
+2,
+0.5
+],
+[
+"e.carry",
+2,
+0.5
+],
+[
+"b.moving",
+2,
+0.6
+],
+[
+"s.kneeext",
+2,
+0.6
+]
+],
+"sign": "6 hours, 600 meters up and down, 8 kg on the back",
+"weeks": [
+6,
+16
+],
+"path": [
+{
+"n": "Longer walks",
+"aim": "2 walks of 45 minutes, 1 of 90",
+"weeks": 3,
+"ex": [
+"step_up",
+"calf_raise",
+"walk"
+],
+"main": [],
+"do": "On your feet",
+"like": [
+"walk",
+"step_up"
+],
+"amt": {
+"walk": [
+1,
+30,
+45
+]
+},
+"wk": 3
+},
+{
+"n": "Hills and weight",
+"aim": "Add 3 to 8 kg and stairs or hills, 2 leg days",
+"weeks": 5,
+"ex": [
+"step_down",
+"split_squat",
+"single_leg_calf_raise",
+"suitcase_carry"
+],
+"main": [],
+"do": "On your walks",
+"like": [
+"step_down",
+"suitcase_carry"
+],
+"wk": 2
+},
+{
+"n": "Long day",
+"aim": "3, 4, then 5 hours, every second weekend",
+"weeks": 5,
+"ex": [
+"step_down",
+"lunge",
+"wall_sit",
+"walk"
+],
+"main": [],
+"do": "Hike",
+"like": [
+"step_down",
+"walk"
+],
+"amt": {
+"walk": [
+1,
+30,
+45
+]
+},
+"wk": 1
+}
+],
+"dose": "1 long walk, 1 hill walk, 2 short strength days",
+"mistakes": [
+"Training only uphill. Downhill makes the soreness",
+"New boots on the big day"
+],
+"stirs": [
+[
+"cond:patellofemoral pain",
+1.5
+],
+[
+"cond:foot blisters",
+2
+],
+[
+"cond:lateral ankle sprain",
+1.5
+],
+[
+"cond:plantar heel pain",
+1.3
+]
+],
+"helps": [
+"heart, legs and head"
+],
+"ev": "moderate",
+"src": [
+[
+"A systematic review of the effects of physical training on load carriage performance, 2012",
+"https://pubmed.ncbi.nlm.nih.gov/22130400/"
+],
+[
+"Spending at least 120 minutes a week in nature is associated with good health and wellbeing, 2019",
+"https://pubmed.ncbi.nlm.nih.gov/31197192/"
+]
+],
+"up": "g_trek_week"
+},
+{
+"id": "g_trek_week",
+"n": "Walk a hut tour or pilgrim path for a week",
+"group": "sport",
+"scope": [
+"mus:vastus_lateralis",
+"mus:vastus_medialis",
+"mus:vastus_intermedius",
+"mus:rectus_femoris",
+"mus:soleus",
+"mus:medial_head_of_gastrocnemius",
+"mus:lateral_head_of_gastrocnemius",
+"mus:gluteus_maximus",
+"mus:iliocostalis_lumborum",
+"mus:longissimus_thoracis",
+"mus:multifidus_lumborum",
+"mus:quadratus_lumborum",
+"mus:abductor_hallucis",
+"mus:flexor_digitorum_brevis",
+"mus:flexor_hallucis_longus",
+"org:heart"
+],
+"for": "hikers who can do one full day",
+"needs": [
+[
+"a.base",
+3,
+1
+],
+[
+"e.legs",
+3,
+0.9
+],
+[
+"e.carry",
+3,
+0.6
+],
+[
+"s.footarch",
+2,
+0.4
+],
+[
+"t.achilles",
+2,
+0.5
+],
+[
+"r.fuel",
+2,
+0.5
+]
+],
+"sign": "20 km a day, 6 days in a row, feet and knees fine",
+"weeks": [
+10,
+24
+],
+"path": [
+{
+"n": "Base",
+"aim": "4 walks a week, 25 km in all",
+"weeks": 4,
+"ex": [
+"walk",
+"step_up",
+"calf_raise",
+"short_foot"
+],
+"main": [
+"walk"
+],
+"amt": {
+"walk": [
+1,
+40,
+75
+]
+},
+"wk": 4
+},
+{
+"n": "Pack on",
+"aim": "Up to 40 km a week with your pack at trip weight",
+"weeks": 6,
+"ex": [
+"step_down",
+"split_squat",
+"farmer_carry",
+"single_leg_calf_raise"
+],
+"main": [],
+"do": "On foot",
+"like": [
+"step_down",
+"walk"
+],
+"wk": 4
+},
+{
+"n": "Back to back",
+"aim": "2 long days in a row, twice, then an easy week",
+"weeks": 4,
+"ex": [
+"walk",
+"lunge",
+"calf_stretch",
+"roll_calf"
+],
+"main": [],
+"do": "Hike",
+"like": [
+"step_down",
+"walk"
+],
+"amt": {
+"walk": [
+1,
+30,
+60
+]
+},
+"wk": 1
+}
+],
+"dose": "4 to 5 days a week, 2 of them with weight",
+"mistakes": [
+"A pack over a fifth of your weight",
+"No back-to-back days before the trip"
+],
+"stirs": [
+[
+"cond:foot blisters",
+2.5
+],
+[
+"cond:achilles tendinopathy",
+1.6
+],
+[
+"cond:bone stress injury",
+1.4
+],
+[
+"cond:metatarsalgia",
+1.6
+],
+[
+"cond:patellofemoral pain",
+1.4
+]
+],
+"helps": [
+"head space",
+"staying power"
+],
+"ev": "weak",
+"src": [
+[
+"A systematic review of the effects of physical training on load carriage performance, 2012",
+"https://pubmed.ncbi.nlm.nih.gov/22130400/"
+],
+[
+"Effects of frequency, intensity, duration and volume of walking interventions on CVD risk factors: a systematic review and meta-regression analysis of randomised controlled trials among inactive healthy adults, 2018",
+"https://pubmed.ncbi.nlm.nih.gov/29858464/"
+]
+]
+},
+{
+"id": "g_rugby_ready",
+"n": "Be ready for contact in rugby or American football",
+"group": "sport",
+"scope": [
+"mus:longus_colli",
+"mus:longus_capitis",
+"mus:splenius_capitis",
+"mus:sternocleidomastoid",
+"mus:clavicular_part_of_deltoid",
+"mus:acromial_part_of_deltoid",
+"mus:scapular_spinal_part_of_deltoid",
+"mus:vastus_lateralis",
+"mus:vastus_medialis",
+"mus:vastus_intermedius",
+"mus:rectus_femoris",
+"mus:long_head_of_biceps_femoris",
+"mus:short_head_of_biceps_femoris",
+"mus:semitendinosus",
+"mus:semimembranosus",
+"mus:gluteus_maximus",
+"mus:serratus_anterior",
+"mus:descending_part_of_trapezius",
+"mus:transverse_part_of_trapezius",
+"mus:ascending_part_of_trapezius",
+"mus:rhomboid_major",
+"mus:rhomboid_minor"
+],
+"for": "adult players",
+"needs": [
+[
+"s.neck",
+3,
+0.8
+],
+[
+"s.kneeflex",
+3,
+0.7
+],
+[
+"s.push",
+3,
+0.6
+],
+[
+"s.row",
+3,
+0.5
+],
+[
+"p.sprint",
+3,
+0.6
+],
+[
+"a.anaerobic",
+3,
+0.6
+],
+[
+"t.cufftendon",
+3,
+0.5
+]
+],
+"sign": "Full training week in, neck and shoulders calm",
+"weeks": [
+8,
+16
+],
+"path": [
+{
+"n": "Strength",
+"aim": "3 days, 3 to 4 sets of 6 to 8",
+"weeks": 5,
+"ex": [
+"squat",
+"bench_press",
+"inverted_row",
+"nordic_curl",
+"neck_tilt"
+],
+"main": "all",
+"wk": 3
+},
+{
+"n": "Power and running",
+"aim": "Sprints and jumps, 2 days",
+"weeks": 4,
+"ex": [
+"jump_squat",
+"kettlebell_swing",
+"copenhagen",
+"farmer_carry"
+],
+"main": [],
+"do": "On the pitch",
+"like": [
+"run",
+"jump_squat"
+],
+"wk": 2
+},
+{
+"n": "Contact step by step",
+"aim": "Bags, then half speed, then full tackles",
+"weeks": 3,
+"ex": [
+"push_up",
+"pull_up",
+"side_plank",
+"single_leg_deadlift"
+],
+"main": [],
+"do": "Contact",
+"like": [
+"run",
+"push_up",
+"skater_hop"
+],
+"wk": 2
+}
+],
+"dose": "3 gym days before the season, 2 in it, movement warm-up each time",
+"mistakes": [
+"Tackling with the head down",
+"Playing on after a knock to the head"
+],
+"stirs": [
+[
+"cond:concussion",
+2.5
+],
+[
+"cond:shoulder instability",
+2
+],
+[
+"cond:hamstring strain",
+1.8
+],
+[
+"cond:cervical radiculopathy",
+1.3
+]
+],
+"helps": [
+"strength and speed"
+],
+"ev": "strong",
+"src": [
+[
+"Efficacy of a movement control injury prevention programme in adult men's community rugby union: a cluster randomised controlled trial, 2018",
+"https://pubmed.ncbi.nlm.nih.gov/29055883/"
+],
+[
+"A Systematic Review of Strength and Conditioning Protocols for Improving Neck Strength and Reducing Concussion Incidence and Impact Injury Risk in Collision Sports; Is There Evidence?, 2021",
+"https://pubmed.ncbi.nlm.nih.gov/33462169/"
+],
+[
+"Consensus statement on concussion in sport: the 6th International Conference on Concussion in Sport-Amsterdam, October 2022, 2023",
+"https://pubmed.ncbi.nlm.nih.gov/37316210/"
+]
+]
+},
+{
+"id": "g_surf_ready",
+"n": "Be fit for a surf week",
+"group": "sport",
+"scope": [
+"mus:clavicular_part_of_deltoid",
+"mus:acromial_part_of_deltoid",
+"mus:scapular_spinal_part_of_deltoid",
+"mus:latissimus_dorsi",
+"mus:teres_major",
+"mus:long_head_of_triceps_brachii",
+"mus:lateral_head_of_triceps_brachii",
+"mus:medial_head_of_triceps_brachii",
+"mus:iliocostalis_lumborum",
+"mus:longissimus_thoracis",
+"mus:multifidus_lumborum",
+"mus:quadratus_lumborum",
+"mus:gluteus_maximus",
+"jnt:thoracic"
+],
+"for": "surfers and beginners who can swim well",
+"needs": [
+[
+"e.arms",
+2,
+0.9
+],
+[
+"s.push",
+2,
+0.6
+],
+[
+"m.thorext",
+2,
+0.6
+],
+[
+"s.trunkext",
+2,
+0.6
+],
+[
+"b.moving",
+2,
+0.6
+],
+[
+"s.cuffout",
+2,
+0.5
+]
+],
+"sign": "Two sessions a day for 4 days, shoulders and back fine",
+"weeks": [
+5,
+12
+],
+"path": [
+{
+"n": "Paddle base",
+"aim": "2 days, 3 sets of 15, plus 2 swims",
+"weeks": 3,
+"ex": [
+"band_pulldown",
+"band_turnout",
+"back_extension",
+"push_up_incline"
+],
+"main": "all",
+"wk": 2
+},
+{
+"n": "Pop-up",
+"aim": "Fast push-up to stance, 5 sets of 5",
+"weeks": 4,
+"ex": [
+"push_up",
+"burpee",
+"cobra",
+"side_lunge"
+],
+"main": [],
+"like": [
+"burpee",
+"push_up"
+]
+},
+{
+"n": "Long sessions",
+"aim": "Swim or paddle 30 to 45 minutes, twice a week",
+"weeks": 3,
+"ex": [
+"prone_y",
+"burpee",
+"cossack_squat",
+"open_book"
+],
+"main": [],
+"like": [
+"band_pulldown",
+"prone_y"
+],
+"wk": 2
+}
+],
+"dose": "2 strength and 2 swim days a week",
+"mistakes": [
+"No swim practice",
+"Paddling with a craned neck for hours"
+],
+"stirs": [
+[
+"cond:rotator cuff tendinopathy",
+1.6
+],
+[
+"cond:neck pain",
+1.4
+],
+[
+"cond:low back pain",
+1.4
+]
+],
+"helps": [
+"swimming, balance"
+],
+"ev": "expert",
+"src": [
+[
+"Risk Factors of Overuse Shoulder Injuries in Overhead Athletes: A Systematic Review, 2020",
+"https://pubmed.ncbi.nlm.nih.gov/32758080/"
+],
+[
+"An Updated Review of the Epidemiology of Swimming Injuries, 2021",
+"https://pubmed.ncbi.nlm.nih.gov/33010194/"
+]
+]
+}
 ]

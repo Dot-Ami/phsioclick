@@ -1,0 +1,3 @@
+// Like lk_ask, with a saved record. STATE=<file> SITE=<copy> node ask9.cjs a>b ...
+const run=require('./run.cjs'),fs=require('fs');(async()=>{const e=await run(async p=>{await p.evaluate(x=>localStorage.setItem('dot-body-trial-1',x),fs.readFileSync(process.env.STATE,'utf8'));await p.reload();await p.waitForTimeout(400);await p.evaluate(()=>window.KB.system());
+ for(const q of process.argv.slice(2)){const[a,b]=q.split('>');const x=await p.evaluate(([a,b])=>{const d=window.__A.sys.answerFor(a,b);document.body.append(d);const t=d.innerText;d.remove();return t},[a,b]);console.log('=== '+q+'\n'+x.replace(/\n+/g,'\n')+'\n')}});console.log('errors',e)})();

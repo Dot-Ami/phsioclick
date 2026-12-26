@@ -1,0 +1,3 @@
+// GL=1 node boot.cjs: how long the app takes to open and until the body stands there, and any error on the page
+process.env.GL='1';const {run,seed,rec}=require('../t/h.cjs');
+(async()=>{const e=await run(async p=>{p.setDefaultTimeout(30000);p.on('pageerror',x=>console.log('PAGEERROR',x.message));p.on('console',m=>/error|warn/.test(m.type())&&console.log(m.type(),m.text().slice(0,200)));let t=Date.now();await seed(p,{rec:rec([],{complaints:[],safety:{}})});console.log('seed',Date.now()-t);await p.click('nav [data-go=body]');await p.waitForFunction(()=>document.querySelector('#body.d3'),null,{timeout:30000});console.log('body',Date.now()-t)});console.log(e.length?e:'no errors')})();

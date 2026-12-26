@@ -1,1235 +1,1446 @@
 [
- {
-  "id": "g_waist_half",
-  "n": "Get my waist under half my height",
-  "group": "body",
-  "scope": [
-   "sys:whole",
-   "org:heart",
-   "org:liver"
-  ],
-  "for": "adults with a waist to height ratio of 0.5 or more, not pregnant",
-  "needs": [
-   [
-    "c.fat",
-    2,
-    1.0
-   ],
-   [
-    "a.base",
-    2,
-    0.7
-   ],
-   [
-    "c.muscle",
-    2,
-    0.4
-   ],
-   [
-    "r.sleep",
-    2,
-    0.4
-   ],
-   [
-    "r.fuel",
-    2,
-    0.4
-   ]
-  ],
-  "sign": "Waist divided by height is below 0.5",
-  "weeks": [
-   12,
-   60
-  ],
-  "path": [
-   {
-    "n": "Measure and walk",
-    "aim": "Measure once a week, walk 30 minutes, 4 days",
-    "weeks": 4,
-    "ex": [
-     "walk"
-    ]
-   },
-   {
-    "n": "Add strength",
-    "aim": "2 days a week, 5 moves",
-    "weeks": 8,
-    "ex": [
-     "goblet_squat",
-     "one_arm_row",
-     "push_up_incline",
-     "hip_thrust",
-     "plank"
-    ]
-   },
-   {
-    "n": "Reach 200 to 300 minutes",
-    "aim": "Cardio on 5 days, 2 strength days",
-    "weeks": 16,
-    "ex": [
-     "walk",
-     "run",
-     "step_up",
-     "squat",
-     "band_row"
-    ]
-   }
-  ],
-  "dose": "Most days a bit, small steady food changes, about 0.5 cm a week is plenty",
-  "mistakes": [
-   "Belly moves alone. They do not melt belly fat",
-   "Skipping meals and then snacking"
-  ],
-  "stirs": [
-   [
-    "cond:knee osteoarthritis",
-    1.1
-   ],
-   [
-    "cond:plantar heel pain",
-    1.2
-   ]
-  ],
-  "helps": [
-   "heart and sugar risk",
-   "back and knee load"
-  ],
-  "ev": "strong",
-  "src": [
-   [
-    "Waist-to-height ratio is a better screening tool than waist circumference and BMI for adult cardiometabolic risk factors: systematic review and meta-analysis, 2012",
-    "https://pubmed.ncbi.nlm.nih.gov/22106927/"
-   ],
-   [
-    "Aerobic Exercise and Weight Loss in Adults: A Systematic Review and Dose-Response Meta-Analysis, 2024",
-    "https://pubmed.ncbi.nlm.nih.gov/39724371/"
-   ],
-   [
-    "The effect of abdominal exercise on abdominal fat, 2011",
-    "https://pubmed.ncbi.nlm.nih.gov/21804427/"
-   ]
-  ]
- },
- {
-  "id": "g_weight_5",
-  "n": "Lose 5% of my weight and feel better",
-  "group": "body",
-  "scope": [
-   "sys:whole",
-   "org:heart"
-  ],
-  "for": "adults with a BMI of 25 or more. Not in pregnancy or with an eating disorder now or before",
-  "needs": [
-   [
-    "c.fat",
-    1,
-    1.0
-   ],
-   [
-    "a.base",
-    2,
-    0.6
-   ],
-   [
-    "r.fuel",
-    2,
-    0.6
-   ],
-   [
-    "r.sleep",
-    2,
-    0.4
-   ],
-   [
-    "c.muscle",
-    2,
-    0.4
-   ]
-  ],
-  "sign": "5% lighter, and as strong as at the start",
-  "weeks": [
-   10,
-   30
-  ],
-  "path": [
-   {
-    "n": "Food first",
-    "aim": "A small cut, about 300 to 500 kcal a day, protein at each meal, walk daily",
-    "weeks": 4,
-    "ex": [
-     "walk",
-     "sit_to_stand"
-    ]
-   },
-   {
-    "n": "Protect muscle",
-    "aim": "2 to 3 strength days",
-    "weeks": 8,
-    "ex": [
-     "goblet_squat",
-     "romanian_deadlift",
-     "one_arm_row",
-     "floor_press"
-    ]
-   },
-   {
-    "n": "More minutes",
-    "aim": "200 minutes or more of brisk movement a week",
-    "weeks": 10,
-    "ex": [
-     "walk",
-     "step_up",
-     "squat",
-     "band_row"
-    ]
-   }
-  ],
-  "dose": "About 0.5% of body weight a week, no faster than 1%",
-  "mistakes": [
-   "Crash diets",
-   "No strength work",
-   "Weighing in and giving up after one bad day"
-  ],
-  "stirs": [
-   [
-    "cond:gallbladder disease",
-    1.1
-   ]
-  ],
-  "helps": [
-   "knees, sugar, blood pressure, sleep"
-  ],
-  "ev": "strong",
-  "src": [
-   [
-    "American College of Sports Medicine Position Stand. Appropriate physical activity intervention strategies for weight loss and prevention of weight regain for adults, 2009",
-    "https://pubmed.ncbi.nlm.nih.gov/19127177/"
-   ],
-   [
-    "Additional effects of exercise to hypocaloric diet on body weight, body composition, glycaemic control and cardio-respiratory fitness in adults with overweight or obesity and type 2 diabetes: A systematic review and meta-analysis, 2023",
-    "https://pubmed.ncbi.nlm.nih.gov/36997475/"
-   ],
-   [
-    "Aerobic Exercise and Weight Loss in Adults: A Systematic Review and Dose-Response Meta-Analysis, 2024",
-    "https://pubmed.ncbi.nlm.nih.gov/39724371/"
-   ]
-  ]
- },
- {
-  "id": "g_weight_10",
-  "n": "Lose 10% or more with medical backup",
-  "group": "body",
-  "scope": [
-   "sys:whole",
-   "org:heart"
-  ],
-  "for": "adults with a BMI of 30 or more, or 27 with health problems, together with a doctor or dietitian",
-  "needs": [
-   [
-    "c.fat",
-    1,
-    1.0
-   ],
-   [
-    "r.fuel",
-    2,
-    0.7
-   ],
-   [
-    "c.muscle",
-    2,
-    0.6
-   ],
-   [
-    "a.base",
-    1,
-    0.6
-   ],
-   [
-    "r.sleep",
-    2,
-    0.4
-   ]
-  ],
-  "sign": "10% lighter, chair stands and grip not worse",
-  "weeks": [
-   24,
-   70
-  ],
-  "path": [
-   {
-    "n": "Get checked and start low",
-    "aim": "Talk through food, medicine and support. Walk 10 to 20 minutes daily",
-    "weeks": 4,
-    "ex": [
-     "walk",
-     "sit_to_stand",
-     "wall_press"
-    ]
-   },
-   {
-    "n": "Strong while lighter",
-    "aim": "2 to 3 strength days, protein at each meal",
-    "weeks": 12,
-    "ex": [
-     "sit_to_stand",
-     "glute_bridge",
-     "band_row",
-     "push_up_incline",
-     "step_up"
-    ]
-   },
-   {
-    "n": "Build a life you can keep",
-    "aim": "150 to 250 minutes of movement a week",
-    "weeks": 24,
-    "ex": [
-     "walk",
-     "goblet_squat",
-     "one_arm_row",
-     "hip_hinge"
-    ]
-   }
-  ],
-  "dose": "Slow and steady, check in every month",
-  "mistakes": [
-   "Doing it alone",
-   "Too little protein",
-   "Chasing speed"
-  ],
-  "stirs": [
-   [
-    "cond:gallbladder disease",
-    1.3
-   ],
-   [
-    "cond:plantar heel pain",
-    1.2
-   ]
-  ],
-  "helps": [
-   "knee and hip pain",
-   "sleep apnea",
-   "sugar"
-  ],
-  "ev": "strong",
-  "src": [
-   [
-    "American College of Sports Medicine Position Stand. Appropriate physical activity intervention strategies for weight loss and prevention of weight regain for adults, 2009",
-    "https://pubmed.ncbi.nlm.nih.gov/19127177/"
-   ],
-   [
-    "Effects of Calorie Restriction With and Without Strength, Endurance or Mixed Training on Fat-Free and Skeletal Muscle Mass in Overweight or Obese Individuals-A Systematic Review With Pairwise Meta-Analysis and Network Meta-Analysis of Randomized Controlled Studies, 2026",
-    "https://pubmed.ncbi.nlm.nih.gov/42144246/"
-   ],
-   [
-    "Additional effects of exercise to hypocaloric diet on body weight, body composition, glycaemic control and cardio-respiratory fitness in adults with overweight or obesity and type 2 diabetes: A systematic review and meta-analysis, 2023",
-    "https://pubmed.ncbi.nlm.nih.gov/36997475/"
-   ]
-  ]
- },
- {
-  "id": "g_weight_keep",
-  "n": "Keep the weight off",
-  "group": "body",
-  "scope": [
-   "sys:whole",
-   "org:heart"
-  ],
-  "for": "adults who have lost weight and want to hold it",
-  "needs": [
-   [
-    "a.base",
-    2,
-    0.9
-   ],
-   [
-    "c.fat",
-    2,
-    0.7
-   ],
-   [
-    "r.sleep",
-    2,
-    0.5
-   ],
-   [
-    "c.muscle",
-    2,
-    0.5
-   ],
-   [
-    "r.stress",
-    2,
-    0.4
-   ]
-  ],
-  "sign": "Within 3% of your new weight after 12 months",
-  "weeks": [
-   26,
-   52
-  ],
-  "path": [
-   {
-    "n": "Hold still",
-    "aim": "Eat for your new weight, weigh once a week, set an upper line",
-    "weeks": 8,
-    "ex": [
-     "walk",
-     "squat",
-     "band_row"
-    ]
-   },
-   {
-    "n": "Move more",
-    "aim": "200 to 300 minutes a week, much of it walking",
-    "weeks": 12,
-    "ex": [
-     "walk",
-     "step_up",
-     "hip_thrust",
-     "one_arm_row"
-    ]
-   },
-   {
-    "n": "Plan for bumps",
-    "aim": "After a holiday or illness go back to the first stage for 2 weeks",
-    "weeks": 26,
-    "ex": [
-     "walk",
-     "goblet_squat",
-     "push_up",
-     "deadlift"
-    ]
-   }
-  ],
-  "dose": "Movement on most days, strength twice a week, for good",
-  "mistakes": [
-   "Stopping training once the goal is reached",
-   "All or nothing thinking"
-  ],
-  "stirs": [
-   [
-    "cond:running-related injury",
-    1.1
-   ]
-  ],
-  "helps": [
-   "heart and sugar",
-   "mood"
-  ],
-  "ev": "moderate",
-  "src": [
-   [
-    "American College of Sports Medicine Position Stand. Appropriate physical activity intervention strategies for weight loss and prevention of weight regain for adults, 2009",
-    "https://pubmed.ncbi.nlm.nih.gov/19127177/"
-   ],
-   [
-    "Aerobic Exercise and Weight Loss in Adults: A Systematic Review and Dose-Response Meta-Analysis, 2024",
-    "https://pubmed.ncbi.nlm.nih.gov/39724371/"
-   ]
-  ]
- },
- {
-  "id": "g_fat_keep_muscle",
-  "n": "Lose fat and keep my muscle",
-  "group": "body",
-  "scope": [
-   "sys:whole",
-   "mus:vastus_lateralis",
-   "mus:vastus_medialis",
-   "mus:vastus_intermedius",
-   "mus:rectus_femoris",
-   "mus:gluteus_maximus",
-   "mus:latissimus_dorsi",
-   "mus:teres_major",
-   "mus:sternocostal_head_of_pectoralis_major",
-   "mus:clavicular_head_of_pectoralis_major"
-  ],
-  "for": "adults with fat to lose, new or used to lifting. Not for lean people",
-  "needs": [
-   [
-    "c.fat",
-    3,
-    0.9
-   ],
-   [
-    "c.muscle",
-    2,
-    0.9
-   ],
-   [
-    "r.fuel",
-    3,
-    0.8
-   ],
-   [
-    "s.hipext",
-    2,
-    0.4
-   ],
-   [
-    "s.push",
-    2,
-    0.4
-   ],
-   [
-    "r.sleep",
-    2,
-    0.5
-   ]
-  ],
-  "sign": "Waist down 4 cm or more, lifts the same or better",
-  "weeks": [
-   8,
-   24
-  ],
-  "path": [
-   {
-    "n": "Set the base",
-    "aim": "3 full body days, write down your weights",
-    "weeks": 3,
-    "ex": [
-     "squat",
-     "one_arm_row",
-     "floor_press",
-     "romanian_deadlift"
-    ]
-   },
-   {
-    "n": "Small food cut",
-    "aim": "300 to 500 kcal less a day, 1.6 g protein per kg",
-    "weeks": 8,
-    "ex": [
-     "goblet_squat",
-     "hip_thrust",
-     "band_pulldown",
-     "push_up",
-     "lateral_raise"
-    ]
-   },
-   {
-    "n": "Hold",
-    "aim": "Back to normal eating for 2 to 4 weeks",
-    "weeks": 3,
-    "ex": [
-     "squat",
-     "deadlift",
-     "inverted_row",
-     "bench_press"
-    ]
-   }
-  ],
-  "dose": "Lift 3 days, walk on the others",
-  "mistakes": [
-   "Swapping weights for endless light reps",
-   "Cutting food in half"
-  ],
-  "stirs": [
-   [
-    "cond:relative energy deficiency in sport",
-    1.3
-   ],
-   [
-    "cond:rotator cuff tendinopathy",
-    1.1
-   ]
-  ],
-  "helps": [
-   "shape, strength and health together"
-  ],
-  "ev": "strong",
-  "src": [
-   [
-    "Effects of Calorie Restriction With and Without Strength, Endurance or Mixed Training on Fat-Free and Skeletal Muscle Mass in Overweight or Obese Individuals-A Systematic Review With Pairwise Meta-Analysis and Network Meta-Analysis of Randomized Controlled Studies, 2026",
-    "https://pubmed.ncbi.nlm.nih.gov/42144246/"
-   ],
-   [
-    "A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults, 2018",
-    "https://pubmed.ncbi.nlm.nih.gov/28698222/"
-   ],
-   [
-    "Resistance training prescription for muscle strength and hypertrophy in healthy adults: a systematic review and Bayesian network meta-analysis, 2023",
-    "https://pubmed.ncbi.nlm.nih.gov/37414459/"
-   ]
-  ]
- },
- {
-  "id": "g_belly_deep",
-  "n": "Lose the deep belly fat",
-  "group": "body",
-  "scope": [
-   "sys:whole",
-   "org:liver",
-   "mus:rectus_abdominis",
-   "mus:external_abdominal_oblique",
-   "mus:internal_abdominal_oblique",
-   "mus:transversus_abdominis"
-  ],
-  "for": "adults with a waist above half their height",
-  "needs": [
-   [
-    "a.base",
-    2,
-    0.9
-   ],
-   [
-    "a.max",
-    2,
-    0.6
-   ],
-   [
-    "c.fat",
-    2,
-    1.0
-   ],
-   [
-    "r.sleep",
-    2,
-    0.4
-   ],
-   [
-    "r.stress",
-    2,
-    0.3
-   ]
-  ],
-  "sign": "Waist 3 to 5 cm smaller, even if the scale moves little",
-  "weeks": [
-   8,
-   24
-  ],
-  "path": [
-   {
-    "n": "Brisk walking",
-    "aim": "30 minutes, 4 days",
-    "weeks": 3,
-    "ex": [
-     "walk"
-    ]
-   },
-   {
-    "n": "Harder minutes",
-    "aim": "2 days with 6 times 2 minutes hard",
-    "weeks": 5,
-    "ex": [
-     "step_up",
-     "high_knees",
-     "run"
-    ]
-   },
-   {
-    "n": "Mix",
-    "aim": "3 cardio and 2 strength days",
-    "weeks": 8,
-    "ex": [
-     "run",
-     "squat",
-     "band_row",
-     "push_up"
-    ]
-   }
-  ],
-  "dose": "3 to 5 days a week, 150 minutes or more",
-  "mistakes": [
-   "Hundreds of sit-ups",
-   "Alcohol every evening"
-  ],
-  "stirs": [
-   [
-    "cond:patellofemoral pain",
-    1.2
-   ],
-   [
-    "cond:plantar heel pain",
-    1.1
-   ]
-  ],
-  "helps": [
-   "liver, sugar and heart"
-  ],
-  "ev": "strong",
-  "src": [
-   [
-    "Effects of various exercise types on visceral adipose tissue in individuals with overweight and obesity: A systematic review and network meta-analysis of 84 randomized controlled trials, 2024",
-    "https://pubmed.ncbi.nlm.nih.gov/38031812/"
-   ],
-   [
-    "The Effect of Resistance Training in Healthy Adults on Body Fat Percentage, Fat Mass and Visceral Fat: A Systematic Review and Meta-Analysis, 2022",
-    "https://pubmed.ncbi.nlm.nih.gov/34536199/"
-   ],
-   [
-    "The effect of abdominal exercise on abdominal fat, 2011",
-    "https://pubmed.ncbi.nlm.nih.gov/21804427/"
-   ]
-  ]
- },
- {
-  "id": "g_recomp",
-  "n": "Same weight, more muscle, less fat",
-  "group": "body",
-  "scope": [
-   "sys:whole",
-   "mus:vastus_lateralis",
-   "mus:vastus_medialis",
-   "mus:vastus_intermedius",
-   "mus:rectus_femoris",
-   "mus:gluteus_maximus",
-   "mus:latissimus_dorsi",
-   "mus:teres_major",
-   "mus:sternocostal_head_of_pectoralis_major",
-   "mus:clavicular_head_of_pectoralis_major",
-   "mus:clavicular_part_of_deltoid",
-   "mus:acromial_part_of_deltoid",
-   "mus:scapular_spinal_part_of_deltoid"
-  ],
-  "for": "adults new to lifting or back after a break",
-  "needs": [
-   [
-    "c.muscle",
-    3,
-    1.0
-   ],
-   [
-    "r.fuel",
-    3,
-    0.8
-   ],
-   [
-    "c.fat",
-    2,
-    0.6
-   ],
-   [
-    "r.sleep",
-    2,
-    0.5
-   ],
-   [
-    "s.kneeext",
-    2,
-    0.4
-   ]
-  ],
-  "sign": "Waist smaller, lifts up, the scale within 2 kg",
-  "weeks": [
-   12,
-   40
-  ],
-  "path": [
-   {
-    "n": "Learn the lifts",
-    "aim": "3 days, 2 sets of 10 to 12",
-    "weeks": 4,
-    "ex": [
-     "goblet_squat",
-     "hip_hinge",
-     "one_arm_row",
-     "push_up"
-    ]
-   },
-   {
-    "n": "Add load",
-    "aim": "3 sets of 6 to 12, last reps hard",
-    "weeks": 10,
-    "ex": [
-     "squat",
-     "romanian_deadlift",
-     "bench_press",
-     "band_pulldown"
-    ]
-   },
-   {
-    "n": "Fill the gaps",
-    "aim": "10 or more sets a week per muscle",
-    "weeks": 10,
-    "ex": [
-     "hip_thrust",
-     "inverted_row",
-     "incline_dumbbell_press",
-     "lateral_raise",
-     "split_squat"
-    ]
-   }
-  ],
-  "dose": "3 days a week, 1.4 to 1.6 g protein per kg, normal calories",
-  "mistakes": [
-   "Watching the scale only",
-   "Changing the plan each week"
-  ],
-  "stirs": [
-   [
-    "cond:low back pain",
-    1.1
-   ],
-   [
-    "cond:subacromial shoulder pain",
-    1.2
-   ]
-  ],
-  "helps": [
-   "strength and sugar control"
-  ],
-  "ev": "moderate",
-  "src": [
-   [
-    "Resistance training prescription for muscle strength and hypertrophy in healthy adults: a systematic review and Bayesian network meta-analysis, 2023",
-    "https://pubmed.ncbi.nlm.nih.gov/37414459/"
-   ],
-   [
-    "The Effect of Resistance Training in Healthy Adults on Body Fat Percentage, Fat Mass and Visceral Fat: A Systematic Review and Meta-Analysis, 2022",
-    "https://pubmed.ncbi.nlm.nih.gov/34536199/"
-   ],
-   [
-    "A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults, 2018",
-    "https://pubmed.ncbi.nlm.nih.gov/28698222/"
-   ]
-  ]
- },
- {
-  "id": "g_meno_body",
-  "n": "Stay strong and in shape through menopause",
-  "group": "body",
-  "scope": [
-   "sys:whole",
-   "sys:bone",
-   "mus:vastus_lateralis",
-   "mus:vastus_medialis",
-   "mus:vastus_intermedius",
-   "mus:rectus_femoris",
-   "mus:gluteus_maximus",
-   "mus:iliocostalis_lumborum",
-   "mus:longissimus_thoracis",
-   "mus:multifidus_lumborum",
-   "mus:quadratus_lumborum"
-  ],
-  "for": "women before, in and after menopause",
-  "needs": [
-   [
-    "c.muscle",
-    2,
-    0.9
-   ],
-   [
-    "s.hipext",
-    2,
-    0.7
-   ],
-   [
-    "t.bone",
-    2,
-    0.7
-   ],
-   [
-    "c.fat",
-    2,
-    0.6
-   ],
-   [
-    "r.sleep",
-    2,
-    0.6
-   ],
-   [
-    "r.fuel",
-    2,
-    0.5
-   ]
-  ],
-  "sign": "Heavier lifts than 6 months ago, waist steady",
-  "weeks": [
-   12,
-   40
-  ],
-  "path": [
-   {
-    "n": "Learn",
-    "aim": "2 days, 2 sets of 10",
-    "weeks": 4,
-    "ex": [
-     "goblet_squat",
-     "hip_hinge",
-     "one_arm_row",
-     "push_up_incline",
-     "calf_raise"
-    ]
-   },
-   {
-    "n": "Go heavier",
-    "aim": "3 sets of 6 to 8, last reps hard",
-    "weeks": 10,
-    "ex": [
-     "deadlift",
-     "squat",
-     "overhead_press",
-     "band_pulldown"
-    ]
-   },
-   {
-    "n": "Add small impacts",
-    "aim": "20 to 50 hops or stamps, 3 days, if bones and pelvic floor allow",
-    "weeks": 10,
-    "ex": [
-     "pogo_hops",
-     "deadlift",
-     "split_squat",
-     "bench_press"
-    ]
-   }
-  ],
-  "dose": "2 to 3 strength days, 150 minutes of brisk movement",
-  "mistakes": [
-   "Only light weights and cardio",
-   "Too little protein"
-  ],
-  "stirs": [
-   [
-    "cond:gluteal tendinopathy",
-    1.3
-   ],
-   [
-    "cond:pelvic organ prolapse",
-    1.2
-   ]
-  ],
-  "helps": [
-   "bones",
-   "hot flushes and sleep, for some"
-  ],
-  "ev": "moderate",
-  "src": [
-   [
-    "Resistance training effects on healthy postmenopausal women: a systematic review with meta-analysis, 2024",
-    "https://pubmed.ncbi.nlm.nih.gov/38353251/"
-   ],
-   [
-    "The effects of exercise training on body composition in postmenopausal women: a systematic review and meta-analysis, 2023",
-    "https://pubmed.ncbi.nlm.nih.gov/37388207/"
-   ],
-   [
-    "High-Intensity Resistance and Impact Training Improves Bone Mineral Density and Physical Function in Postmenopausal Women With Osteopenia and Osteoporosis: The LIFTMOR Randomized Controlled Trial, 2018",
-    "https://pubmed.ncbi.nlm.nih.gov/28975661/"
-   ],
-   [
-    "The Efficacy of Strength Exercises for Reducing the Symptoms of Menopause: A Systematic Review, 2023",
-    "https://pubmed.ncbi.nlm.nih.gov/36675477/"
-   ]
-  ]
- },
- {
-  "id": "g_meds_muscle",
-  "n": "Keep my muscle on weight loss medicine",
-  "group": "body",
-  "scope": [
-   "sys:whole",
-   "mus:vastus_lateralis",
-   "mus:vastus_medialis",
-   "mus:vastus_intermedius",
-   "mus:rectus_femoris",
-   "mus:gluteus_maximus",
-   "mus:latissimus_dorsi",
-   "mus:teres_major"
-  ],
-  "for": "adults on a GLP-1 type medicine from their doctor",
-  "needs": [
-   [
-    "c.muscle",
-    2,
-    1.0
-   ],
-   [
-    "r.fuel",
-    3,
-    0.9
-   ],
-   [
-    "s.kneeext",
-    2,
-    0.7
-   ],
-   [
-    "s.grip",
-    2,
-    0.4
-   ],
-   [
-    "a.base",
-    2,
-    0.4
-   ]
-  ],
-  "sign": "Chair stands and grip the same or better as the weight drops",
-  "weeks": [
-   8,
-   52
-  ],
-  "path": [
-   {
-    "n": "Start the week you start the drug",
-    "aim": "2 days, 5 moves, easy",
-    "weeks": 4,
-    "ex": [
-     "sit_to_stand",
-     "band_row",
-     "push_up_incline",
-     "glute_bridge",
-     "calf_raise"
-    ]
-   },
-   {
-    "n": "Get stronger",
-    "aim": "3 days, last reps hard",
-    "weeks": 12,
-    "ex": [
-     "goblet_squat",
-     "romanian_deadlift",
-     "one_arm_row",
-     "floor_press"
-    ]
-   },
-   {
-    "n": "Hold it",
-    "aim": "Keep 2 to 3 days for as long as the weight drops, and after",
-    "weeks": 24,
-    "ex": [
-     "squat",
-     "hip_thrust",
-     "band_pulldown",
-     "overhead_press",
-     "walk"
-    ]
-   }
-  ],
-  "dose": "2 to 3 strength days, protein first at each meal",
-  "mistakes": [
-   "Living on a few bites a day",
-   "Training on a day of vomiting or dizziness"
-  ],
-  "stirs": [
-   [
-    "cond:gallbladder disease",
-    1.2
-   ],
-   [
-    "cond:relative energy deficiency in sport",
-    1.3
-   ]
-  ],
-  "helps": [
-   "strength in later life",
-   "keeping the weight off"
-  ],
-  "ev": "moderate",
-  "src": [
-   [
-    "Incretin-Based Weight Loss Pharmacotherapy: Can Resistance Exercise Optimize Changes in Body Composition?, 2024",
-    "https://pubmed.ncbi.nlm.nih.gov/38687506/"
-   ],
-   [
-    "Lean Mass Changes With Incretin Therapy Versus Lifestyle Intervention: A Systematic Review and Meta-Analysis of Randomised Controlled Trials, 2026",
-    "https://pubmed.ncbi.nlm.nih.gov/41877354/"
-   ]
-  ]
- },
- {
-  "id": "g_weight_gain",
-  "n": "Gain weight in a healthy way",
-  "group": "body",
-  "scope": [
-   "sys:whole",
-   "mus:vastus_lateralis",
-   "mus:vastus_medialis",
-   "mus:vastus_intermedius",
-   "mus:rectus_femoris",
-   "mus:gluteus_maximus",
-   "mus:sternocostal_head_of_pectoralis_major",
-   "mus:clavicular_head_of_pectoralis_major",
-   "mus:latissimus_dorsi",
-   "mus:teres_major"
-  ],
-  "for": "adults who are underweight or lost weight after illness. Get unplanned weight loss checked first",
-  "needs": [
-   [
-    "r.fuel",
-    3,
-    1.0
-   ],
-   [
-    "c.muscle",
-    2,
-    1.0
-   ],
-   [
-    "s.hipext",
-    2,
-    0.4
-   ],
-   [
-    "r.sleep",
-    2,
-    0.4
-   ]
-  ],
-  "sign": "2 to 4 kg heavier in 3 to 4 months, and stronger",
-  "weeks": [
-   10,
-   30
-  ],
-  "path": [
-   {
-    "n": "Eat on time",
-    "aim": "3 meals and 2 snacks, 300 to 500 kcal more a day",
-    "weeks": 3,
-    "ex": [
-     "sit_to_stand",
-     "band_row",
-     "push_up_incline"
-    ]
-   },
-   {
-    "n": "Lift",
-    "aim": "3 days, 3 sets of 8 to 12",
-    "weeks": 8,
-    "ex": [
-     "goblet_squat",
-     "romanian_deadlift",
-     "floor_press",
-     "one_arm_row"
-    ]
-   },
-   {
-    "n": "Lift more",
-    "aim": "Add sets and weight",
-    "weeks": 10,
-    "ex": [
-     "squat",
-     "hip_thrust",
-     "incline_dumbbell_press",
-     "band_pulldown"
-    ]
-   }
-  ],
-  "dose": "3 strength days, 1.6 g protein per kg, light cardio only for health",
-  "mistakes": [
-   "Long cardio with little food",
-   "Junk food only"
-  ],
-  "stirs": [
-   [
-    "cond:low back pain",
-    1.1
-   ]
-  ],
-  "helps": [
-   "strength, bones and warmth"
-  ],
-  "ev": "moderate",
-  "src": [
-   [
-    "Effect of Small and Large Energy Surpluses on Strength, Muscle, and Skinfold Thickness in Resistance-Trained Individuals: A Parallel Groups Design, 2023",
-    "https://pubmed.ncbi.nlm.nih.gov/37914977/"
-   ],
-   [
-    "A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults, 2018",
-    "https://pubmed.ncbi.nlm.nih.gov/28698222/"
-   ],
-   [
-    "Resistance training prescription for muscle strength and hypertrophy in healthy adults: a systematic review and Bayesian network meta-analysis, 2023",
-    "https://pubmed.ncbi.nlm.nih.gov/37414459/"
-   ]
-  ]
- },
- {
-  "id": "g_stop_creep",
-  "n": "Stop the slow gain of each year",
-  "group": "body",
-  "scope": [
-   "sys:whole",
-   "org:heart"
-  ],
-  "for": "adults who add about a kilo each year",
-  "needs": [
-   [
-    "a.base",
-    2,
-    0.9
-   ],
-   [
-    "c.muscle",
-    2,
-    0.5
-   ],
-   [
-    "c.fat",
-    2,
-    0.7
-   ],
-   [
-    "r.sleep",
-    2,
-    0.4
-   ]
-  ],
-  "sign": "Same weight and waist after 12 months",
-  "weeks": [
-   8,
-   52
-  ],
-  "path": [
-   {
-    "n": "Count steps",
-    "aim": "Find your normal day, add 2,000 steps",
-    "weeks": 4,
-    "ex": [
-     "walk"
-    ]
-   },
-   {
-    "n": "Two strength days",
-    "aim": "20 minutes each",
-    "weeks": 8,
-    "ex": [
-     "squat",
-     "push_up",
-     "band_row",
-     "hip_thrust"
-    ]
-   },
-   {
-    "n": "Watch one number",
-    "aim": "Waist once a month, act at plus 2 cm",
-    "weeks": 40,
-    "ex": [
-     "walk",
-     "goblet_squat",
-     "one_arm_row"
-    ]
-   }
-  ],
-  "dose": "Daily steps, strength twice a week",
-  "mistakes": [
-   "Weekend eating that undoes the week",
-   "Sitting all evening"
-  ],
-  "stirs": [
-   [
-    "cond:plantar heel pain",
-    1.1
-   ]
-  ],
-  "helps": [
-   "long-term heart and joint health"
-  ],
-  "ev": "moderate",
-  "src": [
-   [
-    "American College of Sports Medicine Position Stand. Appropriate physical activity intervention strategies for weight loss and prevention of weight regain for adults, 2009",
-    "https://pubmed.ncbi.nlm.nih.gov/19127177/"
-   ],
-   [
-    "Daily steps and health outcomes in adults: a systematic review and dose-response meta-analysis, 2025",
-    "https://pubmed.ncbi.nlm.nih.gov/40713949/"
-   ]
-  ]
- }
+{
+"id": "g_waist_half",
+"n": "Get my waist under half my height",
+"group": "body",
+"scope": [
+"sys:whole",
+"org:heart",
+"org:liver"
+],
+"for": "adults with a waist to height ratio of 0.5 or more, not pregnant",
+"needs": [
+[
+"c.fat",
+2,
+1
+],
+[
+"a.base",
+2,
+0.7
+],
+[
+"c.muscle",
+2,
+0.4
+],
+[
+"r.sleep",
+2,
+0.4
+],
+[
+"r.fuel",
+2,
+0.4
+]
+],
+"sign": "Waist divided by height is below 0.5",
+"line": {
+"c.fat": {
+"v": 0.5,
+"under": 1,
+"is": 1
+}
+},
+"weeks": [
+12,
+60
+],
+"path": [
+{
+"n": "Measure and walk",
+"aim": "Measure once a week, walk 30 minutes, 4 days",
+"weeks": 4,
+"ex": [
+"walk"
+],
+"main": [
+"walk"
+],
+"amt": {
+"walk": [
+1,
+30,
+30
+]
+},
+"wk": 4
+},
+{
+"n": "Add strength",
+"aim": "2 days a week, 5 moves",
+"weeks": 8,
+"ex": [
+"goblet_squat",
+"one_arm_row",
+"push_up_incline",
+"hip_thrust",
+"plank"
+],
+"main": "all",
+"wk": 2
+},
+{
+"n": "Reach 200 to 300 minutes",
+"aim": "Cardio on 5 days, 2 strength days",
+"weeks": 16,
+"ex": [
+"walk",
+"run",
+"step_up",
+"squat",
+"band_row"
+],
+"main": "all",
+"amt": {
+"walk": [
+1,
+30,
+30
+],
+"run": [
+1,
+20,
+30
+]
+},
+"wk": 5
+}
+],
+"dose": "Most days a bit, small steady food changes, about 0.5 cm a week is plenty",
+"mistakes": [
+"Belly moves alone. They do not melt belly fat",
+"Skipping meals and then snacking"
+],
+"stirs": [
+[
+"cond:knee osteoarthritis",
+1.1
+],
+[
+"cond:plantar heel pain",
+1.2
+]
+],
+"helps": [
+"heart and sugar risk",
+"back and knee load"
+],
+"ev": "strong",
+"src": [
+[
+"Waist-to-height ratio is a better screening tool than waist circumference and BMI for adult cardiometabolic risk factors: systematic review and meta-analysis, 2012",
+"https://pubmed.ncbi.nlm.nih.gov/22106927/"
+],
+[
+"Aerobic Exercise and Weight Loss in Adults: A Systematic Review and Dose-Response Meta-Analysis, 2024",
+"https://pubmed.ncbi.nlm.nih.gov/39724371/"
+],
+[
+"The effect of abdominal exercise on abdominal fat, 2011",
+"https://pubmed.ncbi.nlm.nih.gov/21804427/"
+]
+]
+},
+{
+"id": "g_weight_5",
+"n": "Lose 5% of my weight and feel better",
+"group": "body",
+"scope": [
+"sys:whole",
+"org:heart"
+],
+"for": "adults with a BMI of 25 or more. Not in pregnancy or with an eating disorder now or before",
+"needs": [
+[
+"c.fat",
+1,
+1
+],
+[
+"a.base",
+2,
+0.6
+],
+[
+"r.fuel",
+2,
+0.6
+],
+[
+"r.sleep",
+2,
+0.4
+],
+[
+"c.muscle",
+2,
+0.4
+]
+],
+"sign": "5% lighter, and as strong as at the start",
+"weeks": [
+10,
+30
+],
+"path": [
+{
+"n": "Food first",
+"aim": "A small cut, about 300 to 500 kcal a day, protein at each meal, walk daily",
+"weeks": 4,
+"ex": [
+"walk",
+"sit_to_stand"
+],
+"main": [
+"walk"
+],
+"amt": {
+"walk": [
+1,
+15,
+30
+]
+},
+"wk": 7
+},
+{
+"n": "Protect muscle",
+"aim": "2 to 3 strength days",
+"weeks": 8,
+"ex": [
+"goblet_squat",
+"romanian_deadlift",
+"one_arm_row",
+"floor_press"
+],
+"main": "all"
+},
+{
+"n": "More minutes",
+"aim": "200 minutes or more of brisk movement a week",
+"weeks": 10,
+"ex": [
+"walk",
+"step_up",
+"squat",
+"band_row"
+],
+"main": [
+"walk"
+],
+"amt": {
+"walk": [
+1,
+30,
+45
+]
+},
+"wk": 5
+}
+],
+"dose": "About 0.5% of body weight a week, no faster than 1%",
+"mistakes": [
+"Crash diets",
+"No strength work",
+"Weighing in and giving up after one bad day"
+],
+"stirs": [
+[
+"cond:gallbladder disease",
+1.1
+]
+],
+"helps": [
+"knees, sugar, blood pressure, sleep"
+],
+"ev": "strong",
+"src": [
+[
+"American College of Sports Medicine Position Stand. Appropriate physical activity intervention strategies for weight loss and prevention of weight regain for adults, 2009",
+"https://pubmed.ncbi.nlm.nih.gov/19127177/"
+],
+[
+"Additional effects of exercise to hypocaloric diet on body weight, body composition, glycaemic control and cardio-respiratory fitness in adults with overweight or obesity and type 2 diabetes: A systematic review and meta-analysis, 2023",
+"https://pubmed.ncbi.nlm.nih.gov/36997475/"
+],
+[
+"Aerobic Exercise and Weight Loss in Adults: A Systematic Review and Dose-Response Meta-Analysis, 2024",
+"https://pubmed.ncbi.nlm.nih.gov/39724371/"
+]
+],
+"up": "g_weight_keep"
+},
+{
+"id": "g_weight_10",
+"n": "Lose 10% or more with medical backup",
+"group": "body",
+"scope": [
+"sys:whole",
+"org:heart"
+],
+"for": "adults with a BMI of 30 or more, or 27 with health problems, together with a doctor or dietitian",
+"needs": [
+[
+"c.fat",
+1,
+1
+],
+[
+"r.fuel",
+2,
+0.7
+],
+[
+"c.muscle",
+2,
+0.6
+],
+[
+"a.base",
+1,
+0.6
+],
+[
+"r.sleep",
+2,
+0.4
+]
+],
+"sign": "10% lighter, chair stands and grip not worse",
+"weeks": [
+24,
+70
+],
+"path": [
+{
+"n": "Get checked and start low",
+"aim": "Talk through food, medicine and support. Walk 10 to 20 minutes daily",
+"weeks": 4,
+"ex": [
+"walk",
+"sit_to_stand",
+"wall_press"
+],
+"main": [
+"walk"
+],
+"amt": {
+"walk": [
+1,
+10,
+20
+]
+},
+"wk": 7
+},
+{
+"n": "Strong while lighter",
+"aim": "2 to 3 strength days, protein at each meal",
+"weeks": 12,
+"ex": [
+"sit_to_stand",
+"glute_bridge",
+"band_row",
+"push_up_incline",
+"step_up"
+],
+"main": "all"
+},
+{
+"n": "Build a life you can keep",
+"aim": "150 to 250 minutes of movement a week",
+"weeks": 24,
+"ex": [
+"walk",
+"goblet_squat",
+"one_arm_row",
+"hip_hinge"
+],
+"main": [
+"walk"
+],
+"amt": {
+"walk": [
+1,
+20,
+40
+]
+},
+"wk": 5
+}
+],
+"dose": "Slow and steady, check in every month",
+"mistakes": [
+"Doing it alone",
+"Too little protein",
+"Chasing speed"
+],
+"stirs": [
+[
+"cond:gallbladder disease",
+1.3
+],
+[
+"cond:plantar heel pain",
+1.2
+]
+],
+"helps": [
+"knee and hip pain",
+"sleep apnea",
+"sugar"
+],
+"ev": "strong",
+"src": [
+[
+"American College of Sports Medicine Position Stand. Appropriate physical activity intervention strategies for weight loss and prevention of weight regain for adults, 2009",
+"https://pubmed.ncbi.nlm.nih.gov/19127177/"
+],
+[
+"Effects of Calorie Restriction With and Without Strength, Endurance or Mixed Training on Fat-Free and Skeletal Muscle Mass in Overweight or Obese Individuals-A Systematic Review With Pairwise Meta-Analysis and Network Meta-Analysis of Randomized Controlled Studies, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/42144246/"
+],
+[
+"Additional effects of exercise to hypocaloric diet on body weight, body composition, glycaemic control and cardio-respiratory fitness in adults with overweight or obesity and type 2 diabetes: A systematic review and meta-analysis, 2023",
+"https://pubmed.ncbi.nlm.nih.gov/36997475/"
+]
+],
+"up": "g_weight_keep"
+},
+{
+"id": "g_weight_keep",
+"n": "Keep the weight off",
+"group": "body",
+"scope": [
+"sys:whole",
+"org:heart"
+],
+"for": "adults who have lost weight and want to hold it",
+"needs": [
+[
+"a.base",
+2,
+0.9
+],
+[
+"c.fat",
+2,
+0.7
+],
+[
+"r.sleep",
+2,
+0.5
+],
+[
+"c.muscle",
+2,
+0.5
+],
+[
+"r.stress",
+2,
+0.4
+]
+],
+"sign": "Within 3% of your new weight after 12 months",
+"weeks": [
+26,
+52
+],
+"path": [
+{
+"n": "Hold still",
+"aim": "Eat for your new weight, weigh once a week, set an upper line",
+"weeks": 8,
+"ex": [
+"walk",
+"squat",
+"band_row"
+],
+"main": [],
+"like": [],
+"amt": {
+"walk": [
+1,
+20,
+30
+]
+},
+"wk": 7
+},
+{
+"n": "Move more",
+"aim": "200 to 300 minutes a week, much of it walking",
+"weeks": 12,
+"ex": [
+"walk",
+"step_up",
+"hip_thrust",
+"one_arm_row"
+],
+"main": [
+"walk"
+],
+"amt": {
+"walk": [
+1,
+30,
+50
+]
+},
+"wk": 5
+},
+{
+"n": "Plan for bumps",
+"aim": "After a holiday or illness go back to the first stage for 2 weeks",
+"weeks": 26,
+"ex": [
+"walk",
+"goblet_squat",
+"push_up",
+"deadlift"
+],
+"main": [],
+"like": [],
+"amt": {
+"walk": [
+1,
+30,
+45
+]
+},
+"wk": 1
+}
+],
+"dose": "Movement on most days, strength twice a week, for good",
+"mistakes": [
+"Stopping training once the goal is reached",
+"All or nothing thinking"
+],
+"stirs": [
+[
+"cond:running-related injury",
+1.1
+]
+],
+"helps": [
+"heart and sugar",
+"mood"
+],
+"ev": "moderate",
+"src": [
+[
+"American College of Sports Medicine Position Stand. Appropriate physical activity intervention strategies for weight loss and prevention of weight regain for adults, 2009",
+"https://pubmed.ncbi.nlm.nih.gov/19127177/"
+],
+[
+"Aerobic Exercise and Weight Loss in Adults: A Systematic Review and Dose-Response Meta-Analysis, 2024",
+"https://pubmed.ncbi.nlm.nih.gov/39724371/"
+]
+]
+},
+{
+"id": "g_fat_keep_muscle",
+"n": "Lose fat and keep my muscle",
+"group": "body",
+"scope": [
+"sys:whole",
+"mus:vastus_lateralis",
+"mus:vastus_medialis",
+"mus:vastus_intermedius",
+"mus:rectus_femoris",
+"mus:gluteus_maximus",
+"mus:latissimus_dorsi",
+"mus:teres_major",
+"mus:sternocostal_head_of_pectoralis_major",
+"mus:clavicular_head_of_pectoralis_major"
+],
+"for": "adults with fat to lose, new or used to lifting. Not for lean people",
+"needs": [
+[
+"c.fat",
+3,
+0.9
+],
+[
+"c.muscle",
+2,
+0.9
+],
+[
+"r.fuel",
+3,
+0.8
+],
+[
+"s.hipext",
+2,
+0.4
+],
+[
+"s.push",
+2,
+0.4
+],
+[
+"r.sleep",
+2,
+0.5
+]
+],
+"sign": "Waist down 4 cm or more, lifts the same or better",
+"weeks": [
+8,
+24
+],
+"path": [
+{
+"n": "Set the base",
+"aim": "3 full body days, write down your weights",
+"weeks": 3,
+"ex": [
+"squat",
+"one_arm_row",
+"floor_press",
+"romanian_deadlift"
+],
+"main": "all"
+},
+{
+"n": "Small food cut",
+"aim": "300 to 500 kcal less a day, 1.6 g protein per kg",
+"weeks": 8,
+"ex": [
+"goblet_squat",
+"hip_thrust",
+"band_pulldown",
+"push_up",
+"lateral_raise"
+],
+"main": [],
+"like": [],
+"wk": 7
+},
+{
+"n": "Hold",
+"aim": "Back to normal eating for 2 to 4 weeks",
+"weeks": 3,
+"ex": [
+"squat",
+"deadlift",
+"inverted_row",
+"bench_press"
+],
+"main": "all"
+}
+],
+"dose": "Lift 3 days, walk on the others",
+"mistakes": [
+"Swapping weights for endless light reps",
+"Cutting food in half"
+],
+"stirs": [
+[
+"cond:relative energy deficiency in sport",
+1.3
+],
+[
+"cond:rotator cuff tendinopathy",
+1.1
+]
+],
+"helps": [
+"shape, strength and health together"
+],
+"ev": "strong",
+"src": [
+[
+"Effects of Calorie Restriction With and Without Strength, Endurance or Mixed Training on Fat-Free and Skeletal Muscle Mass in Overweight or Obese Individuals-A Systematic Review With Pairwise Meta-Analysis and Network Meta-Analysis of Randomized Controlled Studies, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/42144246/"
+],
+[
+"A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults, 2018",
+"https://pubmed.ncbi.nlm.nih.gov/28698222/"
+],
+[
+"Resistance training prescription for muscle strength and hypertrophy in healthy adults: a systematic review and Bayesian network meta-analysis, 2023",
+"https://pubmed.ncbi.nlm.nih.gov/37414459/"
+]
+]
+},
+{
+"id": "g_belly_deep",
+"n": "Lose the deep belly fat",
+"group": "body",
+"scope": [
+"sys:whole",
+"org:liver",
+"mus:rectus_abdominis",
+"mus:external_abdominal_oblique",
+"mus:internal_abdominal_oblique",
+"mus:transversus_abdominis"
+],
+"for": "adults with a waist above half their height",
+"needs": [
+[
+"a.base",
+2,
+0.9
+],
+[
+"a.max",
+2,
+0.6
+],
+[
+"c.fat",
+2,
+1
+],
+[
+"r.sleep",
+2,
+0.4
+],
+[
+"r.stress",
+2,
+0.3
+]
+],
+"sign": "Waist 3 to 5 cm smaller, even if the scale moves little",
+"weeks": [
+8,
+24
+],
+"path": [
+{
+"n": "Brisk walking",
+"aim": "30 minutes, 4 days",
+"weeks": 3,
+"ex": [
+"walk"
+],
+"main": [
+"walk"
+],
+"amt": {
+"walk": [
+1,
+30,
+30
+]
+},
+"wk": 4
+},
+{
+"n": "Harder minutes",
+"aim": "2 days with 6 times 2 minutes hard",
+"weeks": 5,
+"ex": [
+"step_up",
+"high_knees",
+"run"
+],
+"main": [],
+"do": "On stairs, uphill or running",
+"like": [
+"step_up",
+"high_knees"
+],
+"amt": {
+"run": [
+1,
+20,
+30
+]
+},
+"wk": 2
+},
+{
+"n": "Mix",
+"aim": "3 cardio and 2 strength days",
+"weeks": 8,
+"ex": [
+"run",
+"squat",
+"band_row",
+"push_up"
+],
+"main": "all",
+"amt": {
+"run": [
+1,
+20,
+30
+]
+}
+}
+],
+"dose": "3 to 5 days a week, 150 minutes or more",
+"mistakes": [
+"Hundreds of sit-ups",
+"Alcohol every evening"
+],
+"stirs": [
+[
+"cond:patellofemoral pain",
+1.2
+],
+[
+"cond:plantar heel pain",
+1.1
+]
+],
+"helps": [
+"liver, sugar and heart"
+],
+"ev": "strong",
+"src": [
+[
+"Effects of various exercise types on visceral adipose tissue in individuals with overweight and obesity: A systematic review and network meta-analysis of 84 randomized controlled trials, 2024",
+"https://pubmed.ncbi.nlm.nih.gov/38031812/"
+],
+[
+"The Effect of Resistance Training in Healthy Adults on Body Fat Percentage, Fat Mass and Visceral Fat: A Systematic Review and Meta-Analysis, 2022",
+"https://pubmed.ncbi.nlm.nih.gov/34536199/"
+],
+[
+"The effect of abdominal exercise on abdominal fat, 2011",
+"https://pubmed.ncbi.nlm.nih.gov/21804427/"
+]
+]
+},
+{
+"id": "g_recomp",
+"n": "Same weight, more muscle, less fat",
+"group": "body",
+"scope": [
+"sys:whole",
+"mus:vastus_lateralis",
+"mus:vastus_medialis",
+"mus:vastus_intermedius",
+"mus:rectus_femoris",
+"mus:gluteus_maximus",
+"mus:latissimus_dorsi",
+"mus:teres_major",
+"mus:sternocostal_head_of_pectoralis_major",
+"mus:clavicular_head_of_pectoralis_major",
+"mus:clavicular_part_of_deltoid",
+"mus:acromial_part_of_deltoid",
+"mus:scapular_spinal_part_of_deltoid"
+],
+"for": "adults new to lifting or back after a break",
+"needs": [
+[
+"c.muscle",
+3,
+1
+],
+[
+"r.fuel",
+3,
+0.8
+],
+[
+"c.fat",
+2,
+0.6
+],
+[
+"r.sleep",
+2,
+0.5
+],
+[
+"s.kneeext",
+2,
+0.4
+]
+],
+"sign": "Waist smaller, lifts up, the scale within 2 kg",
+"weeks": [
+12,
+40
+],
+"path": [
+{
+"n": "Learn the lifts",
+"aim": "3 days, 2 sets of 10 to 12",
+"weeks": 4,
+"ex": [
+"goblet_squat",
+"hip_hinge",
+"one_arm_row",
+"push_up"
+],
+"main": "all",
+"wk": 3
+},
+{
+"n": "Add load",
+"aim": "3 sets of 6 to 12, last reps hard",
+"weeks": 10,
+"ex": [
+"squat",
+"romanian_deadlift",
+"bench_press",
+"band_pulldown"
+],
+"main": "all"
+},
+{
+"n": "Fill the gaps",
+"aim": "10 or more sets a week per muscle",
+"weeks": 10,
+"ex": [
+"hip_thrust",
+"inverted_row",
+"incline_dumbbell_press",
+"lateral_raise",
+"split_squat"
+],
+"main": "all"
+}
+],
+"dose": "3 days a week, 1.4 to 1.6 g protein per kg, normal calories",
+"mistakes": [
+"Watching the scale only",
+"Changing the plan each week"
+],
+"stirs": [
+[
+"cond:low back pain",
+1.1
+],
+[
+"cond:subacromial shoulder pain",
+1.2
+]
+],
+"helps": [
+"strength and sugar control"
+],
+"ev": "moderate",
+"src": [
+[
+"Resistance training prescription for muscle strength and hypertrophy in healthy adults: a systematic review and Bayesian network meta-analysis, 2023",
+"https://pubmed.ncbi.nlm.nih.gov/37414459/"
+],
+[
+"The Effect of Resistance Training in Healthy Adults on Body Fat Percentage, Fat Mass and Visceral Fat: A Systematic Review and Meta-Analysis, 2022",
+"https://pubmed.ncbi.nlm.nih.gov/34536199/"
+],
+[
+"A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults, 2018",
+"https://pubmed.ncbi.nlm.nih.gov/28698222/"
+]
+]
+},
+{
+"id": "g_meno_body",
+"n": "Stay strong and in shape through menopause",
+"group": "body",
+"scope": [
+"sys:whole",
+"sys:bone",
+"mus:vastus_lateralis",
+"mus:vastus_medialis",
+"mus:vastus_intermedius",
+"mus:rectus_femoris",
+"mus:gluteus_maximus",
+"mus:iliocostalis_lumborum",
+"mus:longissimus_thoracis",
+"mus:multifidus_lumborum",
+"mus:quadratus_lumborum"
+],
+"for": "women before, in and after menopause",
+"needs": [
+[
+"c.muscle",
+2,
+0.9
+],
+[
+"s.hipext",
+2,
+0.7
+],
+[
+"t.bone",
+2,
+0.7
+],
+[
+"c.fat",
+2,
+0.6
+],
+[
+"r.sleep",
+2,
+0.6
+],
+[
+"r.fuel",
+2,
+0.5
+]
+],
+"sign": "Heavier lifts than 6 months ago, waist steady",
+"weeks": [
+12,
+40
+],
+"path": [
+{
+"n": "Learn",
+"aim": "2 days, 2 sets of 10",
+"weeks": 4,
+"ex": [
+"goblet_squat",
+"hip_hinge",
+"one_arm_row",
+"push_up_incline",
+"calf_raise"
+],
+"main": "all",
+"wk": 2
+},
+{
+"n": "Go heavier",
+"aim": "3 sets of 6 to 8, last reps hard",
+"weeks": 10,
+"ex": [
+"deadlift",
+"squat",
+"overhead_press",
+"band_pulldown"
+],
+"main": "all"
+},
+{
+"n": "Add small impacts",
+"aim": "20 to 50 hops or stamps, 3 days, if bones and pelvic floor allow",
+"weeks": 10,
+"ex": [
+"pogo_hops",
+"deadlift",
+"split_squat",
+"bench_press"
+],
+"main": [
+"pogo_hops"
+],
+"amt": {
+"pogo_hops": [
+2,
+10,
+25
+]
+},
+"wk": 3
+}
+],
+"dose": "2 to 3 strength days, 150 minutes of brisk movement",
+"mistakes": [
+"Only light weights and cardio",
+"Too little protein"
+],
+"stirs": [
+[
+"cond:gluteal tendinopathy",
+1.3
+],
+[
+"cond:pelvic organ prolapse",
+1.2
+]
+],
+"helps": [
+"bones",
+"hot flushes and sleep, for some"
+],
+"ev": "moderate",
+"src": [
+[
+"Resistance training effects on healthy postmenopausal women: a systematic review with meta-analysis, 2024",
+"https://pubmed.ncbi.nlm.nih.gov/38353251/"
+],
+[
+"The effects of exercise training on body composition in postmenopausal women: a systematic review and meta-analysis, 2023",
+"https://pubmed.ncbi.nlm.nih.gov/37388207/"
+],
+[
+"High-Intensity Resistance and Impact Training Improves Bone Mineral Density and Physical Function in Postmenopausal Women With Osteopenia and Osteoporosis: The LIFTMOR Randomized Controlled Trial, 2018",
+"https://pubmed.ncbi.nlm.nih.gov/28975661/"
+],
+[
+"The Efficacy of Strength Exercises for Reducing the Symptoms of Menopause: A Systematic Review, 2023",
+"https://pubmed.ncbi.nlm.nih.gov/36675477/"
+]
+]
+},
+{
+"id": "g_meds_muscle",
+"n": "Keep my muscle on weight loss medicine",
+"group": "body",
+"scope": [
+"sys:whole",
+"mus:vastus_lateralis",
+"mus:vastus_medialis",
+"mus:vastus_intermedius",
+"mus:rectus_femoris",
+"mus:gluteus_maximus",
+"mus:latissimus_dorsi",
+"mus:teres_major"
+],
+"for": "adults on a GLP-1 type medicine from their doctor",
+"needs": [
+[
+"c.muscle",
+2,
+1
+],
+[
+"r.fuel",
+3,
+0.9
+],
+[
+"s.kneeext",
+2,
+0.7
+],
+[
+"s.grip",
+2,
+0.4
+],
+[
+"a.base",
+2,
+0.4
+]
+],
+"sign": "Chair stands and grip the same or better as the weight drops",
+"weeks": [
+8,
+52
+],
+"path": [
+{
+"n": "Start the week you start the drug",
+"aim": "2 days, 5 moves, easy",
+"weeks": 4,
+"ex": [
+"sit_to_stand",
+"band_row",
+"push_up_incline",
+"glute_bridge",
+"calf_raise"
+],
+"main": "all",
+"wk": 2
+},
+{
+"n": "Get stronger",
+"aim": "3 days, last reps hard",
+"weeks": 12,
+"ex": [
+"goblet_squat",
+"romanian_deadlift",
+"one_arm_row",
+"floor_press"
+],
+"main": "all",
+"wk": 3
+},
+{
+"n": "Hold it",
+"aim": "Keep 2 to 3 days for as long as the weight drops, and after",
+"weeks": 24,
+"ex": [
+"squat",
+"hip_thrust",
+"band_pulldown",
+"overhead_press",
+"walk"
+],
+"main": "all",
+"amt": {
+"walk": [
+1,
+20,
+30
+]
+},
+"wk": 3
+}
+],
+"dose": "2 to 3 strength days, protein first at each meal",
+"mistakes": [
+"Living on a few bites a day",
+"Training on a day of vomiting or dizziness"
+],
+"stirs": [
+[
+"cond:gallbladder disease",
+1.2
+],
+[
+"cond:relative energy deficiency in sport",
+1.3
+]
+],
+"helps": [
+"strength in later life",
+"keeping the weight off"
+],
+"ev": "moderate",
+"src": [
+[
+"Incretin-Based Weight Loss Pharmacotherapy: Can Resistance Exercise Optimize Changes in Body Composition?, 2024",
+"https://pubmed.ncbi.nlm.nih.gov/38687506/"
+],
+[
+"Lean Mass Changes With Incretin Therapy Versus Lifestyle Intervention: A Systematic Review and Meta-Analysis of Randomised Controlled Trials, 2026",
+"https://pubmed.ncbi.nlm.nih.gov/41877354/"
+]
+]
+},
+{
+"id": "g_weight_gain",
+"n": "Gain weight in a healthy way",
+"group": "body",
+"scope": [
+"sys:whole",
+"mus:vastus_lateralis",
+"mus:vastus_medialis",
+"mus:vastus_intermedius",
+"mus:rectus_femoris",
+"mus:gluteus_maximus",
+"mus:sternocostal_head_of_pectoralis_major",
+"mus:clavicular_head_of_pectoralis_major",
+"mus:latissimus_dorsi",
+"mus:teres_major"
+],
+"for": "adults who are underweight or lost weight after illness. Get unplanned weight loss checked first",
+"needs": [
+[
+"r.fuel",
+3,
+1
+],
+[
+"c.muscle",
+2,
+1
+],
+[
+"s.hipext",
+2,
+0.4
+],
+[
+"r.sleep",
+2,
+0.4
+]
+],
+"sign": "2 to 4 kg heavier in 3 to 4 months, and stronger",
+"weeks": [
+10,
+30
+],
+"path": [
+{
+"n": "Eat on time",
+"aim": "3 meals and 2 snacks, 300 to 500 kcal more a day",
+"weeks": 3,
+"ex": [
+"sit_to_stand",
+"band_row",
+"push_up_incline"
+],
+"main": [],
+"like": [],
+"wk": 7
+},
+{
+"n": "Lift",
+"aim": "3 days, 3 sets of 8 to 12",
+"weeks": 8,
+"ex": [
+"goblet_squat",
+"romanian_deadlift",
+"floor_press",
+"one_arm_row"
+],
+"main": "all",
+"wk": 3
+},
+{
+"n": "Lift more",
+"aim": "Add sets and weight",
+"weeks": 10,
+"ex": [
+"squat",
+"hip_thrust",
+"incline_dumbbell_press",
+"band_pulldown"
+],
+"main": "all"
+}
+],
+"dose": "3 strength days, 1.6 g protein per kg, light cardio only for health",
+"mistakes": [
+"Long cardio with little food",
+"Junk food only"
+],
+"stirs": [
+[
+"cond:low back pain",
+1.1
+]
+],
+"helps": [
+"strength, bones and warmth"
+],
+"ev": "moderate",
+"src": [
+[
+"Effect of Small and Large Energy Surpluses on Strength, Muscle, and Skinfold Thickness in Resistance-Trained Individuals: A Parallel Groups Design, 2023",
+"https://pubmed.ncbi.nlm.nih.gov/37914977/"
+],
+[
+"A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults, 2018",
+"https://pubmed.ncbi.nlm.nih.gov/28698222/"
+],
+[
+"Resistance training prescription for muscle strength and hypertrophy in healthy adults: a systematic review and Bayesian network meta-analysis, 2023",
+"https://pubmed.ncbi.nlm.nih.gov/37414459/"
+]
+]
+},
+{
+"id": "g_stop_creep",
+"n": "Stop the slow gain of each year",
+"group": "body",
+"scope": [
+"sys:whole",
+"org:heart"
+],
+"for": "adults who add about a kilo each year",
+"needs": [
+[
+"a.base",
+2,
+0.9
+],
+[
+"c.muscle",
+2,
+0.5
+],
+[
+"c.fat",
+2,
+0.7
+],
+[
+"r.sleep",
+2,
+0.4
+]
+],
+"sign": "Same weight and waist after 12 months",
+"weeks": [
+8,
+52
+],
+"path": [
+{
+"n": "Count steps",
+"aim": "Find your normal day, add 2,000 steps",
+"weeks": 4,
+"ex": [
+"walk"
+],
+"main": [
+"walk"
+],
+"amt": {
+"walk": [
+1,
+20,
+30
+]
+},
+"wk": 7
+},
+{
+"n": "Two strength days",
+"aim": "20 minutes each",
+"weeks": 8,
+"ex": [
+"squat",
+"push_up",
+"band_row",
+"hip_thrust"
+],
+"main": "all",
+"wk": 2
+},
+{
+"n": "Watch one number",
+"aim": "Waist once a month, act at plus 2 cm",
+"weeks": 40,
+"ex": [
+"walk",
+"goblet_squat",
+"one_arm_row"
+],
+"main": [],
+"like": [],
+"amt": {
+"walk": [
+1,
+20,
+30
+]
+},
+"wk": 1
+}
+],
+"dose": "Daily steps, strength twice a week",
+"mistakes": [
+"Weekend eating that undoes the week",
+"Sitting all evening"
+],
+"stirs": [
+[
+"cond:plantar heel pain",
+1.1
+]
+],
+"helps": [
+"long-term heart and joint health"
+],
+"ev": "moderate",
+"src": [
+[
+"American College of Sports Medicine Position Stand. Appropriate physical activity intervention strategies for weight loss and prevention of weight regain for adults, 2009",
+"https://pubmed.ncbi.nlm.nih.gov/19127177/"
+],
+[
+"Daily steps and health outcomes in adults: a systematic review and dose-response meta-analysis, 2025",
+"https://pubmed.ncbi.nlm.nih.gov/40713949/"
+]
+]
+}
 ]

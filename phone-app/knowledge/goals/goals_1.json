@@ -17,7 +17,7 @@
 [
 "s.push",
 2,
-1.0
+1
 ],
 [
 "e.trunk",
@@ -41,6 +41,13 @@
 ]
 ],
 "sign": "One push-up, chest to a fist above the floor, body in one line",
+"line": {
+"s.push": {
+"m": 1,
+"f": 10,
+"is": "m"
+}
+},
 "weeks": [
 4,
 24
@@ -54,7 +61,17 @@
 "wall_press",
 "push_up_incline",
 "plank"
+],
+"main": [
+"push_up_incline"
+],
+"amt": {
+"push_up_incline": [
+3,
+12,
+12
 ]
+}
 },
 {
 "n": "Lower hands",
@@ -63,7 +80,17 @@
 "ex": [
 "push_up_incline",
 "plank"
+],
+"main": [
+"push_up_incline"
+],
+"amt": {
+"push_up_incline": [
+3,
+8,
+8
 ]
+}
 },
 {
 "n": "Lower slowly",
@@ -73,7 +100,23 @@
 "push_up",
 "floor_press",
 "plank"
+],
+"main": [
+"push_up"
+],
+"ez": [
+"push_up"
+],
+"amt": {
+"push_up": [
+5,
+1,
+1
 ]
+},
+"way": {
+"push_up": "Only the way down, in 5 seconds. Come up from your knees"
+}
 }
 ],
 "dose": "2 to 3 times a week, about 48 hours between, 3 sets, stop 1 to 3 repeats before you fail",
@@ -111,7 +154,12 @@
 "Low-load bench press and push-up induce similar muscle hypertrophy and strength gain, 2017",
 "https://pubmed.ncbi.nlm.nih.gov/29541130/"
 ]
-]
+],
+"own": [
+"push_up",
+1
+],
+"up": "g_pushup_ten"
 },
 {
 "id": "g_pushup_ten",
@@ -131,7 +179,7 @@
 [
 "s.push",
 3,
-1.0
+1
 ],
 [
 "e.arms",
@@ -155,6 +203,13 @@
 ]
 ],
 "sign": "10 push-ups without a break, same depth on the first and the last",
+"line": {
+"s.push": {
+"m": 10,
+"f": 22,
+"is": "m"
+}
+},
 "weeks": [
 4,
 20
@@ -167,7 +222,17 @@
 "ex": [
 "push_up",
 "push_up_incline"
+],
+"main": [
+"push_up"
+],
+"amt": {
+"push_up": [
+8,
+1,
+3
 ]
+}
 },
 {
 "n": "Fewer, longer sets",
@@ -177,7 +242,17 @@
 "push_up",
 "plank",
 "floor_press"
+],
+"main": [
+"push_up"
+],
+"amt": {
+"push_up": [
+4,
+5,
+5
 ]
+}
 },
 {
 "n": "Join them up",
@@ -186,7 +261,17 @@
 "ex": [
 "push_up",
 "dead_bug"
+],
+"main": [
+"push_up"
+],
+"amt": {
+"push_up": [
+3,
+7,
+8
 ]
+}
 }
 ],
 "dose": "2 to 3 times a week, about 48 hours between, 10 or more hard sets a week for chest and triceps",
@@ -228,7 +313,12 @@
 "Dose-response relationship between weekly resistance training volume and increases in muscle mass: A systematic review and meta-analysis, 2017",
 "https://pubmed.ncbi.nlm.nih.gov/27433992/"
 ]
-]
+],
+"own": [
+"push_up",
+10
+],
+"up": "g_pushup_thirty"
 },
 {
 "id": "g_pushup_thirty",
@@ -249,7 +339,7 @@
 [
 "s.push",
 4,
-1.0
+1
 ],
 [
 "e.arms",
@@ -268,6 +358,13 @@
 ]
 ],
 "sign": "30 full push-ups without resting on the floor",
+"line": {
+"s.push": {
+"m": 30,
+"f": 48,
+"is": "m"
+}
+},
 "weeks": [
 8,
 30
@@ -281,7 +378,17 @@
 "push_up",
 "floor_press",
 "band_row"
+],
+"main": [
+"push_up"
+],
+"amt": {
+"push_up": [
+5,
+8,
+10
 ]
+}
 },
 {
 "n": "Heavier",
@@ -291,7 +398,20 @@
 "push_up",
 "bench_press",
 "one_arm_row"
+],
+"main": [
+"push_up"
+],
+"amt": {
+"push_up": [
+4,
+8,
+8
 ]
+},
+"way": {
+"push_up": "With your feet up, or with a loaded bag on your back"
+}
 },
 {
 "n": "Density",
@@ -300,7 +420,17 @@
 "ex": [
 "push_up",
 "plank"
+],
+"main": [
+"push_up"
+],
+"amt": {
+"push_up": [
+3,
+18,
+20
 ]
+}
 }
 ],
 "dose": "3 times a week, two harder days and one easy day",
@@ -341,7 +471,12 @@
 "Strength and Hypertrophy Adaptations Between Low- vs. High-Load Resistance Training: A Systematic Review and Meta-analysis, 2017",
 "https://pubmed.ncbi.nlm.nih.gov/28834797/"
 ]
-]
+],
+"own": [
+"push_up",
+30
+],
+"up": "g_pushup_onearm"
 },
 {
 "id": "g_pushup_onearm",
@@ -363,7 +498,7 @@
 [
 "s.push",
 4,
-1.0
+1
 ],
 [
 "s.trunkrot",
@@ -400,7 +535,20 @@
 "push_up",
 "pallof_press",
 "side_plank"
+],
+"main": [
+"push_up"
+],
+"amt": {
+"push_up": [
+4,
+6,
+6
 ]
+},
+"way": {
+"push_up": "One hand on a book or ball"
+}
 },
 {
 "n": "High one-arm",
@@ -409,7 +557,20 @@
 "ex": [
 "push_up_incline",
 "pallof_press"
+],
+"main": [
+"push_up_incline"
+],
+"amt": {
+"push_up_incline": [
+4,
+5,
+5
 ]
+},
+"way": {
+"push_up_incline": "On one arm, hand on a table"
+}
 },
 {
 "n": "Low one-arm",
@@ -418,7 +579,20 @@
 "ex": [
 "push_up_incline",
 "push_up"
+],
+"main": [
+"push_up_incline"
+],
+"amt": {
+"push_up_incline": [
+4,
+3,
+4
 ]
+},
+"way": {
+"push_up_incline": "On one arm, hand on a low step"
+}
 },
 {
 "n": "To the floor",
@@ -427,7 +601,20 @@
 "ex": [
 "push_up",
 "side_plank"
+],
+"main": [
+"push_up"
+],
+"amt": {
+"push_up": [
+5,
+1,
+1
 ]
+},
+"way": {
+"push_up": "On one arm, a slow way down. At the end, try one full one"
+}
 }
 ],
 "dose": "2 to 3 times a week, 3 to 5 sets of 3 to 6 per arm",
@@ -484,7 +671,7 @@
 [
 "s.push",
 3,
-1.0
+1
 ],
 [
 "s.elbext",
@@ -521,6 +708,11 @@
 "push_up",
 "prone_y",
 "plank"
+],
+"main": [],
+"do": "Hold yourself up between two bars or two sturdy chairs",
+"like": [
+"chair_dip"
 ]
 },
 {
@@ -531,7 +723,17 @@
 "chair_dip",
 "push_up",
 "triceps_band"
+],
+"main": [
+"chair_dip"
+],
+"amt": {
+"chair_dip": [
+3,
+8,
+8
 ]
+}
 },
 {
 "n": "Slow lowers",
@@ -540,6 +742,11 @@
 "ex": [
 "chair_dip",
 "bench_press"
+],
+"main": [],
+"do": "On two parallel bars",
+"like": [
+"chair_dip"
 ]
 }
 ],
@@ -596,8 +803,8 @@
 "needs": [
 [
 "s.push",
-4,
-1.0
+3,
+1
 ],
 [
 "s.elbext",
@@ -625,7 +832,7 @@
 0.4
 ]
 ],
-"sign": "One clean press of a bar that weighs what I weigh, paused on the chest",
+"sign": "One clean press of a bar that weighs what you weigh, paused on the chest",
 "weeks": [
 16,
 104
@@ -639,7 +846,17 @@
 "bench_press",
 "band_row",
 "push_up"
+],
+"main": [
+"bench_press"
+],
+"amt": {
+"bench_press": [
+3,
+8,
+8
 ]
+}
 },
 {
 "n": "Build",
@@ -649,7 +866,17 @@
 "bench_press",
 "incline_dumbbell_press",
 "one_arm_row"
+],
+"main": [
+"bench_press"
+],
+"amt": {
+"bench_press": [
+4,
+6,
+8
 ]
+}
 },
 {
 "n": "Heavy",
@@ -659,7 +886,17 @@
 "bench_press",
 "triceps_band",
 "face_pull"
+],
+"main": [
+"bench_press"
+],
+"amt": {
+"bench_press": [
+4,
+3,
+5
 ]
+}
 },
 {
 "n": "Test",
@@ -668,7 +905,20 @@
 "ex": [
 "bench_press",
 "band_row"
+],
+"main": [
+"bench_press"
+],
+"amt": {
+"bench_press": [
+2,
+3,
+5
 ]
+},
+"way": {
+"bench_press": "An easy week: about a third less weight"
+}
 }
 ],
 "dose": "2 to 3 pressing days a week, 2 to 5 sets, 2 to 3 minutes rest",
@@ -680,7 +930,7 @@
 "stirs": [
 [
 "cond:pectoralis major strain",
-2.0
+2
 ],
 [
 "cond:acromioclavicular joint pain",
@@ -733,7 +983,7 @@
 [
 "s.press",
 3,
-1.0
+1
 ],
 [
 "m.overhead",
@@ -761,7 +1011,12 @@
 0.4
 ]
 ],
-"sign": "One strict press of half my body weight, no knee push",
+"sign": "One strict press of half your body weight, no knee push",
+"line": {
+"s.press": {
+"v": 43
+}
+},
 "weeks": [
 12,
 60
@@ -775,6 +1030,9 @@
 "wall_slide",
 "lat_stretch",
 "overhead_press"
+],
+"main": [
+"wall_slide"
 ]
 },
 {
@@ -785,7 +1043,17 @@
 "overhead_press",
 "lateral_raise",
 "prone_y"
+],
+"main": [
+"overhead_press"
+],
+"amt": {
+"overhead_press": [
+3,
+8,
+8
 ]
+}
 },
 {
 "n": "Heavy",
@@ -795,7 +1063,17 @@
 "overhead_press",
 "pike_push_up",
 "triceps_band"
+],
+"main": [
+"overhead_press"
+],
+"amt": {
+"overhead_press": [
+4,
+4,
+6
 ]
+}
 },
 {
 "n": "Test",
@@ -803,7 +1081,17 @@
 "weeks": 1,
 "ex": [
 "overhead_press"
+],
+"main": [
+"overhead_press"
+],
+"amt": {
+"overhead_press": [
+2,
+4,
+6
 ]
+}
 }
 ],
 "dose": "2 times a week, 3 to 4 sets, 2 minutes rest",
@@ -866,7 +1154,7 @@
 [
 "s.grip",
 3,
-1.0
+1
 ],
 [
 "m.overhead",
@@ -897,7 +1185,23 @@
 "ex": [
 "dead_hang",
 "band_pulldown"
+],
+"main": [
+"dead_hang"
+],
+"ez": [
+"dead_hang"
+],
+"amt": {
+"dead_hang": [
+5,
+20,
+20
 ]
+},
+"way": {
+"dead_hang": "Keep some of your weight on your feet"
+}
 },
 {
 "n": "Free hang",
@@ -906,7 +1210,17 @@
 "ex": [
 "dead_hang",
 "farmer_carry"
+],
+"main": [
+"dead_hang"
+],
+"amt": {
+"dead_hang": [
+6,
+15,
+20
 ]
+}
 },
 {
 "n": "Longer",
@@ -916,7 +1230,17 @@
 "dead_hang",
 "wrist_curl_up",
 "lat_stretch"
+],
+"main": [
+"dead_hang"
+],
+"amt": {
+"dead_hang": [
+3,
+35,
+45
 ]
+}
 }
 ],
 "dose": "3 times a week, 2 to 3 minutes of hanging in all",
@@ -945,7 +1269,12 @@
 "opening jars and carrying bags"
 ],
 "ev": "expert",
-"src": []
+"src": [],
+"own": [
+"dead_hang",
+60
+],
+"up": "g_pullup_first"
 },
 {
 "id": "g_pullup_first",
@@ -965,7 +1294,7 @@
 [
 "s.pull",
 3,
-1.0
+1
 ],
 [
 "s.grip",
@@ -994,6 +1323,11 @@
 ]
 ],
 "sign": "Chin over the bar from a dead hang, no swing",
+"line": {
+"s.pull": {
+"v": 86
+}
+},
 "weeks": [
 8,
 40
@@ -1007,7 +1341,20 @@
 "dead_hang",
 "band_row",
 "band_pulldown"
+],
+"main": [
+"dead_hang"
+],
+"amt": {
+"dead_hang": [
+3,
+20,
+30
 ]
+},
+"way": {
+"dead_hang": "Pull your shoulder blades down 5 times in each hang"
+}
 },
 {
 "n": "Rows and pulldowns",
@@ -1017,7 +1364,17 @@
 "inverted_row",
 "band_pulldown",
 "biceps_curl"
+],
+"main": [
+"inverted_row"
+],
+"amt": {
+"inverted_row": [
+4,
+6,
+8
 ]
+}
 },
 {
 "n": "Slow lowers",
@@ -1026,7 +1383,23 @@
 "ex": [
 "pull_up",
 "inverted_row"
+],
+"main": [
+"pull_up"
+],
+"ez": [
+"pull_up"
+],
+"amt": {
+"pull_up": [
+5,
+1,
+1
 ]
+},
+"way": {
+"pull_up": "Only the way down: step up to the top, then lower for 5 to 8 seconds"
+}
 },
 {
 "n": "Light help",
@@ -1035,7 +1408,23 @@
 "ex": [
 "pull_up",
 "dead_hang"
+],
+"main": [
+"pull_up"
+],
+"ez": [
+"pull_up"
+],
+"amt": {
+"pull_up": [
+3,
+3,
+5
 ]
+},
+"way": {
+"pull_up": "With a long band around the bar and under your knees"
+}
 }
 ],
 "dose": "2 to 3 times a week, 48 hours between",
@@ -1073,7 +1462,12 @@
 "Resistance training prescription for muscle strength and hypertrophy in healthy adults: a systematic review and Bayesian network meta-analysis, 2023",
 "https://pubmed.ncbi.nlm.nih.gov/37414459/"
 ]
-]
+],
+"own": [
+"pull_up",
+1
+],
+"up": "g_pullup_ten"
 },
 {
 "id": "g_pullup_ten",
@@ -1093,7 +1487,7 @@
 [
 "s.pull",
 4,
-1.0
+1
 ],
 [
 "e.arms",
@@ -1117,6 +1511,11 @@
 ]
 ],
 "sign": "10 pull-ups from straight arms, chin over the bar each time",
+"line": {
+"s.pull": {
+"v": 114
+}
+},
 "weeks": [
 8,
 52
@@ -1129,7 +1528,17 @@
 "ex": [
 "pull_up",
 "inverted_row"
+],
+"main": [
+"pull_up"
+],
+"amt": {
+"pull_up": [
+8,
+2,
+2
 ]
+}
 },
 {
 "n": "Heavier or slower",
@@ -1139,7 +1548,17 @@
 "pull_up",
 "one_arm_row",
 "hammer_curl"
+],
+"main": [
+"pull_up"
+],
+"amt": {
+"pull_up": [
+4,
+4,
+4
 ]
+}
 },
 {
 "n": "Longer sets",
@@ -1149,7 +1568,17 @@
 "pull_up",
 "face_pull",
 "dead_hang"
+],
+"main": [
+"pull_up"
+],
+"amt": {
+"pull_up": [
+3,
+6,
+8
 ]
+}
 }
 ],
 "dose": "2 to 3 times a week, 20 to 40 good repeats per session",
@@ -1161,7 +1590,7 @@
 "stirs": [
 [
 "cond:golfer's elbow",
-2.0
+2
 ],
 [
 "cond:rotator cuff tendinopathy",
@@ -1179,7 +1608,7 @@
 "helps": [
 "climbing",
 "rowing",
-"a balanced shoulder when I press a lot"
+"a balanced shoulder when you press a lot"
 ],
 "ev": "moderate",
 "src": [
@@ -1191,7 +1620,12 @@
 "Dose-response relationship between weekly resistance training volume and increases in muscle mass: A systematic review and meta-analysis, 2017",
 "https://pubmed.ncbi.nlm.nih.gov/27433992/"
 ]
-]
+],
+"own": [
+"pull_up",
+10
+],
+"up": "g_pullup_weighted"
 },
 {
 "id": "g_pullup_weighted",
@@ -1216,7 +1650,7 @@
 [
 "s.pull",
 4,
-1.0
+1
 ],
 [
 "s.grip",
@@ -1244,7 +1678,12 @@
 0.3
 ]
 ],
-"sign": "One clean pull-up with a quarter of my body weight added",
+"sign": "One clean pull-up with a quarter of your body weight added",
+"line": {
+"s.pull": {
+"v": 107
+}
+},
 "weeks": [
 12,
 60
@@ -1257,7 +1696,17 @@
 "ex": [
 "pull_up",
 "farmer_carry"
+],
+"main": [
+"pull_up"
+],
+"amt": {
+"pull_up": [
+4,
+5,
+5
 ]
+}
 },
 {
 "n": "Build",
@@ -1267,7 +1716,17 @@
 "pull_up",
 "one_arm_row",
 "hammer_curl"
+],
+"main": [
+"pull_up"
+],
+"amt": {
+"pull_up": [
+4,
+3,
+5
 ]
+}
 },
 {
 "n": "Peak",
@@ -1276,7 +1735,17 @@
 "ex": [
 "pull_up",
 "wrist_lower"
+],
+"main": [
+"pull_up"
+],
+"amt": {
+"pull_up": [
+5,
+2,
+3
 ]
+}
 },
 {
 "n": "Test",
@@ -1284,7 +1753,20 @@
 "weeks": 1,
 "ex": [
 "pull_up"
+],
+"main": [
+"pull_up"
+],
+"amt": {
+"pull_up": [
+2,
+2,
+3
 ]
+},
+"way": {
+"pull_up": "An easy week, without extra weight"
+}
 }
 ],
 "dose": "2 times a week, 3 to 5 sets of 2 to 5, 3 minutes rest",
@@ -1321,7 +1803,8 @@
 "American College of Sports Medicine Position Stand. Resistance Training Prescription for Muscle Function, Hypertrophy, and Physical Performance in Healthy Adults: An Overview of Reviews, 2026",
 "https://pubmed.ncbi.nlm.nih.gov/41843416/"
 ]
-]
+],
+"up": "g_muscle_up"
 },
 {
 "id": "g_row_bodyweight",
@@ -1342,7 +1825,7 @@
 [
 "s.row",
 4,
-1.0
+1
 ],
 [
 "s.grip",
@@ -1365,7 +1848,12 @@
 0.3
 ]
 ],
-"sign": "5 rows per arm with a dumbbell near half my body weight, back still",
+"sign": "5 rows per arm with a dumbbell near half your body weight, back still",
+"line": {
+"s.row": {
+"v": 44
+}
+},
 "weeks": [
 12,
 60
@@ -1379,7 +1867,23 @@
 "band_row",
 "one_arm_row",
 "bird_dog"
+],
+"main": [
+"band_row",
+"one_arm_row"
+],
+"amt": {
+"band_row": [
+3,
+12,
+12
+],
+"one_arm_row": [
+3,
+12,
+12
 ]
+}
 },
 {
 "n": "Build",
@@ -1389,7 +1893,17 @@
 "one_arm_row",
 "inverted_row",
 "face_pull"
+],
+"main": [
+"one_arm_row"
+],
+"amt": {
+"one_arm_row": [
+4,
+8,
+8
 ]
+}
 },
 {
 "n": "Heavy",
@@ -1399,7 +1913,17 @@
 "one_arm_row",
 "romanian_deadlift",
 "farmer_carry"
+],
+"main": [
+"one_arm_row"
+],
+"amt": {
+"one_arm_row": [
+4,
+5,
+6
 ]
+}
 }
 ],
 "dose": "2 times a week, 6 to 10 sets",
@@ -1455,7 +1979,7 @@
 [
 "k.squat",
 2,
-1.0
+1
 ],
 [
 "s.kneeext",
@@ -1479,6 +2003,11 @@
 ]
 ],
 "sign": "15 slow squats, thighs level with the floor, heels down, no pain",
+"line": {
+"k.squat": {
+"v": 3
+}
+},
 "weeks": [
 2,
 12
@@ -1491,7 +2020,17 @@
 "ex": [
 "sit_to_stand",
 "hip_hinge"
+],
+"main": [
+"sit_to_stand"
+],
+"amt": {
+"sit_to_stand": [
+3,
+10,
+10
 ]
+}
 },
 {
 "n": "Lower box",
@@ -1501,7 +2040,20 @@
 "sit_to_stand",
 "squat",
 "knee_to_wall"
+],
+"main": [
+"sit_to_stand"
+],
+"amt": {
+"sit_to_stand": [
+3,
+10,
+10
 ]
+},
+"way": {
+"sit_to_stand": "To a low stool"
+}
 },
 {
 "n": "Free",
@@ -1510,7 +2062,17 @@
 "ex": [
 "squat",
 "deep_squat_hold"
+],
+"main": [
+"squat"
+],
+"amt": {
+"squat": [
+3,
+15,
+15
 ]
+}
 }
 ],
 "dose": "3 times a week, 2 to 3 sets",
@@ -1544,7 +2106,12 @@
 "American College of Sports Medicine Position Stand. Resistance Training Prescription for Muscle Function, Hypertrophy, and Physical Performance in Healthy Adults: An Overview of Reviews, 2026",
 "https://pubmed.ncbi.nlm.nih.gov/41843416/"
 ]
-]
+],
+"own": [
+"squat",
+15
+],
+"up": "g_squat_bodyweight"
 },
 {
 "id": "g_squat_bodyweight",
@@ -1570,7 +2137,7 @@
 [
 "s.kneeext",
 3,
-1.0
+1
 ],
 [
 "s.hipext",
@@ -1598,7 +2165,7 @@
 0.3
 ]
 ],
-"sign": "One full squat with a bar that weighs what I weigh",
+"sign": "One full squat with a bar that weighs what you weigh",
 "weeks": [
 12,
 60
@@ -1611,7 +2178,17 @@
 "ex": [
 "goblet_squat",
 "split_squat"
+],
+"main": [
+"goblet_squat"
+],
+"amt": {
+"goblet_squat": [
+3,
+10,
+10
 ]
+}
 },
 {
 "n": "Bar, light",
@@ -1620,7 +2197,17 @@
 "ex": [
 "barbell_squat",
 "hip_hinge"
+],
+"main": [
+"barbell_squat"
+],
+"amt": {
+"barbell_squat": [
+3,
+8,
+8
 ]
+}
 },
 {
 "n": "Bar, heavier",
@@ -1630,7 +2217,17 @@
 "barbell_squat",
 "romanian_deadlift",
 "plank"
+],
+"main": [
+"barbell_squat"
+],
+"amt": {
+"barbell_squat": [
+4,
+5,
+5
 ]
+}
 },
 {
 "n": "Test",
@@ -1638,7 +2235,20 @@
 "weeks": 1,
 "ex": [
 "barbell_squat"
+],
+"main": [
+"barbell_squat"
+],
+"amt": {
+"barbell_squat": [
+2,
+5,
+5
 ]
+},
+"way": {
+"barbell_squat": "An easy week: about a third less weight"
+}
 }
 ],
 "dose": "2 times a week, 2 to 4 sets, 2 to 3 minutes rest",
@@ -1684,7 +2294,8 @@
 "Resistance training prescription for muscle strength and hypertrophy in healthy adults: a systematic review and Bayesian network meta-analysis, 2023",
 "https://pubmed.ncbi.nlm.nih.gov/37414459/"
 ]
-]
+],
+"up": "g_squat_onehalf"
 },
 {
 "id": "g_squat_onehalf",
@@ -1710,7 +2321,7 @@
 [
 "s.kneeext",
 4,
-1.0
+1
 ],
 [
 "s.hipext",
@@ -1743,7 +2354,7 @@
 0.3
 ]
 ],
-"sign": "One full squat with one and a half times what I weigh",
+"sign": "One full squat with one and a half times what you weigh",
 "weeks": [
 24,
 156
@@ -1757,7 +2368,17 @@
 "barbell_squat",
 "rear_foot_split_squat",
 "romanian_deadlift"
+],
+"main": [
+"barbell_squat"
+],
+"amt": {
+"barbell_squat": [
+4,
+6,
+8
 ]
+}
 },
 {
 "n": "Strength",
@@ -1767,7 +2388,17 @@
 "barbell_squat",
 "hip_thrust",
 "plank"
+],
+"main": [
+"barbell_squat"
+],
+"amt": {
+"barbell_squat": [
+5,
+3,
+5
 ]
+}
 },
 {
 "n": "Peak",
@@ -1776,7 +2407,17 @@
 "ex": [
 "barbell_squat",
 "goblet_squat"
+],
+"main": [
+"barbell_squat"
+],
+"amt": {
+"barbell_squat": [
+4,
+1,
+3
 ]
+}
 },
 {
 "n": "Test",
@@ -1784,7 +2425,20 @@
 "weeks": 1,
 "ex": [
 "barbell_squat"
+],
+"main": [
+"barbell_squat"
+],
+"amt": {
+"barbell_squat": [
+2,
+3,
+5
 ]
+},
+"way": {
+"barbell_squat": "An easy week: about a third less weight"
+}
 }
 ],
 "dose": "2 to 3 times a week, 10 or more leg sets a week, protein near 1.6 g per kg a day",
@@ -1858,7 +2512,7 @@
 [
 "k.hinge",
 2,
-1.0
+1
 ],
 [
 "s.hipext",
@@ -1882,6 +2536,11 @@
 ]
 ],
 "sign": "10 stick-on-the-back bends with head, back and tail touching",
+"line": {
+"k.hinge": {
+"v": 3
+}
+},
 "weeks": [
 1,
 8
@@ -1894,7 +2553,17 @@
 "ex": [
 "hip_hinge",
 "bird_dog"
+],
+"main": [
+"hip_hinge"
+],
+"amt": {
+"hip_hinge": [
+3,
+10,
+10
 ]
+}
 },
 {
 "n": "Light weight",
@@ -1903,7 +2572,17 @@
 "ex": [
 "romanian_deadlift",
 "hip_hinge"
+],
+"main": [
+"romanian_deadlift"
+],
+"amt": {
+"romanian_deadlift": [
+3,
+10,
+10
 ]
+}
 },
 {
 "n": "From a step",
@@ -1912,7 +2591,17 @@
 "ex": [
 "deadlift",
 "glute_bridge"
+],
+"main": [
+"deadlift"
+],
+"amt": {
+"deadlift": [
+3,
+8,
+8
 ]
+}
 }
 ],
 "dose": "Most days for the drill, 2 to 3 times a week with weight",
@@ -1942,7 +2631,8 @@
 "WHO guideline for non-surgical management of chronic primary low back pain in adults in primary and community care settings, 2023",
 "https://pubmed.ncbi.nlm.nih.gov/38198579/"
 ]
-]
+],
+"up": "g_deadlift_bodyweight"
 },
 {
 "id": "g_deadlift_bodyweight",
@@ -1968,7 +2658,7 @@
 [
 "s.hipext",
 3,
-1.0
+1
 ],
 [
 "k.hinge",
@@ -1981,6 +2671,11 @@
 0.6
 ],
 [
+"t.spine",
+3,
+0.2
+],
+[
 "s.grip",
 2,
 0.5
@@ -1991,7 +2686,12 @@
 0.4
 ]
 ],
-"sign": "3 clean lifts from the floor with what I weigh",
+"sign": "3 clean lifts from the floor with what you weigh",
+"line": {
+"t.spine": {
+"v": 0.95
+}
+},
 "weeks": [
 8,
 40
@@ -2004,7 +2704,17 @@
 "ex": [
 "deadlift",
 "hip_hinge"
+],
+"main": [
+"deadlift"
+],
+"amt": {
+"deadlift": [
+3,
+8,
+8
 ]
+}
 },
 {
 "n": "From the floor",
@@ -2014,7 +2724,17 @@
 "deadlift",
 "romanian_deadlift",
 "plank"
+],
+"main": [
+"deadlift"
+],
+"amt": {
+"deadlift": [
+3,
+6,
+6
 ]
+}
 },
 {
 "n": "Heavier",
@@ -2024,7 +2744,17 @@
 "deadlift",
 "farmer_carry",
 "one_arm_row"
+],
+"main": [
+"deadlift"
+],
+"amt": {
+"deadlift": [
+3,
+4,
+5
 ]
+}
 }
 ],
 "dose": "1 to 2 times a week, 2 to 4 sets, 2 to 3 minutes rest",
@@ -2066,7 +2796,8 @@
 "Resistance training prescription for muscle strength and hypertrophy in healthy adults: a systematic review and Bayesian network meta-analysis, 2023",
 "https://pubmed.ncbi.nlm.nih.gov/37414459/"
 ]
-]
+],
+"up": "g_deadlift_double"
 },
 {
 "id": "g_deadlift_double",
@@ -2094,7 +2825,7 @@
 [
 "s.hipext",
 4,
-1.0
+1
 ],
 [
 "s.trunkext",
@@ -2127,7 +2858,12 @@
 0.3
 ]
 ],
-"sign": "One clean lift of twice what I weigh, no jerk, no pain next day",
+"sign": "One clean lift of twice what you weigh, no jerk, no pain next day",
+"line": {
+"t.spine": {
+"v": 1.7
+}
+},
 "weeks": [
 30,
 200
@@ -2141,7 +2877,17 @@
 "deadlift",
 "barbell_squat",
 "one_arm_row"
+],
+"main": [
+"deadlift"
+],
+"amt": {
+"deadlift": [
+4,
+6,
+6
 ]
+}
 },
 {
 "n": "Strength",
@@ -2151,7 +2897,17 @@
 "deadlift",
 "romanian_deadlift",
 "back_extension"
+],
+"main": [
+"deadlift"
+],
+"amt": {
+"deadlift": [
+4,
+3,
+4
 ]
+}
 },
 {
 "n": "Peak",
@@ -2160,7 +2916,17 @@
 "ex": [
 "deadlift",
 "hip_thrust"
+],
+"main": [
+"deadlift"
+],
+"amt": {
+"deadlift": [
+3,
+1,
+2
 ]
+}
 },
 {
 "n": "Test",
@@ -2168,7 +2934,20 @@
 "weeks": 2,
 "ex": [
 "deadlift"
+],
+"main": [
+"deadlift"
+],
+"amt": {
+"deadlift": [
+2,
+2,
+3
 ]
+},
+"way": {
+"deadlift": "An easy week: about a third less weight"
+}
 }
 ],
 "dose": "1 to 2 heavy pulls a week, light week every 4 to 8 weeks",
@@ -2180,7 +2959,7 @@
 "stirs": [
 [
 "cond:low back pain",
-2.0
+2
 ],
 [
 "cond:lumbar disc herniation with sciatica",
@@ -2231,7 +3010,7 @@
 [
 "s.hipext",
 4,
-1.0
+1
 ],
 [
 "e.trunk",
@@ -2249,7 +3028,7 @@
 0.3
 ]
 ],
-"sign": "5 full lock-outs with one and a half times what I weigh",
+"sign": "5 full lock-outs with one and a half times what you weigh",
 "weeks": [
 10,
 52
@@ -2262,7 +3041,17 @@
 "ex": [
 "glute_bridge",
 "single_leg_bridge"
+],
+"main": [
+"glute_bridge"
+],
+"amt": {
+"glute_bridge": [
+3,
+15,
+15
 ]
+}
 },
 {
 "n": "Thrust",
@@ -2271,7 +3060,17 @@
 "ex": [
 "hip_thrust",
 "side_leg_raise"
+],
+"main": [
+"hip_thrust"
+],
+"amt": {
+"hip_thrust": [
+3,
+10,
+10
 ]
+}
 },
 {
 "n": "Heavy",
@@ -2280,7 +3079,17 @@
 "ex": [
 "hip_thrust",
 "rear_foot_split_squat"
+],
+"main": [
+"hip_thrust"
+],
+"amt": {
+"hip_thrust": [
+4,
+6,
+8
 ]
+}
 }
 ],
 "dose": "2 times a week, 3 to 4 sets",
@@ -2344,7 +3153,7 @@
 [
 "e.carry",
 4,
-1.0
+1
 ],
 [
 "s.grip",
@@ -2367,7 +3176,7 @@
 0.3
 ]
 ],
-"sign": "Half my body weight in each hand for 40 meters without setting down",
+"sign": "Half your body weight in each hand for 40 meters without setting down",
 "weeks": [
 6,
 40
@@ -2380,7 +3189,17 @@
 "ex": [
 "farmer_carry",
 "dead_hang"
+],
+"main": [
+"farmer_carry"
+],
+"amt": {
+"farmer_carry": [
+4,
+30,
+30
 ]
+}
 },
 {
 "n": "One side",
@@ -2389,7 +3208,17 @@
 "ex": [
 "suitcase_carry",
 "side_plank"
+],
+"main": [
+"suitcase_carry"
+],
+"amt": {
+"suitcase_carry": [
+4,
+30,
+30
 ]
+}
 },
 {
 "n": "Heavy",
@@ -2399,7 +3228,17 @@
 "farmer_carry",
 "shrug",
 "deadlift"
+],
+"main": [
+"farmer_carry"
+],
+"amt": {
+"farmer_carry": [
+4,
+20,
+40
 ]
+}
 }
 ],
 "dose": "2 times a week, 3 to 5 walks",

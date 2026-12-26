@@ -1,0 +1,681 @@
+{
+ "wr_hypothenar_hammer": {
+  "watch": [
+   "a ring or little finger that stays white or blue: go to emergency now",
+   "cold, sore fingers in the hand you hit with",
+   "a sore or black spot on a fingertip: go to emergency now",
+   "a lump that beats in the palm"
+  ],
+  "first": [
+   "A finger that stays white or blue, or a sore or black fingertip: go to emergency now.",
+   "Otherwise see a doctor within days and ask about a scan of the hand arteries.",
+   "Stop hitting or pushing with the heel of the hand.",
+   "Keep the hand warm, do not smoke, and use no ice."
+  ],
+  "not_yet": [
+   "setup",
+   "heat"
+  ],
+  "note": "Padded tools alone are no answer before the artery is checked. Hot packs can burn a numb, cold finger: gloves are enough."
+ },
+ "wr_radius_break": {
+  "urgent": 2,
+  "today": 1,
+  "watch": [
+   "a wrist that looks bent after a fall: go to emergency now",
+   "after a fall, sharp pain when you press the bone just above the wrist",
+   "a hand you cannot use since the fall",
+   "numb, cold or pale fingers since the fall: go to emergency now",
+   "a wound over the sore bone: go to emergency now"
+  ],
+  "first": [
+   "Have an X-ray today: urgent care with X-ray, or emergency.",
+   "If the wrist is bent, a bone shows, or the fingers are numb, cold or pale, go to emergency now or call 911.",
+   "Take off rings and your watch. Keep the wrist still on a pillow, higher than your heart, and cool it with ice in a cloth.",
+   "Do not eat or drink if it looks bent, in case it has to be set."
+  ],
+  "not_yet": [
+   "range",
+   "strong_light",
+   "teach"
+  ],
+  "note": "Text says X-ray today. The sister pages an_fracture and sh_fx_hum_old should follow the same rule: today, and 911 when bent, open, numb, cold or pale."
+ },
+ "wr_scaphoid": {
+  "today": 1,
+  "watch": [
+   "a sore hollow at the base of the thumb after a fall",
+   "since the fall, pain at the thumb side when you pinch or push off",
+   "a sprained wrist that still hurts on the thumb side after ten days",
+   "since the fall, a wrist that looks bent, or numb, cold or pale fingers: go to emergency now"
+  ],
+  "first": [
+   "Have it X-rayed today: urgent care or a walk-in clinic with X-ray.",
+   "If the wrist looks bent, or the fingers are numb, cold or pale, go to emergency now.",
+   "Say that the hollow at the base of your thumb hurts. The first X-ray can look normal, so ask about a splint and a second look.",
+   "Until then keep the wrist and thumb still. Cool it for up to 20 minutes with ice wrapped in a cloth."
+  ],
+  "not_yet": [
+   "range",
+   "strong_light"
+  ],
+  "note": "Safety list for the arm: a fall on the hand with pain at the thumb base or wrist is today."
+ },
+ "wr_scaphoid_old": {
+  "urgent": 1,
+  "watch": [
+   "an old fall on that hand, months or years ago",
+   "a wrist that never felt right again",
+   "pain when you lean on the bent hand",
+   "a new fall on that hand: be seen today"
+  ],
+  "first": [
+   "Book a doctor in the coming weeks and ask for an X-ray or scan of the wrist.",
+   "After a new fall on that hand, have an X-ray today.",
+   "Leave out push-ups and heavy lifting on that wrist until then."
+  ],
+  "not_yet": [
+   "strong_light"
+  ],
+  "note": "Lowered from 2 to 1: months or years old, and the text only says to have it looked at. A new fall makes it today."
+ },
+ "wr_scapholunate": {
+  "watch": [
+   "a fall on the bent hand before it began",
+   "a deep ache in the middle of the back of the wrist",
+   "a clunk or click with a weak grip",
+   "fingers that turned numb after the fall: go to emergency now",
+   "pain when you push up from a chair with that hand"
+  ],
+  "first": [
+   "Fingers that went numb after the fall: go to emergency now. After a fresh fall have an X-ray today, to rule out a break.",
+   "Otherwise see a doctor within days and say that the wrist clunks or stays weak.",
+   "No push-ups and no heavy lifting until it is checked. A wrist splint is fine."
+  ],
+  "not_yet": [
+   "control",
+   "strong_light",
+   "teach"
+  ],
+  "note": "Repair is best in the first weeks, so within days and not weeks.",
+  "no_test": [
+   "Scaphoid shift test, the bone clunks with pain"
+  ],
+  "why": "The ligament that ties two small wrist bones together tore in a fall. It can be repaired best in the first weeks. So a wrist that still clunks, hurts or feels weak after a fall should be checked within days, best by someone who knows hands."
+ },
+ "wr_lunate_out": {
+  "watch": [
+   "a very swollen wrist after a hard fall or crash",
+   "after a hard fall, fingers you can hardly bend or straighten",
+   "a thumb and first fingers that went numb after a hard fall",
+   "a wrist that looks out of shape after a fall"
+  ],
+  "first": [
+   "Go to emergency now. Call 911 if the hand is cold or pale, or if other parts of you are hurt too.",
+   "Take off rings and your watch. Keep the wrist still on a pillow.",
+   "Tell them about numb fingers. If someone says it is a bad sprain, ask for a second look at the X-ray.",
+   "Do not eat or drink, in case an operation is needed."
+  ],
+  "not_yet": [
+   "surgery",
+   "protect",
+   "range",
+   "strong_light"
+  ]
+ },
+ "wr_kienbock": {
+  "urgent": 1,
+  "watch": [
+   "a sore, stiff spot in the middle of the back of the wrist",
+   "a grip that gets weaker month by month",
+   "no fall that explains it",
+   "a fresh fall on that hand: be seen today"
+  ],
+  "first": [
+   "Book a doctor in the coming weeks and ask about an X-ray, and an MRI if that looks normal.",
+   "After a fresh fall on that hand, have an X-ray today.",
+   "Go easy on heavy gripping and leaning on the hand until then."
+  ],
+  "not_yet": [
+   "strong_light"
+  ],
+  "note": "Lowered from 2 to 1: a slow illness over months, treated first with less load. Nothing is lost in two or three weeks."
+ },
+ "wr_buckle": {
+  "today": 1,
+  "watch": [
+   "a child who fell on the hand and now holds the wrist still",
+   "after a fall, a sore spot when you press the bone just above the wrist",
+   "a wrist that looks bent: go to emergency now",
+   "numb, cold or pale fingers since the fall: go to emergency now"
+  ],
+  "first": [
+   "Have the wrist X-rayed today: urgent care with X-ray, or emergency.",
+   "If the wrist is bent, or the fingers are numb, cold or pale, go to emergency now.",
+   "Keep the wrist still with a soft bandage or a sling until then."
+  ],
+  "not_yet": [
+   "watch",
+   "teach"
+  ],
+  "note": "At home nobody can tell this small dent from a real break, so the X-ray comes the same day."
+ },
+ "wr_hamate": {
+  "watch": [
+   "a sore spot at the heel of the palm, on the little-finger side",
+   "pain that began with a hard hit of a club, bat or racket",
+   "a weak or sore grip on the handle",
+   "a numb little finger",
+   "a finger that suddenly will not bend: be seen today"
+  ],
+  "first": [
+   "See a doctor within days. Say that a normal X-ray can miss this break and ask about a CT scan.",
+   "Stop swinging the club, bat or racket until then.",
+   "A finger that suddenly will not bend: have it seen today."
+  ],
+  "not_yet": [
+   "strong_light",
+   "load_plan",
+   "setup"
+  ],
+  "note": "An unhealed hook can wear through the tendon of the little finger, hence the last line."
+ },
+ "wr_triquetrum": {
+  "today": 1,
+  "watch": [
+   "a fall on the bent wrist, and a sore back of the wrist since then",
+   "a sore bony spot at the back of the wrist, little-finger side",
+   "swelling on the back of the wrist since the fall",
+   "since the fall, a wrist that looks bent, or numb, cold or pale fingers: go to emergency now"
+  ],
+  "first": [
+   "Have an X-ray today: urgent care with X-ray, or emergency.",
+   "If the wrist looks bent, or the fingers are numb, cold or pale, go to emergency now.",
+   "Keep the wrist still. Take off rings and your watch.",
+   "Cool it for up to 20 minutes with ice wrapped in a cloth."
+  ],
+  "not_yet": [
+   "range",
+   "load_plan",
+   "strong_light"
+  ],
+  "note": "Fresh fall on the hand with a sore wrist: today in the safety list."
+ },
+ "wr_boxer": {
+  "today": 1,
+  "watch": [
+   "a sore, swollen knuckle after a punch or hard knock",
+   "a knuckle that has sunk in",
+   "a finger that crosses over its neighbour when you make a fist",
+   "a cut over the knuckle, perhaps from a tooth: go to emergency now",
+   "a numb, cold or pale finger since the punch: go to emergency now"
+  ],
+  "first": [
+   "Have an X-ray today: urgent care with X-ray, or emergency.",
+   "A cut over the knuckle that may come from a tooth, or a numb, cold or pale finger: go to emergency now. Rinse a cut well with water first.",
+   "Take off rings before it swells more. Keep the hand up.",
+   "Cool it for up to 20 minutes with ice wrapped in a cloth."
+  ],
+  "not_yet": [
+   "watch",
+   "range",
+   "strong_light"
+  ],
+  "note": "The tooth cut is an emergency on the page wr_bite, so it is one here too."
+ },
+ "wr_finger_break": {
+  "today": 1,
+  "watch": [
+   "a finger that points the wrong way after a knock: go to emergency now",
+   "after a knock, sharp pain when you press the bone",
+   "since the knock, a finger you cannot bend or straighten",
+   "a numb, blue or cold fingertip: go to emergency now",
+   "a deep cut over the sore bone: go to emergency now"
+  ],
+  "first": [
+   "Have an X-ray today: urgent care with X-ray, or emergency.",
+   "If it points the wrong way, is numb or blue, or has a deep cut, go to emergency now.",
+   "Take off rings. Do not try to straighten it.",
+   "Keep it still, for example taped loosely to the next finger, and cool it with ice in a cloth."
+  ],
+  "not_yet": [
+   "range",
+   "strong_light"
+  ],
+  "note": "NHS: get advice as soon as possible, urgent treatment centre; emergency when it points at an odd angle, is blue or numb."
+ },
+ "wr_thumb_break": {
+  "today": 1,
+  "watch": [
+   "a fall or punch on the thumb, and a swollen, sore thumb base since then",
+   "since the fall, a thumb too weak or sore to pinch",
+   "a thumb that looks bent or shorter, or a bone that shows: go to emergency now",
+   "a numb, cold or pale thumb since the fall: go to emergency now"
+  ],
+  "first": [
+   "Have an X-ray today: urgent care with X-ray, or emergency.",
+   "If the thumb looks bent, is numb, cold or pale, or a bone shows, go to emergency now.",
+   "Take off rings. Keep the thumb and wrist still.",
+   "Ask to see a hand surgeon within days."
+  ],
+  "not_yet": [
+   "range",
+   "strong_light"
+  ],
+  "why": "A fall or punch broke the bone at the thumb base, right in the joint you pinch with. It often slips out of place, so it needs an X-ray today and a hand doctor within days."
+ },
+ "wr_tip_crush": {
+  "today": 1,
+  "watch": [
+   "a door, hammer or weight that squashed the tip",
+   "a dark, throbbing nail",
+   "a torn or lifted nail, or a tip that is partly off: go to emergency now",
+   "a deep or gaping cut: go to emergency now",
+   "a fingertip that is bent, numb or white: go to emergency now"
+  ],
+  "first": [
+   "Have it seen today: urgent care or a walk-in clinic. Blood under the nail is best let out in the first day or two.",
+   "A torn nail, a deep cut, or a tip that is partly off: go to emergency now. Take any loose piece along: in a clean damp cloth, in a closed bag, laid on ice.",
+   "Rinse a wound with clean water, cover it and press gently if it bleeds. Take off rings.",
+   "Hold the hand up and cool it with ice in a cloth."
+  ],
+  "not_yet": [
+   "watch",
+   "range"
+  ],
+  "note": "Do not let people drill the nail at home: a doctor does it."
+ },
+ "wr_mallet": {
+  "watch": [
+   "a fingertip that hangs and will not lift by itself",
+   "a ball or knock on the tip just before",
+   "a cut over the last joint: go to emergency now",
+   "a crooked fingertip: be seen today"
+  ],
+  "first": [
+   "Keep the tip straight from now on, day and night: a flat stick and some tape will do until you are seen.",
+   "See a doctor within days. Ask for an X-ray and the right splint.",
+   "A cut over the joint: go to emergency now. A crooked fingertip: go today.",
+   "Do not test it by letting the tip drop."
+  ],
+  "not_yet": [
+   "range",
+   "teach"
+  ],
+  "note": "A splint works even when it starts some days later, so within days is right."
+ },
+ "wr_boutonniere": {
+  "watch": [
+   "a middle joint that stays bent and will not straighten by itself",
+   "a fingertip that bends back",
+   "a knock on the back of that joint",
+   "a joint that sinks a little more each week",
+   "a cut over the joint, or a crooked finger: be seen today"
+  ],
+  "first": [
+   "See a doctor or hand therapist within days. An early splint matters.",
+   "With a cut over the joint, or a crooked finger, go today.",
+   "Rest the middle joint straight, without force. Leave the fingertip free to bend."
+  ],
+  "not_yet": [
+   "range",
+   "teach"
+  ]
+ },
+ "wr_skier_full": {
+  "watch": [
+   "a thumb that was bent away from the hand in a fall",
+   "a sore inner side of the thumb knuckle",
+   "a thumb that feels loose or too weak to pinch",
+   "a small lump beside the thumb knuckle",
+   "a fresh, very swollen thumb, or a sore hollow at the thumb base: be seen today"
+  ],
+  "first": [
+   "See a doctor within days, so the ligament can be tested early.",
+   "If it is fresh and very swollen, or the hollow at the thumb base hurts, have an X-ray today.",
+   "Keep the thumb still with a splint or tape. Do not pull it outward to test it.",
+   "Cool it for up to 20 minutes with ice wrapped in a cloth."
+  ],
+  "not_yet": [
+   "range",
+   "strong_light"
+  ],
+  "note": "A full tear needs repair in the first two or three weeks."
+ },
+ "wr_flexor_off": {
+  "urgent": 2,
+  "today": 1,
+  "watch": [
+   "a fingertip that will not bend by itself while the other fingers do",
+   "a pop while the finger was caught, for example in a shirt",
+   "a deep cut on the palm side of the finger or hand: go to emergency now",
+   "a finger that went numb on one side after a cut: go to emergency now"
+  ],
+  "first": [
+   "Have it seen today: emergency or urgent care. Ask for a hand surgeon.",
+   "After a cut, go to emergency now, even if the cut looks small. Do not eat or drink on the way, in case an operation is needed.",
+   "Keep the finger still. Do not force the tip to bend."
+  ],
+  "not_yet": [
+   "range",
+   "strong_light"
+  ],
+  "why": "The tendon that bends the fingertip has pulled off the bone or was cut. It slides back into the palm, so have it seen today: an operation within about a week gives the best result.",
+  "note": "Named in B7: 911 stood over a text that says a week. Today fits both: the surgeon must know early."
+ },
+ "wr_paronychia": {
+  "watch": [
+   "a red, throbbing nail fold with pus under the skin: be seen today",
+   "a fingertip that is tight, hard and throbs so that you cannot sleep: be seen today",
+   "redness that spreads up the finger: go to emergency now",
+   "a finger that swells all along and hurts to straighten: go to emergency now",
+   "fever or shivering: go to emergency now",
+   "a sore nail fold with diabetes: be seen today"
+  ],
+  "first": [
+   "A finger swollen all along, a red streak, or fever: go to emergency now.",
+   "A tight, throbbing fingertip, pus, or diabetes: have it seen today.",
+   "Only a little red? Soak it in warm water a few times a day. See a doctor if it is not better within two days.",
+   "Do not cut, squeeze or prick it."
+  ],
+  "not_yet": [
+   "watch"
+  ],
+  "note": "Warm soaks are normal first aid here, so heat stays. The spread along the finger leads to wr_tendon_infect (911 level)."
+ },
+ "wr_tendon_infect": {
+  "watch": [
+   "one whole finger that swelled like a sausage within a day or two",
+   "a finger stuck bent that hurts terribly when someone gently straightens it",
+   "a finger that is red, hot and sore all along the palm side",
+   "a cut, bite or prick some days ago, and now a hot, swollen finger or hand",
+   "fever or shivering with a red, swollen finger or hand"
+  ],
+  "first": [
+   "Go to emergency now, day or night. Hours matter for the finger.",
+   "Take off rings. Hold the hand up and keep it still.",
+   "Do not wait for tablets to work, and do not bend it to keep it loose.",
+   "Do not eat or drink, in case an operation is needed."
+  ],
+  "not_yet": [
+   "medicine",
+   "surgery",
+   "painkill",
+   "range"
+  ]
+ },
+ "wr_cppd": {
+  "today": 1,
+  "watch": [
+   "a wrist or knuckle that turned hot, red and swollen within a day",
+   "a first attack like this, with no gout or crystals before",
+   "a hot joint with fever, shivering or feeling really ill: go to emergency now",
+   "a wound, bite or prick near the hot joint: go to emergency now",
+   "a hot wrist or knuckle you cannot move at all: go to emergency now"
+  ],
+  "first": [
+   "Have it seen today. A doctor must make sure it is not an infection.",
+   "Fever, feeling really ill, a joint you cannot move at all, or a wound near it: go to emergency now.",
+   "Take off rings. Rest the hand on a pillow and cool it with ice in a cloth.",
+   "Keep taking the gout medicine you already have. Ask a pharmacist before you add a new one."
+  ],
+  "not_yet": [
+   "injection",
+   "rest_short",
+   "weight"
+  ],
+  "why": "Tiny crystals in the joint set off a sudden strong inflammation. It burns out in one to two weeks. An infection can look the same, so the first time a doctor must check it the same day.",
+  "note": "Same rule as el_gout."
+ },
+ "wr_knuckle_strap": {
+  "watch": [
+   "a tendon that jumps off the knuckle when you make a fist",
+   "a finger that starts late or stays down when you open the hand",
+   "a punch or knock on that knuckle",
+   "a cut over the knuckle, perhaps from a tooth: go to emergency now"
+  ],
+  "first": [
+   "See a doctor within days. A splint works best when it starts early.",
+   "A cut over the knuckle that may come from a tooth: go to emergency now.",
+   "Keep that knuckle straight and still. No punching and no hard fist."
+  ],
+  "not_yet": [
+   "range",
+   "rest_short"
+  ]
+ },
+ "wr_epl_tear": {
+  "watch": [
+   "a thumb tip that will not lift, from one moment to the next",
+   "a hand flat on the table, and the thumb will not come up",
+   "a cut on the back of the thumb or wrist: go to emergency now",
+   "more than the thumb is weak or numb, and it came suddenly: call 911",
+   "a wrist break some weeks before"
+  ],
+  "first": [
+   "See a doctor within days and ask for a hand surgeon.",
+   "After a cut, go to emergency today.",
+   "If more than the thumb is weak or numb, and it came suddenly, it can be a stroke: call 911.",
+   "Rest the thumb. Do not force it up."
+  ],
+  "not_yet": [
+   "range",
+   "strong_light"
+  ]
+ },
+ "wr_finger_out": {
+  "today": 1,
+  "watch": [
+   "a finger that points the wrong way at a joint: go to emergency now",
+   "a joint that jumped out and went back by itself",
+   "a joint that is stuck: go to emergency now",
+   "a numb, white or blue fingertip: go to emergency now",
+   "a cut over the joint: go to emergency now"
+  ],
+  "first": [
+   "If it is still out: go to emergency or urgent care now. Do not pull it straight yourself.",
+   "A numb, white or blue finger, or a cut over the joint: go to emergency now.",
+   "If it went back by itself, have an X-ray today.",
+   "Take off rings. Keep it still and cool it with ice in a cloth."
+  ],
+  "not_yet": [
+   "range",
+   "tape",
+   "strong_light"
+  ],
+  "note": "Text says X-ray the same day."
+ },
+ "wr_bite": {
+  "watch": [
+   "a cut over a knuckle from a tooth",
+   "a bite from a person, cat or dog that broke the skin of the hand",
+   "redness, heat, swelling or pus around a bite or a knuckle cut",
+   "after a bite or a punch cut, a finger that hurts to bend or straighten",
+   "fever or shivering after a bite"
+  ],
+  "first": [
+   "Wash the wound with soap and running water for some minutes.",
+   "Go to emergency now, even if the cut looks small. Say that a tooth did it.",
+   "Cover it with a clean, dry cloth. Do not close it with glue or tape. Take off rings and hold the hand up.",
+   "Ask about a tetanus shot, and about rabies after an animal bite."
+  ],
+  "not_yet": [
+   "medicine",
+   "surgery",
+   "painkill",
+   "range"
+  ],
+  "why": "A tooth has carried germs through the skin, often straight into the knuckle joint. It looks small on the first day and can ruin the joint within two or three. So it needs emergency care now, before it looks bad."
+ },
+ "wr_calcific": {
+  "today": 1,
+  "watch": [
+   "a hot, red, very sore spot at the wrist that came within a day, without a wound or a fall",
+   "a hot wrist with fever, shivering or feeling really ill: go to emergency now",
+   "redness that is spreading: go to emergency now"
+  ],
+  "first": [
+   "Have it seen today, with an X-ray. A doctor must make sure it is not an infection.",
+   "Fever, spreading redness or feeling really ill: go to emergency now.",
+   "Rest the hand in a splint or on a pillow and cool it with ice in a cloth."
+  ],
+  "not_yet": [
+   "watch",
+   "injection",
+   "rest_short"
+  ],
+  "why": "A small chalk deposit beside a tendon has burst and stings the tissue. It calms down by itself within weeks, but it looks like an infection, so a doctor should rule that out the same day.",
+  "note": "Hot, red and swollen is today in the safety list."
+ },
+ "nv_cts_acute": {
+  "watch": [
+   "a thumb and first fingers that go numb within hours of an injury",
+   "after an injury, wrist or hand pain that keeps climbing",
+   "a very tight, swollen wrist with numb fingers after a break or blow",
+   "numbness that grows under a cast or bandage"
+  ],
+  "first": [
+   "Call 911 or go to emergency now. The pressure has to come off within hours.",
+   "Take off rings, your watch and tight bandages. A hard cast has to be opened in hospital.",
+   "Keep the hand level with your heart, and the wrist straight and still.",
+   "Do not eat or drink, in case an operation is needed."
+  ],
+  "not_yet": [
+   "surgery",
+   "protect",
+   "brace"
+  ],
+  "why": "Swelling or bleeding after a break or blow squeezes the hand nerve within hours. Rising pain and numbness in the thumb and first fingers mean the pressure must come off now."
+ },
+ "nv_radial_arm": {
+  "urgent": 3,
+  "watch": [
+   "a hand that suddenly hangs and will not lift",
+   "a face that droops, slurred speech or a weak leg with it",
+   "a whole arm that suddenly has no strength",
+   "a hand that hangs after a break or blow to the upper arm"
+  ],
+  "first": [
+   "New, and no doctor has looked yet? Call 911. It can be a stroke, and minutes count.",
+   "Write down when you last knew the hand was normal.",
+   "Do not drive yourself, and do not go back to sleep to see if it passes.",
+   "A doctor has already ruled out a stroke and a break? Then keep the wrist up in a splint and follow their plan."
+  ],
+  "not_yet": [
+   "watch",
+   "brace",
+   "range",
+   "doctor",
+   "strong_light",
+   "surgery",
+   "teach",
+   "needle"
+  ],
+  "why": "The nerve that lifts the wrist and fingers was pressed against the arm bone, often in deep sleep, or hurt by a break. A stroke can look the same, so a hand that suddenly hangs needs emergency care, unless a doctor has already looked at it. After pressure alone it mostly returns within weeks to a few months.",
+  "note": "Raised from 2 to 3 by the same rule as the drooping face: the safety list says 911 for one arm that suddenly went weak, and nv_stroke describes exactly this. Review of strokes that mimic a hand nerve: https://doi.org/10.3390/medicina60020318. Most are still a pressed nerve, so please confirm."
+ },
+ "gb_crps": {
+  "watch": [
+   "burning pain far beyond the old injury",
+   "a hand that is a different colour, warmth or wetness than the other",
+   "skin that cannot bear a light touch",
+   "a tight cast with climbing pain or numb fingers, or a fever: go to emergency now",
+   "swelling that stays weeks after a break or operation"
+  ],
+  "first": [
+   "See a doctor or hand therapist within days. Early treatment gives the best chance.",
+   "A tight cast with climbing pain or numb fingers, or a fever with it: go to emergency now.",
+   "Keep using the hand gently for small things. Do not wrap it up and rest it for weeks."
+  ],
+  "not_yet": [
+   "strong_light",
+   "press"
+  ]
+ },
+ "wr_ra": {
+  "urgent": 2,
+  "watch": [
+   "the same knuckles swollen in both hands",
+   "fingers that are stiff for an hour or more in the morning",
+   "swelling that has stayed for some weeks",
+   "a hot, red joint with a fever or feeling really ill: go to emergency now",
+   "one joint that is suddenly hot, red and far worse than the rest: be seen today"
+  ],
+  "first": [
+   "See a doctor within days and ask for blood tests. Medicine works best when it starts early.",
+   "One hot, red joint with a fever or feeling really ill: go to emergency now.",
+   "Keep the hands moving gently. Rest them from heavy gripping while they are hot."
+  ],
+  "not_yet": [
+   "strong_light",
+   "injection",
+   "teach",
+   "heat"
+  ],
+  "note": "Raised from 1 to 2: the text says do not wait, and the same illness is 2 at the knee, shoulder, hip and foot."
+ },
+ "wr_psa": {
+  "urgent": 2,
+  "watch": [
+   "one whole finger swollen like a sausage for weeks",
+   "little pits or loose spots in the nails",
+   "psoriasis in you or your family",
+   "a finger that swelled within a day or two, is very sore to straighten, or had a cut or bite: go to emergency now",
+   "fingers that are stiff for an hour or more in the morning"
+  ],
+  "first": [
+   "See a doctor within days and mention psoriasis in you or your family.",
+   "Swollen within a day or two, very sore to straighten, or after a cut or bite: go to emergency now. That can be an infection.",
+   "Keep the finger moving gently."
+  ],
+  "not_yet": [
+   "strong_light",
+   "injection",
+   "teach",
+   "weight"
+  ],
+  "note": "Raised from 1 to 2: ft_dactylitis, the same illness in a toe, is 2."
+ },
+ "nv_digital": {
+  "urgent": 2,
+  "watch": [
+   "a fresh cut, and since then one side of the finger is numb: go to emergency now",
+   "a fingertip that no longer bends since a cut: go to emergency now",
+   "a wound that gapes or keeps bleeding: be seen today",
+   "skin that stays numb on one side of a finger, weeks after a cut or pressure"
+  ],
+  "first": [
+   "A fresh cut with numb skin, or a finger that will not bend since a cut: go to emergency now.",
+   "An older cut that left the skin numb: see a doctor within days.",
+   "If it came from pressure, for example a tight ring or a bowling ball, take the pressure off.",
+   "Take care with hot and sharp things while the skin is numb."
+  ],
+  "not_yet": [
+   "watch",
+   "control",
+   "teach"
+  ],
+  "note": "Raised from 1 to 2: the text itself says within days."
+ },
+ "nv_deep_ulnar": {
+  "urgent": 2,
+  "watch": [
+   "fingers too weak to spread or pinch",
+   "skin that still feels normal",
+   "a hollow between the thumb and first finger",
+   "weakness that came on suddenly, and no doctor has looked yet: call 911",
+   "weakness that spreads to the arm or the other hand"
+  ],
+  "first": [
+   "Did it come on suddenly, and no doctor has looked yet? It can be a stroke: call 911.",
+   "If it came on slowly, see a doctor within days and ask about a nerve test.",
+   "Keep pressure off the heel of the hand: handlebars, tools, crutches."
+  ],
+  "not_yet": [
+   "watch",
+   "strong_light",
+   "setup"
+  ],
+  "note": "Raised from 1 to 2: new loss of strength is 2 on the pages nv_pin, nv_ain and nv_mnd."
+ }
+}

@@ -26,15 +26,32 @@ const FIX = {
   b165: { ev: 'strong', s: .5 }, // light weights do build muscle: it was filed as "does not hold"
   b109: { deg: 'medium', s: .5 }, // runners used less energy, which is not the same as running that much faster
   b185: { s: .4 }, // measured in people who stayed in bed for weeks, not in a few easy days
+  b42: { a: ['a.max', 'a.base'] }, // measured as fitness as a whole, and cardio fitness is what people ask about
+  b115: { b: ['flex'] }, b141: { b: ['flex'] }, // flexibility had the id of a treatment, so “gentle movement through the full range” was shown as “Flexibility” wherever it helps
   b180: null, // most slipped discs shrink by themselves: that is their course, not something a slipped disc does for you
 };
 // Only a doctor can start these, or nothing is done at all: never offered as something to change first.
 const MEDICAL = new Set(['watch', 'emergency', 'doctor', 'surgery', 'medicine', 'injection']);
-const OUT = { pain: ['Pain', -1], recovery: ['Recovery', 1], strength: ['Strength', 1], tendon: ['Tendon trouble', -1], range: ['Flexibility', 1], injury_risk: ['Chance of getting hurt', -1] };
+const OUT = { pain: ['Pain', -1], recovery: ['Recovery', 1], strength: ['Strength', 1], tendon: ['Tendon trouble', -1], flex: ['Flexibility', 1], injury_risk: ['Chance of getting hurt', -1] };
 // Abilities whose name in the goal book reads oddly inside a sentence, or that are measured the other way round.
 const CAPNAME = { 'c.fat': 'Less body fat and weight', 't.bone': 'Strong bones', 'a.base': 'Cardio fitness', 's.hipabd': 'Strength at the side of the hip', 's.shabd': 'Strength to lift the arm sideways', 's.cuffout': 'Strength to turn the arm out', 's.cuffin': 'Strength to turn the arm in', 's.press': 'Strength to push overhead', 's.row': 'Strength to pull toward you', 's.pull': 'Strength to pull down or up', 's.trunkflex': 'Strength at the front of the trunk', 's.trunkside': 'Strength at the side of the trunk', 's.trunkrot': 'Strength to resist a twist', 'm.hipin': 'Room to turn the hip in', 'm.hipout': 'Room to turn the hip out', 'm.hipopen': 'Room to open the legs', 'm.overhead': 'Room to lift the arms overhead', 'm.shin': 'Room to reach up the back', 'm.shout': 'Room to turn the arm out', 'm.chestopen': 'Room to open the chest', 'm.hamstring': 'Length at the back of the thigh', 'm.quad': 'Length at the front of the thigh', 'b.single': 'Balance on one leg', 'p.agility': 'Speed when you change direction', 't.impact': 'Capacity to take jumps and landings', 'a.anaerobic': 'Staying power in hard bursts' };
 // Written gains that do not fit the scale of steps: walking does not change weight, sleep or stress by a whole level. Set to what the studies behind the lines found.
 const GAIN = { 'c.fat': .25, 'r.sleep': .3, 'r.stress': .35 };
+// Every line has its own grade. The grade of a goal, or of an ability, belongs to what its studies were about and to nothing else.
+// A goal's grade goes to its main ability only. A habit is that only when it stands there alone and one of the goal's studies names it: a study of exercise is not proof about sleep.
+// A need may bring its own grade and study: [ability, level, weight, grade, [title, link]]. What has neither is what experts expect.
+const NAMED = { 'r.sleep': /sleep|insomnia/i, 'r.stress': /stress|anxiety|relax|breath|mind/i, 'r.fuel': /protein|energy|diet|calori/i };
+function needGrade(g, n) {
+  if (n[3]) return { ev: n[3], src: n[4] || null }; const top = Math.max(...g.needs.map(x => x[2])), l = g.needs.filter(x => x[2] === top), own = (g.src || []).find(s => NAMED[n[0]]?.test(s[0]));
+  if (n[2] !== top || NAMED[n[0]] && (!own || l.length > 1 && n[0] !== 'r.fuel')) return { ev: 'expert' }; return { ev: g.ev || 'expert', main: 1, src: own || null };
+}
+// An ability is graded by how well its test and its usual numbers are known. That does not show that a kind of training builds it: for that, one of the studies has to be about such training.
+// Where the ability has none, a study of that kind of training in general speaks. Without one either, it is what experts expect.
+const MEASURE = /\bnorm(s|al|ative)?\b|reference (values|equations|standards)|reliab|valid|endurance times|predict|recommended|screening|percentiles|definition|associat|walk distance|six-minute/i, TRAINS = /training|exercise|intervention|therapy|stretching|walking|effects? of/i;
+const ABOUT = { strong_slow: /resist|strength|heavy|loading|loaded|eccentric|weight (?:train|lift)|hypertrophy/i, strong_light: /low-load|resist|strength/i, hold: /isometric|\bhold|loading/i, eccentric: /eccentric|nordic|copenhagen|slow|loading/i, power: /plyometric|power|jump|impact|medicine ball/i, control: /balance|propriocept|control(?!led)|coordin|step rate|injury|foot muscles/i, endur: /endurance|interval/i, stretch: /stretch/i, stretch_loaded: /stretch|resist|strength|eccentric/i, mobil_self: /mobil|stretch/i, range: /mobil|stretch/i, relax: /relax|mindful|cognitive|breath|biofeedback/i, breathing: /breath|respirat|inspirat/i, walk: /walk|aerobic|physical activity|exercise/i, aerobic: /aerobic|interval|endurance|cardio(?!pulm)|exercise/i, pelvicfloor: /pelvic floor/i };
+const LIFTS = ['Resistance training prescription for muscle strength and hypertrophy in healthy adults: a systematic review and Bayesian network meta-analysis, 2023', 'https://pubmed.ncbi.nlm.nih.gov/37414459/'], REACHES = ['Chronic effects of stretching on range of motion with consideration of potential moderating variables: A systematic review with meta-analysis, 2024', 'https://pubmed.ncbi.nlm.nih.gov/37301370/'], LASTS = ['Effectiveness of High-Intensity Interval Training (HIT) and Continuous Endurance Training for VO2max Improvements: A Systematic Review and Meta-Analysis of Controlled Trials, 2015', 'https://pubmed.ncbi.nlm.nih.gov/26243014/'], HOLDS = ['Isometric training and long-term adaptations: Effects of muscle length, intensity, and intent: A systematic review, 2019', 'https://pubmed.ncbi.nlm.nih.gov/30580468/'], WALKS = ['The effect of walking on fitness, fatness and resting blood pressure: a meta-analysis of randomised, controlled trials, 2007', 'https://pubmed.ncbi.nlm.nih.gov/17275896/'];
+const INGENERAL = (k, w) => k.startsWith('s.') && ['strong_slow', 'strong_light', 'stretch_loaded', 'eccentric'].includes(w) ? LIFTS : k.startsWith('s.') && w === 'hold' ? HOLDS : k === 'a.base' && w === 'walk' ? WALKS : k.startsWith('m.') && w === 'stretch' ? REACHES : ['a.base', 'a.max'].includes(k) && ['aerobic', 'interval'].includes(w) ? LASTS : null;
+function buildGrade(k, c, w) { const s = (c.src || []).find(x => TRAINS.test(x[0]) && !MEASURE.test(x[0]) && ABOUT[w]?.test(x[0])); if (s) return { ev: c.ev || 'moderate', src: s }; const g = INGENERAL(k, w); return { ev: !g ? 'expert' : k[0] === 'm' && c.ev === 'strong' ? 'moderate' : c.ev || 'moderate', src: g }; }
 // What a problem does to a part, as a push on that part's strength (m), its load (o) or a system.
 const HOW = { weak: ['m', -1], lessuse: ['m', -.6], numb: ['m', -.3], overload: ['o', 1], sore: ['o', .5], tight: ['o', .5] };
 const SYS = { balance: 'b.single', sleep: 'r.sleep', energy: 'r.fuel', fitness: 'a.base', heart: 'a.base', heart_vessels: 'a.base', heart_lungs: 'a.base', mood: 'mood', recovery: 'recovery', bone: 't.bone', bone_strength: 't.bone', stress: 'r.stress' };
@@ -42,13 +59,154 @@ const SYS = { balance: 'b.single', sleep: 'r.sleep', energy: 'r.fuel', fitness: 
 const JCAP = { glenohumeral: ['m.overhead', 'm.shout'], hip: ['m.hipflex', 'm.hipin'], knee: ['m.kneebend'], tibiofemoral: ['m.kneebend'], talocrural: ['m.ankle'], ankle: ['m.ankle'], lumbar: ['m.lumbar'], thoracic_spine: ['m.thorext', 'm.thorrot'], thoracic: ['m.thorext', 'm.thorrot'], cervical_facet: ['m.neckturn'], cervical: ['m.neckturn'], wrist: ['m.wrist'], first_mtp: ['m.bigtoe'], mtp1: ['m.bigtoe'], costovertebral: ['m.thorrot'], thoracic_facet: ['m.thorext', 'm.thorrot'], lumbar_facet: ['m.lumbar'], upper_cervical: ['m.neckturn'], atlantoaxial: ['m.neckturn'], big_toe: ['m.bigtoe'], temporomandibular: ['m.jaw'], tmj: ['m.jaw'], elbow: [], patellofemoral: ['m.kneebend'] };
 // Abilities that the computer body splits over muscles (J), so one weak muscle takes its real share off the ability.
 const CAPJ = { 's.hipext': 'hip_ext', 's.hipflex': 'hip_flex', 's.hipabd': 'hip_abd', 's.hipadd': 'hip_add', 's.hiprot': 'hip_out', 's.kneeext': 'knee_ext', 's.kneeflex': 'knee_flex', 's.calf': 'ankle_down', 's.shin': 'ankle_up', 's.footarch': 'arch', 's.ankleside': 'foot_out', 's.trunkext': 'trunk_ext', 's.trunkflex': 'trunk_flex', 's.trunkside': 'trunk_side', 's.trunkrot': 'trunk_turn', 's.shabd': 'sh_side', 's.press': 'sh_front', 's.pull': 'sh_down', 's.cuffout': 'sh_out', 's.cuffin': 'sh_in', 's.elbflex': 'elb_flex', 's.elbext': 'elb_ext', 's.grip': 'grip', 's.wrist': 'wr_ext', 's.breath': 'breathe', 's.row': 'blade_back', 's.neck': 'neck_back' };
+// Who gets a problem more often than others, from the risk list of each problem. As a thing one can ask about, as the people it means, and, where the big picture has it already under another name, that name (-1: the other end of it).
+const RISK = {}; for (const l of `
+wh.runner;Running a lot;people who run a lot
+wh.jumper;Jumping a lot;people who jump a lot
+wh.thrower;Throwing or overhead sport;people who throw or play overhead
+wh.swimmer;Swimming a lot;swimmers
+wh.climber;Climbing;climbers
+wh.lifter;Lifting weights often;people who lift weights
+wh.cyclist;Cycling a lot;people who cycle a lot
+wh.racket;Racket sports and golf;racket and golf players
+wh.dancer;Dancing and gymnastics;dancers and gymnasts
+wh.kicker;Football, hockey and other sports with quick turns;football and hockey players
+wh.contact;Contact sports;people in contact sports
+wh.rower;Rowing;rowers
+wh.desk;;people at a desk most of the day;life:sitting;-1
+wh.manual;Heavy manual work;people with heavy manual work
+wh.kneeler;Working on your knees;people who work on their knees
+wh.stander;Standing all day;people who stand all day
+wh.hands;Working with your hands all day;people who work with their hands all day
+wh.vibrate;Vibrating tools;people who use vibrating tools
+wh.driver;;people who drive for a living;life:job;-1
+wh.parent;Lifting a small child every day;people who lift a small child every day
+wh.inactive;Hardly moving;people who hardly move
+wh.wheelchair;Using a wheelchair or crutches;people who use a wheelchair or crutches
+ge.tired;Being very tired for weeks;people who are very tired for weeks
+ge.sleepbad;;people who sleep badly;life:sleep;-1
+ge.stress;;people under a lot of stress;life:stress;-1
+ge.family;A close relative who has it;people with a close relative who has it
+ge.cancer;Cancer, now or before;people who have or had cancer
+ge.diabetes;Diabetes;people with diabetes
+ge.thyroid;A slow thyroid;people with thyroid disease
+ge.gout;Gout before;people who had gout before
+ge.thinbones;;people with thin bones;t.bone;-1
+ge.steroid;Steroid tablets for months;people who took steroid tablets for months
+ge.statin;Statin tablets;people who take statin tablets
+ge.antibiotic;A quinolone antibiotic;people who took a quinolone antibiotic lately
+ge.thinner;Blood thinners;people who take blood thinners
+ge.clot;A blood clot before, or lying still for long;people who had a clot, or lay or travelled for long
+ge.pregnant;Pregnancy;pregnant people
+ge.postbirth;A birth in the last year;people who gave birth in the last year
+ge.menopause;;people around menopause;life:menopause;1
+ge.heavy;;people in a larger body;c.fat;-1
+ge.smoke;;people who smoke;life:smoking;-1
+ge.badeating;;people who eat much less than they need;life:energy;-1
+ge.missedperiods;Periods that have stopped;people whose periods stopped
+ge.rash;Psoriasis;people with psoriasis
+ge.bowel;Bowel disease;people with bowel disease
+ge.eye;A red, painful eye before;people who had a red, painful eye
+ge.unsteady;Unsteady walking;people who are unsteady when they walk
+ge.weightloss;Losing weight without trying;people who lose weight without trying
+ge.nightsweat;Night sweats;people with night sweats
+on.surgery;An operation there;people after an operation
+on.stopped;Weeks of rest or a cast;people after weeks of rest or a cast
+on.birth;Pregnancy or birth;people after pregnancy or birth
+on.child;Trouble there since childhood;people who have had it since childhood
+on.ill;An infection or illness before;people after an infection or illness
+on.fall;A fall, a blow or an accident;people after a fall, a blow or an accident
+on.injection;An injection near it;people after an injection near it
+si.hyper;Joints that bend very far;people with joints that bend very far
+ti.before;Having had it before;people who had it before`.trim().split('\n')) { const [k, n, who, to, g] = l.split(';'); RISK[k] = { n, who, to: to || k, g: +g || 1 }; }
+const times = x => x >= 4 ? 'many times more often' : x >= 2.6 ? 'about 3 times as often' : x >= 1.75 ? 'about twice as often' : x >= 1.25 ? 'a bit more often' : x <= .4 ? 'much less often' : x <= .8 ? 'less often' : '';
+const whoIs = (k, c) => c?.w?.[k] ? 'people after ' + c.w[k] : RISK[k]?.who || ''; // c.w: an injection into that joint for one problem, a vaccine for another
+// ---------- what the page of a problem says itself ----------
+// The name, the cause text and the signs of a problem often name a habit that no study line has. Then the lists are not silent, and nobody may say that they are.
+// cause: the name or the cause text says it brings the problem on: a line that is asked about and shown. sign: people with it often have this too, or feel it more then: said, but not as a cause. avoid: it stands under what to leave out.
+// None of these has a size: nobody measured it here, and the screen says so.
+const HABIT = {
+  'life:stress': { cause: /\bstress\b(?! (crack|fract|injur))|\bstressed\b(?! a\b)|\banxiety\b|\bworry\b(?! about)/i, sign: [['ti.stress', 'Many people with it feel it more in stressful weeks.'], ['ge.stress', 'Many people with it also have a lot of stress or a low mood. Which came first is not known.']] },
+  'life:sleep': { cause: /\b(poor|little|lack of|less|broken) sleep\b|with bad sleep|\bsleeps too little|\bsleeping well\b|(?<!deep )\bsleep,|\bsleep and less stress/i, sign: [['ge.sleepbad', 'Many people with it also sleep badly. It can be the sore part that wakes them, so this is not proof that bad sleep brought it on.']] },
+  'life:sitting': { cause: /\b(long|hard|after|from|and) sitting\b(?! up)|\bsitting (on|presses|brings)|\bsits a lot|\byou( stand or)? sit\b|\bone position\b|\bsitting still\b|\bdesk\b/i, not: /^Short sits|opens it/, sign: [['wo.sit', 'Many people with it feel it more when they sit for long. That does not mean that sitting brought it on.']], avoid: /\bsitting\b/i },
+  'life:alcohol': { cause: /\balcohol\b|heavy drinking|years of drinking/i, avoid: /\balcohol\b|\bbeer\b|\bwine\b/i }, 'life:smoking': { cause: /\bsmok/i, avoid: /\bsmok|\bnicotine\b/i },
+  'life:load_jump': { cause: /\bjump in (training|running|kilometres|load)|\bthan (it|they|you) (was|were|is|are) (ready for|used to)|piled on too fast/i }, 'life:mood': { cause: /\bmood\b/i }, 'life:fear': { cause: /\bfear of moving/i }, 'c.fat': { cause: /\b(extra|belly) weight\b|\bor weight than\b/i },
+};
+// What the page of c says about the habit k: { how, say } or null. The cause is told in the page's own words.
+function pageSays(c, k) {
+  const h = HABIT[k], line = !h || !c ? null : h.cause.test(c.n) ? c.n : String(c.why || '').split(/(?<=[.!?])\s+/).find(x => h.cause.test(x) && !h.not?.test(x)); if (!h || !c) return null;
+  if (line) return { how: 'cause', say: line === c.n ? 'Its name on my list says so.' : `Its page says: “${line}”` }; const s = (h.sign || []).find(([f]) => c.f?.[f] >= .4), a = h.avoid && (c.avoid || []).find(x => h.avoid.test(x));
+  return a ? { how: 'avoid', say: `Its page names this among what to leave out: “${a}”.` } : s ? { how: 'sign', say: s[1] } : null;
+}
+// What the feeling in the foot is good for, and where each of these nerves feels.
+const FEELS = { sural: ['b.single', 'b.moving'], saphenous: ['b.single', 'b.moving'], plantar: ['b.single', 'b.moving'] }, FEELAT = { sural: 'the outer ankle and the side of the foot', saphenous: 'the inner shin and the inner ankle', plantar: 'the sole of the foot' };
+// Muscles whose place on the body a goal can carry in its name.
+const NAMEDIN = { jaw: /\bjaw\b/i, neck: /\bneck\b/i, levator_scapulae: /\bneck\b/i, upper_trap: /\bneck\b/i };
+// Which problems a goal is about, so that the two are not strangers to each other when somebody asks.
+const GOALOF = {}; for (const l of `
+g_bp_lower;x:high_blood_pressure
+g_sugar_steady g_diabetes_avoid;ge.diabetes
+g_back_ankle;an_sprain_mild an_sprain_severe an_sprain_medial an_sprain_high
+g_back_acl;kn_acl_new kn_acl_part kn_acl_old kn_after_acl kn_after_acl_late
+g_back_backpain;lb_acute lb_long lb_flex lb_ext lb_sens lb_strain_es
+g_back_achilles;an_ach_mid an_ach_early an_ach_insert an_ach_paratenon
+g_back_kneecap_tendon;kn_pat_ten kn_pat_ten_new
+g_back_hamstring;th_ham_strain1 th_ham_strain2 th_ham_strain3 th_ham_again
+g_back_stressbone;ft_mt_stress sn_tib_stress sn_fib_stress an_medmal_stress ft_calc_stress ft_nav_stress ft_cuboid_stress an_talus_stress th_fem_stress hp_neck_stress hp_pubic_stress lb_sacral_stress kn_stress
+g_back_birth g_back_birth_run;gb_postbirth hp_floor_birth lb_postbirth
+g_back_belly_op;be_scarhernia be_groinhernia be_navel
+g_back_hip_new;hp_new_early hp_new_weak
+g_back_knee_new;kn_after_tkr kn_after_tkr_pain
+g_back_cuff_op;sh_stiff_after_op sh_cuff_full_wear sh_cuff_full_injury
+g_back_heart;gb_heart_attack
+g_back_long_illness;gb_bedrest gb_convalesce gb_postviral
+g_back_cancer;gb_cancer_after
+g_back_wrist;wr_radius_break wr_radius_after
+g_jaw_open;hd_jaw_lock hd_jaw_muscle hd_jaw_click
+g_neck_shoulders_loose;gb_stress_tension nk_desk nk_ordinary_long hd_tension_some hd_tension_daily
+g_pelvicfloor_strong;hp_floor_leak
+g_shoulder_steady;sh_instab_multi
+g_hypermobile_control;gb_hypermobile
+g_bones_strong;gb_osteoporosis
+g_no_falls;gb_falls
+g_menopause_feel g_meno_body;gb_menopause
+g_sleep_better;gb_badsleep
+g_mood_lift;gb_depress
+g_muscle_keep60;gb_sarcopenia
+g_independent_80;gb_frail gb_sarcopenia
+g_desk_day g_sit_less_stiff;gb_stillness nk_desk
+g_pregnancy_fit;gb_preg_aches`.trim().split('\n')) { const [g, i] = l.split(';'); for (const k of g.split(' ')) (GOALOF[k] ||= []).push(...i.split(' ').map(x => x.startsWith('x:') ? x.replace(/_/g, ' ') : x)); }
+// A joint and the problems in it. The lists have many names for the parts of one joint.
+const JNEAR = { knee: 'knee', shoulder: 'shoulder', hip: 'hip', ankle: 'ankle', low_back: 'lowback', neck: 'neck', upper_back: 'upperback', elbow: 'elbow', wrist: 'wrist', midfoot: 'foot' }, JIN = [[/^(knee|tibiofem|patellofem|kneecap)/, 'knee'], [/^(glenohum|shoulder)/, 'shoulder'], [/^hip/, 'hip'], [/^(ankle|taloc|subtalar)/, 'ankle'], [/^(lumb|sacroil)/, 'low_back'], [/^(cerv|neck|atlanto|c2c3|upper_cerv)/, 'neck'], [/^(thoracic|costov|costot)/, 'upper_back'], [/^elbow/, 'elbow'], [/^(wrist|radioulnar|carpo|stt|carpal)/, 'wrist'], [/^(midfoot|tarso|navic|talonav|calcaneoc)/, 'midfoot'], [/^(acromio|sternoc)/, 'collarbone'], [/^scapulo/, 'blade']], jointOf = s => JIN.find(([re]) => re.test(s))?.[1];
+// Studies on a habit and a problem that no other list has. PubMed, December 2026.
+const STUDIES = [
+  // Hips and back pain. 8 trials, 508 people: 0.66 of 10 points less pain at first, nothing later, very low certainty. Ceballos-Laita 2023, 10.1016/j.bjpt.2023.100502. 24 studies that looked once found the side hip muscle weaker in people with back pain, not which came first. Sadler 2019, 10.1186/s12891-019-2833-4
+  ['s.hipabd', ['lb_long', 'lb_repeat'], .1, -1, 'weak', 'In 8 studies with 508 people, hip training took a little off back pain for a while. Later on there was no gain. Nobody has shown that weak hips start it.', ['The effectiveness of hip interventions in patients with low-back pain: a systematic review and meta-analysis, 2023', 'https://doi.org/10.1016/j.bjpt.2023.100502']],
+  ['s.hipext', ['lb_long', 'lb_repeat'], .1, -1, 'weak', 'In 8 studies with 508 people, hip training took a little off back pain for a while. Later on there was no gain. Nobody has shown that weak hips start it.', ['The effectiveness of hip interventions in patients with low-back pain: a systematic review and meta-analysis, 2023', 'https://doi.org/10.1016/j.bjpt.2023.100502']],
+  // 724 people with gout: 1.36 times as likely after more than 1 to 2 drinks, 1.51 times after more than 2 to 4. Neogi 2014, 10.1016/j.amjmed.2013.12.019
+  ['life:alcohol', ['ft_gout', 'kn_gout', 'gb_gout_many'], .16, -1, 'moderate', 'In 724 people with gout, an attack was about one and a half times as likely in the day after three or four drinks.', ['Alcohol quantity and type on risk of recurrent gout attacks, 2014', 'https://doi.org/10.1016/j.amjmed.2013.12.019']],
+  // 36 trials: 5.5 points lower in people who had six or more drinks a day and halved it, no clear change at two or fewer. Roerecke 2017, 10.1016/S2468-2667(17)30003-8
+  ['life:alcohol', ['x:high blood pressure'], .2, -1, 'strong', 'Drinking less lowered blood pressure in people who had more than two drinks a day. In those who drank less than that, it changed little.', ['The effect of a reduction in alcohol consumption on blood pressure, 2017', 'https://doi.org/10.1016/S2468-2667(17)30003-8']],
+  // Nerve damage in 46 of 100 people who drank heavily for years; the total amount counts most. Julian 2019, 10.1007/s00415-018-9123-1
+  ['life:alcohol', ['nv_alcohol'], .6, -1, 'strong', 'Of 100 people who drink heavily for years, about 46 have damage to these nerves when it is measured. How much they drank in all counts most.', ['Alcohol-related peripheral neuropathy: a systematic review and meta-analysis, 2019', 'https://doi.org/10.1007/s00415-018-9123-1']],
+  // 5,159 people over two years: 10 of 100 points more stress went with 6 percent more headache days, 4 percent for migraine. Schramm 2015, 10.1177/0333102414563087
+  ['life:stress', ['hd_tension_some', 'hd_tension_daily', 'hd_migraine'], .12, -1, 'moderate', 'In 5,159 people, more stress went with more days of headache. Ten points more on a stress scale to 100 went with 4 to 6 percent more days.', ['The association between stress and headache: a longitudinal population-based study, 2015', 'https://doi.org/10.1177/0333102414563087']],
+  // Odds 2.07 with stress, from three studies that looked once, low certainty. Chemelo 2020, 10.3389/fneur.2020.590779
+  ['life:stress', ['hd_grind'], .28, -1, 'weak', 'People under stress grind their teeth about twice as often. These studies looked only once, so which came first is open.', ['Is There Association Between Stress and Bruxism? A Systematic Review and Meta-Analysis, 2020', 'https://doi.org/10.3389/fneur.2020.590779']],
+];
+// ---------- how fast a problem needs care, and what may be said before it ----------
+// One place decides this for the list, the page of a problem and the big picture. No rule means no: what nobody has looked at is not shown as safe before care.
+const speed = c => c?.urgent === 3 ? 4 : c?.urgent === 2 ? c.today ? 3 : 2 : c?.urgent === 1 ? 1 : 0; // 4 now, 3 today, 2 within days, 1 in the coming weeks, 0 no hurry
+const LATER = 'Only once a doctor has seen it.', BYDOC = new Set(['surgery', 'medicine', 'injection', 'protect']);
+// May this way be shown as help? now: yes. later: only once a doctor has seen it. '': not at all. m: the texts of the problem. Waiting is never help for what needs a doctor soon, and "movement is safe" is not said before one has seen it.
+const when = (c, m, w) => { const s = speed(c), no = m?.not_yet?.includes(w); return s >= 3 ? no || ['watch', 'emergency', 'doctor'].includes(w) || !(m?.ok || BYDOC.has(w)) ? '' : 'later' : no || s === 2 && ['watch', 'teach'].includes(w) ? ['watch', 'rest_short', 'emergency'].includes(w) ? '' : 'later' : 'now'; };
 function make(D) {
-  const N = new Map(), out = new Map(), inn = new Map(), grp = s => D.groups[s.replace(/^(mus|ten):/, '')], C = Object.fromEntries(D.list.map(c => [c.id, c])), WAY = D.ways || {};
+  const held = new Set(), N = new Map(), out = new Map(), inn = new Map(), grp = s => D.groups[s.replace(/^(mus|ten):/, '')], C = Object.fromEntries(D.list.map(c => [c.id, c])), WAY = D.ways || {};
   const as = id => SAME[id] || id, many = g => /\bmuscles\b|muscle and/.test(D.names[g]), yours = g => `your ${D.names[g]}`; // as: every name of a thing leads to the one that stayed
   const node = (id, n, k, good = 1, src) => { if (as(id) === id && !N.has(id)) N.set(id, { id, n, k, good, ...(src ? { src } : {}) }); return as(id); };
   // a pushes b: s 0 to 1, g +1 more of b, -1 less of b
   // Thin proof is often too rosy, and what comes from small studies shrinks when it is studied again: it never counts as a large effect.
-  const put = (a, b, s, g, ev, from, say, src, both) => { a = as(a); b = as(b); if (ev === 'weak' && from !== 'goal' && from !== 'cap') s = Math.min(s, .45); if (!N.has(a) || !N.has(b) || a === b || !(s > 0) && ev !== 'against') return; const e = { a, b, s: Math.min(.95, s), g: Math.sign(g), ev, from, say: say || '', src: src || null, ...(both ? { both } : {}) }; (out.get(a) || out.set(a, []).get(a)).push(e); (inn.get(b) || inn.set(b, []).get(b)).push(e); };
+  const put = (a, b, s, g, ev, from, say, src, both, main) => { a = as(a); b = as(b); if (ev === 'weak' && from !== 'goal' && from !== 'cap') s = Math.min(s, .45); if (!N.has(a) || !N.has(b) || a === b || !(s > 0) && ev !== 'against') return; const e = { a, b, s: Math.min(.95, s), g: Math.sign(g), ev, from, say: say || '', src: src || null, ...(both ? { both } : {}), ...(main ? { main } : {}) }; (out.get(a) || out.set(a, []).get(a)).push(e); (inn.get(b) || inn.set(b, []).get(b)).push(e); };
   for (const c of D.list) node(c.id, c.n, 'issue', -1, c.src).length && Object.assign(N.get(c.id), { who: c.who, area: c.area, urgent: c.urgent }); for (const g in D.names) { node('m:' + g, D.names[g], 'muscle', 1); node('o:' + g, D.names[g], 'load', -1); }
   for (const k in D.caps) node(k, CAPNAME[k] || D.caps[k].n, 'cap', 1, D.caps[k].src); for (const k in LIFE) node(k, LIFE[k], 'life', 1); for (const k in OUT) node(k, OUT[k][0], 'out', OUT[k][1]); for (const k in WAY) node(k, WAY[k], 'way', 1); for (const g of D.goals) node(g.id, g.n, 'goal', 1, g.src); for (const k in D.nerves) node('nrv:' + k, D.nerves[k].n, 'nerve', 1); for (const k in JOINT) node('jnt:' + k, JOINT[k], 'joint', -1);
   // ---- anatomy and the computer body
@@ -67,19 +225,29 @@ function make(D) {
     }
     if (c.kind === 'nerve') for (const t of c.st || []) if (t.startsWith('nrv:')) for (const [n, w] of nerves(t)) put(c.id, 'nrv:' + n, .4 * w, -1, 'moderate', 'list');
     if (['tendon', 'muscle', 'fascia', 'bursa'].includes(c.kind)) { const l = [...new Set((c.st || []).map(grp).filter(Boolean))].slice(0, 2); for (const g of l) put('o:' + g, c.id, .3 / l.length, 1, 'expert', 'load', `More load than it is ready for can stir this up.`); }
-    for (const [w, s, ev] of c.helps || []) put(w, c.id, Math.abs(s), s > 0 ? -1 : 1, ev, 'helps');
+    for (const [w, s, ev] of c.helps || []) { const t = s > 0 && ev !== 'against' ? when(c, c, w) : 'now'; if (t === 'now') put(w, c.id, Math.abs(s), s > 0 ? -1 : 1, ev, 'helps'); else if (t) { put(w, c.id, s, -1, ev, 'helps', LATER); const e = out.get(as(w))?.at(-1); if (e?.b === c.id) e.after = 1; } else held.add(as(w) + '>' + c.id); }
   }
   // ---- abilities, goals, studies
   // How trainable: the usual gain, measured in the steps between one level and the next. 8 percent is much for fitness and little for grip.
   const gain = c => { const p = c.gain?.pct, n = c.norm?.m?.['18-39'], st = n && Math.abs(n[3] - n[2]); return !p ? .4 : st ? Math.max(.1, Math.min(.8, .15 + .6 * (p / 100 * Math.abs(n[2]) / st))) : Math.min(.8, .2 + p / 60); };
-  for (const k in D.caps) if (k !== 'r.fuel') { const c = D.caps[k], b = [...new Set((c.build || []).map(x => Array.isArray(x) ? x[0] : x))], w = c.gain?.weeks; for (const x of b) put(x, k, GAIN[k] || gain(c), 1, c.ev || 'moderate', 'cap', w ? `Usually shows after about ${w} weeks.` : ''); } // r.fuel: eating is not built by lifting
-  for (const g of D.goals) { for (const [k, need, w] of g.needs) put(k, g.id, Math.min(.9, w * (.3 + need * .15)), 1, g.ev || 'expert', 'goal'); for (const [t, x] of g.stirs || []) for (const i of D.condmap[t.replace(/^cond:/, '')] || [t]) put(g.id, i, Math.min(.6, Math.log(Math.max(1.05, x)) / Math.log(4)), 1, 'expert', 'goal', 'Training for this can stir it up when it goes up too fast.'); }
+  for (const k in D.caps) if (k !== 'r.fuel') { const c = D.caps[k], b = [...new Set((c.build || []).map(x => Array.isArray(x) ? x[0] : x))], w = c.gain?.weeks; for (const x of b) { const p = buildGrade(k, c, x); put(x, k, GAIN[k] || gain(c), 1, p.ev, 'cap', w ? `Usually shows after about ${w} weeks.` : '', p.src); } } // r.fuel: eating is not built by lifting
+  for (const g of D.goals) { for (const q of g.needs) { const p = needGrade(g, q); put(q[0], g.id, Math.min(.9, q[2] * (.3 + q[1] * .15)), 1, p.ev, 'goal', '', p.src, 0, p.main); } for (const [t, x] of g.stirs || []) for (const i of D.condmap[t.replace(/^cond:/, '')] || [t]) put(g.id, i, Math.min(.6, Math.log(Math.max(1.05, x)) / Math.log(4)), 1, 'expert', 'goal', 'Training for this can stir it up when it goes up too fast.'); }
   const known = t => N.has(as(t)) ? [as(t)] : t.startsWith('mus:') && grp(t) ? ['o:' + grp(t)] : JAS[t.slice(4)] && t.startsWith('jnt:') ? ['jnt:' + JAS[t.slice(4)]] : /^[a-z]+[:.]/.test(t) && !/^nrv:/.test(t) ? [node(t, FACT[t] || D.vocab[t]?.t || D.vocab[t]?.n || cap(t.replace(/^[a-z]+[:.]/, '').replace(/_/g, ' ')), 'fact', -1)] : [];
   for (const l0 of D.links) { if (FIX[l0.id] === null) continue; const l = { ...l0, ...FIX[l0.id] }; for (const a of l.a.flatMap(known)) for (const b of l.b.flatMap(known)) { put(a, b, l.s, l.g, l.ev, l.id, l.say, l.src, l.both); if (l.both && l.ev !== 'against') put(b, a, l.s * .6, l.g, 'weak', l.id, l.say, l.src, 1); } }
+  // ---- who gets it more often. Asked about and shown, but never a step on a longer path and never something to change first: "more often in" is not proof of a push.
+  const RO = new Map(), RI = new Map(); for (const k in RISK) if (RISK[k].n && !D.list.every(c => c.risk?.[k] == null)) node(k, RISK[k].n, 'fact', -1);
+  for (const c of D.list) for (const [k, x] of Object.entries(c.risk || {})) { const r = RISK[k], t = times(x); if (!r || !t || !N.has(as(r.to)) || as(r.to) === c.id) continue; const e = { a: as(r.to), b: c.id, s: Math.max(.1, Math.min(.6, .27 * Math.abs(Math.log2(x)))), g: r.g * (x > 1 ? 1 : -1), ev: 'expert', from: 'risk', say: `${cap(t)} in ${whoIs(k, c)}.`, src: null, x }; (RO.get(e.a) || RO.set(e.a, []).get(e.a)).push(e); (RI.get(c.id) || RI.set(c.id, []).get(c.id)).push(e); }
+  for (const [a, l, s, g, ev, say, src] of STUDIES) for (const b of l) if (!(out.get(as(a)) || []).some(e => e.b === as(b) && e.ev !== 'against')) put(a, b, s, g, ev, 'study', say, src);
+  // What the pages say themselves. Kept with the risk lists: never a step on a longer path and never something to change first, because nobody measured how much it does.
+  for (const c of D.list) for (const k in HABIT) { if (!N.has(k) || pageSays(c, k)?.how !== 'cause' || (out.get(k) || []).some(e => e.b === c.id) || (RO.get(k) || []).some(e => e.b === c.id)) continue; const e = { a: k, b: c.id, s: .15, g: -1, ev: 'expert', from: 'page', open: 1, say: pageSays(c, k).say, src: null }; (RO.get(k) || RO.set(k, []).get(k)).push(e); (RI.get(c.id) || RI.set(c.id, []).get(c.id)).push(e); }
+  // The skin nerves of the foot switch on no muscle, but the feeling they carry helps you stand. With the sole numbed, people swayed a little more, most of all on one leg or with closed eyes. Meyer 2004, 10.1007/s00221-003-1804-y
+  for (const k in FEELS) for (const q of FEELS[k]) if (N.has('nrv:' + k) && N.has(q)) { const e = { a: 'nrv:' + k, b: q, s: .15, g: 1, ev: 'expert', from: 'page', open: 1, say: `It carries feeling from ${FEELAT[k]}. That feeling helps you keep your balance.`, src: k === 'plantar' ? ['The role of plantar cutaneous sensation in unperturbed stance, 2004', 'https://doi.org/10.1007/s00221-003-1804-y'] : null }; (RO.get(e.a) || RO.set(e.a, []).get(e.a)).push(e); (RI.get(q) || RI.set(q, []).get(q)).push(e); }
   // ---- reading the graph
   // One line per pair that is joined: the strongest. Lines that were studied and don't hold are kept apart (myths).
   const best = l => { const m = new Map(); for (const e of l || []) { if (e.ev === 'against') continue; const k = e.a + '>' + e.b, o = m.get(k); if (!o || e.s * EV[e.ev] > o.s * EV[o.ev]) m.set(k, e); } return [...m.values()].sort((p, q) => q.s - p.s); };
-  const O = new Map([...out].map(([k, l]) => [k, best(l)])), I = new Map([...inn].map(([k, l]) => [k, best(l)])), myths = id => [...(out.get(as(id)) || []), ...(inn.get(as(id)) || [])].filter(e => e.ev === 'against');
+  const O = new Map([...out].map(([k, l]) => [k, best(l)])), I = new Map([...inn].map(([k, l]) => [k, best(l)])), myths = id => [...(out.get(as(id)) || []), ...(inn.get(as(id)) || [])].filter(e => e.ev === 'against' && !(O.get(e.a) || []).some(q => q.b === e.b)); // not where another study did find something for this very pair
+  // A line of the risk lists is only used where the studies and the rest have none for this pair.
+  const plus = (l, r) => r ? [...l, ...r.filter(e => !l.some(q => q.a === e.a && q.b === e.b))] : l, risk = (a, b) => (RO.get(as(a)) || []).find(e => e.b === as(b)) || null;
   const kind = id => N.get(id)?.k, no = new Set([...out.values()].flat().filter(e => e.ev === 'against').map(e => e.a + '>' + e.b)), sure = (a, b) => no.has(a + '>' + b) && !(O.get(a) || []).some(e => e.b === b); // sure: studied, and it does not push it
   // Kinds of one trouble that studies put in one bag (nine kinds of back pain): one line of a study is one line, however many kinds it names.
   const kin = new Map(); for (const l of Object.values(D.condmap || {})) for (const i of l) for (const j of l) if (i !== j) (kin.get(i) || kin.set(i, new Set()).get(i)).add(j);
@@ -100,19 +268,44 @@ function make(D) {
   const DEG = s => (s = Math.abs(s)) >= .5 ? 'large' : s >= .25 ? 'medium' : s >= .1 ? 'small' : 'tiny';
   // What to change first. targets: [{ id, of, w }]: issues (as their likely causes with their chances) and goals. In what comes back, e is the size of the push, v the same with thin proof counting for less. Returns levers by what they do for all of them together.
   function levers(targets, o = {}) {
-    const L = [], have = o.have || new Set(targets.filter(t => kind(as(t.id)) === 'issue').map(t => as(t.id))); for (const n of N.values()) { if (!['life', 'way', 'cap'].includes(n.k) || MEDICAL.has(n.id) || o.not?.(n)) continue; const R = reach(n.id, { steps: 2, have, age: o.age, skip: (e, path) => path.length && kind(e.a) === 'issue' && kind(e.b) === 'issue' }), hit = {}; let s = 0, bad = 0;
-      for (const t of targets) { const r = R.get(as(t.id)); if (!r) continue; const v = r.net * (N.get(as(t.id)).good || 1) * t.w * SURE[r.ev]; const h = hit[t.of] ||= { of: t.of, v: 0, e: 0, r: null, top: 0 }; h.v += v; h.e += r.net * (N.get(as(t.id)).good || 1) * t.w; if (Math.abs(v) > h.top) { h.top = Math.abs(v); h.r = r; h.t = t.id; } }
+    const L = [], have = o.have || new Set(targets.filter(t => kind(as(t.id)) === 'issue').map(t => as(t.id))); for (const n of N.values()) { if (!['life', 'way', 'cap'].includes(n.k) || MEDICAL.has(n.id) || o.not?.(n)) continue; const R = reach(n.id, { steps: 2, have, age: o.age, skip: (e, path) => e.after || path.length && kind(e.a) === 'issue' && kind(e.b) === 'issue' }), hit = {}; let s = 0, bad = 0;
+      for (const t of targets) { const r = R.get(as(t.id)); if (!r) continue; const v = r.net * (N.get(as(t.id)).good || 1) * t.w * SURE[r.ev]; const h = hit[t.of] ||= { of: t.of, v: 0, e: 0, r: null, top: 0 }; h.v += v; h.e += r.net * (N.get(as(t.id)).good || 1) * t.w; if (Math.abs(v) > h.top) { h.top = Math.abs(v); h.r = r; h.t = t.id; h.part = t.w; } }
       const l = Object.values(hit).filter(h => Math.abs(h.v) > .03); for (const h of l) h.v > 0 ? s += h.v : bad += h.v; if (s > 0) L.push({ id: n.id, n: n.n, k: n.k, s: s + bad, help: l.filter(h => h.v > 0).sort((a, b) => b.v - a.v), hurt: l.filter(h => h.v < 0), many: l.filter(h => h.v > 0).length }); }
     return L.sort((a, b) => b.s * (1 + .25 * (b.many - 1)) - a.s * (1 + .25 * (a.many - 1)));
   }
   // One muscle: who covers when it is weak, who leans on it, what weakens it, what needs it, which nerve runs it.
   function muscle(g) {
     const m = 'm:' + g, o = 'o:' + g, pick = (l, k) => l.filter(e => N.get(e.a).k === k || N.get(e.b).k === k), caps = (O.get(m) || []).filter(e => N.get(e.b).k === 'cap'), need = new Map(); for (const e of caps) for (const f of O.get(e.b) || []) if (N.get(f.b).k === 'goal') { const v = e.s * f.s; if (v > (need.get(f.b)?.s || 0)) need.set(f.b, { id: f.b, s: v, via: e.b }); }
-    return { id: g, n: D.names[g], covers: (O.get(m) || []).filter(e => N.get(e.b).k === 'load'), leans: (I.get(o) || []).filter(e => N.get(e.a).k === 'muscle'), does: caps, weakens: pick(I.get(m) || [], 'issue').filter(e => e.g < 0), nerve: pick(I.get(m) || [], 'nerve'), stirs: pick(O.get(o) || [], 'issue'), goals: [...need.values()].sort((a, b) => b.s - a.s) };
+    // Every problem that names this muscle, and every goal that does: not only those with a measured push or a measured ability between them.
+    const l = D.list.filter(c => (c.st || []).some(s => grp(s) === g)).map(c => c.id), said = new Set([...pick(I.get(m) || [], 'issue').filter(e => e.g < 0).map(e => e.a), ...pick(O.get(o) || [], 'issue').map(e => e.b)]);
+    for (const x of D.goals) if (!need.has(x.id) && (NAMEDIN[g]?.test(x.n) || (x.scope || []).some(s => grp(s) === g))) need.set(x.id, { id: x.id, s: 0, via: null });
+    return { id: g, n: D.names[g], names: l.filter(i => !said.has(i)), covers: (O.get(m) || []).filter(e => N.get(e.b).k === 'load'), leans: (I.get(o) || []).filter(e => N.get(e.a).k === 'muscle'), does: caps, weakens: pick(I.get(m) || [], 'issue').filter(e => e.g < 0), nerve: pick(I.get(m) || [], 'nerve'), stirs: pick(O.get(o) || [], 'issue'), goals: [...need.values()].sort((a, b) => b.s - a.s) };
+  }
+  // ---- two things that belong together although no line says how one pushes the other
+  // A muscle or a joint has hardly any line to a problem of its own. What is known stands elsewhere: in the abilities the muscle gives, what a study found about them, how much load it gets, and in the problem's own list of what it sits in.
+  const inIt = (c, g) => (c.st || []).some(s => grp(s) === g), gives = g => (O.get('m:' + g) || []).filter(e => kind(e.b) === 'cap' && e.s >= .2), nots = (a, b) => [...out.values()].flat().find(e => e.ev === 'against' && e.a === a && e.b === b) || null;
+  // In what comes back: k 'studied' (e: the line of a study that found nothing, via: the ability it looked at), 'load' (e: the line from too much load), 'sits', 'inside', 'near', 'part', 'about', 'cause', 'sign', 'avoid', 'serves'. No size in any of them.
+  function bond(a0, b0) {
+    const a = as(a0), b = as(b0), [p, x] = C[b] ? [a, b] : C[a] ? [b, a] : [null, null], r = [], goal = kind(a) === 'goal' ? a : kind(b) === 'goal' ? b : null, other = goal === a ? b : a;
+    if (goal && GOALOF[goal]?.includes(other)) r.push({ k: 'about', goal, id: other }); if (goal && kind(other) === 'nerve' && serves(other.slice(4)).goals.includes(goal)) r.push({ k: 'serves', id: other, goal });
+    if (goal && ['muscle', 'joint'].includes(kind(other)) && (D.goals.find(g => g.id === goal).scope || []).some(s => kind(other) === 'muscle' ? grp(s) === other.slice(2) : s.startsWith('jnt:') && jointOf(s.slice(4)) === other.slice(4))) r.push({ k: 'part', goal, id: other });
+    if (!x) return r; const c = C[x], g = kind(p) === 'muscle' ? p.slice(2) : null, w = pageSays(c, p), j = p.startsWith('jnt:') && p.slice(4);
+    if (g) { if (p === a) for (const e of gives(g)) if (sure(e.b, x)) { r.push({ k: 'studied', via: e.b, e: nots(e.b, x) }); break; } const o = p === a && (O.get('o:' + g) || []).find(e => e.b === x); if (o) r.push({ k: 'load', e: o }); if (inIt(c, g)) r.push({ k: 'sits', id: p, issue: x }); }
+    if (kind(p) === 'cap') { const m = (I.get(p) || []).filter(e => kind(e.a) === 'muscle' && e.s >= .2 && inIt(c, e.a.slice(2))).map(e => e.a); if (m.length) r.push({ k: 'inside', id: p, issue: x, m }); }
+    if (j) { if ((c.st || []).some(s => s.startsWith('jnt:') && jointOf(s.slice(4)) === j)) r.push({ k: 'sits', id: p, issue: x }); else if (JNEAR[j] === c.area) r.push({ k: 'near', id: p, issue: x }); }
+    if (w) r.push({ k: w.how, id: p, issue: x, say: w.say }); return r;
+  }
+  // What helps against a problem, best first: only training a person can do, and only when it may be named before a doctor has seen it.
+  const TRAIN = new Set(['strong_slow', 'strong_light', 'hold', 'eccentric', 'control', 'endur', 'pelvicfloor', 'stretch', 'range', 'mobil_self', 'walk', 'aerobic', 'balance']), trains = id => speed(C[as(id)]) > 2 ? null : (I.get(as(id)) || []).filter(e => e.g < 0 && !e.after && TRAIN.has(e.a)).sort((p, q) => q.s * SURE[EV[q.ev]] - p.s * SURE[EV[p.ev]])[0] || null;
+  // What a nerve is needed for: the abilities of its muscles, and what the feeling it carries is good for. near: goals close by, for a skin nerve that no ability rests on.
+  const NEARTO = { occipital: ['g_neck_shoulders_loose', 'g_neck_control', 'g_neck_turn', 'g_desk_day'], lateral_thigh_skin: ['g_walk_30', 'g_steps_7000', 'g_stand_shift'] };
+  function serves(k) {
+    const l = [k, ...Object.keys(D.nerves).filter(x => D.nerves[x].up === k)], m = [...new Set(l.flatMap(x => D.nerves[x]?.m || []))], c = new Map(); for (const g of m) for (const e of gives(g)) c.set(e.b, Math.max(c.get(e.b) || 0, e.s)); const feel = FEELS[k] || [], caps = [...[...c].sort((p, q) => q[1] - p[1]).map(x => x[0]).filter(x => !feel.includes(x)), ...feel];
+    const rank = g => g.needs.reduce((s, [x, , w]) => s + (caps.includes(x) ? w * (c.get(x) || .4) : 0), 0) / g.needs.reduce((s, n) => s + n[2], 0), goals = D.goals.map(g => [g.id, rank(g)]).filter(x => x[1] > .12).sort((p, q) => q[1] - p[1]).map(x => x[0]); return { feel, caps, goals, near: goals.length ? [] : NEARTO[k] || [] };
   }
   // ---- saying it out loud. d or g: 1 more of it, -1 less of it
   const low = t => /^(Achilles|Baker|Morton|Osgood|Sever|Bell|Perthes|Raynaud|Charcot|Lyme|Paget|Parkinson|Hoffa|Bankart|Haglund|Freiberg|Dupuytren|Scheuermann|Tietze|Sj|[A-Z][A-Z0-9])/.test(t) ? t : t[0].toLowerCase() + t.slice(1);
-  const OUTSAY = { pain: ['pain', 'turns pain up', 'turns pain down'], recovery: ['recovery', 'speeds up recovery', 'slows recovery down'], strength: ['strength', 'makes you stronger', 'costs strength'], tendon: ['tendon trouble', 'makes tendon trouble more likely', 'makes tendon trouble less likely'], range: ['flexibility', 'makes you more flexible', 'makes you stiffer'], injury_risk: ['chance of getting hurt', 'raises the chance of getting hurt', 'lowers the chance of getting hurt'] };
+  const OUTSAY = { pain: ['pain', 'turns pain up', 'turns pain down'], recovery: ['recovery', 'speeds up recovery', 'slows recovery down'], strength: ['strength', 'makes you stronger', 'costs strength'], tendon: ['tendon trouble', 'makes tendon trouble more likely', 'makes tendon trouble less likely'], flex: ['flexibility', 'makes you more flexible', 'makes you stiffer'], injury_risk: ['chance of getting hurt', 'raises the chance of getting hurt', 'lowers the chance of getting hurt'] };
   const goalSay = n => `“${n}”`;
   // A thing in a certain state: "stronger calf muscles", "less load on your knee joint", "sleeping badly". first: it stands at the start and does something to the next one.
   function state(id, d = 1, first) {
@@ -135,7 +328,10 @@ function make(D) {
   const steps = (path, from = 1) => { let d = from; return path.map(e => { d *= e.g; return { e, id: e.b, d, state: state(e.b, d), say: e.say }; }); };
   // Lines from one study to many kinds of one trouble, as one row: [{ e, more: [ids] }]. end: the side that differs, 'a' or 'b'
   const bundle = (l, end) => { const out = [], by = new Map(); for (const e of l) { const k = /^b\d+$/.test(e.from) && kind(e[end]) === 'issue' ? e.from : null, r = k && by.get(k); if (r) r.more.push(e[end]); else { const x = { e, more: [] }; out.push(x); if (k) by.set(k, x); } } return out; };
-  return { bundle, low, state, does, doing, steps, as, sure, nodes: N, get: id => N.get(as(id)), out: id => O.get(as(id)) || [], in: id => I.get(as(id)) || [], reach, push, levers, muscle, myths, degree: DEG, EV, EVN, size: [N.size, [...O.values()].reduce((s, l) => s + l.length, 0)] };
+  return { bundle, low, state, does, doing, steps, as, sure, nodes: N, get: id => N.get(as(id)), out: id => plus(O.get(as(id)) || [], RO.get(as(id))), in: id => plus(I.get(as(id)) || [], RI.get(as(id))), risk, bond, trains, serves, held: (a, b) => held.has(as(a) + '>' + as(b)), // held: something that must not be named as help before a doctor has seen it
+    reach, push, levers, muscle, myths, degree: DEG, EV, EVN, size: [N.size, [...O.values()].reduce((s, l) => s + l.length, 0)] };
 }
-const cap = s => s[0].toUpperCase() + s.slice(1), api = { make, LIFE, LIFENO, OUT, EV, EVN, SAME, MEDICAL }; if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.SYSTEM = api;
+// The name of waiting where it does harm. "It settles by itself" next to a heart attack would calm the wrong person.
+const HARM = { watch: 'Waiting and hoping it passes' };
+const cap = s => s[0].toUpperCase() + s.slice(1), api = { HARM, make, LIFE, LIFENO, OUT, EV, EVN, SAME, MEDICAL, RISK, times, whoIs, speed, when, LATER }; if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.SYSTEM = api;
 })(typeof window !== 'undefined' ? window : globalThis);

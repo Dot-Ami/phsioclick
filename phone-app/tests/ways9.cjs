@@ -1,0 +1,1 @@
+const {SYS}=require("./kbn.cjs")();const o=[];for(const n of SYS.nodes.values())if(["cap","life"].includes(n.k))for(const e of SYS.in(n.id).filter(e=>e.from==='cap'))o.push([e.a,'>',n.id,e.ev,'|',(e.src||[''])[0].slice(0,110)].join(' '));console.log(o.join('\n'));

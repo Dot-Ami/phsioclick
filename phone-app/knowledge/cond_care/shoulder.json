@@ -1,0 +1,854 @@
+{
+ "sh_crystal": {
+  "today": 1,
+  "watch": [
+   "a shoulder that got hot, swollen and very sore within a day or two",
+   "a first attack of a hot, swollen joint",
+   "a big swelling or bruise at the shoulder without a fall",
+   "a hot shoulder after an injection, an operation or a wound there: go to emergency now",
+   "fever, chills or feeling ill with the hot shoulder: go to emergency now",
+   "a hot shoulder you cannot move at all: go to emergency now"
+  ],
+  "first": [
+   "Fever, chills, feeling really ill, a shoulder you cannot move at all, or an injection, operation or wound there not long ago: go to emergency now. It may be an infection in the joint.",
+   "Otherwise be seen today. The fluid in the joint may have to be tested.",
+   "If you know these attacks and have a plan from your doctor, start it now.",
+   "Rest the arm. Hold ice wrapped in a cloth on it, up to 20 minutes at a time."
+  ],
+  "not_yet": [
+   "injection",
+   "range"
+  ],
+  "no_test": [
+   "It stops at the same place even when someone else moves it",
+   "I can't move it far, but someone else can"
+  ],
+  "why": "Tiny calcium crystals in the joint set off a sudden strong inflammation, mostly in later life. Germs in the joint can look the same, so be seen today.",
+  "note": "Same level and words as kn_cppd and wr_cppd."
+ },
+ "nv_neuritis": {
+  "watch": [
+   "very strong shoulder pain that began within hours, often at night",
+   "a weak arm after the pain fades",
+   "fever, or a hot, swollen shoulder: go to emergency now",
+   "chest pressure, short breath, a cold sweat, or an arm that went weak within minutes: call 911",
+   "no fall or strain that explains it",
+   "an arm that gets weaker from day to day: be seen today"
+  ],
+  "first": [
+   "Chest pressure, short breath, a cold sweat, or an arm that went weak within minutes: call 911. It can be the heart or a stroke.",
+   "Fever or a hot, swollen shoulder: go to emergency now.",
+   "The arm gets weaker from day to day: be seen today.",
+   "Otherwise see a doctor within days. No heavy work with that arm until then."
+  ],
+  "not_yet": [
+   "strong_light",
+   "control",
+   "injection"
+  ],
+  "no_test": [
+   "Can't lift my arm out to the side with normal strength"
+  ]
+ },
+ "nv_tos_vein": {
+  "urgent": 2,
+  "today": 1,
+  "watch": [
+   "an arm that suddenly swells and feels heavy or tight",
+   "a whole arm that turns bluish or dark red",
+   "veins that newly stand out on one shoulder or the chest",
+   "short breath, chest pain, coughing blood or fainting: call 911",
+   "an arm that swelled after hard overhead work or training",
+   "a hand that turns cold or numb: call 911"
+  ],
+  "first": [
+   "Short breath, chest pain, coughing blood or fainting: call 911. A piece of the clot may be in the lung. Also call if the hand turns cold or numb.",
+   "Otherwise be seen today, also at night or on a weekend. An emergency room can scan the arm.",
+   "Do not rub, press or massage the arm, and do not train.",
+   "Rest it on a pillow. Take off rings and tight sleeves."
+  ],
+  "not_yet": [
+   "surgery"
+  ],
+  "why": "A blood clot blocks the big vein under the collarbone, often after hard overhead work in fit people. Blood cannot drain, so the arm swells and turns bluish. It needs a scan and treatment today.",
+  "note": "Was 3. The arm list says today for a swollen or bluish arm, and the clot pages of the leg (sn_dvt, th_dvt) are today as well. Lung signs stay 911 and stand first."
+ },
+ "nv_axillary": {
+  "watch": [
+   "a shoulder that slipped out or was hit hard some weeks before",
+   "an arm that will not lift out to the side",
+   "a dull patch of skin on the outside of the shoulder",
+   "a shoulder that is still out, or a cold, pale or numb hand: go to emergency now",
+   "a shoulder hurt in the last few days that nobody has checked yet: be seen today"
+  ],
+  "first": [
+   "The shoulder is still out, or the hand is cold, pale or numb: go to emergency now.",
+   "Hurt in the last few days and not checked yet: be seen today.",
+   "Otherwise see a doctor within days, and sooner if it gets weaker.",
+   "Rest the arm in a sling until you are checked."
+  ],
+  "not_yet": [
+   "watch",
+   "range",
+   "strong_light",
+   "strong_slow",
+   "control"
+  ],
+  "no_test": [
+   "Can't lift my arm out to the side with normal strength"
+  ]
+ },
+ "nv_accessory": {
+  "watch": [
+   "a shoulder that hangs lower than the other",
+   "trouble lifting the arm out to the side or overhead",
+   "a neck operation, a lymph node test or a neck injury before it",
+   "a fresh cut or blow to the neck: call 911",
+   "a shoulder blade that sticks out"
+  ],
+  "first": [
+   "A fresh cut or blow to the neck: call 911.",
+   "Otherwise see a doctor within days. A cut nerve is repaired best in the first months.",
+   "After an operation: call the surgeon who did it and say the shoulder is weak.",
+   "No heavy bags on that side. Rest the forearm on a cushion when you sit."
+  ],
+  "not_yet": [
+   "watch",
+   "strong_slow",
+   "strong_light",
+   "control",
+   "massage_hands"
+  ],
+  "note": "Same illness and same words as sh_wing_trap."
+ },
+ "sh_wing_trap": {
+  "urgent": 2,
+  "watch": [
+   "a shoulder that hangs lower than the other",
+   "trouble lifting the arm out to the side or overhead",
+   "a neck operation, a lymph node test or a neck injury before it",
+   "a fresh cut or blow to the neck: call 911",
+   "a shoulder blade that sticks out"
+  ],
+  "first": [
+   "A fresh cut or blow to the neck: call 911.",
+   "Otherwise see a doctor within days. A cut nerve is repaired best in the first months.",
+   "After an operation: call the surgeon who did it and say the shoulder is weak.",
+   "No heavy bags on that side. Rest the forearm on a cushion when you sit."
+  ],
+  "not_yet": [
+   "watch",
+   "strong_slow",
+   "strong_light",
+   "setup"
+  ],
+  "note": "Was 1. The same illness (nv_accessory) is within days, and an early nerve check changes the result."
+ },
+ "nv_musculocut": {
+  "watch": [
+   "an elbow that bends with much less strength than the other",
+   "dull skin on the outer forearm",
+   "a shoulder operation, a hard blow or heavy training just before",
+   "a cold, pale hand, or a sudden weak arm with a drooping face or strange speech: call 911",
+   "a pop and a bruise in the elbow crease, or an arm that gets weaker each day: be seen today"
+  ],
+  "first": [
+   "A cold, pale hand, or a sudden weak arm with a drooping face or strange speech: call 911.",
+   "A pop and a bruise in the elbow crease, or the arm gets weaker each day: be seen today.",
+   "Otherwise see a doctor within days.",
+   "No curls, rows or heavy bags with that arm."
+  ],
+  "not_yet": [
+   "watch",
+   "strong_light",
+   "load_plan"
+  ]
+ },
+ "nv_plexus_pull": {
+  "watch": [
+   "an arm that hangs loose after a crash or a hard fall",
+   "a hand or fingers you cannot move since the accident",
+   "numb skin over the whole arm or hand since the accident",
+   "a cold, pale hand since the accident",
+   "a drooping eyelid on the same side",
+   "neck pain from the same accident"
+  ],
+  "first": [
+   "Call 911. Keep the head and neck still, the neck may be hurt too.",
+   "Do not move the arm. Support it just as it is.",
+   "Take off rings if that is easy. Let nobody pull on the arm.",
+   "Do not eat or drink, in case an operation is needed."
+  ],
+  "not_yet": [
+   "doctor",
+   "surgery",
+   "range",
+   "medicine",
+   "brace",
+   "strong_light",
+   "talk"
+  ],
+  "no_test": [
+   "Can't lift my arm out to the side with normal strength"
+  ],
+  "why": "A crash or hard fall pulled the whole nerve bundle to the arm. The neck, the chest and the blood vessels can be hurt too, so it needs an ambulance now. How much comes back depends on whether nerves were stretched or torn, so a nerve centre should see it early."
+ },
+ "nv_plexus_rays": {
+  "watch": [
+   "breast cancer or radiotherapy in the past, even many years ago",
+   "a hand or arm that gets weaker over weeks",
+   "tingling or numbness that spreads",
+   "short breath or chest pain: call 911",
+   "arm pain that is new or keeps growing: call your cancer team today",
+   "an arm that swells or turns bluish: be seen today"
+  ],
+  "first": [
+   "The arm swells up or turns bluish: be seen today. Short breath or chest pain with it: call 911.",
+   "New or growing pain: call your cancer team today and tell them.",
+   "Weak or numb without pain: see your cancer team or a doctor within days.",
+   "No neck or shoulder cracking, and no pressure on the area that had rays."
+  ],
+  "not_yet": [
+   "range",
+   "strong_light"
+  ],
+  "note": "The neck list says today for cancer with new or growing pain. The second line follows it."
+ },
+ "nv_tos_artery": {
+  "watch": [
+   "a hand that turned cold and pale and stays so",
+   "fingers that stay white or blue, or turn black",
+   "sudden pain, numbness or a weak grip, with a cold, pale hand",
+   "dark, sore spots on the fingertips and a cold hand",
+   "an arm that gets cold, pale and tired each time you lift it"
+  ],
+  "first": [
+   "A hand that is cold and pale and stays so: call 911 or go to emergency now. A clot may block the artery.",
+   "Only when you lift the arm: be seen today. Keep the arm down until then.",
+   "Do not rub, heat or cool the hand.",
+   "Do not eat, drink or drive."
+  ],
+  "not_yet": [
+   "surgery",
+   "medicine"
+  ],
+  "why": "The artery to the arm is squeezed under the collarbone, often by an extra rib, and small clots can travel to the fingers. A hand that stays cold and pale is an emergency now, because it can lose its blood supply.",
+  "note": "Stays 3. The text said the same day, which was too slow for a hand that stays cold and pale."
+ },
+ "sh_cuff_full_injury": {
+  "today": 1,
+  "watch": [
+   "an arm you suddenly cannot lift after a fall or a hard pull",
+   "a pop or a tear at that moment, and weak ever since",
+   "an arm that drops when you try to hold it up, since the injury",
+   "an arm out of shape, or a numb, cold or pale hand: go to emergency now",
+   "a big bruise on the upper arm"
+  ],
+  "first": [
+   "Out of shape, or a numb, cold or pale hand: go to emergency now.",
+   "Otherwise be seen today. Ask for an X-ray, and a scan of the tendon soon.",
+   "Rest the arm in a sling. Do not lift or pull with it.",
+   "Hold ice wrapped in a cloth on it, up to 20 minutes at a time."
+  ],
+  "not_yet": [
+   "strong_slow",
+   "strong_light",
+   "range",
+   "injection"
+  ],
+  "no_test": [
+   "Elbow at your side, someone turns the forearm outward and lets go: it drops back",
+   "I can't move it far, but someone else can",
+   "Can't lift my arm out to the side with normal strength"
+  ],
+  "why": "A fall or a sudden pull has torn a tendon that lifts the arm. When the arm suddenly cannot lift after an accident, be seen today. An early repair can work better than a late one.",
+  "note": "The shoulder list says today for a fall or yank and an arm that will not lift."
+ },
+ "sh_dislocation_now": {
+  "watch": [
+   "a shoulder that looks square or out of shape after a fall or a pull",
+   "a shoulder that slipped out and has not gone back in",
+   "an arm that is stuck away from your side since the injury",
+   "a numb, cold or pale hand since the injury"
+  ],
+  "first": [
+   "Go to emergency now. Call 911 if the hand is numb, cold or pale, or nobody can drive you.",
+   "Do not try to put it back, and let no friend pull it.",
+   "Support the arm just as it is, with a pillow, a towel or a sling. Take off rings.",
+   "Do not eat or drink, in case you need medicine that makes you sleep."
+  ],
+  "not_yet": [
+   "painkill",
+   "teach"
+  ],
+  "no_test": [
+   "It stops at the same place even when someone else moves it",
+   "I can't move it far, but someone else can",
+   "Can't lift my arm out to the side with normal strength"
+  ],
+  "note": "The sling (brace) may stay under what helps now: supporting the arm is first aid."
+ },
+ "sh_dislocation_first": {
+  "urgent": 2,
+  "watch": [
+   "a shoulder that is out again or looks out of shape: go to emergency now",
+   "a numb, cold or pale hand: go to emergency now",
+   "a shoulder that went back by itself, and nobody has checked it: be seen today",
+   "a dull patch on the outside of the shoulder",
+   "an arm that you cannot lift"
+  ],
+  "first": [
+   "It is out again, or the hand is numb, cold or pale: go to emergency now.",
+   "It went back by itself and nobody has checked it: be seen today, with an X-ray.",
+   "Already checked? Follow the plan you were given. Have it looked at again within days if it still feels wrong or you cannot lift the arm.",
+   "Keep the arm in a sling. Do not turn it out and back, as in throwing."
+  ],
+  "not_yet": [
+   "strong_slow",
+   "control",
+   "range",
+   "load_plan"
+  ],
+  "no_test": [
+   "Can't lift my arm out to the side with normal strength"
+  ],
+  "why": "The shoulder came out and went back in, and the rim that holds it was probably torn. If nobody has checked it yet, be seen today. Under 40 the chance that it comes out again is high, so strength work and a talk about the options matter.",
+  "note": "List 1, first raised to today, now within days: most people in the first weeks were already treated in an emergency room, and a red box would be a false alarm for them. A shoulder that went back by itself and was never checked stays today, as in the shoulder list."
+ },
+ "sh_dislocation_old": {
+  "watch": [
+   "a shoulder that is out again or looks out of shape: go to emergency now",
+   "a numb, cold or pale hand: go to emergency now",
+   "a shoulder that came fully out, and no X-ray since: be seen today",
+   "an arm you still cannot lift",
+   "a dull patch on the outside of the shoulder",
+   "a big bruise down the arm"
+  ],
+  "first": [
+   "It is out again, or the hand is numb, cold or pale: go to emergency now.",
+   "No X-ray since it happened: be seen today.",
+   "Already checked, but you still cannot lift the arm: see a doctor within days and ask for a scan of the tendons.",
+   "Rest the arm in a sling until you are told to move it."
+  ],
+  "not_yet": [
+   "strong_light",
+   "strong_slow",
+   "range"
+  ],
+  "no_test": [
+   "I can't move it far, but someone else can",
+   "Can't lift my arm out to the side with normal strength"
+  ],
+  "why": "After 40 a dislocation often tears a tendon or stretches the nerve of the shoulder cap, though it rarely comes out again. If nobody has checked it yet, be seen today. An arm you still cannot lift needs a scan.",
+  "note": "First raised to today, now within days as in the big list, the same as sh_dislocation_first: most people were already treated. No X-ray yet stays today. An arm that still does not lift is within days, because a torn tendon should not wait two or three weeks."
+ },
+ "sh_posterior_locked": {
+  "watch": [
+   "a forearm that will not turn outward at all since a fit, an electric shock or a hard blow",
+   "strong shoulder pain after a fit or an electric shock",
+   "an arm stuck across the belly since an injury",
+   "a numb, cold or pale hand since the injury"
+  ],
+  "first": [
+   "Go to emergency now. After an electric shock, a first fit or passing out: call 911, for the heart and the brain too.",
+   "Do not force the arm outward.",
+   "Support the arm just as it is, with a pillow or a sling. Take off rings.",
+   "Do not eat or drink, in case you need medicine that makes you sleep."
+  ],
+  "not_yet": [
+   "doctor",
+   "surgery",
+   "painkill"
+  ],
+  "no_test": [
+   "It stops at the same place even when someone else moves it",
+   "Can't lift my arm out to the side with normal strength"
+  ],
+  "why": "After a fit, an electric shock or a hard blow the ball can lock behind the socket. The sign is a forearm that cannot be turned outward at all. It is easy to miss, so go to emergency now and ask for an X-ray from the side.",
+  "note": "A forearm that cannot turn outward is the everyday sign of a frozen shoulder, so it only counts here after a fit, a shock or a blow."
+ },
+ "sh_ac_sep": {
+  "watch": [
+   "a step or bump at the outer end of the collarbone after a fall",
+   "skin that turns white over the bump: go to emergency now",
+   "a numb, cold or pale hand: go to emergency now",
+   "short breath, or neck pain from the same fall: call 911"
+  ],
+  "first": [
+   "Short breath, or neck pain from the same fall: call 911. Skin that turns white over the bump, or a numb, cold or pale hand: go to emergency now.",
+   "Otherwise have it seen with an X-ray in a day or two, today if you cannot lift the arm.",
+   "Rest the arm in a sling or a scarf, close to the body. Take off rings and your watch.",
+   "Hold ice wrapped in a cloth on it, up to 20 minutes at a time. Do not press the bump down."
+  ],
+  "not_yet": [
+   "range",
+   "strong_slow",
+   "load_plan"
+  ],
+  "no_test": [
+   "I can't move it far, but someone else can",
+   "Can't lift my arm out to the side with normal strength"
+  ]
+ },
+ "sh_sc_sprain": {
+  "urgent": 2,
+  "watch": [
+   "trouble breathing or swallowing: call 911",
+   "a dent instead of a bump beside the breastbone: call 911",
+   "a hoarse voice, or a swollen face or arm, since the injury: call 911",
+   "a red, hot bump with a fever: go to emergency now"
+  ],
+  "first": [
+   "Trouble breathing or swallowing, a hoarse voice, a dent, or a swollen face or arm: call 911.",
+   "A red, hot bump or a fever: go to emergency now.",
+   "Otherwise see a doctor within days for an X-ray.",
+   "Rest the arm in a sling. Do not push the bump back."
+  ],
+  "not_yet": [
+   "range",
+   "strong_slow",
+   "watch"
+  ],
+  "why": "The joint where the collarbone meets the breastbone was stretched or has slipped forward. Have it seen within days, because a bone that slipped backward can look alike. The bump can stay, but the shoulder usually works well again.",
+  "note": "Was 1. The backward dislocation (sh_sc_back) can look like this one at first."
+ },
+ "sh_sc_back": {
+  "watch": [
+   "a dent beside the breastbone after a hard blow to the shoulder or chest",
+   "trouble breathing or swallowing since the blow",
+   "a hoarse voice since the blow",
+   "a swollen, blue or numb arm since the blow"
+  ],
+  "first": [
+   "Call 911. The bone can press on the windpipe and the big blood vessels.",
+   "Sit up and keep the arm still, held against the body.",
+   "Do not press on it, and let nobody pull the arm.",
+   "Do not eat or drink, in case an operation is needed."
+  ],
+  "not_yet": [
+   "surgery",
+   "brace"
+  ],
+  "no_test": [
+   "It stops at the same place even when someone else moves it",
+   "I can't move it far, but someone else can",
+   "Can't lift my arm out to the side with normal strength"
+  ]
+ },
+ "sh_inflam_arthritis": {
+  "watch": [
+   "morning stiffness that lasts an hour or more",
+   "several swollen joints, also fingers or toes",
+   "weeks of swelling without an injury",
+   "one hot joint with a fever, or feeling really ill: go to emergency now",
+   "a red, painful eye or blurred sight: be seen today"
+  ],
+  "first": [
+   "One hot, swollen joint with a fever, or feeling really ill: go to emergency now.",
+   "A red, painful eye or blurred sight: be seen today.",
+   "Otherwise see a doctor within days and ask for blood tests. Early medicine protects the joints.",
+   "Move gently, but do no hard training on a swollen joint."
+  ],
+  "not_yet": [
+   "strong_slow",
+   "aerobic",
+   "injection"
+  ],
+  "note": "Same words and level as kn_inflam, gb_ra, gb_psa and gb_spa_periph."
+ },
+ "sh_septic": {
+  "watch": [
+   "a hot, swollen shoulder that got bad over hours or days",
+   "terrible pain with the smallest movement of a hot or swollen shoulder",
+   "a very sore shoulder with a fever, chills or feeling very ill",
+   "a shoulder that gets more and more sore after an injection, an operation or a wound there",
+   "a hot shoulder together with diabetes or weak defences"
+  ],
+  "first": [
+   "Go to emergency now, also at night. Do not wait for a fever, it can be missing.",
+   "Confused, faint, breathing fast or too ill to travel: call 911.",
+   "Keep the arm still.",
+   "Take no leftover antibiotics. The fluid in the joint has to be tested first."
+  ],
+  "not_yet": [
+   "medicine",
+   "surgery",
+   "painkill",
+   "rest_short"
+  ],
+  "no_test": [
+   "It stops at the same place even when someone else moves it",
+   "I can't move it far, but someone else can",
+   "Can't lift my arm out to the side with normal strength"
+  ],
+  "why": "Bacteria have got into the shoulder joint, and they can ruin it within days. It needs a hospital now. Fever is missing in about four out of ten people, so a hot, fiercely painful joint counts on its own."
+ },
+ "sh_avn": {
+  "watch": [
+   "shoulder pain after months of steroid tablets, or with sickle cell disease",
+   "shoulder pain long after a break or a dislocation",
+   "deep shoulder pain, also at rest or at night",
+   "a hot shoulder with a fever: go to emergency now",
+   "sudden terrible pain, a shoulder that locks, or an arm you suddenly cannot move: be seen today"
+  ],
+  "first": [
+   "Fever with a hot shoulder: go to emergency now.",
+   "Sudden terrible pain, or an arm you suddenly cannot move: be seen today.",
+   "Otherwise see a doctor within days and ask for an X-ray and a scan.",
+   "No heavy lifting with that arm. Do not stop steroid tablets on your own."
+  ],
+  "not_yet": [
+   "strong_light"
+  ]
+ },
+ "sh_fx_clav_child": {
+  "today": 1,
+  "watch": [
+   "a child who will not lift the arm after a fall",
+   "a bump or a sore spot on the collarbone",
+   "bone that pushes at the skin: go to emergency now",
+   "trouble breathing, or neck pain from the same fall: call 911",
+   "a child who holds the arm close and cries when picked up under the arms",
+   "a numb, cold or pale hand: go to emergency now"
+  ],
+  "first": [
+   "Trouble breathing, or neck pain after the fall: call 911. A numb, cold or pale hand, or bone pushing at the skin: go to emergency now.",
+   "Otherwise have the child seen today, with an X-ray.",
+   "Rest the arm in a sling or a scarf, close to the body. Take off rings and your watch.",
+   "Give a children's painkiller as the box says, never aspirin. Hold ice wrapped in a cloth on it, up to 20 minutes at a time."
+  ],
+  "not_yet": [
+   "watch",
+   "range"
+  ],
+  "no_test": [
+   "I can't move it far, but someone else can",
+   "Can't lift my arm out to the side with normal strength"
+  ],
+  "why": "A child who will not lift the arm after a fall has often cracked the collarbone. Have the child seen today. Young bone heals fast, and the bump that forms slowly disappears."
+ },
+ "sh_fx_clav_adult": {
+  "today": 1,
+  "watch": [
+   "a bump or a step in the collarbone after a fall",
+   "a grinding or cracking feeling there since the fall",
+   "bone that pushes at the skin: go to emergency now",
+   "short breath, or neck pain from the same fall: call 911",
+   "a collarbone that is very sore to touch after a fall",
+   "a numb, cold or pale hand: go to emergency now"
+  ],
+  "first": [
+   "Short breath, or neck pain after the fall: call 911. A numb, cold or pale hand, or bone pushing at the skin: go to emergency now.",
+   "Otherwise be seen today: urgent care with X-ray.",
+   "Rest the arm in a sling or a scarf, close to the body. Take off rings and your watch.",
+   "Hold ice wrapped in a cloth on it, up to 20 minutes at a time."
+  ],
+  "not_yet": [
+   "range",
+   "strong_slow",
+   "load_plan",
+   "watch"
+  ],
+  "no_test": [
+   "I can't move it far, but someone else can",
+   "Can't lift my arm out to the side with normal strength"
+  ],
+  "why": "The collarbone is broken, usually by a fall on the shoulder. Have an X-ray today. Most breaks heal in a sling, and an operation is a choice for badly shifted ones."
+ },
+ "sh_fx_hum_old": {
+  "watch": [
+   "a swollen, bruised upper arm that you cannot move since a fall",
+   "strong pain just below the shoulder since a fall, worse with the smallest movement",
+   "an upper arm that grinds and hurts badly since a fall",
+   "an arm that looks out of shape after a fall",
+   "a numb, cold or pale hand after a fall"
+  ],
+  "first": [
+   "Go to emergency now for an X-ray. Call 911 if the hand is numb, cold or pale, if you hit your head, or cannot get up.",
+   "Rest the arm in a sling or a scarf, close to the body. Take off rings and your watch.",
+   "Do not test if you can lift it, and let nobody pull it.",
+   "Tell them why you fell, and if you take blood thinners."
+  ],
+  "not_yet": [
+   "range",
+   "strong_light",
+   "strong_slow",
+   "control",
+   "teach",
+   "surgery",
+   "medicine",
+   "doctor"
+  ],
+  "no_test": [
+   "It stops at the same place even when someone else moves it",
+   "I can't move it far, but someone else can",
+   "Can't lift my arm out to the side with normal strength"
+  ],
+  "why": "The upper arm bone broke just below the ball of the joint, often after a simple fall. It needs an emergency room and an X-ray now. Later, for most older people, a sling and early movement do as well as an operation.",
+  "note": "The sling (brace) and a simple painkiller may stay under what helps now."
+ },
+ "sh_fx_hum_child": {
+  "watch": [
+   "a child with a swollen or bruised upper arm who will not move it after a fall",
+   "an arm that looks out of shape after a fall",
+   "a numb, cold or pale hand after a fall",
+   "sudden strong pain in the upper arm after almost no force"
+  ],
+  "first": [
+   "Go to emergency now for an X-ray. Call 911 if the hand is numb, cold or pale, or bone comes through the skin.",
+   "Rest the arm in a sling or a scarf, close to the body. Take off rings and your child's watch.",
+   "Do not ask the child to lift it, and let nobody pull it.",
+   "Give the child nothing to eat or drink until a doctor has looked, in case an operation is needed."
+  ],
+  "not_yet": [
+   "range",
+   "watch",
+   "surgery",
+   "doctor"
+  ],
+  "no_test": [
+   "It stops at the same place even when someone else moves it",
+   "I can't move it far, but someone else can",
+   "Can't lift my arm out to the side with normal strength"
+  ],
+  "why": "In children the upper arm can crack through or near the growth plate. It needs an emergency room and an X-ray now. The bone has a great power to straighten itself, so most heal in a sling.",
+  "note": "The sling and a children's painkiller may stay under what helps now."
+ },
+ "sh_fx_tuberosity": {
+  "today": 1,
+  "watch": [
+   "a fall, then an arm you cannot lift",
+   "a bruise that runs down the front of the arm after a fall",
+   "pain right on the outer knob of the shoulder since a fall",
+   "an arm out of shape, or a numb, cold or pale hand: go to emergency now",
+   "an arm that still will not lift a week after a fall, even with a normal X-ray"
+  ],
+  "first": [
+   "Out of shape, or a numb, cold or pale hand: go to emergency now.",
+   "Otherwise be seen today, with an X-ray.",
+   "Rest the arm in a sling or a scarf, close to the body. Take off rings and your watch.",
+   "The first X-ray can look normal. Go back if you cannot lift the arm after a week."
+  ],
+  "not_yet": [
+   "range",
+   "strong_slow",
+   "load_plan"
+  ],
+  "no_test": [
+   "It stops at the same place even when someone else moves it",
+   "I can't move it far, but someone else can",
+   "Can't lift my arm out to the side with normal strength",
+   "Hurts when I push that muscle against my hand"
+  ],
+  "why": "A fall has cracked the knob of bone where the lifting tendon is anchored. Be seen today. The first X-ray often misses it, and a big bruise running down the front of the arm is a strong clue."
+ },
+ "sh_fx_scapula": {
+  "watch": [
+   "strong pain on the shoulder blade after a crash, a high fall or a very hard blow",
+   "short breath or pain with each breath since the accident",
+   "neck or back pain from the same accident",
+   "a numb or weak arm since the accident"
+  ],
+  "first": [
+   "Call 911 after a crash or high fall, or with short breath or neck pain. Stay still.",
+   "After a smaller blow, go to emergency now. Do not drive.",
+   "Hold the arm against the body, in a sling if you can.",
+   "Do not eat or drink, in case an operation is needed."
+  ],
+  "not_yet": [
+   "range",
+   "strong_light",
+   "strong_slow",
+   "surgery",
+   "breathing"
+  ],
+  "no_test": [
+   "It stops at the same place even when someone else moves it",
+   "I can't move it far, but someone else can",
+   "Can't lift my arm out to the side with normal strength"
+  ],
+  "why": "It takes a hard blow to break the shoulder blade, so ribs, lungs and neck have to be checked in an emergency room now. The bone itself is wrapped in muscle and nearly always heals well.",
+  "note": "The sling and a simple painkiller may stay under what helps now."
+ },
+ "sh_tumour_bone": {
+  "watch": [
+   "pain that grows week by week, also at rest",
+   "night pain that no position eases",
+   "a hard lump that grows",
+   "sudden sharp pain, or an arm that gives way after a small bump: go to emergency now",
+   "shoulder pain, and cancer now or in the past: be seen today",
+   "weight loss that you cannot explain"
+  ],
+  "first": [
+   "Sudden sharp pain or an arm that gives way after a small bump: go to emergency now. The bone may have broken.",
+   "Cancer now or before: call your cancer team or a doctor today.",
+   "Otherwise see a doctor within days for an X-ray.",
+   "No heavy lifting and no hands-on treatment until then."
+  ]
+ },
+ "sh_sc_infection": {
+  "watch": [
+   "a hot, red, growing lump where the collarbone meets the breastbone",
+   "a sore lump there with a fever, chills or night sweats",
+   "a growing lump there, with diabetes, weak defences or needle use",
+   "trouble breathing or swallowing together with the lump"
+  ],
+  "first": [
+   "Go to emergency now, even when the fever is mild.",
+   "Trouble breathing, confused or faint: call 911.",
+   "Do not press, squeeze or massage the lump.",
+   "Take no leftover antibiotics. The germs have to be tested first."
+  ],
+  "not_yet": [
+   "medicine",
+   "surgery",
+   "painkill"
+  ]
+ },
+ "sh_pec_rupture": {
+  "today": 1,
+  "watch": [
+   "a pop or tear at the front of the armpit while lifting",
+   "a bruise over the chest or upper arm after a heavy press",
+   "a dent, or a chest muscle that sits differently from the other side",
+   "weak pushing or hugging since the pop"
+  ],
+  "first": [
+   "Be seen today: urgent care or a walk-in clinic.",
+   "Ask to see a surgeon within days. A repair works best in the first weeks.",
+   "No pressing, push-ups or stretching of the chest. Rest the arm in a sling.",
+   "Hold ice wrapped in a cloth on it, up to 20 minutes at a time."
+  ],
+  "not_yet": [
+   "strong_slow",
+   "load_plan",
+   "range"
+  ],
+  "no_test": [
+   "Hurts when I push that muscle against my hand"
+  ],
+  "why": "The big chest muscle has torn away from the upper arm, nearly always in a heavy bench press. Be seen today. Active people get much more strength back when it is sewn on early.",
+  "note": "Same injury, same words as up_pectear. The shoulder and chest lists say today."
+ },
+ "sh_replacement": {
+  "watch": [
+   "a red, hot or leaking scar: go to emergency now",
+   "fever, chills or feeling ill: go to emergency now",
+   "a fall, a pop, or an arm that looks out of shape: go to emergency now",
+   "new pain in a shoulder that had been fine",
+   "an arm that lifts less than before"
+  ],
+  "first": [
+   "A hot, red or leaking shoulder, or a fever: go to emergency now.",
+   "A fall, a pop or an arm out of shape: go to emergency now.",
+   "Otherwise call the surgeon who did it, and be seen within days.",
+   "Take no antibiotics and let nobody inject the joint before it is tested."
+  ],
+  "not_yet": [
+   "range",
+   "strong_light",
+   "teach"
+  ],
+  "no_test": [
+   "It stops at the same place even when someone else moves it"
+  ],
+  "note": "A hot artificial joint is an emergency on the knee page (kn_tkr_infect), so the first line sends these people there."
+ },
+ "gb_pancoast": {
+  "watch": [
+   "arm or shoulder blade pain that grows, worst at night",
+   "a hand that gets weaker or thinner: be seen today",
+   "a drooping eyelid or a smaller pupil that came on slowly: be seen today",
+   "trouble breathing, a swollen face, or an eyelid that drooped suddenly with neck pain: call 911",
+   "many years of smoking",
+   "weight loss or a cough that stays"
+  ],
+  "first": [
+   "Trouble breathing, a swollen face, or an eyelid that drooped suddenly with new neck pain: call 911.",
+   "An eyelid that slowly droops, or a hand that gets weaker: be seen today.",
+   "Otherwise see a doctor within days and ask for a chest X-ray.",
+   "No neck, rib or shoulder cracking until a scan is done."
+  ],
+  "not_yet": [
+   "massage_hands"
+  ],
+  "note": "Same words as nv_t1_root. A swollen face can be a blocked chest vein: 911, as on gb_lymphoma."
+ },
+ "sh_calcific_flare": {
+  "urgent": 2,
+  "watch": [
+   "fever, chills or a hot, red shoulder: go to emergency now",
+   "a hot or worse shoulder after an injection or operation there: go to emergency now",
+   "chest pressure, short breath or a cold sweat: call 911",
+   "pain so strong that you cannot move the arm: be seen today"
+  ],
+  "first": [
+   "Chest pressure, short breath or a cold sweat: call 911. The heart can hurt in the shoulder.",
+   "Fever, chills, a hot, red shoulder, or an injection or operation there not long ago: go to emergency now. It may be an infection.",
+   "So sore that you cannot move the arm: be seen today. Otherwise see a doctor within days.",
+   "Rest the arm in a sling for a day or two. Hold ice wrapped in a cloth on it, up to 20 minutes at a time."
+  ],
+  "not_yet": [
+   "range",
+   "teach"
+  ],
+  "no_test": [
+   "I can't move it far, but someone else can",
+   "Can't lift my arm out to the side with normal strength"
+  ],
+  "note": "Was 1. An infected joint feels the same in the first days, and the attack is fierce enough to need help within days.",
+  "why": "The body is dissolving a chalky spot in a shoulder tendon, and that causes a fierce but short attack. It often means the chalk is going away. An infected joint can feel the same, so have it checked within days, or faster with the signs above."
+ },
+ "sh_biceps_rupture": {
+  "urgent": 2,
+  "watch": [
+   "a pop at the front of the shoulder, then a bulge low in the upper arm",
+   "an arm that you can no longer lift: be seen today",
+   "a bruise and pain in the elbow crease: be seen today",
+   "much weaker turning of the palm upward"
+  ],
+  "first": [
+   "The pop was at the elbow, with a bruise in the elbow crease: be seen today. That tendon needs an early repair.",
+   "You cannot lift the arm: be seen today.",
+   "Otherwise see a doctor within days, to check the other shoulder tendons.",
+   "No heavy lifting. Hold ice wrapped in a cloth on it, up to 20 minutes at a time."
+  ],
+  "not_yet": [
+   "watch",
+   "strong_slow",
+   "range",
+   "teach"
+  ],
+  "why": "One of the two upper cords of the biceps has let go, so the muscle bunches up lower down. Have it seen within days, because other tendons can be torn too. The other cord still holds, and most people get nearly all their strength back without an operation.",
+  "note": "Was 1. The shoulder list says today if the arm no longer lifts after an injury, and the tear at the elbow (el_biceps_tear) is today."
+ },
+ "sh_subscap_tear": {
+  "urgent": 2,
+  "watch": [
+   "a hand that can no longer tuck in a shirt or press on the belly",
+   "a pop at the front of the shoulder",
+   "an arm you suddenly cannot lift after a fall or a hard pull: be seen today",
+   "an arm out of shape, or a numb, cold or pale hand: go to emergency now"
+  ],
+  "first": [
+   "The arm looks out of shape, or the hand is numb, cold or pale: go to emergency now.",
+   "A fall or pull in the last days, and the arm will not lift: be seen today.",
+   "Otherwise see a doctor within days and ask for a scan. A repair works better early.",
+   "No heavy pulling or pressing with that arm."
+  ],
+  "not_yet": [
+   "strong_slow",
+   "range",
+   "load_plan",
+   "teach",
+   "injection"
+  ],
+  "no_test": [
+   "Hand on the other shoulder, elbow up: someone can lift the hand off",
+   "Hurts when I push that muscle against my hand",
+   "I can't move it far, but someone else can"
+  ],
+  "note": "Was 1. Same kind of injury as sh_cuff_full_injury when it follows an accident.",
+  "why": "The deep tendon at the front of the shoulder, which turns the arm inward, has torn. Tucking in a shirt and pushing with the hand at the belly get weak, and the biceps cord may slip as well. Have it checked within days, because a repair works better early."
+ }
+}

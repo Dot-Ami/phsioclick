@@ -1,0 +1,450 @@
+{
+ "hd_sah": {
+  "watch": [
+   "a sudden headache, at its worst within a minute",
+   "the worst headache you have ever had",
+   "a sudden bad headache with a stiff neck or throwing up",
+   "passing out or a fit with a sudden headache",
+   "double vision or a drooping eyelid with a new headache"
+  ],
+  "first": [
+   "Call 911 now, even if the pain starts to ease.",
+   "Lie down and stay still until help comes.",
+   "Take no aspirin or ibuprofen: they can make a bleed worse.",
+   "Do not eat, drink or drive."
+  ],
+  "not_yet": [
+   "surgery",
+   "medicine"
+  ],
+  "no_test": [
+   "Ottawa rule for a sudden headache: any of age 40 or over, neck pain or stiffness, passing out, onset during effort, worst within a minute, neck will not bend"
+  ],
+  "why": "A blood vessel on the brain has burst. The pain is at its worst within a minute. Call 911: every minute counts.",
+  "note": "The Ottawa rule is for doctors. At home it could make someone stay home, or bend a stiff neck to test it."
+ },
+ "hd_meningitis": {
+  "watch": [
+   "fever with a stiff neck that hurts to bend forward",
+   "fever with confusion, or being very hard to wake",
+   "a rash that does not fade when you press a glass on it",
+   "fever with a very bad headache, and light hurts your eyes",
+   "a baby with a fever who is floppy, hard to wake or has a bulging soft spot"
+  ],
+  "first": [
+   "Call 911, or have someone drive you to emergency now.",
+   "Do not wait for a rash. It may come late or never.",
+   "Do not drive yourself, and do not stay alone."
+  ],
+  "not_yet": [
+   "medicine",
+   "painkill"
+  ],
+  "note": "Watch: fever with a headache alone, or light that hurts the eyes alone, is mostly flu or migraine. The app shows the first four signs with \"call 911\", so each has to stand on its own."
+ },
+ "hd_gca": {
+  "urgent": 2,
+  "today": 1,
+  "watch": [
+   "sight that dims, doubles or goes, even for a moment: go to emergency now",
+   "a new headache at the temple after age 50",
+   "jaw pain when you chew, together with a new headache",
+   "a sore scalp when you brush your hair or lie on it",
+   "stiff, sore shoulders or hips that came with the headache"
+  ],
+  "first": [
+   "Any change in sight, even if it has passed: go to emergency now.",
+   "Otherwise be seen today. Say you worry about an inflamed temple artery (giant cell arteritis).",
+   "No clinic open? Go to emergency tonight, or call 811 to ask where."
+  ],
+  "not_yet": [
+   "painkill"
+  ],
+  "note": "Was 3. The neck list in knowledge.js says today for the same signs, and the text here says treatment starts the same day. Sight trouble stays an emergency and stands first."
+ },
+ "hd_subdural": {
+  "watch": [
+   "confusion or odd behaviour that is getting worse",
+   "one arm or leg that is getting weak",
+   "new trouble walking or speaking",
+   "being so sleepy that you are hard to wake",
+   "a headache that keeps growing in the weeks after a knock to the head",
+   "blood thinners or heavy drinking, with a new headache"
+  ],
+  "first": [
+   "Go to emergency now. Weak on one side, confused or hard to wake: call 911.",
+   "Do not drive and do not stay alone.",
+   "Take no aspirin or ibuprofen.",
+   "Tell them about any fall in the past three months, and about blood thinners."
+  ],
+  "not_yet": [
+   "surgery",
+   "medicine"
+  ],
+  "why": "A small vein leaks blood under the skull, often weeks after a knock that seemed harmless. As it grows, thinking, walking or one side of the body gets worse. It needs a hospital and a scan now."
+ },
+ "hd_brain_tumour": {
+  "urgent": 2,
+  "today": 1,
+  "watch": [
+   "one side of the body slowly getting weak or numb",
+   "slowly growing trouble with speaking, seeing or walking",
+   "a headache that is worst on waking, with throwing up",
+   "a fit (seizure), sudden weakness or sudden trouble speaking: call 911",
+   "a change in behaviour or memory that others notice"
+  ],
+  "first": [
+   "A fit, sudden weakness or sudden trouble speaking: call 911.",
+   "Slow weakness, sight or speech trouble, or throwing up in the morning: be seen today. No clinic open? Go to emergency.",
+   "Only a headache that keeps growing: see a doctor within days.",
+   "Do not drive after a fit or with poor sight."
+  ],
+  "why": "Something is taking up space inside the skull. Most headaches are not this. A headache that keeps growing together with weakness, sight or speech trouble needs a doctor today. A first fit needs 911.",
+  "note": "Was 3, while the text only asked for a scan (fault B7). Fits and sudden signs stay 911 in the first line."
+ },
+ "hd_pressure_high": {
+  "watch": [
+   "sight that greys or blacks out for a few seconds: be seen today",
+   "new double vision, or sight that is getting worse or goes: go to emergency now",
+   "a whooshing sound in the ears, in time with your pulse",
+   "a headache that is worse when you lie down or cough"
+  ],
+  "first": [
+   "New double vision, or sight that is getting worse or goes: go to emergency now.",
+   "Sight that greys or blacks out for a few seconds: be seen today. Otherwise see a doctor or an optometrist in the next few days, and ask them to look at the back of your eyes.",
+   "Make a list of your medicines. Some acne pills and antibiotics can cause this. Ask before you stop one."
+  ],
+  "not_yet": [
+   "weight",
+   "painkill"
+  ],
+  "note": "Weight loss helps later, but must not replace the eye check."
+ },
+ "hd_concussion_new": {
+  "today": 1,
+  "watch": [
+   "a headache after a knock or a jolt to the head",
+   "feeling dizzy, foggy or slow since then",
+   "light or noise that bothers you since then",
+   "a headache that keeps growing, or throwing up more than once: call 911",
+   "not remembering the knock or what came after it",
+   "passed out, confused, very sleepy, a fit, double vision, or a weak or tingling arm or leg: call 911",
+   "neck pain, blood thinners, or blood or clear fluid from the nose or ear: call 911"
+  ],
+  "first": [
+   "Call 911 if you passed out, had a fit, are confused or very sleepy, throw up more than once, or the headache keeps growing.",
+   "Also for neck pain, double vision, a weak or tingling arm or leg, blood thinners, or blood or clear fluid from the nose or ear.",
+   "Otherwise stop sport and be checked by a doctor today.",
+   "On the first day do not drive, drink alcohol or stay alone. Already checked? Follow the plan you were given."
+  ],
+  "not_yet": [
+   "aerobic",
+   "load_plan",
+   "vestibular",
+   "mobil_hands",
+   "watch",
+   "teach"
+  ],
+  "why": "The brain was shaken and is short of energy for a while. Have a doctor check you the same day. Most people are well again within two to four weeks, with light activity rather than a dark room.",
+  "note": "The Canadian concussion guideline asks for an urgent medical check after every suspected concussion. The first two lines hold the red flags of the Concussion Recognition Tool. The list at app.js 916 also counts a plain headache after a knock."
+ },
+ "hd_glaucoma": {
+  "watch": [
+   "one red, very painful eye",
+   "blurred sight that came on fast, with eye pain",
+   "rainbow rings around lights, with eye pain or a headache",
+   "feeling sick or throwing up with the eye pain",
+   "a sore eye that looks cloudy or feels rock hard"
+  ],
+  "first": [
+   "Go to emergency now. Call 911 if nobody can take you.",
+   "Do not drive yourself.",
+   "While you wait, lie on your back with the lights on.",
+   "Do not cover the eye. Use no drops that are not yours."
+  ],
+  "not_yet": [
+   "medicine",
+   "surgery",
+   "painkill"
+  ]
+ },
+ "hd_vein_clot": {
+  "watch": [
+   "a new headache that keeps growing, after a birth, on the pill or with a clotting illness",
+   "a fit",
+   "weakness or numbness on one side, with a headache",
+   "blurred or double vision, with a headache that keeps growing",
+   "a new headache unlike any before that no painkiller touches"
+  ],
+  "first": [
+   "Go to emergency now. A fit, weakness or confusion: call 911.",
+   "Tell them about a birth, the pill, or a clot you or your family had.",
+   "Do not drive yourself."
+  ],
+  "not_yet": [
+   "medicine"
+  ],
+  "why": "A clot blocks the blood that should leave the brain. A new headache that keeps growing, above all after a birth, on the pill or with weakness or a fit, needs a scan in hospital now."
+ },
+ "hd_csf_leak": {
+  "watch": [
+   "a headache that stops within minutes of lying flat",
+   "a knock to the head or neck in the past weeks",
+   "a spinal needle or an epidural in the past weeks, or clear, watery fluid from the nose: be seen today",
+   "a fever with a stiff neck: go to emergency now",
+   "new confusion or sleepiness, or a headache that no longer stops when you lie flat: go to emergency now"
+  ],
+  "first": [
+   "Fever with a stiff neck, confusion, or a headache that no longer stops when you lie flat: go to emergency now.",
+   "After an epidural or a spinal needle: call that hospital today. Clear, watery fluid from the nose: be seen today.",
+   "Otherwise see a doctor within days.",
+   "Until then lie flat when it hurts, drink as usual, and do not lift or strain."
+  ],
+  "not_yet": [
+   "watch"
+  ]
+ },
+ "hd_ear": {
+  "watch": [
+   "swelling or redness behind the ear: go to emergency now",
+   "one side of the face drooping: call 911",
+   "feeling very ill, or a stiff neck: go to emergency now",
+   "strong spinning, or hearing that suddenly dropped: be seen today",
+   "diabetes or weak defences, with strong ear pain: be seen today"
+  ],
+  "first": [
+   "A drooping face: call 911. Swelling behind the ear, a stiff neck or very ill: go to emergency now.",
+   "Hearing that suddenly dropped, strong spinning, or diabetes with strong ear pain: be seen today.",
+   "Otherwise see a doctor within days, sooner for a small child.",
+   "Take a simple painkiller if you can. Keep the ear dry and put nothing in it."
+  ],
+  "not_yet": [
+   "watch"
+  ]
+ },
+ "hd_cluster": {
+  "watch": [
+   "pain around one eye, so strong that you cannot sit still",
+   "a red, watering eye or a blocked nostril on that side",
+   "attacks of 15 minutes to 3 hours, often at the same time of night",
+   "a first attack ever: go to emergency now",
+   "a drooping eyelid or blurred sight that stays after the attack: go to emergency now",
+   "pain that makes you think of ending your life: call or text 988 now"
+  ],
+  "first": [
+   "First attack ever, blurred sight, or an eyelid that stays droopy: go to emergency now.",
+   "Otherwise see a doctor within days. Ask about oxygen and fast migraine medicine.",
+   "No alcohol until the bout is over.",
+   "If the pain makes you think of ending your life, call or text 988 now, day or night."
+  ]
+ },
+ "hd_exertion": {
+  "watch": [
+   "the first one ever: go to emergency now",
+   "a headache that hit all at once, at its worst within a minute: call 911",
+   "passing out, throwing up or a stiff neck with it: call 911",
+   "chest pressure or short breath with it: call 911"
+  ],
+  "first": [
+   "It hit all at once, you passed out, throw up or have chest pressure: call 911. A bleed in the head can start like this.",
+   "First one ever: go to emergency now, even if it has passed.",
+   "Had the same before, and it always passed? See a doctor within days.",
+   "Until then no hard effort, no heavy lifts and no held breath."
+  ],
+  "not_yet": [
+   "load_plan",
+   "watch"
+  ],
+  "why": "Some people get a throbbing head only during or right after hard effort. The very first one belongs in emergency right away, because a bleed can start the same way. Once a doctor has ruled that out, it is usually harmless.",
+  "note": "Level stays 2 for people who had the same before. The first one ever is an emergency, as in the neck list (a new headache unlike any before)."
+ },
+ "hd_jaw_out": {
+  "watch": [
+   "a mouth that stays wide open and will not close",
+   "a jaw that jumped forward or to one side after a yawn, a big bite or a dentist visit",
+   "spit that runs out, because you cannot close the mouth or swallow",
+   "a hard blow to the jaw, and now the teeth do not meet"
+  ],
+  "first": [
+   "Go to emergency now. Trouble breathing, or a hard blow to the face: call 911.",
+   "Do not push it back, and let no friend try.",
+   "Hold the jaw up gently with your hand. Lean forward so spit can run out.",
+   "Eat and drink nothing until it is back in."
+  ],
+  "not_yet": [
+   "brace",
+   "control",
+   "load_less",
+   "injection",
+   "surgery"
+  ],
+  "no_test": [
+   "It stops at the same place even when someone else moves it"
+  ],
+  "why": "After a wide yawn or a dentist visit the jaw head jumped out of its socket, and the mouth cannot close. An emergency room can put it back. Go now, because the longer it is out, the harder it gets.",
+  "note": "Not life-threatening, but it needs an emergency room now, as other joints that are out. That is why it stays 3."
+ },
+ "hd_tooth": {
+  "watch": [
+   "one tooth that hurts when you bite or tap on it",
+   "a swollen face, jaw or gum, or a mouth that hardly opens: be seen today",
+   "a fever or feeling ill with the toothache: be seen today",
+   "trouble breathing or swallowing, or swelling near the eye or down the neck: call 911",
+   "jaw pain with chest pressure, short breath or a cold sweat: call 911"
+  ],
+  "first": [
+   "Trouble breathing or swallowing, or swelling near the eye or down the neck: call 911 or go to emergency now.",
+   "Jaw pain with chest pressure, short breath or a cold sweat: call 911. It may be the heart.",
+   "A swollen face or a fever: see a dentist or doctor today. Otherwise call a dentist for a visit within days.",
+   "Take a simple painkiller if you can. Never put aspirin on the gum."
+  ]
+ },
+ "hd_vest_neuritis": {
+  "today": 1,
+  "watch": [
+   "new spinning that goes on for hours, even when you lie still",
+   "spinning with throwing up that will not stop",
+   "a walk that drifts to one side since the spinning began",
+   "double vision, slurred speech, a drooping face, or a weak or numb arm or leg: call 911",
+   "hearing that suddenly dropped in one ear",
+   "legs that will not carry you, or a sudden bad headache or neck pain: call 911"
+  ],
+  "first": [
+   "Double vision, slurred speech, weakness, a bad headache, or you cannot stand: call 911. It can be a stroke.",
+   "Otherwise be seen today. At home nobody can tell the two apart.",
+   "Do not drive. Lie still, and get up only with help.",
+   "Take small sips of water often."
+  ],
+  "not_yet": [
+   "vestibular",
+   "control",
+   "walk",
+   "teach"
+  ],
+  "why": "One balance nerve is suddenly inflamed, so the brain gets a false turning signal for days. A small stroke can feel the same, so a first attack must be checked the same day. The worst passes in a few days, and then training helps the brain adjust.",
+  "note": "Was within days. The neck list calls new spinning an emergency. Today, with 911 for any stroke sign."
+ },
+ "nv_facial": {
+  "urgent": 3,
+  "watch": [
+   "a face that droops on one side",
+   "an arm or leg that is suddenly weak or numb",
+   "speech that is slurred or strange",
+   "sudden trouble seeing or walking",
+   "a droop that came all at once, or with blisters in the ear"
+  ],
+  "first": [
+   "New droop, and no doctor has looked at it yet: call 911. Treat it as a stroke.",
+   "Note the time it began. Do not eat, drink or drive.",
+   "A stroke is ruled out? Ask about the tablets. They work best in the first three days.",
+   "The eye will not close? Use drops for dry eyes by day and tape it shut at night."
+  ],
+  "not_yet": [
+   "medicine",
+   "doctor",
+   "watch",
+   "massage_hands",
+   "control",
+   "surgery",
+   "needle",
+   "injection"
+  ],
+  "why": "A face that droops on one side counts as a stroke until a doctor has ruled it out: call 911. If it is not a stroke, the nerve that moves half of the face has swollen, often overnight (Bell palsy). Tablets started within three days help, and most people recover in weeks to months.",
+  "note": "Fault B2. Was 2. This record has no emergency way in helps, so after the split nothing is left under what helps now. Please add emergency (1.0) there."
+ },
+ "hd_migraine_aura": {
+  "urgent": 2,
+  "watch": [
+   "a first attack ever, or one that is different from your usual attacks: call 911",
+   "signs that hit all at once instead of creeping in over minutes: call 911",
+   "a weak arm or leg, a drooping face, or sight that is gone in one eye: call 911",
+   "signs that last longer than an hour: call 911"
+  ],
+  "first": [
+   "First time ever, or different from your usual attacks: call 911. At home nobody can tell it from a stroke.",
+   "Your usual signs, gone within an hour? See a doctor within days if none has named it migraine yet.",
+   "On a birth control pill with estrogen? Call your doctor or pharmacist within days. With these signs it raises the risk of a stroke.",
+   "Do not drive while you see zigzags or blind spots."
+  ],
+  "not_yet": [
+   "aerobic",
+   "needle",
+   "relax"
+  ],
+  "why": "A slow wave of changed brain activity brings zigzags, blind spots or tingling for up to an hour, then often the headache. The first time ever, call 911, because it can look just like a stroke.",
+  "note": "Was 1. The text itself says the first time needs a doctor, and the shoulder and arm lists call sudden sight or speech trouble an emergency, even if it has passed."
+ },
+ "hd_meniere": {
+  "urgent": 2,
+  "watch": [
+   "hearing that suddenly dropped in one ear: be seen today",
+   "double vision, slurred speech, weakness or you cannot walk with the spinning: call 911",
+   "a sudden bad headache with it: call 911",
+   "a first attack ever: be seen today"
+  ],
+  "first": [
+   "Double vision, slurred speech, weakness, or you cannot walk: call 911.",
+   "Hearing that suddenly dropped, or a first attack: be seen today. Treatment works best early.",
+   "Otherwise see a doctor within days and ask for a hearing test.",
+   "In an attack lie still. Do not drive, climb or swim alone."
+  ],
+  "not_yet": [
+   "vestibular",
+   "teach"
+  ],
+  "note": "Was 1. A sudden drop in hearing is urgent, and new spinning is an emergency in the neck list. Short spins when turning in bed are hd_bppv, a check in the coming weeks."
+ },
+ "hd_bppv": {
+  "urgent": 1,
+  "watch": [
+   "spinning that does not stop within a minute, or that comes without moving your head: be seen today",
+   "double vision, slurred speech or a drooping face: call 911",
+   "a weak or numb arm or leg, or you cannot walk: call 911",
+   "a sudden bad headache or new neck pain: call 911",
+   "hearing that suddenly dropped in one ear: be seen today",
+   "a knock to the head or neck just before: be seen today"
+  ],
+  "first": [
+   "Double vision, slurred speech, weakness, a bad headache, or you cannot walk: call 911. It can be a stroke.",
+   "It does not stop within a minute, or it comes without moving your head: be seen today.",
+   "First time you ever spin? See a doctor or physio within days, before you try any roll.",
+   "Known, short spins when you turn in bed? Get the right roll shown in the coming weeks. Do not drive or climb while it lasts."
+  ],
+  "not_yet": [
+   "vestibular",
+   "watch",
+   "control",
+   "teach"
+  ],
+  "no_test": [
+   "Dix-Hallpike: lie back quickly with the head turned; spinning with jumping eyes",
+   "Side-lying test: drop onto one side with the head turned away; spinning starts"
+  ],
+  "why": "Tiny crystals in the balance organ got loose and roll about when you turn your head. The spin lasts under a minute, and one simple roll-over manoeuvre often fixes it. A first attack should be checked within days, because other things can make you spin too.",
+  "note": "Was 0. MyHealth Alberta asks for a normal appointment after a first attack, and 911 or care now for the danger signs, so a first short spin is within days, not today. Spinning that lasts stays today (hd_vest_neuritis). The roll and the tests turn the neck hard: not before a first check, and not after a neck injury."
+ },
+ "hd_migraine": {
+  "urgent": 1,
+  "watch": [
+   "the worst headache of your life, or one at its worst within a minute: call 911",
+   "fever with a stiff neck: call 911",
+   "weakness, numbness, strange speech or lost sight: call 911",
+   "a new headache in pregnancy or after a birth: call your midwife or the hospital now",
+   "a headache unlike any you had before, or a new kind after age 50: be seen today",
+   "a new kind of headache with new neck pain on one side: call 911"
+  ],
+  "first": [
+   "Worst ever, sudden, with a fever and a stiff neck, with new neck pain on one side, or with weakness, strange speech or lost sight: call 911.",
+   "In pregnancy or in the weeks after a birth: call your midwife, your doctor or the hospital now.",
+   "Unlike any headache before, or new after age 50: be seen today. No clinic open? Go to emergency.",
+   "Your usual migraine? Take your medicine early and rest. See a doctor in the coming weeks if it comes back often."
+  ],
+  "not_yet": [
+   "aerobic",
+   "strong_slow",
+   "needle",
+   "mobil_hands"
+  ],
+  "note": "Was 0. A known migraine is fine at home. A first migraine without any danger sign is today, not 911; the neck list says emergency for a new headache unlike any before, because there it comes with neck pain (a torn artery)."
+ }
+}

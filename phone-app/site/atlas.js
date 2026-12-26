@@ -40,12 +40,14 @@ const line = []; let going = 0; const pump = () => { if (going || !line.length) 
 
 // A figure inside a page that scrolls: sideways turns it, up and down still moves the page, and the wheel is left alone.
 function inPage(el, steer) { el.addEventListener('wheel', e => e.stopImmediatePropagation()); steer(); el.style.touchAction = 'pan-y'; el.classList.add('inpage'); }
+// May the arm that hangs in front fade in a close picture of these spots? Never when one of them is on an arm or a shoulder. Very close to the hip or the trunk both arms go, or the far hand sticks out behind it.
+const armGone = (l, dist = 6) => l?.length > 0 && !l.some(q => onArm(q.p) || onShoulder(q.p)) ? dist < 3 ? 2 : 1 : 0;
 // ---------- one 3D picture in a box ----------
 // { layers, tint, color, spots, cam, live, tap, label, pulse, plain }. Gives back { V, set, fly, stop } or null when 3D is not possible here.
 function scene(box, o = {}) {
   if (!start()) return null; const c = document.createElement('canvas'); c.className = 'fig3'; c.setAttribute('role', 'img'); c.setAttribute('aria-label', o.label || 'Picture of a body'); box.append(c);
-  const V = H.view(c, { dpr: o.live ? 2 : 1.6 }); let raf = 0, dead = 0; const armOk = l => l?.length > 0 && !l.some(q => onArm(q.p)); V.near = o.near ?? (o.spots?.length && (o.cam?.dist || 9) < 4 ? .1 : 0); V.arm = o.arm ?? armOk(o.spots); // a close picture of one spot lights that spot, and no arm hangs in front of it
-  Object.assign(V, { layers: o.layers || VIEWS.muscles.l, tint: o.tint || {}, spots: o.spots || [], floor: o.floor ?? 0, shadow: o.floor ? 1 : 0, plain: o.plain ? 1 : 0, hide: o.hide || null }); V.color = o.color || null; Object.assign(V.cam, o.cam || {});
+  const V = H.view(c, { dpr: o.live ? 2 : 1.6 }); let raf = 0, dead = 0; const armOk = l => armGone(l, o.cam?.dist); V.near = o.near ?? (o.spots?.length && (o.cam?.dist || 9) < 4 ? .1 : 0); V.arm = o.arm ?? armOk(o.spots); // a close picture of one spot lights that spot, and no arm hangs in front of it
+  Object.assign(V, { layers: o.layers || VIEWS.muscles.l, tint: o.tint || {}, spots: o.spots || [], floor: o.floor ?? 0, shadow: o.floor ? 1 : 0, plain: o.plain ? 1 : 0, hide: o.hide || null }); V.color = o.color || null; V.glass = o.glass || null; V.top = o.top || null; Object.assign(V.cam, o.cam || {});
   let t0 = 0; const beat = t => { if (dead) return; if (!c.isConnected) return api.stop(); t0 ||= t; if (t - t0 > 5300) { V.pulse = 1; V.beat = 0; V.draw(); return; } if (V.beat && !document.hidden && c.offsetParent) { V.pulse = .5 + .5 * Math.sin(t / 420); V.draw(); } raf = requestAnimationFrame(beat); };
   const api = { V, canvas: c, set(x) { for (const k in x) if (k === 'cam') Object.assign(V.cam, x.cam); else V[k] = x[k]; if (x.spots && o.arm == null) V.arm = armOk(x.spots); V.touch(); return ready(need(V.layers)).then(() => { if (!dead) V.draw(); }).catch(() => {}); }, fly(to, ms, done) { if (calm()) ms = 0; H.fly(V, to, ms, done); }, stop() { dead = 1; cancelAnimationFrame(raf); V.free(); ro.disconnect(); } };
   const ro = new ResizeObserver(() => { if (!c.isConnected) return api.stop(); if (o.live) V.ask(); else line.push(() => { if (c.isConnected && V.draw()) V.free(); }), pump(); });
@@ -64,6 +66,7 @@ const zoneAt = (slug, side, back) => { slug = LIKE[slug] || slug; const f = s =>
 const between = (t, y) => { const i = t.findIndex(q => y >= q[0]); if (i <= 0) return t[i < 0 ? t.length - 1 : 0].slice(1); const [a, b] = [t[i - 1], t[i]], k = (y - b[0]) / (a[0] - b[0]); return b.slice(1).map((v, n) => v + (a[n + 1] - v) * k); };
 const ARMAX = [[1.36, .165, -.03], [1.22, .205, -.035], [1.1, .226, -.04], [.86, .246, .013], [.74, .275, .055]], LEGAX = [[.78, .1, -.01], [.5, .085, -.011], [.42, .083, -.03], [.3, .089, -.054], [.1, .081, -.046], [.05, .09, -.02]];
 const onArm = p => p[1] < 1.19 && p[1] > .64 && Math.abs(p[0]) > .207 - .041 * Math.max(0, Math.min(1, (p[1] - .86) / .18));
+const onShoulder = p => p[1] >= 1.19 && p[1] < 1.44 && Math.abs(p[0]) > .125; // the cap of the shoulder and the upper arm
 const K = () => window.KNOW, sided = v => v === 'left' || v === 'right' ? v : '', flipX = p => [-p[0], ...p.slice(1)];
 function spotsOf(c) {
   if (c.at3) { let p = [...c.at3, .055]; if (c.side === 'middle') p[0] = 0; else if (sided(c.side) && Math.abs(p[0]) > .02 && p[0] > 0 !== (c.side === 'left')) p = flipX(p); return c.side === 'both' && Math.abs(p[0]) > .02 ? [p, flipX(p)] : [p]; }
@@ -78,20 +81,25 @@ const camAt = (l, dist = 2) => { const p = mid(l.map(x => x.slice(0, 3))), w = l
 // ---------- the body screen ----------
 function body(A) {
   const $ = A.$, h = A.h, box = $('#stage'); if (!start()) return null;
-  const st = { view: 'muscles', mix: { ...VIEWS.muscles.l }, peel: 0, line: '', pins: true }, pins = $('#pins'), root = $('#body'); let hit = null, up = false, back = false, was = null; // was: the view from before the tap
+  const st = { view: 'muscles', mix: { ...VIEWS.muscles.l }, peel: 0, line: '', pins: true, arms: {} }, pins = $('#pins'), root = $('#body'); let hit = null, up = false, back = false, was = null; // was: the view from before the tap
   const looks = () => st.view === 'mix' ? st.mix : VIEWS[st.view].l;
   const sc = scene(box, { full: 1, live: 1, label: 'A detailed body. Tap the part that bothers you, drag to turn it, pinch to zoom.', floor: .16, layers: looks(), cam: { yaw: 0, pitch: 3, dist: 6.15, at: [0, .86, 0] }, tap, moved: () => side(), ready: () => { up = true; root.classList.add('d3'); $('#map').style.display = 'none'; sc.V.canvas.style.opacity = 1; draw(); say(''); }, fail: () => { say(''); sc.stop(); sc.canvas.remove(); A.noBody?.(); } });
-  if (!sc) return null; const V = sc.V; V.floorc = '#ffffff'; V.canvas.style.opacity = 0; V.onDraw = place;
+  if (!sc) return null; const V = sc.V; V.floorc = '#ffffff'; V.page = .65; V.fade = .08; V.canvas.style.opacity = 0; V.onDraw = place;
   const say = t => { const e = $('#loading'); e.textContent = t; e.hidden = !t; }; if (!up) say('Bringing in the detailed body');
   const side = () => { const b = Math.cos(V.cam.yaw * Math.PI / 180) < 0; if (b !== back) { back = b; $('#flipt').textContent = b ? 'See the front' : 'See the back'; } const e = $('#armb'), on = Math.abs(Math.sin(V.cam.yaw * Math.PI / 180)) > .74; if (e && e.hidden === on) e.hidden = !on; };
-  $('#armb')?.addEventListener('click', e => { st.arm = !st.arm; $('#armt').textContent = st.arm ? 'Hide arm' : 'Show arm'; draw(); });
+  // Seen from the side. On the skin the arm is there until they hide it, a body without one looks hurt. In the views that look inside it makes room for ribs and hip until they ask for it. Each keeps its own choice.
+  const armKey = () => looks().skin >= .99 ? 'skin' : 'inside', armShown = () => st.arms[armKey()] ?? armKey() === 'skin', armWord = () => { const e = $('#armt'), t = armShown() ? 'Hide arm' : 'Show arm'; if (e && e.textContent !== t) e.textContent = t; };
+  $('#armb')?.addEventListener('click', () => { st.arms[armKey()] = !armShown(); draw(); });
+  // The turn button and the arm button lie beside the feet. With large letters or on a narrow screen they would lie on the toes: then the whole body moves up and gets a little smaller, for every way it is turned.
+  const spare = () => { const f = $('#flip'), w = V.canvas.clientWidth, H0 = V.canvas.clientHeight; if (!f?.offsetWidth || !w || !H0) return false; const m = H0 / 2 / Math.tan((V.cam.fov || 18) * Math.PI / 360) / 6.15, side = w - f.offsetLeft - f.offsetWidth, wide = f.offsetWidth * 1.06 + side + 5, low = wide > w / 2 - .17 * m ? Math.max(.6, Math.min(1, (f.offsetTop - 5) / (H0 / 2 + .885 * m))) : 1; if (Math.abs(low - (V.low || 1)) < .004) return false; V.low = low; return true; };
+  if ('ResizeObserver' in window) { const o = new ResizeObserver(() => { if (up && spare()) V.draw(); }); o.observe(box); if ($('#flip')) o.observe($('#flip')); }
   // What the colours and the glow stand for right now.
   function draw() {
     if (!up) return; const F = st.view === 'fascia' && st.line && D().lines?.find(l => l.id === st.line), t = {}; if (F) for (const p of F.parts) for (const s of /\.[lr]$/.test(p) ? [''] : ['', '.l', '.r']) t[p + s] = { c: '#7ff0dc', e: 1 }; V.deep = F ? .16 : 0; V.shine = F ? 1 : undefined; // the whole line shines through what covers it, in one clear colour
-    V.near = .1; V.arm = !st.arm && !(hit && onArm(hit.at)); if (hit?.part && hit.layer !== 'skin') for (const n of hit.both || hit.mid ? [bare(hit.part.n), bare(hit.part.n) + '.l', bare(hit.part.n) + '.r'] : [hit.part.n]) t[n] = { c: MARK, e: hit.shown ? 1 : .8 }; V.pulse = 1; V.tint = t; V.hide = st.peel ? (p, L) => L === 'muscles' && (D().parts?.[bare(p.n)]?.deep ?? 0) < st.peel : null; V.layers = looks();
+    V.near = .1; V.arm = armShown() || hit && (onArm(hit.at) || onShoulder(hit.at)) ? 0 : 1; armWord(); if (hit?.part && hit.layer !== 'skin') for (const n of hit.both || hit.mid ? [bare(hit.part.n), bare(hit.part.n) + '.l', bare(hit.part.n) + '.r'] : [hit.part.n]) t[n] = { c: MARK, e: hit.shown ? 1 : .8 }; V.pulse = 1; V.tint = t; V.hide = st.peel ? (p, L) => L === 'muscles' && (D().parts?.[bare(p.n)]?.deep ?? 0) < st.peel : null; V.layers = looks();
     V.spots = [...A.live().flatMap(c => spotsOf(c).map(p => ({ p: p.slice(0, 3), r: p[3], c: A.solid(c), a: .8 }))), ...(hit?.at ? (hit.both ? [hit.at, flipX(hit.at)] : [hit.at]).map(p => ({ p, r: .045, c: '#ff4d86', a: 1 })) : [])];
     const miss = need(V.layers).filter(k => !H.LAY[k]); if (miss.length) { say(`Bringing in the ${LAYERS.find(x => x[0] === miss[0])[1].toLowerCase()}`); ready(miss).then(() => { say(''); V.touch(); V.draw(); }).catch(() => { say(''); A.toast('That view did not load. Check your connection and try again'); }); }
-    V.touch(); V.draw(); side(); chips(); label();
+    spare(); V.touch(); V.draw(); side(); chips(); label();
   }
   // One label per issue at the edge of the picture, with a line to its spot. Labels on the same side make room for each other.
   let tags = [];
@@ -133,8 +141,8 @@ function body(A) {
   // Everything that lies under the finger within a few centimetres, from the outside in, by its real depth.
   const LIMIT = { muscles: .055, skeleton: .07, organs: .1, nerves: .05, arteries: .05, veins: .05 }, THIN = ['nerves', 'arteries', 'veins'];
   function deep(x, y, skin) {
-    const e = V.eye(), n = Math.hypot(...skin.map((v, i) => v - e[i])), dir = skin.map((v, i) => (v - e[i]) / n), out = [], seen = new Set(), old = V.hide, gone = new Set();
-    const add = (r, L) => { const k = r.at.reduce((s, v, i) => s + (v - skin[i]) * dir[i], 0); if (k > LIMIT[L] || k < -.04) return false; const t = nameOf(r.part.n, L).t; if (!seen.has(t)) { seen.add(t); out.push({ layer: L, n: r.part.n, k }); } return true; };
+    const e = V.eye(), n = Math.hypot(...skin.map((v, i) => v - e[i])), dir = skin.map((v, i) => (v - e[i]) / n), out = [], seen = new Set(), old = V.hide, gone = new Set(), cloth = skin[1] > .66 && skin[1] < .97 ? .01 : 0; // the shorts stand a little off the body
+    const add = (r, L) => { const k = r.at.reduce((s, v, i) => s + (v - skin[i]) * dir[i], 0); if (k > LIMIT[L] + cloth || k < -.04) return false; const t = nameOf(r.part.n, L).t; if (!seen.has(t)) { seen.add(t); out.push({ layer: L, n: r.part.n, k }); } return true; };
     V.hide = p => gone.has(p.n); for (const [L, m] of [['muscles', 5], ['skeleton', 2], ['organs', 3]]) if (H.LAY[L]) for (let i = 0; i < m; i++) { V.touch(); const r = V.pick(x, y, [L]) || L === 'skeleton' && !i && V.pick(x, y, [L], 10); if (!r || !add(r, L)) break; gone.add(r.part.n); }
     V.hide = null; V.touch(); for (const L of THIN) if (H.LAY[L]) { const r = V.pick(x, y, [L], 18); if (r) add(r, L); } V.hide = old; V.touch(); return out.sort((p, q) => p.k - q.k);
   }
@@ -172,5 +180,5 @@ function body(A) {
   };
   return api;
 }
-window.ATLAS = { onArm, inPage, start, scene, body, spotsOf, camAt, yawOf, nameOf, KIND, VIEWS, LAYERS, FIELD, MARK, bare };
+window.ATLAS = { onArm, onShoulder, armGone, inPage, start, scene, body, spotsOf, camAt, yawOf, nameOf, KIND, VIEWS, LAYERS, FIELD, MARK, bare };
 }

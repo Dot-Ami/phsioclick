@@ -13,7 +13,7 @@
 [
 "s.push",
 3,
-1.0
+1
 ],
 [
 "c.muscle",
@@ -55,7 +55,8 @@
 "push_up",
 "bench_press",
 "floor_press"
-]
+],
+"main": "all"
 },
 {
 "n": "Build",
@@ -65,17 +66,19 @@
 "bench_press",
 "incline_dumbbell_press",
 "push_up"
-]
+],
+"main": "all"
 },
 {
 "n": "More",
-"aim": "14 to 18 sets if I still recover",
+"aim": "14 to 18 sets if you still recover",
 "weeks": 6,
 "ex": [
 "bench_press",
 "incline_dumbbell_press",
 "chair_dip"
-]
+],
+"main": "all"
 }
 ],
 "dose": "2 times a week, 10 to 16 hard sets a week for this muscle, 1 to 3 repeats left in the tank, protein near 1.6 g per kg a day",
@@ -135,7 +138,7 @@
 [
 "s.push",
 3,
-1.0
+1
 ],
 [
 "s.press",
@@ -171,7 +174,17 @@
 "ex": [
 "incline_dumbbell_press",
 "push_up"
+],
+"main": [
+"incline_dumbbell_press"
+],
+"amt": {
+"incline_dumbbell_press": [
+3,
+10,
+10
 ]
+}
 },
 {
 "n": "Build",
@@ -181,6 +194,9 @@
 "incline_dumbbell_press",
 "overhead_press",
 "band_row"
+],
+"main": [
+"incline_dumbbell_press"
 ]
 }
 ],
@@ -223,7 +239,7 @@
 [
 "s.pull",
 3,
-1.0
+1
 ],
 [
 "s.grip",
@@ -264,7 +280,8 @@
 "ex": [
 "band_pulldown",
 "inverted_row"
-]
+],
+"main": "all"
 },
 {
 "n": "Build",
@@ -274,7 +291,8 @@
 "pull_up",
 "band_pulldown",
 "one_arm_row"
-]
+],
+"main": "all"
 },
 {
 "n": "More",
@@ -284,7 +302,8 @@
 "pull_up",
 "one_arm_row",
 "lat_stretch"
-]
+],
+"main": "all"
 }
 ],
 "dose": "2 times a week, 10 to 16 hard sets a week for this muscle, 1 to 3 repeats left in the tank, protein near 1.6 g per kg a day",
@@ -344,7 +363,7 @@
 [
 "s.row",
 3,
-1.0
+1
 ],
 [
 "s.scap",
@@ -367,7 +386,7 @@
 0.3
 ]
 ],
-"sign": "8 rows with a weight I could only row 5 times before",
+"sign": "8 rows with a weight you could only row 5 times before",
 "weeks": [
 8,
 40
@@ -381,7 +400,8 @@
 "band_row",
 "prone_t",
 "band_pull_apart"
-]
+],
+"main": "all"
 },
 {
 "n": "Build",
@@ -391,7 +411,8 @@
 "one_arm_row",
 "inverted_row",
 "face_pull"
-]
+],
+"main": "all"
 }
 ],
 "dose": "2 times a week, 10 to 16 hard sets a week for this muscle, 1 to 3 repeats left in the tank, protein near 1.6 g per kg a day",
@@ -469,7 +490,7 @@
 [
 "e.carry",
 3,
-1.0
+1
 ]
 ],
 "sign": "Shrug weight up by a third and the neck still turns freely",
@@ -485,7 +506,8 @@
 "ex": [
 "farmer_carry",
 "shrug"
-]
+],
+"main": "all"
 },
 {
 "n": "Build",
@@ -496,7 +518,8 @@
 "one_arm_row",
 "deadlift",
 "face_pull"
-]
+],
+"main": "all"
 }
 ],
 "dose": "2 times a week, 10 to 16 hard sets a week for this muscle, 1 to 3 repeats left in the tank, protein near 1.6 g per kg a day",
@@ -539,7 +562,7 @@
 [
 "s.shabd",
 3,
-1.0
+1
 ],
 [
 "s.press",
@@ -562,7 +585,7 @@
 0.5
 ]
 ],
-"sign": "15 clean raises with a weight I once managed 8 times",
+"sign": "15 clean raises with a weight you once managed 8 times",
 "weeks": [
 8,
 40
@@ -575,7 +598,17 @@
 "ex": [
 "lateral_raise",
 "light_raise"
+],
+"main": [
+"lateral_raise"
+],
+"amt": {
+"lateral_raise": [
+3,
+15,
+15
 ]
+}
 },
 {
 "n": "Build",
@@ -585,6 +618,9 @@
 "lateral_raise",
 "overhead_press",
 "face_pull"
+],
+"main": [
+"lateral_raise"
 ]
 },
 {
@@ -594,6 +630,9 @@
 "ex": [
 "lateral_raise",
 "pike_push_up"
+],
+"main": [
+"lateral_raise"
 ]
 }
 ],
@@ -655,7 +694,7 @@
 [
 "s.cuffout",
 3,
-1.0
+1
 ],
 [
 "s.scap",
@@ -668,7 +707,7 @@
 0.4
 ]
 ],
-"sign": "20 face pulls with a band that once stopped me at 12",
+"sign": "20 face pulls with a band that once stopped you at 12",
 "weeks": [
 8,
 30
@@ -681,7 +720,8 @@
 "ex": [
 "band_pull_apart",
 "prone_t"
-]
+],
+"main": "all"
 },
 {
 "n": "Build",
@@ -691,6 +731,9 @@
 "face_pull",
 "prone_t",
 "one_arm_row"
+],
+"main": [
+"face_pull"
 ]
 }
 ],
@@ -723,6 +766,10 @@
 "A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults, 2018",
 "https://pubmed.ncbi.nlm.nih.gov/28698222/"
 ]
+],
+"own": [
+"face_pull",
+20
 ]
 },
 {
@@ -740,7 +787,7 @@
 [
 "s.elbflex",
 3,
-1.0
+1
 ],
 [
 "s.grip",
@@ -781,7 +828,23 @@
 "ex": [
 "biceps_curl",
 "hammer_curl"
+],
+"main": [
+"biceps_curl",
+"hammer_curl"
+],
+"amt": {
+"biceps_curl": [
+2,
+12,
+12
+],
+"hammer_curl": [
+2,
+12,
+12
 ]
+}
 },
 {
 "n": "Build",
@@ -791,6 +854,10 @@
 "biceps_curl",
 "hammer_curl",
 "pull_up"
+],
+"main": [
+"biceps_curl",
+"hammer_curl"
 ]
 },
 {
@@ -801,6 +868,10 @@
 "biceps_curl",
 "hammer_curl",
 "band_row"
+],
+"main": [
+"biceps_curl",
+"hammer_curl"
 ]
 }
 ],
@@ -862,7 +933,7 @@
 [
 "s.elbext",
 3,
-1.0
+1
 ],
 [
 "m.overhead",
@@ -898,7 +969,17 @@
 "ex": [
 "triceps_band",
 "push_up"
+],
+"main": [
+"triceps_band"
+],
+"amt": {
+"triceps_band": [
+2,
+12,
+12
 ]
+}
 },
 {
 "n": "Build with the arm overhead",
@@ -908,6 +989,10 @@
 "overhead_triceps",
 "triceps_band",
 "bench_press"
+],
+"main": [
+"overhead_triceps",
+"triceps_band"
 ]
 },
 {
@@ -918,6 +1003,10 @@
 "overhead_triceps",
 "chair_dip",
 "floor_press"
+],
+"main": [
+"overhead_triceps",
+"chair_dip"
 ]
 }
 ],
@@ -983,7 +1072,7 @@
 [
 "s.grip",
 3,
-1.0
+1
 ],
 [
 "s.wrist",
@@ -1014,6 +1103,10 @@
 "ex": [
 "dead_hang",
 "farmer_carry"
+],
+"main": [
+"dead_hang",
+"farmer_carry"
 ]
 },
 {
@@ -1024,7 +1117,8 @@
 "wrist_curl_up",
 "wrist_lower",
 "hammer_curl"
-]
+],
+"main": "all"
 }
 ],
 "dose": "2 to 3 times a week, 8 to 12 sets",
@@ -1079,7 +1173,7 @@
 [
 "s.neck",
 3,
-1.0
+1
 ],
 [
 "c.muscle",
@@ -1110,6 +1204,12 @@
 "ex": [
 "chin_tuck",
 "neck_tilt"
+],
+"main": [],
+"do": "Push your head against your hand",
+"like": [
+"chin_tuck",
+"neck_tilt"
 ]
 },
 {
@@ -1120,7 +1220,17 @@
 "chin_tuck",
 "shrug",
 "face_pull"
+],
+"main": [
+"chin_tuck"
+],
+"amt": {
+"chin_tuck": [
+3,
+15,
+15
 ]
+}
 }
 ],
 "dose": "2 to 3 times a week, light, high repeats, no jerks",
@@ -1168,7 +1278,7 @@
 [
 "s.hipext",
 3,
-1.0
+1
 ],
 [
 "s.hipabd",
@@ -1210,7 +1320,8 @@
 "glute_bridge",
 "hip_hinge",
 "side_leg_raise"
-]
+],
+"main": "all"
 },
 {
 "n": "Build",
@@ -1220,6 +1331,10 @@
 "hip_thrust",
 "barbell_squat",
 "romanian_deadlift"
+],
+"main": [
+"hip_thrust",
+"barbell_squat"
 ]
 },
 {
@@ -1231,6 +1346,10 @@
 "rear_foot_split_squat",
 "single_leg_deadlift",
 "band_walk"
+],
+"main": [
+"hip_thrust",
+"rear_foot_split_squat"
 ]
 }
 ],
@@ -1288,7 +1407,7 @@
 [
 "s.hipabd",
 3,
-1.0
+1
 ],
 [
 "c.muscle",
@@ -1306,7 +1425,7 @@
 0.3
 ]
 ],
-"sign": "20 slow raises with a weight that once stopped me at 10, both sides alike",
+"sign": "20 slow raises with a weight that once stopped you at 10, both sides alike",
 "weeks": [
 10,
 40
@@ -1319,7 +1438,23 @@
 "ex": [
 "side_leg_raise",
 "clamshell"
+],
+"main": [
+"side_leg_raise",
+"clamshell"
+],
+"amt": {
+"side_leg_raise": [
+3,
+15,
+15
+],
+"clamshell": [
+3,
+15,
+15
 ]
+}
 },
 {
 "n": "Load",
@@ -1330,6 +1465,10 @@
 "band_walk",
 "single_leg_deadlift",
 "side_plank"
+],
+"main": [
+"side_leg_raise",
+"band_walk"
 ]
 }
 ],
@@ -1349,7 +1488,7 @@
 ]
 ],
 "helps": [
-"level hips when I run"
+"level hips when you run"
 ],
 "ev": "moderate",
 "src": [
@@ -1378,7 +1517,7 @@
 [
 "s.kneeext",
 3,
-1.0
+1
 ],
 [
 "k.squat",
@@ -1419,7 +1558,23 @@
 "ex": [
 "goblet_squat",
 "split_squat"
+],
+"main": [
+"goblet_squat",
+"split_squat"
+],
+"amt": {
+"goblet_squat": [
+3,
+12,
+12
+],
+"split_squat": [
+3,
+12,
+12
 ]
+}
 },
 {
 "n": "Build deep",
@@ -1429,6 +1584,10 @@
 "barbell_squat",
 "rear_foot_split_squat",
 "band_knee_extension"
+],
+"main": [
+"barbell_squat",
+"rear_foot_split_squat"
 ]
 },
 {
@@ -1439,6 +1598,10 @@
 "barbell_squat",
 "lunge",
 "band_knee_extension"
+],
+"main": [
+"barbell_squat",
+"lunge"
 ]
 }
 ],
@@ -1497,7 +1660,7 @@
 [
 "s.kneeext",
 2,
-1.0
+1
 ],
 [
 "c.muscle",
@@ -1528,7 +1691,17 @@
 "ex": [
 "chair_extension",
 "heel_slide"
+],
+"main": [
+"chair_extension"
+],
+"amt": {
+"chair_extension": [
+5,
+8,
+10
 ]
+}
 },
 {
 "n": "Load",
@@ -1538,7 +1711,17 @@
 "step_up",
 "wall_sit",
 "band_knee_extension"
+],
+"main": [
+"step_up"
+],
+"amt": {
+"step_up": [
+3,
+12,
+12
 ]
+}
 },
 {
 "n": "One leg",
@@ -1548,7 +1731,17 @@
 "rear_foot_split_squat",
 "step_down",
 "band_knee_extension"
+],
+"main": [
+"rear_foot_split_squat"
+],
+"amt": {
+"rear_foot_split_squat": [
+4,
+8,
+8
 ]
+}
 }
 ],
 "dose": "3 times a week, more sets on the smaller leg",
@@ -1597,7 +1790,7 @@
 [
 "s.kneeflex",
 3,
-1.0
+1
 ],
 [
 "s.hipext",
@@ -1633,7 +1826,23 @@
 "ex": [
 "romanian_deadlift",
 "hamstring_slide"
+],
+"main": [
+"romanian_deadlift",
+"hamstring_slide"
+],
+"amt": {
+"romanian_deadlift": [
+3,
+10,
+10
+],
+"hamstring_slide": [
+3,
+10,
+10
 ]
+}
 },
 {
 "n": "Build at long length",
@@ -1643,6 +1852,10 @@
 "romanian_deadlift",
 "hamstring_slide",
 "single_leg_bridge"
+],
+"main": [
+"romanian_deadlift",
+"hamstring_slide"
 ]
 },
 {
@@ -1653,6 +1866,10 @@
 "romanian_deadlift",
 "nordic_curl",
 "single_leg_deadlift"
+],
+"main": [
+"romanian_deadlift",
+"nordic_curl"
 ]
 }
 ],
@@ -1709,7 +1926,7 @@
 [
 "s.calf",
 3,
-1.0
+1
 ],
 [
 "t.achilles",
@@ -1745,7 +1962,23 @@
 "ex": [
 "calf_raise",
 "single_leg_calf_raise"
+],
+"main": [
+"calf_raise",
+"single_leg_calf_raise"
+],
+"amt": {
+"calf_raise": [
+3,
+15,
+15
+],
+"single_leg_calf_raise": [
+3,
+15,
+15
 ]
+}
 },
 {
 "n": "Deep and heavy",
@@ -1754,6 +1987,9 @@
 "ex": [
 "single_leg_calf_raise",
 "calf_raise"
+],
+"main": [
+"single_leg_calf_raise"
 ]
 },
 {
@@ -1761,6 +1997,10 @@
 "aim": "Add bent-knee sets",
 "weeks": 6,
 "ex": [
+"single_leg_calf_raise",
+"seated_calf_raise"
+],
+"main": [
 "single_leg_calf_raise",
 "seated_calf_raise"
 ]
@@ -1818,7 +2058,7 @@
 [
 "s.hipadd",
 3,
-1.0
+1
 ],
 [
 "k.squat",
@@ -1854,7 +2094,17 @@
 "ex": [
 "thigh_squeeze",
 "side_lunge"
+],
+"main": [
+"side_lunge"
+],
+"amt": {
+"side_lunge": [
+3,
+12,
+12
 ]
+}
 },
 {
 "n": "Deep",
@@ -1864,6 +2114,9 @@
 "copenhagen",
 "barbell_squat",
 "cossack_squat"
+],
+"main": [
+"copenhagen"
 ]
 }
 ],
@@ -1897,6 +2150,10 @@
 "The effect of abdominal exercise on abdominal fat, 2011",
 "https://pubmed.ncbi.nlm.nih.gov/21804427/"
 ]
+],
+"own": [
+"copenhagen",
+8
 ]
 },
 {
@@ -1913,7 +2170,7 @@
 [
 "s.trunkflex",
 3,
-1.0
+1
 ],
 [
 "s.trunkrot",
@@ -1950,7 +2207,8 @@
 "dead_bug",
 "plank",
 "curl_up"
-]
+],
+"main": "all"
 },
 {
 "n": "Load",
@@ -1961,6 +2219,11 @@
 "leg_lower",
 "hollow_hold",
 "pallof_press"
+],
+"main": [
+"curl_up",
+"leg_lower",
+"hollow_hold"
 ]
 }
 ],
@@ -1999,6 +2262,10 @@
 "American College of Sports Medicine Position Stand. Resistance Training Prescription for Muscle Function, Hypertrophy, and Physical Performance in Healthy Adults: An Overview of Reviews, 2026",
 "https://pubmed.ncbi.nlm.nih.gov/41843416/"
 ]
+],
+"own": [
+"leg_lower",
+12
 ]
 },
 {
@@ -2018,7 +2285,7 @@
 [
 "s.trunkext",
 3,
-1.0
+1
 ],
 [
 "s.hipext",
@@ -2054,7 +2321,17 @@
 "ex": [
 "bird_dog",
 "back_extension"
+],
+"main": [
+"back_extension"
+],
+"amt": {
+"back_extension": [
+3,
+10,
+10
 ]
+}
 },
 {
 "n": "Load",
@@ -2064,6 +2341,9 @@
 "back_extension",
 "romanian_deadlift",
 "deadlift"
+],
+"main": [
+"back_extension"
 ]
 }
 ],
@@ -2096,6 +2376,10 @@
 "Strength and Hypertrophy Adaptations Between Low- vs. High-Load Resistance Training: A Systematic Review and Meta-analysis, 2017",
 "https://pubmed.ncbi.nlm.nih.gov/28834797/"
 ]
+],
+"own": [
+"back_extension",
+15
 ]
 },
 {
@@ -2110,7 +2394,7 @@
 [
 "s.scap",
 3,
-1.0
+1
 ],
 [
 "s.push",
@@ -2142,7 +2426,18 @@
 "wall_press",
 "wall_slide",
 "push_up"
+],
+"main": [
+"wall_press",
+"wall_slide"
+],
+"amt": {
+"wall_slide": [
+3,
+12,
+12
 ]
+}
 },
 {
 "n": "Overhead",
@@ -2152,7 +2447,20 @@
 "pike_push_up",
 "overhead_press",
 "push_up"
+],
+"main": [
+"push_up"
+],
+"amt": {
+"push_up": [
+3,
+8,
+8
 ]
+},
+"way": {
+"push_up": "Push a little further at the top, so your ribs move back"
+}
 }
 ],
 "dose": "2 to 3 times a week, 6 to 9 sets",
@@ -2173,7 +2481,11 @@
 "handstand"
 ],
 "ev": "expert",
-"src": []
+"src": [],
+"own": [
+"push_up",
+15
+]
 },
 {
 "id": "g_muscle_gain3",
@@ -2201,7 +2513,7 @@
 [
 "c.muscle",
 3,
-1.0
+1
 ],
 [
 "r.fuel",
@@ -2249,7 +2561,8 @@
 "push_up",
 "one_arm_row",
 "romanian_deadlift"
-]
+],
+"main": "all"
 },
 {
 "n": "Volume",
@@ -2260,7 +2573,9 @@
 "bench_press",
 "pull_up",
 "hip_thrust"
-]
+],
+"main": "all",
+"wk": 4
 },
 {
 "n": "Focus",
@@ -2271,7 +2586,8 @@
 "incline_dumbbell_press",
 "inverted_row",
 "lunge"
-]
+],
+"main": "all"
 },
 {
 "n": "Rest and repeat",
@@ -2281,7 +2597,8 @@
 "goblet_squat",
 "push_up",
 "band_row"
-]
+],
+"main": "all"
 }
 ],
 "dose": "3 to 5 sessions a week, a small food extra of 200 to 400 kcal a day, protein near 1.6 g per kg",
@@ -2345,7 +2662,7 @@
 [
 "c.muscle",
 2,
-1.0
+1
 ],
 [
 "r.fuel",
@@ -2369,6 +2686,11 @@
 ]
 ],
 "sign": "5 chair stands in under 12 seconds and a stronger grip than 3 months ago",
+"line": {
+"s.kneeext": {
+"v": 13
+}
+},
 "weeks": [
 12,
 52
@@ -2383,7 +2705,9 @@
 "band_row",
 "calf_raise",
 "wall_press"
-]
+],
+"main": "all",
+"wk": 2
 },
 {
 "n": "Build",
@@ -2394,7 +2718,9 @@
 "step_up",
 "one_arm_row",
 "push_up_incline"
-]
+],
+"main": "all",
+"wk": 3
 },
 {
 "n": "Fast",
@@ -2404,7 +2730,8 @@
 "sit_to_stand",
 "step_up",
 "calf_raise"
-]
+],
+"main": "all"
 }
 ],
 "dose": "2 to 3 times a week, 1.0 to 1.2 g protein per kg a day or more when ill, unless the kidneys are weak",
@@ -2470,7 +2797,7 @@
 [
 "c.muscle",
 2,
-1.0
+1
 ],
 [
 "b.single",
@@ -2492,7 +2819,8 @@
 "single_leg_bridge",
 "one_arm_row",
 "split_squat"
-]
+],
+"main": "all"
 },
 {
 "n": "Build",
@@ -2502,7 +2830,8 @@
 "rear_foot_split_squat",
 "one_arm_row",
 "single_leg_calf_raise"
-]
+],
+"main": "all"
 }
 ],
 "dose": "2 to 3 times a week, weak side first, strong side matches its repeats",

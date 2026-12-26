@@ -426,6 +426,18 @@ ves:digital_arteries;finger arteries;a *palmar digital arteries
 ves:finger_arteries;finger arteries;a *palmar digital arteries
 ves:fingertip;small vessels of the fingertip;a *palmar digital arteries
 ves:femoral;artery of the thigh;a Femoral artery
+ves:ulnar;artery at the little finger side of the wrist;a Ulnar artery
+ves:digital_hand;finger arteries;a *palmar digital arteries
+ves:anterior_spinal;artery of the spinal cord
+ves:lumbar;arteries of the low back
+bon:os_vesalianum;small extra bone at the side of the foot;;z footside
+bur:intermetatarsal;cushions between the toe joints;;z ballfoot
+bur:obturator_internus;cushion deep in the buttock;;z gluteal-maximus
+jnt:lumbosacral_transitional;extra joint at the base of the spine;;z spinelow
+jnt:thoracolumbar_facet;small joints between the middle and the low back;s Vertebra T12,Vertebra L1
+org:hand_skin;skin of the hand
+org:skin_sole;skin of the sole;;z sole
+org:skin_back;skin of the back
 ves:femoral_artery;artery of the thigh;a Femoral artery
 ves:femoral_vein;vein of the thigh;v Femoral vein
 ves:great_saphenous;long skin vein of the leg;v Great saphenous vein
@@ -600,5 +612,376 @@ function get(id) {
   if (a === 'mus') { const P = root.PARTS?.parts || {}; MUS ||= Object.fromEntries(Object.keys(P).map(n => [slug(n), n])); const n = T[id]?.p[0] || MUS[b]; if (n) return T[id] = { n: P[n] ? low(P[n].n) : T[id]?.n || b.replace(/_/g, ' '), L: 'muscles', p: [n], at: null }; }
   return { n: (b || a).replace(/_/g, ' '), L: '', p: [], at: null, un: 1 };
 }
-root.BIGPARTS = { get, name: id => get(id).n, SPOT, T };
+// ---------- places and signs inside a sentence ----------
+// The names in the list stand alone well enough ("belly, of the middle"), but break a sentence. So every place has a name to show and a way to say where it is, and every sign has its own piece of sentence.
+// place; name; where. No name: the one of the list is fine.
+const PLACE = {}; for (const l of `
+chest-upper;;in the upper chest
+chest-lower;;in the chest
+obliques;;at the side of the belly
+abs;middle of the belly;in the middle of the belly
+biceps;;at the front of the upper arm
+triceps;;at the back of the upper arm
+neck:front;front of the neck, to one side;at the front of the neck, to one side
+neck:back;back of the neck, to one side;at the back of the neck, to one side
+trapezius;;on top of the shoulder
+deltoid-anterior;;at the front of the shoulder
+deltoid-lateral;;on the outside of the shoulder
+deltoid-posterior;;at the back of the shoulder
+adductors;;at the inner thigh and groin
+quad-rectus-femoris;;at the front of the thigh
+quad-vastus-lateralis;;at the outer thigh
+quad-vastus-medialis;;just above the knee
+knees;;at the knee
+tibialis;;at the shin
+calves;;in the calf
+forearm;;in the forearm
+hands;;in the hand
+ankles;;at the ankle
+feet;;in the foot
+trap-upper;top of the back, to one side;at the top of the back, to one side
+trap-middle;between the shoulder blades, to one side;between the shoulder blades, to one side
+trap-lower;middle of the back, to one side;in the middle of the back, to one side
+back-infraspinatus;;at the shoulder blade
+back-teres-major;;below the shoulder blade
+back-lats;;at the side of the back
+lower-back;low back, to one side;in the low back, to one side
+gluteal-medius;;at the side of the hip
+gluteal-maximus;;in the buttock
+hamstring-biceps-femoris;outer back of the thigh;at the outer back of the thigh
+hamstring-semitendinosus;;at the back of the thigh
+hamstring-semimembranosus;inner back of the thigh;at the inner back of the thigh
+head;;in the head
+collarbone;;at the collarbone
+breastbone;;at the breastbone
+ribs;;at the lower ribs
+elbow;;at the elbow
+elbowfront;;at the front of the elbow
+elbowtip;;at the tip of the elbow
+elbowin;;at the inner side of the elbow
+elbowout;;at the outer side of the elbow
+wrist;;at the wrist
+thumb;;in the thumb
+fingers;fingers;in the fingers
+groin;;in the groin
+hipfront;;at the front of the hip
+tailbone;;at the tailbone
+sacrum;base of the spine, to one side;at the base of the spine, to one side
+kneecap;;at the kneecap
+kneebelow;;just below the kneecap
+kneeback;;at the back of the knee
+kneein;;at the inner side of the knee
+kneeout;;at the outer side of the knee
+achilles;;at the Achilles tendon
+heel;;at the heel
+sole;;on the sole of the foot
+foottop;;on top of the foot
+toes;toes;in the toes
+footside;;at the side of the foot
+jaw;;at the jaw, in front of the ear
+temple;;at the temple
+forehead;;at the forehead or behind the eye
+skullbase;;where the skull meets the neck
+throat;;in the throat
+acjoint;;at the bump on top of the shoulder
+armpit;;in the armpit
+wristthumb;;at the thumb side of the wrist
+wristlittle;;at the little finger side of the wrist
+palm;;in the palm
+knuckles;;at the knuckles
+spinemid;;in the middle of the spine, on the bone
+spinelow;;low on the spine, on the bone
+flank;side of the back, under the ribs;at the side of the back, under the ribs
+navel;;around the navel
+lowbelly;;in the low belly
+pubic;;at the pubic bone
+pelvicfloor;between the legs (pelvic floor);between the legs
+sitbone;;at the sit bone
+shininner;;along the inner edge of the shin bone
+shinouter;;at the outer lower leg
+ankleout;;at the outer ankle
+anklein;;at the inner ankle
+anklefront;;at the front of the ankle
+arch;;in the arch of the foot
+ballfoot;;under the ball of the foot
+bigtoe;;at the big toe joint`.trim().split('\n')) { const [k, n, at] = l.split(';'); PLACE[k] = { n, at }; }
+// A sign as a piece that fits after "Speaks for it:" and between commas.
+const SIGN = {}; for (const l of `
+sp.none;it stays in one place
+sp.finger;one spot you can point to with a finger
+sp.wide;a wide area that is hard to point to
+sp.deep;it feels deep inside, not on the surface
+sp.head;it goes up into the head
+sp.jaw;it goes to the jaw or ear
+sp.shoulderblade;it goes between or under the shoulder blades
+sp.shoulder;it goes to the top or outside of the shoulder
+sp.upperarm;it goes down the outside of the upper arm
+sp.belowelbow;it goes down past the elbow
+sp.thumbside;it reaches the thumb and first finger
+sp.middle;it reaches the middle finger
+sp.littleside;it reaches the ring and little finger
+sp.wholehand;it is in the whole hand
+sp.chest;it goes to the chest
+sp.ribs;it wraps around the ribs
+sp.belly;it goes to the belly
+sp.buttock;it goes into the buttock
+sp.groin;it goes into the groin
+sp.outerthigh;it goes down the outside of the thigh
+sp.frontthigh;it goes down the front of the thigh
+sp.backthigh;it goes down the back of the thigh
+sp.innerthigh;it goes down the inside of the thigh
+sp.knee;it goes to the knee
+sp.belowknee;it goes down past the knee
+sp.shin;it goes to the front or inside of the shin
+sp.calf;it goes to the calf or outer lower leg
+sp.footouter;it reaches the outer edge or sole of the foot
+sp.foottop;it reaches the top of the foot or the big toe
+sp.moves;it moves around from place to place
+sp.both;it is on both sides at once
+sp.many;several joints or body parts at once
+sp.stock;it is in both hands or both feet, like gloves or socks
+fe.ache;it aches
+fe.sharp;it feels sharp
+fe.burn;it burns
+fe.electric;it shoots like an electric shock
+fe.tingle;tingling or pins and needles
+fe.numb;it feels numb
+fe.throb;it throbs or pulses
+fe.tight;it feels tight
+fe.stiff;it feels stiff
+fe.cramp;it cramps
+fe.weak;it feels weak
+fe.heavy;it feels heavy or tired
+fe.knot;a sore knot or band in the muscle
+fe.click;it clicks or pops
+fe.grind;it grinds or creaks
+fe.catch;it catches or locks
+fe.giveway;it gives way
+fe.loose;it feels loose, slips or pops out
+fe.pressure;pressure or fullness
+fe.itch;it itches
+fe.cold;it feels cold
+fe.severe;very strong pain, 8 to 10 out of 10
+fe.nopain;it does not hurt, it only feels wrong
+on.fall;it started with a fall, a blow or an accident
+on.twist;it started with a twist, a landing or a sudden stop
+on.lift;it started with one heavy lift, pull or throw
+on.sprint;it started with sprinting, jumping or kicking
+on.pop;a pop or a tear you felt or heard
+on.stretchhard;it was forced or stretched too far
+on.load;it started after doing more than usual
+on.gradual;it came slowly, over weeks or months
+on.sudden;it came all at once, for no clear reason
+on.woke;it was there when you woke up
+on.posture;it started after long sitting or one position
+on.newgear;it started with new shoes, a new bike, racket, desk or floor
+on.repeat;it started with the same small movement many times
+on.ill;it started after an infection or illness
+on.surgery;it started after an operation
+on.injection;it started after an injection near it
+on.birth;it started after pregnancy or birth
+on.child;it has been there since childhood
+on.stopped;it started after weeks of rest, a cast or bed
+ti.new;it is less than 2 weeks old
+ti.weeks;it is 2 weeks to 3 months old
+ti.long;it is more than 3 months old
+ti.comesgoes;it comes and goes in bouts
+ti.before;you have had the same thing before
+ti.worsening;it gets worse week by week
+ti.improving;it gets better by itself
+ti.constant;it is there all the time, whatever you do
+ti.night;it wakes you at night
+ti.nightturn;it wakes you when you roll or lie on it
+ti.mornshort;stiff in the morning, gone within half an hour
+ti.mornlong;stiff in the morning for an hour or more
+ti.warmsup;it eases as you warm up
+ti.back;it eases while you are active, then gets worse afterwards
+ti.worsewith;it gets worse the longer you go on
+ti.nextday;it is still worse the day after a lot of use
+ti.endday;it is worst at the end of the day
+ti.minutes;it settles within minutes when you stop
+ti.distance;it starts after about the same distance or time each time
+ti.weather;it changes with cold or weather
+ti.cycle;it follows your period
+ti.stress;it is worse in stressful weeks
+wo.overhead;worse when you reach or lift overhead
+wo.across;worse when you reach across your body
+wo.behind;worse when you reach behind your back
+wo.armout;worse when you hold your arm out to the side
+wo.push;worse when you push or press
+wo.pull;worse when you pull
+wo.lift;worse when you lift or carry
+wo.throw;worse when you throw or serve
+wo.hang;worse when you hang or brace on the arm
+wo.lieonit;worse when you lie on it
+wo.grip;worse when you grip
+wo.pinch;worse when you pinch with thumb and finger
+wo.twistlid;worse when you twist a lid or key
+wo.type;worse with typing, a mouse or a phone
+wo.bendwrist;worse when you bend the wrist
+wo.bendelbow;worse when you keep the elbow bent
+wo.straightelbow;worse when you straighten the elbow
+wo.fingerbend;worse when you bend a finger
+wo.turnneck;worse when you turn your head
+wo.lookup;worse when you look up
+wo.lookdown;worse when you look down for long
+wo.chew;worse when you chew or open your mouth wide
+wo.breath;worse with a deep breath
+wo.cough;worse when you cough, sneeze or strain
+wo.twisttrunk;worse when you twist your back
+wo.bend;worse when you bend forward
+wo.arch;worse when you lean back
+wo.rollbed;worse when you roll over in bed
+wo.sit;worse when you sit for long
+wo.risechair;worse when you get up from a chair
+wo.stand;worse when you stand for long
+wo.walk;worse with walking
+wo.walkfar;worse when you walk far
+wo.firststeps;worse with the first steps in the morning or after sitting
+wo.run;worse with running
+wo.sprint;worse with sprinting
+wo.jump;worse when you jump or land
+wo.pivot;worse when you turn or cut on one leg
+wo.kick;worse when you kick
+wo.stairsup;worse when you go up stairs
+wo.stairsdown;worse when you go down stairs or a hill
+wo.uneven;worse on uneven ground
+wo.oneleg;worse when you stand on one leg
+wo.squat;worse when you squat
+wo.kneel;worse when you kneel
+wo.socks;worse when you put on socks or shoes
+wo.car;worse when you get in or out of a car
+wo.crosslegs;worse when you cross your legs
+wo.openlegs;worse when you take your leg out to the side
+wo.squeezelegs;worse when you squeeze your legs together
+wo.tiptoe;worse when you go up on your toes
+wo.footup;worse when you pull your foot or toes up
+wo.bentsit;worse when you sit with your knee bent
+wo.straightknee;worse when you straighten the knee fully
+wo.bendknee;worse when you bend the knee fully
+wo.situp;worse when you sit up or tense your belly
+wo.tightshoes;worse in tight or hard shoes
+wo.touch;a light touch on the skin hurts
+wo.press;worse when you press on it
+wo.cold;worse in the cold
+wo.meals;worse after eating
+wo.exert;worse with any effort, like climbing stairs, even when you do not use the sore part
+wo.everything;worse in every direction
+wo.nothing;nothing you do changes it
+be.rest;better with rest
+be.move;better when you move around
+be.sitbend;better when you sit or bend forward
+be.standwalk;better when you stand up or walk
+be.lie;better when you lie down
+be.heat;better with heat
+be.cold;better with cold
+be.press;better when you press or massage it
+be.stretch;better when you stretch it
+be.shake;better when you shake your hand
+be.handhead;better with your hand on your head
+be.support;better in a sling or brace, or when you hold it up
+be.shoesoff;better without shoes or in soft shoes
+be.antiinf;anti-inflammatory tablets help a lot
+be.nothing;nothing eases it
+si.swell;it is swollen
+si.swellfast;it swelled up within two hours of the injury
+si.swellslow;it swelled up the next day or on and off
+si.warm;it is warm to touch
+si.red;it is red
+si.bruise;a bruise
+si.lump;a lump
+si.dent;a dent or gap
+si.shape;it looks a different shape
+si.crooked;a bone or finger points the wrong way
+si.wasted;the muscle looks smaller than on the other side
+si.jumpy;the muscle twitches or flickers
+si.stuck;it stops at the same place even when someone else moves it
+si.activeonly;you cannot move it far, but someone else can
+si.fullfree;it moves all the way, even if it hurts
+si.short;it moves clearly less than the other side
+si.bony;most sore on hard bone
+si.tendon;most sore on a cord-like tendon
+si.muscle;most sore in the muscle
+si.jointline;most sore right on the joint
+si.resist;it hurts when you push that muscle against your hand
+si.stretchhurt;it hurts when that muscle is stretched
+si.noload;you cannot put weight on it
+si.limp;you limp
+si.pale;it turns pale, blue or cold
+si.vein;veins stand out
+si.skin;a rash, blisters or a skin change
+si.nail;nail changes
+si.creak;you can feel it creak under your fingers
+si.wkshoulder;you cannot lift your arm out to the side with normal strength
+si.wkturnout;weak when you turn the forearm outward
+si.wkbiceps;weak when you bend the elbow
+si.wktriceps;weak when you straighten the elbow
+si.wkwrist;weak when you lift the wrist or fingers
+si.wkgrip;a weak grip, so you drop things
+si.wkpinch;a weak pinch
+si.wkspread;weak when you spread your fingers
+si.wingblade;a shoulder blade sticks out
+si.wkhipflex;weak when you lift your knee up
+si.wkhipside;the hip drops or is weak when you stand on that leg
+si.wkquad;weak when you straighten the knee
+si.wkham;weak when you pull the heel back
+si.wkfootup;weak when you lift the foot, so it slaps or trips
+si.wkbigtoe;weak when you lift the big toe
+si.wkheelraise;you cannot do a single heel raise on that side
+si.numbpatch;a patch of skin feels dull
+si.legraise;lifting the straight leg brings on the leg pain
+si.slump;slumping with the leg straight brings it on, lifting your head eases it
+si.necktilt;tilting your neck to the sore side brings on the arm pain
+si.wristflex;bending your wrists for a minute brings on the tingling
+si.tapnerve;tapping a spot sends a tingle
+si.heelsqueeze;squeezing the heel bone or shin bone hurts
+si.flatfoot;the arch has dropped
+si.hipturnin;the hip barely turns in
+si.kneeloose;the knee feels loose when pushed or twisted
+si.hyper;joints that bend further than in other people
+si.legshort;one leg looks shorter
+si.hump;a curve or hump in the back
+ge.fever;fever, chills or feeling ill
+ge.weightloss;losing weight without trying
+ge.nightsweat;night sweats
+ge.tired;very tired for weeks
+ge.sleepbad;sleeping badly
+ge.stress;a lot of stress or low mood
+ge.rash;psoriasis or a new rash
+ge.eye;a red, painful eye, now or before
+ge.bowel;bowel disease or bloody stools
+ge.family;a close relative with the same or an inflammatory joint disease
+ge.cancer;cancer now or before
+ge.diabetes;diabetes
+ge.thyroid;thyroid disease
+ge.gout;gout before
+ge.thinbones;thin bones or a break from a small fall
+ge.steroid;steroid tablets for months
+ge.statin;statin tablets
+ge.antibiotic;a quinolone antibiotic in the last months
+ge.thinner;blood thinners
+ge.clot;a clot before, or weeks of lying or a long trip
+ge.pregnant;pregnancy
+ge.postbirth;a birth in the last year
+ge.menopause;around or after menopause
+ge.heavy;living in a larger body
+ge.smoke;smoking
+ge.bladder;new trouble passing or holding urine or stool
+ge.saddle;numb between the legs
+ge.unsteady;unsteady when you walk
+ge.clumsy;clumsy hands, trouble with buttons
+ge.bothlegs;both legs weak or numb
+ge.dizzy;dizzy or faint
+ge.vision;double vision or sudden sight loss
+ge.headnew;a new kind of headache
+ge.breathless;short of breath
+ge.chestpress;pressure in the chest
+ge.bellypain;belly pain
+ge.urine;burning or blood in the urine
+ge.badeating;eating much less than you need
+ge.missedperiods;periods that have stopped`.trim().split('\n')) { const i = l.indexOf(';'); SIGN[l.slice(0, i)] = l.slice(i + 1); }
+// c: the problem it is said about. A few signs mean another thing in each problem (c.w): "an injection into that joint", "a vaccine".
+const say = (k, c) => c?.w?.[k] ? 'it started after ' + c.w[k] : SIGN[k] || '', label = (k, t, c) => c?.w?.[k] ? 'After ' + c.w[k] : t, place = (k, n) => PLACE[k]?.n || n || k, where = (k, n) => PLACE[k]?.at || 'at the ' + low(n || k);
+// inline: the name between the commas of a sentence, where its own comma would break it. "back upper arm (deep part)"
+root.BIGPARTS = { get, name: id => get(id).n, inline: id => get(id).n.replace(/, (.+)$/, ' ($1)'), SPOT, T, PLACE, SIGN, say, label, place, where };
 })(typeof window !== 'undefined' ? window : globalThis);

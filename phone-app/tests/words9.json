@@ -1,0 +1,978 @@
+{
+ "now": {
+  "th_acs": [
+   "got tackled hard in the thigh yesterday and now it's like a rock and the pain just keeps climbing",
+   "my thigh got crushed under a quad and tylenol does nothing, it hurts way more than it should"
+  ],
+  "nv_cord_stroke": [
+   "sharp pain between my shoulders and then within an hour my legs stopped working",
+   "both my legs went weak and numb out of nowhere this afternoon"
+  ],
+  "hp_psoas_bleed": [
+   "I'm on warfarin and my groin suddenly started killing me and I can't straighten my hip",
+   "take eliquis, sudden bad pain deep in the front of my hip and now my thigh is numb"
+  ],
+  "hp_psoas_abscess": [
+   "I have the shivers and my hip is stuck bent, hurts like hell to straighten it",
+   "fever for four days and deep pain in my groin when I try to lie my leg flat"
+  ],
+  "el_dislocation": [
+   "fell off my bike on my arm and now my elbow looks all wrong and won't move",
+   "my elbow popped out when I landed on my hand at wrestling"
+  ],
+  "el_forearm_break": [
+   "my forearm is bent in the middle after I fell off the ladder",
+   "slipped on ice and there's a bone sticking out of my arm"
+  ],
+  "el_child_break": [
+   "my son fell off the monkey bars and his elbow is huge and he won't use his arm",
+   "my 6 year old fell and her elbow looks crooked"
+  ],
+  "el_compartment": [
+   "my forearm got pinned by a barbell and it's rock hard and my fingers are going numb",
+   "broke my arm yesterday and the pain in the cast is unbearable and getting worse, can't stand anyone moving my fingers"
+  ],
+  "el_septic": [
+   "my elbow is hot and swollen and I'm shaking with chills",
+   "woke up with a red hot elbow I can't move even a tiny bit and I feel really sick"
+  ],
+  "wr_lunate_out": [
+   "fell off my dirt bike onto my hand, wrist is massive and I can't close my fingers",
+   "crashed on my mountain bike, my wrist looks out of place and my thumb is numb"
+  ],
+  "lb_bigfracture": [
+   "fell off the roof and my back is killing me",
+   "rolled my truck this morning and now my lower back hurts so bad and my legs are tingling"
+  ],
+  "lb_infect": [
+   "my low back has been hurting more and more for two weeks and I keep getting fevers and sweating at night",
+   "had a needle in my back last week and now my back pain is getting worse and I have chills"
+  ],
+  "lb_epidural": [
+   "back hurts terribly, I have a fever and my legs are getting weak",
+   "fever, awful back pain and now I can't pee properly"
+  ],
+  "up_dissect": [
+   "felt like something ripped between my shoulder blades, worst pain of my life",
+   "sudden tearing pain in my chest going through to my back and I nearly passed out"
+  ],
+  "lb_kidstone": [
+   "the pain in my side comes in waves down to my groin, I can't sit still",
+   "crazy pain under my ribs on one side, I'm pacing the room and there's blood in my pee"
+  ],
+  "lb_aorta": [
+   "I'm 71 and I suddenly got horrible belly and back pain and feel faint",
+   "there's a lump in my stomach that beats like a heart and my back started hurting today"
+  ],
+  "be_stuck": [
+   "the bulge in my groin won't go back in and it's really sore",
+   "my hernia is hard and red and I keep throwing up"
+  ],
+  "th_fem_break": [
+   "got hit by a car and my thigh is bent the wrong way",
+   "fell skiing, my upper leg is swelling up fast and I can't put any weight on it at all"
+  ],
+  "th_new_hip_break": [
+   "I have a hip replacement, fell in the kitchen and can't stand on that leg now",
+   "twisted on the side of my fake hip and something cracked, my leg looks shorter"
+  ],
+  "hp_testis": [
+   "one of my balls is really swollen and sore",
+   "sudden pain in my left nut and I feel like puking"
+  ],
+  "hp_testis_twist": [
+   "my son woke up with terrible pain in one testicle",
+   "my right ball started hurting badly out of nowhere and it's sitting higher than normal"
+  ],
+  "be_appendix": [
+   "stomach pain started around my belly button and now it's down on the right side, hurts when I walk",
+   "bottom right of my belly hurts so much, every bump in the car was agony and I can't eat"
+  ],
+  "be_pancreas": [
+   "horrible pain at the top of my stomach going straight through to my back and I can't stop vomiting",
+   "upper belly pain that won't let go since last night, I keep throwing up"
+  ],
+  "be_ovary_twist": [
+   "suddenly got crazy strong pain low on my left side where my ovary is and I threw up",
+   "I have a cyst on my ovary and out of nowhere the pain on that side is unbearable"
+  ],
+  "be_block": [
+   "my belly is blown up like a balloon, no poop or gas for two days and I'm throwing up",
+   "cramps in waves, stomach is swollen and tight and I vomited green stuff"
+  ],
+  "hd_sah": [
+   "worst headache of my life came on in seconds",
+   "something exploded in my head during deadlifts and now my neck is stiff"
+  ],
+  "hd_meningitis": [
+   "high fever, terrible headache and I can't bend my neck forward",
+   "my daughter has a fever and spots that don't go away when I press a glass on them"
+  ],
+  "hd_subdural": [
+   "dad bumped his head two weeks ago and now he's confused and stumbling",
+   "hit my head last week and I'm getting more and more sleepy and my left arm feels weak"
+  ],
+  "hd_glaucoma": [
+   "my eye is red and hurts so bad and everything is blurry",
+   "seeing rainbow circles around lights with awful pain in one eye"
+  ],
+  "hd_vein_clot": [
+   "had my baby ten days ago and this headache keeps getting worse, now I'm seeing double",
+   "on the pill and my headache has been building for days and my right hand feels numb"
+  ],
+  "wr_tendon_infect": [
+   "pricked my finger gardening and now the whole finger is swollen like a sausage and I can't straighten it",
+   "my finger is hot, red and stuck bent and it kills me if anyone touches it"
+  ],
+  "up_break": [
+   "came off a horse and my upper back is really painful right on the bones",
+   "car crash last night, pain in the middle of my back and it hurts to breathe"
+  ],
+  "up_spine_infect": [
+   "upper back pain that gets worse every day and I'm shivering and sweating at night",
+   "I inject drugs and my mid back hurts badly day and night and I feel feverish"
+  ],
+  "wr_bite": [
+   "punched a guy in the mouth and my knuckle is red and swollen where his tooth cut me",
+   "my cat bit my hand yesterday and now it's puffy and hot"
+  ],
+  "hp_fracture": [
+   "grandma fell and can't get up, her leg looks shorter",
+   "I'm 78, fell on my side and my hip hurts too much to walk"
+  ],
+  "hp_septic": [
+   "hip hurts so bad I can't put my foot down and I've got a fever",
+   "had a shot in my hip last week and now I can't move it at all and I'm shivering"
+  ],
+  "hp_septic_child": [
+   "my toddler has a fever and won't walk, he screams when I move his leg",
+   "my little girl is limping and she's burning up"
+  ],
+  "hp_slip": [
+   "my 13 year old has been limping for weeks and says his knee hurts but there was no injury",
+   "my son is 12 and heavy, his thigh aches and his foot points out when he walks"
+  ],
+  "hp_new_infected": [
+   "my hip replacement scar is red and oozing",
+   "got a new hip in the spring and now it hurts all the time and I have chills"
+  ],
+  "hp_new_out": [
+   "bent down to tie my shoe and my new hip popped, I can't move the leg",
+   "my artificial hip popped out"
+  ],
+  "hp_slip_sudden": [
+   "my 14 year old suddenly can't stand on his leg, his hip is in agony",
+   "my daughter had a sore thigh for a month and today she just can't put weight on it"
+  ],
+  "hp_dislocation": [
+   "car accident, my knee hit the dash and now my hip is stuck and I can't move my leg",
+   "got slammed in football, my leg is turned in and I can't stand, my hip is in agony"
+  ],
+  "kn_dislocation": [
+   "my knee went completely sideways when I got tackled and then popped back",
+   "knee bent the wrong way in a crash and now my foot is cold and numb"
+  ],
+  "kn_fx_plateau": [
+   "got hit by a car bumper on the knee and I can't walk on it",
+   "jumped off a wall, my knee is huge and looks crooked and I can't put any weight on it"
+  ],
+  "kn_fx_tubercle": [
+   "my 15 year old jumped at basketball, heard a pop under his kneecap and can't lift his leg",
+   "my son was dunking and something snapped below his knee, now he can't walk"
+  ],
+  "kn_septic": [
+   "my knee is hot and swollen and I have a fever",
+   "knee blew up after a cortisone shot, it's red hot and I can't bend it at all"
+  ],
+  "kn_tkr_infect": [
+   "my knee replacement is leaking pus",
+   "had my knee replaced three weeks ago, it's getting redder and hotter and I have chills"
+  ],
+  "sn_acs": [
+   "my shin is hard as a rock after a kick and the pain is getting worse every hour",
+   "did a huge hike and now my calf is super tight, foot tingles and the pain won't stop even lying down"
+  ],
+  "sn_tibfib_fx": [
+   "heard a crack in my shin when he slid into me and I can't stand on it",
+   "my lower leg is bent, bone is poking out"
+  ],
+  "sn_ali": [
+   "my foot went ice cold and white and it hurts like crazy",
+   "one leg suddenly turned pale and cold and I can't feel my toes"
+  ],
+  "an_septic": [
+   "ankle is hot and swollen and I have chills",
+   "my ankle got infected I think, it's red hot, hurts with the tiniest move and I feel awful"
+  ],
+  "nk_whip_nerve": [
+   "got rear ended yesterday and now my arm is tingling and my neck hurts",
+   "since the crash my neck is sore and my hand feels numb"
+  ],
+  "nk_cord_sudden": [
+   "my hands got clumsy and my legs are wobbly since yesterday and my neck hurts",
+   "neck pain and since this morning I can't feel anything below my chest"
+  ],
+  "nk_fracture": [
+   "dove into a shallow pool and my neck hurts really bad",
+   "fell down the stairs, my neck is killing me and I can't turn my head"
+  ],
+  "nk_fracture_old": [
+   "I'm 80 and I tripped and hit my forehead, now my neck hurts",
+   "mom is 76, had a small fall and has to hold her head up with her hands"
+  ],
+  "nk_carotid_tear": [
+   "sudden pain on one side of my neck and my eyelid is drooping",
+   "weird sharp pain up the side of my neck to my face and one pupil is smaller"
+  ],
+  "nk_vertebral_tear": [
+   "my chiropractor cracked my neck and now I'm dizzy and seeing double",
+   "sudden pain at the back of my neck like never before and the room is spinning and I can't walk straight"
+  ],
+  "nk_infection": [
+   "neck hurts more every day and night and I've got a fever and chills",
+   "I have diabetes, bad neck pain for a week with fever and now my arm is weak"
+  ],
+  "hd_jaw_out": [
+   "I yawned and my mouth is stuck open",
+   "my jaw popped out and I can't close my mouth"
+  ],
+  "nv_cord_fast": [
+   "my legs get weaker every day and I can't feel my belly",
+   "tight band around my chest and my legs feel heavy and I'm stumbling more each day"
+  ],
+  "nv_cord_centre": [
+   "fell and banged my chin and now both my hands are burning and weak",
+   "I fell on the ice, my arms are weak and I can't grip anything"
+  ],
+  "nv_cauda": [
+   "I can't feel it when I wipe and my back is killing me",
+   "bad sciatica in both legs and I've started peeing myself"
+  ],
+  "nv_gbs": [
+   "my feet started tingling on Monday and now my legs are so weak I can't climb stairs",
+   "had a stomach bug two weeks ago and the weakness is moving up my legs"
+  ],
+  "nv_stroke": [
+   "my husband's mouth is hanging on one side and he's talking funny",
+   "my left arm suddenly went dead and I can't find my words"
+  ],
+  "nv_cts_acute": [
+   "broke my wrist and my cast is so tight my fingers are numb",
+   "smashed my wrist this morning, my thumb and pointer are going numb and it hurts more and more"
+  ],
+  "nv_radial_arm": [
+   "fell asleep on my arm drunk and now I can't lift my hand",
+   "woke up with my wrist just hanging, my hand is limp"
+  ],
+  "nv_plexus_pull": [
+   "motorbike crash and my arm just hangs there, I can't move it",
+   "my shoulder got yanked in a wreck and I can't feel my whole arm"
+  ],
+  "nv_tos_artery": [
+   "my hand went white and cold and it's staying that way",
+   "fingers on one hand are turning black at the tips"
+  ],
+  "nv_facial": [
+   "half my face won't move since this morning",
+   "one side of my mouth is drooping and I can't shut my eye"
+  ],
+  "sh_dislocation_now": [
+   "my shoulder popped out and won't go back in",
+   "shoulder is out of the socket, it looks square"
+  ],
+  "sh_posterior_locked": [
+   "had a seizure last night and now my shoulder is stuck and I can't turn my arm out",
+   "got zapped by an outlet and my shoulder hurts like mad since then"
+  ],
+  "sh_sc_back": [
+   "took a hit to the shoulder in rugby, there's a dent by my breastbone and it's hard to swallow",
+   "my collarbone got shoved in and I can't breathe right"
+  ],
+  "sh_septic": [
+   "my shoulder is hot and swollen and I have a fever",
+   "had a shot in my shoulder last week and now it's red, burning hot and I can't move it"
+  ],
+  "sh_fx_hum_old": [
+   "mom fell and her upper arm is black and blue and she can't lift it at all",
+   "I'm 70, fell on my shoulder and it grinds when I move and hurts horribly"
+  ],
+  "sh_fx_hum_child": [
+   "my kid fell off the trampoline and her upper arm is swollen and she won't move it",
+   "my son threw a ball and felt a crack in his upper arm and now it's really sore"
+  ],
+  "sh_fx_scapula": [
+   "came off my motorbike and my shoulder blade hurts so bad I can hardly breathe",
+   "fell off a ladder flat on my back, awful pain on my shoulder blade"
+  ],
+  "sh_sc_infection": [
+   "there's a hot red lump where my collarbone meets my chest and I have a fever",
+   "lump at the top of my breastbone is growing, it's sore and I sweat at night"
+  ],
+  "gb_rhabdo": [
+   "did a crazy crossfit class and now my pee is brown",
+   "my arms are so swollen from pull ups two days ago I can't bend them and my pee looks like coke"
+  ],
+  "gb_heart_attack": [
+   "there's a heavy pressure on my chest and my left arm aches",
+   "my jaw and arm hurt and I'm all sweaty and feel sick"
+  ],
+  "gb_pericarditis": [
+   "sharp chest pain that gets better when I lean forward",
+   "chest hurts when I lie down, sitting up helps, and my heart keeps skipping"
+  ],
+  "gb_lung_clot": [
+   "suddenly can't catch my breath and it stabs when I breathe in",
+   "my calf is swollen and now my chest hurts"
+  ],
+  "gb_lung_collapse": [
+   "sudden sharp pain on the right side of my chest and I'm short of breath",
+   "I'm tall and skinny and got a sudden stab in my chest that won't go away, breathing is hard"
+  ],
+  "gb_ectopic": [
+   "positive pregnancy test and bad pain low on one side",
+   "my period is two weeks late and I've got strong cramps on the right and some bleeding"
+  ],
+  "gb_spleen": [
+   "got kneed in the left ribs yesterday and now I feel faint and my left shoulder tip hurts",
+   "I have mono and suddenly got a sharp pain under my left ribs"
+  ],
+  "gb_septic_joint": [
+   "one of my joints is hot, red and swollen and I have a fever",
+   "my thumb joint is burning hot and swollen and I'm shivering"
+  ],
+  "gb_gonococcal": [
+   "fever and my sore joints keep moving around, first the wrist and now the knee, and I have little blisters on my hands",
+   "slept with someone new and now my knee is swollen and I have chills"
+  ],
+  "gb_necro": [
+   "the skin on my leg is red and the pain is insane, it's spreading by the hour",
+   "small cut on my thigh and now the skin is turning purple with blisters and I feel awful"
+  ],
+  "gb_sepsis": [
+   "I have an infection and now I'm shaking like crazy, breathing fast and confused",
+   "my wife has a chest infection, she's hard to wake and her lips look blue"
+  ],
+  "gb_heart_infect": [
+   "I have an artificial heart valve and I've had a fever for a week",
+   "fever for two weeks, my back aches and I've got little dark spots on my fingers"
+  ],
+  "gb_bleeding_joint": [
+   "I have hemophilia and my knee is swelling up and feels tight",
+   "on blood thinners and my ankle blew up in a couple of hours, I didn't even hurt it"
+  ],
+  "gb_sickle": [
+   "I have sickle cell and my chest hurts and I can't breathe well",
+   "sickle cell, my usual pills aren't touching this pain and I have a fever"
+  ],
+  "gb_heat_stroke": [
+   "my buddy was running in the heat and he's talking nonsense and burning up",
+   "collapsed at a race in the sun, he's hot and doesn't know where he is"
+  ],
+  "gb_lowsodium": [
+   "finished a marathon, drank tons of water, now I'm throwing up with a pounding headache and feel confused",
+   "my friend drank loads during her ironman and now she's acting weird and puffy"
+  ],
+  "gb_preeclampsia": [
+   "I'm 34 weeks pregnant with a terrible headache and I see spots",
+   "8 months pregnant and my face and hands swelled up overnight and it hurts under my right ribs"
+  ]
+ },
+ "today": {
+  "el_bursa_infect": [
+   "the bump on my elbow is red, hot and really sore",
+   "scraped my elbow and now the tip is swollen with pus coming out"
+  ],
+  "el_radial_head": [
+   "fell on my hand and now my elbow won't go straight",
+   "landed on my palm snowboarding and the outside of my elbow hurts when I turn a doorknob"
+  ],
+  "el_biceps_tear": [
+   "felt a pop at my elbow deadlifting and my biceps moved up",
+   "was moving a couch, something snapped in the crease of my elbow and it's all bruised"
+  ],
+  "el_gout": [
+   "my elbow got red hot and swollen overnight",
+   "elbow blew up out of nowhere, it's hot and I can barely touch it"
+  ],
+  "el_olecranon_break": [
+   "smacked the point of my elbow on concrete and I can't straighten my arm",
+   "fell right on my elbow and there's a gap in the bone"
+  ],
+  "el_pulled": [
+   "I swung my toddler by the hands and now she won't use her arm",
+   "pulled my 2 year old up by the wrist and his arm is just hanging"
+  ],
+  "el_triceps_tear": [
+   "felt a snap above my elbow doing dips and can't push with that arm",
+   "something tore at the back of my elbow on bench and there's a dent"
+  ],
+  "wr_radius_break": [
+   "fell on my wrist and it looks bent",
+   "slipped on the ice, landed on my hand, can't use my wrist and it's really swollen"
+  ],
+  "wr_scaphoid": [
+   "fell on my hand two weeks ago and the thumb side of my wrist still hurts",
+   "there's a sore spot in the hollow by my thumb since I fell off my board"
+  ],
+  "wr_buckle": [
+   "my kid fell on his hand and is holding his wrist and won't let me touch it",
+   "daughter fell off her scooter and her wrist is sore right on the bone"
+  ],
+  "wr_triquetrum": [
+   "back of my wrist on the pinky side is swollen since I fell on it",
+   "fell with my hand bent under me and there's a sore bony spot on the back of my wrist"
+  ],
+  "wr_boxer": [
+   "punched a wall and my knuckle has sunk in",
+   "hit the heavy bag wrong and my pinky knuckle is swollen and the finger crosses over"
+  ],
+  "wr_finger_break": [
+   "jammed my finger playing basketball and it's crooked",
+   "dropped a plate on my finger and I can't bend it and it's swollen on the bone"
+  ],
+  "wr_thumb_break": [
+   "fell skiing on my thumb and the base is swollen and I can't pinch",
+   "punched with my thumb inside my fist and it's bent and swollen now"
+  ],
+  "wr_tip_crush": [
+   "slammed my fingertip in the car door and the nail is black and throbbing",
+   "hit my finger with a hammer and the nail is hanging off"
+  ],
+  "lb_compress": [
+   "I'm 74 with osteoporosis and got sudden back pain lifting the laundry",
+   "been on prednisone for a year and my back suddenly hurts right on the bone"
+  ],
+  "lb_pilonidal": [
+   "I've got a hot painful lump at the top of my butt crack",
+   "there's a little hole above my butt crack that leaks pus"
+  ],
+  "lb_tumour": [
+   "I had breast cancer five years ago and now I have new back pain that's getting worse",
+   "my back hurts all night no matter how I lie and I've lost 20 pounds without trying"
+  ],
+  "up_ribfrac": [
+   "fell on the edge of the tub and it stabs in my ribs when I breathe or laugh",
+   "got elbowed in the ribs at hockey and felt a crack"
+  ],
+  "up_pectear": [
+   "felt something rip in my chest on bench press and now it's bruised",
+   "my pec tore on the last rep and there's a dent near my armpit"
+  ],
+  "up_compress": [
+   "I have osteoporosis and got sudden pain in my upper back after sneezing",
+   "mom has thin bones, she slipped a little and now the middle of her back really hurts when she stands"
+  ],
+  "up_tumour": [
+   "had lung cancer and now my ribs hurt all the time",
+   "pain in my upper back wakes me every night, it's been getting worse for weeks and I'm losing weight"
+  ],
+  "up_sternum": [
+   "seat belt got me in the crash and my breastbone really hurts",
+   "took a hard hit to the middle of my chest and it clicks when I breathe"
+  ],
+  "lb_kidinf": [
+   "it burns when I pee and now my side hurts and I've got chills",
+   "pain in my left kidney and a fever since last night"
+  ],
+  "th_dead_leg_bad": [
+   "took a knee to the thigh and it's hugely swollen and I can't bend my knee",
+   "I'm on blood thinners and got a hard knock on my thigh, it's getting bigger"
+  ],
+  "th_atypical": [
+   "been taking fosamax for eight years and my thigh started aching",
+   "I get prolia shots and now both my thighs hurt when I stand"
+  ],
+  "th_dvt": [
+   "my whole left leg is swollen and heavy since the long flight",
+   "one thigh is swollen and warm and I had surgery two weeks ago"
+  ],
+  "hp_troch_break": [
+   "fell on the side of my hip and the bony bit is so sore I limp",
+   "landed on my hip on the ice and it hurts in my groin every step"
+  ],
+  "be_divert": [
+   "pain low on the left side of my belly for two days and a fever",
+   "my lower left belly is sore when I press it and there was blood when I pooped"
+  ],
+  "be_pid": [
+   "low belly ache on both sides and smelly discharge",
+   "sex hurts deep inside and I'm bleeding between periods"
+  ],
+  "ft_dia_ulcer": [
+   "I'm diabetic and there's an open sore under my foot",
+   "found a hole in the bottom of my foot that I can't even feel"
+  ],
+  "ft_rest_pain": [
+   "my foot hurts at night and I have to hang it out of the bed",
+   "sore on my toe that won't heal and my foot is always cold"
+  ],
+  "ft_lisfranc": [
+   "twisted my foot and there's a bruise under the arch",
+   "dropped a dumbbell on the top of my foot and I can't stand on my toes"
+  ],
+  "ft_fifth_base": [
+   "rolled my foot and the bone on the outside is really sore",
+   "heard a crack on the outer side of my foot when I twisted it"
+  ],
+  "hd_gca": [
+   "I'm 72 and my temple hurts and my jaw aches when I chew",
+   "sore scalp when I brush my hair and a new headache, I'm 68"
+  ],
+  "hd_brain_tumour": [
+   "wake up with a headache and puke most mornings for weeks",
+   "my headaches keep getting worse over the last month and my left leg is getting weak"
+  ],
+  "hd_concussion_new": [
+   "got my bell rung at hockey yesterday and I feel foggy",
+   "banged my head and now I'm dizzy and lights bother me"
+  ],
+  "nv_femoral": [
+   "the front of my thigh is numb and my knee keeps buckling",
+   "my knee gives out on the stairs and I can't feel the front of my leg"
+  ],
+  "nv_amyotrophy": [
+   "had terrible pain in my thigh and now that leg is skinny and weak",
+   "I'm diabetic, my thigh hurts like crazy and it's getting weaker every week"
+  ],
+  "nv_fibular": [
+   "my foot slaps on the ground when I walk since I sat cross legged",
+   "can't pull my toes up and the top of my foot is numb"
+  ],
+  "wr_flexor_off": [
+   "grabbed a guy's jersey and now I can't bend the tip of my ring finger",
+   "cut my palm with a knife and one finger won't bend"
+  ],
+  "wr_cppd": [
+   "my wrist got hot, red and swollen overnight",
+   "one knuckle is suddenly red, hot and huge and I didn't do anything"
+  ],
+  "sh_crystal": [
+   "my shoulder is suddenly hot and swollen, never had this before",
+   "woke up with a big swollen shoulder and a bruise and I didn't fall"
+  ],
+  "wr_finger_out": [
+   "my finger got knocked sideways catching a ball",
+   "my finger popped out of joint and I pulled it back in"
+  ],
+  "wr_calcific": [
+   "hot red spot on my wrist that came out of nowhere yesterday, super sore",
+   "my wrist is so sore and red today, I can't touch it, no injury"
+  ],
+  "hp_adductor_rupture": [
+   "felt a pop in my groin playing soccer and my inner thigh is all purple",
+   "my groin snapped and there's a lump, I can't squeeze my legs together"
+  ],
+  "hp_neck_stress": [
+   "marathon training and I have a deep ache in my groin every time I land",
+   "groin hurts when I run and now also when I walk, I haven't had a period in months"
+  ],
+  "hp_pubic_stress": [
+   "upped my mileage and now there's a sore spot right on my pubic bone",
+   "pubic bone hurts when I run and when I stand on one leg"
+  ],
+  "hp_crack_hidden": [
+   "I have osteoporosis and my groin hurts with every step",
+   "x-ray said my hip is fine but since my fall I still can't walk without pain"
+  ],
+  "hp_ramus_break": [
+   "my mom is 82, she slipped and her groin hurts when she rolls over in bed",
+   "had a small fall, now it hurts at my pubic bone when I get up"
+  ],
+  "hp_synovitis_child": [
+   "my 4 year old had a cold and now he's limping",
+   "my son woke up limping and says his hip hurts"
+  ],
+  "hp_symphysis_split": [
+   "gave birth last week and my pubic bone hurts so much I can't lift my legs",
+   "heard a crack when the baby came and now walking is torture"
+  ],
+  "hp_avulsion_front": [
+   "my 14 year old was sprinting and felt a pop at the front of his hip",
+   "my son kicked a ball, something popped in his hip and he can't lift his knee"
+  ],
+  "hp_avulsion_sitbone": [
+   "my daughter did the splits and felt a pop under her butt and can't sit",
+   "16, was hurdling and something popped at my sit bone"
+  ],
+  "hp_bone_spread": [
+   "I have prostate cancer and my hip started hurting",
+   "my hip aches deep in the bone every night, worse each week, I had cancer before"
+  ],
+  "th_ham_strain3": [
+   "my hamstring popped sprinting and the back of my leg is black and blue",
+   "pulled my hamstring so bad there's a dent and I can hardly walk"
+  ],
+  "th_ham_avulsion": [
+   "slipped into the splits and something popped right under my butt, huge bruise",
+   "waterskiing, hamstring ripped off at the top, I can't pull my heel back"
+  ],
+  "kn_men_locked": [
+   "my knee is stuck bent and I can't straighten it",
+   "knee locked up after a squat and won't unlock"
+  ],
+  "kn_pat_disloc": [
+   "my kneecap slid out to the side and went back in",
+   "kneecap popped out dancing and now my knee is a balloon"
+  ],
+  "kn_pat_ten_tear": [
+   "landed a jump, heard a pop under my kneecap and can't straighten my leg",
+   "my kneecap moved up and I can't lift my leg straight"
+  ],
+  "kn_quad_ten_tear": [
+   "missed a stair, felt a pop above my knee and I can't lift my leg",
+   "there's a dent above my kneecap and my knee gives way every step"
+  ],
+  "kn_mcl_3": [
+   "got hit on the outside of my knee, it popped and now it wobbles sideways",
+   "my knee opens up to the side when I step since the tackle"
+  ],
+  "kn_acl_new": [
+   "planted my foot, my knee popped and it swelled up in an hour",
+   "knee gave out when I turned playing soccer and it's really swollen now"
+  ],
+  "kn_plc": [
+   "took a hit to the front of my knee and now it bends backwards when I walk",
+   "outside back of my knee hurts since the crash and it buckles out"
+  ],
+  "kn_fx_patella": [
+   "fell straight on my kneecap and I can't lift my leg",
+   "smashed my kneecap on the curb and I can feel a gap in it"
+  ],
+  "kn_burs_sept": [
+   "my kneecap is swollen, red and hot after kneeling on gravel",
+   "scraped my knee last week and now it's puffy, hot and the redness is spreading"
+  ],
+  "kn_baker_burst": [
+   "felt like water running down my calf and now it's swollen",
+   "had a lump behind my knee, it's gone and now my calf is really sore and fat"
+  ],
+  "kn_gout": [
+   "woke up with my knee hot, swollen and red",
+   "my knee swelled up overnight and is so sore I can't have the sheet on it"
+  ],
+  "kn_cppd": [
+   "I'm 77 and my knee got hot and fat in one day",
+   "mom's knee suddenly puffed up and is warm, she can't bend it"
+  ],
+  "sn_calf_tear": [
+   "felt like someone kicked me in the calf playing tennis and now it's bruised",
+   "heard a snap in my calf and I can't push off"
+  ],
+  "sn_dvt": [
+   "one calf is swollen and sore and I just got off a 12 hour flight",
+   "my right calf is bigger than the left and it's warm"
+  ],
+  "an_sprain_severe": [
+   "rolled my ankle, heard a pop and it's the size of a grapefruit",
+   "twisted my ankle bad, can't take a single step"
+  ],
+  "an_ach_rupture": [
+   "thought someone kicked me in the heel but nobody was there and now I can't push off",
+   "my achilles snapped playing squash"
+  ],
+  "an_fracture": [
+   "twisted my ankle and heard a crack, can't walk on it",
+   "fell off a curb, my ankle bone is so sore and swollen I can't stand on it"
+  ],
+  "ft_gout": [
+   "woke up and my big toe is red, hot and on fire",
+   "my big toe joint is so sore I can't even have a sock on it"
+  ],
+  "ft_charcot": [
+   "one foot is swollen and hot but it doesn't really hurt, I'm diabetic",
+   "my foot is changing shape and it's red, I have numb feet"
+  ],
+  "sn_plantaris": [
+   "something snapped in my calf like I got hit by a rock",
+   "sudden pop in my calf running for the bus and now it's swelling"
+  ],
+  "sn_svt": [
+   "there's a hard red sore rope under the skin of my calf",
+   "a vein on my leg is red, hard and sore"
+  ],
+  "sn_cellulitis": [
+   "the skin on my shin is red and hot and it's spreading",
+   "red streaks going up my leg from a bug bite"
+  ],
+  "sn_baker_burst": [
+   "lump behind my knee burst and my calf is swollen",
+   "my calf blew up suddenly and I had a swollen knee for weeks"
+  ],
+  "sn_osteomyelitis": [
+   "deep pain in my shin bone day and night, I had surgery there",
+   "the wound on my shin won't close and the bone aches all the time"
+  ],
+  "an_ach_drug": [
+   "taking cipro and my achilles is killing me",
+   "both my heel tendons got sore after an antibiotic"
+  ],
+  "an_tibant_rupture": [
+   "my foot slaps down when I walk and there's a lump on the front of my ankle",
+   "felt a pop in front of my ankle and I can't lift my foot properly"
+  ],
+  "an_gout": [
+   "my ankle got red hot and swollen overnight for no reason",
+   "ankle is suddenly swollen and so sore I can't walk, never had this before"
+  ],
+  "an_growthplate": [
+   "my 11 year old rolled her ankle and won't stand on it",
+   "my son twisted his ankle and the bone is really sore and swollen"
+  ],
+  "nk_cord_slow": [
+   "I've been dropping things and can't do up my buttons and my legs feel stiff",
+   "get a zap down my spine when I look down and I walk like I'm drunk"
+  ],
+  "nk_cancer": [
+   "had cancer two years ago and now my neck hurts all night",
+   "my neck pain gets worse every week, I've lost weight and I don't know why"
+  ],
+  "nk_longus_calc": [
+   "my neck is stiff since yesterday and it hurts to swallow",
+   "can't turn my head and swallowing kills"
+  ],
+  "nk_crowned": [
+   "neck suddenly super stiff and sore, I have a bit of a fever, I'm 75",
+   "woke up and couldn't move my neck at all, and I get gout"
+  ],
+  "nk_child_lock": [
+   "my daughter had a sore throat and now her head is stuck to one side",
+   "my kid woke up with his neck twisted and cries if I move it"
+  ],
+  "hd_vest_neuritis": [
+   "the room has been spinning for two days and I keep throwing up",
+   "everything spins even lying still and I went deaf in one ear"
+  ],
+  "nv_shingles": [
+   "there's a strip of blisters around my ribs on one side and it burns",
+   "rash with little blisters on one side of my back, stings like crazy"
+  ],
+  "nv_myelopathy": [
+   "my hands are clumsy, I can't pick up coins, and my walking is off",
+   "numb fingers on both hands and my legs feel heavy and stiff"
+  ],
+  "nv_l5_drop": [
+   "had sciatica and now my foot drags",
+   "can't walk on my heel and my big toe won't lift"
+  ],
+  "nv_tos_vein": [
+   "my arm swelled up and turned blue after a big pull day",
+   "my right arm is swollen and purple and heavy since painting the ceiling"
+  ],
+  "nv_vasculitis": [
+   "my foot dropped and now a week later my hand is getting weak too",
+   "my foot went limp last month and now my wrist, and there are purple spots on my skin"
+  ],
+  "sh_cuff_full_injury": [
+   "fell on my shoulder and now I can't lift my arm",
+   "dog yanked the leash, something popped in my shoulder and my arm just drops"
+  ],
+  "sh_fx_clav_child": [
+   "my little boy fell off the couch and won't lift his arm, there's a bump on his collarbone",
+   "my toddler cries when I pick him up under the arms since he fell"
+  ],
+  "sh_fx_clav_adult": [
+   "went over the handlebars and there's a bump on my collarbone",
+   "fell on my shoulder and my collarbone crunches"
+  ],
+  "sh_fx_tuberosity": [
+   "fell on my shoulder a week ago and still can't raise my arm",
+   "slipped and landed on my shoulder, bruise all down my arm"
+  ],
+  "sh_pec_rupture": [
+   "heard a pop in my armpit benching and there's a big bruise on my arm",
+   "ripped my pec, my chest looks lopsided now"
+  ],
+  "gb_reactive": [
+   "had the runs two weeks ago and now my knee and ankle are swollen",
+   "my eye is red, it burns when I pee and my knee is swollen"
+  ],
+  "gb_gout_many": [
+   "my toe, ankle and wrist are all hot and swollen",
+   "my gout is back in three joints at once"
+  ],
+  "gb_cppd_many": [
+   "my knees and wrists keep swelling up and getting hot, I'm 80",
+   "both my wrists got hot and swollen today, dad is 79 and his knee did the same"
+  ],
+  "gb_myasthenia": [
+   "my eyelid droops by the evening and I see double",
+   "my arms and jaw get weak when I use them and it's better after a rest"
+  ],
+  "gb_angina": [
+   "my chest gets tight when I walk uphill and it goes away when I stop",
+   "I get pressure in my chest on the treadmill, fine once I rest"
+  ],
+  "gb_pleurisy": [
+   "it stabs in my chest every time I breathe in and I'm coughing up yellow stuff",
+   "fever and cough and a sharp pain in my side when I take a deep breath"
+  ],
+  "gb_bone_infect": [
+   "had a foot wound for months and now the bone under it aches day and night",
+   "my kid had a fever and now one spot on his leg bone is really sore"
+  ],
+  "gb_bone_mets": [
+   "my cancer was in remission but now my bones hurt",
+   "I have a deep ache in my upper arm bone every night, I had kidney cancer"
+  ],
+  "gb_leukaemia": [
+   "my daughter has bruises everywhere, is so pale and her legs hurt at night",
+   "tiny red dots on my skin, bruises for no reason and I'm exhausted"
+  ],
+  "gb_heat_exhaust": [
+   "mowed the lawn in the heat and now I'm dizzy and feel sick",
+   "headache, cramps and super sweaty after soccer practice in the sun"
+  ]
+ },
+ "harmless": [
+  "my legs are sore after leg day",
+  "calves are tight after yesterday's run",
+  "my chest is sore from bench press",
+  "I want to do my first pull up",
+  "shoulders ache a bit after painting the fence",
+  "stiff neck from sleeping funny",
+  "my lower back gets tired when I stand all day",
+  "my quads are on fire after squats",
+  "knees crack when I squat but it doesn't hurt",
+  "I have a knot in my upper back",
+  "my hamstrings are really tight",
+  "sore forearms after rock climbing",
+  "feet ache after a long shift",
+  "I want to run 5k without stopping",
+  "my abs are sore from planks",
+  "my glutes are killing me after hip thrusts",
+  "neck gets stiff at my desk",
+  "my wrists ache when I type all day",
+  "I can't touch my toes",
+  "my hips feel tight when I sit a lot",
+  "bit of a tight chest muscle after pushups",
+  "my heel hurts for the first few steps in the morning",
+  "outside of my elbow is sore after tennis",
+  "my shin is a bit sore after running on the road",
+  "I roll my ankles easily",
+  "how do I get stronger arms",
+  "I'd like to lose 10 pounds by summer",
+  "I'm out of breath after climbing stairs, need to get fitter",
+  "I get winded when I run fast",
+  "want better posture",
+  "my shoulder clicks when I raise my arm",
+  "knee is a little sore after a long hike",
+  "my back is stiff in the morning and loosens up",
+  "my thumb is sore from texting",
+  "tight calves when I wear heels",
+  "trying to get back into the gym after a break",
+  "my arms were shaking after the last set",
+  "I sweat a lot when I train",
+  "my heart was pounding after sprints, felt great",
+  "legs felt heavy on my run today",
+  "my hand falls asleep when I sleep on it but wakes right up",
+  "my foot goes to sleep when I sit cross legged",
+  "upper back hurts after gaming all night",
+  "I pulled my hamstring a year ago and it's fine now",
+  "my jaw is a bit tight when I'm stressed",
+  "I get a little headache when I look at screens too long",
+  "sore throat last week but I'm better now",
+  "my traps are always tight",
+  "I want to be able to do the splits",
+  "can I train with sore muscles",
+  "my knee aches when it rains",
+  "I'm 65 and want to stay strong",
+  "I'm pregnant and want safe exercises",
+  "had a baby last year and want my core back",
+  "my lower back is sore after gardening",
+  "my elbow is achy after pull ups",
+  "side stitch when I run",
+  "I have flat feet",
+  "I have a bunion that rubs in my shoes",
+  "my ankle feels weak since an old sprain",
+  "my big toe is stiff",
+  "the bottom of my foot is sore after standing",
+  "tight hip flexors",
+  "my neck cracks when I turn it",
+  "I want to deadlift twice my body weight",
+  "my back feels tight after deadlifts",
+  "my legs are tired",
+  "my shoulder is sore when I sleep on it",
+  "a bit sore between the shoulder blades from sitting",
+  "I dropped my gym membership and want to train at home",
+  "my hands get callused from the bar",
+  "I bruised my shin on a box jump, it's fine",
+  "bumped my knee on the table, small bruise",
+  "my balance is bad on one leg",
+  "I want to throw harder",
+  "my biceps are pumped and tight",
+  "I slept badly and feel stiff",
+  "feeling lazy this week",
+  "my grip is weak on deadlifts",
+  "sore ribs from laughing so hard yesterday",
+  "my core is weak",
+  "I want to swim faster",
+  "my calves cramp at night sometimes",
+  "got a cramp in my foot in the pool",
+  "the inside of my knee is a bit sore after cycling",
+  "my IT band feels tight",
+  "I sit all day and my butt goes numb on the chair",
+  "my knees feel weak going downhill",
+  "my foot arch gets tired",
+  "I stretch every day but I'm still stiff",
+  "I had surgery on my knee ten years ago and it feels good",
+  "my shoulders round forward",
+  "I want to jump higher",
+  "my wrists hurt a bit in pushups",
+  "I get sore under my kneecap on stairs",
+  "my back is tight on the left side",
+  "my hip clicks when I do leg raises",
+  "I felt a good stretch in my groin",
+  "my groin is a bit tight after skating",
+  "I pulled something small in my calf, it's just a bit sore",
+  "my neck is tight after a long drive",
+  "my muscles are stiff after two days, is that normal",
+  "I can't do a pushup yet",
+  "I can't sleep because my legs are restless",
+  "I have to pee a lot when I drink water",
+  "I want to feel less tired",
+  "my hands are cold in winter",
+  "my feet get cold at night",
+  "I have a headache after no coffee",
+  "I'm hungry all the time when I train",
+  "it burns when I do lateral raises",
+  "my muscles burn at the end of a set",
+  "my thighs rub when I run",
+  "I got a blister from new shoes",
+  "my skin is dry on my elbows",
+  "my shoulder feels loose but never popped out",
+  "my knee popped but it doesn't hurt",
+  "my back popped when I stretched and it felt good",
+  "I heard my toes crack",
+  "my fingers are stiff when it's cold",
+  "I'm dead after that workout",
+  "that class killed me",
+  "I nearly died on the assault bike, loved it",
+  "my trainer is trying to kill me with lunges",
+  "my arms feel like jelly after climbing",
+  "I was a bit dizzy when I stood up too fast once",
+  "I feel stronger this week",
+  "my tailbone is sore from the bike seat",
+  "sore butt from cycling",
+  "my upper arm is sore from the flu shot",
+  "my kid wants to train with me",
+  "my dad is 70 and wants to walk more",
+  "my mom has weak legs and wants to get stronger",
+  "my son plays soccer and has tight hamstrings",
+  "my wife and I want to start running",
+  "I ate too much and feel bloated",
+  "my period makes my low back ache a little",
+  "I get stiff hips after a flight",
+  "I sprained my wrist last year and it still feels a bit stiff",
+  "rest day, everything feels fine",
+  "my back gets sweaty and tight when I drive",
+  "I fell in love with kettlebells",
+  "broke my running record today",
+  "the ice bath was freezing and my legs went red",
+  "I lift with my wife twice a week",
+  "my forearms get rock hard and pumped when I climb, it's gone in ten minutes",
+  "I was winded after the hockey shift but fine now",
+  "my new shoes hurt my little toe",
+  "I crashed on the couch after training",
+  "my leg press went up and my knees feel great"
+ ]
+}

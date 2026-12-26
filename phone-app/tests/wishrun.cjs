@@ -1,0 +1,3 @@
+// The first results of the goal search for every typed wish. SITE=<copy>
+const run=require('./run.cjs'),{seed,rec}=require('./h.cjs'),W=require(process.env.LIST||"./wishes.cjs");module.exports=async(more=[])=>{let out;const e=await run(async p=>{await seed(p,{rec:rec([])});out=await p.evaluate(l=>l.map(w=>[w,window.__A.goals.find(w).slice(0,4).map(g=>g.id)]),[...(Array.isArray(W)?W:W.WISHES),...more])});if(e.length)console.log('errors',e);return out};
+if(require.main===module)module.exports(process.argv.slice(2)).then(o=>console.log(o.map(([w,l])=>`${w.padEnd(26)} ${l.join(' ')||'(nothing)'}`).join('\n')));

@@ -28,3 +28,6 @@ Work like a graphics studio: make the change, take pictures of the whole body, a
 - barbell bench: hooks or posts for the bar would help; the rear leg of a raised backrest does not reach it.
 - `pose.deep` (how far deep muscles shine through) must keep working for the new moves.
 Look at all 141 moves once at the end (start and end pose, small) and repair what the scene does wrong.
+
+## Degrees for the exercise player (added later, ready to use)
+`./phys/effort.js` sets `window.EFFORT = { push_up: '986|42…', … }` for all 141 moves: one digit 0–9 per muscle, first for `STAGE.says(id).main` in its order, after the `|` for `.help` in its order. Copy it into the site, load it before `stage.js`, and light the muscles with it (`V.heat = { part: digit / 9 }`). Stretch moves (`act: 'stretch'`) keep their own stretch colour. Fall back to today's main/help sets when a move has no line. Legend words: "leads", "helps". It is an estimate: no numbers or percent on the screen.

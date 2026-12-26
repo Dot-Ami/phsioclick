@@ -20,7 +20,7 @@
 [
 "m.neckturn",
 2,
-1.0
+1
 ],
 [
 "m.thorrot",
@@ -34,6 +34,12 @@
 ]
 ],
 "sign": "Chin nearly over the shoulder on both sides, same left and right",
+"line": {
+"m.neckturn": {
+"v": 70,
+"is": 1
+}
+},
 "weeks": [
 2,
 12
@@ -46,7 +52,18 @@
 "ex": [
 "head_turns",
 "chin_tuck"
+],
+"main": [
+"head_turns"
+],
+"amt": {
+"head_turns": [
+1,
+10,
+10
 ]
+},
+"per": 3
 },
 {
 "n": "Longer",
@@ -56,7 +73,17 @@
 "neck_tilt",
 "head_turns",
 "open_book"
+],
+"main": [
+"neck_tilt"
+],
+"amt": {
+"neck_tilt": [
+3,
+30,
+30
 ]
+}
 },
 {
 "n": "Keep it",
@@ -66,14 +93,20 @@
 "chin_tuck",
 "band_row",
 "head_turns"
-]
+],
+"main": [
+"head_turns"
+],
+"way": {
+"head_turns": "At the end of the turn, push lightly against your hand for 5 seconds"
+}
 }
 ],
 "dose": "Little and often, 2 to 5 minutes, 2 to 3 times a day",
 "mistakes": [
 "Pulling the head round with the hand",
 "Rolling the head backward in circles",
-"Going on when I get dizzy or the arm tingles"
+"Going on when you get dizzy or the arm tingles"
 ],
 "stirs": [
 [
@@ -117,7 +150,7 @@
 [
 "m.thorext",
 2,
-1.0
+1
 ],
 [
 "s.trunkext",
@@ -149,7 +182,11 @@
 "roll_upper_back",
 "cat_camel",
 "open_book"
-]
+],
+"main": [],
+"do": "Lie on your back",
+"like": [],
+"wk": 7
 },
 {
 "n": "Lift",
@@ -159,7 +196,17 @@
 "cobra",
 "prone_y",
 "prone_t"
+],
+"main": [
+"cobra"
+],
+"amt": {
+"cobra": [
+3,
+10,
+10
 ]
+}
 },
 {
 "n": "Load",
@@ -169,13 +216,14 @@
 "back_extension",
 "overhead_press",
 "face_pull"
-]
+],
+"main": "all"
 }
 ],
 "dose": "Loosen daily, strengthen 3 times a week",
 "mistakes": [
 "Bending only from the low back",
-"Crunching hard when I have thin bones",
+"Crunching hard with thin bones",
 "Blaming posture for all pain"
 ],
 "stirs": [
@@ -223,7 +271,7 @@
 [
 "m.thorrot",
 3,
-1.0
+1
 ],
 [
 "m.thorext",
@@ -237,6 +285,12 @@
 ]
 ],
 "sign": "Seated turn of about 50 degrees or more on both sides, arms crossed",
+"line": {
+"m.thorrot": {
+"v": 50,
+"is": 1
+}
+},
 "weeks": [
 3,
 12
@@ -249,7 +303,17 @@
 "ex": [
 "open_book",
 "cat_camel"
+],
+"main": [
+"open_book"
+],
+"amt": {
+"open_book": [
+1,
+8,
+10
 ]
+}
 },
 {
 "n": "On hands and knees",
@@ -258,7 +322,17 @@
 "ex": [
 "thread_needle",
 "open_book"
+],
+"main": [
+"thread_needle"
+],
+"amt": {
+"thread_needle": [
+1,
+8,
+10
 ]
+}
 },
 {
 "n": "Use it",
@@ -268,7 +342,17 @@
 "pallof_press",
 "lunge",
 "side_bend"
+],
+"main": [
+"pallof_press"
+],
+"amt": {
+"pallof_press": [
+3,
+10,
+10
 ]
+}
 }
 ],
 "dose": "5 days a week, 5 minutes",
@@ -318,7 +402,7 @@
 [
 "m.hamstring",
 2,
-1.0
+1
 ],
 [
 "m.lumbar",
@@ -337,6 +421,12 @@
 ]
 ],
 "sign": "Fingers on the toes, knees straight, no bounce",
+"line": {
+"m.lumbar": {
+"v": 2,
+"is": 1
+}
+},
 "weeks": [
 4,
 16
@@ -349,7 +439,17 @@
 "ex": [
 "hamstring_stretch",
 "knee_hug"
+],
+"main": [
+"hamstring_stretch"
+],
+"amt": {
+"hamstring_stretch": [
+3,
+45,
+45
 ]
+}
 },
 {
 "n": "Hinge loaded",
@@ -358,7 +458,17 @@
 "ex": [
 "romanian_deadlift",
 "down_dog"
+],
+"main": [
+"romanian_deadlift"
+],
+"amt": {
+"romanian_deadlift": [
+3,
+10,
+10
 ]
+}
 },
 {
 "n": "Reach",
@@ -368,7 +478,17 @@
 "hamstring_stretch",
 "down_dog",
 "childs_pose"
+],
+"main": [
+"hamstring_stretch"
+],
+"amt": {
+"hamstring_stretch": [
+3,
+60,
+60
 ]
+}
 }
 ],
 "dose": "5 to 7 days a week, 30 to 60 seconds a hold, up to about 10 minutes a week in all",
@@ -431,7 +551,7 @@
 [
 "m.hamstring",
 4,
-1.0
+1
 ],
 [
 "m.lumbar",
@@ -450,6 +570,11 @@
 ]
 ],
 "sign": "Both palms down with straight knees, held for 10 seconds",
+"line": {
+"m.lumbar": {
+"v": -15
+}
+},
 "weeks": [
 10,
 52
@@ -462,7 +587,17 @@
 "ex": [
 "hamstring_stretch",
 "down_dog"
+],
+"main": [
+"hamstring_stretch"
+],
+"amt": {
+"hamstring_stretch": [
+4,
+60,
+60
 ]
+}
 },
 {
 "n": "Loaded",
@@ -471,7 +606,20 @@
 "ex": [
 "romanian_deadlift",
 "single_leg_deadlift"
+],
+"main": [
+"romanian_deadlift"
+],
+"amt": {
+"romanian_deadlift": [
+3,
+8,
+8
 ]
+},
+"way": {
+"romanian_deadlift": "Standing on a box or step, light weight, slow"
+}
 },
 {
 "n": "Reach further",
@@ -481,7 +629,23 @@
 "down_dog",
 "hamstring_stretch",
 "butterfly_stretch"
+],
+"main": [
+"down_dog",
+"hamstring_stretch"
+],
+"amt": {
+"down_dog": [
+3,
+60,
+60
+],
+"hamstring_stretch": [
+3,
+60,
+60
 ]
+}
 }
 ],
 "dose": "5 to 7 days a week, 30 to 60 seconds a hold, up to about 10 minutes a week in all",
@@ -538,7 +702,7 @@
 [
 "m.hipflex",
 2,
-1.0
+1
 ],
 [
 "m.hipin",
@@ -552,6 +716,11 @@
 ]
 ],
 "sign": "Knee to the chest with the other leg flat, no pinch in the groin",
+"line": {
+"m.hipflex": {
+"v": 120
+}
+},
 "weeks": [
 3,
 14
@@ -565,7 +734,17 @@
 "knee_hug",
 "rock_back",
 "childs_pose"
+],
+"main": [
+"knee_hug"
+],
+"amt": {
+"knee_hug": [
+3,
+30,
+30
 ]
+}
 },
 {
 "n": "Turn and bend",
@@ -574,7 +753,23 @@
 "ex": [
 "figure_four_stretch",
 "hip_90_90"
+],
+"main": [
+"figure_four_stretch",
+"hip_90_90"
+],
+"amt": {
+"figure_four_stretch": [
+3,
+45,
+45
+],
+"hip_90_90": [
+3,
+45,
+45
 ]
+}
 },
 {
 "n": "Use it",
@@ -583,7 +778,17 @@
 "ex": [
 "deep_squat_hold",
 "goblet_squat"
+],
+"main": [
+"deep_squat_hold"
+],
+"amt": {
+"deep_squat_hold": [
+3,
+60,
+60
 ]
+}
 }
 ],
 "dose": "5 to 7 days a week, 30 to 60 seconds a hold, up to about 10 minutes a week in all",
@@ -639,7 +844,7 @@
 [
 "m.hipext",
 2,
-1.0
+1
 ],
 [
 "m.quad",
@@ -653,6 +858,12 @@
 ]
 ],
 "sign": "Lying at the edge of the bed the thigh drops below level with the back flat",
+"line": {
+"m.hipext": {
+"v": 5,
+"is": 1
+}
+},
 "weeks": [
 3,
 12
@@ -665,7 +876,17 @@
 "ex": [
 "hip_flexor_stretch",
 "glute_bridge"
+],
+"main": [
+"hip_flexor_stretch"
+],
+"amt": {
+"hip_flexor_stretch": [
+3,
+45,
+45
 ]
+}
 },
 {
 "n": "Longer",
@@ -674,7 +895,23 @@
 "ex": [
 "couch_stretch",
 "hip_flexor_stretch"
+],
+"main": [
+"couch_stretch",
+"hip_flexor_stretch"
+],
+"amt": {
+"couch_stretch": [
+3,
+60,
+60
+],
+"hip_flexor_stretch": [
+3,
+60,
+60
 ]
+}
 },
 {
 "n": "Use it",
@@ -683,7 +920,17 @@
 "ex": [
 "rear_foot_split_squat",
 "hip_thrust"
+],
+"main": [
+"rear_foot_split_squat"
+],
+"amt": {
+"rear_foot_split_squat": [
+3,
+10,
+10
 ]
+}
 }
 ],
 "dose": "5 to 7 days a week, 30 to 60 seconds a hold, up to about 10 minutes a week in all",
@@ -742,7 +989,7 @@
 [
 "m.hipin",
 2,
-1.0
+1
 ],
 [
 "m.hipout",
@@ -756,6 +1003,12 @@
 ]
 ],
 "sign": "Sitting, the foot swings out about 35 degrees on both sides",
+"line": {
+"m.hipin": {
+"v": 35,
+"is": 1
+}
+},
 "weeks": [
 4,
 16
@@ -768,7 +1021,13 @@
 "ex": [
 "hip_90_90",
 "rock_back"
-]
+],
+"main": [
+"hip_90_90"
+],
+"way": {
+"hip_90_90": "Move slowly from side to side"
+}
 },
 {
 "n": "Hold and push",
@@ -777,7 +1036,13 @@
 "ex": [
 "hip_90_90",
 "figure_four_stretch"
-]
+],
+"main": [
+"hip_90_90"
+],
+"way": {
+"hip_90_90": "Push into the floor for 10 seconds, 5 times"
+}
 },
 {
 "n": "Use it",
@@ -786,7 +1051,17 @@
 "ex": [
 "cossack_squat",
 "single_leg_deadlift"
+],
+"main": [
+"cossack_squat"
+],
+"amt": {
+"cossack_squat": [
+3,
+8,
+8
 ]
+}
 }
 ],
 "dose": "5 days a week, 5 minutes",
@@ -845,7 +1120,7 @@
 [
 "m.hipout",
 3,
-1.0
+1
 ],
 [
 "m.hipflex",
@@ -876,7 +1151,13 @@
 "ex": [
 "butterfly_stretch",
 "figure_four_stretch"
-]
+],
+"main": [],
+"do": "Sit cross-legged",
+"like": [
+"butterfly_stretch"
+],
+"wk": 7
 },
 {
 "n": "Lower seat",
@@ -886,7 +1167,23 @@
 "hip_90_90",
 "butterfly_stretch",
 "frog_stretch"
+],
+"main": [
+"hip_90_90",
+"butterfly_stretch"
+],
+"amt": {
+"hip_90_90": [
+3,
+60,
+60
+],
+"butterfly_stretch": [
+3,
+60,
+60
 ]
+}
 },
 {
 "n": "Floor",
@@ -895,7 +1192,13 @@
 "ex": [
 "hip_90_90",
 "deep_squat_hold"
-]
+],
+"main": [],
+"do": "Sit cross-legged",
+"like": [
+"butterfly_stretch"
+],
+"wk": 7
 }
 ],
 "dose": "5 to 7 days a week, 30 to 60 seconds a hold, up to about 10 minutes a week in all",
@@ -955,7 +1258,7 @@
 [
 "m.hipopen",
 3,
-1.0
+1
 ],
 [
 "s.hipadd",
@@ -969,6 +1272,11 @@
 ]
 ],
 "sign": "Sit with legs apart at about 90 degrees with an upright back",
+"line": {
+"m.hipopen": {
+"v": 140
+}
+},
 "weeks": [
 6,
 30
@@ -981,7 +1289,23 @@
 "ex": [
 "butterfly_stretch",
 "frog_stretch"
+],
+"main": [
+"butterfly_stretch",
+"frog_stretch"
+],
+"amt": {
+"butterfly_stretch": [
+3,
+45,
+45
+],
+"frog_stretch": [
+3,
+45,
+45
 ]
+}
 },
 {
 "n": "Strong and long",
@@ -991,7 +1315,17 @@
 "cossack_squat",
 "side_lunge",
 "copenhagen"
+],
+"main": [
+"cossack_squat"
+],
+"amt": {
+"cossack_squat": [
+3,
+8,
+8
 ]
+}
 },
 {
 "n": "Wide",
@@ -1000,7 +1334,17 @@
 "ex": [
 "frog_stretch",
 "cossack_squat"
+],
+"main": [
+"frog_stretch"
+],
+"amt": {
+"frog_stretch": [
+4,
+60,
+60
 ]
+}
 }
 ],
 "dose": "5 to 7 days a week, 30 to 60 seconds a hold, up to about 10 minutes a week in all",
@@ -1059,7 +1403,7 @@
 [
 "m.quad",
 2,
-1.0
+1
 ],
 [
 "m.kneebend",
@@ -1073,6 +1417,12 @@
 ]
 ],
 "sign": "Heel touches the buttock lying on the front, hip flat",
+"line": {
+"m.quad": {
+"v": 0,
+"is": 1
+}
+},
 "weeks": [
 3,
 14
@@ -1085,7 +1435,17 @@
 "ex": [
 "quad_stretch",
 "heel_slide"
+],
+"main": [
+"quad_stretch"
+],
+"amt": {
+"quad_stretch": [
+3,
+30,
+30
 ]
+}
 },
 {
 "n": "Longer",
@@ -1094,7 +1454,17 @@
 "ex": [
 "quad_stretch",
 "couch_stretch"
+],
+"main": [
+"quad_stretch"
+],
+"amt": {
+"quad_stretch": [
+3,
+60,
+60
 ]
+}
 },
 {
 "n": "Loaded",
@@ -1103,7 +1473,23 @@
 "ex": [
 "rear_foot_split_squat",
 "split_squat"
+],
+"main": [
+"rear_foot_split_squat",
+"split_squat"
+],
+"amt": {
+"rear_foot_split_squat": [
+3,
+8,
+8
+],
+"split_squat": [
+3,
+8,
+8
 ]
+}
 }
 ],
 "dose": "5 to 7 days a week, 30 to 60 seconds a hold, up to about 10 minutes a week in all",
@@ -1155,7 +1541,7 @@
 [
 "m.kneebend",
 3,
-1.0
+1
 ],
 [
 "m.quad",
@@ -1168,7 +1554,12 @@
 0.3
 ]
 ],
-"sign": "60 seconds sitting on my heels without knee pain",
+"sign": "60 seconds sitting on your heels without knee pain",
+"line": {
+"m.kneebend": {
+"v": 3
+}
+},
 "weeks": [
 4,
 20
@@ -1182,7 +1573,14 @@
 "heel_slide",
 "quad_stretch",
 "childs_pose"
-]
+],
+"main": [],
+"do": "Sit on your heels",
+"like": [
+"childs_pose",
+"couch_stretch"
+],
+"wk": 7
 },
 {
 "n": "Thinner",
@@ -1192,7 +1590,14 @@
 "childs_pose",
 "couch_stretch",
 "rock_back"
-]
+],
+"main": [],
+"do": "Sit on your heels",
+"like": [
+"childs_pose",
+"couch_stretch"
+],
+"wk": 7
 },
 {
 "n": "Full",
@@ -1201,7 +1606,14 @@
 "ex": [
 "childs_pose",
 "deep_squat_hold"
-]
+],
+"main": [],
+"do": "Sit on your heels",
+"like": [
+"childs_pose",
+"couch_stretch"
+],
+"wk": 7
 }
 ],
 "dose": "5 days a week, 3 to 5 minutes",
@@ -1251,7 +1663,7 @@
 [
 "m.ankle",
 2,
-1.0
+1
 ],
 [
 "s.calf",
@@ -1260,6 +1672,12 @@
 ]
 ],
 "sign": "Knee touches the wall with the big toe 10 cm away, both sides within 1 cm",
+"line": {
+"m.ankle": {
+"v": 10,
+"is": 1
+}
+},
 "weeks": [
 4,
 16
@@ -1272,7 +1690,17 @@
 "ex": [
 "knee_to_wall",
 "calf_stretch"
+],
+"main": [
+"knee_to_wall"
+],
+"amt": {
+"knee_to_wall": [
+3,
+10,
+10
 ]
+}
 },
 {
 "n": "Hold",
@@ -1281,7 +1709,20 @@
 "ex": [
 "calf_stretch",
 "knee_to_wall"
+],
+"main": [
+"calf_stretch"
+],
+"amt": {
+"calf_stretch": [
+3,
+60,
+60
 ]
+},
+"way": {
+"calf_stretch": "Half of them with a straight knee, half with a bent knee"
+}
 },
 {
 "n": "Loaded",
@@ -1290,7 +1731,20 @@
 "ex": [
 "single_leg_calf_raise",
 "deep_squat_hold"
+],
+"main": [
+"single_leg_calf_raise"
+],
+"amt": {
+"single_leg_calf_raise": [
+3,
+12,
+12
 ]
+},
+"way": {
+"single_leg_calf_raise": "Let your heel sink low at the bottom"
+}
 }
 ],
 "dose": "5 to 7 days a week, 30 to 60 seconds a hold, up to about 10 minutes a week in all",
@@ -1343,7 +1797,7 @@
 [
 "m.bigtoe",
 2,
-1.0
+1
 ],
 [
 "s.footarch",
@@ -1351,7 +1805,13 @@
 0.4
 ]
 ],
-"sign": "Big toe lifts about 60 degrees by hand and I push off without rolling out",
+"sign": "Big toe lifts about 60 degrees by hand and you push off without rolling out",
+"line": {
+"m.bigtoe": {
+"v": 60,
+"is": 1
+}
+},
 "weeks": [
 4,
 16
@@ -1364,7 +1824,20 @@
 "ex": [
 "sole_stretch",
 "ball_foot"
+],
+"main": [
+"sole_stretch"
+],
+"amt": {
+"sole_stretch": [
+3,
+30,
+30
 ]
+},
+"way": {
+"sole_stretch": "Lift the big toe with your hand"
+}
 },
 {
 "n": "Use it",
@@ -1374,7 +1847,20 @@
 "calf_raise",
 "short_foot",
 "toe_spread"
+],
+"main": [
+"calf_raise"
+],
+"amt": {
+"calf_raise": [
+3,
+12,
+12
 ]
+},
+"way": {
+"calf_raise": "With your toes on a rolled towel"
+}
 },
 {
 "n": "Lunge",
@@ -1384,7 +1870,17 @@
 "split_squat",
 "down_dog",
 "lunge"
+],
+"main": [
+"split_squat"
+],
+"amt": {
+"split_squat": [
+3,
+8,
+8
 ]
+}
 }
 ],
 "dose": "5 days a week, 3 minutes",
@@ -1427,7 +1923,7 @@
 [
 "m.overhead",
 2,
-1.0
+1
 ],
 [
 "m.thorext",
@@ -1446,6 +1942,11 @@
 ]
 ],
 "sign": "Lying on the floor with ribs down, both arms rest on the floor overhead",
+"line": {
+"m.overhead": {
+"v": 175
+}
+},
 "weeks": [
 4,
 20
@@ -1459,7 +1960,17 @@
 "wall_slide",
 "open_book",
 "lat_stretch"
+],
+"main": [
+"wall_slide"
+],
+"amt": {
+"wall_slide": [
+3,
+10,
+10
 ]
+}
 },
 {
 "n": "Hold",
@@ -1469,7 +1980,17 @@
 "lat_stretch",
 "childs_pose",
 "dead_hang"
+],
+"main": [
+"lat_stretch"
+],
+"amt": {
+"lat_stretch": [
+3,
+60,
+60
 ]
+}
 },
 {
 "n": "Load",
@@ -1479,7 +2000,17 @@
 "overhead_press",
 "pike_push_up",
 "prone_y"
+],
+"main": [
+"overhead_press"
+],
+"amt": {
+"overhead_press": [
+3,
+8,
+8
 ]
+}
 }
 ],
 "dose": "5 to 7 days a week, 30 to 60 seconds a hold, up to about 10 minutes a week in all",
@@ -1537,7 +2068,7 @@
 [
 "m.shin",
 2,
-1.0
+1
 ],
 [
 "s.cuffin",
@@ -1551,6 +2082,12 @@
 ]
 ],
 "sign": "Thumb reaches between the shoulder blades, sides within a hand width",
+"line": {
+"m.shin": {
+"v": 18,
+"is": 1
+}
+},
 "weeks": [
 4,
 20
@@ -1563,7 +2100,17 @@
 "ex": [
 "cross_body",
 "sleeper_stretch"
+],
+"main": [
+"cross_body"
+],
+"amt": {
+"cross_body": [
+3,
+30,
+30
 ]
+}
 },
 {
 "n": "Side lying",
@@ -1572,7 +2119,17 @@
 "ex": [
 "sleeper_stretch",
 "cross_body"
+],
+"main": [
+"sleeper_stretch"
+],
+"amt": {
+"sleeper_stretch": [
+3,
+45,
+45
 ]
+}
 },
 {
 "n": "Towel and strength",
@@ -1582,7 +2139,17 @@
 "band_turnout",
 "stick_turnout",
 "cross_body"
+],
+"main": [
+"band_turnout"
+],
+"amt": {
+"band_turnout": [
+3,
+10,
+10
 ]
+}
 }
 ],
 "dose": "5 to 7 days a week, 30 to 60 seconds a hold, up to about 10 minutes a week in all",
@@ -1636,7 +2203,7 @@
 [
 "m.shout",
 2,
-1.0
+1
 ],
 [
 "s.cuffout",
@@ -1649,7 +2216,13 @@
 0.3
 ]
 ],
-"sign": "Elbow at my side, the forearm turns out about 60 degrees or more",
+"sign": "Elbow at your side, the forearm turns out about 60 degrees or more",
+"line": {
+"m.shout": {
+"v": 60,
+"is": 1
+}
+},
 "weeks": [
 4,
 24
@@ -1662,7 +2235,17 @@
 "ex": [
 "stick_turnout",
 "doorway_stretch"
+],
+"main": [
+"stick_turnout"
+],
+"amt": {
+"stick_turnout": [
+3,
+30,
+30
 ]
+}
 },
 {
 "n": "Arm up",
@@ -1671,7 +2254,17 @@
 "ex": [
 "doorway_stretch",
 "stick_turnout"
+],
+"main": [
+"doorway_stretch"
+],
+"amt": {
+"doorway_stretch": [
+3,
+45,
+45
 ]
+}
 },
 {
 "n": "Strong there",
@@ -1680,7 +2273,17 @@
 "ex": [
 "band_turnout",
 "face_pull"
+],
+"main": [
+"band_turnout"
+],
+"amt": {
+"band_turnout": [
+3,
+12,
+12
 ]
+}
 }
 ],
 "dose": "5 to 7 days a week, 30 to 60 seconds a hold, up to about 10 minutes a week in all",
@@ -1728,7 +2331,7 @@
 [
 "m.chestopen",
 2,
-1.0
+1
 ],
 [
 "m.thorext",
@@ -1742,6 +2345,11 @@
 ]
 ],
 "sign": "Arms rest on the floor at shoulder height lying down, palms up",
+"line": {
+"m.chestopen": {
+"v": 90
+}
+},
 "weeks": [
 2,
 12
@@ -1754,7 +2362,17 @@
 "ex": [
 "doorway_stretch",
 "open_book"
+],
+"main": [
+"doorway_stretch"
+],
+"amt": {
+"doorway_stretch": [
+3,
+30,
+30
 ]
+}
 },
 {
 "n": "Longer",
@@ -1763,7 +2381,17 @@
 "ex": [
 "doorway_stretch",
 "ball_chest"
+],
+"main": [
+"doorway_stretch"
+],
+"amt": {
+"doorway_stretch": [
+3,
+60,
+60
 ]
+}
 },
 {
 "n": "Strong",
@@ -1773,7 +2401,8 @@
 "incline_dumbbell_press",
 "face_pull",
 "prone_t"
-]
+],
+"main": "all"
 }
 ],
 "dose": "5 to 7 days a week, 30 to 60 seconds a hold, up to about 10 minutes a week in all",
@@ -1828,7 +2457,7 @@
 [
 "m.wrist",
 2,
-1.0
+1
 ],
 [
 "s.wrist",
@@ -1837,6 +2466,12 @@
 ]
 ],
 "sign": "Palms flat on a table with straight elbows and forearms upright",
+"line": {
+"m.wrist": {
+"v": 90,
+"is": 1
+}
+},
 "weeks": [
 3,
 16
@@ -1849,7 +2484,17 @@
 "ex": [
 "wrist_flexor_stretch",
 "wrist_extensor_stretch"
+],
+"main": [
+"wrist_flexor_stretch"
+],
+"amt": {
+"wrist_flexor_stretch": [
+3,
+30,
+30
 ]
+}
 },
 {
 "n": "Floor",
@@ -1858,7 +2503,13 @@
 "ex": [
 "wrist_flexor_stretch",
 "down_dog"
-]
+],
+"main": [
+"wrist_flexor_stretch"
+],
+"way": {
+"wrist_flexor_stretch": "On hands and knees, rock slowly over your hands"
+}
 },
 {
 "n": "Lean",
@@ -1868,7 +2519,23 @@
 "plank",
 "down_dog",
 "wrist_curl_up"
+],
+"main": [
+"plank",
+"down_dog"
+],
+"amt": {
+"plank": [
+3,
+20,
+20
+],
+"down_dog": [
+3,
+20,
+20
 ]
+}
 }
 ],
 "dose": "5 days a week, 3 to 5 minutes",
@@ -1928,7 +2595,7 @@
 [
 "s.grip",
 1,
-1.0
+1
 ],
 [
 "s.wrist",
@@ -1949,7 +2616,10 @@
 "ex": [
 "wrist_flexor_stretch",
 "wrist_extensor_stretch"
-]
+],
+"main": [],
+"like": [],
+"wk": 7
 },
 {
 "n": "Strength",
@@ -1958,7 +2628,11 @@
 "ex": [
 "wrist_hold",
 "wrist_curl_up"
-]
+],
+"main": [],
+"do": "Squeeze and spread your fingers",
+"like": [],
+"wk": 7
 },
 {
 "n": "Keep",
@@ -1967,7 +2641,9 @@
 "ex": [
 "forearm_press",
 "wrist_lower"
-]
+],
+"main": "all",
+"wk": 3
 }
 ],
 "dose": "Every day 5 minutes, strength 3 days a week",
@@ -2017,7 +2693,7 @@
 [
 "m.jaw",
 2,
-1.0
+1
 ],
 [
 "r.stress",
@@ -2031,6 +2707,13 @@
 ]
 ],
 "sign": "Three fingers fit between the front teeth, straight and quiet",
+"line": {
+"m.jaw": {
+"m": 48,
+"f": 44,
+"is": 1
+}
+},
 "weeks": [
 3,
 12
@@ -2043,7 +2726,10 @@
 "ex": [
 "chin_tuck",
 "head_turns"
-]
+],
+"main": [],
+"like": [],
+"per": 6
 },
 {
 "n": "Open",
@@ -2052,7 +2738,11 @@
 "ex": [
 "head_turns",
 "neck_tilt"
-]
+],
+"main": [],
+"do": "Open your mouth",
+"like": [],
+"per": 3
 },
 {
 "n": "Gentle hold",
@@ -2061,7 +2751,11 @@
 "ex": [
 "chin_tuck",
 "neck_tilt"
-]
+],
+"main": [],
+"do": "Mouth open",
+"like": [],
+"wk": 7
 }
 ],
 "dose": "Short and often, 3 times a day",
@@ -2108,7 +2802,7 @@
 [
 "s.elbext",
 2,
-1.0
+1
 ],
 [
 "s.elbflex",
@@ -2129,7 +2823,11 @@
 "ex": [
 "biceps_curl",
 "triceps_band"
-]
+],
+"main": [],
+"do": "Your elbow",
+"like": [],
+"per": 5
 },
 {
 "n": "Long hold",
@@ -2138,7 +2836,10 @@
 "ex": [
 "triceps_band",
 "wrist_flexor_stretch"
-]
+],
+"main": [],
+"like": [],
+"wk": 7
 },
 {
 "n": "Strong at the end",
@@ -2147,7 +2848,17 @@
 "ex": [
 "triceps_band",
 "dead_hang"
+],
+"main": [
+"triceps_band"
+],
+"amt": {
+"triceps_band": [
+3,
+12,
+12
 ]
+}
 }
 ],
 "dose": "Many short bouts a day, no force",
@@ -2190,7 +2901,7 @@
 [
 "m.lumbar",
 2,
-1.0
+1
 ],
 [
 "e.trunk",
@@ -2208,7 +2919,12 @@
 0.2
 ]
 ],
-"sign": "Hands reach mid shin and I arch back without holding my breath",
+"sign": "Hands reach mid shin and you arch back without holding your breath",
+"line": {
+"m.lumbar": {
+"v": 22
+}
+},
 "weeks": [
 2,
 10
@@ -2222,7 +2938,9 @@
 "cat_camel",
 "knee_hug",
 "rock_back"
-]
+],
+"main": "all",
+"per": 2
 },
 {
 "n": "All ways",
@@ -2232,7 +2950,8 @@
 "cobra",
 "childs_pose",
 "side_bend"
-]
+],
+"main": "all"
 },
 {
 "n": "Strong and loose",
@@ -2242,7 +2961,8 @@
 "romanian_deadlift",
 "back_extension",
 "side_bend"
-]
+],
+"main": "all"
 }
 ],
 "dose": "5 minutes once or twice a day",
@@ -2309,7 +3029,7 @@
 [
 "m.overhead",
 2,
-1.0
+1
 ],
 [
 "m.hipout",
@@ -2322,7 +3042,38 @@
 0.3
 ]
 ],
-"sign": "A level up on 4 of my mobility tests",
+"sign": "A level up on 4 of your mobility tests",
+"line": {
+"n": 4,
+"m.hamstring": {
+"up": "level",
+"is": 1
+},
+"m.hipext": {
+"up": "level",
+"is": 1
+},
+"m.ankle": {
+"up": "level",
+"is": 1
+},
+"m.thorext": {
+"up": "level",
+"is": 1
+},
+"m.overhead": {
+"up": "level",
+"is": 1
+},
+"m.hipout": {
+"up": "level",
+"is": 1
+},
+"m.neckturn": {
+"up": "level",
+"is": 1
+}
+},
 "weeks": [
 6,
 26
@@ -2338,17 +3089,21 @@
 "hip_flexor_stretch",
 "calf_stretch",
 "doorway_stretch"
-]
+],
+"main": "all",
+"wk": 7
 },
 {
 "n": "Weak spots",
-"aim": "2 minutes on each of my 3 stiffest places",
+"aim": "2 minutes on each of your 3 stiffest places",
 "weeks": 5,
 "ex": [
 "couch_stretch",
 "lat_stretch",
 "frog_stretch"
-]
+],
+"main": "all",
+"wk": 7
 },
 {
 "n": "Load it",
@@ -2358,7 +3113,8 @@
 "goblet_squat",
 "romanian_deadlift",
 "overhead_press"
-]
+],
+"main": "all"
 }
 ],
 "dose": "10 minutes a day, or strength through full range 2 to 3 times a week, which works about as well",

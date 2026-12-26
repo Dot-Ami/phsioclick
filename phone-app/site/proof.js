@@ -355,6 +355,198 @@ const WORKS = {
 const STANDS = 'sit_to_stand split_squat step_up calf_raise heel_hold balance hip_hinge wall_sit knee_to_wall calf_stretch hip_flexor_stretch hip_push walk quad_stretch ball_glute'.split(' ');
 for (const id of ['hip_hinge', 'push_up_incline', 'bird_dog', 'overhead_press', 'sit_to_stand', 'split_squat']) WORKS[id] += ' belly'; // they all brace the belly
 for (const id in MV) { MV[id].works = [...new Set([...MV[id].r, ...WORKS[id].split(' ')])]; if (STANDS.includes(id)) MV[id].stands = 1; }
+// ---------- what goal plans need to know ----------
+// One record for each of the 89 exercises that only goal plans use, and one for each home test, in the same shape as MV. The picker for sore spots reads MV and nothing else, so none of these can end up in a plan for an issue.
+// Checked by hand, one by one, against the text of the exercise and its loads in goaldata.js. An exercise or test without a record is never offered.
+// name way hard | everything it works or leans on | the sore directions it goes into | what it does to the body | the gym lift it belongs to
+// What it does: stands (weight on the legs), one (on one leg), squat, deep (knee bent all the way), knee (the knee bends or straightens), deephip, kneel, calf (up on the toes, or the calf pulled long), toes (toes pressed to the floor), inner (inner thigh pulled long),
+// jar (jumps, hops, runs), fast (full power), long (minutes on the feet), sweat (hard breathing), fall (a fall, a drop or a knock is likely), max (all somebody has), hang, grip, weight (something in the hands or on the body), heavy, onbelly (that weight lies on belly or hips),
+// spine (load that the back has to carry), brace (invites holding the breath), situp, round, twist, arch, hinge, hands (leans on hands or forearms), front (belly down), flat (on the back), side (on the side), headlow, over (above the shoulders), push, pull, behind (arm behind the body), body (about weight, fat or food).
+const ROW = t => Object.fromEntries(t.trim().split('\n').map(l => { const [a, works, hits, does, lift] = l.split('|').map(s => s.trim()), [id, way, hard] = a.split(' '), w = s => s ? s.split(' ') : []; return [id, { way, hard: +hard, works: w(works), r: w(works), hits: w(hits), acts: new Set(w(does)), ...(lift ? { lift } : {}) }]; }));
+const ALSO = ROW(`
+biceps_curl load 2 | arm shoulder back | lift grip twist | stands grip weight | Curls
+hammer_curl load 2 | arm shoulder back | lift grip | stands grip weight | Curls
+shrug load 2 | neck shoulder upback arm back | lift grip | stands grip weight spine | Shrugs and heavy carries
+wrist_curl_up load 2 | arm | twist grip lift | grip weight
+dead_hang hold 3 | shoulder arm upback neck | overhead all grip | hang grip over fall | Pull-ups or pulldowns
+farmer_carry load 3 | arm shoulder neck upback back belly hip thigh knee shin | lift grip walk stand | stands grip weight heavy spine brace long | Shrugs and heavy carries
+suitcase_carry load 3 | arm shoulder neck upback back belly hip thigh knee shin | lift grip walk stand | stands grip weight heavy spine brace long | Shrugs and heavy carries
+plank hold 2 | belly shoulder back arm chest | press all situp cough breath | hands front brace toes push
+side_plank hold 3 | belly shoulder hip back arm shin | press all situp lying across | hands side brace toes
+pallof_press hold 2 | belly back shoulder hip arm | twist press cough | stands grip twist brace push
+dead_bug load 2 | belly back hip shoulder | situp overhead | flat over
+hollow_hold hold 3 | belly hip back neck shoulder | situp bend cough breath up | flat round situp brace over
+curl_up load 2 | belly neck back | situp cough neck bend | flat situp round
+leg_lower load 3 | belly hip back | situp cough lift arch | flat situp brace spine
+back_extension load 2 | back upback neck hip | arch up lift | front arch
+short_foot hold 1 | shin | |
+toe_spread move 1 | shin | |
+squat load 3 | hip knee thigh shin back belly | squat stairs socks | stands squat deep knee deephip | Squat
+goblet_squat load 3 | hip knee thigh shin back belly upback arm shoulder | squat stairs socks lift | stands squat deep knee deephip grip weight spine | Squat
+barbell_squat load 3 | hip knee thigh shin back belly upback shoulder arm neck | squat stairs socks lift cough breath | stands squat deep knee deephip grip weight heavy spine brace fall | Squat
+deadlift load 3 | back hip thigh knee shin belly upback arm shoulder neck | lift bend hinge grip cough breath | stands grip weight heavy spine brace hinge deephip pull | Deadlift
+romanian_deadlift load 3 | back hip thigh knee belly upback arm shoulder neck | lift bend hinge grip sit | stands grip weight spine hinge deephip | Deadlift
+single_leg_deadlift load 3 | hip thigh back knee shin belly arm shoulder | hinge bend lift uneven grip | stands one grip weight spine hinge deephip | Deadlift
+lunge load 3 | knee hip thigh shin back belly | squat stairs uneven | stands one squat deep knee deephip | Lunges
+reverse_lunge load 3 | knee hip thigh shin back belly | squat stairs uneven | stands one squat deep knee deephip | Lunges
+side_lunge load 3 | knee hip thigh shin back belly | squat stairs uneven sprint | stands one squat deep knee deephip inner | Lunges
+rear_foot_split_squat load 3 | knee hip thigh shin back belly | squat stairs uneven | stands one squat deep knee deephip | Lunges
+hip_thrust load 3 | hip thigh back knee belly upback arm | lift arch squat | flat onbelly weight heavy spine knee arch deephip grip brace | Hip thrust
+single_leg_bridge load 2 | hip thigh back knee | arch hinge | flat knee
+step_down load 3 | knee hip thigh shin back belly | stairs squat uneven | stands one squat knee calf | Lunges
+nordic_curl load 3 | thigh knee shin back belly arm shoulder | sprint hinge | kneel hands front knee brace fall | Leg curl
+hamstring_slide load 3 | thigh hip knee back shin | hinge sprint | flat knee | Leg curl
+cossack_squat load 3 | hip knee thigh shin back belly | squat stairs socks uneven sprint | stands one squat deep knee deephip inner calf | Squat
+deep_squat_hold stretch 3 | hip knee thigh shin back | squat socks sit bend stairs | stands squat deep knee deephip round calf inner | Squat
+childs_pose stretch 1 | back hip knee shoulder shin arm | bend sit squat socks | kneel deep knee deephip round hands
+down_dog stretch 3 | shoulder arm thigh shin back hip upback | overhead press all hinge bend type | hands over hinge deephip headlow calf push
+cobra stretch 2 | back arm shoulder neck upback | arch up press | front arch hands
+figure_four_stretch stretch 1 | hip knee back | sit socks squat bend | flat deephip knee
+couch_stretch stretch 3 | knee hip thigh back | squat sit stairs | kneel deep knee
+frog_stretch stretch 2 | hip thigh knee shoulder back arm | squat socks sprint | kneel hands front deephip knee inner
+butterfly_stretch stretch 1 | hip thigh knee back | sit socks bend | deephip knee inner
+hip_90_90 stretch 2 | hip knee thigh back | sit socks twist squat | deephip knee inner
+open_book move 1 | upback back shoulder chest neck | twist turn stretch lying | side twist
+thread_needle move 1 | upback back shoulder neck arm knee | twist turn bend press | kneel hands twist round
+sleeper_stretch stretch 2 | shoulder neck arm | across lying behind | side
+side_bend stretch 1 | back shoulder belly upback | overhead bend | stands over
+lat_stretch stretch 1 | shoulder upback back arm knee | overhead all arch press | kneel over arch hands
+wrist_flexor_stretch stretch 1 | arm | twist grip type |
+wrist_extensor_stretch stretch 1 | arm | twist grip type |
+median_glide move 1 | neck shoulder arm | turn all stretch |
+ulnar_glide move 1 | neck shoulder arm | turn all stretch |
+sciatic_glide move 1 | back thigh neck knee | bend sit hinge straight | round knee
+femoral_glide move 1 | back neck knee shoulder thigh hip arm | arch up press | front arch hands knee
+band_knee_extension load 2 | knee thigh hip | straight squat stairs | knee
+single_leg_calf_raise load 3 | shin knee | stand run jump first stairs uneven | stands one calf
+seated_calf_raise load 1 | shin | first | weight calf
+toe_raise load 1 | shin | walk run | stands
+copenhagen load 3 | hip thigh knee shoulder belly back arm | sprint squat lying press | side hands brace inner knee
+side_leg_raise load 2 | hip neck | lying | side
+clamshell load 1 | hip | lying | side
+band_walk load 2 | hip knee shin thigh | stairs stand | stands
+standing_march load 1 | hip knee shin | stand stairs uneven | stands one
+high_knees load 3 | back hip thigh knee shin belly | run jump sprint walk first stairs stand | stands one jar fast calf sweat | Running
+jump_squat load 3 | back hip thigh knee shin belly | jump run squat sprint stairs first | stands jar fast squat knee sweat | Jumping
+box_jump load 3 | back hip thigh knee shin belly | jump run squat sprint stairs first | stands jar fast fall squat knee sweat | Jumping
+pogo_hops load 3 | back hip thigh knee shin belly | jump run first stand sprint | stands jar fast calf sweat | Jumping
+skater_hop load 3 | back hip thigh knee shin belly | jump run squat twist uneven sprint stairs first | stands one jar fast fall squat knee sweat inner | Jumping
+kettlebell_swing load 3 | back hip thigh knee belly arm shoulder upback neck | hinge bend lift grip sprint cough | stands grip weight heavy spine fast brace hinge deephip sweat | Deadlift
+run load 3 | back hip thigh knee shin belly | run jump sprint walk first stairs stand uneven | stands jar long calf sweat | Running
+rope_skip load 3 | back hip thigh knee shin belly shoulder arm | jump run first stand sprint | stands jar fast fall calf sweat | Jumping
+burpee load 3 | shoulder arm chest back belly hip thigh knee shin upback neck | jump run squat press all bend sprint socks type | stands jar fast fall hands front round squat deep knee deephip brace sweat headlow toes push | Jumping
+mountain_climber load 3 | belly shoulder arm chest back hip thigh knee shin | press all situp cough sprint type | hands front brace fast sweat toes deephip push
+push_up load 3 | shoulder chest arm belly back neck | press all type cough | hands front brace toes push
+bench_press load 3 | shoulder chest arm back upback | press all lift cough | flat grip weight heavy fall push brace | Bench press
+incline_dumbbell_press load 3 | shoulder chest arm back | press all lift overhead | grip weight push | Bench press
+floor_press load 3 | shoulder chest arm | press all lift | flat grip weight push | Bench press
+chair_dip load 3 | shoulder chest arm upback | press behind all type | hands push behind | Dips
+pike_push_up load 3 | shoulder arm chest upback neck back thigh shin belly | press overhead all up type hinge | hands over headlow brace toes hinge deephip push | Overhead press
+lateral_raise load 3 | shoulder neck arm upback | overhead all lift | stands grip weight | Lateral raise
+triceps_band load 2 | arm shoulder belly | press all grip | stands grip push
+overhead_triceps load 3 | arm shoulder neck upback back | overhead all lift press up | stands grip weight over push | Overhead press
+pull_up load 3 | shoulder arm upback neck belly back | overhead all grip lift situp | hang grip over fall brace pull | Pull-ups or pulldowns
+band_pulldown load 2 | shoulder upback arm | overhead all grip | grip over pull | Pull-ups or pulldowns
+one_arm_row load 3 | upback shoulder arm back knee neck | lift all grip press | grip weight spine hands kneel pull | Rows
+inverted_row load 3 | upback shoulder arm back hip belly neck | all grip press | hang grip pull brace flat | Rows
+face_pull load 3 | shoulder upback neck arm | overhead all grip | stands grip pull
+band_pull_apart load 2 | shoulder upback neck arm | all grip stretch | stands grip pull
+prone_t load 2 | shoulder upback neck | overhead all up | front
+prone_y load 3 | shoulder upback neck | overhead all up | front over
+`);
+// The home tests by the ability they measure. A test asks for all somebody has, so most are a step harder than the exercise they look like.
+const TESTED = ROW(`
+s.hipext load 3 | hip thigh back knee | arch hinge | flat knee
+s.hipflex hold 2 | hip belly back knee shin | stairs stand socks | stands one
+s.hipabd hold 2 | hip | lying stairs | side
+s.hipadd hold 3 | hip thigh belly shoulder arm back knee | sprint squat lying | side hands brace inner
+s.hiprot load 2 | hip | lying | side
+s.kneeext load 2 | hip knee thigh back shin belly | squat stairs sit | stands squat knee
+s.kneeflex load 3 | thigh hip back knee | hinge sprint sit | flat knee
+s.calf load 3 | shin knee | stand run jump first stairs | stands one calf
+s.shin load 2 | shin | walk run first | stands
+s.footarch hold 2 | shin knee hip | stand uneven | stands one
+s.ankleside load 2 | shin | uneven walk run |
+s.trunkext hold 3 | back upback hip thigh neck | arch bend lift up | front brace fall spine
+s.trunkflex hold 3 | belly shoulder back arm chest | press all situp cough breath type | hands front brace toes
+s.trunkside hold 3 | belly shoulder hip back arm shin | press all situp lying twist across | hands side brace toes
+s.trunkrot hold 3 | belly shoulder back arm chest hip | press all situp twist type cough | hands front brace toes
+s.neck hold 2 | neck | up turn desk | flat
+s.push load 3 | shoulder chest arm belly back neck | press all type cough | hands front brace toes push
+s.press load 3 | shoulder arm neck upback back belly | overhead press all lift up cough | stands grip weight heavy over brace spine push max
+s.row load 3 | upback shoulder arm back belly neck | lift all grip bend cough | stands grip weight heavy spine brace hinge pull max
+s.pull load 3 | shoulder arm upback neck belly | overhead all grip lift | hang grip weight heavy over pull brace max
+s.shabd hold 3 | shoulder neck arm upback | overhead all lift | stands grip weight
+s.cuffout load 2 | shoulder arm | all lying behind | side grip weight
+s.cuffin load 2 | shoulder arm | all lying across | side grip weight
+s.scap hold 3 | shoulder upback neck | overhead all up | front over
+s.elbflex load 2 | arm shoulder | lift grip twist | grip weight
+s.elbext load 3 | arm shoulder chest belly back | press all type cough | hands front brace toes push
+s.grip hold 2 | arm | grip twist lift type | grip
+s.wrist load 2 | arm | grip twist lift type | grip weight
+s.breath move 1 | chest belly | breath cough |
+s.pelvicfloor hold 1 | | |
+m.hipflex stretch 1 | hip back knee | squat socks sit bend | flat round deephip knee
+m.hipext stretch 2 | hip thigh back knee | arch walk | flat fall deephip
+m.hipin stretch 1 | hip knee | twist sit socks |
+m.hipout stretch 1 | hip knee | twist sit socks | knee
+m.hipopen stretch 2 | hip thigh knee | sprint socks squat | stands inner fall
+m.hamstring stretch 1 | thigh back | hinge sit sprint | flat hinge
+m.quad stretch 1 | thigh knee hip back | squat sit stairs | front knee deep
+m.kneebend stretch 1 | knee hip | squat sit stairs | flat knee deep deephip
+m.ankle move 1 | shin knee | stand stairs squat | stands calf knee
+m.bigtoe move 1 | shin | first |
+m.lumbar stretch 2 | back thigh | bend hinge lift | stands round hinge headlow
+m.thorext move 2 | upback back neck chest shoulder | arch up stretch desk | arch over
+m.thorrot move 1 | upback back | turn twist | twist
+m.neckturn move 1 | neck | turn |
+m.overhead move 1 | shoulder upback | overhead all | stands over
+m.shin stretch 1 | shoulder arm | behind all |
+m.shout move 1 | shoulder | all | flat
+m.chestopen stretch 1 | shoulder chest arm | behind stretch all press | stands
+m.wrist stretch 1 | arm | type press twist | hands
+m.jaw move 1 | | |
+p.jump load 3 | back hip thigh knee shin belly | jump run squat sprint stairs first | stands jar fast fall squat knee max
+p.sprint load 3 | back hip thigh knee shin belly | sprint run jump hinge walk stairs first | stands jar fast fall calf sweat max
+p.throw load 3 | shoulder chest arm belly back upback | press all lift cough grip | grip weight fast push brace max
+p.lift load 3 | back hip thigh knee shin belly upback arm shoulder neck | lift bend hinge grip cough breath squat | stands grip weight heavy spine brace hinge deephip pull max
+p.agility load 3 | back hip thigh knee shin belly | sprint run jump twist uneven stairs first | stands one jar fast fall calf sweat max
+e.legs load 3 | hip knee thigh back shin belly | squat stairs sit | stands squat knee sweat
+e.arms load 2 | shoulder chest arm | press all type | stands hands push
+e.trunk hold 3 | belly shoulder back hip arm chest upback neck shin | press all situp cough breath arch lying | hands front side brace toes spine
+e.carry load 3 | arm shoulder neck upback back belly hip thigh knee shin | lift grip walk stand | stands grip weight heavy spine brace long
+a.base load 2 | back hip thigh knee shin | walk stand first | stands long sweat
+a.max load 3 | back hip thigh knee shin belly | run jump sprint walk first stairs stand | stands jar long calf sweat max
+a.anaerobic load 3 | back hip thigh knee shin belly | sprint run jump hinge walk first stairs | stands jar fast fall calf sweat max
+b.single load 1 | shin knee hip | stand uneven | stands one fall
+b.moving load 2 | knee hip thigh shin back | squat stairs uneven twist | stands one squat knee fall
+t.impact load 3 | back hip thigh knee shin belly | jump run first stand sprint | stands one jar fast fall calf
+t.achilles load 3 | back hip thigh knee shin belly | stand run jump first sprint | stands one jar long calf
+t.patellar load 3 | back hip thigh knee shin belly | squat stairs jump run first | stands one jar fast squat knee
+t.hamtendon load 3 | thigh hip back knee shin belly arm | hinge sprint sit lift run bend | flat stands one weight spine hinge jar fast knee
+t.cufftendon load 3 | shoulder neck arm upback back | overhead all press lift up | stands grip weight heavy over fast push
+t.elbowtendon load 3 | arm shoulder | grip twist lift type | grip weight long
+t.spine load 3 | back hip thigh knee belly upback arm shoulder | lift bend hinge grip cough | stands grip weight heavy spine brace hinge deephip max
+t.bone move 1 | | |
+k.hinge load 2 | back hip thigh knee arm shoulder | bend lift hinge grip | stands grip weight spine hinge
+k.squat load 3 | hip knee thigh shin back belly shoulder | squat stairs socks overhead | stands squat deep knee deephip over
+k.run load 3 | back hip thigh knee shin belly | run jump sprint walk first stairs stand | stands jar long calf sweat
+k.land load 3 | back hip thigh knee shin belly | jump run squat stairs twist first | stands one jar fast fall squat knee
+k.overhead load 3 | shoulder neck upback back arm belly | overhead press all lift up | stands grip weight over brace push
+k.breathbrace load 2 | belly back hip | situp cough breath lift | flat brace weight spine
+c.muscle move 1 | | | body
+c.fat move 1 | | | body
+r.sleep move 1 | | |
+r.fuel move 1 | | | body
+r.stress move 1 | | |
+`);
+// What the older exercises do to the body, for the same rules about a pregnancy, an operation, weak bones and so on. The rules for a sore spot do not read this.
+const ACTS = Object.fromEntries(`
+wall_press: stands push|wall_slide: stands over|band_row: stands grip pull|band_turnout: stands grip|light_raise: stands grip weight|push_up_incline: stands hands push toes|overhead_press: stands grip weight over push brace spine|stick_turnout: stands|cross_body: stands|doorway_stretch: stands
+ball_back_shoulder: stands|ball_chest: stands|chin_tuck:|head_turns:|chair_extension: arch|neck_tilt:|thumb_traps:|ball_upper_back: stands|roll_upper_back: flat round arch|cat_camel: kneel hands round arch|walk: stands|bird_dog: kneel hands|glute_bridge: flat knee arch|hip_hinge: stands grip weight spine hinge
+rock_back: kneel hands deephip deep knee round|knee_hug: flat round deephip deep knee|ball_glute: stands|hip_flexor_stretch: kneel knee|hip_push: stands|pillow_squeeze: flat|sit_to_stand: stands squat knee deephip|wall_sit: stands squat knee|split_squat: stands one squat knee deephip|step_up: stands one squat knee
+heel_slide: flat knee|quad_stretch: stands one knee deep|roll_thigh: front hands|thigh_squeeze: flat|heel_dig: flat|hamstring_stretch: flat hinge|roll_hamstring: hands|heel_hold: stands calf|calf_raise: stands calf|calf_stretch: stands calf|roll_calf: hands|sole_stretch: deephip|ball_foot:|knee_to_wall: stands calf knee|balance: stands one
+wrist_hold:|wrist_lower: grip weight|forearm_press:`.trim().split(/[|\n]/).map(l => { const [id, s] = l.split(':'); return [id, new Set(s.trim() ? s.trim().split(' ') : [])]; }));
 // When no pattern fits: the gentle, general choice for each area.
 const PLAIN = { back: ['walk', 'cat_camel'], neck: ['chin_tuck'], upback: ['chair_extension'], shoulder: ['wall_slide', 'wall_press'], hip: ['glute_bridge'], thigh: ['thigh_squeeze', 'glute_bridge'], knee: ['wall_sit', 'glute_bridge'], shin: ['calf_raise', 'balance'], arm: [] };
 // Usual gym lifts: which sore directions they go into, and what to change if one of those hurts.
@@ -369,5 +561,5 @@ const LIFTS = {
   shin: [['Running', ['run', 'first'], 'Cut the distance, keep it flat, and add a little each week.'], ['Jumping', ['jump', 'run'], 'Leave it until slow calf raises feel easy.'], ['Squat', [], ''], ['Cycling', [], '']],
   arm: [['Curls', ['lift', 'twist'], 'Use a neutral, hammer-style grip and less weight.'], ['Pull-ups and rows', ['grip'], 'Use straps or a thicker grip for now.'], ['Bench press', [], '']],
 };
-root.PROOF = { FIT, STUDY, FAIR, MV, PLAIN, LIFTS };
+root.PROOF = { FIT, STUDY, FAIR, MV, PLAIN, LIFTS, ALSO, TESTED, ACTS };
 })(typeof window !== 'undefined' ? window : globalThis);

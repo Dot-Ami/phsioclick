@@ -5,7 +5,8 @@
 // a routine is due after its own rest days, counted from its own last session. Routines that share a loading move go on one day, and the move is done once.
 // Others that load the same muscle take turns: that muscle gets a free day after a day it worked. Nobody is put off more than two days in a row, and no muscle is loaded on more than two.
 // A routine of easy moves for every day (easy) is never put off and puts nobody off. Who was put off longest goes first; with a tie they take turns by date.
-// list: { id, gap, from, easy, off, skip (left out today), moves: [{ id, s: ['l', 'r'] }] }. sess: { id, d, moves }. groups(move): the muscles it works hard.
+// A day that is full (min: the minutes of each routine) hands on what shares no muscle with the rest of that day, so the two days of the rhythm carry about the same.
+// list: { id, gap, min, from, easy, off, skip (left out today), moves: [{ id, s: ['l', 'r'] }] }. sess: { id, d, moves }. groups(move): the muscles it works hard.
 window.DAYS = (() => {
   const num = iso => Math.round(Date.parse(iso + 'T00:00:00Z') / 864e5), iso = n => new Date(n * 864e5).toISOString().slice(0, 10);
   const load = (moves, groups) => new Set(moves.flatMap(m => groups(m.id).flatMap(g => m.s.map(s => `${g}|${s}`))));
@@ -15,6 +16,16 @@ window.DAYS = (() => {
     const add = (id, d, moves) => { (at.get(d) || at.set(d, []).get(d)).push({ id, load: easy.has(id) ? new Set() : load(moves, groups) }); }; for (const s of sess) add(s.id, num(s.d), s.moves); return { L, at, add, waits: new Map(), T: num(today) };
   }
   const by = (S, d, k) => (S.at.get(d) || []).find(x => x.load.has(k)), last = (S, id, d) => { let m = null; for (const [k, l] of S.at) if (k <= d && (m == null || k > m) && l.some(x => x.id === id)) m = k; return m; };
+  // More than 40 minutes or more than three sessions is a lot for one day. What shares no muscle with the others that day can go tomorrow, when that evens out the two days; those that belong together move together. From then on they take the days in turns by themselves.
+  // Nobody is put off for this who waited already, or whom another one waits for. What was done today still counts, so nothing moves back and forth while the day goes on.
+  const FULL = { min: 40, n: 3 };
+  function spread(S, d, out, on, did) {
+    if (!S.L.some(r => r.min)) return; const tie = (p, q) => share(p, q) || same(p, q).length > 0, sum = l => l.reduce((s, r) => s + (r.min || 0), 0), goes = S.L.filter(r => did.includes(r) || out.get(r.id)?.k === 'go'); let a = sum(goes); if (a <= FULL.min && goes.length <= FULL.n) return;
+    const next = S.L.filter(r => { if (r.off) return false; if (r.easy) return true; if (goes.includes(r)) return false; const x = out.get(r.id), l = last(S, r.id, d); return x ? x.why === 'rest' && !goes.some(q => share(q, r)) : l != null && l + r.gap === d + 1; }), held = new Set([...out.values()].filter(x => x.why === 'turn').map(x => x.by)), left = goes.filter(r => !r.easy), sets = []; let b = sum(next);
+    while (left.length) { const k = [left.shift()]; for (let i = 0; i < k.length; i++) for (const r of left.filter(r => tie(k[i], r))) { k.push(r); left.splice(left.indexOf(r), 1); } sets.push(k); }
+    const can = sets.filter(k => k.every(r => !did.includes(r) && !(S.waits.get(r.id) > 0) && !held.has(r.id) && !next.some(q => !q.easy && tie(q, r)))).map(k => ({ k, m: sum(k), i: S.L.indexOf(k[0]) }));
+    for (;;) { const x = can.filter(x => b + x.m < a).sort((p, q) => Math.max(a - p.m, b + p.m) - Math.max(a - q.m, b + q.m) || q.i - p.i)[0]; if (!x) return; can.splice(can.indexOf(x), 1); a -= x.m; b += x.m; for (const r of x.k) { out.set(r.id, { k: 'wait', why: 'full', on: [] }); on.splice(on.indexOf(r), 1); } }
+  }
   // One day: who goes, who waits and why. Whoever really had a session that day comes first.
   function day(S, d) {
     const out = new Map(), did = S.L.filter(r => (S.at.get(d) || []).some(x => x.id === r.id)), on = did.filter(r => !r.easy), now = new Set((S.at.get(d) || []).flatMap(x => [...x.load])), w = r => S.waits.get(r.id) || 0;
@@ -26,6 +37,7 @@ window.DAYS = (() => {
       if (rest.length) out.set(r.id, { k: 'wait', why: 'rest', by: by(S, d - 1, rest[0]).id, on: rest }); else if (x && w(r) < 1) out.set(r.id, { k: 'wait', why: 'turn', by: x.id, did: did.includes(x), on: [...r.load].filter(k => x.load.has(k)) });
       else { out.set(r.id, { k: 'go' }); on.push(r); for (const k of r.load) now.add(k); more = 1; }
     } }
+    spread(S, d, out, on, did);
     for (const r of on) if (out.has(r.id)) out.get(r.id).with = on.filter(o => o !== r && same(o, r).length).map(o => ({ id: o.id, moves: same(o, r) }));
     return out;
   }
@@ -35,11 +47,17 @@ window.DAYS = (() => {
     const Z = { ...S, at: new Map([...S.at].map(([k, l]) => [k, [...l]])), waits: new Map(S.waits) }; let by = null;
     for (let d = Z.T; d < Z.T + 7; d++) { const m = day(Z, d), x = m.get(id); if (d > Z.T && x?.k === 'go') return { d: iso(d), by }; if (d === Z.T + 1 && x) by = x.by; close(Z, m); for (const r of Z.L) if (m.get(r.id)?.k === 'go' && r.id !== skip) Z.at.set(d, [...(Z.at.get(d) || []), { id: r.id, load: r.easy ? new Set() : r.load }]); } return { d: null, by };
   }
+  // How often each one really comes when all that is offered gets done: the days between two sessions, and who it takes turns with. Its own rest days are only the shortest gap.
+  function pace(S) {
+    const Z = { ...S, at: new Map([...S.at].map(([k, l]) => [k, [...l]])), waits: new Map(S.waits) }, days = new Map(), by = new Map(), out = new Map();
+    for (let d = Z.T; d < Z.T + 26; d++) { const m = day(Z, d); close(Z, m); for (const r of Z.L) { const x = m.get(r.id); if (x?.k === 'go') Z.at.set(d, [...(Z.at.get(d) || []), { id: r.id, load: r.easy ? new Set() : r.load }]); if (x?.k === 'go' || (Z.at.get(d) || []).some(y => y.id === r.id)) days.set(r.id, [...(days.get(r.id) || []), d]); else if (x?.by) by.set(r.id, x.by); } }
+    for (const r of Z.L) { const l = days.get(r.id) || [], n = l.length > 2 ? Math.round((l.at(-1) - l[0]) / (l.length - 1)) : 0; if (n > r.gap) out.set(r.id, { n, by: by.get(r.id) || null }); } return out;
+  }
   // Today. For one that waits or rests: next, the day its turn comes. When that hangs on another one (then), alt is the day when that one is left out.
   function plan(list, sess, groups, today) {
     const S = start(list, sess, groups, today); for (let d = S.T - 21; d < S.T; d++) close(S, day(S, d)); const m = day(S, S.T);
     for (const r of S.L) if (!r.off && !m.has(r.id)) m.set(r.id, { k: 'rest' }); // its own rest days, or done today
-    for (const [id, x] of m) if (x.k !== 'go') { const a = ahead(S, id), then = x.why === 'turn' && !x.did ? x.by : a.by; x.next = a.d; if (then && m.get(then)?.k === 'go') { const b = ahead(S, id, then).d; if (b && b < a.d) { x.then = then; x.alt = b; } } } return m;
+    for (const [id, x] of m) if (x.k !== 'go') { const a = ahead(S, id), then = x.why === 'turn' && !x.did ? x.by : a.by; x.next = a.d; if (then && m.get(then)?.k === 'go') { const b = ahead(S, id, then).d; if (b && b < a.d) { x.then = then; x.alt = b; } } } let p = null; m.pace = () => p ||= pace(S); return m;
   }
   return { plan, num, iso };
 })();
@@ -49,7 +67,7 @@ const { h, cap, nice, toast, W, REGIONS, MOVES, $ } = A, M = window.MEM, P = win
 const low = s => s ? s[0].toLowerCase() + s.slice(1) : s, all = () => A.rec.complaints, live = () => all().filter(c => c.status !== 'gone'), ago = d => M.ago(d);
 
 // ---------- each issue keeps one colour, always with its name next to it ----------
-const HUES = [['#00b894', '#00a888'], ['#f47230', '#e76624'], ['#6a4ce2', '#9887ef'], ['#ee7fac', '#e24d8b'], ['#257de0', '#338ced'], ['#008a17', '#0aac23']], GLOW = ['#00d9b0', '#ff8a3c', '#a893ff', '#ff86bd', '#58a9ff', '#35d24c'];
+const HUES = [['#00b894', '#00a888'], ['#f47230', '#e76624'], ['#6a4ce2', '#9887ef'], ['#ee7fac', '#e24d8b'], ['#257de0', '#338ced'], ['#008a17', '#0aac23']], GLOW = ['#00d9b0', '#ff8a3c', '#8f68ff', '#ff86bd', '#58a9ff', '#35d24c'];
 // A gone issue keeps its colour too, so a new one does not take it: when the old one comes back, no two look the same.
 function hues() { const gl = A.goals?.all() || [], l = [...live(), ...all().filter(c => c.status === 'gone')], free = x => HUES.findIndex((_, k) => !x.some(c => c.hue === k)); for (const c of l) if (c.hue == null) { const k = free([...l, ...gl]); const n = free([...live(), ...gl]); c.hue = k >= 0 ? k : n >= 0 ? n : l.filter(x => x.hue != null).length % HUES.length; } }
 const hueOf = c => (c?.hue ?? 0) % HUES.length, hue = c => c ? `--hue:light-dark(${HUES[hueOf(c)].join(',')})` : '', solid = c => GLOW[hueOf(c)];
@@ -81,12 +99,15 @@ const put = (id, kids) => { const r = $('#' + id), keep = r.scrollTop; MORE.stea
 // One strip on top of Body, Issues, Today and every page of an issue, for as long as the warning is open. Its button lands on the warning itself.
 const LV = () => window.KNOW.LEVELS;
 function warn() {
-  const o = A.rec.stop?.room; A.go('coach', o && (o === 'gen' || A.byId(o)) ? o : undefined); const land = () => { const l = $('#log'), e = [...l.querySelectorAll('.stop')].at(-1); if (e) l.scrollTop = e.offsetTop - l.offsetTop - 14; }; requestAnimationFrame(() => requestAnimationFrame(land));
+  const x = A.rec.stop, o = A.byId(x?.cid) ? x.cid : x?.room; A.go('coach', o && (o === 'gen' || A.byId(o)) ? o : undefined); const land = () => { const l = $('#log'), e = [...l.querySelectorAll('.stop')].at(-1); if (e) l.scrollTop = e.offsetTop - l.offsetTop - 14; }; requestAnimationFrame(() => requestAnimationFrame(land));
 }
+// One question about something that can't wait holds every session, so it stands on top of Today, Issues and Goals.
+const redStrip = c => h('button', { class: 'strip calm red1', onclick: () => A.openRed(c) }, icon('M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 7.5v5.6M12 16.2v.2'), h('span', {}, h('b', {}, 'One question comes first'), h('span', {}, `It is about ${yours(c)}, and about something that can’t wait. All sessions wait for it.`)), h('span', { class: 'to' }, 'Answer'));
 // `all`: on a list of issues it also says that every session waits.
 function strip(all) {
-  const x = A.rec.stop; if (A.stopActive()) { const c = A.byId(x.room), more = x.also?.length || 0; return h('button', { class: 'strip', 'aria-label': `Open warning: ${LV()[x.level].title}. See the warning`, onclick: warn }, icon('M12 3.5L2.5 20h19zM12 10v4.6M12 17.4v.2'), h('span', {}, h('b', {}, LV()[x.level].title), h('span', {}, `${[c ? `From ${yours(c)}` : x.src === 'record' ? 'From your record' : 'From what you told me', more && `and ${more} more`].filter(Boolean).join(', ')}${all && A.blocked() ? '. All sessions wait.' : ''}`)), h('span', { class: 'to' }, 'See it')); }
+  const x = A.rec.stop; if (A.stopActive()) { const c = A.byId(x.cid) || A.byId(x.room), more = x.also?.length || 0; return h('button', { class: 'strip', 'aria-label': `Open warning: ${LV()[x.level].title}. See the warning`, onclick: warn }, icon('M12 3.5L2.5 20h19zM12 10v4.6M12 17.4v.2'), h('span', {}, h('b', {}, LV()[x.level].title), h('span', {}, `${[c ? `From ${yours(c)}` : x.src === 'record' ? 'From your record' : 'From what you told me', more && `and ${more} more`].filter(Boolean).join(', ')}${all && A.blocked() ? '. All sessions wait.' : ''}`)), h('span', { class: 'to' }, 'See it')); }
   if (A.wholeOpen()) return h('button', { class: 'strip calm', onclick: A.whole }, icon('M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 7.5v5.6M12 16.2v.2'), h('span', {}, h('b', {}, 'One question comes first'), h('span', {}, A.wholeSay() || 'It is about you as a whole, so every session waits for it.')), h('span', { class: 'to' }, 'Answer'));
+  if (all && A.redWait()) return redStrip(A.redWait());
   return A.rec.hold ? h('button', { class: 'strip calm', onclick: () => A.go('today') }, icon('M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM9.5 8.5v7M14.5 8.5v7'), h('span', {}, h('b', {}, 'You were told to wait'), h('span', {}, 'No sessions until they say you can start.')), h('span', { class: 'to' }, 'Open')) : null;
 }
 
@@ -94,8 +115,14 @@ function strip(all) {
 // Everything that says "today", "tomorrow" or "done" comes from here, so no two screens disagree.
 const sessions = r => A.rec.sessions.filter(s => (s.cid || null) === (r.cid || null)), today1 = l => l.filter(s => s.at.slice(0, 10) === M.day()), doneToday = r => today1(sessions(r)).length > 0, gapOf = r => /every day/i.test(r.days || '') ? 1 : 2;
 const lastOf = r => sessions(r).at(-1)?.at.slice(0, 10), due = r => { const l = lastOf(r); return !l || ago(l) >= gapOf(r); }, nextDay = (r, x) => { if (x?.next) return x.alt ? `${dayWord(x.next)}, or ${dayWord(x.alt)} if you skip ${ofIssue(x.then)} today` : dayWord(x.next); const n = gapOf(r) - ago(lastOf(r)); return n <= 1 ? 'tomorrow' : `on ${M.date(M.plus(M.day(), n)).toLocaleDateString('en-US', { weekday: 'long' })}`; };
-const minutes = r => Math.max(2, Math.round(r.items.reduce((s, x) => s + (x.sets || 1) * ((x.secs || (x.reps || 10) * 3.5) * (x.side === 'each' ? 2 : 1) + 20), 0) / 60)), moves = r => `${r.items.length} move${r.items.length === 1 ? '' : 's'}`, begin = id => { const at = A.here(); A.go('routine', id); A.startRoutine(at); };
+const minutes = r => Math.max(2, Math.round(r.items.reduce((s, x) => s + (x.sets || 1) * ((x.secs + (x.walk || 0) || (x.reps || 10) * 3.5) * (x.side === 'each' ? 2 : 1) + 20), 0) / 60)), moves = r => `${r.items.length} move${r.items.length === 1 ? '' : 's'}`, begin = id => { const at = A.here(); A.go('routine', id); A.startRoutine(at); };
 const count = r => { const all = sessions(r).length, n = A.rec.sessions.filter(s => s.rid === r.id).length, t = n => n === 1 ? 'once' : `${n} times`; return !all ? 'Not done yet.' : n === all ? `Done ${t(n)}.` : n ? `Done ${t(n)} with this one, ${all} in all.` : `This one not yet, ${all} session${all === 1 ? '' : 's'} before it.`; };
+// How often it comes, in words. Two that work the same muscles take turns, so each of them comes less often than its own rhythm says.
+const daysSay = r => { const p = turns().pace?.().get(r.cid || 'gen'); return p ? `About every ${p.n} days${p.by ? `, in turns with ${ofIssue(p.by)}` : ''}` : r.days; };
+// The line on Today when the day is full and some of it can wait.
+const fullSay = () => { const n = A.blocked() ? 0 : [...turns()].filter(([id, x]) => { const r = plansOn().find(y => y[0] === id)?.[1]; return x.why === 'full' && r && when(r).k === 'wait'; }).length; return n ? `That is a lot for one day. ${['One', 'Two', 'Three', 'Four', 'Five'][n - 1] || n} of these can wait until tomorrow.` : lotToday() ? 'That is a lot for one day. You can leave one out. It comes again.' : ''; };
+// Still a lot, but nothing in it can go tomorrow without working the same muscles two days in a row.
+const lotToday = () => { if (A.blocked()) return false; const l = plansOn().map(x => x[1]).filter(r => ['due', 'half', 'done'].includes(when(r).k)); return l.length > 1 && l.some(r => when(r).k === 'due') && l.reduce((s, r) => s + minutes(least(r)), 0) > 60; };
 // The day plan (DAYS, above), once per drawing: it is asked for on every card.
 let turnsNow = null, drawing = 0; const drawn = f => (...a) => { if (!drawing++) turnsNow = null; try { return f(...a); } finally { if (!--drawing) turnsNow = null; } };
 const turns = () => drawing ? turnsNow ||= dayPlan() : dayPlan();
@@ -104,7 +131,7 @@ let grp = null; const hardOf = id => { if (!['strength', 'power'].includes(windo
 function dayPlan() {
   const WD = window.WEBDATA, groups = id => [...new Set(WD?.M?.[id] ? WD.M[id].map(i => WD.P[i][2]) : hardOf(id))], both = ['l', 'r'], sides = (id, c) => groups(id).length ? sideSet(id, c) : both, R = A.rec.routines;
   const l = [...live().filter(c => A.routineOf(c)).map(c => ({ c, r: A.routineOf(c), id: c.id })), ...(R.gen ? [{ c: null, r: R.gen, id: 'gen' }] : []), ...goalsOn().filter(g => R[g.id]).map(g => ({ c: null, r: R[g.id], id: g.id }))], of = x => (Array.isArray(x) ? x : []).filter(y => y && y.id);
-  const list = l.map(({ c, r, id }) => ({ id, gap: gapOf(r), easy: gapOf(r) === 1, skip: r.skip === M.day(), from: r.at || M.day(), off: !!A.pauseOf(id) || !!(c && A.swapOf(id)), moves: of(r.items).map(x => ({ id: x.id, s: sides(x.id, c) })) }));
+  const list = l.map(({ c, r, id }) => ({ id, gap: gapOf(r), min: minutes(least(r)), easy: gapOf(r) === 1, skip: r.skip === M.day(), from: r.at || M.day(), off: !!A.pauseOf(id) || !!(c && A.swapOf(id)), moves: of(r.items).map(x => ({ id: x.id, s: sides(x.id, c) })) }));
   const done = (id, d, res) => ({ id, d, moves: of(res).map(x => ({ id: x.id, s: sides(x.id, A.byId(id)) })) }), sess = [...A.rec.sessions.map(s => done(s.cid || 'gen', s.at.slice(0, 10), s.res)), ...l.filter(x => A.partOf(x.r)?.res.length).map(x => done(x.id, M.day(), A.partOf(x.r).res))];
   try { return window.DAYS.plan(list, sess, groups, M.day()); } catch (e) { console.error('day plan', e); return new Map(); }
 }
@@ -118,6 +145,7 @@ const dayWord = iso => iso === M.plus(M.day(), 1) ? 'tomorrow' : `on ${M.date(is
 // Why it waits and when its turn comes, as the plan has it. Two days when the second one hangs on what gets done today.
 function waitSay(x) {
   const m = worked(x.on), day = x.next ? dayWord(x.next) : 'soon', rest = when => `Your ${m.n} worked ${when} in ${forIt(x.by)}, so ${m.one ? 'it gets' : 'they get'} a day off`;
+  if (x.why === 'full') return `This one can wait until ${x.next && dayWord(x.next) !== 'tomorrow' ? dayWord(x.next).replace('on ', '') : 'tomorrow'}. Together with the others it is a lot for one day.`;
   if (x.why === 'turn' && !x.did) return `${cap(ofIssue(x.by))} ${plural(A.byId(x.by)) ? 'go' : 'goes'} first today, because both work your ${m.n}. This one comes ${day}${x.alt ? `, or ${dayWord(x.alt)} if you skip that` : ''}.`;
   return x.alt ? `${rest(x.did ? 'today' : 'yesterday')}. Its turn is ${day}, or ${dayWord(x.alt)} if you skip ${ofIssue(x.then)} today.` : `${cap(day)}. ${rest(x.did ? 'today' : 'yesterday')}${x.did ? ' first' : ''}.`;
 }
@@ -128,14 +156,18 @@ const cutToday = r => { const l = today1(sessions(r)), s = l.at(-1); return s &&
 // Where one routine stands today. k: new (a new plan comes first), stop, half (put off in the middle), pause, done, wait (another issue took the day), rest, due.
 function when(r) {
   const c = A.byId(r.cid), gl = goal(r.cid), id = c || gl ? r.cid : 'gen', p = A.pauseOf(id), w = turns().get(id); if (c?.status === 'gone') return { k: 'gone', say: 'This issue is gone, so its routine rests.' }; if (gl && gl.st !== 'on') return { k: 'gone', say: 'You reached this goal, so its plan rests.' };
-  if (A.blocked()) return { k: 'stop', p, say: 'Waits until the warning is checked.' }; const sw = c && !doneToday(r) && (!p || p.k === 'change') && A.swapOf(c.id); if (sw) return { k: 'new', ...NEW[sw.k] }; const half = !p && A.partOf(r); if (half) return { k: 'half', say: `${half.res.length} of ${r.items.length} moves done today.` }; if (doneToday(r)) return { k: 'done', p, cut: cutToday(r), say: `${cutToday(r) || 'Done'} today. ${p ? `Now it is paused. ${pausedBy(p)}` : `Next one ${nextDay(r, w)}.`}` }; if (p) return { k: 'pause', p, say: `Paused. ${pausedBy(p)}` };
+  if (A.blocked()) return { k: 'stop', p, say: 'Waits until the warning is checked.' }; const sw = c && !doneToday(r) && (!p || p.k === 'change') && A.swapOf(c.id); if (sw) return { k: 'new', ...NEW[sw.k] }; const half = !p && A.partOf(r); if (half) return { k: 'half', say: `${half.res.length} of ${r.items.length} moves done today.` }; const rounds = r.per > 1 && !p && !cutToday(r) ? today1(sessions(r)).length : 0; if (rounds && rounds < r.per) return { k: 'done', p, cut: '', more: `${rounds} of ${r.per}`, say: `Done ${rounds} of about ${r.per} for today. The next one in a few hours.` }; if (gl && doneToday(r) && onlyShared(r)) return { k: 'rest', p, say: sharedDay(r, w) }; if (doneToday(r)) return { k: 'done', p, cut: cutToday(r), say: `${cutToday(r) || 'Done'} today. ${p ? `Now it is paused. ${pausedBy(p)}` : `Next one ${nextDay(r, w)}.`}` }; if (p) return { k: 'pause', p, say: `Paused. ${pausedBy(p)}` };
   if (r.skip === M.day() && w?.k === 'rest') return { k: 'rest', say: `Not today, as you said. Next one ${nextDay(r, w)}.` };
   if (!due(r)) return { k: 'rest', say: `Rest day. Next one ${nextDay(r, w)}.` }; if (w?.k === 'wait') return { k: 'wait', w, say: waitSay(w) };
   // A session of another issue that is still open has had every move of this one: nothing is left here today.
-  const d = doneFor(r); if (r.items.length && r.items.every(x => d.get(x.id) && !d.get(x.id).left)) return { k: 'done', all: 1, p: null, cut: '', say: `Its moves are done for today, with ${ofIssue(d.get(r.items[0].id).by)}.` };
-  return { k: 'due', with: w?.with || [], say: `${r.days}.` };
+  const d = doneFor(r); if (r.items.length && r.items.every(x => d.get(x.id) && !d.get(x.id).left)) return gl ? { k: 'rest', all: 1, p: null, say: sharedDay(r, w) } : { k: 'done', all: 1, p: null, cut: '', say: `Its moves are done for today, with ${owners(r, d)}.` };
+  return { k: 'due', r, with: w?.with || [], say: `${daysSay(r)}.` };
 }
 const pausedBy = p => p.id && MOVES[p.id] && !p.say.toLowerCase().includes(MOVES[p.id].name.toLowerCase()) ? `${MOVES[p.id].name}: ${low(p.say)}` : p.say;
+// Whose sessions had the moves of this one today: every one of them, not only the first.
+const owners = (r, d = doneFor(r), l = r.items) => W.and([...new Set(l.map(x => d.get(x.id)?.by).filter(Boolean))].map(ofIssue));
+// A goal is not "Done" today because another session had the same moves. Its exercises count, and its own main thing may still be open.
+const onlyShared = r => today1(sessions(r)).every(s => s.res.length && s.res.every(x => x.by)), sharedDay = (r, w) => `Its exercises are done for today, with ${owners(r)}.${lastOf(r) === M.day() ? ` Next session ${nextDay(r, w)}.` : ''}`;
 // The sides a move is done on for one issue.
 const sideSet = (id, c) => { const K = window.KNOW, s = MOVES[id] ? K.itemFor(id, K.DOSE.medium, c).side : ''; return s === 'left' ? ['l'] : s === 'right' ? ['r'] : ['l', 'r']; };
 // The moves of a routine that another issue's session already had today. They are done once and count for both. left: the side that is still open.
@@ -145,10 +177,24 @@ function doneFor(r) {
     const open = need.filter(z => !had.has(z)); if (by && open.length < need.length) out.set(x.id, { by, felt, ...(open.length ? { left: open[0] === 'l' ? 'left' : 'right' } : {}) }); } return out;
 }
 const FELTS = ['fine', 'some', 'bad'], withIt = d => `Done today with ${ofIssue(d.by)}`, stillTo = (r, d = doneFor(r)) => ({ ...r, items: r.items.filter(x => !d.get(x.id) || d.get(x.id).left) });
+// A move that stands in two plans is done once and counts for both, so it is done with the smallest amount either of them allows: what a sore spot can take today holds wherever that move is done, and both plans show it.
+// These are copies. Every plan keeps its own amount and goes back to it when the other one ends. less: the plan that asks for less.
+const plansOn = () => [...live().map(c => [c.id, A.routineOf(c)]), ['gen', A.rec.routines.gen], ...goalsOn().map(g => [g.id, A.rec.routines[g.id]])].filter(x => x[1]);
+function least(r) {
+  const me = r.cid || 'gen', others = plansOn().filter(([id]) => id !== me); let n = 0; if (!others.length) return r;
+  const items = r.items.map(x => { let y = x; for (const [id, o] of others) { const z = o.items.find(q => q.id === x.id); if (z && sideSet(x.id, A.byId(me)).some(s => sideSet(x.id, A.byId(id)).includes(s))) for (const k of ['sets', 'reps', 'secs']) if (y[k] && z[k] && z[k] < y[k]) y = { ...y, [k]: z[k], less: id }; } if (y !== x) n++; return y; }); return n ? { ...r, items } : r;
+}
+// What goes when an issue is deleted, for its own page and for the chat.
+const delSay = c => `Its chat, pain numbers, checks, routine and story lines go too.${A.staysSay(c)} If it only got better, use “It is gone”, so I can still learn from it.`;
+const lessSay = x => x.less ? `The smaller amount, because it is in ${forIt(x.less)} too.` : '';
+// What is left of a routine today, the one count for every screen: the moves another session already had are out, and shared ones have their smallest amount.
+const leftToday = (r, t = when(r)) => least(t.k === 'due' ? stillTo(r) : r);
+// "2 moves left, about 3 minutes"
+const size = (r, t = when(r), word = 'move') => { const o = leftToday(r, t), n = o.items.length; return `${n} ${word}${n === 1 ? '' : 's'}${n < r.items.length ? ' left' : ''}, about ${minutes(o)} minutes`; };
 // What a card says about the moves that are done already.
-const sharedSay = (r, d) => { const l = r.items.filter(x => d.get(x.id) && !d.get(x.id).left); return l.length ? `${W.and(l.map((x, i) => i ? low(MOVES[x.id].name) : MOVES[x.id].name))}: done today with ${ofIssue(d.get(l[0].id).by)}, so ${l.length > 1 ? 'they count' : 'it counts'} here too.` : ''; };
+const sharedSay = (r, d) => { const l = r.items.filter(x => d.get(x.id) && !d.get(x.id).left); return l.length ? `${W.and(l.map((x, i) => i ? low(MOVES[x.id].name) : MOVES[x.id].name))}: done today with ${owners(r, d, l)}, so ${l.length > 1 ? 'they count' : 'it counts'} here too.` : ''; };
 // Something waits on Today: a session that can start now, or a question about this morning.
-const todo = () => !A.blocked() && (mornings().length > 0 || [...live(), ...goalsOn()].map(A.routineOf).concat(A.rec.routines.gen).some(r => r && ['due', 'half', 'new'].includes(when(r).k)));
+const todo = () => !A.blocked() && (!!A.redWait() || mornings().length > 0 || [...live(), ...goalsOn()].map(A.routineOf).concat(A.rec.routines.gen).some(r => r && ['due', 'half', 'new'].includes(when(r).k)));
 
 // ---------- the morning after ----------
 // Asked once per session, from the next day on, and before that routine goes on. After ten days nobody remembers, so it is let go.
@@ -168,17 +214,19 @@ function askMorning(id, then) { const c = A.byId(id) || goal(id), r = A.rec.rout
 // ---------- what comes next for one issue ----------
 // One button, always the thing that helps this issue most right now. s and p: the short words for a small card.
 const lookDue = (c, r) => { const at = [r.at, c.lookedAt].filter(Boolean).sort().at(-1), n = r.recheck ? r.recheck.days - ago(at) : 1; return { due: n <= 0 && sessions(r).length > 0, n, on: M.plus(M.day(), Math.max(0, n)) }; };
+// An emergency that only the scoring thinks of is one question away from a yes or a no. Nothing else is asked or offered next to it before that.
+const redStep = c => ({ k: 'red', say: 'One question comes first. It is about something that can’t wait.', b: 'Answer it', s: 'Answer', go: () => { tab = 'over'; A.go('space', c.id); A.wider.show(c); } }), heldBy = p => ({ k: 'pause', say: `Paused. ${p.say}`, b: 'Answer it', s: 'Answer it', go: () => A.openRed(A.byId(p.cid)) });
 function step(c) {
   const chat = () => A.go('coach', c.id), r = A.routineOf(c);
   if (A.blocked()) return { k: 'stop', say: 'Waits until the warning is checked.', b: 'See the warning', go: warn };
-  if (A.unasked(c)) return { k: 'safe', say: 'The safety questions are not done yet.', b: 'Answer them', go: chat };
-  const m = morning(r); if (m) return { k: 'morn', say: morningQ(c, m), b: 'Answer', go: () => askMorning(c.id) };
+  if (A.unasked(c)) return { k: 'safe', say: A.oldSafe(c) ? `${A.weeksGone(c)}, so I ask the safety questions again.` : 'The safety questions are not done yet.', b: 'Answer them', go: chat };
+  if (c.judged && A.wider.holds(c)) return redStep(c); const m = morning(r); if (m) return { k: 'morn', say: morningQ(c, m), b: 'Answer', go: () => askMorning(c.id) };
   if (!c.judged) return { k: 'ask', say: 'A few more questions, then I can say what it could be.', b: 'Go on with the questions', s: 'Go on', go: chat };
   if (A.asking(c.id)) return { k: 'wait', say: 'There is a question waiting in its chat.', b: 'Answer it', go: chat };
   const t = r && when(r); if (t?.k === 'half') return { k: 'move', say: `You stopped halfway: ${t.say}`, b: 'Carry on', s: 'Carry on', go: () => begin(c.id) };
   if (t?.k === 'new') return { k: 'new', say: t.say, b: t.b, s: 'See it', go: () => A.goNew(c.id) }; const nw = r && A.news(c); if (nw && !['due', 'pause', 'stop'].includes(t.k)) return { k: 'new', say: nw.say, b: nw.b, s: 'See it', go: nw.go };
-  if (t?.k === 'due') return { k: 'move', say: `Today’s session: ${(o => `${moves(o)}${o.items.length < r.items.length ? ' left' : ''}, about ${minutes(o)} minutes`)(stillTo(r))}.`, b: 'Start the session', s: 'Start', go: () => begin(c.id) };
-  if (t?.k === 'pause') return { k: 'pause', say: `Its routine is paused. ${pausedBy(t.p)}`, p: 'Its routine is paused.', b: 'See what to do', s: 'See why', go: () => A.go('routine', c.id) };
+  if (t?.k === 'due') return { k: 'move', say: `Today’s session: ${size(r, t)}.`, b: 'Start the session', s: 'Start', go: () => begin(c.id) };
+  if (t?.p?.k === 'red') return heldBy(t.p); if (t?.k === 'pause') return { k: 'pause', say: `Its routine is paused. ${pausedBy(t.p)}`, p: 'Its routine is paused.', b: 'See what to do', s: 'See why', go: () => A.go('routine', c.id) };
   if (!r) return { k: 'plan', say: 'I know enough to suggest a routine.', b: 'See what should help', s: 'See it', go: chat };
   if (lookDue(c, r).due) return { k: 'look', say: 'Is the routine working? It is time to check.', b: 'Check now', go: () => A.checkNow(c) };
   if (t.k === 'wait') return { k: 'rest', say: `Next session: ${low(t.say)}`, b: 'Open its routine', s: 'Open', go: () => A.go('routine', c.id) };
@@ -190,8 +238,8 @@ const READY = new Set(['morn', 'ask', 'wait', 'move', 'plan', 'look', 'check', '
 // What waits next to the session of today: a harder version, a new plan, or a check that is due.
 function besides(c) { const x = step(c), r = A.routineOf(c), l = []; if (x.k !== 'move') return l; const n = A.news(c); if (n) l.push(n); if (r && lookDue(c, r).due) l.push({ t: 'Time to check', say: 'Is the routine working? It is time to check.', b: 'Check now', go: () => A.checkNow(c) }); return l; }
 function firstUp() {
-  const l = live(); if (l.length < 2 || A.blocked()) return null; const s = l.map(c => { const n = +painNow(c) || 0, tr = P.trend(A.rec, c), x = step(c); return { c, x, n, tr, t: x.k === 'safe' ? 2 : READY.has(x.k) ? 1 : 0, v: n * 1.2 + (['up', 'worse'].includes(tr.k) || tr.d > 1 ? 2.5 : 0) + ({ ask: 1.5, wait: 2, morn: 2, move: 1, plan: 1, look: 1 }[x.k] || 0) }; }).sort((a, b) => b.t - a.t || b.v - a.v), a = s[0]; if (!a.t) return null;
-  const most = l.every(c => c === a.c || (+painNow(c) || 0) < a.n), why = a.x.k === 'safe' ? '' : most && a.n > 0 ? 'It hurts most right now.' : ['up', 'worse'].includes(a.tr.k) ? 'It has been getting worse.' : a.x.k === 'move' ? 'Its session is due today.' : ''; return { ...a, why };
+  const l = live(); if (l.length < 2 || A.blocked()) return null; const s = l.map(c => { const n = +painNow(c) || 0, tr = P.trend(A.rec, c), x = step(c); return { c, x, n, tr, t: ['safe', 'red'].includes(x.k) ? 2 : READY.has(x.k) ? 1 : 0, v: n * 1.2 + (['up', 'worse'].includes(tr.k) || tr.d > 1 ? 2.5 : 0) + ({ ask: 1.5, wait: 2, morn: 2, move: 1, plan: 1, look: 1 }[x.k] || 0) }; }).sort((a, b) => b.t - a.t || b.v - a.v), a = s[0]; if (!a.t) return null;
+  const most = l.every(c => c === a.c || (+painNow(c) || 0) < a.n), why = ['safe', 'red'].includes(a.x.k) ? '' : most && a.n > 0 ? 'It hurts most right now.' : ['up', 'worse'].includes(a.tr.k) ? 'It has been getting worse.' : a.x.k === 'move' ? 'Its session is due today.' : ''; return { ...a, why };
 }
 
 // ---------- all issues ----------
@@ -222,7 +270,8 @@ function bar(screen) {
   const c = A.byId(A.roomOf()), gl = goal(A.roomOf()), n = c ? painNow(c) : '', now = screen === 'space' ? tab : screen, gen = !c && !gl, name = c ? short(c) : gl ? A.goals.title(gl) : 'General chat', hot = !c ? A.asking(gl ? gl.id : 'gen') : !A.blocked() && c.status !== 'gone' && (A.unasked(c) || !c.judged || A.asking(c.id) || !!A.news(c) || !!A.swapOf(c.id));
   e.setAttribute('style', hue(c || gl)); MORE.steady(e, () => e.replaceChildren(h('div', { class: 'irow' }, h('button', { class: 'back', 'aria-label': gl ? 'Back to all goals' : 'Back to all issues', onclick: () => A.go(gl ? 'goals' : 'issues') }, icon('M15 5l-7 7 7 7')), h('button', { class: 'iname', 'aria-haspopup': 'dialog', 'aria-label': `${name}. Switch to another issue or goal`, onclick: switcher }, (c || gl) && dot(c || gl), h('b', {}, name), icon('M6 9l6 6 6-6')), n !== '' && h('button', { class: 'ipain', 'aria-label': `Pain ${n} out of 10. Update it`, onclick: () => rate(c) }, h('b', {}, String(n)), '/10')),
     h('div', { class: 'itabs', role: 'tablist', 'aria-label': name }, ...TABS.filter(([k]) => !gen || k === 'coach' || k === 'routine' && (A.rec.routines.gen || screen === 'routine')).map(([k, t]) => h('button', { role: 'tab', 'aria-selected': String(now === k), onclick: () => { if (k === 'coach' || k === 'routine') return A.go(k, A.roomOf()); tab = k; A.go('space', A.roomOf()); $('#space').scrollTop = 0; } }, gl && k === 'routine' ? 'Plan' : t, k === 'coach' && hot && now !== 'coach' && h('i', { class: 'dot', 'aria-label': 'something is waiting' })))), ...[now === 'coach' && !A.stopActive() ? null : strip()].filter(Boolean)), '[aria-selected=true]'); // the page below starts where the bar ends
-  const px = say && e.offsetHeight; px ? $('#app').style.setProperty('--ib', px + 'px') : $('#app').style.removeProperty('--ib');
+  const px = e.offsetHeight; px ? $('#app').style.setProperty('--ib', px + 'px') : $('#app').style.removeProperty('--ib'); // with large text the bar is taller
+  const row = e.querySelector('.itabs'), cur = row?.querySelector('[aria-selected=true]'); if (cur && row.scrollWidth > row.clientWidth) row.scrollLeft = cur.offsetLeft - row.offsetLeft - (row.clientWidth - cur.offsetWidth) / 2;
 }
 function sheet(title, ...kids) { document.querySelector('.over')?.remove(); const shut = () => { o.remove(); removeEventListener('keydown', esc); }, esc = e => { if (e.key === 'Escape') shut(); }, s = h('div', { class: 'sheet', role: 'dialog', 'aria-modal': 'true', 'aria-label': title }, h('div', { class: 'top' }, h('h2', {}, title), h('button', { class: 'x', 'aria-label': 'Close', onclick: () => shut() }, '×')), ...kids), o = h('div', { class: 'over', onclick: e => { if (e.target === o) shut(); } }, s); document.body.append(o); addEventListener('keydown', esc); s.querySelector('.x').focus({ preventScroll: true }); return shut; }
 function switcher() {
@@ -257,7 +306,7 @@ function drawSpace() {
 const way = e => h('div', { class: 'row' }, h('div', {}, h('h3', {}, W.WAYS[e.id].n), h('p', { class: 'small' }, W.WAYS[e.id].what)), h('span', { class: `tag ${e.role}` }, W.ROLES[e.role]));
 // Where this issue stands, in four steps. What comes next is right under it.
 function whereAt(c, b, r) {
-  const L = r && lookDue(c, r), l = [['Questions', c.judged && !A.unasked(c)], ['Best guess', !!b && !b.lost], ['Routine', !!r], [r ? L.due ? 'Check now' : `Next check ${nice(L.on)}` : 'Next check', false]], i = l.findIndex(x => !x[1]);
+  const L = r && lookDue(c, r), l = [['Questions', c.judged && (!A.unasked(c) || A.oldSafe(c))], ['Best guess', !!b && !b.lost], ['Routine', !!r], [r ? L.due ? 'Check now' : `Next check ${nice(L.on)}` : 'Next check', false]], i = l.findIndex(x => !x[1]);
   return h('ol', { class: 'steps4', style: hue(c), 'aria-label': 'Where this issue stands' }, ...l.map(([t, ok], k) => h('li', { class: ok ? 'on' : k === i ? 'now' : '', 'aria-current': k === i ? 'step' : null }, h('i', { 'aria-hidden': 'true' }, ok ? '✓' : String(k + 1)), h('span', {}, t, ok && h('span', { class: 'sr' }, ', done')))));
 }
 const backCard = c => h('div', { class: 'card next' }, h('p', {}, `You marked this as gone${c.goneAt ? ` on ${nice(c.goneAt)}` : ''}. Its chat, routine and numbers stay here to read.`), h('button', { class: 'go', onclick: A.parts().gone(c) }, 'It is back'));
@@ -271,7 +320,7 @@ function litPic(c, m, k) {
   queueMicrotask(() => { const o = wov(c), hot = pickedIn(o), t = Object.fromEntries((hot?.parts || []).map(n => [n, { c: AT.MARK, e: 1 }])); if (b.isConnected) pics.push(AT.scene(b, { layers: LOOKS[k][1], tint: t, spots: at.map(p => ({ p: p.slice(0, 3), r: p[3], c: solid(c), a: .5 })), cam: AT.camAt(at, 2.7), label: `${hot?.n || ''}, lit on the body` })); }); return b;
 }
 function overview(c) {
-  const rec = A.rec, off = c.status === 'gone', x = off ? null : step(c), b = c.judged ? T.board(c, rec) : null, r = A.routineOf(c), ways = c.judged && !off ? W.weigh(c, rec).list.filter(e => ['main', 'helps', 'maybe', 'later'].includes(e.role)) : [], o = wov(c), other = live().filter(d => d !== c), q = M.doubts(rec).find(d => d.cid === c.id), H = heroOf(c), box = H.querySelector('.hero');
+  const rec = A.rec, off = c.status === 'gone', x = off ? null : step(c), b = c.judged ? T.board(c, rec) : null, r = A.routineOf(c), ways = c.judged && !off ? W.weigh(c, rec).list.filter(e => ['main', 'helps', 'maybe', 'later'].includes(e.role)) : [], o = wov(c), other = live().filter(d => d !== c), q = M.doubts(rec, A.story?.lines).find(d => d.cid === c.id), H = heroOf(c), box = H.querySelector('.hero');
   // One list of what it involves. A tap shows it on the body and says what it does.
   const told = h('div', { class: 'told', 'aria-live': 'polite' }), tell1 = (y, k) => { const m = k === 'muscle' && bookOf(y.id); told.replaceChildren(...(y ? [h('div', { class: 'card' }, h('h3', {}, m ? m.name : y.n), litPic(c, m, k), h('p', {}, m ? m.job : `${cap(y.why || 'the spot')}.`), m && h('button', { class: 'link', onclick: () => MORE.muscle(m, { from: c }) }, 'More about it'))] : [])); };
   const row = (y, sub) => h('button', { class: 'chip', 'aria-pressed': String(pickd === sub + ' ' + y.id), onclick: e => { const on = pickd !== sub + ' ' + y.id; pickd = on ? sub + ' ' + y.id : ''; for (const z of e.currentTarget.closest('.inv').querySelectorAll('.chip')) z.setAttribute('aria-pressed', 'false'); e.currentTarget.setAttribute('aria-pressed', String(on)); look = sub; box?.dress?.(); H.querySelectorAll('.vchip').forEach((v, i) => { if (i < Object.keys(LOOKS).length) v.setAttribute('aria-pressed', String(Object.keys(LOOKS)[i] === look)); }); if (on) { e.currentTarget.closest('.sec').after(told); tell1(y, sub); told.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); } else told.replaceChildren(); } }, sub === 'muscle' && bookOf(y.id)?.name || y.n);
@@ -294,7 +343,7 @@ function tellMore(c, cv, open) {
     !c.judged && h('div', { class: 'row' }, h('p', {}, 'First the questions I still have about this one.'), h('button', { class: 'link', 'aria-label': 'Answer: the questions I still have', onclick: () => A.go('coach', c.id) }, 'Answer')),
     n && h('div', { class: 'card', style: 'margin-top:10px' }, h('p', { class: 'small' }, 'This would tell me most now'), h('h3', {}, n.x.name), h('p', {}, window.KNOW.noSide(c, n.why)), h('button', { class: 'go', onclick: () => MORE.check(c) }, `Do this check, ${n.x.secs < 90 ? 'about a minute' : 'about 2 minutes'}`)),
     ...l.slice(0, 3).map(x => x.e()), l.length > 3 && h('details', { class: 'more' }, h('summary', {}, `More I could use (${l.length - 3})`), ...l.slice(3).map(x => x.e())),
-    A.blocked() && h('p', { class: 'small', style: 'margin-top:8px' }, 'Hands-on checks wait until the warning has been checked.'), !A.blocked() && kept.length > 0 && h('p', { class: 'small', style: 'margin-top:8px' }, `${n ? 'Some checks' : 'Hands-on checks'} for this spot wait. ${kept.slice(0, 2).join(' ')}`), c.judged && !A.blocked() && !A.asking(c.id) && T.every(c, A.rec).length > 1 && h('button', { class: 'link', onclick: () => MORE.allChecks(c) }, 'See every check for this spot'));
+    A.blocked() && h('p', { class: 'small', style: 'margin-top:8px' }, 'Hands-on checks wait until the warning has been checked.'), !A.blocked() && kept.length > 0 && h('p', { class: 'small', style: 'margin-top:8px' }, `${n ? 'Some checks' : 'Hands-on checks'} for this spot wait. ${kept.slice(0, 2).join(' ')}`), c.judged && !A.blocked() && !A.redWait() && !A.asking(c.id) && T.every(c, A.rec).length > 1 && h('button', { class: 'link', onclick: () => MORE.allChecks(c) }, 'See every check for this spot'));
 }
 function progress(c) {
   const rec = A.rec, old = A.parts(c), off = c.status === 'gone', tr = P.trend(rec, c), own = P.own(rec).filter(l => l.cid === c.id && !l.two), said = MORE.linesOf(c.id), r = A.routineOf(c), lastN = P.numbers(rec, c).at(-1), wait = P.waiting(rec).find(w => w.c.id === c.id && w.need), cv = M.coverage(c, rec), tried = off || cv.list.some(x => x.k === 'tried' && x.ok) || old.tries?.querySelector('.row, .trybox'); // else "Tell me more" already asks for it
@@ -306,28 +355,32 @@ function progress(c) {
     r && h('div', { class: 'row' }, h('div', {}, h('h3', {}, 'Its routine'), h('p', { class: 'small' }, `Started ${nice(r.at)}. ${count(r)}`)), h('button', { class: 'link', onclick: () => A.go('routine', c.id) }, 'Open')),
     MORE.handsList(c), old.tests, tried && old.tries, MORE.added(c),
     h('div', { class: 'list' }, h('button', { class: 'go alt', onclick: () => MORE.sheet(c) }, 'Make a page for a professional'), !off && h('button', { class: 'go alt', onclick: old.gone(c) }, 'It is gone')),
-    h('div', {}, h('button', { class: 'link', onclick: e => MORE.sure(e.currentTarget.parentNode, `Delete ${short(c)}? Its chat, pain numbers, checks, routine and story lines go too.${A.staysSay(c)} If it only got better, use “It is gone”, so I can still learn from it.`, 'Delete it', () => { const name = short(c), back = A.undoDrop(c); if (A.dropProblem(c)) { A.go('issues'); toast(`Deleted: ${name}`, ['Undo', back]); } }) }, 'Delete this issue'))];
+    h('div', {}, h('button', { class: 'link', onclick: e => MORE.sure(e.currentTarget.parentNode, `Delete ${short(c)}? ${delSay(c)}`, 'Delete it', () => { const name = short(c), back = A.undoDrop(c); if (A.dropProblem(c)) { A.go('issues'); toast(`Deleted: ${name}`, ['Undo', back]); } }) }, 'Delete this issue'))];
 }
 
 // ---------- today ----------
+// Do the two plans ask for different amounts of a move they share?
+const fewer = (t, o) => { const r = A.rec.routines[o.id]; return !!r && [r, t.r].some(q => q && least(q).items.some(x => x.less && o.moves.includes(x.id))); };
 // Two routines with the same move go on one day: said before the first one starts.
-const togetherSay = t => { const o = t.k === 'due' && t.with?.find(o => o.id === 'gen' ? !doneToday(A.rec.routines.gen) : !doneToday(A.rec.routines[o.id])); return o ? `Same day as ${ofIssue(o.id)}: ${W.and(o.moves.map(m => low(MOVES[m].name)))} ${o.moves.length > 1 ? 'are' : 'is'} in both, and you do ${o.moves.length > 1 ? 'each' : 'it'} once.` : ''; };
+const togetherSay = t => { const o = t.k === 'due' && t.with?.find(o => o.id === 'gen' ? !doneToday(A.rec.routines.gen) : !doneToday(A.rec.routines[o.id])); return o ? `Same day as ${ofIssue(o.id)}: ${W.and(o.moves.map(m => low(MOVES[m].name)))} ${o.moves.length > 1 ? 'are' : 'is'} in both, and you do ${o.moves.length > 1 ? 'each' : 'it'} once${fewer(t, o) ? ', with the smaller amount' : ''}.` : ''; };
 // Who only waits because this one goes first today: with "Not today" that one can go instead.
 const frees = id => { const l = [...turns()].filter(([, x]) => x.k === 'wait' && x.why === 'turn' && !x.did && x.by === id && x.then === id); return l[0]?.[0] || null; };
 // A harder version or a new plan next to the session of today.
 const newsLine = c => { const y = A.news(c); return y && h('div', { class: 'ifoot' }, h('p', { class: 'small' }, y.say), h('button', { class: 'chip', 'aria-label': `${y.b}: ${short(c)}`, onclick: y.go }, y.b)); };
 function drawToday() {
   hues(); clearPics(); const rec = A.rec, l = live(), g = rec.routines.gen, old = A.parts(), up = MORE.updated(), order = { half: -1, due: 0, new: .5, wait: 1, rest: 2, done: 3, pause: 4, stop: 5 };
-  const card = (r, c, gl) => { const t = when(r), id = c || gl ? r.cid : 'gen', name = c ? short(c) : r.title, had = t.k === 'due' ? doneFor(r) : new Map(), rest = stillTo(r, had), names = rest.items.map(x => MOVES[x.id].name), one = sharedSay(r, had); return h('article', { class: 'iss', style: hue(c || gl) }, h('button', { class: 'ihead', 'aria-label': `Open the ${gl ? 'plan' : 'routine'}: ${name}`, onclick: () => A.go('routine', id) }, c ? spotPic(c) : gl ? A.goals.pic(gl) : null, h('div', {}, gl && h('p', { class: 'small' }, 'Goal'), h('h2', {}, name), h('p', { class: 'small' }, `${moves(rest)}${rest.items.length < r.items.length ? ' left' : ''}, about ${minutes(rest)} minutes`), h('p', { class: 'small' }, names.slice(0, 3).join(', ') + (names.length > 3 ? ` and ${names.length - 3} more` : '')), t.k !== 'done' && window.KNOW.ready(rest.items) && h('p', { class: 'small needs' }, window.KNOW.ready(rest.items))), t.k === 'done' && h('span', { class: 'tag done' }, t.cut ? t.cut.replace(/ moves done$/, '') : 'Done')),
-    t.k !== 'stop' && h('div', { class: 'ifoot' }, h('p', { class: 'small' }, one || togetherSay(t) || t.say), t.k === 'new' ? h('button', { class: 'chip main', 'aria-label': `${t.b}: ${name}`, onclick: () => A.goNew(id) }, t.b) : t.k === 'pause' || t.k === 'done' && t.p ? h('button', { class: 'chip', 'aria-label': `See why: ${name}`, onclick: () => A.go('routine', id) }, 'See why') : h('button', { class: 'chip' + (['due', 'half'].includes(t.k) ? ' main' : ''), 'aria-label': `${t.k === 'half' ? 'Carry on' : t.k === 'due' ? 'Start' : t.k === 'wait' ? 'Do it today anyway' : 'Do it anyway'}: ${name}`, onclick: () => begin(id) }, t.k === 'half' ? 'Carry on' : t.k === 'due' ? 'Start' : t.k === 'wait' ? 'Do it today anyway' : 'Do it anyway')), t.k !== 'stop' && c && newsLine(c), t.k === 'due' && frees(id) && h('div', { class: 'ifoot' }, h('p', { class: 'small' }, `No time for this one? Then ${ofIssue(frees(id))} can go today.`), h('button', { class: 'chip', 'aria-label': `Not today: ${name}`, onclick: () => { r.skip = M.day(); A.save(); A.paint(); } }, 'Not today'))); };
+  const card = (r, c, gl) => { const t = when(r), id = c || gl ? r.cid : 'gen', name = c ? short(c) : r.title, had = t.k === 'due' ? doneFor(r) : new Map(), rest = leftToday(r, t), names = rest.items.map(x => MOVES[x.id].name), one = sharedSay(r, had); return h('article', { class: 'iss', style: hue(c || gl) }, h('button', { class: 'ihead', 'aria-label': `Open the ${gl ? 'plan' : 'routine'}: ${name}`, onclick: () => A.go('routine', id) }, c ? spotPic(c) : gl ? A.goals.pic(gl) : null, h('div', {}, gl && h('p', { class: 'small' }, 'Goal'), h('h2', {}, name), h('p', { class: 'small' }, size(r, t)), h('p', { class: 'small' }, names.slice(0, 3).join(', ') + (names.length > 3 ? ` and ${names.length - 3} more` : '')), t.k !== 'done' && window.KNOW.ready(rest.items, rec) && h('p', { class: 'small needs' }, window.KNOW.ready(rest.items, rec))), t.k === 'done' && h('span', { class: 'tag done' }, t.more || (t.cut ? t.cut.replace(/ moves done$/, '') : 'Done'))),
+    t.k !== 'stop' && h('div', { class: 'ifoot' }, h('p', { class: 'small' }, one || togetherSay(t) || t.say), t.k === 'new' ? h('button', { class: 'chip main', 'aria-label': `${t.b}: ${name}`, onclick: () => A.goNew(id) }, t.b) : t.p?.k === 'red' ? h('button', { class: 'chip', 'aria-label': `Answer it: ${name}`, onclick: () => A.openRed(A.byId(t.p.cid)) }, 'Answer it') : t.k === 'pause' || t.k === 'done' && t.p ? h('button', { class: 'chip', 'aria-label': `See why: ${name}`, onclick: () => A.go('routine', id) }, 'See why') : h('button', { class: 'chip' + (['due', 'half'].includes(t.k) ? ' main' : ''), 'aria-label': `${t.k === 'half' ? 'Carry on' : t.k === 'due' ? 'Start' : t.more ? 'Next round' : t.k === 'wait' ? 'Do it today anyway' : 'Do it anyway'}: ${name}`, onclick: () => begin(id) }, t.k === 'half' ? 'Carry on' : t.k === 'due' ? 'Start' : t.more ? 'Next round' : t.k === 'wait' ? 'Do it today anyway' : 'Do it anyway')), t.k !== 'stop' && c && newsLine(c), gl && A.goals.aimRow(gl), t.k === 'due' && frees(id) && h('div', { class: 'ifoot' }, h('p', { class: 'small' }, `No time for this one? Then ${ofIssue(frees(id))} can go today.`), h('button', { class: 'chip', 'aria-label': `Not today: ${name}`, onclick: () => { r.skip = M.day(); A.save(); A.paint(); } }, 'Not today'))); };
   const gs = goalsOn(), gHas = gs.filter(x => rec.routines[x.id]), gNot = gs.filter(x => !rec.routines[x.id]); gHas.sort((a, b) => (order[when(rec.routines[a.id]).k] ?? 6) - (order[when(rec.routines[b.id]).k] ?? 6));
   const has = l.filter(c => A.routineOf(c)), not = l.filter(c => !A.routineOf(c)), rank = c => order[when(A.routineOf(c)).k] ?? 6, look = has.filter(c => !A.blocked() && lookDue(c, A.routineOf(c)).due); has.sort((a, b) => rank(a) - rank(b) || (+painNow(b) || 0) - (+painNow(a) || 0));
-  put('today', [top('Today', new Date().toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' })), A.stopActive() || A.wholeOpen() ? strip(1) : null, ...old.orders, morningCard(),
+  const reached = A.blocked() || !A.goals ? [] : A.goals.all().filter(x => x.st === 'done').map(x => ({ g: x, w: A.goals.weekly(x) })).filter(x => x.w?.due && !x.w.off); // goals they reached, when the session that keeps them is due
+  put('today', [top('Today', new Date().toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' })), A.stopActive() || A.wholeOpen() || A.redWait() ? strip(1) : null, ...old.orders, morningCard(),
     l.length > 0 && !A.blocked() && h('button', { class: 'go' + (up || has.some(c => rank(c) <= 0) ? ' alt' : ''), onclick: () => MORE.quick() }, up ? 'Updated today. Change it' : 'Quick update'),
-    (has.length + gHas.length > 0 || g) && h('div', {}, h('h2', {}, 'Your sessions'), h('p', { class: 'small' }, A.blocked() ? 'They wait until the warning is checked.' : has.length + gHas.length > 1 ? `One session per ${!gHas.length ? 'issue' : has.length ? 'issue or goal' : 'goal'}. Do them one at a time, with a break in between.` : 'Stop any time it feels wrong.')),
+    (has.length + gHas.length > 0 || g) && h('div', {}, h('h2', {}, 'Your sessions'), h('p', { class: 'small' }, A.blocked() ? 'They wait until the warning is checked.' : has.length + gHas.length > 1 ? `One session per ${!gHas.length ? 'issue' : has.length ? 'issue or goal' : 'goal'}. Do them one at a time, with a break in between.` : 'Stop any time it feels wrong.'), fullSay() && h('p', {}, fullSay())),
     ...has.map(c => card(A.routineOf(c), c)), ...gHas.map(x => card(rec.routines[x.id], null, x)), g && card(g, null),
     ...look.map(c => h('div', { class: 'row' }, h('div', { style: hue(c) }, h('h3', {}, dot(c), ` ${short(c)}: is it working?`), h('p', { class: 'small' }, 'It is time to check. That takes a minute.')), h('button', { class: 'link', 'aria-label': `Check now: ${short(c)}`, onclick: () => A.checkNow(c) }, 'Check now'))),
     not.length > 0 && h('div', {}, h('h2', {}, has.length ? 'No session yet' : 'What comes next'), ...not.map(c => { const x = step(c); return h('div', { class: 'row' }, h('div', { style: hue(c) }, h('h3', {}, dot(c), ' ', short(c)), h('p', { class: 'small' }, x.say)), x.k !== 'stop' && h('button', { class: 'link', 'aria-label': `${x.s || x.b}: ${short(c)}`, onclick: x.go }, x.s || x.b)); })),
+    ...reached.map(({ g: x, w }) => h('div', { class: 'row' }, h('div', { style: hue(x) }, h('h3', {}, dot(x), ' ', A.goals.title(x)), h('p', { class: 'small' }, `You reached it. Once a week keeps it: ${low(w.say)}`)), h('button', { class: 'link', 'aria-label': `Open the weekly session: ${A.goals.title(x)}`, onclick: () => A.go('routine', x.id) }, 'Open'))),
     gNot.length > 0 && h('div', {}, !not.length && h('h2', {}, has.length + gHas.length ? 'No session yet' : 'What comes next'), ...gNot.map(x => { const y = A.goals.step(x); return h('div', { class: 'row' }, h('div', { style: hue(x) }, h('h3', {}, dot(x), ' ', A.goals.title(x)), h('p', { class: 'small' }, y.say)), y.k !== 'stop' && h('button', { class: 'link', 'aria-label': `${y.s || y.b}: ${A.goals.title(x)}`, onclick: y.go }, y.s || y.b)); })),
     !l.length && !g && !gs.length && h('div', { class: 'list' }, h('p', {}, 'Nothing planned. Show me what hurts, or pick what you want to get better at. The sessions of both stand here.'), h('button', { class: 'go', onclick: () => A.go('body') }, 'Show me on the body'), h('button', { class: 'go alt', onclick: () => A.goals.pickGoal({}) }, 'Pick a goal'))]);
 }
@@ -378,7 +431,7 @@ function twoView(p, show, res) {
   const a = A.byId(p.a), b = A.byId(p.b), t = p.time, v = p.verdict;
   const line = x => h('button', { class: 'row lit', 'data-lit': x.layer + x.id, 'aria-pressed': String(lit === x.layer + x.id), onclick: () => show(x) }, h('span', {}, h('b', {}, x.n), h('span', { class: 'small', style: 'display:block' }, x.say)), evTag(x.ev || 'fact')), rest = p.share.filter(x => x.more), top4 = {}; for (const s of p.share) if (!s.more) (top4[s.layer] ||= []).push(s);
   return h('div', { class: 'web' }, h('div', { class: 'card' }, h('p', { class: 'small' }, `${short(a)} and ${low(short(b))}`), h('h2', {}, verd(p, res)), h('p', {}, v.say), v.because?.length > 0 && h('div', {}, h('h3', {}, 'What points to a link'), h('ul', {}, ...v.because.map(x => h('li', {}, x)))), v.against?.length > 0 && h('div', {}, h('h3', {}, 'What speaks against it'), h('ul', {}, ...v.against.map(x => h('li', {}, x)))), v.open?.length > 0 && h('div', {}, h('h3', {}, 'Not known yet'), h('ul', {}, ...v.open.map(x => h('li', {}, x)))), p.note && h('p', {}, p.note)),
-    h('div', {}, h('h2', {}, 'What they share'), p.share.length ? AT?.start() && h('p', { class: 'small' }, 'Tap one to light it up on the body.') : h('p', {}, `Nothing that I can find.${first(p, res) ? '' : ' That is useful to know: treat them as two separate things.'}`), ...Object.entries(top4).map(([k, l]) => h('div', { class: 'sec' }, h('h3', {}, LNAME[k] || k), ...l.map(line))), rest.length > 0 && h('details', { class: 'more' }, h('summary', {}, `Smaller things they share (${rest.length})`), ...rest.map(line))),
+    h('div', {}, h('h2', {}, 'What they share'), p.share.length ? AT?.start() && h('p', { class: 'small' }, 'Tap one to light it up on the body.') : h('p', {}, v.k === 'unknown' ? 'Nothing that I can find yet. That can still change when both are worked out.' : `Nothing that I can find.${first(p, res) || v.k !== 'little' ? '' : ' That is useful to know: treat them as two separate things.'}`), ...Object.entries(top4).map(([k, l]) => h('div', { class: 'sec' }, h('h3', {}, LNAME[k] || k), ...l.map(line))), rest.length > 0 && h('details', { class: 'more' }, h('summary', {}, `Smaller things they share (${rest.length})`), ...rest.map(line))),
     p.apart?.length > 0 && h('details', { class: 'more' }, h('summary', {}, 'What they don’t share'), ...p.apart.map(x => h('div', { class: 'row one' }, h('div', {}, h('b', {}, x.n || LNAME[x.layer]), h('p', { class: 'small' }, x.say))))),
     h('div', {}, h('h2', {}, 'Over time, in your own numbers'), both(a, b), h('p', {}, t.say), t.k === 'few' && t.need > 0 && h('div', { class: 'meter', role: 'img', 'aria-label': `${t.n} of ${t.need} days` }, h('i', { style: `width:${Math.min(100, t.n / t.need * 100)}%` }))),
     p.known?.some(k => k.fits !== false) && h('div', {}, h('h2', {}, 'What studies found'), ...p.known.filter(k => k.fits !== false).map(k => h('div', { class: 'row one' }, h('div', {}, evTag(k.ev), h('p', {}, k.say), srcOf(k.src))))),
@@ -397,5 +450,5 @@ function both(a, b) {
   return h('div', {}, svg, h('div', { class: 'key' }, h('span', { style: hue(a) }, dot(a), short(a)), h('span', { style: hue(b) }, dot(b), short(b))), tip);
 }
 const leave = () => { hero?.stop(); webv?.stop(); hero = webv = null; clearPics(); A.goals?.clear(); };
-return { drawn, put, top, morningQ, plural, pausedBy, hues, hue, solid, short, full, feels, yours, dot, painNow, step, mornings, strip, warn, when, count, moves, doneFor, withIt, forIt, morning, morningCard, askMorning, lookDue, todo: drawn(todo), backCard, bar: drawn(bar), drawIssues: drawn(drawIssues), drawSpace: drawn(drawSpace), drawToday: drawn(drawToday), drawLinks, leave, person, sheet, minutes, EV, open: t => { tab = t; }, pair: l => { pair = l; }, get tab() { return tab; } };
+return { drawn, put, top, least, daysSay, lessSay, delSay, size, morningQ, plural, pausedBy, hues, hue, solid, short, full, feels, yours, dot, painNow, step, mornings, strip, warn, when, count, moves, doneFor, withIt, forIt, morning, morningCard, askMorning, heldBy, lookDue, todo: drawn(todo), backCard, bar: drawn(bar), drawIssues: drawn(drawIssues), drawSpace: drawn(drawSpace), drawToday: drawn(drawToday), drawLinks, leave, person, sheet, minutes, EV, open: t => { tab = t; }, pair: l => { pair = l; }, get tab() { return tab; } };
 };

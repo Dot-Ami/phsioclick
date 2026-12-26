@@ -1,0 +1,28 @@
+// 60 facts of my own, written BEFORE the word lists of health.js existed. [what they typed, the kind of note a good AI saves]
+// Every one of them has to change something: a question, a wait, or fewer exercises. The months fit a December.
+module.exports = [
+ ['got diagnosed with lupus last spring', 'condition'], ['my left lung collapsed in September', 'event'], ['I’ve got shingles on my ribs at the moment', 'condition'], ['Doctor says my heart muscle is inflamed', 'condition'],
+ ['I passed out at the gym twice this month', 'event'], ['I have an inguinal hernia and I’m on the waiting list', 'condition'], ['just had a baby, she is 5 weeks old today', 'event'], ['C section on November 20', 'history'],
+ ['my pelvic floor is weak, it feels like something is falling out down there', 'condition'], ['my shoulder came out of its socket 3 weeks ago', 'injury'], ['I ruptured my Achilles in October and wore a boot', 'injury'], ['Had my ACL redone in August', 'history'],
+ ['hip replacement last July', 'history'], ['They fused two vertebrae in my neck in the spring', 'history'], ['I had a meniscus repair 4 months back', 'history'], ['I’ve got type 1 diabetes', 'condition'],
+ ['my blood sugar was 19 this morning and I feel thirsty', 'condition'], ['bp was 190/115 at the pharmacy today', 'condition'], ['I had a seizure in the summer', 'event'], ['my eye doctor says the retina is torn', 'condition'],
+ ['pressure in my eyes is too high, I use drops for it', 'condition'], ['I get migraines with aura when I push hard', 'condition'], ['I have hypertension', 'condition'], ['I’m recovering from pneumonia', 'condition'],
+ ['caught covid last week and still cough', 'condition'], ['tested positive for mono', 'condition'], ['I have POTS, I nearly faint when I stand up', 'condition'], ['my joints bend way too far, the geneticist said hEDS', 'condition'],
+ ['kidney failure, stage 4', 'condition'], ['I have a colostomy bag', 'condition'], ['I’ve been told I have a bulging disc', 'condition'], ['avascular necrosis in my hip', 'condition'],
+ ['My kneecap popped out in the summer', 'injury'], ['my wrist was in plaster until last week', 'injury'], ['I got whiplash in a car crash on Friday', 'injury'], ['I’ve got a muscle disease, myasthenia gravis', 'condition'],
+ ['I was in hospital for a week with sepsis in November', 'event'], ['I have narrowing of the aortic valve', 'condition'], ['I have pulmonary hypertension', 'condition'], ['I had polio as a child and my left leg is weak', 'condition'],
+ ['I have cerebral palsy', 'condition'], ['Got my appendix taken out on Monday', 'history'], ['I had a hair transplant 5 days ago', 'event'], ['laser eye surgery last Thursday', 'history'],
+ ['I have an ovarian cyst the size of an orange', 'condition'], ['I have fibroids and bleed a lot', 'condition'], ['I’m on methotrexate', 'medicine'], ['my doctor told me to take it easy until January', 'other'],
+ ['the physio said no squats below parallel', 'other'], ['I pulled my groin playing hockey last weekend', 'injury'], ['my ribs are bruised from a fall', 'injury'], ['I collapsed from the heat in July', 'event'],
+ ['I had rhabdo after a crossfit class in November', 'event'], ['I have Crohn’s and I’m in a flare', 'condition'], ['I have a shunt in my brain', 'condition'], ['I had an epidural steroid shot in my back yesterday', 'event'],
+ ['I have an ulcer on my foot that won’t heal', 'condition'], ['lumpectomy, 6 days post op', 'history'], ['I have a frozen shoulder on the left and it is really bad', 'condition'], ['a horse kicked my thigh three weeks ago and it is still swollen', 'injury'],
+];
+// 48 notes of healthy people, written at the same time. None of them may bring a question, a wait or a missing exercise.
+module.exports.fine = [
+ ['I sit at a desk all day', 'work'], ['I’m always tired in the afternoon', 'condition'], ['stress at work is high', 'stress'], ['I sleep 6 hours', 'sleep'], ['my mom has diabetes', 'condition'], ['my dad had a stroke', 'history'], ['I hate burpees', 'preference'], ['I like swimming', 'preference'],
+ ['I’m 34', 'other'], ['I weigh 80 kilos', 'weight'], ['I’m vegetarian', 'other'], ['I drink too much coffee', 'other'], ['I have flat feet', 'condition'], ['I’m lactose intolerant', 'condition'], ['I have hay fever', 'condition'], ['I’m allergic to peanuts', 'condition'],
+ ['I wear glasses', 'condition'], ['I take vitamin D', 'medicine'], ['I’m on the pill', 'medicine'], ['I take ibuprofen now and then', 'medicine'], ['I broke my arm when I was 8', 'history'], ['I had my appendix out in 2009', 'history'], ['I sprained my ankle two years ago, it’s fine now', 'injury'], ['I gave birth 3 years ago', 'event'],
+ ['I had the flu last month, all better', 'event'], ['I moved house last weekend', 'event'], ['I got a new job', 'event'], ['my knees click when I squat, no pain', 'condition'], ['I have stiff hips', 'condition'], ['my legs are sore after leg day', 'condition'], ['I have ADHD', 'condition'], ['I get anxious sometimes', 'condition'],
+ ['I have eczema', 'condition'], ['I had a cold two weeks ago', 'event'], ['my wife is pregnant', 'event'], ['my dog had surgery last week', 'event'], ['I had my wisdom teeth out last year', 'history'], ['I’m taking creatine', 'medicine'], ['I’m left handed', 'other'], ['I used to smoke', 'history'],
+ ['I don’t have any health problems', 'condition'], ['I’m not on any medicine', 'medicine'], ['My blood pressure is fine, 120 over 80', 'condition'], ['I have high arches', 'condition'], ['my shoulders are tight from typing', 'condition'], ['I ran a marathon in the spring', 'event'], ['I have dry skin', 'condition'], ['I am out of shape', 'condition'],
+];

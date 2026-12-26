@@ -1,0 +1,366 @@
+{
+ "ft_bone_cancer": {
+  "watch": [
+   "a deep ache in one foot bone that grows month by month",
+   "bone pain that wakes you at night",
+   "a lump on the bone that keeps growing",
+   "a foot that suddenly cannot carry weight: go to emergency now",
+   "heel pain or a \"sprain\" that no treatment helps",
+   "an earlier cancer"
+  ],
+  "first": [
+   "Call a doctor today or tomorrow, and ask for an X-ray this week.",
+   "Ask for the scan before any injection, shockwave or cutting.",
+   "No running or jumping until then, the bone may be weak.",
+   "If the foot suddenly cannot carry weight, go to an emergency room now."
+  ],
+  "not_yet": [],
+  "no_test": []
+ },
+ "ft_splinter": {
+  "watch": [
+   "one sharp spot in the sole that stabs with every step",
+   "a step on glass, a thorn or a nail",
+   "a splinter that went in deep, or a wound that is red, hot, wet or has pus: be seen today",
+   "a wound in the sole with diabetes or numb feet: be seen today",
+   "a fever, chills or a red streak up the foot: be seen today",
+   "a step on a used needle: be seen today"
+  ],
+  "first": [
+   "Wash it with soap and water. A small splinter that sticks out can be pulled out with clean tweezers. Do not dig, and leave anything large in place.",
+   "Be seen today if it went in deep, gets red, hot or wet, you have a fever, or you have diabetes or numb feet.",
+   "If it was a used needle, be seen today as well. It rarely passes anything on, but medicine to prevent it works best early.",
+   "Otherwise see a doctor within days if it will not come out or still stabs. Glass, wood or plastic may need a scan. Ask today or tomorrow if you need a tetanus shot."
+  ],
+  "not_yet": [
+   "shoes",
+   "load_less"
+  ],
+  "no_test": []
+ },
+ "ft_cuboid_stress": {
+  "watch": [
+   "one very sore spot on the outer middle of the foot",
+   "an ache that began after more running or marching than usual",
+   "pain that gets sharper in every run",
+   "the same pain now with walking or at night: be seen today"
+  ],
+  "first": [
+   "Stop running and jumping now.",
+   "See a doctor within days and ask about a stress fracture. A first X-ray can look normal, so ask if you need a scan.",
+   "If it hurts when you walk, be seen today and use crutches.",
+   "Do not hop to test it, and let nobody thrust the bone."
+  ],
+  "not_yet": [
+   "load_plan",
+   "aerobic",
+   "strong_light"
+  ],
+  "no_test": []
+ },
+ "ft_calc_stress": {
+  "watch": [
+   "a heel that hurts when you squeeze it from both sides",
+   "heel pain that gets worse with every hour on your feet",
+   "heel pain that began after a jump in running, marching or jumping",
+   "pain that now hurts when you walk, at rest or at night: be seen today"
+  ],
+  "first": [
+   "Stop running and jumping now.",
+   "See a doctor within days and ask about a stress fracture. A first X-ray can look normal, so ask if you need a scan.",
+   "If it hurts when you walk, be seen today and use crutches.",
+   "Do not hop to test it, and do not squeeze the heel again and again."
+  ],
+  "not_yet": [
+   "load_plan",
+   "aerobic",
+   "shoes"
+  ],
+  "no_test": [
+   "Squeezing the heel bone or shin bone hurts"
+  ]
+ },
+ "ft_ra_fore": {
+  "watch": [
+   "the balls of both feet swollen and sore, as if you walk on pebbles",
+   "morning stiffness that lasts an hour or more",
+   "fingers or other joints that swell too",
+   "one hot joint with a fever, or feeling really ill: go to emergency now"
+  ],
+  "first": [
+   "If one joint is hot and you have a fever or feel really ill, go to an emergency room now.",
+   "See a doctor within days and ask for blood tests. Early medicine protects the joints.",
+   "Wear roomy shoes with a thick, soft sole until then."
+  ],
+  "not_yet": [
+   "strong_slow",
+   "aerobic",
+   "teach"
+  ],
+  "no_test": []
+ },
+ "ft_dia_ulcer": {
+  "today": 1,
+  "watch": [
+   "an open sore or hole in the foot that hardly hurts",
+   "any open skin on the foot with diabetes or a numb foot",
+   "a sore that leaves pus, blood or a wet spot on the sock",
+   "redness that spreads, or a bad smell from a sore: go to emergency now",
+   "a dark or soft spot under hard skin on a numb foot",
+   "skin that turns black or blue, or a fever or chills: go to emergency now"
+  ],
+  "first": [
+   "Go to an emergency room now if you have a fever or chills, the redness spreads, it smells bad, or skin turns black or blue.",
+   "Otherwise be seen today, even if it does not hurt. Call your doctor or foot clinic, or go to urgent care.",
+   "Stay off that foot. Cover the sore with a clean, dry dressing.",
+   "No foot baths, no cutting, no corn plasters and no walking barefoot."
+  ],
+  "not_yet": [
+   "shoes",
+   "insole"
+  ],
+  "no_test": [],
+  "why": "Numb skin does not warn you, so rubbing makes a hole that heals slowly. This foot needs care today, even if it does not hurt.",
+  "note": "The app list for the shin says today for diabetes with a sore on the foot. Text said a day or two."
+ },
+ "ft_sesamoid_fx": {
+  "watch": [
+   "one very sore spot under the big toe joint",
+   "pain with every push-off or on tiptoe",
+   "pain that began after a hard landing or a jump in running or dance",
+   "pain that now hurts with every step when you walk: be seen today"
+  ],
+  "first": [
+   "Stop running and jumping now. No tiptoe or dance.",
+   "See a doctor within days and ask about a stress fracture. A first X-ray can look normal, so ask if you need a scan.",
+   "If it hurts when you walk, be seen today and use crutches.",
+   "Wear a stiff shoe, and do not rise on your toes to test it."
+  ],
+  "not_yet": [
+   "load_plan"
+  ],
+  "no_test": [
+   "Can't do a single heel raise on that side"
+  ]
+ },
+ "ft_rest_pain": {
+  "today": 1,
+  "watch": [
+   "foot pain in bed at night that eases when the leg hangs down",
+   "a foot that is cold and pale, or dark red when it hangs down",
+   "a sore or black spot on a toe that does not heal",
+   "a foot that suddenly turns cold, white or numb, or toes you cannot move: call 911",
+   "foot pain at rest with narrow arteries, diabetes or years of smoking"
+  ],
+  "first": [
+   "Call 911 if the foot suddenly turns cold, white or numb, or you cannot move the toes.",
+   "Otherwise go to an emergency room today. Do not wait for a normal appointment.",
+   "Let the leg hang down or lie flat, do not raise it. Keep it warm with a loose sock, no hot water bottle, no hot bath, no ice.",
+   "No compression stockings. Cover any sore with a clean, dry dressing, and do not smoke."
+  ],
+  "not_yet": [
+   "walk"
+  ],
+  "no_test": [],
+  "why": "The arteries are so narrow that the foot starves even at rest, above all in bed. Hanging the leg down eases it. The foot is in danger, so it has to be seen today.",
+  "note": "Box \"within days\" was too slow for its own text. A sudden cold, white leg is sn_ali, level 3."
+ },
+ "ft_dactylitis": {
+  "watch": [
+   "one whole toe swollen like a sausage",
+   "psoriasis, or nails with small pits",
+   "morning stiffness that lasts an hour or more",
+   "a hot, red toe with a fever: go to emergency now",
+   "other joints or a heel that hurt too",
+   "a wound on the toe, or redness that spreads: be seen today"
+  ],
+  "first": [
+   "If the toe is hot and you have a fever, go to an emergency room now. With a wound or redness that spreads, be seen today.",
+   "Otherwise see a doctor within days. Say if you or your family have psoriasis.",
+   "Wear roomy shoes until then."
+  ],
+  "not_yet": [
+   "range",
+   "injection"
+  ],
+  "no_test": [],
+  "note": "wr_psa (the same in a finger) goes to 2 as well; gb_psa should follow."
+ },
+ "ft_lisfranc": {
+  "today": 1,
+  "watch": [
+   "a bruise under the arch of the foot",
+   "a foot that cannot take 4 steps or rise on the toes",
+   "a swollen, very sore middle of the foot after a twist, a fall or a heavy weight on it",
+   "a foot that is bent out of shape, cold, pale, blue or numb, or bone that shows through the skin: call 911",
+   "a gap or bump on top of the foot"
+  ],
+  "first": [
+   "Call 911 if the foot is bent out of shape, bone shows through the skin, or the foot is cold, pale, blue or numb.",
+   "Otherwise get an X-ray today. Point to the middle of the foot, because this break is often missed.",
+   "Put no weight on it. Use crutches if you have them.",
+   "Rest it with the leg up. Hold a cold pack in a cloth on it, up to 20 minutes at a time."
+  ],
+  "not_yet": [
+   "strong_slow",
+   "control",
+   "load_plan",
+   "insole"
+  ],
+  "no_test": [
+   "Can't do a single heel raise on that side"
+  ],
+  "why": "The strong link between the front and middle foot tore or broke. It is often missed at first, and a bruise under the arch is a clue. Have a fresh injury checked today.",
+  "note": "The app list for the shin says today when the inner middle of the foot is sore to press after a twist, or you cannot take 4 steps."
+ },
+ "ft_fifth_base": {
+  "today": 1,
+  "watch": [
+   "a very sore bone at the base of the little toe after a twist",
+   "a foot that cannot take 4 steps",
+   "swelling and a bruise on the outer edge of the foot after a twist",
+   "a foot that is bent out of shape, cold, pale, blue or numb, or bone that shows through the skin: call 911",
+   "a crack you heard or felt at the outer edge of the foot"
+  ],
+  "first": [
+   "Call 911 if the foot is bent out of shape, bone shows through the skin, or the foot is cold, pale, blue or numb.",
+   "Otherwise get an X-ray today. It shows if this is the easy break or the slow one a little further forward.",
+   "Keep weight off it until then.",
+   "Rest it with the leg up. Hold a cold pack in a cloth on it, up to 20 minutes at a time."
+  ],
+  "not_yet": [
+   "walk",
+   "load_plan",
+   "control",
+   "strong_light"
+  ],
+  "no_test": [],
+  "why": "When the foot rolled in, a tendon and band pulled a chip off the bone on the outer edge. It needs an X-ray today, and then it heals well with early walking.",
+  "note": "The app list for the shin says today for a sore bone at the base of the little toe. Early walking is right only after the X-ray."
+ },
+ "ft_fifth_jones": {
+  "watch": [
+   "one very sore spot on the outer foot bone, a bit in front of its base",
+   "a twist, or a sudden sharp pain after weeks of aching in the outer foot: be seen today",
+   "pain with running, turning or jumping that grows week by week",
+   "a foot that cannot take 4 steps: be seen today"
+  ],
+  "first": [
+   "Stop running, jumping and sport now.",
+   "Be seen today if it started with a twist or a sudden sharp pain, or it hurts when you walk.",
+   "Otherwise see a doctor within days and ask for an X-ray. This spot heals slowly, so it needs a plan.",
+   "Keep weight off it with crutches, and do not hop to test it."
+  ],
+  "not_yet": [
+   "load_plan",
+   "strong_slow"
+  ],
+  "no_test": []
+ },
+ "ft_nav_stress": {
+  "watch": [
+   "a vague ache on top of the middle of the foot, for weeks",
+   "one sore spot on top of the foot, just in front of the ankle",
+   "pain with sprints and jumps that comes earlier each time",
+   "the same pain now with walking: be seen today"
+  ],
+  "first": [
+   "Stop running and jumping now.",
+   "See a doctor within days and ask about a stress fracture. X-rays often miss this one, so ask for a scan.",
+   "If it hurts when you walk, be seen today and use crutches.",
+   "Do not hop or rise on your toes to test it."
+  ],
+  "not_yet": [
+   "load_plan"
+  ],
+  "no_test": []
+ },
+ "nv_crps_foot": {
+  "watch": [
+   "burning pain far worse than the first injury",
+   "skin that hurts with a light touch",
+   "a foot that changes colour, heat or sweat",
+   "a cast that feels too tight, with numb, cold or blue toes: go to emergency now",
+   "swelling and stiffness that grow weeks after a sprain, a break or a cast",
+   "one swollen, warm calf or leg, or a fever: be seen today",
+   "new swelling or redness that nobody has looked at: be seen today"
+  ],
+  "first": [
+   "If the swelling or redness is new and nobody has looked at it, be seen today. It can be a blood clot or an infection.",
+   "If you have a cast or boot that feels too tight, call the clinic that put it on now. If the toes in it are numb, cold or blue, go to an emergency room now.",
+   "Otherwise see a doctor within days. Say that the pain is far worse than you would expect.",
+   "No ice, and do not force it. Moving the toes gently is fine."
+  ],
+  "not_yet": [
+   "teach",
+   "walk",
+   "load_plan",
+   "strong_light"
+  ],
+  "no_test": [],
+  "note": "gb_crps (hand) is also 2. A doctor has to rule out a clot, an infection and a hidden break before \"movement is safe\" is true."
+ },
+ "ft_gout": {
+  "today": 1,
+  "watch": [
+   "a big toe that turned hot, red and very sore overnight",
+   "a first attack in this toe",
+   "a hot, red toe with a wound or an ingrown nail",
+   "fever, chills, feeling ill, or redness that spreads fast: go to emergency now",
+   "a hot, red toe with diabetes or numb feet"
+  ],
+  "first": [
+   "If you have a fever or feel really ill, or the redness spreads fast, go to an emergency room now. It may be an infection.",
+   "If this is your first attack, or it feels different this time, be seen today.",
+   "If your doctor gave you a plan for attacks, start it now. Do not stop your daily gout medicine on your own.",
+   "Rest the foot. Hold a cold pack in a cloth on it, up to 20 minutes at a time."
+  ],
+  "not_yet": [
+   "injection",
+   "weight"
+  ],
+  "no_test": [],
+  "why": "Tiny crystals of uric acid in the joint set off a fierce inflammation, often overnight. The first time, have it seen the same day, because an infection can look the same. It can be treated well and prevented.",
+  "note": "Same words and speed as kn_gout and an_gout. The app list says today for a hot, red, swollen joint."
+ },
+ "ft_charcot": {
+  "today": 1,
+  "watch": [
+   "one foot that is hot, red and swollen while it hardly hurts",
+   "a hot or swollen foot with diabetes or numb feet",
+   "an arch that drops, or a foot that changes shape",
+   "a fever or chills, or a sore with redness that spreads: go to emergency now",
+   "an open sore on a swollen, numb foot"
+  ],
+  "first": [
+   "Stop walking on that foot right now. Use crutches, a wheelchair or someone to help you.",
+   "Go to an emergency room now if you have a fever, or a sore with redness that spreads.",
+   "Otherwise be seen today. Say: diabetes, numb foot, hot and swollen, and ask for an X-ray.",
+   "Do not massage or warm it."
+  ],
+  "not_yet": [],
+  "no_test": [],
+  "why": "With numb nerves, mostly from diabetes, the foot bones can break and shift without much pain. A hot, swollen foot must be taken off load at once and seen today.",
+  "note": "The app list for the shin says today for diabetes with a hot, red or swollen foot."
+ },
+ "ft_mt_stress": {
+  "urgent": 2,
+  "watch": [
+   "one very sore spot on a bone in the front of the foot",
+   "pain that began after a jump in running, walking or dancing",
+   "swelling on top of the foot over that bone",
+   "the same pain now with walking or at night: be seen today"
+  ],
+  "first": [
+   "Stop running and jumping now.",
+   "See a doctor within days and ask about a stress fracture. A first X-ray can look normal, so ask if you need a scan.",
+   "If it hurts when you walk, be seen today and use crutches.",
+   "Wear a stiff shoe, and do not hop to test it."
+  ],
+  "not_yet": [
+   "load_plan"
+  ],
+  "no_test": [],
+  "note": "Was 1. Every other stress crack of the leg and foot is 2."
+ }
+}

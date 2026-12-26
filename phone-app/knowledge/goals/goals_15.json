@@ -1,1223 +1,1480 @@
 [
- {
-  "id": "g_handstand_wall",
-  "n": "Hold a handstand against the wall",
-  "group": "skill",
-  "scope": [
-   "mus:clavicular_part_of_deltoid",
-   "mus:acromial_part_of_deltoid",
-   "mus:scapular_spinal_part_of_deltoid",
-   "mus:serratus_anterior",
-   "mus:descending_part_of_trapezius",
-   "mus:transverse_part_of_trapezius",
-   "mus:ascending_part_of_trapezius",
-   "mus:rhomboid_major",
-   "mus:rhomboid_minor",
-   "mus:long_head_of_triceps_brachii",
-   "mus:lateral_head_of_triceps_brachii",
-   "mus:medial_head_of_triceps_brachii",
-   "mus:extensor_carpi_radialis_brevis",
-   "mus:extensor_carpi_radialis_longus",
-   "mus:flexor_carpi_radialis",
-   "mus:flexor_digitorum_profundus",
-   "mus:rectus_abdominis",
-   "mus:external_abdominal_oblique",
-   "mus:internal_abdominal_oblique",
-   "mus:transversus_abdominis",
-   "jnt:wrist"
-  ],
-  "for": "people who can hold a plank for one minute and lift the arms straight up",
-  "needs": [
-   [
-    "s.press",
-    2,
-    0.9
-   ],
-   [
-    "m.overhead",
-    3,
-    0.7
-   ],
-   [
-    "m.wrist",
-    3,
-    0.7
-   ],
-   [
-    "s.scap",
-    3,
-    0.6
-   ],
-   [
-    "e.trunk",
-    2,
-    0.5
-   ],
-   [
-    "k.overhead",
-    2,
-    0.4
-   ]
-  ],
-  "sign": "40 seconds, belly to the wall, arms straight",
-  "weeks": [
-   6,
-   20
-  ],
-  "path": [
-   {
-    "n": "Wrists and shoulders",
-    "aim": "Daily 5 minutes, then plank with hands 3 times 40 seconds",
-    "weeks": 3,
-    "ex": [
-     "wrist_extensor_stretch",
-     "plank",
-     "wall_slide",
-     "down_dog"
-    ]
-   },
-   {
-    "n": "Halfway",
-    "aim": "Hips high, feet on a box, 4 times 20 seconds",
-    "weeks": 4,
-    "ex": [
-     "pike_push_up",
-     "hollow_hold",
-     "lat_stretch"
-    ]
-   },
-   {
-    "n": "Walk up the wall",
-    "aim": "4 to 6 times 10 to 40 seconds, step down with control",
-    "weeks": 5,
-    "ex": [
-     "pike_push_up",
-     "overhead_press",
-     "plank"
-    ]
-   }
-  ],
-  "dose": "3 to 4 short sessions a week",
-  "mistakes": [
-   "Kicking up before you can come down safely",
-   "With high blood pressure, eye pressure or neck trouble without asking"
-  ],
-  "stirs": [
-   [
-    "cond:wrist sprain or overload",
-    2
-   ],
-   [
-    "cond:subacromial shoulder pain",
-    1.4
-   ],
-   [
-    "cond:neck pain",
-    1.2
-   ]
-  ],
-  "helps": [
-   "overhead strength"
-  ],
-  "ev": "expert",
-  "src": [
-   [
-    "Biomechanical analyses of the handstand: a systematic review, 2025",
-    "https://pubmed.ncbi.nlm.nih.gov/41473027/"
-   ],
-   [
-    "Balance control strategies during perturbed and unperturbed balance in standing and handstand, 2017",
-    "https://pubmed.ncbi.nlm.nih.gov/28791131/"
-   ]
-  ]
- },
- {
-  "id": "g_handstand_free",
-  "n": "Hold a free handstand for 10 seconds",
-  "group": "skill",
-  "scope": [
-   "mus:clavicular_part_of_deltoid",
-   "mus:acromial_part_of_deltoid",
-   "mus:scapular_spinal_part_of_deltoid",
-   "mus:serratus_anterior",
-   "mus:descending_part_of_trapezius",
-   "mus:transverse_part_of_trapezius",
-   "mus:ascending_part_of_trapezius",
-   "mus:rhomboid_major",
-   "mus:rhomboid_minor",
-   "mus:extensor_carpi_radialis_brevis",
-   "mus:extensor_carpi_radialis_longus",
-   "mus:flexor_carpi_radialis",
-   "mus:flexor_digitorum_profundus",
-   "mus:humero_ulnar_head_of_flexor_digitorum_superficialis",
-   "mus:flexor_pollicis_longus",
-   "mus:rectus_abdominis",
-   "mus:external_abdominal_oblique",
-   "mus:internal_abdominal_oblique",
-   "mus:transversus_abdominis",
-   "jnt:wrist"
-  ],
-  "for": "people with a steady wall handstand of 40 seconds",
-  "needs": [
-   [
-    "s.press",
-    3,
-    0.7
-   ],
-   [
-    "s.wrist",
-    3,
-    0.9
-   ],
-   [
-    "m.overhead",
-    3,
-    0.8
-   ],
-   [
-    "e.trunk",
-    3,
-    0.5
-   ],
-   [
-    "k.overhead",
-    3,
-    0.6
-   ]
-  ],
-  "sign": "10 seconds without wall, 3 tries out of 5",
-  "weeks": [
-   16,
-   80
-  ],
-  "path": [
-   {
-    "n": "Line",
-    "aim": "Belly to the wall, 5 times 40 seconds",
-    "weeks": 6,
-    "ex": [
-     "hollow_hold",
-     "pike_push_up",
-     "wrist_curl_up",
-     "lat_stretch"
-    ]
-   },
-   {
-    "n": "Leave the wall",
-    "aim": "Toes off for 1 to 5 seconds, 10 tries, fingers steer",
-    "weeks": 10,
-    "ex": [
-     "pike_push_up",
-     "hollow_hold",
-     "wrist_extensor_stretch"
-    ]
-   },
-   {
-    "n": "Kick and catch",
-    "aim": "15 to 20 kick-ups, 4 days a week",
-    "weeks": 14,
-    "ex": [
-     "overhead_press",
-     "pike_push_up",
-     "plank"
-    ]
-   }
-  ],
-  "dose": "4 to 5 days a week, 15 minutes, fresh",
-  "mistakes": [
-   "Banana back",
-   "Long tired sessions",
-   "No safe way out"
-  ],
-  "stirs": [
-   [
-    "cond:wrist sprain or overload",
-    2.2
-   ],
-   [
-    "cond:rotator cuff tendinopathy",
-    1.4
-   ]
-  ],
-  "helps": [
-   "focus, body control"
-  ],
-  "ev": "expert",
-  "src": [
-   [
-    "Biomechanical analyses of the handstand: a systematic review, 2025",
-    "https://pubmed.ncbi.nlm.nih.gov/41473027/"
-   ],
-   [
-    "Balance control strategies during perturbed and unperturbed balance in standing and handstand, 2017",
-    "https://pubmed.ncbi.nlm.nih.gov/28791131/"
-   ]
-  ]
- },
- {
-  "id": "g_split_front",
-  "n": "Do the front split",
-  "group": "skill",
-  "scope": [
-   "mus:long_head_of_biceps_femoris",
-   "mus:short_head_of_biceps_femoris",
-   "mus:semitendinosus",
-   "mus:semimembranosus",
-   "mus:psoas_major",
-   "mus:iliacus",
-   "mus:rectus_femoris",
-   "mus:adductor_longus",
-   "mus:adductor_brevis",
-   "mus:adductor_magnus",
-   "mus:gracilis",
-   "mus:pectineus",
-   "jnt:hip"
-  ],
-  "for": "healthy adults without groin or sit bone pain",
-  "needs": [
-   [
-    "m.hamstring",
-    4,
-    1.0
-   ],
-   [
-    "m.hipext",
-    4,
-    1.0
-   ],
-   [
-    "s.hipflex",
-    2,
-    0.3
-   ],
-   [
-    "s.hipext",
-    2,
-    0.4
-   ]
-  ],
-  "sign": "Both legs flat on the floor, hips square, warm",
-  "weeks": [
-   12,
-   78
-  ],
-  "path": [
-   {
-    "n": "Base",
-    "aim": "4 times 30 to 60 seconds each, 5 days",
-    "weeks": 6,
-    "ex": [
-     "hamstring_stretch",
-     "hip_flexor_stretch",
-     "couch_stretch"
-    ]
-   },
-   {
-    "n": "Strong in the long range",
-    "aim": "Loaded slow moves, 3 sets of 8, 2 to 3 days",
-    "weeks": 10,
-    "ex": [
-     "romanian_deadlift",
-     "split_squat",
-     "rear_foot_split_squat",
-     "couch_stretch"
-    ]
-   },
-   {
-    "n": "Slide down",
-    "aim": "Split on blocks, 4 times 45 seconds a side, lower blocks over time",
-    "weeks": 16,
-    "ex": [
-     "hamstring_stretch",
-     "reverse_lunge",
-     "hip_flexor_stretch"
-    ]
-   }
-  ],
-  "dose": "5 days a week, always warm. About 10 minutes a week per muscle is a well tested amount",
-  "mistakes": [
-   "Bouncing cold",
-   "Pain at the sit bone ignored",
-   "Twisted hips"
-  ],
-  "stirs": [
-   [
-    "cond:proximal hamstring tendinopathy",
-    1.8
-   ],
-   [
-    "cond:hamstring strain",
-    1.5
-   ],
-   [
-    "cond:femoroacetabular impingement syndrome",
-    1.3
-   ]
-  ],
-  "helps": [
-   "high kicks, long strides"
-  ],
-  "ev": "weak",
-  "src": [
-   [
-    "Optimising the Dose of Static Stretching to Improve Flexibility: A Systematic Review, Meta-analysis and Multivariate Meta-regression, 2025",
-    "https://pubmed.ncbi.nlm.nih.gov/39614059/"
-   ],
-   [
-    "Strength Training versus Stretching for Improving Range of Motion: A Systematic Review and Meta-Analysis, 2021",
-    "https://pubmed.ncbi.nlm.nih.gov/33917036/"
-   ],
-   [
-    "Chronic effects of stretching on range of motion with consideration of potential moderating variables: A systematic review with meta-analysis, 2024",
-    "https://pubmed.ncbi.nlm.nih.gov/37301370/"
-   ]
-  ]
- },
- {
-  "id": "g_split_side",
-  "n": "Do the side split",
-  "group": "skill",
-  "scope": [
-   "mus:adductor_longus",
-   "mus:adductor_brevis",
-   "mus:adductor_magnus",
-   "mus:gracilis",
-   "mus:pectineus",
-   "jnt:hip",
-   "mus:gluteus_medius",
-   "mus:gluteus_minimus"
-  ],
-  "for": "healthy adults whose hips open wide without a pinch. Hip shape sets a limit for some",
-  "needs": [
-   [
-    "m.hipopen",
-    4,
-    1.0
-   ],
-   [
-    "s.hipadd",
-    3,
-    0.7
-   ],
-   [
-    "m.hipout",
-    3,
-    0.4
-   ],
-   [
-    "s.hipabd",
-    2,
-    0.3
-   ]
-  ],
-  "sign": "Legs out to the sides, pelvis within a hand of the floor",
-  "weeks": [
-   20,
-   104
-  ],
-  "path": [
-   {
-    "n": "Open up",
-    "aim": "4 times 45 seconds, 5 days",
-    "weeks": 8,
-    "ex": [
-     "frog_stretch",
-     "butterfly_stretch",
-     "cossack_squat"
-    ]
-   },
-   {
-    "n": "Strong and wide",
-    "aim": "3 sets of 8, slow",
-    "weeks": 12,
-    "ex": [
-     "side_lunge",
-     "copenhagen",
-     "cossack_squat"
-    ]
-   },
-   {
-    "n": "Slide",
-    "aim": "Hands on blocks, 5 times 40 seconds, push into the floor and relax",
-    "weeks": 20,
-    "ex": [
-     "frog_stretch",
-     "copenhagen",
-     "cossack_squat"
-    ]
-   }
-  ],
-  "dose": "4 to 5 days a week, warm, no sharp groin pain",
-  "mistakes": [
-   "Forcing a hard stop in the joint",
-   "No strength work"
-  ],
-  "stirs": [
-   [
-    "cond:adductor strain",
-    1.8
-   ],
-   [
-    "cond:femoroacetabular impingement syndrome",
-    1.6
-   ],
-   [
-    "cond:pubic related groin pain",
-    1.5
-   ],
-   [
-    "cond:medial collateral ligament sprain",
-    1.1
-   ]
-  ],
-  "helps": [
-   "kicks, dance, deep squat"
-  ],
-  "ev": "weak",
-  "src": [
-   [
-    "Optimising the Dose of Static Stretching to Improve Flexibility: A Systematic Review, Meta-analysis and Multivariate Meta-regression, 2025",
-    "https://pubmed.ncbi.nlm.nih.gov/39614059/"
-   ],
-   [
-    "Strength Training versus Stretching for Improving Range of Motion: A Systematic Review and Meta-Analysis, 2021",
-    "https://pubmed.ncbi.nlm.nih.gov/33917036/"
-   ],
-   [
-    "Chronic effects of stretching on range of motion with consideration of potential moderating variables: A systematic review with meta-analysis, 2024",
-    "https://pubmed.ncbi.nlm.nih.gov/37301370/"
-   ]
-  ]
- },
- {
-  "id": "g_pistol_squat",
-  "n": "Do a full one-leg squat",
-  "group": "skill",
-  "scope": [
-   "mus:vastus_lateralis",
-   "mus:vastus_medialis",
-   "mus:vastus_intermedius",
-   "mus:rectus_femoris",
-   "mus:gluteus_maximus",
-   "mus:soleus",
-   "mus:medial_head_of_gastrocnemius",
-   "mus:lateral_head_of_gastrocnemius",
-   "mus:tibialis_anterior",
-   "mus:tibialis_posterior",
-   "mus:fibularis_longus",
-   "mus:fibularis_brevis",
-   "jnt:knee"
-  ],
-  "for": "people who can squat deep and step down slowly from 30 cm",
-  "needs": [
-   [
-    "s.kneeext",
-    4,
-    1.0
-   ],
-   [
-    "m.ankle",
-    3,
-    0.8
-   ],
-   [
-    "b.single",
-    3,
-    0.7
-   ],
-   [
-    "s.hipext",
-    3,
-    0.5
-   ],
-   [
-    "s.hipflex",
-    2,
-    0.4
-   ],
-   [
-    "k.squat",
-    3,
-    0.4
-   ]
-  ],
-  "sign": "3 clean reps a side, other leg off the floor",
-  "weeks": [
-   8,
-   40
-  ],
-  "path": [
-   {
-    "n": "Bench",
-    "aim": "To a bench, 3 sets of 6 a side",
-    "weeks": 4,
-    "ex": [
-     "split_squat",
-     "step_down",
-     "knee_to_wall",
-     "sit_to_stand"
-    ]
-   },
-   {
-    "n": "Lower box",
-    "aim": "Lower the seat every week or two, hold a light weight in front",
-    "weeks": 8,
-    "ex": [
-     "rear_foot_split_squat",
-     "step_down",
-     "single_leg_deadlift",
-     "deep_squat_hold"
-    ]
-   },
-   {
-    "n": "Full depth",
-    "aim": "Slow down, help on the way up, then alone",
-    "weeks": 8,
-    "ex": [
-     "goblet_squat",
-     "step_down",
-     "leg_lower",
-     "single_leg_calf_raise"
-    ]
-   }
-  ],
-  "dose": "2 to 3 times a week",
-  "mistakes": [
-   "Falling into the bottom",
-   "Knee dropping in"
-  ],
-  "stirs": [
-   [
-    "cond:patellofemoral pain",
-    1.8
-   ],
-   [
-    "cond:patellar tendinopathy",
-    1.5
-   ],
-   [
-    "cond:meniscus tear",
-    1.3
-   ]
-  ],
-  "helps": [
-   "stairs, balance, sport"
-  ],
-  "ev": "expert",
-  "src": [
-   [
-    "Validity of clinical outcome measures to evaluate ankle range of motion during the weight-bearing lunge test, 2017",
-    "https://pubmed.ncbi.nlm.nih.gov/28108266/"
-   ],
-   [
-    "Lower extremity strength and the range of motion in relation to squat depth, 2015",
-    "https://pubmed.ncbi.nlm.nih.gov/25964810/"
-   ],
-   [
-    "Best practice guide for patellofemoral pain based on synthesis of a systematic review, the patient voice and expert clinical reasoning, 2024",
-    "https://pubmed.ncbi.nlm.nih.gov/39401870/"
-   ]
-  ]
- },
- {
-  "id": "g_deep_squat",
-  "n": "Rest in a deep squat for 3 minutes",
-  "group": "skill",
-  "scope": [
-   "jnt:hip",
-   "jnt:ankle",
-   "mus:vastus_lateralis",
-   "mus:vastus_medialis",
-   "mus:vastus_intermedius",
-   "mus:rectus_femoris",
-   "mus:gluteus_maximus"
-  ],
-  "for": "adults who tip backward or lift the heels",
-  "needs": [
-   [
-    "m.ankle",
-    3,
-    0.9
-   ],
-   [
-    "m.hipflex",
-    3,
-    0.8
-   ],
-   [
-    "m.kneebend",
-    3,
-    0.6
-   ],
-   [
-    "k.squat",
-    3,
-    0.5
-   ],
-   [
-    "m.hipopen",
-    2,
-    0.3
-   ]
-  ],
-  "sign": "3 minutes, heels down, relaxed breath",
-  "weeks": [
-   4,
-   26
-  ],
-  "path": [
-   {
-    "n": "Hold on",
-    "aim": "Heels on a book, hands on a door frame, 5 times 30 seconds a day",
-    "weeks": 3,
-    "ex": [
-     "deep_squat_hold",
-     "knee_to_wall",
-     "frog_stretch"
-    ]
-   },
-   {
-    "n": "Less help",
-    "aim": "Thinner book, 3 times 1 minute",
-    "weeks": 5,
-    "ex": [
-     "deep_squat_hold",
-     "goblet_squat",
-     "calf_stretch",
-     "butterfly_stretch"
-    ]
-   },
-   {
-    "n": "Free",
-    "aim": "2 to 3 minutes a day in bits",
-    "weeks": 5,
-    "ex": [
-     "deep_squat_hold",
-     "cossack_squat",
-     "goblet_squat"
-    ]
-   }
-  ],
-  "dose": "Daily, a few minutes",
-  "mistakes": [
-   "Forcing it into a hip pinch",
-   "With a new hip without asking"
-  ],
-  "stirs": [
-   [
-    "cond:patellofemoral pain",
-    1.2
-   ],
-   [
-    "cond:meniscus tear",
-    1.3
-   ],
-   [
-    "cond:femoroacetabular impingement syndrome",
-    1.4
-   ]
-  ],
-  "helps": [
-   "garden, toilet without a seat, play"
-  ],
-  "ev": "weak",
-  "src": [
-   [
-    "Lower extremity strength and the range of motion in relation to squat depth, 2015",
-    "https://pubmed.ncbi.nlm.nih.gov/25964810/"
-   ],
-   [
-    "Strength Training versus Stretching for Improving Range of Motion: A Systematic Review and Meta-Analysis, 2021",
-    "https://pubmed.ncbi.nlm.nih.gov/33917036/"
-   ]
-  ]
- },
- {
-  "id": "g_lsit",
-  "n": "Hold an L-sit for 10 seconds",
-  "group": "skill",
-  "scope": [
-   "mus:rectus_abdominis",
-   "mus:external_abdominal_oblique",
-   "mus:internal_abdominal_oblique",
-   "mus:transversus_abdominis",
-   "mus:psoas_major",
-   "mus:iliacus",
-   "mus:rectus_femoris",
-   "mus:long_head_of_triceps_brachii",
-   "mus:lateral_head_of_triceps_brachii",
-   "mus:medial_head_of_triceps_brachii",
-   "mus:vastus_lateralis",
-   "mus:vastus_medialis",
-   "mus:vastus_intermedius",
-   "mus:serratus_anterior",
-   "mus:descending_part_of_trapezius",
-   "mus:transverse_part_of_trapezius",
-   "mus:ascending_part_of_trapezius",
-   "mus:rhomboid_major",
-   "mus:rhomboid_minor"
-  ],
-  "for": "people with a 30 second hollow hold",
-  "needs": [
-   [
-    "s.trunkflex",
-    3,
-    0.9
-   ],
-   [
-    "s.hipflex",
-    3,
-    0.9
-   ],
-   [
-    "s.elbext",
-    2,
-    0.5
-   ],
-   [
-    "m.hamstring",
-    3,
-    0.5
-   ],
-   [
-    "s.scap",
-    2,
-    0.5
-   ]
-  ],
-  "sign": "10 seconds on two bars or chairs, legs straight and level",
-  "weeks": [
-   6,
-   30
-  ],
-  "path": [
-   {
-    "n": "Push down and tuck",
-    "aim": "Arms straight, knees up, 5 times 15 seconds",
-    "weeks": 4,
-    "ex": [
-     "chair_dip",
-     "hollow_hold",
-     "standing_march"
-    ]
-   },
-   {
-    "n": "One leg out",
-    "aim": "5 times 10 seconds a side",
-    "weeks": 5,
-    "ex": [
-     "leg_lower",
-     "hollow_hold",
-     "hamstring_stretch"
-    ]
-   },
-   {
-    "n": "Both legs",
-    "aim": "6 times 3 to 10 seconds",
-    "weeks": 8,
-    "ex": [
-     "leg_lower",
-     "chair_dip",
-     "plank"
-    ]
-   }
-  ],
-  "dose": "3 to 4 times a week, short holds",
-  "mistakes": [
-   "Shoulders up at the ears",
-   "Wobbly chairs"
-  ],
-  "stirs": [
-   [
-    "cond:iliopsoas related groin pain",
-    1.4
-   ],
-   [
-    "cond:wrist sprain or overload",
-    1.3
-   ]
-  ],
-  "helps": [
-   "belly and hip strength"
-  ],
-  "ev": "expert",
-  "src": [
-   [
-    "Surface electromyographic analysis of core trunk and hip muscles during selected rehabilitation exercises in the side-bridge to neutral spine position, 2014",
-    "https://pubmed.ncbi.nlm.nih.gov/25177418/"
-   ],
-   [
-    "Resistance training prescription for muscle strength and hypertrophy in healthy adults: a systematic review and Bayesian network meta-analysis, 2023",
-    "https://pubmed.ncbi.nlm.nih.gov/37414459/"
-   ]
-  ]
- },
- {
-  "id": "g_muscle_up",
-  "n": "Do my first muscle-up",
-  "group": "skill",
-  "scope": [
-   "mus:latissimus_dorsi",
-   "mus:teres_major",
-   "mus:long_head_of_biceps_brachii",
-   "mus:short_head_of_biceps_brachii",
-   "mus:brachialis",
-   "mus:long_head_of_triceps_brachii",
-   "mus:lateral_head_of_triceps_brachii",
-   "mus:medial_head_of_triceps_brachii",
-   "mus:sternocostal_head_of_pectoralis_major",
-   "mus:clavicular_head_of_pectoralis_major",
-   "mus:serratus_anterior",
-   "mus:descending_part_of_trapezius",
-   "mus:transverse_part_of_trapezius",
-   "mus:ascending_part_of_trapezius",
-   "mus:rhomboid_major",
-   "mus:rhomboid_minor"
-  ],
-  "for": "people with 10 clean pull-ups and 15 dips",
-  "needs": [
-   [
-    "s.pull",
-    4,
-    1.0
-   ],
-   [
-    "s.elbext",
-    3,
-    0.7
-   ],
-   [
-    "s.push",
-    3,
-    0.6
-   ],
-   [
-    "t.elbowtendon",
-    3,
-    0.6
-   ],
-   [
-    "t.cufftendon",
-    3,
-    0.5
-   ]
-  ],
-  "sign": "One rep from hang to straight arms, no wild kick",
-  "weeks": [
-   8,
-   52
-  ],
-  "path": [
-   {
-    "n": "Pull higher",
-    "aim": "Chest to the bar, 5 sets of 3 to 5",
-    "weeks": 6,
-    "ex": [
-     "pull_up",
-     "inverted_row",
-     "chair_dip"
-    ]
-   },
-   {
-    "n": "The turn",
-    "aim": "Slow lowers and band help, 5 sets of 3",
-    "weeks": 8,
-    "ex": [
-     "pull_up",
-     "chair_dip",
-     "push_up",
-     "band_pulldown"
-    ]
-   },
-   {
-    "n": "Full rep",
-    "aim": "6 to 8 single tries, 2 days a week",
-    "weeks": 6,
-    "ex": [
-     "pull_up",
-     "chair_dip",
-     "hollow_hold"
-    ]
-   }
-  ],
-  "dose": "2 to 3 days a week, 48 hours between",
-  "mistakes": [
-   "Swinging before you are strong",
-   "Daily tries on sore elbows"
-  ],
-  "stirs": [
-   [
-    "cond:golfer's elbow",
-    2
-   ],
-   [
-    "cond:rotator cuff tendinopathy",
-    1.6
-   ],
-   [
-    "cond:shoulder labral tear",
-    1.4
-   ],
-   [
-    "cond:pectoralis major strain",
-    1.2
-   ]
-  ],
-  "helps": [
-   "pulling and pushing power"
-  ],
-  "ev": "expert",
-  "src": [
-   [
-    "Effects of Velocity Loss During Body Mass Prone-Grip Pull-up Training on Strength and Endurance Performance, 2020",
-    "https://pubmed.ncbi.nlm.nih.gov/32213783/"
-   ],
-   [
-    "Lateral Elbow Pain and Muscle Function Impairments, 2022",
-    "https://pubmed.ncbi.nlm.nih.gov/36453071/"
-   ]
-  ]
- },
- {
-  "id": "g_rope_double",
-  "n": "Skip rope for 5 minutes and learn double turns",
-  "group": "skill",
-  "scope": [
-   "mus:soleus",
-   "mus:medial_head_of_gastrocnemius",
-   "mus:lateral_head_of_gastrocnemius",
-   "mus:abductor_hallucis",
-   "mus:flexor_digitorum_brevis",
-   "mus:flexor_hallucis_longus",
-   "org:heart",
-   "ten:achilles"
-  ],
-  "for": "people who can hop 20 times without pain",
-  "needs": [
-   [
-    "t.impact",
-    2,
-    0.9
-   ],
-   [
-    "t.achilles",
-    2,
-    0.8
-   ],
-   [
-    "s.calf",
-    2,
-    0.6
-   ],
-   [
-    "a.anaerobic",
-    2,
-    0.5
-   ],
-   [
-    "s.grip",
-    1,
-    0.1
-   ]
-  ],
-  "sign": "5 minutes without a stop, or 10 double turns in a row",
-  "weeks": [
-   4,
-   16
-  ],
-  "path": [
-   {
-    "n": "Rhythm",
-    "aim": "10 times 30 seconds, small jumps",
-    "weeks": 3,
-    "ex": [
-     "rope_skip",
-     "calf_raise",
-     "pogo_hops"
-    ]
-   },
-   {
-    "n": "Longer",
-    "aim": "5 times 1 minute, then 3 times 2",
-    "weeks": 4,
-    "ex": [
-     "rope_skip",
-     "single_leg_calf_raise",
-     "wall_sit"
-    ]
-   },
-   {
-    "n": "Double turns",
-    "aim": "Jump higher, quick wrists, 10 sets of 1 to 5",
-    "weeks": 4,
-    "ex": [
-     "rope_skip",
-     "pogo_hops",
-     "jump_squat"
-    ]
-   }
-  ],
-  "dose": "3 days a week, a day between",
-  "mistakes": [
-   "High jumps on hard ground from day one"
-  ],
-  "stirs": [
-   [
-    "cond:achilles tendinopathy",
-    1.7
-   ],
-   [
-    "cond:medial tibial stress syndrome",
-    1.6
-   ],
-   [
-    "cond:plantar heel pain",
-    1.4
-   ]
-  ],
-  "helps": [
-   "running spring, fitness"
-  ],
-  "ev": "weak",
-  "src": [
-   [
-    "Effectiveness of High-Intensity Interval Training (HIT) and Continuous Endurance Training for VO2max Improvements: A Systematic Review and Meta-Analysis of Controlled Trials, 2015",
-    "https://pubmed.ncbi.nlm.nih.gov/26243014/"
-   ],
-   [
-    "Achilles Pain, Stiffness, and Muscle Power Deficits: Midportion Achilles Tendinopathy Revision - 2024, 2024",
-    "https://pubmed.ncbi.nlm.nih.gov/39611662/"
-   ]
-  ]
- },
- {
-  "id": "g_backbend_bridge",
-  "n": "Push up into a full bridge",
-  "group": "skill",
-  "scope": [
-   "jnt:thoracic",
-   "jnt:glenohumeral",
-   "mus:psoas_major",
-   "mus:iliacus",
-   "mus:rectus_femoris",
-   "mus:gluteus_maximus",
-   "mus:long_head_of_triceps_brachii",
-   "mus:lateral_head_of_triceps_brachii",
-   "mus:medial_head_of_triceps_brachii",
-   "mus:iliocostalis_lumborum",
-   "mus:longissimus_thoracis",
-   "mus:multifidus_lumborum",
-   "mus:quadratus_lumborum"
-  ],
-  "for": "healthy adults without back pain on bending backward",
-  "needs": [
-   [
-    "m.thorext",
-    4,
-    0.9
-   ],
-   [
-    "m.overhead",
-    3,
-    0.9
-   ],
-   [
-    "m.hipext",
-    3,
-    0.7
-   ],
-   [
-    "m.wrist",
-    3,
-    0.6
-   ],
-   [
-    "s.hipext",
-    2,
-    0.4
-   ],
-   [
-    "s.press",
-    2,
-    0.4
-   ]
-  ],
-  "sign": "10 seconds, arms almost straight, no pinch in the low back",
-  "weeks": [
-   10,
-   60
-  ],
-  "path": [
-   {
-    "n": "Open the parts",
-    "aim": "Daily 8 minutes for chest, shoulders and hips",
-    "weeks": 5,
-    "ex": [
-     "roll_upper_back",
-     "lat_stretch",
-     "hip_flexor_stretch",
-     "cobra"
-    ]
-   },
-   {
-    "n": "Strong and open",
-    "aim": "3 sets of 8 to 10",
-    "weeks": 7,
-    "ex": [
-     "back_extension",
-     "glute_bridge",
-     "couch_stretch",
-     "wall_slide"
-    ]
-   },
-   {
-    "n": "Push up",
-    "aim": "Hands on low blocks, 5 times 5 seconds, then on the floor",
-    "weeks": 10,
-    "ex": [
-     "hip_thrust",
-     "cobra",
-     "wrist_extensor_stretch",
-     "overhead_press"
-    ]
-   }
-  ],
-  "dose": "4 days a week, always warm",
-  "mistakes": [
-   "All the bend from the low back",
-   "Holding the breath"
-  ],
-  "stirs": [
-   [
-    "cond:lumbar facet joint pain",
-    1.7
-   ],
-   [
-    "cond:low back pain",
-    1.4
-   ],
-   [
-    "cond:wrist sprain or overload",
-    1.4
-   ],
-   [
-    "cond:subacromial shoulder pain",
-    1.3
-   ]
-  ],
-  "helps": [
-   "posture, overhead reach"
-  ],
-  "ev": "expert",
-  "src": [
-   [
-    "Strength Training versus Stretching for Improving Range of Motion: A Systematic Review and Meta-Analysis, 2021",
-    "https://pubmed.ncbi.nlm.nih.gov/33917036/"
-   ],
-   [
-    "Optimising the Dose of Static Stretching to Improve Flexibility: A Systematic Review, Meta-analysis and Multivariate Meta-regression, 2025",
-    "https://pubmed.ncbi.nlm.nih.gov/39614059/"
-   ]
-  ]
- }
+{
+"id": "g_handstand_wall",
+"n": "Hold a handstand against the wall",
+"group": "skill",
+"scope": [
+"mus:clavicular_part_of_deltoid",
+"mus:acromial_part_of_deltoid",
+"mus:scapular_spinal_part_of_deltoid",
+"mus:serratus_anterior",
+"mus:descending_part_of_trapezius",
+"mus:transverse_part_of_trapezius",
+"mus:ascending_part_of_trapezius",
+"mus:rhomboid_major",
+"mus:rhomboid_minor",
+"mus:long_head_of_triceps_brachii",
+"mus:lateral_head_of_triceps_brachii",
+"mus:medial_head_of_triceps_brachii",
+"mus:extensor_carpi_radialis_brevis",
+"mus:extensor_carpi_radialis_longus",
+"mus:flexor_carpi_radialis",
+"mus:flexor_digitorum_profundus",
+"mus:rectus_abdominis",
+"mus:external_abdominal_oblique",
+"mus:internal_abdominal_oblique",
+"mus:transversus_abdominis",
+"jnt:wrist"
+],
+"for": "people who can hold a plank for one minute and lift the arms straight up",
+"needs": [
+[
+"s.press",
+2,
+0.9
+],
+[
+"m.overhead",
+3,
+0.7
+],
+[
+"m.wrist",
+3,
+0.7
+],
+[
+"s.scap",
+3,
+0.6
+],
+[
+"e.trunk",
+2,
+0.5
+],
+[
+"k.overhead",
+2,
+0.4
+]
+],
+"sign": "40 seconds, belly to the wall, arms straight",
+"weeks": [
+6,
+20
+],
+"path": [
+{
+"n": "Wrists and shoulders",
+"aim": "Daily 5 minutes, then plank with hands 3 times 40 seconds",
+"weeks": 3,
+"ex": [
+"wrist_extensor_stretch",
+"plank",
+"wall_slide",
+"down_dog"
+],
+"main": [],
+"like": [
+"plank",
+"down_dog"
+],
+"wk": 7
+},
+{
+"n": "Halfway",
+"aim": "Hips high, feet on a box, 4 times 20 seconds",
+"weeks": 4,
+"ex": [
+"pike_push_up",
+"hollow_hold",
+"lat_stretch"
+],
+"main": [],
+"do": "Upside down against a box",
+"like": [
+"pike_push_up"
+]
+},
+{
+"n": "Walk up the wall",
+"aim": "4 to 6 times 10 to 40 seconds, step down with control",
+"weeks": 5,
+"ex": [
+"pike_push_up",
+"overhead_press",
+"plank"
+],
+"main": [],
+"do": "Belly to the wall",
+"like": [
+"pike_push_up"
+]
+}
+],
+"dose": "3 to 4 short sessions a week",
+"mistakes": [
+"Kicking up before you can come down safely",
+"With high blood pressure, eye pressure or neck trouble without asking"
+],
+"stirs": [
+[
+"cond:wrist sprain or overload",
+2
+],
+[
+"cond:subacromial shoulder pain",
+1.4
+],
+[
+"cond:neck pain",
+1.2
+]
+],
+"helps": [
+"overhead strength"
+],
+"ev": "expert",
+"src": [
+[
+"Biomechanical analyses of the handstand: a systematic review, 2025",
+"https://pubmed.ncbi.nlm.nih.gov/41473027/"
+],
+[
+"Balance control strategies during perturbed and unperturbed balance in standing and handstand, 2017",
+"https://pubmed.ncbi.nlm.nih.gov/28791131/"
+]
+],
+"up": "g_handstand_free",
+"gap": "The exercises below make you strong for it. The skill itself you practise on your own, best with a coach at first."
+},
+{
+"id": "g_handstand_free",
+"n": "Hold a free handstand for 10 seconds",
+"group": "skill",
+"scope": [
+"mus:clavicular_part_of_deltoid",
+"mus:acromial_part_of_deltoid",
+"mus:scapular_spinal_part_of_deltoid",
+"mus:serratus_anterior",
+"mus:descending_part_of_trapezius",
+"mus:transverse_part_of_trapezius",
+"mus:ascending_part_of_trapezius",
+"mus:rhomboid_major",
+"mus:rhomboid_minor",
+"mus:extensor_carpi_radialis_brevis",
+"mus:extensor_carpi_radialis_longus",
+"mus:flexor_carpi_radialis",
+"mus:flexor_digitorum_profundus",
+"mus:humero_ulnar_head_of_flexor_digitorum_superficialis",
+"mus:flexor_pollicis_longus",
+"mus:rectus_abdominis",
+"mus:external_abdominal_oblique",
+"mus:internal_abdominal_oblique",
+"mus:transversus_abdominis",
+"jnt:wrist"
+],
+"for": "people with a steady wall handstand of 40 seconds",
+"needs": [
+[
+"s.press",
+3,
+0.7
+],
+[
+"s.wrist",
+3,
+0.9
+],
+[
+"m.overhead",
+3,
+0.8
+],
+[
+"e.trunk",
+3,
+0.5
+],
+[
+"k.overhead",
+3,
+0.6
+]
+],
+"sign": "10 seconds without wall, 3 tries out of 5",
+"weeks": [
+16,
+80
+],
+"path": [
+{
+"n": "Line",
+"aim": "Belly to the wall, 5 times 40 seconds",
+"weeks": 6,
+"ex": [
+"hollow_hold",
+"pike_push_up",
+"wrist_curl_up",
+"lat_stretch"
+],
+"main": [],
+"do": "Handstand",
+"like": [
+"pike_push_up"
+]
+},
+{
+"n": "Leave the wall",
+"aim": "Toes off for 1 to 5 seconds, 10 tries, fingers steer",
+"weeks": 10,
+"ex": [
+"pike_push_up",
+"hollow_hold",
+"wrist_extensor_stretch"
+],
+"main": [],
+"do": "Handstand",
+"like": [
+"pike_push_up"
+],
+"wk": 4
+},
+{
+"n": "Kick and catch",
+"aim": "15 to 20 kick-ups, 4 days a week",
+"weeks": 14,
+"ex": [
+"overhead_press",
+"pike_push_up",
+"plank"
+],
+"main": [],
+"do": "Handstand",
+"like": [
+"pike_push_up"
+],
+"wk": 4
+}
+],
+"dose": "4 to 5 days a week, 15 minutes, fresh",
+"mistakes": [
+"Banana back",
+"Long tired sessions",
+"No safe way out"
+],
+"stirs": [
+[
+"cond:wrist sprain or overload",
+2.2
+],
+[
+"cond:rotator cuff tendinopathy",
+1.4
+]
+],
+"helps": [
+"focus, body control"
+],
+"ev": "expert",
+"src": [
+[
+"Biomechanical analyses of the handstand: a systematic review, 2025",
+"https://pubmed.ncbi.nlm.nih.gov/41473027/"
+],
+[
+"Balance control strategies during perturbed and unperturbed balance in standing and handstand, 2017",
+"https://pubmed.ncbi.nlm.nih.gov/28791131/"
+]
+],
+"gap": "The exercises below make you strong for it. The skill itself you practise on your own, best with a coach at first."
+},
+{
+"id": "g_split_front",
+"n": "Do the front split",
+"group": "skill",
+"scope": [
+"mus:long_head_of_biceps_femoris",
+"mus:short_head_of_biceps_femoris",
+"mus:semitendinosus",
+"mus:semimembranosus",
+"mus:psoas_major",
+"mus:iliacus",
+"mus:rectus_femoris",
+"mus:adductor_longus",
+"mus:adductor_brevis",
+"mus:adductor_magnus",
+"mus:gracilis",
+"mus:pectineus",
+"jnt:hip"
+],
+"for": "healthy adults without groin or sit bone pain",
+"needs": [
+[
+"m.hamstring",
+4,
+1
+],
+[
+"m.hipext",
+4,
+1
+],
+[
+"s.hipflex",
+2,
+0.3
+],
+[
+"s.hipext",
+2,
+0.4
+]
+],
+"sign": "Both legs flat on the floor, hips square, warm",
+"weeks": [
+12,
+78
+],
+"path": [
+{
+"n": "Base",
+"aim": "4 times 30 to 60 seconds each, 5 days",
+"weeks": 6,
+"ex": [
+"hamstring_stretch",
+"hip_flexor_stretch",
+"couch_stretch"
+],
+"main": [
+"hamstring_stretch",
+"hip_flexor_stretch"
+],
+"amt": {
+"hamstring_stretch": [
+4,
+30,
+60
+],
+"hip_flexor_stretch": [
+4,
+30,
+60
+]
+},
+"wk": 5
+},
+{
+"n": "Strong in the long range",
+"aim": "Loaded slow moves, 3 sets of 8, 2 to 3 days",
+"weeks": 10,
+"ex": [
+"romanian_deadlift",
+"split_squat",
+"rear_foot_split_squat",
+"couch_stretch"
+],
+"main": "all",
+"wk": 3
+},
+{
+"n": "Slide down",
+"aim": "Split on blocks, 4 times 45 seconds a side, lower blocks over time",
+"weeks": 16,
+"ex": [
+"hamstring_stretch",
+"reverse_lunge",
+"hip_flexor_stretch"
+],
+"main": [],
+"do": "Front split",
+"like": [
+"couch_stretch",
+"hamstring_stretch"
+],
+"wk": 3
+}
+],
+"dose": "5 days a week, always warm. About 10 minutes a week per muscle is a well tested amount",
+"mistakes": [
+"Bouncing cold",
+"Pain at the sit bone ignored",
+"Twisted hips"
+],
+"stirs": [
+[
+"cond:proximal hamstring tendinopathy",
+1.8
+],
+[
+"cond:hamstring strain",
+1.5
+],
+[
+"cond:femoroacetabular impingement syndrome",
+1.3
+]
+],
+"helps": [
+"high kicks, long strides"
+],
+"ev": "weak",
+"src": [
+[
+"Optimising the Dose of Static Stretching to Improve Flexibility: A Systematic Review, Meta-analysis and Multivariate Meta-regression, 2025",
+"https://pubmed.ncbi.nlm.nih.gov/39614059/"
+],
+[
+"Strength Training versus Stretching for Improving Range of Motion: A Systematic Review and Meta-Analysis, 2021",
+"https://pubmed.ncbi.nlm.nih.gov/33917036/"
+],
+[
+"Chronic effects of stretching on range of motion with consideration of potential moderating variables: A systematic review with meta-analysis, 2024",
+"https://pubmed.ncbi.nlm.nih.gov/37301370/"
+]
+],
+"up": "g_split_side"
+},
+{
+"id": "g_split_side",
+"n": "Do the side split",
+"group": "skill",
+"scope": [
+"mus:adductor_longus",
+"mus:adductor_brevis",
+"mus:adductor_magnus",
+"mus:gracilis",
+"mus:pectineus",
+"jnt:hip",
+"mus:gluteus_medius",
+"mus:gluteus_minimus"
+],
+"for": "healthy adults whose hips open wide without a pinch. Hip shape sets a limit for some",
+"needs": [
+[
+"m.hipopen",
+4,
+1
+],
+[
+"s.hipadd",
+3,
+0.7
+],
+[
+"m.hipout",
+3,
+0.4
+],
+[
+"s.hipabd",
+2,
+0.3
+]
+],
+"sign": "Legs out to the sides, pelvis within a hand of the floor",
+"line": {
+"m.hipopen": {
+"v": 195,
+"is": 1
+}
+},
+"weeks": [
+20,
+104
+],
+"path": [
+{
+"n": "Open up",
+"aim": "4 times 45 seconds, 5 days",
+"weeks": 8,
+"ex": [
+"frog_stretch",
+"butterfly_stretch",
+"cossack_squat"
+],
+"main": [
+"frog_stretch",
+"butterfly_stretch"
+],
+"amt": {
+"frog_stretch": [
+4,
+45,
+45
+],
+"butterfly_stretch": [
+4,
+45,
+45
+]
+},
+"wk": 5
+},
+{
+"n": "Strong and wide",
+"aim": "3 sets of 8, slow",
+"weeks": 12,
+"ex": [
+"side_lunge",
+"copenhagen",
+"cossack_squat"
+],
+"main": "all"
+},
+{
+"n": "Slide",
+"aim": "Hands on blocks, 5 times 40 seconds, push into the floor and relax",
+"weeks": 20,
+"ex": [
+"frog_stretch",
+"copenhagen",
+"cossack_squat"
+],
+"main": [],
+"do": "Side split",
+"like": [
+"frog_stretch",
+"cossack_squat"
+],
+"wk": 3
+}
+],
+"dose": "4 to 5 days a week, warm, no sharp groin pain",
+"mistakes": [
+"Forcing a hard stop in the joint",
+"No strength work"
+],
+"stirs": [
+[
+"cond:adductor strain",
+1.8
+],
+[
+"cond:femoroacetabular impingement syndrome",
+1.6
+],
+[
+"cond:pubic related groin pain",
+1.5
+],
+[
+"cond:medial collateral ligament sprain",
+1.1
+]
+],
+"helps": [
+"kicks, dance, deep squat"
+],
+"ev": "weak",
+"src": [
+[
+"Optimising the Dose of Static Stretching to Improve Flexibility: A Systematic Review, Meta-analysis and Multivariate Meta-regression, 2025",
+"https://pubmed.ncbi.nlm.nih.gov/39614059/"
+],
+[
+"Strength Training versus Stretching for Improving Range of Motion: A Systematic Review and Meta-Analysis, 2021",
+"https://pubmed.ncbi.nlm.nih.gov/33917036/"
+],
+[
+"Chronic effects of stretching on range of motion with consideration of potential moderating variables: A systematic review with meta-analysis, 2024",
+"https://pubmed.ncbi.nlm.nih.gov/37301370/"
+]
+]
+},
+{
+"id": "g_pistol_squat",
+"n": "Do a full one-leg squat",
+"group": "skill",
+"scope": [
+"mus:vastus_lateralis",
+"mus:vastus_medialis",
+"mus:vastus_intermedius",
+"mus:rectus_femoris",
+"mus:gluteus_maximus",
+"mus:soleus",
+"mus:medial_head_of_gastrocnemius",
+"mus:lateral_head_of_gastrocnemius",
+"mus:tibialis_anterior",
+"mus:tibialis_posterior",
+"mus:fibularis_longus",
+"mus:fibularis_brevis",
+"jnt:knee"
+],
+"for": "people who can squat deep and step down slowly from 30 cm",
+"needs": [
+[
+"s.kneeext",
+4,
+1
+],
+[
+"m.ankle",
+3,
+0.8
+],
+[
+"b.single",
+3,
+0.7
+],
+[
+"s.hipext",
+3,
+0.5
+],
+[
+"s.hipflex",
+2,
+0.4
+],
+[
+"k.squat",
+3,
+0.4
+]
+],
+"sign": "3 clean reps a side, other leg off the floor",
+"weeks": [
+8,
+40
+],
+"path": [
+{
+"n": "Bench",
+"aim": "To a bench, 3 sets of 6 a side",
+"weeks": 4,
+"ex": [
+"split_squat",
+"step_down",
+"knee_to_wall",
+"sit_to_stand"
+],
+"main": [],
+"do": "One leg, down",
+"like": [
+"step_down"
+]
+},
+{
+"n": "Lower box",
+"aim": "Lower the seat every week or two, hold a light weight in front",
+"weeks": 8,
+"ex": [
+"rear_foot_split_squat",
+"step_down",
+"single_leg_deadlift",
+"deep_squat_hold"
+],
+"main": [],
+"do": "One leg, down to a seat",
+"like": [
+"step_down",
+"deep_squat_hold"
+],
+"wk": 3
+},
+{
+"n": "Full depth",
+"aim": "Slow down, help on the way up, then alone",
+"weeks": 8,
+"ex": [
+"goblet_squat",
+"step_down",
+"leg_lower",
+"single_leg_calf_raise"
+],
+"main": [],
+"do": "One leg, all the way",
+"like": [
+"step_down",
+"deep_squat_hold"
+],
+"wk": 3
+}
+],
+"dose": "2 to 3 times a week",
+"mistakes": [
+"Falling into the bottom",
+"Knee dropping in"
+],
+"stirs": [
+[
+"cond:patellofemoral pain",
+1.8
+],
+[
+"cond:patellar tendinopathy",
+1.5
+],
+[
+"cond:meniscus tear",
+1.3
+]
+],
+"helps": [
+"stairs, balance, sport"
+],
+"ev": "expert",
+"src": [
+[
+"Validity of clinical outcome measures to evaluate ankle range of motion during the weight-bearing lunge test, 2017",
+"https://pubmed.ncbi.nlm.nih.gov/28108266/"
+],
+[
+"Lower extremity strength and the range of motion in relation to squat depth, 2015",
+"https://pubmed.ncbi.nlm.nih.gov/25964810/"
+],
+[
+"Best practice guide for patellofemoral pain based on synthesis of a systematic review, the patient voice and expert clinical reasoning, 2024",
+"https://pubmed.ncbi.nlm.nih.gov/39401870/"
+]
+]
+},
+{
+"id": "g_deep_squat",
+"n": "Rest in a deep squat for 3 minutes",
+"group": "skill",
+"scope": [
+"jnt:hip",
+"jnt:ankle",
+"mus:vastus_lateralis",
+"mus:vastus_medialis",
+"mus:vastus_intermedius",
+"mus:rectus_femoris",
+"mus:gluteus_maximus"
+],
+"for": "adults who tip backward or lift the heels",
+"needs": [
+[
+"m.ankle",
+3,
+0.9
+],
+[
+"m.hipflex",
+3,
+0.8
+],
+[
+"m.kneebend",
+3,
+0.6
+],
+[
+"k.squat",
+3,
+0.5
+],
+[
+"m.hipopen",
+2,
+0.3
+]
+],
+"sign": "3 minutes, heels down, relaxed breath",
+"weeks": [
+4,
+26
+],
+"path": [
+{
+"n": "Hold on",
+"aim": "Heels on a book, hands on a door frame, 5 times 30 seconds a day",
+"weeks": 3,
+"ex": [
+"deep_squat_hold",
+"knee_to_wall",
+"frog_stretch"
+],
+"main": [
+"deep_squat_hold"
+],
+"ez": [
+"deep_squat_hold"
+],
+"amt": {
+"deep_squat_hold": [
+5,
+20,
+30
+]
+},
+"way": {
+"deep_squat_hold": "Heels on a book, hands on a door frame"
+},
+"wk": 7
+},
+{
+"n": "Less help",
+"aim": "Thinner book, 3 times 1 minute",
+"weeks": 5,
+"ex": [
+"deep_squat_hold",
+"goblet_squat",
+"calf_stretch",
+"butterfly_stretch"
+],
+"main": [
+"deep_squat_hold"
+],
+"amt": {
+"deep_squat_hold": [
+3,
+30,
+60
+]
+},
+"way": {
+"deep_squat_hold": "On a thinner book"
+}
+},
+{
+"n": "Free",
+"aim": "2 to 3 minutes a day in bits",
+"weeks": 5,
+"ex": [
+"deep_squat_hold",
+"cossack_squat",
+"goblet_squat"
+],
+"main": [
+"deep_squat_hold"
+],
+"amt": {
+"deep_squat_hold": [
+3,
+45,
+60
+]
+},
+"wk": 7
+}
+],
+"dose": "Daily, a few minutes",
+"mistakes": [
+"Forcing it into a hip pinch",
+"With a new hip without asking"
+],
+"stirs": [
+[
+"cond:patellofemoral pain",
+1.2
+],
+[
+"cond:meniscus tear",
+1.3
+],
+[
+"cond:femoroacetabular impingement syndrome",
+1.4
+]
+],
+"helps": [
+"garden, toilet without a seat, play"
+],
+"ev": "weak",
+"src": [
+[
+"Lower extremity strength and the range of motion in relation to squat depth, 2015",
+"https://pubmed.ncbi.nlm.nih.gov/25964810/"
+],
+[
+"Strength Training versus Stretching for Improving Range of Motion: A Systematic Review and Meta-Analysis, 2021",
+"https://pubmed.ncbi.nlm.nih.gov/33917036/"
+]
+],
+"own": [
+"deep_squat_hold",
+180
+]
+},
+{
+"id": "g_lsit",
+"n": "Hold an L-sit for 10 seconds",
+"group": "skill",
+"scope": [
+"mus:rectus_abdominis",
+"mus:external_abdominal_oblique",
+"mus:internal_abdominal_oblique",
+"mus:transversus_abdominis",
+"mus:psoas_major",
+"mus:iliacus",
+"mus:rectus_femoris",
+"mus:long_head_of_triceps_brachii",
+"mus:lateral_head_of_triceps_brachii",
+"mus:medial_head_of_triceps_brachii",
+"mus:vastus_lateralis",
+"mus:vastus_medialis",
+"mus:vastus_intermedius",
+"mus:serratus_anterior",
+"mus:descending_part_of_trapezius",
+"mus:transverse_part_of_trapezius",
+"mus:ascending_part_of_trapezius",
+"mus:rhomboid_major",
+"mus:rhomboid_minor"
+],
+"for": "people with a 30 second hollow hold",
+"needs": [
+[
+"s.trunkflex",
+3,
+0.9
+],
+[
+"s.hipflex",
+3,
+0.9
+],
+[
+"s.elbext",
+2,
+0.5
+],
+[
+"m.hamstring",
+3,
+0.5
+],
+[
+"s.scap",
+2,
+0.5
+]
+],
+"sign": "10 seconds on two bars or chairs, legs straight and level",
+"weeks": [
+6,
+30
+],
+"path": [
+{
+"n": "Push down and tuck",
+"aim": "Arms straight, knees up, 5 times 15 seconds",
+"weeks": 4,
+"ex": [
+"chair_dip",
+"hollow_hold",
+"standing_march"
+],
+"main": [],
+"do": "Between two bars or sturdy chairs",
+"like": [
+"chair_dip"
+]
+},
+{
+"n": "One leg out",
+"aim": "5 times 10 seconds a side",
+"weeks": 5,
+"ex": [
+"leg_lower",
+"hollow_hold",
+"hamstring_stretch"
+],
+"main": [],
+"do": "One leg straight",
+"like": [
+"chair_dip"
+]
+},
+{
+"n": "Both legs",
+"aim": "6 times 3 to 10 seconds",
+"weeks": 8,
+"ex": [
+"leg_lower",
+"chair_dip",
+"plank"
+],
+"main": [],
+"do": "Both legs straight",
+"like": [
+"chair_dip",
+"leg_lower"
+]
+}
+],
+"dose": "3 to 4 times a week, short holds",
+"mistakes": [
+"Shoulders up at the ears",
+"Wobbly chairs"
+],
+"stirs": [
+[
+"cond:iliopsoas related groin pain",
+1.4
+],
+[
+"cond:wrist sprain or overload",
+1.3
+]
+],
+"helps": [
+"belly and hip strength"
+],
+"ev": "expert",
+"src": [
+[
+"Surface electromyographic analysis of core trunk and hip muscles during selected rehabilitation exercises in the side-bridge to neutral spine position, 2014",
+"https://pubmed.ncbi.nlm.nih.gov/25177418/"
+],
+[
+"Resistance training prescription for muscle strength and hypertrophy in healthy adults: a systematic review and Bayesian network meta-analysis, 2023",
+"https://pubmed.ncbi.nlm.nih.gov/37414459/"
+]
+],
+"gap": "The exercises below make you strong for it. The skill itself you practise on your own, best with a coach at first."
+},
+{
+"id": "g_muscle_up",
+"n": "Do my first muscle-up",
+"group": "skill",
+"scope": [
+"mus:latissimus_dorsi",
+"mus:teres_major",
+"mus:long_head_of_biceps_brachii",
+"mus:short_head_of_biceps_brachii",
+"mus:brachialis",
+"mus:long_head_of_triceps_brachii",
+"mus:lateral_head_of_triceps_brachii",
+"mus:medial_head_of_triceps_brachii",
+"mus:sternocostal_head_of_pectoralis_major",
+"mus:clavicular_head_of_pectoralis_major",
+"mus:serratus_anterior",
+"mus:descending_part_of_trapezius",
+"mus:transverse_part_of_trapezius",
+"mus:ascending_part_of_trapezius",
+"mus:rhomboid_major",
+"mus:rhomboid_minor"
+],
+"for": "people with 10 clean pull-ups and 15 dips",
+"needs": [
+[
+"s.pull",
+4,
+1
+],
+[
+"s.elbext",
+3,
+0.7
+],
+[
+"s.push",
+3,
+0.6
+],
+[
+"t.elbowtendon",
+3,
+0.6
+],
+[
+"t.cufftendon",
+3,
+0.5
+]
+],
+"sign": "One rep from hang to straight arms, no wild kick",
+"weeks": [
+8,
+52
+],
+"path": [
+{
+"n": "Pull higher",
+"aim": "Chest to the bar, 5 sets of 3 to 5",
+"weeks": 6,
+"ex": [
+"pull_up",
+"inverted_row",
+"chair_dip"
+],
+"main": [
+"pull_up"
+],
+"amt": {
+"pull_up": [
+5,
+3,
+5
+]
+},
+"way": {
+"pull_up": "Pull until your chest meets the bar"
+}
+},
+{
+"n": "The turn",
+"aim": "Slow lowers and band help, 5 sets of 3",
+"weeks": 8,
+"ex": [
+"pull_up",
+"chair_dip",
+"push_up",
+"band_pulldown"
+],
+"main": [
+"pull_up"
+],
+"amt": {
+"pull_up": [
+5,
+3,
+3
+]
+},
+"way": {
+"pull_up": "Slow on the way down, or with a band"
+}
+},
+{
+"n": "Full rep",
+"aim": "6 to 8 single tries, 2 days a week",
+"weeks": 6,
+"ex": [
+"pull_up",
+"chair_dip",
+"hollow_hold"
+],
+"main": [],
+"do": "On the bar",
+"like": [
+"pull_up",
+"chair_dip"
+],
+"wk": 2
+}
+],
+"dose": "2 to 3 days a week, 48 hours between",
+"mistakes": [
+"Swinging before you are strong",
+"Daily tries on sore elbows"
+],
+"stirs": [
+[
+"cond:golfer's elbow",
+2
+],
+[
+"cond:rotator cuff tendinopathy",
+1.6
+],
+[
+"cond:shoulder labral tear",
+1.4
+],
+[
+"cond:pectoralis major strain",
+1.2
+]
+],
+"helps": [
+"pulling and pushing power"
+],
+"ev": "expert",
+"src": [
+[
+"Effects of Velocity Loss During Body Mass Prone-Grip Pull-up Training on Strength and Endurance Performance, 2020",
+"https://pubmed.ncbi.nlm.nih.gov/32213783/"
+],
+[
+"Lateral Elbow Pain and Muscle Function Impairments, 2022",
+"https://pubmed.ncbi.nlm.nih.gov/36453071/"
+]
+]
+},
+{
+"id": "g_rope_double",
+"n": "Skip rope for 5 minutes and learn double turns",
+"group": "skill",
+"scope": [
+"mus:soleus",
+"mus:medial_head_of_gastrocnemius",
+"mus:lateral_head_of_gastrocnemius",
+"mus:abductor_hallucis",
+"mus:flexor_digitorum_brevis",
+"mus:flexor_hallucis_longus",
+"org:heart",
+"ten:achilles"
+],
+"for": "people who can hop 20 times without pain",
+"needs": [
+[
+"t.impact",
+2,
+0.9
+],
+[
+"t.achilles",
+2,
+0.8
+],
+[
+"s.calf",
+2,
+0.6
+],
+[
+"a.anaerobic",
+2,
+0.5
+],
+[
+"s.grip",
+1,
+0.1
+]
+],
+"sign": "5 minutes without a stop, or 10 double turns in a row",
+"weeks": [
+4,
+16
+],
+"path": [
+{
+"n": "Rhythm",
+"aim": "10 times 30 seconds, small jumps",
+"weeks": 3,
+"ex": [
+"rope_skip",
+"calf_raise",
+"pogo_hops"
+],
+"main": [
+"rope_skip"
+],
+"amt": {
+"rope_skip": [
+10,
+20,
+30
+]
+}
+},
+{
+"n": "Longer",
+"aim": "5 times 1 minute, then 3 times 2",
+"weeks": 4,
+"ex": [
+"rope_skip",
+"single_leg_calf_raise",
+"wall_sit"
+],
+"main": [
+"rope_skip"
+],
+"amt": {
+"rope_skip": [
+3,
+60,
+120
+]
+}
+},
+{
+"n": "Double turns",
+"aim": "Jump higher, quick wrists, 10 sets of 1 to 5",
+"weeks": 4,
+"ex": [
+"rope_skip",
+"pogo_hops",
+"jump_squat"
+],
+"main": [
+"rope_skip"
+],
+"amt": {
+"rope_skip": [
+3,
+120,
+180
+]
+},
+"way": {
+"rope_skip": "Between them, try 1 to 5 double turns"
+}
+}
+],
+"dose": "3 days a week, a day between",
+"mistakes": [
+"High jumps on hard ground from day one"
+],
+"stirs": [
+[
+"cond:achilles tendinopathy",
+1.7
+],
+[
+"cond:medial tibial stress syndrome",
+1.6
+],
+[
+"cond:plantar heel pain",
+1.4
+]
+],
+"helps": [
+"running spring, fitness"
+],
+"ev": "weak",
+"src": [
+[
+"Effectiveness of High-Intensity Interval Training (HIT) and Continuous Endurance Training for VO2max Improvements: A Systematic Review and Meta-Analysis of Controlled Trials, 2015",
+"https://pubmed.ncbi.nlm.nih.gov/26243014/"
+],
+[
+"Achilles Pain, Stiffness, and Muscle Power Deficits: Midportion Achilles Tendinopathy Revision - 2024, 2024",
+"https://pubmed.ncbi.nlm.nih.gov/39611662/"
+]
+],
+"own": [
+"rope_skip",
+300
+]
+},
+{
+"id": "g_backbend_bridge",
+"n": "Push up into a full bridge",
+"group": "skill",
+"scope": [
+"jnt:thoracic",
+"jnt:glenohumeral",
+"mus:psoas_major",
+"mus:iliacus",
+"mus:rectus_femoris",
+"mus:gluteus_maximus",
+"mus:long_head_of_triceps_brachii",
+"mus:lateral_head_of_triceps_brachii",
+"mus:medial_head_of_triceps_brachii",
+"mus:iliocostalis_lumborum",
+"mus:longissimus_thoracis",
+"mus:multifidus_lumborum",
+"mus:quadratus_lumborum"
+],
+"for": "healthy adults without back pain on bending backward",
+"needs": [
+[
+"m.thorext",
+4,
+0.9
+],
+[
+"m.overhead",
+3,
+0.9
+],
+[
+"m.hipext",
+3,
+0.7
+],
+[
+"m.wrist",
+3,
+0.6
+],
+[
+"s.hipext",
+2,
+0.4
+],
+[
+"s.press",
+2,
+0.4
+]
+],
+"sign": "10 seconds, arms almost straight, no pinch in the low back",
+"weeks": [
+10,
+60
+],
+"path": [
+{
+"n": "Open the parts",
+"aim": "Daily 8 minutes for chest, shoulders and hips",
+"weeks": 5,
+"ex": [
+"roll_upper_back",
+"lat_stretch",
+"hip_flexor_stretch",
+"cobra"
+],
+"main": "all",
+"wk": 7
+},
+{
+"n": "Strong and open",
+"aim": "3 sets of 8 to 10",
+"weeks": 7,
+"ex": [
+"back_extension",
+"glute_bridge",
+"couch_stretch",
+"wall_slide"
+],
+"main": "all"
+},
+{
+"n": "Push up",
+"aim": "Hands on low blocks, 5 times 5 seconds, then on the floor",
+"weeks": 10,
+"ex": [
+"hip_thrust",
+"cobra",
+"wrist_extensor_stretch",
+"overhead_press"
+],
+"main": [],
+"do": "Bridge",
+"like": [
+"cobra",
+"overhead_press",
+"hip_thrust"
+],
+"wk": 3
+}
+],
+"dose": "4 days a week, always warm",
+"mistakes": [
+"All the bend from the low back",
+"Holding the breath"
+],
+"stirs": [
+[
+"cond:lumbar facet joint pain",
+1.7
+],
+[
+"cond:low back pain",
+1.4
+],
+[
+"cond:wrist sprain or overload",
+1.4
+],
+[
+"cond:subacromial shoulder pain",
+1.3
+]
+],
+"helps": [
+"posture, overhead reach"
+],
+"ev": "expert",
+"src": [
+[
+"Strength Training versus Stretching for Improving Range of Motion: A Systematic Review and Meta-Analysis, 2021",
+"https://pubmed.ncbi.nlm.nih.gov/33917036/"
+],
+[
+"Optimising the Dose of Static Stretching to Improve Flexibility: A Systematic Review, Meta-analysis and Multivariate Meta-regression, 2025",
+"https://pubmed.ncbi.nlm.nih.gov/39614059/"
+]
+],
+"gap": "The exercises below make you strong for it. The skill itself you practise on your own, best with a coach at first."
+}
 ]

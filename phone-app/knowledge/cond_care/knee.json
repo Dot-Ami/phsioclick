@@ -1,0 +1,536 @@
+{
+ "kn_dislocation": {
+  "watch": [
+   "a knee that looked out of shape after a crash, a fall or a twist, even if it slid back",
+   "a knee that feels loose in every direction after a crash, a fall or a hard twist",
+   "a foot that is cold, pale, blue or numb after a knee injury",
+   "a foot you cannot lift after a knee injury",
+   "a leg you cannot stand on after a crash or a hard twist"
+  ],
+  "first": [
+   "Call 911, even if the knee slid back into place by itself.",
+   "Do not push it back and do not straighten it. Keep the leg still the way it lies, with pillows or clothes around it.",
+   "Keep looking at the foot. Tell 911 if it is cold, pale, blue or numb.",
+   "Do not eat or drink. You may need an operation."
+  ],
+  "not_yet": [
+   "surgery",
+   "protect",
+   "strong_slow",
+   "range"
+  ],
+  "no_test": [
+   "The knee feels loose when pushed or twisted"
+  ]
+ },
+ "kn_fx_plateau": {
+  "watch": [
+   "a crash, a high fall or a hard hit from the side, and now a very swollen knee and a leg that cannot take 4 steps",
+   "a knee or shin that is bent out of shape after a fall, a hit or a crash",
+   "a lower leg that gets rock hard with climbing pain after a knee injury",
+   "a foot that is cold, pale or numb after a knee injury",
+   "a knee that swelled up within hours, with a very sore bone just below it"
+  ],
+  "first": [
+   "Call 911 if the leg is bent out of shape, the foot is cold, pale or numb, or the lower leg gets rock hard.",
+   "Otherwise go to an emergency room now. Let someone else drive.",
+   "Put no weight on the leg. Keep it still on a pillow, with a cold pack in a cloth on the knee.",
+   "Do not eat or drink until you have been seen."
+  ],
+  "not_yet": [
+   "protect",
+   "surgery",
+   "range",
+   "strong_light"
+  ],
+  "no_test": [
+   "Ottawa knee rule positive: 55 or over, sore kneecap or fibula head, cannot bend to 90 degrees or take 4 steps",
+   "The knee feels loose when pushed or twisted"
+  ],
+  "note": "The step test must not be tried at home: the page forbids weight before an X-ray."
+ },
+ "kn_fx_tubercle": {
+  "watch": [
+   "a teen who felt a pop below the kneecap in a jump and cannot walk on that leg",
+   "a bump below the knee that got swollen and very sore all at once in a jump or a landing",
+   "a straight leg you cannot lift off the bed since a jump or a landing",
+   "a shin that gets rock hard, or a cold or numb foot, after a jump or a landing"
+  ],
+  "first": [
+   "Call 911 if the shin gets rock hard, the pain keeps climbing, or the foot is cold, pale or numb.",
+   "Otherwise go to an emergency room now.",
+   "Put no weight on the leg and keep it still, with pillows around it.",
+   "Do not eat or drink. It may need an operation."
+  ],
+  "not_yet": [
+   "surgery",
+   "protect",
+   "strong_slow"
+  ],
+  "no_test": [
+   "I can't move it far, but someone else can"
+  ]
+ },
+ "kn_septic": {
+  "watch": [
+   "a hot, swollen knee with a fever or chills, or you feel really ill",
+   "a hot, swollen knee that hurts with even the smallest movement",
+   "a hot, swollen knee after a wound, an operation or an injection there",
+   "a hot, swollen knee with diabetes, a weak immune system or an artificial joint",
+   "a child or adult with a fever who cannot stand on the leg"
+  ],
+  "first": [
+   "Go to an emergency room now, also at night. Do not wait for a fever, it can be missing.",
+   "Call 911 if you feel confused or faint, breathe fast, or are too ill to travel.",
+   "Keep weight off the leg and keep it still.",
+   "Do not take leftover antibiotics. The fluid in the joint has to be tested first."
+  ],
+  "not_yet": [
+   "medicine",
+   "surgery",
+   "range",
+   "strong_light"
+  ],
+  "no_test": []
+ },
+ "kn_tkr_infect": {
+  "watch": [
+   "a new knee that gets hotter, redder and sorer from day to day instead of better",
+   "a wound over a new knee that leaks, opens or has pus",
+   "a fever or chills with a hot or sore new knee",
+   "new strong pain and swelling in a new knee that was doing well"
+  ],
+  "first": [
+   "Go to an emergency room now, if you can to the hospital that did the operation. Have your surgeon called.",
+   "Call 911 if you feel confused or faint, or are too ill to travel.",
+   "Do not take leftover antibiotics. The joint has to be tested first.",
+   "Cover a leaking wound with a clean, dry cloth."
+  ],
+  "not_yet": [
+   "surgery",
+   "medicine",
+   "strong_light"
+  ],
+  "no_test": [],
+  "why": "Germs can settle on the new joint, early or years later. More pain with redness, a leaking wound or fever needs emergency care now, and your surgeon should know.",
+  "note": "Text said \"the same day\" under a level 3 box. Text raised to fit the level. hp_new_infected has the same clash and should match."
+ },
+ "kn_men_locked": {
+  "today": 1,
+  "watch": [
+   "a knee that is stuck bent since a twist or a squat",
+   "a hard block when you try to straighten it",
+   "a knee that swelled up after a twist or a pop",
+   "a leg that cannot take 4 steps"
+  ],
+  "first": [
+   "Be seen today at urgent care, a walk-in clinic or an emergency room.",
+   "Do not force it straight, and let nobody pull on it.",
+   "Keep weight off the leg. Use crutches if you have them.",
+   "Hold a cold pack in a cloth on it, up to 20 minutes at a time."
+  ],
+  "not_yet": [
+   "strong_slow"
+  ],
+  "no_test": [
+   "It stops at the same place even when someone else moves it"
+  ],
+  "why": "A torn piece of the shock pad has flipped into the joint and blocks it, so the knee will not go straight. It needs to be seen today, because repair works best early.",
+  "note": "The app list for the knee says today for \"stuck and won't straighten\". Text said within days."
+ },
+ "kn_pat_disloc": {
+  "today": 1,
+  "watch": [
+   "a kneecap that jumped out to the side and slid back",
+   "a knee that swelled up within hours after that",
+   "a knee you cannot straighten or stand on after a twist",
+   "a kneecap that still sits on the outer side of the knee: go to emergency now",
+   "sharp pain on the inner side of the kneecap since a twist or a landing"
+  ],
+  "first": [
+   "If the kneecap is still out, go to an emergency room now, or call 911 if you cannot be moved. Do not push it back.",
+   "If it slid back by itself, be seen today. It needs an X-ray for loose pieces.",
+   "Keep the knee still and put no weight on it.",
+   "Hold a cold pack in a cloth on it, up to 20 minutes at a time."
+  ],
+  "not_yet": [
+   "strong_slow",
+   "range",
+   "control"
+  ],
+  "no_test": [
+   "The knee feels loose when pushed or twisted"
+  ],
+  "why": "The kneecap slid out to the side and tore the band that holds it on the inner side. It often slides back by itself, but it needs a check today for loose pieces."
+ },
+ "kn_pat_ten_tear": {
+  "today": 1,
+  "watch": [
+   "a straight leg you cannot lift off the bed",
+   "a pop in a jump, a landing or a stumble",
+   "a dent just below the kneecap",
+   "a kneecap that now sits higher than the other one"
+  ],
+  "first": [
+   "Be seen today, best at an emergency room. An early operation works best.",
+   "Keep the knee straight and still. The leg can give way, so do not walk without support.",
+   "Hold a cold pack in a cloth on it, up to 20 minutes at a time.",
+   "Do not bend it or test its strength."
+  ],
+  "not_yet": [
+   "strong_slow",
+   "range"
+  ],
+  "no_test": [
+   "I can't move it far, but someone else can"
+  ],
+  "note": "The app list for the knee says today. The operation itself is within days, as the text says."
+ },
+ "kn_quad_ten_tear": {
+  "today": 1,
+  "watch": [
+   "a straight leg you cannot lift off the bed",
+   "a dent just above the kneecap",
+   "a pop in a stumble, often on the stairs",
+   "a knee that gives way with every step"
+  ],
+  "first": [
+   "Be seen today, best at an emergency room. An early operation works best.",
+   "Keep the knee straight and still. The leg can give way, so do not walk without support and do not take stairs.",
+   "Hold a cold pack in a cloth on it, up to 20 minutes at a time.",
+   "Do not bend it or test its strength."
+  ],
+  "not_yet": [
+   "strong_slow",
+   "range"
+  ],
+  "no_test": [
+   "I can't move it far, but someone else can"
+  ],
+  "note": "The app list for the knee says today. The operation itself is within days, as the text says."
+ },
+ "kn_mcl_3": {
+  "today": 1,
+  "watch": [
+   "a pop at the inner knee after a hit from the outside or a hard twist",
+   "a knee that wobbles or opens sideways since the injury",
+   "a knee that swelled up within hours",
+   "a knee out of shape, or a foot that is cold, pale or numb: call 911",
+   "a leg that cannot take 4 steps"
+  ],
+  "first": [
+   "Call 911 if the knee is out of shape, or the foot is cold, pale or numb.",
+   "Otherwise be seen today. If it happened weeks ago, book a doctor for this week.",
+   "Keep weight off it while it wobbles. Hold a cold pack in a cloth on it, up to 20 minutes at a time.",
+   "Do not push it sideways to feel how loose it is."
+  ],
+  "not_yet": [
+   "strong_slow",
+   "range",
+   "control"
+  ],
+  "no_test": [
+   "The knee feels loose when pushed or twisted"
+  ],
+  "why": "The strap on the inner side is torn through and the knee opens clearly. The cross ligament is often hurt as well, so have a fresh injury checked today."
+ },
+ "kn_acl_new": {
+  "today": 1,
+  "watch": [
+   "a pop during a twist or a landing",
+   "a knee that swelled up within a few hours",
+   "a knee that gives way when you turn, since that injury",
+   "an injury that made you stop playing at once",
+   "a leg that cannot take 4 steps"
+  ],
+  "first": [
+   "Be seen today, because a fresh, swollen knee may need an X-ray. If it happened weeks ago, book a doctor for this week.",
+   "Keep weight off it if it gives way. Hold a cold pack in a cloth on it, up to 20 minutes at a time.",
+   "No running, turning or sport until it is checked.",
+   "Do not let anyone push or twist it to feel how loose it is."
+  ],
+  "not_yet": [
+   "strong_slow",
+   "control",
+   "range",
+   "power",
+   "load_plan"
+  ],
+  "no_test": [
+   "The knee feels loose when pushed or twisted"
+  ],
+  "why": "A twist or landing tore the front cross ligament that keeps the shin from sliding. Have a fresh, swollen knee checked today, then train it; many decide about an operation later.",
+  "note": "The app list for the knee says today for \"twisted or popped and swelled up within a few hours\"."
+ },
+ "kn_pcl_new": {
+  "watch": [
+   "a blow on the front of the bent shin, as in a car crash or a fall on the knee",
+   "a knee that swelled up within hours after that: be seen today",
+   "a shin that sags back when the knee is bent",
+   "a knee out of shape, or a foot that is cold, pale or numb: call 911",
+   "a leg that cannot take 4 steps: be seen today"
+  ],
+  "first": [
+   "Call 911 if the knee is out of shape, or the foot is cold, pale or numb.",
+   "See a doctor within days. Go today if it swelled within hours or you cannot take 4 steps.",
+   "No deep squats, kneeling or leg curls until it is checked.",
+   "Hold a cold pack in a cloth on it, up to 20 minutes at a time."
+  ],
+  "not_yet": [
+   "strong_slow",
+   "range",
+   "control",
+   "load_plan"
+  ],
+  "no_test": [
+   "The knee feels loose when pushed or twisted"
+  ]
+ },
+ "kn_plc": {
+  "today": 1,
+  "watch": [
+   "a knee that buckles backward or outward after an accident",
+   "pain at the outer back corner of the knee after a hard blow or twist",
+   "a numb top of the foot, or a foot you cannot lift, since the knee injury: go to emergency now",
+   "a knee that is or was out of shape, or a foot that is cold, pale or blue: call 911",
+   "swelling or a bruise at the outer knee after a hard blow or twist"
+  ],
+  "first": [
+   "Call 911 if the knee is or was out of shape, or the foot is cold, pale or blue. A foot that is numb or will not lift: go to emergency now.",
+   "Otherwise be seen today. If it happened weeks ago, book a doctor for this week.",
+   "Keep weight off the leg. Hold a cold pack in a cloth on it, up to 20 minutes at a time.",
+   "Do not push or twist the knee to feel how loose it is."
+  ],
+  "not_yet": [
+   "strong_slow",
+   "control"
+  ],
+  "no_test": [
+   "The knee feels loose when pushed or twisted"
+  ],
+  "why": "Several cords at the outer back corner of the knee tore, often together with a cross ligament. This is easy to miss, so have a fresh injury checked today. It does best when it is found early.",
+  "note": "Can be a whole knee dislocation that slid back, with a hurt artery or nerve."
+ },
+ "kn_sifk": {
+  "watch": [
+   "sudden strong pain on the inner knee without an accident",
+   "pain with every step that also wakes you at night",
+   "thin bones, or steroid tablets for a long time",
+   "a hot knee with a fever: go to emergency now",
+   "a very sore spot on the bone beside the joint",
+   "a leg that cannot take 4 steps: be seen today"
+  ],
+  "first": [
+   "Take weight off the leg now, with crutches or a cane in the other hand.",
+   "See a doctor within days. A first X-ray can look normal, so ask if you need an MRI.",
+   "No long walks, squats or jumps.",
+   "If you cannot take 4 steps, be seen today. If the knee is hot and you have a fever, go to an emergency room now."
+  ],
+  "not_yet": [
+   "load_plan",
+   "strong_light"
+  ],
+  "no_test": []
+ },
+ "kn_fx_patella": {
+  "today": 1,
+  "watch": [
+   "a fall or a blow straight on the kneecap",
+   "a kneecap that is very sore to the touch since a fall or a blow",
+   "a straight leg you cannot lift off the bed",
+   "an open wound over the kneecap, or a knee out of shape: go to emergency now",
+   "a dent or gap in the kneecap",
+   "a leg that cannot take 4 steps"
+  ],
+  "first": [
+   "If there is an open wound over the kneecap or the knee is out of shape, go to an emergency room now.",
+   "Otherwise get an X-ray today, at an emergency room or an urgent care clinic.",
+   "Keep the leg straight and still, and put no weight on it. Hold a cold pack in a cloth on it, up to 20 minutes at a time.",
+   "Do not bend, kneel or squat to test it."
+  ],
+  "not_yet": [
+   "strong_light",
+   "range"
+  ],
+  "no_test": [
+   "Ottawa knee rule positive: 55 or over, sore kneecap or fibula head, cannot bend to 90 degrees or take 4 steps",
+   "I can't move it far, but someone else can"
+  ],
+  "why": "A fall or blow broke the kneecap. It needs an X-ray today, and an operation if you cannot lift the straight leg.",
+  "note": "Text said today or tomorrow. The app list says today for pain right on the kneecap after an injury."
+ },
+ "kn_stress": {
+  "watch": [
+   "one very sore spot on the bone near the knee",
+   "pain that began after a jump in running, marching or jumping",
+   "pain that starts earlier in every run and lasts into the next day",
+   "the same pain now with walking or at night: be seen today",
+   "missed periods, or eating little while you train a lot"
+  ],
+  "first": [
+   "Stop running and jumping now.",
+   "See a doctor within days and ask about a stress fracture. A first X-ray can look normal.",
+   "If it hurts when you walk, be seen today and use crutches.",
+   "Do not hop to test it."
+  ],
+  "not_yet": [
+   "strong_light",
+   "load_plan",
+   "aerobic"
+  ],
+  "no_test": []
+ },
+ "kn_tumour": {
+  "watch": [
+   "bone pain near the knee that grows week by week",
+   "pain at rest or at night, not only after sport",
+   "a swelling or lump on the bone that keeps growing",
+   "a leg that suddenly cannot carry weight: go to emergency now",
+   "a child or teen with a limp that does not go away"
+  ],
+  "first": [
+   "Call a doctor today or tomorrow, and ask for an X-ray this week.",
+   "Do not wait because a small knock seemed to start it.",
+   "No sport or jumping until the X-ray, the bone may be weak.",
+   "If the leg suddenly cannot carry weight, go to an emergency room now."
+  ],
+  "not_yet": [],
+  "no_test": []
+ },
+ "kn_burs_sept": {
+  "today": 1,
+  "watch": [
+   "a swollen kneecap with red, hot skin over it",
+   "redness around the kneecap that spreads slowly",
+   "a scrape, cut or bite on the knee that is now swollen and hot",
+   "fever, chills or feeling ill: go to emergency now",
+   "a red, hot kneecap with diabetes or a weak immune system",
+   "redness that spreads fast, or a knee you can hardly move: go to emergency now"
+  ],
+  "first": [
+   "Go to an emergency room now if you have a fever or chills, the redness spreads fast, or you can hardly move the knee.",
+   "Otherwise see a doctor today. It usually needs antibiotics.",
+   "Do not kneel on it, squeeze it or prick it.",
+   "Clean and cover any scrape, and rest with the leg up."
+  ],
+  "not_yet": [],
+  "no_test": [],
+  "why": "Germs got into the cushion in front of the kneecap, often through a scrape. It needs a doctor today, usually for antibiotics.",
+  "note": "Text said within a day. Same level as el_bursa_infect."
+ },
+ "kn_baker_burst": {
+  "today": 1,
+  "watch": [
+   "a calf that is suddenly swollen, sore and clearly thicker than the other",
+   "a lump or pressure behind the knee in the weeks before, then sudden calf pain",
+   "a feeling like water running down the calf",
+   "sudden short breath, chest pain, coughing up blood or fainting: call 911",
+   "a swollen calf with a bruise that sinks toward the ankle"
+  ],
+  "first": [
+   "Call 911 if you are suddenly short of breath, have chest pain, cough up blood or faint.",
+   "Otherwise be seen today, because a blood clot looks just the same. An emergency room can scan the leg.",
+   "Do not rub, roll or massage the calf.",
+   "Not sure where to go? Call 811 now."
+  ],
+  "not_yet": [
+   "watch",
+   "walk",
+   "antiinf",
+   "range"
+  ],
+  "no_test": [],
+  "why": "The fluid pocket behind the knee burst and the fluid ran down the calf. It feels just like a blood clot, so a doctor must check for a clot today."
+ },
+ "kn_gout": {
+  "today": 1,
+  "watch": [
+   "a knee that turned hot, swollen and very sore within a day",
+   "a first attack in this knee",
+   "an attack that feels different from the ones before, or does not calm down in a few days",
+   "a hot, swollen knee you cannot bend or stand on at all: go to emergency now",
+   "fever, chills or feeling ill with the hot knee: go to emergency now",
+   "a hot knee after a wound, an operation or an injection there in the last weeks: go to emergency now"
+  ],
+  "first": [
+   "If you have a fever or feel really ill, cannot bend or stand on it at all, or had a wound, an operation or an injection at that knee in the last weeks, go to an emergency room now. It may be an infection in the joint.",
+   "If this is your first attack, or it feels different this time, be seen today.",
+   "If your doctor gave you a plan for attacks, start it now. Do not stop your daily gout medicine on your own.",
+   "Rest the leg. Hold a cold pack in a cloth on it, up to 20 minutes at a time."
+  ],
+  "not_yet": [
+   "injection",
+   "weight"
+  ],
+  "no_test": [],
+  "why": "Tiny salt crystals from the blood set off a strong inflammation in the knee. The first time it needs a check the same day, because an infection can look the same. An attack calms down in one to two weeks, and medicine can prevent the next ones.",
+  "note": "The app lists say today for a hot, red, swollen joint, emergency with fever. Same level for an_gout, ft_gout, kn_cppd, el_gout and wr_cppd; sh_crystal should follow."
+ },
+ "kn_cppd": {
+  "today": 1,
+  "watch": [
+   "an older knee that turned hot and swollen within a day",
+   "a first attack in this knee",
+   "an attack that feels different from the ones before, or does not calm down in a few days",
+   "a hot, swollen knee you cannot bend or stand on at all: go to emergency now",
+   "fever, chills or feeling ill with the hot knee: go to emergency now",
+   "a hot knee after a wound, an operation or an injection there in the last weeks: go to emergency now"
+  ],
+  "first": [
+   "If you have a fever or feel really ill, cannot bend or stand on it at all, or had a wound, an operation or an injection at that knee in the last weeks, go to an emergency room now. It may be an infection in the joint.",
+   "Otherwise be seen today. The fluid in the knee may have to be tested.",
+   "If you know these attacks and have a plan from your doctor, start it now.",
+   "Rest the leg. Hold a cold pack in a cloth on it, up to 20 minutes at a time."
+  ],
+  "not_yet": [
+   "injection",
+   "strong_light",
+   "range"
+  ],
+  "no_test": [],
+  "why": "Calcium crystals in an older knee set off a sudden inflammation. It mostly calms within weeks, but the fluid should be tested the same day because an infection can look the same."
+ },
+ "kn_inflam": {
+  "watch": [
+   "a knee that swells again and again without an injury",
+   "morning stiffness that lasts an hour or more",
+   "fingers, toes or other joints that swell too",
+   "one hot knee with a fever, or feeling really ill: go to emergency now",
+   "psoriasis, or a gut or bladder infection in the weeks before",
+   "a sore, red eye or blurred sight: be seen today"
+  ],
+  "first": [
+   "If one knee is hot and you have a fever or feel really ill, go to an emergency room now.",
+   "See a doctor within days and ask for blood tests. Early medicine protects the joint.",
+   "A sore, red eye or blurred sight has to be seen today.",
+   "Keep moving gently, but no hard training on a swollen knee."
+  ],
+  "not_yet": [
+   "strong_slow",
+   "aerobic",
+   "injection"
+  ],
+  "no_test": []
+ },
+ "kn_tkr_stiff": {
+  "watch": [
+   "a new knee that still does not bend to a right angle after 6 weeks",
+   "a bend that has stopped getting better or gets worse",
+   "a new knee that will not go straight",
+   "redness, heat, a leaking wound or a fever: go to emergency now"
+  ],
+  "first": [
+   "If the knee gets redder or hotter, the wound leaks or you have a fever, go to an emergency room now.",
+   "Call your surgeon this week and say how far the knee bends.",
+   "Keep doing the exercises they gave you.",
+   "Do not let anyone force the knee. Loosening it is a job for the surgeon."
+  ],
+  "not_yet": [
+   "manip",
+   "mobil_hands",
+   "stretch"
+  ],
+  "no_test": [],
+  "note": "The way \"manip\" reads as \"a quick thrust\". Here it means bending the knee under anaesthetic by the surgeon."
+ }
+}

@@ -1,0 +1,432 @@
+{
+ "sn_dvt": {
+  "urgent": 2,
+  "today": 1,
+  "watch": [
+   "one calf that is swollen and clearly thicker than the other",
+   "a sore calf that turned warm or red without an injury",
+   "new swelling in one leg after an operation, a birth, days in bed or a long trip, or with cancer or an earlier clot",
+   "sudden short breath, chest pain, coughing up blood or fainting: call 911",
+   "one swollen, heavy leg with veins that suddenly stand out",
+   "a whole leg that turns blue or cold: call 911"
+  ],
+  "first": [
+   "Call 911 if you are suddenly short of breath, have chest pain, cough up blood or faint: a piece of the clot may be in the lung. Also if the whole leg turns blue or cold.",
+   "Otherwise be seen today, also at night or on a weekend. An emergency room can scan the leg.",
+   "Do not rub, roll or massage the calf, and do not put on tight stockings. No long trips.",
+   "Not sure where to go? Call 811 now."
+  ],
+  "not_yet": [
+   "walk",
+   "brace"
+  ],
+  "no_test": [],
+  "note": "Was 3. Its own text says \"the same day\" and the app lists (LEGCLOT, WORRY) say today; 911 is for lung signs. Same level as th_dvt. The look-alike card must also show pages with today=1, or calf strain, calf tear and swelling pages lose the clot warning."
+ },
+ "sn_acs": {
+  "watch": [
+   "a lower leg that turned rock hard after a break, a blow or very hard effort",
+   "leg pain after an injury or very hard effort that keeps climbing at rest, and painkillers do not touch it",
+   "pain far worse than the leg injury looks",
+   "a numb foot, or toes you cannot move, after a leg injury or in a tight cast",
+   "terrible pain in the shin or calf when someone bends your toes"
+  ],
+  "first": [
+   "Call 911 or go to an emergency room now. Do not drive yourself.",
+   "Take off anything tight, such as a bandage or a sock. If you have a cast, say it must be opened right away.",
+   "Lie down with the leg flat, level with your heart, not higher. No ice, no massage.",
+   "Do not eat or drink. You may need an operation."
+  ],
+  "not_yet": [
+   "surgery"
+  ],
+  "no_test": [
+   "Hurts when that muscle is stretched"
+  ]
+ },
+ "sn_cellulitis": {
+  "urgent": 2,
+  "today": 1,
+  "watch": [
+   "red, hot, swollen skin on one leg that spreads from day to day",
+   "red streaks that run up the leg",
+   "red, hot skin near a cut, a bite, a sore or cracked skin between the toes",
+   "skin that blisters or turns dark, pain far worse than it looks, or feeling confused or faint: call 911",
+   "red, hot skin with diabetes or a weak immune system",
+   "fever, chills or shivering, or redness that spreads within hours: go to emergency now"
+  ],
+  "first": [
+   "Call 911 if you feel confused or faint, the skin turns dark, or the pain is far worse than it looks.",
+   "Go to an emergency room now if you have a fever or chills, or the redness spreads within hours.",
+   "Otherwise see a doctor today for antibiotics. Draw a line around the redness with a pen, so you can see if it spreads.",
+   "Rest with the leg up. Do not rub the skin, and leave tight stockings off for now."
+  ],
+  "not_yet": [
+   "brace"
+  ],
+  "no_test": [],
+  "why": "Bacteria have entered through a small break in the skin and spread. It needs antibiotics today, and an emergency room when you have a fever or it spreads quickly.",
+  "note": "Was 3. Health services ask for a same day doctor; emergency only with fever, fast spread or feeling very ill, and that stands first here. gb_necro stays 3."
+ },
+ "sn_tibfib_fx": {
+  "watch": [
+   "a lower leg that is bent or out of shape after a fall or a blow",
+   "a leg you cannot stand on after a fall or a blow",
+   "a crack you heard or felt in the shin, and strong pain ever since",
+   "bone showing through the skin",
+   "a foot that is cold, pale, blue or numb after a leg injury"
+  ],
+  "first": [
+   "Call 911. Do not stand on the leg, and do not move or straighten it.",
+   "Keep it still the way it lies, with rolled blankets or clothes on both sides.",
+   "If it bleeds, press a clean cloth around the wound, not on a bone that sticks out.",
+   "Do not eat or drink. You may need an operation."
+  ],
+  "not_yet": [
+   "surgery",
+   "protect",
+   "strong_slow",
+   "range",
+   "walk",
+   "fuel",
+   "smoke_stop"
+  ],
+  "no_test": []
+ },
+ "sn_ali": {
+  "watch": [
+   "one leg that suddenly turns cold and pale, blue or blotchy",
+   "sudden strong leg pain without an injury, in a leg that feels cold",
+   "a foot that suddenly goes cold and numb, or toes you cannot move",
+   "one foot that is suddenly much colder than the other",
+   "a cold, painful leg with an uneven heartbeat or narrow arteries"
+  ],
+  "first": [
+   "Call 911 now. Hours decide if the leg can be saved.",
+   "Lie still, with the leg flat or a little lower than your heart. Do not raise it.",
+   "Do not warm it, cool it, rub it or bandage it. A loose blanket is fine.",
+   "Do not eat or drink. You may need an operation."
+  ],
+  "not_yet": [
+   "surgery",
+   "medicine"
+  ],
+  "no_test": []
+ },
+ "sn_osteomyelitis": {
+  "urgent": 2,
+  "today": 1,
+  "watch": [
+   "deep pain in the shin bone day and night that keeps getting worse",
+   "a red, warm, very sore spot on the shin bone",
+   "a wound, a break or an operation at the leg that leaks or does not heal",
+   "confusion or fainting: call 911",
+   "a fever, chills or feeling really ill with deep bone pain: go to emergency now",
+   "deep bone pain with diabetes or a weak immune system",
+   "a child with a fever who will not stand on the leg: go to emergency now"
+  ],
+  "first": [
+   "Go to an emergency room now if you have a fever or chills with it, feel really ill, or a child will not stand on the leg. Call 911 if someone is confused or faint.",
+   "Otherwise be seen today. You need blood tests and a scan.",
+   "Keep weight off the leg, and show the doctor every wound.",
+   "Do not take leftover antibiotics. The germs have to be tested first."
+  ],
+  "not_yet": [],
+  "no_test": [],
+  "why": "Germs have settled in the bone. It causes deep pain day and night, often with fever. It has to be checked today, and it needs hospital treatment.",
+  "note": "Was 3, while gb_bone_infect says \"within days\" for the same illness. Today fits both, with a fever it is an emergency room. gb_bone_infect should become today as well."
+ },
+ "nv_fibular": {
+  "today": 1,
+  "watch": [
+   "a foot that slaps or drags when you walk",
+   "toes you cannot pull up",
+   "a numb top of the foot and outer shin",
+   "a drooping face, an arm that is weak too, or strange speech: call 911",
+   "a start after crossed legs, long squatting, a cast or a tight bandage",
+   "numbness between the legs, trouble peeing, or a leg that is tight and very painful in a cast: go to emergency now"
+  ],
+  "first": [
+   "Call 911 if your face droops, an arm is weak too or your speech is strange. That can be a stroke.",
+   "Go to an emergency room now if you are numb between the legs, have trouble peeing, or the leg is tight and very painful in a cast.",
+   "Otherwise be seen today. Loosen anything that presses on the outer knee, and do not cross your legs.",
+   "Wear firm shoes and use a rail, so you do not trip."
+  ],
+  "not_yet": [
+   "watch",
+   "teach",
+   "strong_light",
+   "control",
+   "nerve_glide",
+   "range"
+  ],
+  "no_test": [
+   "Tapping a spot sends a tingle"
+  ],
+  "note": "The app list for the back says today for \"a foot that drags\". Same level as nv_l5_drop."
+ },
+ "sn_tib_stress_ant": {
+  "watch": [
+   "one very sore spot on the front edge of the shin bone",
+   "pain with every jump or landing for weeks",
+   "a small bump on the bone at that spot",
+   "a shin that suddenly gives way, or a leg you cannot stand on: call 911",
+   "the same pain now with walking: be seen today"
+  ],
+  "first": [
+   "Stop all running and jumping now. This crack can break right through.",
+   "See a doctor within days and ask for a scan. If it hurts when you walk, be seen today and use crutches.",
+   "If the shin suddenly gives way or you cannot stand, call 911.",
+   "Do not hop to test it."
+  ],
+  "not_yet": [
+   "load_plan",
+   "shockwave"
+  ],
+  "no_test": [
+   "Squeezing the heel bone or shin bone hurts"
+  ]
+ },
+ "sn_svt": {
+  "today": 1,
+  "watch": [
+   "a red, sore cord just under the skin",
+   "a cord that gets longer or runs up toward the groin",
+   "a calf or leg that swells as well",
+   "sudden short breath, chest pain, coughing up blood or fainting: call 911",
+   "a sore cord with pregnancy, cancer or an earlier blood clot"
+  ],
+  "first": [
+   "Call 911 if you are suddenly short of breath, have chest pain, cough up blood or faint.",
+   "Otherwise be seen today. You may need a scan to see if the clot is close to a deep vein.",
+   "Do not rub or massage the cord.",
+   "You can walk as normal. Put the leg up when you sit."
+  ],
+  "not_yet": [
+   "brace",
+   "heat"
+  ],
+  "no_test": [],
+  "note": "The app list WORRY says today for a leg that is swollen, warm or a different colour. In 21 studies about 18 of 100 people with this also had a deep clot (Di Minno 2016), so today is fair."
+ },
+ "sn_baker_burst": {
+  "today": 1,
+  "watch": [
+   "a calf that is suddenly swollen, sore and clearly thicker than the other",
+   "a lump or pressure behind the knee in the weeks before, then sudden calf pain",
+   "a feeling like water running down the calf",
+   "sudden short breath, chest pain, coughing up blood or fainting: call 911",
+   "a swollen calf with a bruise that sinks toward the ankle"
+  ],
+  "first": [
+   "Call 911 if you are suddenly short of breath, have chest pain, cough up blood or faint.",
+   "Otherwise be seen today, because a blood clot looks just the same. An emergency room can scan the leg.",
+   "Do not rub, roll or massage the calf.",
+   "Not sure where to go? Call 811 now."
+  ],
+  "not_yet": [
+   "walk",
+   "antiinf",
+   "brace",
+   "strong_slow",
+   "injection"
+  ],
+  "no_test": [],
+  "why": "A fluid sac behind a worn or irritated knee burst and leaked into the calf. It looks just like a clot, so a clot must be ruled out today.",
+  "note": "Same illness as kn_baker_burst, same words and speed."
+ },
+ "sn_paes": {
+  "watch": [
+   "a calf that cramps after the same distance and stops with rest, in a young, fit person",
+   "a foot that turns cold, pale or numb during sport and is normal again within minutes",
+   "the same trouble in both calves for months",
+   "a foot that stays cold, pale or numb after rest: call 911"
+  ],
+  "first": [
+   "If the foot turns cold, pale or numb and stays that way, call 911.",
+   "Stop the sport that brings it on.",
+   "See a doctor within days, and ask to have the blood flow in the leg measured."
+  ],
+  "not_yet": [
+   "injection",
+   "setup"
+  ],
+  "no_test": []
+ },
+ "sn_tumour": {
+  "watch": [
+   "a lump in the leg that keeps growing",
+   "bone pain at night that gets worse week by week",
+   "a lump bigger than a golf ball, or one that sits deep",
+   "a leg that suddenly cannot carry weight: go to emergency now",
+   "a child or teen with pain in one leg only and a limp",
+   "pain that no rest or painkiller calms"
+  ],
+  "first": [
+   "Call a doctor today or tomorrow, and ask for an X-ray or scan this week.",
+   "Ask for the scan before anyone cuts it, drains it or puts a needle in it.",
+   "No massage, no sport and no jumping until then, the bone may be weak.",
+   "If the leg suddenly cannot carry weight, go to an emergency room now."
+  ],
+  "not_yet": [],
+  "no_test": []
+ },
+ "sn_tib_stress": {
+  "urgent": 2,
+  "watch": [
+   "one very sore spot on the inner shin bone",
+   "pain that began after a jump in running, marching or jumping",
+   "pain that starts earlier in every run and lasts into the next day",
+   "the same pain now with walking or at night: be seen today",
+   "missed periods, or eating little while you train a lot"
+  ],
+  "first": [
+   "Stop running and jumping now.",
+   "See a doctor within days and ask about a stress fracture. A first X-ray can look normal.",
+   "If it hurts when you walk, be seen today and use crutches.",
+   "Do not hop to test it."
+  ],
+  "not_yet": [
+   "strong_slow",
+   "load_plan",
+   "shockwave"
+  ],
+  "no_test": [
+   "Squeezing the heel bone or shin bone hurts"
+  ],
+  "note": "Was 1. Every other stress crack of the leg and foot is 2, and the app list for the shin says today once it hurts when you walk."
+ },
+ "sn_fib_stress": {
+  "urgent": 2,
+  "watch": [
+   "one very sore spot on the outer shin bone",
+   "pain that began after a jump in running",
+   "pain that starts earlier in every run and lasts into the next day",
+   "the same pain now with walking or at night: be seen today"
+  ],
+  "first": [
+   "Stop running and jumping now.",
+   "See a doctor within days and ask about a stress fracture. A first X-ray can look normal.",
+   "If it hurts when you walk, be seen today and use crutches.",
+   "Do not hop to test it."
+  ],
+  "not_yet": [
+   "strong_slow",
+   "load_plan"
+  ],
+  "no_test": [
+   "Squeezing the heel bone or shin bone hurts"
+  ],
+  "note": "Was 1. Same reason as sn_tib_stress."
+ },
+ "sn_calf_tear": {
+  "urgent": 2,
+  "today": 1,
+  "watch": [
+   "a snap in the calf, as if someone kicked you",
+   "a calf that swells and bruises",
+   "a dent in the calf or in the big tendon above the heel",
+   "sudden short breath, chest pain or fainting: call 911",
+   "a rock hard calf, or a numb foot: go to emergency now",
+   "a foot that cannot push off when you walk"
+  ],
+  "first": [
+   "Call 911 for sudden short breath, chest pain or fainting. Go to an emergency room now if the calf gets rock hard or the foot goes numb.",
+   "Otherwise be seen today, so a torn Achilles tendon and a blood clot can be ruled out.",
+   "Rest with the leg up. Hold a cold pack in a cloth on it, up to 20 minutes at a time.",
+   "No massage, no heat and no stretching. Do not rise on your toes to test it."
+  ],
+  "not_yet": [
+   "strong_slow",
+   "load_plan",
+   "brace",
+   "insole"
+  ],
+  "no_test": [
+   "Can't do a single heel raise on that side",
+   "Hurts when I push that muscle against my hand",
+   "Hurts when that muscle is stretched"
+  ],
+  "note": "Was 1. The app list for the shin says today for \"a kick or snap in the calf or heel\", and a swollen calf is also today."
+ },
+ "sn_plantaris": {
+  "urgent": 2,
+  "today": 1,
+  "watch": [
+   "a sudden snap in the calf, like a hit with a stone",
+   "a calf that swells",
+   "a bruise that sinks toward the ankle",
+   "sudden short breath, chest pain, coughing up blood or fainting: call 911",
+   "a foot that cannot push off when you walk"
+  ],
+  "first": [
+   "Call 911 if you are suddenly short of breath, have chest pain, cough up blood or faint.",
+   "Otherwise be seen today, so a torn Achilles tendon and a blood clot can be ruled out.",
+   "Rest with the leg up. Hold a cold pack in a cloth on it, up to 20 minutes at a time.",
+   "No massage, no heat and no stretching. Do not rise on your toes to test it."
+  ],
+  "not_yet": [
+   "watch",
+   "strong_slow",
+   "load_plan",
+   "walk",
+   "brace",
+   "insole"
+  ],
+  "no_test": [
+   "Hurts when I push that muscle against my hand"
+  ],
+  "why": "A thin, long tendon in the calf snapped. You hardly need it, so it heals well, but it can look like a bigger tear or a clot. That is why it needs a check today.",
+  "note": "Was 1. Same reason as sn_calf_tear. The page tip \"Assuming it is harmless without testing the heel raise\" (avoid) invites a home test on a tendon that may be torn; better: \"without a check\"."
+ },
+ "sn_oedema": {
+  "urgent": 2,
+  "watch": [
+   "new swelling in both legs that keeps getting worse",
+   "short breath when you lie flat or walk: be seen today",
+   "a finger press that leaves a dent in the skin",
+   "trouble breathing at rest, chest pain or fainting: call 911",
+   "swelling with a bad headache, blurred sight or pain under the ribs while you are pregnant: go to emergency now",
+   "fast weight gain over a few days",
+   "one leg that swells more than the other: be seen today",
+   "new swelling while you are pregnant: be seen today"
+  ],
+  "first": [
+   "Call 911 if you have trouble breathing at rest or chest pain, or you faint.",
+   "If you are pregnant and have a bad headache, blurred sight or pain under the ribs, go to an emergency room now. If you are pregnant without those, call your midwife, doctor or birthing unit today.",
+   "If one leg swells more than the other, or you get short of breath when you walk or lie flat, be seen today. Otherwise see a doctor within days, and bring a list of your medicines.",
+   "Do not wear tight stockings and do not stop a medicine on your own before you have been seen."
+  ],
+  "not_yet": [
+   "brace",
+   "walk",
+   "weight"
+  ],
+  "no_test": [],
+  "note": "Was 1. New swelling of both legs can come from the heart or kidneys, or from pregnancy trouble."
+ },
+ "sn_vein_ulcer": {
+  "urgent": 2,
+  "watch": [
+   "an open sore above the ankle that has not healed for two weeks",
+   "redness, heat, pus or a bad smell around it: be seen today",
+   "fever or chills: go to emergency now",
+   "a cold, pale foot or pain at night in bed: be seen today",
+   "diabetes or numb feet: be seen today",
+   "a foot that suddenly turns cold or pale: go to emergency now"
+  ],
+  "first": [
+   "Go to an emergency room now if you have a fever or chills, or the foot suddenly turns cold or pale. If it gets red, hot or smells, the foot is always cold or pale, or you have diabetes, be seen today.",
+   "Otherwise see a doctor or a wound nurse within days.",
+   "Rinse it with clean water and cover it with a clean dressing that does not stick.",
+   "Do not wrap the leg tightly until the blood flow in the leg has been measured."
+  ],
+  "not_yet": [
+   "brace",
+   "strong_light"
+  ],
+  "no_test": [],
+  "why": "Weak veins keep the skin above the ankle wet and badly fed, so a small wound does not close. Good compression is the main treatment, once the blood flow in the leg has been measured.",
+  "note": "Was 1. An open sore should not wait weeks. Compression is the main treatment, but only after the blood flow is measured, as the page says."
+ }
+}

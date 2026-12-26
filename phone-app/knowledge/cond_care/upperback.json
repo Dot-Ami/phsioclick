@@ -1,0 +1,544 @@
+{
+ "nv_cord_stroke": {
+  "watch": [
+   "legs or arms that went weak within minutes to hours",
+   "sudden sharp back or neck pain, then weak or numb legs or arms",
+   "skin that went numb from the chest or belly down",
+   "new trouble peeing together with weak or numb legs"
+  ],
+  "first": [
+   "Call 911 now, even if the pain is gone.",
+   "Note the time it began and tell the ambulance crew.",
+   "Lie down and keep still until help comes.",
+   "Do not eat, drink or drive. No hands-on treatment of the spine."
+  ],
+  "not_yet": [
+   "medicine",
+   "strong_light",
+   "control"
+  ],
+  "why": "The blood supply of the spinal cord is suddenly blocked, a bit like a stroke in the brain. Often sharp back or neck pain comes first, and within minutes to hours the legs or arms go weak and numb. Call 911."
+ },
+ "nv_cord_fast": {
+  "watch": [
+   "legs that get weaker, heavier or unsteady from day to day",
+   "skin that went numb from the chest or belly down",
+   "new trouble peeing or holding it, together with back pain",
+   "a tight band around the chest or belly, with legs that feel heavy or odd",
+   "weak or heavy legs, with cancer now or in the past, or with a fever"
+  ],
+  "first": [
+   "Call 911, day or night. Hours matter.",
+   "Say: my legs (or arms) are getting weak, please check my spinal cord.",
+   "Lie down and keep still until help comes.",
+   "Do not eat, drink or drive. No hands-on treatment of the spine."
+  ],
+  "not_yet": [
+   "surgery",
+   "medicine"
+  ]
+ },
+ "up_ribfrac": {
+  "today": 1,
+  "watch": [
+   "pain right on a rib after a fall or a blow",
+   "a stab in that spot when you breathe deep, cough or laugh, since the blow",
+   "a crack or a grinding feeling at the rib",
+   "short breath, chest pressure, coughing blood or feeling faint: call 911",
+   "a blow to the ribs at age 65 or over, or while on blood thinners",
+   "belly or shoulder tip pain after the blow: call 911",
+   "a crash or a high fall: call 911"
+  ],
+  "first": [
+   "Short breath, chest pressure, coughing blood, belly or shoulder tip pain, feeling faint, or a crash or high fall: call 911.",
+   "Otherwise be seen today: urgent care or a walk-in clinic.",
+   "Take a painkiller if you can. Breathe deep and cough, even if it is sore. Hold a pillow against the ribs for that.",
+   "Put no tight wrap or tape around the chest. A fever or a new cough in the days after: go back the same day."
+  ],
+  "not_yet": [
+   "watch",
+   "walk",
+   "range"
+  ],
+  "why": "A rib cracked in a fall or blow. Be checked today, because the lung or the spleen can be hurt too. The rib heals by itself, but breathing deep and coughing well with enough pain relief keeps the lungs clean.",
+  "note": "The upper back list says today after a fall or a hard hit."
+ },
+ "up_pectear": {
+  "today": 1,
+  "watch": [
+   "a pop or tear at the front of the armpit while lifting",
+   "a bruise over the chest or upper arm after a heavy press",
+   "a dent, or a chest muscle that sits differently from the other side",
+   "weak pushing or hugging since the pop"
+  ],
+  "first": [
+   "Be seen today: urgent care or a walk-in clinic.",
+   "Ask to see a surgeon within days. A repair works best in the first weeks.",
+   "No pressing, push-ups or stretching of the chest. Rest the arm in a sling.",
+   "Hold ice wrapped in a cloth on it, up to 20 minutes at a time."
+  ],
+  "not_yet": [
+   "strong_slow",
+   "load_plan",
+   "range"
+  ],
+  "no_test": [
+   "Hurts when I push that muscle against my hand"
+  ],
+  "why": "The chest muscle or its tendon tore, usually with a pop at the bottom of a bench press. The arm still moves, but pushing is weak. Be seen today: a repair in the first weeks gives the best strength.",
+  "note": "Both lists (shoulder and chest) say today for a pop with bruising. up_pectear and sh_pec_rupture are the same injury and have the same words."
+ },
+ "up_ribfrail": {
+  "watch": [
+   "sudden short breath, chest pressure or a lot of blood when you cough: call 911",
+   "a fever, or some blood when you cough: be seen today",
+   "rib pain, and cancer now or in the past: be seen today",
+   "rib pain with thin bones or months of steroid tablets",
+   "weight loss that you cannot explain"
+  ],
+  "first": [
+   "Sudden short breath, chest pressure or coughing up a lot of blood: call 911.",
+   "Cancer now or before, a fever, or some blood when you cough: be seen today.",
+   "Otherwise see a doctor within days, for the rib and for the cough.",
+   "Breathe deep and cough even if it is sore. Put no tight wrap around the chest."
+  ],
+  "not_yet": [
+   "strong_light",
+   "walk"
+  ]
+ },
+ "up_compress": {
+  "today": 1,
+  "watch": [
+   "sudden back pain after a small fall, a lift or a bend, with thin bones or steroid tablets",
+   "strong pain right on the back bones when you stand, less when you lie down",
+   "a back that got shorter or rounder, with new pain",
+   "weak, numb or unsteady legs, or new trouble peeing or holding it: call 911",
+   "back pain after a fall or a blow at age 65 or over",
+   "chest pressure or short breath: call 911"
+  ],
+  "first": [
+   "Weak, numb or unsteady legs, or new trouble peeing or holding it: call 911. Chest pressure or short breath: call 911 too.",
+   "Otherwise be seen today: urgent care with X-ray.",
+   "Lie or sit the way that hurts least. No lifting, no bending, no sit-ups.",
+   "No hands-on back treatment before the X-ray."
+  ],
+  "not_yet": [
+   "walk",
+   "strong_light",
+   "endur",
+   "control",
+   "brace"
+  ],
+  "no_test": [
+   "A tap with the closed fist on the spine gives sharp pain"
+  ],
+  "why": "A weakened back bone gave in, sometimes only from bending or lifting a bag. Have it checked today. The pain mostly eases over weeks, and treating thin bones lowers the chance of the next one.",
+  "note": "Same level and words as lb_compress."
+ },
+ "up_disc": {
+  "watch": [
+   "heavy, weak or unsteady legs: call 911",
+   "numb skin from the chest or belly down: call 911",
+   "new trouble with your bladder or bowels: call 911",
+   "pain in a band around the chest, together with odd legs: call 911",
+   "chest pressure, short breath or a cold sweat: call 911"
+  ],
+  "first": [
+   "Weak, heavy, numb or unsteady legs, or new bladder or bowel trouble: call 911.",
+   "Chest pressure, short breath or a cold sweat: call 911. It may be the heart.",
+   "Otherwise see a doctor within days.",
+   "No back cracking and no heavy lifts until then."
+  ],
+  "not_yet": [
+   "watch",
+   "strong_light",
+   "teach"
+  ],
+  "why": "A disc in the upper back presses on a rib nerve or the spinal cord. That is rare. Heavy legs, an unsteady walk or bladder trouble with it need 911. Without those signs, see a doctor within days."
+ },
+ "up_tumour": {
+  "today": 1,
+  "watch": [
+   "new back or rib pain, and cancer now or in the past",
+   "pain that grows week by week, also at rest",
+   "night pain that no position eases",
+   "weak, numb or unsteady legs, or new trouble peeing: call 911",
+   "back pain with weight loss that you cannot explain"
+  ],
+  "first": [
+   "Weak, numb or unsteady legs, or new trouble peeing: call 911.",
+   "Cancer now or before: call your cancer team or a doctor today and tell them about this pain.",
+   "Never had cancer? See a doctor within days.",
+   "No back or rib cracking and no heavy lifts until a scan."
+  ],
+  "not_yet": [
+   "strong_light"
+  ],
+  "why": "Cancer cells from another place have settled in a back bone or rib. It is rare, but new upper back pain after a cancer needs a call to your cancer team or a doctor today. Pain that grows week by week, also at night, needs a scan soon.",
+  "note": "Same level and words as lb_tumour and nk_cancer."
+ },
+ "up_dissect": {
+  "watch": [
+   "sudden, terrible pain in the chest or between the shoulder blades",
+   "sudden tearing or ripping pain in the chest, back or belly",
+   "fainting or a cold sweat with sudden chest or back pain",
+   "an arm or leg that went weak or numb with the pain",
+   "sudden strong pain that moves down the back or into the belly"
+  ],
+  "first": [
+   "Call 911 now. Say: sudden tearing pain, maybe the main artery.",
+   "Lie down and stay as still as you can.",
+   "Take no aspirin for this kind of pain.",
+   "Do not eat, drink or drive."
+  ],
+  "not_yet": [
+   "surgery",
+   "medicine"
+  ],
+  "note": "Aspirin is first aid for a heart attack, not for tearing pain. If someone is unsure, the 911 operator decides."
+ },
+ "up_sternum": {
+  "today": 1,
+  "watch": [
+   "pain right on the breastbone after a crash or a hard blow",
+   "a breastbone that clicks or moves since the blow",
+   "a bruise or a dent over the breastbone, for example from a seat belt",
+   "short breath, chest pressure, feeling faint, or a heart that races or skips: call 911",
+   "a stab there when you breathe deep or cough, since the blow",
+   "a fast crash: call 911"
+  ],
+  "first": [
+   "Short breath, chest pressure, feeling faint, a heart that skips, or a fast crash: call 911.",
+   "Otherwise be seen today, for an X-ray and a heart tracing. An emergency room can do both.",
+   "Do not push, pull or lift with your arms.",
+   "Put no tight wrap around the chest."
+  ],
+  "not_yet": [
+   "watch",
+   "walk"
+  ],
+  "note": "Fault B7. The text already says the same day; the box said within days."
+ },
+ "up_break": {
+  "watch": [
+   "strong back pain after a crash, a fall from a height or a heavy blow",
+   "pain right on the bones of the upper back since an accident",
+   "weak, numb or tingling legs since an accident",
+   "short breath since an accident",
+   "new trouble peeing since an accident"
+  ],
+  "first": [
+   "Call 911. Do not get up.",
+   "Stay lying just as you are. Do not twist and do not sit up.",
+   "Nobody should move you unless there is fire or other danger.",
+   "Keep warm with a blanket. Do not eat or drink."
+  ],
+  "not_yet": [
+   "brace",
+   "surgery",
+   "painkill",
+   "range",
+   "strong_light"
+  ],
+  "no_test": [
+   "Clearly less range than the other side"
+  ],
+  "note": "Same words as lb_bigfracture."
+ },
+ "up_spine_infect": {
+  "watch": [
+   "back pain with a fever, shivering or night sweats, and it keeps growing",
+   "weak or numb legs, or new trouble peeing, together with back pain",
+   "growing back pain after an infection, an operation or needle use",
+   "growing back pain with diabetes or weak defences, also at rest",
+   "back pain day and night that no position eases, and you feel ill"
+  ],
+  "first": [
+   "Go to emergency now. Weak or numb legs, confused or very ill: call 911.",
+   "Say: back pain with fever, maybe an infection in the spine.",
+   "Take no leftover antibiotics. The blood has to be tested first.",
+   "No heat, massage or exercise."
+  ],
+  "not_yet": [
+   "medicine",
+   "surgery",
+   "brace",
+   "painkill"
+  ],
+  "no_test": [
+   "Clearly less range than the other side"
+  ]
+ },
+ "nv_shingles": {
+  "today": 1,
+  "watch": [
+   "blisters or a rash in a band on one side",
+   "burning pain in the same band",
+   "a rash like this that is less than three days old",
+   "a drooping face, confusion or a stiff neck with the rash: call 911",
+   "a rash like this in pregnancy or with weak defences",
+   "pain or blisters near an eye, on the tip of the nose or in the ear: go to emergency now"
+  ],
+  "first": [
+   "A drooping face, or a rash with confusion or a stiff neck: call 911.",
+   "Pain or blisters near an eye, on the tip of the nose or in the ear: go to emergency now.",
+   "Otherwise be seen today. Tablets work best in the first three days of the rash. A pharmacist or 811 can tell you where to go.",
+   "Cover the rash, wash your hands and share no towels. Stay away from pregnant women, babies and people with weak defences until every blister is dry."
+  ],
+  "not_yet": [
+   "watch",
+   "relax",
+   "injection"
+  ],
+  "why": "The chickenpox virus wakes up again in one nerve and gives pain and a rash with blisters on one side. Tablets against the virus work best when started within three days of the rash, so be seen today."
+ },
+ "nv_shingles_early": {
+  "urgent": 2,
+  "watch": [
+   "burning skin in a band on one side",
+   "skin there that hurts when clothes touch it",
+   "no movement that makes it better or worse",
+   "chest pressure, short breath, a cold sweat or a drooping face: call 911",
+   "a rash or blisters in that band, or burning near one eye: be seen today",
+   "a red eye or blurred sight with it: go to emergency now"
+  ],
+  "first": [
+   "Chest pressure, short breath or a cold sweat: call 911. It may be the heart. A drooping face: call 911 too.",
+   "Burning near one eye: be seen today. With a red eye or blurred sight go to emergency now.",
+   "A rash or blisters appear: be seen that same day.",
+   "No rash yet? See a doctor within days, and look at the skin twice a day."
+  ],
+  "not_yet": [
+   "watch"
+  ],
+  "why": "Skin burns or hurts in a band on one side for a few days, and no movement explains it. A rash often follows within days. Look at the skin twice a day, and be seen the same day a rash appears.",
+  "note": "Was 1. A check in the coming weeks would miss the three days in which the tablets work."
+ },
+ "nv_phrenic": {
+  "watch": [
+   "short breath that is new in the last days, or comes with swollen legs: be seen today",
+   "short breath in water or when you bend down",
+   "morning headaches or very sleepy days",
+   "short breath at rest, blue lips, chest pressure or confusion: call 911",
+   "a neck, chest or heart operation, or a neck injury, just before",
+   "short breath that is suddenly much worse: go to emergency now",
+   "short breath when you lie flat: be seen today"
+  ],
+  "first": [
+   "Short breath at rest, blue lips, chest pressure or confusion: call 911.",
+   "Suddenly much worse: go to emergency now. New in the last days, or with swollen legs: be seen today. It can be the heart.",
+   "Otherwise see a doctor within days. Sleep propped up until then.",
+   "No swimming until your breathing is checked."
+  ],
+  "not_yet": [
+   "watch",
+   "aerobic",
+   "breathing",
+   "weight"
+  ]
+ },
+ "gb_heart_attack": {
+  "watch": [
+   "pressure, squeezing or heaviness in the chest",
+   "chest pain that spreads to the arm, jaw, neck or back",
+   "a cold sweat, feeling sick or faint, with pain in the chest, arm, jaw or back",
+   "new short breath with that pain",
+   "sudden, unusual tiredness with any of these"
+  ],
+  "first": [
+   "Call 911 now, also when you are not sure. Do not drive.",
+   "Sit down and rest.",
+   "Chew one regular aspirin (325 mg) or two small ones (81 mg). Not if you are allergic, were told never to take it, or the pain is sudden and tearing.",
+   "If you were given a nitro spray or tablet for your heart, use it as you were told."
+  ],
+  "not_yet": [
+   "medicine"
+  ],
+  "note": "Aspirin dose as given by Heart and Stroke Canada. For tearing pain between the shoulder blades see up_dissect: no aspirin."
+ },
+ "gb_angina": {
+  "today": 1,
+  "watch": [
+   "chest pressure with effort that goes away with rest",
+   "pain in the arm, jaw or upper back with effort that goes away with rest",
+   "pressure that comes with less and less effort",
+   "pressure at rest or at night, not gone after 5 minutes of rest, or with a cold sweat or feeling sick: call 911",
+   "chest pressure that comes on uphill, on stairs or in the cold"
+  ],
+  "first": [
+   "Pressure at rest, or not gone after 5 minutes of rest: call 911 and follow the heart attack steps.",
+   "New, or coming with less effort than before: be seen today, best in an emergency room, even if it is gone now.",
+   "Until then no hard effort, no hurrying and no heavy lifting.",
+   "If you were given a nitro spray or tablet, keep it with you and use it as you were told."
+  ],
+  "not_yet": [
+   "aerobic",
+   "walk",
+   "weight",
+   "relax"
+  ],
+  "why": "The heart gets too little blood when it works harder, so pressure comes with effort and leaves with rest. New pressure must be seen today. Pressure at rest, or that does not leave with rest, is an emergency.",
+  "note": "Fault B2. Both lists (EFFORT) say today. The list says 911 after 15 minutes. Heart groups say about 5 minutes, so the list line should change to 5."
+ },
+ "gb_pericarditis": {
+  "watch": [
+   "sharp chest pain that eases when you lean forward",
+   "sharp chest pain that is worse when you lie flat",
+   "short breath or feeling faint with chest pain",
+   "a heart that races or skips with chest pain",
+   "new chest pain in the weeks after a cold or a fever"
+  ],
+  "first": [
+   "Go to emergency now. Nobody can tell this from a heart attack without a heart tracing.",
+   "Pressure, short breath, faint or a cold sweat: call 911.",
+   "Do not drive yourself. Sit leaning forward if that eases it.",
+   "No sport or hard effort."
+  ],
+  "not_yet": [
+   "medicine",
+   "antiinf",
+   "rest_short"
+  ],
+  "why": "The thin bag around the heart is inflamed, often after a virus. It hurts lying down and eases leaning forward. It needs a hospital now, because only a heart tracing tells it from a heart attack."
+ },
+ "gb_lung_clot": {
+  "watch": [
+   "sudden short breath",
+   "a sudden stabbing pain when you breathe in, with short breath",
+   "coughing up blood",
+   "one swollen, sore calf together with chest pain or short breath",
+   "chest pain or short breath after an operation, a long trip, a birth or days in bed",
+   "fainting, or a racing heart with short breath"
+  ],
+  "first": [
+   "Call 911 now. Do not wait overnight.",
+   "Sit up, rest and move as little as you can.",
+   "Do not drive, and do not rub a sore calf.",
+   "Tell them about any operation, long trip, birth, cancer or clot before."
+  ],
+  "not_yet": [
+   "medicine",
+   "walk"
+  ]
+ },
+ "gb_lung_collapse": {
+  "watch": [
+   "sudden sharp pain on one side of the chest, with short breath",
+   "sudden one-sided chest pain that stays, in a tall, slim person or with lung disease",
+   "fast, shallow breathing since the chest pain began",
+   "blue lips or feeling faint",
+   "short breath after a blow to the chest"
+  ],
+  "first": [
+   "Go to emergency now. Hard to breathe, faint or blue lips: call 911.",
+   "Sit up and keep still.",
+   "Do not drive, fly or dive."
+  ],
+  "not_yet": [
+   "watch",
+   "surgery",
+   "smoke_stop",
+   "painkill"
+  ],
+  "why": "Air has leaked between lung and chest wall, often in tall young people. It comes on suddenly with one-sided pain and short breath. It needs a hospital now."
+ },
+ "gb_pleurisy": {
+  "today": 1,
+  "watch": [
+   "a stab of pain with every deep breath",
+   "fever or chills with chest pain or a cough",
+   "a fever with yellow or green spit",
+   "sudden short breath or short breath at rest, coughing blood, blue lips, confusion or feeling faint: call 911",
+   "a fever and a cough at age 65 or over, in pregnancy or with weak defences",
+   "one swollen, sore calf together with the stab: call 911"
+  ],
+  "first": [
+   "Sudden short breath, blue lips, confusion, coughing blood, a swollen calf or feeling faint: call 911. It may be a clot in the lung.",
+   "Otherwise be seen today.",
+   "Until then rest, drink enough and do nothing hard."
+  ],
+  "not_yet": [
+   "walk",
+   "breathing",
+   "antiinf"
+  ],
+  "why": "An infection irritates the skin around the lung, so each deep breath stabs. A clot in the lung can feel the same, so be seen today. Call 911 if breathing gets hard.",
+  "note": "Both lists say today for sharp pain with every breath."
+ },
+ "up_costo": {
+  "urgent": 1,
+  "watch": [
+   "pressure, squeezing or heaviness in the chest: call 911",
+   "chest pain that spreads to the arm, jaw, neck or back: call 911",
+   "short breath, a cold sweat or feeling sick: call 911",
+   "pain that comes with effort and goes with rest: be seen today",
+   "a stab with every breath, or a fever: be seen today",
+   "new chest pain that no doctor has checked yet: be seen today"
+  ],
+  "first": [
+   "Pressure, spreading pain, short breath or a cold sweat: call 911. A sore spot on the rib does not rule out the heart.",
+   "New chest pain, and no doctor has checked it yet: be seen today.",
+   "Already checked? Ease off pressing and heavy lifting. It settles by itself."
+  ],
+  "not_yet": [
+   "watch",
+   "mobil_hands",
+   "stretch"
+  ],
+  "no_test": [
+   "Chest wall score of 6 or more points: clear spot, pressing brings the pain, no known heart disease"
+  ],
+  "note": "Was 0. New chest pain should not read as fine at home. The chest wall score is made for doctors and could falsely calm."
+ },
+ "gb_anxiety_chest": {
+  "urgent": 1,
+  "watch": [
+   "a first attack, never checked by a doctor: call 911",
+   "chest pressure that feels different this time: call 911",
+   "chest pain that spreads to the arm, jaw, neck or back: call 911",
+   "a cold sweat, fainting or a swollen calf: call 911",
+   "chest pain that comes with effort and goes with rest: be seen today",
+   "a stab with every breath: be seen today",
+   "thoughts of ending your life: call or text 988 now"
+  ],
+  "first": [
+   "First attack, or it feels different this time: call 911. Do not try to breathe it away first.",
+   "A doctor has checked your heart and you know this feeling? Breathe out slowly and wait. It peaks within minutes.",
+   "See a doctor in the coming weeks if attacks keep coming back.",
+   "Thoughts of ending your life: call or text 988 now, day or night."
+  ],
+  "not_yet": [
+   "breathing",
+   "aerobic",
+   "relax",
+   "press"
+  ],
+  "why": "Worry speeds up the breath and tenses the chest muscles, and that feels like something is wrong with the heart. At home nobody can tell the two apart, so a first attack needs a check of the heart right away. After that, slow breathing and movement help.",
+  "note": "Was 0. The chest list treats chest pressure as the heart until someone proves it is not. not_yet holds only until a doctor has checked the first attack."
+ },
+ "gb_reflux": {
+  "urgent": 1,
+  "watch": [
+   "pressure, squeezing or heaviness in the chest: call 911",
+   "chest pain that spreads to the arm, jaw, neck or back: call 911",
+   "short breath, a cold sweat or feeling sick: call 911",
+   "burning that comes with effort and goes with rest, or that is new and no doctor has checked: be seen today",
+   "black stool, or throwing up blood: go to emergency now",
+   "food that gets stuck, or weight loss"
+  ],
+  "first": [
+   "Pressure, spreading pain, short breath or a cold sweat: call 911. The heart can feel just like heartburn.",
+   "Throwing up blood or black stool: go to emergency now.",
+   "New chest burning that comes with effort, or that no doctor has checked: be seen today.",
+   "Known heartburn? See a doctor in the coming weeks if it comes on most days, and within days if food gets stuck."
+  ],
+  "not_yet": [
+   "weight",
+   "habit",
+   "breathing",
+   "setup"
+  ],
+  "note": "Was 0. The text itself says new chest pressure needs a heart check first, and the chest list calls it an emergency."
+ }
+}

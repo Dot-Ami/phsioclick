@@ -23,7 +23,11 @@ Every issue has its own space with four tabs: Overview, Chat, Routine and Progre
 
 ### Goals
 
-A goal has its own space too: Overview, Chat, Plan and Progress. You measure yourself with home tests, the plan starts where you are, grows after good sessions and eases after bad ones. It leaves out what a sore spot, a warning or a doctor's limit rules out, and says so. The 89 newer exercises are used for goals only; plans for sore spots keep to the 52 older ones and their stricter rules.
+A goal has its own space too: Overview, Chat, Plan and Progress. You measure yourself with home tests, the plan starts where you are, grows after good sessions and eases after bad ones. Every exercise, next step, saved plan and home test passes one gate first (`gate()` in `goals.js`, rules in `why.js`, one record for each exercise and test in `proof.js`). It knows sore spots, fresh injuries, breaks, nerve signs, warnings, a doctor's limits, operations, pregnancy, trouble with eating and people under 18. No record means no. What is left out, the plan says. The 89 newer exercises are used for goals only; plans for sore spots keep to the 52 older ones.
+
+### Problems that need a doctor
+
+Every one of the 929 problems has a speed: call 911, be seen today, book within days, or fine to work on at home. 344 of them have a hand-written care record in `knowledge/cond_care/`: the signs to watch for, what to do first, which kinds of help must not be shown yet, and which home checks must not be done. `knowledge/app/build.cjs` lays these over the list, and `knowledge/app/checkcare.cjs` checks them. A page for "today" also says when it is 911 instead, and the question that opens a warning has two separate yes buttons for that. All of this was written and re-read by AI, with PubMed and search results. No doctor has read it.
 
 ### Inside `site/`
 
@@ -31,9 +35,10 @@ A goal has its own space too: Overview, Chat, Plan and Progress. You measure you
 |---|---|
 | `spaces.js` | Issues, the space of one issue, Today, and Links. |
 | `web.js`, `webdata.js` | The overlap engine: what two issues share (muscles, nerves, joints, tissue lines, load, pain felt elsewhere), what they don't, whether their numbers move together, what studies found, and a safe way to test it. It says "could be linked", never "this causes that". |
-| `human.js`, `rig.js`, `unpack.js`, `body3d/` | Draws the 3D body: skin, muscles, bones, nerves, organs, blood vessels and connective tissue. |
+| `human.js`, `shaders.js`, `rig.js`, `unpack.js`, `body3d/` | Draws the 3D body: skin, muscles with their fibres and tendons, bones, nerves, organs, blood vessels and connective tissue. A light version shows first, the full one follows. |
 | `atlas.js`, `partinfo.js` | The Body screen: views, mixing layers, peeling muscles away, tapping a part, plain names. |
-| `stage.js`, `moves3d.js`, `moveinfo.js`, `moveui.js` | The moving body for all 141 exercises: which muscles work, set-up, steps, breathing, common slips, when to stop. |
+| `stage.js`, `gear.js`, `moves3d.js`, `moveinfo.js`, `moveui.js` | The moving body for all 141 exercises, with weights, benches, bars and bands: which muscles work, set-up, steps, breathing, common slips, when to stop. |
+| `effort.js` | How strongly each muscle is lit in an exercise. For 44 exercises it comes from a physics model, for the rest it only tells leaders from helpers. Built by `knowledge/physics/mkeffort.cjs`. An estimate. |
 | `goals.js`, `goalplan.js`, `goaldata.js`, `moves2.js` | Goals: 233 of them, the home tests with typical values, the planner, and the 89 newer exercises. |
 | `kb.js`, `data/` | The big lists. `data/` is built by `knowledge/app/build.cjs` and fetched when a screen needs it. |
 | `engine.js`, `bridge.js` | The scoring engine: weighs what you said against all 929 problems and picks the question that would tell most. |
@@ -46,7 +51,7 @@ A goal has its own space too: Overview, Chat, Plan and Progress. You measure you
 | `honest.js` | Plain code that checks the AI: nothing is saved that you did not say, and sentences that are too sure are cut. |
 | `reader.js` | The second reader: a small AI call that reads each message again. It may raise a warning, ask, hold a fact or cut a sentence. It can never clear a warning or make a plan harder. |
 | `exam.js`, `muscles.js` | Built from `brain/*.json` by `brain/mkbook.cjs`. Do not edit by hand. |
-| `proof.js` | Built from `brain/fit_a.js`, `fit_b.js` and `moves_part.js` by `brain/mkproof.sh`. Do not edit by hand. |
+| `proof.js` | What the choices rest on, and what every exercise and every home test does to the body. This is the source: edit it here. (`brain/mkproof.sh` made only its first version.) |
 | `why.js` | Weighs strength, stretching, hands-on work and rest for one problem, with reasons. |
 | `knowledge.js` | Questions, danger signs, causes, exercises, and the text sent to the AI. |
 | `more.js`, `app.js`, `figures.js`, `body.js` | The screens and drawings. |
@@ -85,7 +90,8 @@ The list has 929 problems. 216 patients from published case reports were turned 
 | A smaller AI model | 66% | 78% | 27 | 0 |
 
 - When the engine and the AI named the same problem (53 people), it was right in 87%. When they were close: 78%. Far apart: 67%, and the engine was never right then.
-- With only the buttons of the app to go by, the engine named the right one first in about a third of the practice patients, and had it in its top three in 58%. Its own questions raise that.
+- In the real app both readers get less neat input. On 46 of the practice patients, with the app's own prompt, the AI named the right problem first in 76% and had it in its top three in 93%. All 542 sentences it quoted were really said. It saw 13 of 14 dangers, with 1 false alarm in 21.
+- The scoring engine had it first in 30% (top three 52%) when it only knew what someone can tap, and in 48% (72%) once the AI had read their words. These patients were also used to set its numbers, so expect less.
 - Case reports are mostly about rare and striking problems, so this is not how it would do in a normal clinic. They were written up by people who already knew the answer. The AI may have met some of them before.
 - 21 problems were added after the exam, because the exam showed that they were missing. They have not been tested.
 - Nearly all percentages behind the list are estimates written by an AI from clinical knowledge, with studies where they were found. About 50 problems have no source at all. Some of the exercises have weak or no studies behind them.
@@ -111,6 +117,10 @@ node brain/accuracy_hands.cjs held 40 1
 node brain/needs.cjs all
 ```
 
+### What the reviews found
+
+Fresh AI reviewers who had not built the app tried to break it on invented people. REVIEWTEXT
+
 ## Tests
 
 They need Node and Playwright with Chromium.
@@ -123,7 +133,9 @@ READ=1 UNDO=1 node fuzz_rooms.cjs 3 400 7   # random taps over many issues at on
 GL=1 node pick3.cjs            # taps all over the 3D body: right part, right side
 GL=1 bash all.sh gl_b new_a3    # the moving exercises, the finer spots and the views in 3D
 bash all.sh rooms new_a new_b new_c new_d fix_safe fix_weeks fix_screens fix_engine words5   # one script per group of repairs
-bash all.sh goal1 sync_goals wide1 kb1 lib1 sys1   # goals, the closest matches, the big lists, the whole-body system
+bash all.sh goal1 goal2 goal2b goal_finish goal_fuzz goal_read gate1 gate2 sync_goals recs sync_eat   # goals: the gate, plans, whole weeks at random, reading every goal
+bash all.sh wide1 talk1 talk2 same_issue kb1 lib1 sys1 care1 carebuild join1   # the closest matches, the big lists, urgent pages, the whole-body system
+node danger9.cjs   # typed danger words, tap lists and urgent pages against each other
 node taps_d.cjs                 # random taps through whole sessions: put off, carried on, reloaded
 GL=1 node walk_d.cjs 3 390 844 light out/walk   # a picture of every screen, for a look by eye
 node ../brain/reader/risk_unseen.cjs   # pregnancy, weak bones, operations and more, by the fixed words alone

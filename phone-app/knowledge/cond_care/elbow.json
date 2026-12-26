@@ -1,0 +1,367 @@
+{
+ "el_bursa_infect": {
+  "today": 1,
+  "watch": [
+   "a red, hot and very sore bump on the elbow tip",
+   "redness that spreads fast: go to emergency now",
+   "a graze, a cut or pus at that spot",
+   "fever or shivering: go to emergency now",
+   "an elbow that hurts too much to move at all: go to emergency now"
+  ],
+  "first": [
+   "See a doctor today: urgent care or a walk-in clinic.",
+   "Fever, shivering, fast spreading redness, or an elbow you cannot bear to move: go to emergency now.",
+   "Rest the arm, cover any cut and do not lean on it.",
+   "Do not squeeze, massage or prick it."
+  ],
+  "not_yet": [
+   "rest_short"
+  ],
+  "why": "Germs got into the cushion over the elbow tip, often through a graze. It needs a doctor the same day, because antibiotics, and sometimes draining, are what clear it.",
+  "note": "Text said within a day or two. Set to today, like kn_burs_sept (text: within a day). Please keep the two the same."
+ },
+ "el_radial_head": {
+  "today": 1,
+  "watch": [
+   "a fall onto the hand, then pain at the outer elbow",
+   "since the fall, an elbow that will not straighten all the way",
+   "since that moment, pain when you turn the palm up or down",
+   "an elbow that looks out of shape: go to emergency now",
+   "numb, cold or pale fingers since the fall: go to emergency now"
+  ],
+  "first": [
+   "Have an X-ray today: urgent care with X-ray, or emergency.",
+   "If the elbow looks bent, or the fingers are numb, cold or pale, go to emergency now.",
+   "Rest the arm in a sling or on a pillow. Take off rings and your watch.",
+   "Cool it for up to 20 minutes with ice wrapped in a cloth."
+  ],
+  "not_yet": [
+   "range",
+   "rest_short",
+   "strong_light"
+  ],
+  "why": "Falling on an outstretched hand cracked the top of the outer forearm bone. An X-ray today shows how big the crack is. Most small ones heal well without surgery when the elbow is moved again within days.",
+  "note": "Safety list for the arm: a fall on the hand and an elbow that will not straighten is today. The home check (does it straighten) is a normal, gentle one in adults, so it may stay."
+ },
+ "el_biceps_tear": {
+  "today": 1,
+  "watch": [
+   "a pop at the front of the elbow during a lift or pull",
+   "a bruise in the elbow crease",
+   "a biceps that has slid up or changed shape",
+   "a pop, and since then less strength to turn the palm up"
+  ],
+  "first": [
+   "Have it looked at today: urgent care or a walk-in clinic.",
+   "Ask to see a surgeon within days. A repair is easier in the first weeks.",
+   "Do not lift, pull or carry with that arm.",
+   "Cool it for up to 20 minutes with ice wrapped in a cloth."
+  ],
+  "not_yet": [
+   "range",
+   "strong_slow",
+   "load_plan"
+  ],
+  "no_test": [
+   "Hooking a finger behind the biceps cord in the elbow crease: nothing to hook"
+  ],
+  "note": "Safety list for the arm says today (pop at the front of the elbow with bruising). The hook test needs a trained hand: pulling on a half torn tendon can harm, and a lay person can be falsely calmed."
+ },
+ "el_gout": {
+  "today": 1,
+  "watch": [
+   "an elbow that turned hot, red and swollen within a day",
+   "a first attack like this, with no gout before",
+   "a hot elbow with fever, shivering or feeling really ill: go to emergency now",
+   "an elbow that hurts too much to move at all: go to emergency now",
+   "a hot elbow after a wound, an injection or an operation there: go to emergency now"
+  ],
+  "first": [
+   "Have it seen today. A doctor must make sure it is gout and not an infection.",
+   "Fever, shivering, feeling really ill, an elbow you cannot bear to move, or a wound, an injection or an operation there not long ago: go to emergency now.",
+   "Rest the arm and cool it with ice wrapped in a cloth.",
+   "Keep taking the gout medicine you already have. Ask a pharmacist before you add a new one."
+  ],
+  "not_yet": [
+   "injection",
+   "rest_short",
+   "weight"
+  ],
+  "why": "Sharp crystals set off a burst of inflammation in the elbow or the cushion over it. A flare settles in days to two weeks. An infection can look the same, so have a hot, swollen elbow seen the same day.",
+  "note": "The app itself puts a hot, red, swollen joint at today, and with fever at emergency. All first gout and crystal attacks should share this: kn_gout, an_gout, ft_gout, kn_cppd, sh_crystal."
+ },
+ "el_ucl_tear": {
+  "watch": [
+   "a pop at the inner elbow during a throw",
+   "a bruise at the inner elbow",
+   "an elbow that feels loose to the side",
+   "an elbow that will not straighten, or a fall that began it: be seen today",
+   "a numb ring and little finger"
+  ],
+  "first": [
+   "See a doctor within days to test how loose it is.",
+   "After a fall, or if the elbow will not straighten, have an X-ray today.",
+   "Stop throwing. Do not lean on the bent arm.",
+   "Cool it for up to 20 minutes with ice wrapped in a cloth."
+  ],
+  "not_yet": [
+   "range",
+   "strong_slow",
+   "load_plan"
+  ],
+  "no_test": [
+   "Moving valgus stress test, pain between 120 and 70 degrees of bend"
+  ]
+ },
+ "el_dislocation": {
+  "watch": [
+   "an elbow that looks out of shape after a fall",
+   "after a fall, an elbow stuck in one position",
+   "after a fall, very strong elbow pain and no way to move it",
+   "numb, cold or pale fingers after a fall on the arm"
+  ],
+  "first": [
+   "Go to emergency now. Call 911 if the hand is numb, cold or pale, or if nobody can drive you.",
+   "Keep the arm still, just as it is, on a pillow or in a sling. Take off rings.",
+   "Do not try to pull it back in.",
+   "Do not eat or drink, in case an operation is needed."
+  ],
+  "not_yet": [
+   "range",
+   "brace",
+   "painkill",
+   "strong_light",
+   "surgery"
+  ],
+  "why": "The forearm bones slipped out of the elbow joint in a fall. It has to be put back by a doctor now, and early movement afterwards gives the best result."
+ },
+ "el_olecranon_break": {
+  "urgent": 2,
+  "today": 1,
+  "watch": [
+   "a fall or blow right on the elbow tip",
+   "an arm you cannot straighten by yourself",
+   "a dent or gap at the elbow tip",
+   "bone that shows, a deep cut over it, or a crooked arm: go to emergency now",
+   "numb, cold or pale fingers since the fall: go to emergency now"
+  ],
+  "first": [
+   "Have an X-ray today: emergency, or urgent care with X-ray.",
+   "Bone showing, a deep cut over it, a crooked arm, or numb, cold or pale fingers: call 911 or go to emergency now.",
+   "Keep the arm still in the position that hurts least. Take off rings.",
+   "Do not eat or drink, in case an operation is needed."
+  ],
+  "not_yet": [
+   "range",
+   "strong_slow"
+  ],
+  "no_test": [
+   "Cannot straighten the elbow fully after the fall"
+  ],
+  "note": "Text says X-ray today, so today and not 911. Straightening against the pull can shift this break, so no home check."
+ },
+ "el_forearm_break": {
+  "watch": [
+   "a forearm that looks bent after a blow or fall",
+   "a forearm you cannot turn or use at all after a blow or fall",
+   "bone showing, or a deep wound over the sore bone",
+   "numb, cold or pale fingers after a blow or fall",
+   "after an injury, pain that keeps climbing while the arm gets tight"
+  ],
+  "first": [
+   "Go to emergency now. Call 911 if the arm is bent, bleeding, numb, cold or pale.",
+   "Keep the arm still on a pillow, just as it lies. Take off rings and your watch.",
+   "Cover a wound with a clean cloth. Do not push on the bone.",
+   "Do not eat or drink, in case an operation is needed."
+  ],
+  "not_yet": [
+   "surgery",
+   "protect",
+   "painkill",
+   "range",
+   "strong_light"
+  ]
+ },
+ "el_child_break": {
+  "watch": [
+   "a child who fell and now will not use the arm",
+   "a swollen or crooked elbow after a fall",
+   "after a fall, an elbow the child will not bend or straighten",
+   "numb, cold or pale fingers after a fall"
+  ],
+  "first": [
+   "Go to emergency now. Call 911 if the arm is crooked, or the hand is numb, cold or pale.",
+   "Keep the arm still, just as the child holds it.",
+   "Do not bend or straighten it to test it.",
+   "Give no food or drink, in case an operation is needed."
+  ],
+  "not_yet": [
+   "protect",
+   "surgery",
+   "painkill",
+   "range",
+   "watch"
+  ],
+  "no_test": [
+   "Cannot straighten the elbow fully after the fall"
+  ],
+  "note": "The page itself forbids the straightening check."
+ },
+ "el_pulled": {
+  "today": 1,
+  "watch": [
+   "a small child who suddenly stopped using one arm",
+   "a tug on the hand or wrist just before it began",
+   "an arm that hangs still at the side, with no swelling and no fall",
+   "a fall just before, swelling, a crooked arm or a cold hand: go to emergency now"
+  ],
+  "first": [
+   "Have the child seen today: urgent care, a walk-in clinic or emergency.",
+   "After a fall, or with swelling, a crooked arm or a cold hand, it can be a break: go to emergency now.",
+   "Let the child hold the arm the way it likes. Do not pull or twist it yourself."
+  ],
+  "not_yet": [
+   "watch",
+   "teach"
+  ]
+ },
+ "el_compartment": {
+  "watch": [
+   "after a break, a crush or a blow, pain far worse than it should be",
+   "deep forearm pain that shoots up when someone gently straightens your fingers",
+   "a forearm that stays rock hard at rest",
+   "numb fingers together with a very tight, sore forearm",
+   "pain that keeps climbing under a cast or bandage"
+  ],
+  "first": [
+   "Call 911 or go to emergency now. Hours matter for the muscles.",
+   "Take off rings, a watch and tight bandages. A hard cast has to be opened in hospital.",
+   "Keep the arm level with your heart, not higher. No ice.",
+   "Do not eat or drink, in case an operation is needed."
+  ],
+  "not_yet": [
+   "surgery"
+  ]
+ },
+ "el_septic": {
+  "watch": [
+   "a hot, swollen elbow that hurts with every small movement",
+   "a hot or swollen elbow with fever, shivering or feeling really ill",
+   "elbow pain that grew within days until the arm could not move",
+   "a hot elbow after a wound, injection or operation there"
+  ],
+  "first": [
+   "Go to emergency now, even without a fever. Call 911 if you are confused, faint or too ill to travel.",
+   "Keep the arm still and supported.",
+   "Do not take leftover antibiotics before the joint is tested.",
+   "No heat, no massage, no exercises."
+  ],
+  "not_yet": [
+   "medicine",
+   "surgery",
+   "painkill",
+   "range"
+  ],
+  "why": "Germs inside the elbow joint can destroy it within days. A hot, swollen elbow that hurts with every small movement needs emergency care now."
+ },
+ "el_triceps_tear": {
+  "today": 1,
+  "watch": [
+   "a pop at the back of the elbow during a push or a fall",
+   "an arm that has no strength to straighten",
+   "a dent just above the elbow tip",
+   "a big bruise at the back of the elbow"
+  ],
+  "first": [
+   "Have it looked at today: urgent care with X-ray. A broken elbow tip can feel the same.",
+   "Ask to see a surgeon within days. A repair works best in the first weeks.",
+   "Rest the arm in a sling. Do not push or press with it.",
+   "Cool it for up to 20 minutes with ice wrapped in a cloth."
+  ],
+  "not_yet": [
+   "range",
+   "strong_slow",
+   "load_plan"
+  ],
+  "note": "Same speed as the torn biceps tendon, which the safety list puts at today."
+ },
+ "nv_pin": {
+  "watch": [
+   "fingers and a thumb that droop and will not lift",
+   "a wrist that tilts to the thumb side when you lift it",
+   "skin that still feels normal",
+   "weakness that came on suddenly, and no doctor has looked yet: call 911",
+   "a lump or swelling just below the elbow"
+  ],
+  "first": [
+   "Did it come on suddenly, and no doctor has looked yet? It can be a stroke: call 911.",
+   "If it came on slowly, see a doctor within days and ask about a nerve test.",
+   "Take off tight elbow straps and do not lean on the forearm."
+  ],
+  "not_yet": [
+   "watch",
+   "strong_light",
+   "injection"
+  ],
+  "note": "A small stroke can look just like a hand nerve problem: review of 150 patients, https://doi.org/10.3390/medicina60020318."
+ },
+ "nv_ain": {
+  "watch": [
+   "an OK sign that turns flat instead of round",
+   "a thumb tip and first fingertip that will not bend",
+   "skin that still feels normal",
+   "weakness that came on suddenly, and no doctor has looked yet: call 911",
+   "strong shoulder or arm pain some days or weeks before",
+   "a deep cut on the arm or hand just before: be seen today"
+  ],
+  "first": [
+   "Did it come on suddenly, and no doctor has looked yet? It can be a stroke: call 911.",
+   "After a deep cut on the arm or hand, go to emergency today: a tendon or nerve may be cut.",
+   "If neither fits, see a doctor within days and ask about a nerve test."
+  ],
+  "not_yet": [
+   "watch",
+   "strong_light"
+  ],
+  "note": "Stroke line for the same reason as nv_pin."
+ },
+ "el_inflamed": {
+  "urgent": 2,
+  "watch": [
+   "an elbow that stays swollen for weeks without an injury",
+   "joints that are stiff for an hour or more in the morning",
+   "other swollen joints, often in the hands or feet",
+   "one joint that suddenly turns hot and red, or a fever with it: go to emergency now",
+   "psoriasis in you or your family"
+  ],
+  "first": [
+   "See a doctor within days, so the right medicine can start early.",
+   "One joint that suddenly turns hot and red, or a fever with it: go to emergency now.",
+   "Move it gently. Do not stretch a hot joint hard."
+  ],
+  "not_yet": [
+   "strong_light",
+   "injection",
+   "heat"
+  ],
+  "note": "Raised from 1 to 2: the same illness is 2 in the knee, shoulder, hip and foot, and the text says to see a doctor early."
+ },
+ "el_stress": {
+  "urgent": 2,
+  "watch": [
+   "a sore spot right on the bony elbow tip",
+   "pain that came with many throws, handstands or presses",
+   "pain that gets worse from week to week",
+   "a sudden crack, or an arm you cannot straighten: be seen today"
+  ],
+  "first": [
+   "Stop throwing, pressing and weight on the hands today.",
+   "See a doctor within days and ask about a scan. A normal X-ray can miss it.",
+   "A sudden crack, or an arm you cannot straighten: have an X-ray today."
+  ],
+  "not_yet": [
+   "load_plan"
+  ],
+  "note": "Raised from 1 to 2: stress cracks in all other bones are 2."
+ }
+}

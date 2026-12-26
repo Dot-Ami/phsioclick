@@ -1,0 +1,1 @@
+const K=require('./lib.cjs')().KNOW,{lv}=require('./words9.cjs');for(const t of process.argv.slice(2)){console.log('#',t,'=>',lv(t),JSON.stringify(K.owners(t)));K.DANGER.forEach((d,i)=>d.re.test(t)&&console.log('   ',i,d.level,K.whose(t,d),d.longPast,d.why.slice(0,90)))}

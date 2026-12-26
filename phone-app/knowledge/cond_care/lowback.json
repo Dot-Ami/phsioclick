@@ -1,0 +1,358 @@
+{
+ "lb_gout": {
+  "watch": [
+   "gout in other joints, now or before",
+   "fever or shivering: go to emergency now",
+   "a leg that gets weak: call 911",
+   "numbness between the legs, or new trouble peeing or holding it: call 911"
+  ],
+  "first": [
+   "Numb between the legs, new trouble peeing or holding it, or weak legs: call 911.",
+   "Fever or shivering with the back pain: go to emergency now.",
+   "Otherwise see a doctor within days and say that you have or had gout.",
+   "Keep taking your gout medicine. Do not stop it by yourself."
+  ],
+  "not_yet": [
+   "strong_slow",
+   "rest_short",
+   "weight"
+  ]
+ },
+ "lb_compress": {
+  "today": 1,
+  "watch": [
+   "sudden pain right on the back bones when you are over 65 or have thin bones",
+   "back pain after a small fall, a lift or a bend, with thin bones",
+   "sudden back pain after months of steroid tablets",
+   "weak or numb legs, numbness between the legs, or new trouble peeing or holding it: call 911",
+   "a back that got shorter or rounder"
+  ],
+  "first": [
+   "See a doctor today: urgent care with X-ray.",
+   "Numb between the legs, new trouble peeing or holding it, or weak legs: call 911.",
+   "Lie or sit the way that hurts least. No lifting, no bending, no sit-ups.",
+   "No hands-on back treatment before the X-ray."
+  ],
+  "not_yet": [
+   "walk",
+   "strong_light",
+   "control",
+   "rest_short"
+  ],
+  "no_test": [
+   "A tap with the closed fist on the spine gives sharp pain",
+   "Lifting the head from lying gives strong midline pain"
+  ],
+  "why": "A weakened back bone gave in, sometimes just from bending or a small fall. Have it checked the same day. The pain then usually eases over weeks, and treating the thin bones lowers the chance of the next one.",
+  "note": "Safety list for the back: sudden pain with weak bones or after a fall is today. up_compress should be the same."
+ },
+ "lb_bigfracture": {
+  "watch": [
+   "strong back pain after a crash, a fall from a height or a heavy blow",
+   "weak, numb or tingling legs since the accident",
+   "new trouble with peeing since the accident"
+  ],
+  "first": [
+   "Call 911. Do not get up.",
+   "Stay lying just as you are. Do not twist and do not sit up.",
+   "Nobody should move you unless there is fire or other danger.",
+   "Keep warm with a blanket. Do not eat or drink."
+  ],
+  "not_yet": [
+   "protect",
+   "brace",
+   "surgery",
+   "painkill",
+   "strong_light",
+   "walk"
+  ]
+ },
+ "lb_sacral_frail": {
+  "watch": [
+   "deep pain at the base of the back with every step",
+   "thin bones, steroid tablets or radiation treatment to the pelvis",
+   "a leg that no longer carries you, or you cannot stand after a fall: call 911",
+   "numbness between the legs, or new trouble with peeing: call 911",
+   "pain that began with a fall or all at once: be seen today"
+  ],
+  "first": [
+   "If you cannot stand after a fall, are numb between the legs or have new trouble peeing, call 911.",
+   "If it began with a fall or all at once, see a doctor today.",
+   "Otherwise see a doctor within days. Ask about a scan, because an X-ray often misses it.",
+   "Take weight off with a walker or sticks. No lifting."
+  ],
+  "not_yet": [
+   "walk",
+   "strong_light",
+   "control"
+  ]
+ },
+ "lb_pilonidal": {
+  "today": 1,
+  "watch": [
+   "a hot, tight, very sore lump at the top of the buttock crease",
+   "pus or blood from a tiny hole there",
+   "redness that spreads fast: go to emergency now",
+   "fever or shivering: go to emergency now"
+  ],
+  "first": [
+   "See a doctor today: urgent care or a walk-in clinic. It often has to be opened.",
+   "Fever, shivering or fast spreading redness: go to emergency now.",
+   "Keep it clean and dry, and sit on your side.",
+   "Do not squeeze or prick it."
+  ],
+  "not_yet": [
+   "heat"
+  ],
+  "note": "A hot lump with pus should be opened the same or the next day."
+ },
+ "lb_infect": {
+  "watch": [
+   "strong back pain that keeps growing day and night, with a fever, shivering or night sweats",
+   "back pain with legs that turn weak or numb, or new trouble with peeing",
+   "back pain that keeps growing after an infection, an operation or a needle in the back",
+   "new back pain that keeps growing, with a weak immune system or drugs by needle",
+   "back pain day and night that rest does not ease, and feeling ill with it"
+  ],
+  "first": [
+   "Go to emergency now. Call 911 if your legs are weak or numb, or if you are confused or very ill.",
+   "Do not take leftover antibiotics before your blood is tested.",
+   "No hands-on back treatment and no exercises."
+  ],
+  "not_yet": [
+   "doctor",
+   "medicine",
+   "brace",
+   "surgery",
+   "strong_light"
+  ],
+  "why": "Bacteria have settled in a disc or back bone, often carried there by the blood. It is rare, but constant back pain with fever needs emergency care now, for blood tests and a scan.",
+  "note": "Stays at 3, like nk_infection and up_spine_infect: back pain with fever can press on the nerves or poison the blood within hours. The text now says emergency care now, so text, box and speed agree."
+ },
+ "lb_epidural": {
+  "watch": [
+   "strong back pain that keeps growing, with a fever",
+   "legs that get weak or numb within hours or days",
+   "numbness between the legs, or new trouble with peeing",
+   "strong back pain that keeps growing after an infection, an operation or a needle in the back"
+  ],
+  "first": [
+   "Call 911 now. Fast treatment protects the nerves.",
+   "Do not drive yourself, and do not wait until tomorrow.",
+   "No hands-on back treatment.",
+   "Do not eat or drink, in case an operation is needed."
+  ],
+  "not_yet": [
+   "medicine",
+   "surgery"
+  ]
+ },
+ "lb_tumour": {
+  "today": 1,
+  "watch": [
+   "new back pain, and a cancer now or in the past",
+   "back pain that grows week by week",
+   "night pain that no position eases",
+   "weak, numb or unsteady legs, numbness between the legs, or new trouble peeing or holding it: call 911",
+   "back pain with weight loss without trying"
+  ],
+  "first": [
+   "Weak, numb or unsteady legs, numb between the legs, or new trouble peeing or holding it: call 911.",
+   "If you have or had cancer, call your cancer team or a doctor today and tell them about this pain.",
+   "Without a cancer before, see a doctor within days if the pain grows or wakes you at night.",
+   "No heavy lifting and no hands-on back treatment until a scan."
+  ],
+  "not_yet": [
+   "strong_light"
+  ],
+  "why": "Cancer cells from another place have settled in the bone. This is rare, but new back pain after a cancer needs a call to your cancer team or a doctor the same day. Pain that grows week by week, also at night, needs a scan soon.",
+  "note": "Safety list for neck and back: cancer plus new pain is today. nk_cancer and up_tumour should be the same."
+ },
+ "lb_myeloma": {
+  "watch": [
+   "bone pain in several places",
+   "being very tired and pale for weeks",
+   "infections that keep coming back",
+   "confusion, weak or numb legs, or new trouble with peeing: call 911",
+   "great thirst and hard stools"
+  ],
+  "first": [
+   "Confusion, weak or numb legs, numb between the legs, or new trouble peeing: call 911.",
+   "See a doctor within days and ask for blood and urine tests.",
+   "Do not take anti-inflammatory tablets such as ibuprofen. They can harm the kidneys here.",
+   "No heavy lifting until you have been checked."
+  ],
+  "not_yet": [
+   "strong_light"
+  ]
+ },
+ "lb_kidstone": {
+  "watch": [
+   "sudden, very strong pain in one side, below the ribs",
+   "strong pain in waves that runs toward the groin",
+   "strong side pain, and no way to sit or lie that eases it",
+   "blood in the urine with strong pain in one side",
+   "fever or shivering with strong pain in one side",
+   "no urine at all"
+  ],
+  "first": [
+   "Go to emergency now. Do not drive yourself.",
+   "Call 911 if you feel faint, or if you are over 60 and never had a stone. It can be the main artery.",
+   "Say if you are pregnant, have only one kidney or have a fever."
+  ],
+  "not_yet": [
+   "doctor",
+   "antiinf",
+   "medicine",
+   "surgery",
+   "watch",
+   "heat"
+  ],
+  "why": "A small stone is squeezing down the tube from the kidney. The pain comes in waves and no position helps. Pain this strong belongs in an emergency room, and fever with it is dangerous.",
+  "note": "Safety list: sudden, very bad pain in the back is an emergency. A stone can still pass by itself later, once a doctor has looked."
+ },
+ "lb_kidinf": {
+  "urgent": 2,
+  "today": 1,
+  "watch": [
+   "fever or shivering with pain in one side of the back",
+   "throwing up, so that you cannot keep fluids down: go to emergency now",
+   "a fever or pain in the side while you are pregnant, have only one kidney or feel really ill: go to emergency now",
+   "confusion, fast breathing or feeling faint: call 911",
+   "burning when you pee, and now a fever or pain in the side"
+  ],
+  "first": [
+   "See a doctor today: urgent care or a walk-in clinic. You need medicine today.",
+   "Go to emergency now if you are pregnant, cannot keep fluids down, have only one kidney or feel really ill.",
+   "Call 911 for confusion, fast breathing or fainting.",
+   "Drink enough. Do not wait to see if the fever passes."
+  ],
+  "note": "Text says antibiotics the same day, so today and not 911 (B7)."
+ },
+ "lb_aorta": {
+  "watch": [
+   "sudden, very strong belly or back pain with feeling faint, cold or sweaty",
+   "sudden deep belly or back pain that no position eases, above all over 60",
+   "a lump in the belly that beats, with belly or back pain",
+   "new belly or back pain, and an aneurysm that you know of"
+  ],
+  "first": [
+   "Call 911 now. Say that it may be the main artery.",
+   "Lie down and stay still. Do not drive.",
+   "Do not press on the belly. Do not eat or drink."
+  ],
+  "not_yet": [
+   "surgery"
+  ]
+ },
+ "nv_sacral_low": {
+  "watch": [
+   "new numbness between the legs or when you wipe: call 911",
+   "new trouble peeing, or holding urine or stool: call 911",
+   "new weakness in both legs: call 911",
+   "saddle pain that sitting brings on"
+  ],
+  "first": [
+   "New numbness between the legs, new trouble peeing or holding it, or weak legs: call 911 or go to emergency now.",
+   "If none of that is new, see a doctor within days and ask about a scan of the sacrum.",
+   "Sit less, use a soft cushion, and do not strain on the toilet."
+  ],
+  "not_yet": [
+   "pelvicfloor",
+   "teach",
+   "injection"
+  ],
+  "why": "The lowest nerves of the spine, which feel the saddle area, are irritated, sometimes by a fluid pocket in the sacrum. New numbness between the legs, or new trouble with the bladder or bowels, is an emergency.",
+  "note": "Text said hospital the same day; the safety lists say emergency for these signs, so the text now says that too."
+ },
+ "nv_cauda": {
+  "watch": [
+   "numbness between the legs or when you wipe",
+   "new trouble starting to pee, or not feeling it",
+   "leaking urine or stool that is new",
+   "both legs that get weak or numb, with back pain",
+   "new numbness during sex"
+  ],
+  "first": [
+   "Call 911 or go to emergency now, day or night. Hours matter.",
+   "Say it plainly: numb between the legs, and trouble with the bladder or bowels. Ask for a scan today.",
+   "Do not drive yourself, and no hands-on back treatment.",
+   "Do not eat or drink, in case an operation is needed."
+  ],
+  "not_yet": [
+   "surgery"
+  ],
+  "why": "A large disc bulge or something else presses on the nerves to the bladder, bowel and saddle area. An operation within a day or two gives the best chance to keep them working, so go to emergency at the first signs."
+ },
+ "nv_l5_drop": {
+  "today": 1,
+  "watch": [
+   "a foot that slaps or drags",
+   "a big toe that will not lift",
+   "no strength to walk on your heels",
+   "numbness between the legs, new trouble peeing or holding it, or both legs weak: call 911",
+   "leg pain that faded when the weakness came",
+   "a foot that went weak suddenly without back or leg pain, or an arm or a face that is weak too: call 911"
+  ],
+  "first": [
+   "See a doctor today: urgent care or emergency.",
+   "Numb between the legs, new trouble peeing or holding it, or both legs weak: call 911.",
+   "If the foot went weak suddenly without back or leg pain, or the arm or face is weak too, it can be a stroke: call 911.",
+   "Mind your step: firm shoes, and a hand on the rail."
+  ],
+  "not_yet": [
+   "strong_light",
+   "control",
+   "walk",
+   "watch",
+   "injection"
+  ],
+  "why": "The pinched back nerve no longer drives the muscles that lift the foot, so it slaps or trips. Sometimes the pain fades just when the weakness starts, and that is not a good sign. Have it seen the same day.",
+  "note": "Safety list for the back: a foot that drags is today. nv_fibular should be the same."
+ },
+ "lb_sacral_stress": {
+  "urgent": 2,
+  "watch": [
+   "deep pain at the base of the back that running brings on",
+   "more running than usual in the last weeks",
+   "missed periods, or eating too little",
+   "a leg you suddenly cannot stand on: go to emergency now",
+   "a limp, or pain that now comes with walking too"
+  ],
+  "first": [
+   "Stop running and jumping today.",
+   "See a doctor within days and ask about an MRI. X-rays often miss it.",
+   "If walking hurts, take weight off with crutches.",
+   "If you suddenly cannot stand on that leg, go to emergency now."
+  ],
+  "not_yet": [
+   "load_plan",
+   "strong_slow"
+  ],
+  "note": "Raised from 1 to 2, like the other stress cracks."
+ },
+ "lb_spondylolysis": {
+  "urgent": 2,
+  "watch": [
+   "a young athlete with back pain on one spot beside the spine",
+   "pain when leaning back",
+   "sport with many back bends, serves or turns",
+   "weak or numb legs, or new trouble with peeing: call 911"
+  ],
+  "first": [
+   "Stop the sport that brings it on today. No back bends.",
+   "See a doctor within days and ask about a scan. A normal X-ray can miss it.",
+   "Weak or numb legs, numb between the legs, or new trouble peeing: call 911."
+  ],
+  "not_yet": [
+   "load_plan",
+   "control",
+   "strong_slow",
+   "teach"
+  ],
+  "no_test": [
+   "Standing on one leg and leaning back hurts (a poor test)"
+  ],
+  "note": "Raised from 1 to 2, like the other stress cracks. The page forbids back bends, so its own home check goes too."
+ }
+}

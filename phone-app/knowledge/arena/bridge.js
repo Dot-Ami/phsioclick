@@ -5,19 +5,51 @@ const ONE = { 'onset.load': ['on.load'], 'onset.gradual': ['on.gradual'], 'onset
   'worse.overhead': ['wo.overhead'], 'worse.press': ['wo.push'], 'worse.lying': ['wo.lieonit'], 'worse.across': ['wo.across'], 'worse.behind': ['wo.behind'], 'worse.all': ['wo.everything'], 'worse.neck': ['wo.turnneck'], 'worse.none': ['wo.nothing'], 'worse.up': ['wo.lookup'], 'worse.lift': ['wo.lift'], 'worse.sleep': ['on.woke'], 'worse.bend': ['wo.bend'], 'worse.arch': ['wo.arch'], 'worse.squat': ['wo.squat'], 'worse.sprint': ['wo.sprint'], 'worse.socks': ['wo.socks'], 'worse.hinge': ['wo.bend'], 'worse.jump': ['wo.jump'], 'worse.run': ['wo.run'], 'worse.straight': ['wo.straightknee'], 'worse.first': ['wo.firststeps'], 'worse.uneven': ['wo.uneven'], 'worse.stand': ['wo.stand'], 'worse.grip': ['wo.grip'], 'worse.type': ['wo.type'], 'worse.stretch': ['si.stretchhurt'], 'worse.breath': ['wo.breath'], 'worse.situp': ['wo.situp'], 'worse.cough': ['wo.cough'] };
 const BY = { 'worse.turn': { neck: ['wo.turnneck'], upback: ['wo.twisttrunk'] }, 'worse.desk': { neck: ['on.posture', 'wo.lookdown'], upback: ['wo.sit'] }, 'worse.sit': { knee: ['wo.bentsit'], any: ['wo.sit'] }, 'worse.walk': { back: ['wo.stand', 'wo.walk'], any: ['wo.walk'] }, 'worse.morning': { back: ['wo.risechair'], any: [] }, 'worse.stairs': { hip: ['wo.stairsup', 'wo.oneleg'], any: ['wo.stairsup', 'wo.stairsdown'] }, 'worse.twist': { knee: ['wo.pivot'], arm: ['wo.twistlid'], any: ['wo.twisttrunk'] }, 'where.far': { shoulder: ['sp.belowelbow'], neck: ['sp.belowelbow'], arm: ['sp.belowelbow'], any: ['sp.belowknee'] } };
 const FEEL = { Aches: ['fe.ache'], Sharp: ['fe.sharp'], Tight: ['fe.tight'], Weak: ['fe.weak'], Stiff: ['fe.stiff'], 'Sore spot or knot': ['fe.knot'], 'Tingling or numb': ['fe.tingle'], 'Clicks or catches': ['fe.click'], Tired: ['fe.heavy'] };
+const low = s => String(s).toLowerCase(), FEELS = Object.fromEntries(Object.entries(FEEL).map(([k, v]) => [low(k), v])); // the app keeps them in small letters
 // answers that name a place more exactly than the tap did
 const SPOT = { 'where.sitbone': 'sitbone', 'where.below': 'kneebelow', 'where.outer': 'kneeout', 'where.sole': 'heel', 'where.heelback': 'achilles', 'where.shin': 'tibialis', 'where.top': 'foottop', 'where.ball': 'ballfoot' };
 const NOPE = { 'puffy.no': ['si.swell', 'fe.catch'], 'short.same': ['si.short'], 'rest.no': ['ti.night'], 'morning.fine': ['ti.mornshort', 'ti.mornlong'], 'helped.full': ['si.stuck'], 'helped.free': ['si.stuck'], 'onbone.soft': ['si.bony'], 'settle.fast': ['ti.nextday'] };
+// Answers and home tests that ask for a sign of the list in other words. They only go one way: a yes to the sign is not a yes to them, so they are not in the way back below.
+const ALSO = { 'which.neck': ['wo.turnneck'], 'which.still': ['wo.sit'], 'step.yes': ['sp.groin'], 't.arm_raise.hurts': ['wo.overhead'], 't.arm_raise.less': ['si.short'], 't.arm_turnout.less': ['si.short'], 't.neck_turn.less': ['si.short'], 't.neck_turn.arm': ['wo.turnneck', 'sp.belowelbow'], 't.one_leg.hurts': ['wo.oneleg'], 'hand.numb': ['si.numbpatch'], 'hand.weak': ['fe.weak'] };
+const ALSONOT = { 'step.no': ['sp.groin'], 't.arm_raise.same': ['wo.overhead', 'si.short'], 't.arm_turnout.same': ['si.short'], 't.neck_turn.same': ['si.short'], 't.one_leg.ok': ['wo.oneleg'] };
+const also = (c, k) => ALSO[k] || (k === 'hand.far' ? R(c, BY['where.far']) : []);
 const say = (c, k) => ONE[k] || (BY[k] ? R(c, BY[k]) : []);
+// ---------- the way back ----------
+// The same answer in the words of the normal questions: { clue of the list: { region or any: [[question, answer], ...] } }. Made from the tables above, read the other way round, plus the signs that the list names more finely.
+// A clue that is not in here has no twin: a yes to it changes the scoring and nothing else.
+const NOTBACK = /^(ti\.(new|weeks|long)|on\.(woke|posture)|wo\.(nothing|risechair|oneleg))$/, LIKE = {}, put = (x, r, q) => { if (!NOTBACK.test(x)) ((LIKE[x] ||= {})[r] ||= []).push(q.split(/\.(.*)/).slice(0, 2)); };
+for (const [q, l] of Object.entries(ONE)) for (const x of l) put(x, 'any', q); for (const [q, m] of Object.entries(BY)) for (const r in m) for (const x of m[r]) put(x, r, q); for (const [f, l] of Object.entries(FEEL)) for (const x of l) put(x, 'any', 'feel.' + low(f));
+const TRUNK = ['back', 'hip', 'thigh'], TOP = ['neck', 'shoulder'], more = (l, q, rs = ['any']) => { for (const x of l) for (const r of rs) put(x, r, q); };
+more(['fe.tingle', 'fe.numb'], 'feel.tingling or numb'); more(['sp.belowknee', 'sp.shin', 'sp.calf', 'sp.footouter', 'sp.foottop'], 'where.far', TRUNK); more(['sp.belowelbow', 'sp.thumbside', 'sp.middle', 'sp.littleside', 'sp.wholehand'], 'where.far', TOP);
+more(['si.bony', 'si.heelsqueeze'], 'where.finger'); more(['si.heelsqueeze'], 'onbone.bone'); more(['si.stuck'], 'puffy.lock', ['knee']); more(['si.swellfast', 'si.swellslow'], 'puffy.puffy'); more(['ti.nightturn', 'ti.constant'], 'rest.some'); more(['ti.back'], 'settle.hours');
+// Signs a hands-on check would find. They count like that check: [kind of sign, what was done, what it showed, only in these regions].
+const HAND = {
+  'fe.electric': ['far', 'How it feels', 'like electric shocks or shooting'], 'si.numbpatch': ['numb', 'The skin', 'a patch of it feels dull'], 'si.legraise': ['far', 'Lifting the straight leg', 'it brings the leg pain'], 'si.slump': ['far', 'Slumping with the leg straight', 'it brings it on'], 'si.necktilt': ['far', 'Tilting my neck to the sore side', 'it brings the arm pain'], 'si.tapnerve': ['far', 'Tapping a spot', 'it sends a tingle'], 'si.wristflex': ['far', 'Bending my wrists for a minute', 'it brings the tingling'],
+  'si.wkfootup': ['weak', 'Lifting the foot', 'it is weak'], 'si.wkbigtoe': ['weak', 'Lifting the big toe', 'it is weak'], 'si.wkwrist': ['weak', 'Lifting the wrist or fingers', 'it is weak'], 'si.wkspread': ['weak', 'Spreading my fingers', 'it is weak'],
+  ...Object.fromEntries([['sp.belowelbow', 'past my elbow'], ['sp.thumbside', 'to my thumb and first finger'], ['sp.middle', 'to my middle finger'], ['sp.littleside', 'to my ring and little finger'], ['sp.wholehand', 'into my whole hand']].map(([k, t]) => [k, ['far', 'How far it goes', t, ['upback']]])),
+  // a sore joint or tendon can make these weak too, so they only speak of a nerve when the trouble sits at the spine
+  ...Object.fromEntries([['si.wkshoulder', 'Lifting my arm out to the side'], ['si.wkbiceps', 'Bending the elbow'], ['si.wktriceps', 'Straightening the elbow'], ['si.wkgrip', 'My grip'], ['si.wkpinch', 'My pinch'], ['si.wkturnout', 'Turning the forearm outward']].map(([k, n]) => [k, ['weak', n, 'it is weak', ['neck', 'upback']]])), ...Object.fromEntries([['si.wkhipflex', 'Lifting my knee up'], ['si.wkquad', 'Straightening the knee'], ['si.wkham', 'Pulling the heel back'], ['si.wkheelraise', 'A heel raise on that side'], ['si.wkhipside', 'Standing on that leg']].map(([k, n]) => [k, ['weak', n, 'it is weak', ['back']]])) };
+// Has the normal question that asks the same been answered? The same choice was on offer then, so asking it again in other words tells nothing. A finer sign stays open when the wider one was a yes.
+const ORDER = { settle: ['fast', 'hours', 'next'], rest: ['no', 'some', 'most'] }, WITH = { 'onset.gradual': ['on.fall', 'on.twist', 'on.lift', 'on.sprint', 'on.pop', 'on.stretchhard'], 'rest.no': ['ti.nightturn', 'ti.constant'], 'puffy.no': ['si.swellfast', 'si.swellslow'], 'settle.fast': ['ti.constant'] };
+function settled(c, k, offers, blank) {
+  const got = q => q === 'feel' ? (c.feel || []).filter(f => f !== 'not sure') : [].concat(c.a?.[q] ?? []).filter(v => !blank(v)); for (const q in WITH) { const [a, v] = q.split('.'); if (WITH[q].includes(k) && got(a).includes(v)) return true; }
+  for (const [q, v] of like(c, k)) {
+    const l = got(q); if (!l.length || q !== 'short' && !offers(c, q, v)) continue; if (q === 'feel' ? (FEELS[v] || []).includes(k) : say(c, q + '.' + v).includes(k)) { if (k === 'fe.catch' && l[0] === 'puffy') continue; return true; }
+    if (l.includes(v) || q === 'where' && v === 'finger' || q === 'onbone') continue; if (!ORDER[q] || ORDER[q].indexOf(v) > ORDER[q].indexOf(l[0])) return true;
+  }
+  return false;
+}
+const like = (c, k) => { const m = LIKE[k]; return m ? [...(m[c.region] || []), ...(m.any || [])] : []; }, hand = (c, k) => { const x = HAND[k]; return x && (!x[3] || x[3].includes(c.region)) ? x : null; };
 // opts(c, key): every choice the app offered for that question, so the ones left out count as a soft no
 function read(c, clues, o = {}) {
   const yes = new Set(), no = new Set(), soft = new Set(), where = {}, who = new Set(o.who || []); for (const z of c.zones?.length ? c.zones : c.parts || []) where[z.split('|')[0]] = 1; // a tapped place is written as place|side
   const spot = o.spot || c.spot; if (spot) { delete where[o.base]; where[spot] = 1; } // the finer spot stands in for the wide place around it
   for (const k of clues) { for (const x of say(c, k)) yes.add(x); if (SPOT[k]) where[SPOT[k]] = 1; for (const x of NOPE[k] || []) no.add(x); }
-  for (const f of c.feel || []) for (const x of FEEL[f] || []) yes.add(x);
+  for (const k of clues) { for (const x of also(c, k)) yes.add(x); for (const x of ALSONOT[k] || []) no.add(x); }
+  for (const f of c.feel || []) for (const x of FEELS[low(f)] || []) yes.add(x);
   if (c.side === 'both') yes.add('sp.both'); for (const q of ['worse']) if ((c.a?.[q] || []).length && o.opts) for (const v of o.opts(c, q)) if (!clues.has(q + '.' + v)) for (const x of say(c, q + '.' + v)) if (!yes.has(x) && !no.has(x)) soft.add(x);
   for (const [k, v] of Object.entries(c.found || {})) { (v ? yes : no).add(k); (v ? no : yes).delete(k); soft.delete(k); }
   return { where, yes: [...yes].filter(k => !k.startsWith('wh.')), no: [...no].filter(k => !yes.has(k)), soft: [...soft].filter(k => !yes.has(k) && !no.has(k)), who: [...who, ...[...yes].filter(k => k.startsWith('wh.'))], age: o.age, ageKey: o.ageKey, sex: o.sex, asked: c.asked2 || [] };
 }
-const api = { read, ONE, BY, FEEL, SPOT, say }; if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.BRIDGE = api;
+const api = { read, ONE, BY, FEEL, SPOT, LIKE, HAND, say, like, hand, settled }; if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.BRIDGE = api;
 })(typeof window !== 'undefined' ? window : globalThis);

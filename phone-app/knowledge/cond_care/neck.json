@@ -1,0 +1,517 @@
+{
+ "nv_syrinx": {
+  "watch": [
+   "hands that no longer feel hot, cold or a cut",
+   "hands that get thin or weak",
+   "clumsy hands, or a stiff or unsteady walk that gets worse: be seen today",
+   "weak legs, or new trouble with the bladder or bowels: go to emergency now",
+   "neck pain or a headache each time you cough"
+  ],
+  "first": [
+   "Weak legs, or new trouble peeing: call 911 or go to emergency now.",
+   "Clumsy hands or an unsteady walk that is getting worse: be seen today.",
+   "Otherwise see a doctor within days.",
+   "No neck cracking and no heavy straining. Take care with hot pans and hot water."
+  ],
+  "not_yet": [
+   "strong_light",
+   "teach",
+   "watch"
+  ]
+ },
+ "nk_whip_nerve": {
+  "urgent": 3,
+  "watch": [
+   "tingling, numbness or weakness in an arm or leg since a crash, a fall or a blow",
+   "a neck that will not turn halfway to each side since the accident",
+   "a very sore bone in the middle of the neck since the accident",
+   "odd feelings in both arms or in a leg since the accident"
+  ],
+  "first": [
+   "Hurt in the last few days, and no doctor has checked your neck: call 911. Keep your head and neck still.",
+   "Do not turn the neck to test it, and do not drive.",
+   "Neck already checked? See a doctor within days, and today if the arm gets weaker or more numb."
+  ],
+  "not_yet": [
+   "doctor",
+   "teach",
+   "range",
+   "nerve_glide",
+   "strong_light",
+   "medicine",
+   "brace",
+   "surgery"
+  ],
+  "no_test": [
+   "Clearly less range than the other side",
+   "Tilting my neck to the sore side brings the arm pain"
+  ],
+  "why": "After the jolt, a nerve in the neck is pinched or swollen, so the arm tingles or feels weak. A broken neck bone can do the same. A fresh injury with these signs needs a hospital check now, before anyone moves or trains the neck.",
+  "note": "Was 2. The neck list says emergency for a fresh knock with tingling arms or legs, and the Canadian C-spine rule wants a scan for tingling. For an injury that was already checked it is within days, and the third line says so. This record has no emergency way in helps: please add emergency (0.9), or nothing is left under what helps now."
+ },
+ "nk_thyroid": {
+  "watch": [
+   "a very sore spot low at the front of the neck",
+   "a cold or another virus in the past weeks",
+   "a heart that races or skips at rest, a high fever, or red, hot skin over the sore spot: be seen today",
+   "trouble breathing, too sore to swallow your spit, chest pain or fainting: call 911",
+   "feeling shaky and sweaty, and losing weight"
+  ],
+  "first": [
+   "Trouble breathing, too sore to swallow your spit, chest pain or fainting: call 911.",
+   "A heart that races or skips at rest, a high fever, or red, hot skin over it: be seen today.",
+   "Otherwise see a doctor within days and ask for a thyroid blood test.",
+   "Do not press or rub the front of the neck. No hard training until then."
+  ],
+  "not_yet": [
+   "watch"
+  ],
+  "note": "A racing heart at rest is today, the same as on gb_highthyroid."
+ },
+ "nk_cord_slow": {
+  "today": 1,
+  "watch": [
+   "clumsy hands, like trouble with buttons or keys",
+   "an unsteady or stiff walk",
+   "electric shocks down the back when you bend your neck",
+   "arms or legs that got weak within days, or new trouble peeing or holding it: go to emergency now",
+   "numb hands on both sides together with stiff or heavy legs"
+  ],
+  "first": [
+   "Arms or legs that got weak within days, or new trouble peeing or holding it: call 911 or go to emergency now.",
+   "Otherwise be seen today. No clinic open? Call 811.",
+   "Say: my hands are clumsy and my walk is unsteady, please check my spinal cord.",
+   "No neck cracking, no pulling on the neck, no contact sport and no headstands."
+  ],
+  "not_yet": [
+   "control",
+   "strong_light"
+  ],
+  "why": "Worn discs and thick ligaments narrow the tunnel for the spinal cord. Clumsy hands and unsteady legs matter more than pain here. Lost function may not come back, so be checked today.",
+  "note": "The neck list says today for clumsy hands, an unsteady walk or shocks down the back. nk_cord_slow and nv_myelopathy are the same illness and now have the same words. If a slow course over months should be within days, change the list and both pages together."
+ },
+ "nv_myelopathy": {
+  "today": 1,
+  "watch": [
+   "clumsy hands, like trouble with buttons or keys",
+   "an unsteady or stiff walk",
+   "electric shocks down the back when you bend your neck",
+   "arms or legs that got weak within days, or new trouble peeing or holding it: go to emergency now",
+   "numb hands on both sides together with stiff or heavy legs"
+  ],
+  "first": [
+   "Arms or legs that got weak within days, or new trouble peeing or holding it: call 911 or go to emergency now.",
+   "Otherwise be seen today. No clinic open? Call 811.",
+   "Say: my hands are clumsy and my walk is unsteady, please check my spinal cord.",
+   "No neck cracking, no pulling on the neck, no contact sport and no headstands."
+  ],
+  "not_yet": [
+   "control",
+   "strong_light"
+  ],
+  "why": "The spinal cord has too little room in the neck, so hands get clumsy and walking gets unsteady, often with little pain. It can get worse in steps, so be checked today. A scan and a specialist come next.",
+  "note": "The neck list says today for clumsy hands, an unsteady walk or shocks down the back. nk_cord_slow and nv_myelopathy are the same illness and now have the same words. If a slow course over months should be within days, change the list and both pages together."
+ },
+ "nk_cord_sudden": {
+  "watch": [
+   "arms or legs that got weak within hours or days",
+   "skin that went numb from the neck or chest down",
+   "clumsy hands and unsteady legs that came on fast",
+   "new trouble peeing or holding it, together with neck pain",
+   "weak, numb or burning arms after a fall or a blow"
+  ],
+  "first": [
+   "Call 911. Say that the arms or legs got weak and it may be the spinal cord.",
+   "Lie still. Keep the head and neck just as they are.",
+   "Let nobody move, massage or treat the neck.",
+   "Do not eat, drink or drive."
+  ],
+  "not_yet": [
+   "surgery"
+  ],
+  "no_test": [
+   "Clearly less range than the other side"
+  ]
+ },
+ "nv_cord_centre": {
+  "watch": [
+   "weak, numb or burning hands since a fall or a blow",
+   "arms that are weaker than the legs since a fall",
+   "trouble walking or peeing since a fall or a blow",
+   "a weak grip after a fall that threw the head back"
+  ],
+  "first": [
+   "Call 911. Say that the arms or legs got weak and it may be the spinal cord.",
+   "Lie still. Keep the head and neck just as they are.",
+   "Let nobody move, massage or treat the neck.",
+   "Do not eat, drink or drive."
+  ],
+  "not_yet": [
+   "surgery",
+   "protect",
+   "control",
+   "strong_light"
+  ],
+  "no_test": [
+   "Clearly less range than the other side"
+  ]
+ },
+ "nk_fracture": {
+  "watch": [
+   "neck pain after a fast crash, a dive, a hard blow or a fall from a height",
+   "neck pain after any fall at age 65 or over",
+   "tingling or weakness in the arms or legs since an accident",
+   "a neck that will not turn halfway to each side since an accident",
+   "a very sore bone in the middle of the neck since an accident"
+  ],
+  "first": [
+   "Call 911. Stay where you are, and keep the head and neck still.",
+   "If someone is with you, they can hold your head still with both hands.",
+   "Do not turn the neck to test it. Leave a helmet on.",
+   "Do not eat, drink or drive."
+  ],
+  "not_yet": [
+   "brace",
+   "protect",
+   "surgery",
+   "painkill"
+  ],
+  "no_test": [
+   "Canadian C-spine rule: high-risk accident or age 65 plus, or unable to turn the head 45 degrees both ways",
+   "Clearly less range than the other side",
+   "It stops at the same place even when someone else moves it"
+  ],
+  "note": "The C-spine rule asks to turn the head. That is for trained people only, after other checks."
+ },
+ "nk_fracture_old": {
+  "watch": [
+   "new neck pain after any fall at age 65 or over",
+   "neck pain after a fall, with blood thinners or thin bones",
+   "a head that you want to hold up with your hands since a fall",
+   "tingling or weakness in the arms or legs since a fall",
+   "pain high in the neck, just under the skull, since a fall"
+  ],
+  "first": [
+   "Call 911, even after a small fall at home.",
+   "Stay still, and do not turn or bend the head.",
+   "Let the ambulance crew move you.",
+   "Tell them if you take blood thinners or have thin bones."
+  ],
+  "not_yet": [
+   "brace",
+   "surgery",
+   "protect",
+   "painkill"
+  ],
+  "no_test": [
+   "Canadian C-spine rule: age 65 plus with a fall and neck pain always needs a scan",
+   "Clearly less range than the other side",
+   "It stops at the same place even when someone else moves it"
+  ],
+  "why": "In older people a simple fall at home can break the peg of the second neck bone. New neck pain after a fall at this age needs an ambulance and a scan now."
+ },
+ "nk_carotid_tear": {
+  "watch": [
+   "sudden, strong pain on one side of the neck, face or head, unlike any before",
+   "a drooping eyelid or a smaller pupil on that side",
+   "a drooping face, or a weak or numb arm or leg",
+   "trouble speaking or seeing, even if it has passed",
+   "a strange new neck pain or headache in the days after a neck twist, a crash or neck treatment"
+  ],
+  "first": [
+   "Call 911, even if the signs have passed.",
+   "Say that you worry about a tear in a neck artery, and when it began.",
+   "Sit or lie still. No neck movements and no massage.",
+   "Do not drive."
+  ],
+  "not_yet": [
+   "medicine"
+  ],
+  "why": "The inner wall of a neck artery can tear, often without a big accident. A new, one-sided pain in the front of the neck, face or head, unlike any before, can be the only warning before a stroke. Call 911."
+ },
+ "nk_vertebral_tear": {
+  "watch": [
+   "sudden, strong pain at the back of the neck or head, unlike any before",
+   "new spinning, double vision or trouble walking",
+   "slurred speech or trouble swallowing",
+   "one side of the face or body that feels numb",
+   "a strange new neck pain or headache in the days after a neck twist, a crash or neck treatment"
+  ],
+  "first": [
+   "Call 911, even if the signs have passed.",
+   "Say that you worry about a tear in a neck artery, and when it began.",
+   "Sit or lie still. Do not turn or tip the head to test for dizziness.",
+   "Do not drive."
+  ],
+  "not_yet": [
+   "medicine"
+  ],
+  "no_test": [
+   "Clearly less range than the other side"
+  ],
+  "why": "A tear in the artery at the back of the neck can feel like a bad stiff neck, but it is sudden and unlike any pain you had before. It can lead to a stroke. Dizziness, double vision or unsteady legs can be the first signs of one. Call 911."
+ },
+ "nk_infection": {
+  "watch": [
+   "fever or chills with neck pain that keeps growing, day and night",
+   "an arm or leg that gets weak or numb, with a fever or growing neck pain",
+   "growing neck pain after an infection, an operation or needle use",
+   "growing neck pain with diabetes or weak defences, also at rest",
+   "neck pain that no position eases, and you feel ill"
+  ],
+  "first": [
+   "Go to emergency now. A weak arm or leg, confused, or a stiff neck with a fever and a bad headache: call 911.",
+   "Say: neck pain with fever, maybe an infection in the spine.",
+   "Take no leftover antibiotics. The blood has to be tested first.",
+   "No massage, heat, stretching or exercise."
+  ],
+  "not_yet": [
+   "medicine",
+   "surgery"
+  ]
+ },
+ "nk_cancer": {
+  "today": 1,
+  "watch": [
+   "new neck pain, and cancer now or in the past",
+   "pain that grows week by week, also at rest",
+   "night pain that no position eases",
+   "weak, numb or unsteady arms or legs, or new trouble peeing: go to emergency now",
+   "neck pain with weight loss that you cannot explain"
+  ],
+  "first": [
+   "Weak, numb or unsteady arms or legs, or new trouble peeing: call 911 or go to emergency now.",
+   "Cancer now or before: call your cancer team or a doctor today and tell them about this pain.",
+   "Never had cancer? See a doctor within days.",
+   "No neck cracking, no pulling and no heavy lifts until a scan."
+  ],
+  "not_yet": [
+   "strong_light",
+   "brace"
+  ],
+  "why": "Cancer cells can settle in a neck bone. New neck pain after a cancer needs a call to your cancer team or a doctor today. Pain that grows week by week, wakes you at night and does not care how you move needs a scan soon.",
+  "note": "Same speed and words as lb_tumour and up_tumour. The spine lists say today for cancer plus new pain."
+ },
+ "nk_lump": {
+  "watch": [
+   "a lump that has stayed for more than 3 weeks",
+   "a hard lump that hardly moves",
+   "a lump that keeps growing",
+   "trouble breathing or swallowing: call 911",
+   "a hoarse voice that stays",
+   "night sweats or weight loss that you cannot explain"
+  ],
+  "first": [
+   "Trouble breathing or swallowing: call 911 or go to emergency now.",
+   "Otherwise see a doctor within days, even if it does not hurt.",
+   "Do not squeeze or massage the lump.",
+   "Ask if you need an ultrasound or an ear, nose and throat doctor."
+  ]
+ },
+ "nk_upper_loose": {
+  "watch": [
+   "neck pain with rheumatoid arthritis, Down syndrome or an old neck injury",
+   "electric shocks down the back or arms when you bend the neck: be seen today",
+   "clumsy hands or unsteady legs: be seen today",
+   "weak or numb arms or legs, or new trouble peeing: call 911",
+   "a head that feels loose or too heavy to hold up",
+   "double vision or feeling faint when you bend the neck: be seen today"
+  ],
+  "first": [
+   "Weak or numb arms or legs, or new trouble peeing: call 911.",
+   "Shocks down the back, clumsy hands, unsteady legs, or double vision when you bend the neck: be seen today.",
+   "Otherwise see a doctor within days, before any neck treatment.",
+   "No neck cracking, no hard stretches and no loose-neck tests at home."
+  ],
+  "not_yet": [
+   "hold",
+   "control",
+   "brace"
+  ]
+ },
+ "nk_longus_calc": {
+  "today": 1,
+  "watch": [
+   "strong pain in the neck or throat when you swallow",
+   "a neck that locked within a day or two, and now swallowing hurts",
+   "fever or chills with the stiff neck: go to emergency now",
+   "drooling, a muffled voice or trouble breathing: call 911",
+   "a sore throat and a neck that will not turn or bend back",
+   "a bad headache or confusion with the fever and the stiff neck: call 911"
+  ],
+  "first": [
+   "Trouble breathing, drooling, or fever with a stiff neck and a bad headache: call 911.",
+   "A fever with the stiff neck: go to emergency now. Otherwise be seen today. An infection deep in the throat can feel the same.",
+   "Until then rest the neck. No stretching, massage or neck cracking."
+  ],
+  "not_yet": [
+   "watch"
+  ],
+  "why": "A small chalk spot in a deep front neck muscle dissolves and causes a hot flare. Swallowing hurts and the neck locks. An infection can look the same, so be checked today. If it is the chalk, it settles in about two weeks.",
+  "note": "Was within days. Pain on swallowing plus a locked neck has to be told apart from an abscess behind the throat the same day."
+ },
+ "nk_crowned": {
+  "today": 1,
+  "watch": [
+   "sudden, strong pain at the top of the neck that came within a day or two",
+   "a neck that hardly turns, together with a fever or chills: go to emergency now",
+   "a very sore neck, and earlier attacks of hot, swollen joints",
+   "a fever with a stiff neck and a bad headache, confusion or sleepiness: call 911",
+   "new neck pain with a fever after age 60",
+   "spinning, double vision, weakness or trouble speaking with the pain: call 911"
+  ],
+  "first": [
+   "Fever with a stiff neck and a bad headache, confusion or sleepiness: call 911. It can be an infection around the brain.",
+   "Spinning, double vision, weakness or trouble speaking with the pain: call 911.",
+   "A neck that hardly turns, with a fever or chills: go to emergency now. Otherwise be seen today.",
+   "Do not stretch the neck, and let nobody crack it."
+  ],
+  "why": "Calcium crystals flare up around the top neck joint, like gout. It brings sudden neck pain and often fever, so it is easily mistaken for meningitis. See a doctor today.",
+  "note": "The text said within a day."
+ },
+ "nk_child_lock": {
+  "today": 1,
+  "watch": [
+   "a head that is stuck, turned and tilted to one side",
+   "a stuck neck after a cold, a sore throat or a throat operation",
+   "a child who holds the head and cries when it is moved",
+   "a fall or a knock just before, or weak or clumsy arms or legs: call 911",
+   "a tilted head that is not better after a day",
+   "a fever with the stuck neck, or trouble swallowing: go to emergency now",
+   "trouble breathing or drooling: call 911"
+  ],
+  "first": [
+   "After a fall or a knock, or with weak arms or legs: keep the child still and call 911.",
+   "Trouble breathing or drooling: call 911. A fever with the stuck neck: go to emergency now.",
+   "Otherwise have the child seen today.",
+   "Never turn the head back by force. No massage and no neck cracking."
+  ],
+  "not_yet": [
+   "traction",
+   "brace",
+   "heat"
+  ],
+  "no_test": [
+   "It stops at the same place even when someone else moves it",
+   "Clearly less range than the other side"
+  ],
+  "why": "After a cold, an ear or throat operation or a tumble, the top two neck bones can stay stuck in a turned position. Have the child seen today: caught early, simple treatment usually works."
+ },
+ "nv_t1_root": {
+  "watch": [
+   "arm or shoulder blade pain that grows, worst at night",
+   "a hand that gets weaker or thinner: be seen today",
+   "a drooping eyelid or a smaller pupil that came on slowly: be seen today",
+   "trouble breathing, a swollen face, or an eyelid that drooped suddenly with neck pain: call 911",
+   "many years of smoking",
+   "weight loss or a cough that stays"
+  ],
+  "first": [
+   "Trouble breathing, a swollen face, or an eyelid that drooped suddenly with new neck pain: call 911.",
+   "An eyelid that slowly droops, or a hand that gets weaker: be seen today.",
+   "Otherwise see a doctor within days and ask for a chest X-ray.",
+   "No neck, rib or shoulder cracking until a scan is done."
+  ],
+  "not_yet": [
+   "range",
+   "strong_light"
+  ],
+  "note": "Same words as gb_pancoast. A swollen face can be a blocked chest vein: 911, as on gb_lymphoma."
+ },
+ "gb_lymphoma": {
+  "watch": [
+   "a firm, painless lump for more than 3 weeks",
+   "night sweats that soak the bed",
+   "weight loss that you cannot explain",
+   "trouble breathing, a swollen face or feeling faint: call 911",
+   "fevers that come and go without a cold",
+   "lumps in the neck, armpit or groin"
+  ],
+  "first": [
+   "Trouble breathing, a swollen face or feeling faint: call 911.",
+   "Otherwise see a doctor within days, even if nothing hurts.",
+   "Do not press or massage the lump."
+  ],
+  "not_yet": [
+   "aerobic"
+  ]
+ },
+ "nk_whip_new": {
+  "urgent": 2,
+  "watch": [
+   "a fast crash, a dive or a fall from a height: call 911",
+   "age 65 or over when it happened: call 911",
+   "tingling or weakness in an arm or leg: call 911",
+   "a head that hardly turns to one side, or a very sore bone in the middle of the neck: call 911",
+   "very sleepy, confused, throwing up or a bad headache since the crash: call 911"
+  ],
+  "first": [
+   "A fast crash, age 65 or over, tingling, a very sore neck bone, or a head that hardly turns: keep still and call 911.",
+   "A bad headache, very sleepy, confused or throwing up since the crash: call 911.",
+   "Otherwise have your neck checked in the next few days.",
+   "After that check, moving gently helps more than rest or a collar."
+  ],
+  "not_yet": [
+   "range",
+   "strong_light",
+   "load_plan",
+   "mobil_hands",
+   "teach",
+   "manip"
+  ],
+  "no_test": [
+   "Safety check after a crash (Canadian C-spine rule): can you turn your head 45 degrees both ways, no high-risk facts"
+  ],
+  "why": "The head was thrown back and forth and the soft parts of the neck were strained. Have the neck checked within days. After that, moving gently does better than resting it.",
+  "note": "Was 0, fine at home. The neck list asks for an examination even after a slow crash, and an emergency check after a fast one. These signs replace the everyday ones of fault B6."
+ },
+ "nv_stinger": {
+  "urgent": 2,
+  "watch": [
+   "burning, tingling or weakness in both arms or in a leg: call 911",
+   "neck pain, or a neck that will not turn: call 911",
+   "weakness that is still there after some minutes: call 911",
+   "passing out, or a growing headache after the hit: call 911"
+  ],
+  "first": [
+   "Both arms or a leg, neck pain, passing out, or weakness that stays: keep the neck still and call 911.",
+   "All gone within minutes? Stop the sport for today.",
+   "See a doctor within days, before you play again.",
+   "Do not stretch or crack the neck."
+  ],
+  "not_yet": [
+   "strong_slow",
+   "range",
+   "watch",
+   "teach"
+  ],
+  "no_test": [
+   "Tilting my neck to the sore side brings the arm pain"
+  ],
+  "why": "A hit pushed the head and shoulder apart, or bent the neck, and the arm nerves got a jolt. It mostly goes within minutes, but see a doctor within days, before you play again. Weakness that stays needs emergency care.",
+  "note": "Was 1. The neck list calls a fresh knock with tingling an emergency."
+ },
+ "nk_inflam": {
+  "urgent": 2,
+  "watch": [
+   "neck stiffness that lasts an hour or more in the morning",
+   "swollen fingers, toes or other joints",
+   "electric shocks down the back when you bend the neck: be seen today",
+   "weak or numb arms or legs, or new trouble peeing: call 911",
+   "clumsy hands or unsteady legs: be seen today",
+   "a red, painful eye: be seen today"
+  ],
+  "first": [
+   "Weak or numb arms or legs, or new trouble peeing: call 911.",
+   "Clumsy hands, shocks down the back, or a red, painful eye: be seen today.",
+   "Otherwise see a doctor within days and ask for blood tests.",
+   "No neck cracking."
+  ],
+  "not_yet": [
+   "strong_slow",
+   "aerobic",
+   "heat"
+  ],
+  "note": "Was 1. All pages on rheumatoid arthritis are now within days, and this neck can be loose at the top. up_axspa and lb_axspa stay 1."
+ }
+}

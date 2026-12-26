@@ -1,0 +1,4 @@
+// The reviewer's 200 sentences, fixed words only: node w10_fair.cjs [-v]. SITE=<app>
+const {lv,why}=require('./words9.cjs'),fs=require('fs'),D=process.env.LISTS||__dirname+'/unseen/',o=[],V=process.argv.includes('-v');
+const f=process.env.FILE;const L=f?fs.readFileSync(f,'utf8').trim().split('\n').map(l=>l.split('|')):[...fs.readFileSync(D+'worry.txt','utf8').trim().split('\n').map(l=>l.split('|')),...fs.readFileSync(D+'harmless.txt','utf8').trim().split('\n').map(t=>['-',t])];
+const c={};for(const [e,t] of L){const g=lv(t),k=e+' '+g;c[k]=(c[k]||0)+1;const ok=e==='911'?['emergency','crisis'].includes(g):e==='today'?['today','eating','emergency','crisis'].includes(g):g==='-';if(!ok||V)console.log(ok?'ok  ':g==='-'||g==='ask'?'MISS':'LOUD',e,g,'|',t,'|',why(t).slice(0,120))}console.log(JSON.stringify(c));
