@@ -1207,7 +1207,7 @@ function waysOf(m) {
   return { kit: [['Say what I have', () => GOALS.setup()]], drop: [open('Open my issues', 'issues'), open('Open my goals', 'goals'), open('Open my record', 'record')], swap: [plan ? open('Open the plan', 'routine', r.id) : open('Open my plans', 'today')], felt: [open('Open Today', 'today')], done: [open('Open Today', 'today')], skip: [open('Open Today', 'today')], when: [open('Open Today', 'today')], goal: [...(m.goals || []).filter(id => G[id]).map(id => [G[id].n, () => GOALS.about(G[id])]), ['See more goals', () => GOALS.pickGoal({ q: m.q || '' })]] }[m.k] || [];
 }
 const drawWay = (m, last) => m.done ? [] : [h('div', { class: 'card way' }, h('p', {}, m.text), h('div', { class: 'list' }, ...waysOf(m).map(([t, fn]) => h('button', { class: 'go alt', onclick: fn }, t))))];
-const UNREAD = 'If what you wrote is sudden, severe or scary, do not wait for me: call 911, or 811 for a nurse’s advice.';
+const UNREAD = 'If what you wrote is sudden, severe or scary, do not wait for me: call 911, or 811 for a nurse’s advice. If it is about hurting yourself or not wanting to live, call or text 988, day and night.';
 async function ask({ task, open, after, check, ear, next, warned } = {}) {
   if (busy) { if (busy.room === room) return; cutOff(); }
   // They may have gone to another chat by the time the answer is there. It still belongs to this one.

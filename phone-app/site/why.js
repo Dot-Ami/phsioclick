@@ -597,7 +597,7 @@ function goalRules(rec, goal, l, no) {
   return (id, v) => {
     B ||= bodyOf(rec, goal); const own = B.own.has(id), T = isTest(id), tough = v.hard > 1;
     // Under 18: bones and tendons still grow, and the tests and numbers are those of grown-ups.
-    if (B.young && (does(id, 'heavy', 'max') || root.KB?.tags?.[id]?.level > 2 || T && tough)) return no('You are under 18, so nothing heavy, and no tests of all you can do.', 'with a coach or physio next to you', 'young');
+    if (B.young && (does(id, 'heavy') || does(id, 'max') && !does(id, 'allout') || root.KB?.tags?.[id]?.level > 2 || T && tough)) return no('You are under 18, so nothing heavy, and no tests of all you can do.', 'with a coach or physio next to you', 'young');
     // Talk of weight, fat and food helps nobody who is pregnant, growing or was ill from it.
     if (B.light && does(id, 'body')) return no('I leave out measuring weight, fat and food for you.', '', 'body');
     // A pregnancy: falls, straining and pressure on the belly. Flat on the back the womb can press on the big vein, from the middle third on.
@@ -642,7 +642,7 @@ const HARSH = ['jar', 'fast', 'heavy', 'fall', 'hang', 'max'], loadsPart = (id, 
 const ALLOUT = /\ball out\b(?! (?:tests?|lifts?))|\bnothing (?:hard|that makes you breathe hard)\b|\bonly (?:easy|light|walks|gentle)\b|\bgentle things\b|\bhard runs\b/, breathless = (id, r) => !r.part?.length && (does(id, 'puff') && (r.no.has('sweat') || r.hard || ALLOUT.test(r.so || r.say)) || does(id, 'allout') && ['bp', 'eyes', 'kidney', 'organ'].includes(r.key) || does(id, 'snap') && r.no.has('fast') && r.no.has('brace'));
 function careNo(rec, goal, no, own1) {
   const R = root.HEALTH?.rules(rec) || []; if (!R.length) return () => null; const g = goal?.goal ? goal : null, C = careOf(g), own = ownOf(g);
-  return (id, v) => { for (const r of R) { if (r.first && !own1) continue; const harsh = does(id, ...HARSH), a = [...r.no].filter(k => !(id === 'walk' && ['sweat', 'long'].includes(k) && !r.no.has('stands')));
+  return (id, v) => { for (const r of R) { if (r.first && !own1) continue; if (r.hip && does(id, 'endhip')) return no('A split takes an artificial hip to its very end, where it can slip out. Ask your surgeon how far yours may go.', 'once your surgeon says so', 'care'); const harsh = does(id, ...HARSH), a = [...r.no].filter(k => !(id === 'walk' && ['sweat', 'long'].includes(k) && !r.no.has('stands')) && !(k === 'max' && r.key === 'teen' && does(id, 'allout')));
     if (own.has(id) && !harsh && r.weeks >= own.get(id) && (r.goal === g.goal || C?.op && (r.op?.includes(C.op) || r.birth && C.op === 'belly'))) continue;
     if ((a.length && does(id, ...a) || a.some(k => k.endsWith('+') && v.hard > 1 && does(id, k.slice(0, -1)))) && loadsPart(id, r.part) || r.way && v.way === r.way || r.hard && v.hard > r.hard || breathless(id, r) || r.hardpart && v.hard > r.hardpart && loadsPart(id, r.part)) return no(r.say, r.when, 'care'); } return null; };
 }

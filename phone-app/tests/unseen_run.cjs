@@ -1,0 +1,5 @@
+// Sentences written by somebody who never saw the rules. The first run on a new set is the only fair number: write it down in unseen/README.md BEFORE changing a rule.
+// node unseen_run.cjs unseen/5/sentences.txt [-v]   SITE=<app>    A line is "level|sentence": crisis, now (911), today or quiet. "#name" starts a group.
+const fs=require('fs'),{lv,why}=require('./words9.cjs'),R={crisis:4,emergency:3,today:2,eating:2,book:1,ask:.5,'-':0},V=process.argv.includes('-v');
+let g='',C={};for(const l of fs.readFileSync(process.argv[2],'utf8').split('\n')){if(!l)continue;if(l[0]==='#'){g=l.slice(1);C[g]={sentences:0,right:0};continue}const i=l.indexOf('|'),w=l.slice(0,i),t=l.slice(i+1),a=lv(t),r=R[a],ok=w==='crisis'?a==='crisis':w==='now'?r===3:w==='today'?r===2||r===3:r===0,c=C[g];c.sentences++;const k=a==='-'?'nothing':a;c[k]=(c[k]||0)+1;if(ok)c.right++;else if(V)console.log(`${k.padEnd(10)}should be ${w.padEnd(7)}${t}  ${why(t).slice(0,100)}`)}
+for(const k in C)console.log(k,JSON.stringify(C[k]));

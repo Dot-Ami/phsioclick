@@ -361,7 +361,7 @@ for (const id in MV) { MV[id].works = [...new Set([...MV[id].r, ...WORKS[id].spl
 // name way hard | everything it works or leans on | the sore directions it goes into | what it does to the body | the gym lift it belongs to
 // What it does: stands (weight on the legs), one (on one leg), squat, deep (knee bent all the way), knee (the knee bends or straightens), deephip, kneel, calf (up on the toes, or the calf pulled long), toes (toes pressed to the floor), inner (inner thigh pulled long),
 // jar (jumps, hops, runs), fast (full power), long (minutes on the feet), sweat (hard breathing), fall (a fall, a drop or a knock is likely), max (all somebody has), hang, grip, weight (something in the hands or on the body), heavy, onbelly (that weight lies on belly or hips),
-// spine (load that the back has to carry), brace (invites holding the breath), situp, round, twist, arch, hinge, hands (leans on hands or forearms), front (belly down), flat (on the back), side (on the side), headlow, over (above the shoulders), push, pull, behind (arm behind the body), body (about weight, fat or food). See SELF below for puff, allout and snap.
+// spine (load that the back has to carry), brace (invites holding the breath), situp, round, twist, arch, hinge, hands (leans on hands or forearms), front (belly down), flat (on the back), side (on the side), headlow, over (above the shoulders), push, pull, behind (arm behind the body), body (about weight, fat or food). See SELF below for puff, allout, snap, water and endhip.
 const ROW = t => Object.fromEntries(t.trim().split('\n').map(l => { const [a, works, hits, does, lift] = l.split('|').map(s => s.trim()), [id, way, hard] = a.split(' '), w = s => s ? s.split(' ') : []; return [id, { way, hard: +hard, works: w(works), r: w(works), hits: w(hits), acts: new Set(w(does)), ...(lift ? { lift } : {}) }]; }));
 const ALSO = ROW(`
 biceps_curl load 2 | arm shoulder back | lift grip twist | stands grip weight | Curls
@@ -541,12 +541,12 @@ r.fuel move 1 | | | body
 r.stress move 1 | | |
 `);
 // What a part of a goal asks them to do by themselves, without an exercise of the app: sprints, games, a climbing wall, a hard ride. The same records, so every safety rule knows it too. None of them is ever offered as an exercise. ASKS in goals.js says which part asks what.
-// Two words only these use: puff (so hard that you can no longer talk, on any machine), allout (everything you have for some seconds), snap (a light move done fast).
+// Words only these use: puff (so hard that you can no longer talk, on any machine), allout (everything you have for some seconds), snap (a light move done fast), water (in deep water), endhip (the hip at its very end).
 const SELF = ROW(`
 do.run load 3 | back hip thigh knee shin belly | run jump sprint walk first stairs stand uneven | stands jar long calf sweat | Running
 do.fastrun load 3 | back hip thigh knee shin belly | sprint run jump walk first stairs stand uneven | stands jar fast long calf sweat puff | Running
-do.sprint load 3 | back hip thigh knee shin belly | sprint run jump hinge walk stairs first | stands one jar fast calf sweat puff max | Running
-do.turns load 3 | back hip thigh knee shin belly | sprint run jump twist uneven stairs first | stands one jar fast fall calf sweat puff max | Running
+do.sprint load 3 | back hip thigh knee shin belly | sprint run jump hinge walk stairs first | stands one jar fast calf sweat puff max allout | Running
+do.turns load 3 | back hip thigh knee shin belly | sprint run jump twist uneven stairs first | stands one jar fast fall calf sweat puff max allout | Running
 do.jumps load 3 | back hip thigh knee shin belly | jump run squat sprint stairs first | stands jar fast squat knee sweat | Jumping
 do.game load 3 | back hip thigh knee shin belly shoulder arm | sprint run jump twist uneven stairs first | stands one jar fast fall twist calf sweat puff | Running
 do.court load 3 | back hip thigh knee shin shoulder arm | sprint run twist uneven first grip | stands one jar fast twist calf sweat grip | Running
@@ -558,40 +558,43 @@ do.easythrow load 2 | shoulder arm upback | overhead all grip | over grip
 do.swing load 3 | back hip shoulder arm upback belly | twist turn grip | stands twist fast grip
 do.golf load 2 | back hip knee shin shoulder arm | twist walk grip | stands twist grip long
 do.handstand hold 3 | shoulder arm chest upback neck belly | overhead press all type up | hands over headlow brace fall
-do.halfstand hold 3 | shoulder arm chest upback neck belly | overhead press all type up hinge | hands over headlow brace
+do.halfstand hold 3 | shoulder arm chest upback neck belly | overhead press all type up hinge | hands over headlow brace fall
 do.overcarry load 3 | shoulder arm neck upback back belly | overhead lift all walk | stands over weight grip
 do.pistol load 3 | hip knee thigh shin back belly | squat stairs socks uneven | stands one squat deep knee deephip fall | Squat
 do.onelegsit load 3 | hip knee thigh shin back | squat stairs uneven | stands one squat knee | Squat
-do.wall load 3 | shoulder arm upback neck belly back hip thigh knee shin | overhead all grip stairs | hang grip over fall pull | Pull-ups or pulldowns
+do.wall load 3 | shoulder arm upback neck belly back hip thigh knee shin | overhead all grip stairs | hang grip over fall pull brace | Pull-ups or pulldowns
+do.hardwall load 3 | shoulder arm upback neck belly back hip thigh knee shin | overhead all grip stairs | hang grip over fall pull brace max puff | Pull-ups or pulldowns
 do.fingerhang hold 3 | arm shoulder upback neck | overhead all grip | hang grip over fall max | Pull-ups or pulldowns
 do.muscleup load 3 | shoulder arm upback chest neck belly back | overhead all grip lift press | hang grip over fall brace pull push fast max | Pull-ups or pulldowns
 do.lsit hold 3 | shoulder arm belly hip chest | press situp all type | hands push brace situp
-do.bridge stretch 3 | back shoulder arm upback hip neck | arch overhead press all type | arch hands over headlow spine heavy
-do.split stretch 3 | hip thigh knee | hinge sprint squat stretch | inner deephip
+do.bridge stretch 3 | back shoulder arm upback hip neck | arch overhead press all type | arch hands over headlow spine fall
+do.split stretch 3 | hip thigh knee | hinge sprint squat stretch | inner deephip endhip
 do.heels stretch 1 | knee shin | squat sit bend | kneel deep knee
 do.neckpush hold 2 | neck | up turn |
-do.ride load 2 | hip thigh knee | | knee long
-do.hardride load 3 | hip thigh knee | stairs sprint | knee sweat puff | Cycling
-do.road load 2 | hip thigh knee | | knee long one
-do.hardroad load 3 | hip thigh knee | stairs sprint | knee sweat puff one | Cycling
+do.ride load 2 | hip thigh knee back | | knee long
+do.hardride load 3 | hip thigh knee back | stairs sprint | knee sweat puff | Cycling
+do.road load 2 | hip thigh knee back neck arm | | knee long one fall hinge grip
+do.hardroad load 3 | hip thigh knee back neck arm | stairs sprint | knee sweat puff one fall hinge grip | Cycling
 do.allride load 3 | hip thigh knee | stairs sprint | knee sweat puff allout | Cycling
 do.hill load 2 | back hip thigh knee shin | stairs walk first | stands calf
 do.hardhill load 3 | back hip thigh knee shin | stairs walk first | stands calf knee sweat puff
 do.stairs load 2 | hip knee thigh shin | stairs walk | stands knee
 do.hardstairs load 3 | hip knee thigh shin back | stairs walk first | stands knee calf sweat puff
 do.bag load 3 | shoulder arm upback chest back hip thigh knee shin | press all twist type | stands jar fast twist push sweat puff
-do.swim load 2 | shoulder arm upback neck | overhead all | over pull long
-do.hardswim load 3 | shoulder arm upback neck back | overhead all | over pull sweat puff
-do.row load 2 | back hip thigh knee arm shoulder upback | bend hinge lift grip | hinge grip pull long knee
-do.hardrow load 3 | back hip thigh knee arm shoulder upback | bend hinge lift grip | hinge grip pull spine knee sweat puff | Rows
+do.swim load 2 | shoulder arm upback neck | overhead all | over pull long water
+do.hardswim load 3 | shoulder arm upback neck back | overhead all | over pull sweat puff water
+do.row load 2 | back hip thigh knee arm shoulder upback | bend hinge lift grip | hinge grip pull long knee round
+do.hardrow load 3 | back hip thigh knee arm shoulder upback | bend hinge lift grip | hinge grip pull spine knee sweat puff round | Rows
 do.longwalk load 2 | back hip thigh knee shin | walk stand first | stands long
 do.pack load 3 | back hip thigh knee shin shoulder neck upback | walk stairs lift stand first | stands long weight spine calf
-do.bags load 3 | arm shoulder neck upback back hip thigh knee shin | lift grip stairs walk | stands grip weight spine knee
-do.shovel load 3 | back shoulder arm upback hip thigh knee belly neck | lift bend twist grip hinge | stands grip weight spine twist round hinge fast puff
+do.bigpack load 3 | back hip thigh knee shin shoulder neck upback | walk stairs lift stand first | stands long weight heavy spine calf
+do.bags load 3 | arm shoulder neck upback back hip thigh knee shin | lift grip stairs walk | stands grip weight heavy spine brace knee
+do.shovel load 3 | back shoulder arm upback hip thigh knee belly neck | lift bend twist grip hinge | stands grip weight heavy spine brace twist round hinge fast puff
 do.popup load 3 | shoulder arm chest belly back hip knee | press all squat | hands front fast fall toes push
 do.floor load 2 | knee hip thigh shoulder arm back | squat stairs press | kneel hands knee deephip
 do.hardset load 3 | | | max
 do.quick load 2 | | | snap
+do.harder load 2 | | | sweat puff
 `);
 // What the older exercises do to the body, for the same rules about a pregnancy, an operation, weak bones and so on. The rules for a sore spot do not read this.
 const ACTS = Object.fromEntries(`

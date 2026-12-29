@@ -243,9 +243,9 @@ function sort(rec) {
   memo = { rec, sig, l }; return l;
 }
 const str = (s, n = 90) => { s = String(s || '').trim().replace(/[.\s]+$/, ''); return s.length > n ? s.slice(0, n - 1).replace(/\s+\S*$/, '') + ' …' : s; };
-const about = x => x.name ? x.name : `“${str(x.n.text)}”`, told = x => x.mode === 'hurt' ? `You told me you hurt ${about(x)}` : `You told me about ${about(x)}`;
+const about = x => x.name ? x.name : `“${str(x.n.text)}”`, told = x => x.mode === 'hurt' && x.name === 'the spot you hurt' ? `You told me: “${str(x.n.text)}”` : x.mode === 'hurt' ? `You told me you hurt ${about(x)}` : `You told me about ${about(x)}`;
 // The rules that hold something back right now, each with its reason in plain words.
-const rules = rec => sort(rec).filter(x => x.rule).map(x => ({ key: x.key, ...x.rule, no: x.rule.no, say: x.x ? `You told me: “${str(x.n.text)}”. ${x.y?.v === 'nobody' ? 'Nobody has said what you may do' : 'I have no rule for that'}, so ${x.rule.so}.` : `${told(x)}, so ${x.rule.so}.`, when: x.mode === 'late' || x.mode === 'hurt' && x.u.big ? 'once your doctor or physiotherapist says it is fine' : x.mode === 'hurt' ? 'when you tell me it is fine again' : 'when a doctor says it is fine' }));
+const rules = rec => sort(rec).filter(x => x.rule).map(x => ({ key: x.key, ...x.rule, hip: x.e?.id === 'newjoint' && /\bhips?\b/i.test(String(x.n.text)), no: x.rule.no, say: x.x ? `You told me: “${str(x.n.text)}”. ${x.y?.v === 'nobody' ? 'Nobody has said what you may do' : 'I have no rule for that'}, so ${x.rule.so}.` : `${told(x)}, so ${x.rule.so}.`, when: x.mode === 'late' || x.mode === 'hurt' && x.u.big ? 'once your doctor or physiotherapist says it is fine' : x.mode === 'hurt' ? 'when you tell me it is fine again' : 'when a doctor says it is fine' }));
 // What to keep in mind on every plan, one line each.
 const tips = rec => [...new Set(sort(rec).filter(x => x.tip && x.y?.v !== 'no').map(x => x.tip))];
 // Operations in their first weeks, for the rules in why.js: { l: parts, weeks }. An old record without a kind keeps the three months it had.
@@ -261,7 +261,7 @@ const opCounts = (rec, n) => { const o = opOf(n.text), d = days(rec, n); return 
 function next(rec) {
   const l = sort(rec).filter(x => x.q), x = l.find(x => x.mode === 'stop') || !rec.limits && rec.health !== 'limit' && (l.find(x => x.mode === 'when') || l[0]); return x ? { k: 'may.' + x.key, n: x.n, say: before(x), x } : null;
 }
-const before = x => x.mode === 'stop' ? `You told me about ${about(x)}. That comes first, so your sessions wait.` : x.mode === 'when' ? `You told me about ${about(x)}. I need to know when that was.` : x.mode === 'late' ? `You told me about ${about(x)}. Before jumps and heavy loads I need to know what they cleared you for.` : x.mode === 'hurt' ? `You told me you hurt ${about(x)}. I ask how it is before I load it again.` : x.e || x.op || x.mode === 'planned' ? `You told me about ${about(x)}. I ask one thing before you start.` : `You told me: “${str(x.n.text)}”. I have no rule for that, so I ask before you start.`;
+const before = x => x.mode === 'stop' ? `You told me about ${about(x)}. That comes first, so your sessions wait.` : x.mode === 'when' ? `You told me about ${about(x)}. I need to know when that was.` : x.mode === 'late' ? `You told me about ${about(x)}. Before jumps and heavy loads I need to know what they cleared you for.` : x.mode === 'hurt' ? `${told(x)}. I ask how it is before I load it again.` : x.e || x.op || x.mode === 'planned' ? `You told me about ${about(x)}. I ask one thing before you start.` : `You told me: “${str(x.n.text)}”. I have no rule for that, so I ask before you start.`;
 const is = of => String(of || '').startsWith('may.'), find = (rec, of) => sort(rec).find(x => 'may.' + x.key === of) || null, seen = new Map(); // the card stays readable after its fact has changed
 const look = (rec, of) => { const x = find(rec, of); if (x) seen.set(of, x); return x || seen.get(of) || null; };
 const DID = [['ok', 'Normal exercise is fine'], ['limits', 'I got limits'], ['nobody', 'Nobody has said']], NOTME = ['no', 'That is not about me, or no longer true'];
