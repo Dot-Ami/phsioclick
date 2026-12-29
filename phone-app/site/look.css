@@ -1,0 +1,33 @@
+/* The photo and video check, see look.js */
+.lk-view{display:grid;grid-template-columns:76px minmax(0,1fr);gap:14px;align-items:center;text-align:left;width:100%;padding:10px 14px 10px 10px;border-radius:18px;background:var(--card)}
+.lk-view>span{display:grid;gap:2px}.lk-view b{font-size:1.0625rem;line-height:1.3}.lk-view .small{line-height:1.35}
+.lk-frame{display:block;width:76px;height:auto}.lk-frame.big{width:132px}
+.lk-phone{fill:light-dark(#dfe6ff,#101a41);stroke:light-dark(#2453e0,#7f9bff);stroke-width:2;stroke-dasharray:5 4}
+.lk-frame .lk-floor,.lk-scene .lk-floor{fill:none;stroke:var(--soft);stroke-width:1.5;stroke-linecap:round}
+.lk-limb{fill:none;stroke:light-dark(#2453e0,#a9b8ee);stroke-linecap:round;stroke-linejoin:round}.lk-limb.far{stroke:light-dark(#8ea6ef,#5f74bd)}
+.lk-body{fill:light-dark(#2453e0,#a9b8ee);stroke:light-dark(#2453e0,#a9b8ee);stroke-width:2;stroke-linejoin:round}
+.lk-ink{fill:none;stroke:light-dark(#dfe6ff,#14308f);stroke-linecap:round;stroke-linejoin:round}
+.lk-hint{fill:none;stroke:var(--mark);stroke-width:4;stroke-linecap:round}.lk-wall{fill:none;stroke:var(--soft);stroke-width:4;stroke-linecap:round}
+.lk-how{display:grid;grid-template-columns:132px minmax(0,1fr);gap:16px;align-items:start}.lk-how .steps{font-size:1rem;line-height:1.4;margin:0;padding-left:20px}
+.lk-scene{display:block;width:100%;max-width:440px;height:auto;background:var(--card);border-radius:18px;padding:12px}/* The drawing is scaled to the page, so its words start larger than they end up. */
+.lk-scene text{font:600 14.5px Figtree,system-ui,sans-serif;fill:var(--ink)}
+.lk-stand{fill:light-dark(#cfd8f7,#2f3c74)}.lk-cam{fill:var(--ink)}.lk-ray{fill:none;stroke:light-dark(#2453e0,#7f9bff);stroke-width:1.2;stroke-dasharray:3 4;opacity:.7}.lk-ray.mid{opacity:1}
+.lk-set,.lk-open{margin:0;padding-left:20px;display:grid;gap:6px;line-height:1.4}.lk-open{margin-top:6px}
+
+/* A label works as the button, so the file field inside it needs no script to open. */
+.lk-file{display:grid;place-items:center;text-align:center;cursor:pointer;position:relative;touch-action:manipulation;line-height:1.25}.lk-file:focus-within{outline:3px solid var(--ring);outline-offset:2px}
+.lk-box{display:grid;place-items:center;background:light-dark(#0f1a40,#060a1f);border-radius:18px;overflow:hidden}.lk-pic{display:block;max-width:100%;max-height:min(50vh,460px);width:auto;height:auto}.lk-box.low .lk-pic{max-height:min(38vh,340px)}
+.meter.lk-bar{max-width:none;height:12px;margin-bottom:6px}.lk-bar i{transition:width .2s}
+.lk-finds{display:grid;gap:12px}.lk-find{background:var(--card);border-radius:18px;padding:14px;display:grid;gap:8px}.lk-find .chip{background:var(--bg);flex:1 1 auto;justify-content:center;text-align:center}.lk-find .chip[aria-pressed=true]{background:var(--tape)}
+.lk-table{width:100%;border-collapse:collapse;font-size:.9375rem;line-height:1.35}.lk-table th,.lk-table td{text-align:left;padding:9px 10px 9px 0;border-bottom:1px solid var(--line);vertical-align:top}.lk-table th{font-weight:700}
+
+/* The curve over the clip. Both colours were checked against the card in light and dark, also for people who see colours differently. */
+.lk-chart{display:block;width:100%;height:auto;touch-action:pan-y}.lk-chart text{font:600 15.5px Figtree,system-ui,sans-serif;fill:var(--soft)}
+.lk-grid{stroke:var(--line);stroke-width:1;fill:none}.lk-key{stroke:var(--soft);stroke-width:1.5;stroke-dasharray:4 3;fill:none}.lk-hair{stroke:var(--ink);stroke-width:1;fill:none}
+.lk-line{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}.lk-line.l,.lk-line.v{stroke:light-dark(#2453e0,#5f82f5)}.lk-line.r{stroke:light-dark(#c9185a,#e0527f)}
+.lk-dot{stroke:var(--card);stroke-width:2}.lk-dot.l,.lk-dot.v{fill:light-dark(#2453e0,#5f82f5)}.lk-dot.r{fill:light-dark(#c9185a,#e0527f)}
+.lk-keys{display:flex;gap:16px}.lk-keys span{display:inline-flex;align-items:center;gap:7px;color:var(--ink)}.lk-keys i{width:18px;height:3px;border-radius:3px}.lk-keys .l{background:light-dark(#2453e0,#5f82f5)}.lk-keys .r{background:light-dark(#c9185a,#e0527f)}
+.lk-time{display:grid;gap:10px}
+@media(max-width:340px){.lk-how{grid-template-columns:1fr}}
+.page .check{min-height:44px;align-items:center}
+.lk-note{border-left:6px solid var(--mark)}
