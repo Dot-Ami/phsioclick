@@ -13,6 +13,8 @@ Asked for: finish what was under way, bring the documents and the task list up t
 - An upgrade test on an older record: nothing lost.
 - A last look by two AI reviewers who had not seen the rules. The first wrote 200 new messages: 153 were handled right. Emergencies held up (74 of 80), hints of self-harm did not (14 of 40). The second read every goal rule and tried 701 goal parts for 20 made-up people: a healthy person was never held back, but heavy bags, a full pack, road rides, a climbing wall and swimming with seizures did not follow the health rules, and without the AI 22 of 64 messages about trouble got a cheerful button. While repairing that, the same turned out to be true for hints of self-harm that no danger rule knows ("did my workout, don't see the point in waking up"): now dark words, body trouble and any line of 15 words or more get no button. All of that is repaired (`tests/self12.cjs`, `tests/way12.cjs`, `tests/mix12.json`).
 - Then two AI writers who had not seen the rules wrote 200 more. The fixed words again caught only 16 of 50 about self-harm. The small AI reader caught all 50, and 49 of 50 emergencies, without one false alarm. So: no more chasing words, the reader is the net, and without it the app names 911, 811 and 988.
+- Dark mode was looked at for the first time on the main screens: fine.
+- 29 December, 03:56 UTC: the live app was updated to this version, after a full round of tests with nothing wrong. An older record was opened with the new version first: nothing lost.
 - One of the scripts that rebuild the data would have wiped newer repairs. They now run from a fresh copy, and refuse to undo them.
 - Long messages are read faster: every message is cleaned once, not once for each of the 576 danger rules.
 

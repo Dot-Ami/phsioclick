@@ -3,7 +3,7 @@
 This folder is **Dot Body**, the new phone app. The older web app in `bodymap-app/` is only where the idea came from: do not change it.
 
 **Branch:** `claude/eloquent-heisenberg-e40hr2`. Nothing of the new app is on `main`.
-**Live app:** the private artifact "Dot Body", https://claude.ai/artifact/CSLRJRdn3YBvFs1cTMrnHs. It still runs the version of 26 December. The update to the version in this folder comes right after the last test round.
+**Live app:** the private artifact "Dot Body", https://claude.ai/artifact/CSLRJRdn3YBvFs1cTMrnHs. Since 29 December 2026 it runs exactly what is in `site/` at commit `6003c3b` (live version `1798516574-1e0e`, 74 files, all compared). The version before it was `1798250127-61f3`, commit `97f417b`.
 
 Read in this order: this page, then `TASKS.md` (what is left), then `README.md` (every file and every number). `LOG.md` tells how it got here and why things are the way they are.
 
@@ -55,7 +55,7 @@ P=4 bash all.sh rooms s1 goal1 body9 danger9        # the names are the files; e
 GL=1 WAIT=15000 bash all.sh gl_b                    # with 3D, one or two at a time
 ```
 
-It needs Node, and Playwright with Chromium (both are there in the cloud sessions). `README.md` lists the suites. Every repair gets a check that fails before and passes after. Known and accepted: `r3` "bad 1", `q1` one flag, `lim` one known miss.
+It needs Node, and Playwright with Chromium (both are there in the cloud sessions). `README.md` lists the suites. A full round takes about 25 minutes here and was last run on 29 December with nothing wrong. Run the long ones (`fix_safe`, `fix_weeks`, `big1`, `fix_screens`, `chat9`) in the background, they take 2 to 4 minutes each. Every repair gets a check that fails before and passes after. Known and accepted: `r3` "bad 1", `q1` one flag, `lim` one known miss.
 
 Two traps: a test that uses "two hours later" can break late in the evening, and `healthy.json` holds the plans for healthy people as they should be. After a wanted change to plans, make it again with `NEW=1 node gate1.cjs` and read the difference.
 
