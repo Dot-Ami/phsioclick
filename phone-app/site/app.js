@@ -41,7 +41,8 @@ function fitRec(r, chs) {
 }
 const setChat = l => { chats[room] = chat = l; }, allMsgs = () => Object.values(chats).flat(), routinesOf = r => Object.values(r?.routines || {}).filter(Boolean), theIssue = () => room === 'gen' ? null : byId(room) || null;
 // A goal has a room too: its chat, its plan and its progress. It is never an issue, so everything about pain and questions leaves it alone.
-const goalOf = r => (rec.goals || []).find(g => g.id === r) || null, theGoal = () => goalOf(room), onNow = k => byId(k) ? byId(k).status !== 'gone' : goalOf(k)?.st === 'on';
+// A goal this version does not know (saved by a newer one on another phone) stays in the record and is left alone here.
+const goalOf = r => (rec.goals || []).find(g => g.id === r && window.KB.goals.goals[g.goal]) || null, theGoal = () => goalOf(room), onNow = k => byId(k) ? byId(k).status !== 'gone' : goalOf(k)?.st === 'on';
 const openRoom = r => { chats[r] ||= []; room = r; chat = chats[r]; }, isRoom = r => r === 'gen' || !!byId(r) || !!goalOf(r);
 // Do something in another room without leaving this one: an answer that comes in late belongs to the room it was asked in.
 // Nothing is drawn while that happens. The screen is drawn once at the end, for the room they are really in.
