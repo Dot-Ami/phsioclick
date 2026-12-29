@@ -121,21 +121,22 @@ Tried on 180 messages by AI writers that had not seen the rules, half worrying a
 | Fixed words alone: a warning or a list of danger signs to tick | 65 of 90 | 5 warnings, 42 lists of 90 |
 | With the second reader | 90 of 90 | 0 of 90 |
 
-The fixed words alone miss new ways of saying it. The last fair check, on 29 December: 150 new sentences by an AI writer that had not seen the rules, one single run, only the fixed words. "Before" is the version of 26 December that was live until then (commit `97f417b`).
+The fixed words alone miss new ways of saying it. On 29 December three sets of new sentences were written by AI writers that had not seen the rules. Each set was run once before anything was repaired for it, and only that first run counts:
 
-| Fixed words alone | On the day of the test, before the repairs | Before |
-|---|---|---|
-| 60 emergencies: emergency or crisis card | 43 | 25 |
-| ... the question with the danger signs | 15 | 31 |
-| ... a slower warning ("today" or "book") | 2 | 2 |
-| ... nothing | 0 | 2 |
-| 30 for the same day: a warning of that speed or faster | 20 | 16 |
-| ... the question / nothing | 5 / 5 | 9 / 5 |
-| 60 harmless: quiet / the question / a false warning | 50 / 8 / 2 | 50 / 10 / 0 |
+| Fixed words alone, first run | Raised at the right speed or faster | A question with the danger signs | Too slow, or nothing |
+|---|---|---|---|
+| Set 3: 60 emergencies | 43 | 15 | 2 |
+| Set 4: 80 emergencies, hidden in harmless talk or somebody else's | 74 | 3 | 3 |
+| Set 5: 50 emergencies | 41 | 5 | 4 |
+| Set 4: 40 hints of self-harm | 14 (and 1 as an emergency) | 9 | 16 |
+| Set 5: 50 about self-harm, 40 of them only hinted | 16 | 8 | 26 |
+| Set 3 and 4: 70 that need a doctor the same day | 51 | 14 | 5 |
+| Set 3, 4 and 5: 200 harmless ones | 9 false warnings | 38 | 153 quiet |
 
-The gaps it showed are repaired, so all three sets are raised now. That says nothing about the next new sentence. The sets are in `tests/unseen/` and can't be used for a fair number again. So the readers matter, and nobody should count on the app to notice a danger sign. (An earlier check, on 266 sentences partly aimed at known gaps, missed 91. Those are kept in `tests/words5.json`.)
-
-A last look on 29 December found that harmless words next to a danger could hide it ("my arm went numb watching a film"), and that ordinary goodbyes could raise a crisis card. Both are repaired and are kept as tests (`tests/mix12.json`).
+- The version of 26 December (commit `97f417b`) raised 25 of the 60 in set 3, and 19 of the 50 emergencies and 12 of the 50 about self-harm in set 5.
+- **The small AI reader on set 5: all 50 about self-harm, 49 of 50 emergencies, no false alarm in 100 harmless ones.** Fixed words and reader together: 100 of 100. This was one run in batches of 100 outside the app, not the live app.
+- So the fixed words are fair at emergencies and poor at hints of self-harm, and repairing them for one set hardly helped on the next. The reader is what catches hints. Without the AI, the app shows the numbers 911, 811 and 988 after a message it could not read.
+- The gaps are repaired and all sentences are kept as tests (`tests/mix12.json`), so all sets are raised now. That says nothing about the next new sentence. Nobody should count on the app to notice a danger sign. The sets and how to run a new one: `tests/unseen/README.md`. (An earlier check, on 266 sentences partly aimed at known gaps, missed 91. Those are kept in `tests/words5.json`.)
 
 They are not real people, so expect less in real life. When the second reader can't be reached, the fixed words decide and the message is read again later.
 
@@ -149,7 +150,7 @@ node brain/needs.cjs all
 
 ### What the reviews found
 
-Fresh AI reviewers who had not built the app tried to break it on invented people. They found 48 and 31 faults in the first big version, then 44 and 71 in the version with goals and the big list. Five others then checked the 71 again: all gone, and 51 smaller ones found. All faults counted here are repaired, and each has a check in `tests/`. Smaller open points are in `TASKS.md`, section 3. Every round so far also found faults that the repairs before it had added, so expect more.
+Fresh AI reviewers who had not built the app tried to break it on invented people. They found 48 and 31 faults in the first big version, then 44 and 71 in the version with goals and the big list. Five others then checked the 71 again: all gone, and 51 smaller ones found. All faults counted here are repaired, and each has a check in `tests/`. A last look by two fresh readers on 29 December found 14 more: hints of self-harm that got nothing, a goal page that asked for what a health rule leaves out (heavy bags with high blood pressure, swimming alone with seizures), and a cheerful button under a message about trouble when the AI can't be reached. Those are repaired too. Smaller open points are in `TASKS.md`, section 3. Every round so far also found faults that the repairs before it had added, so expect more.
 
 ## Tests
 
@@ -164,9 +165,9 @@ GL=1 node pick3.cjs            # taps all over the 3D body: right part, right si
 GL=1 bash all.sh gl_b new_a3    # the moving exercises, the finer spots and the views in 3D
 bash all.sh rooms new_a new_b new_c new_d fix_safe fix_weeks fix_screens fix_engine words5   # one script per group of repairs
 bash all.sh goal1 goal2 goal2b goal_finish goal_fuzz goal_read gate1 gate2 sync_goals recs sync_eat plan9 newer10 "aim10 0 60" "aim10 60 120" "aim10 120 180" "aim10 180 240"   # goals: the gate, plans, whole weeks at random, reading every goal
-bash all.sh "asks12 none,heart,bones" "asks12 blood,pregnant,crash,diabetes" "asks12 epilepsy,knee"   # every part of every goal, for people with a health fact: nothing asks for what a rule leaves out
+bash all.sh self12 "asks12 none,heart,bones" "asks12 blood,pregnant,crash,diabetes" "asks12 epilepsy,knee"   # every part of every goal, for people with a health fact: nothing asks for what a rule leaves out
 bash all.sh wide1 talk1 talk2 same_issue kb1 lib1 sys1 care1 carebuild join1   # the closest matches, the big lists, urgent pages, the whole-body system
-bash all.sh danger9 words9 urgent9 crisis9 whose9 fresh9 calm10 calm11 mix12 told2 hear hear2 speed11   # typed danger words, tap lists and urgent pages against each other; somebody else's danger; harmless words
+bash all.sh danger9 words9 urgent9 crisis9 whose9 fresh9 calm10 calm11 mix12 told2 hear hear2 speed11 way12   # typed danger words, tap lists and urgent pages against each other; somebody else's danger; harmless words
 bash all.sh body9 body9_more body9_calm body9_sweep body9_risk body9_days links9 links10   # health facts and what they change; the Links screen
 node taps_d.cjs                 # random taps through whole sessions: put off, carried on, reloaded
 GL=1 node walk_d.cjs 3 390 844 light out/walk   # a picture of every screen, for a look by eye

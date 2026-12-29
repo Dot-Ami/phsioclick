@@ -37,6 +37,7 @@ What the owner has asked for, and what stays true:
    - Does something hurt too much right now? `A.flareOf()` in `app.js`, used by `hot()` in `goals.js`.
    - Which tools does the person have? Write with `setKit()` in `goals.js`, read with `M.hasKit` in `memory.js`.
    - Which danger signs are asked? `SIGNS` in `reader.js`.
+   - Which plain message gets a button without the AI? `wayOf()` in `app.js`. Trouble in the body must never get one (`way12`).
    - What is an issue called? `SPACES.yours()`.
 3. Plans for sore spots use only the 52 older exercises. They were re-read most often, but by AI only. The 89 newer ones are for goals.
 4. Old records must keep working. Never rename an id. New fields get a safe default.

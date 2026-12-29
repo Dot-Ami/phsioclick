@@ -7,7 +7,7 @@ What is left to build, to test and to decide. Tick things off here. How to work 
 - [ ] **On a real phone.** Nobody has done it yet. Is the 3D body smooth? Do the exercises run? Is everything still there after closing the app?
 - [ ] **The live AI inside the app.** It can only be tested by the owner, in the app. Try the chat, the second reader (it should notice a worrying sentence that was not in the fixed words) and the reading voice.
 - [ ] **A real physiotherapist or doctor.** Rules, danger signs, health facts, the 344 care records, the under-18 texts and the numbers that say a goal is reached were all written and re-read by AI only. Idea: a review pack, one page for each body part, with a box to tick or correct.
-- [ ] **Danger words with new sentences.** Written by someone who has not read the rules. The last fair run was on 29 December: 43 of 60 emergencies at once, 15 by a question, 2 with a warning that was too slow. Of 30 that need a doctor the same day, 5 got nothing. Its gaps are repaired, so the next number needs new sentences. The used ones are in `tests/unseen/`.
+- [ ] **Danger words with new sentences.** Three fair rounds on 29 December, fixed words alone: emergencies 43 of 60, 74 of 80 and 41 of 50 at once. Hints of self-harm only 14 of 40 and 16 of 50. The small AI reader caught 99 of 100 of the last set, with no false alarm in 100 harmless ones. More word rules are not the way: **test the reader inside the live app** with the sentences of `tests/unseen/5/`, then with new ones. How: `tests/unseen/README.md`.
 - [ ] **Problems without a written test.** More than 700 of the 929 were never tried on a described patient.
 - [ ] **Old phones and slow networks.** The first visit to the whole-body view loads about 2.2 MB (0.5 MB when packed). Speed was only measured in software drawing.
 
@@ -49,8 +49,12 @@ Plans and goals:
 - [ ] With five goals that share muscles, a run comes only about every fourth day.
 - [ ] 15 of the 233 goals stop changing after week 12 for people of 65 and older who only have a band. 12 of them wait for a tool and say so.
 - [ ] The goal search finds the wrong goals for "chase my dog" and nothing for "do the worm".
+- [ ] "My doctor said no running" holds back every hard part of a goal, also hard work without running (402 of 698 goal cards in one test). It is the careful side, but too much. Rule: `rec.limits && v.hard > 1` in `why.js`.
+- [ ] A rower or a hard ride with a very sore lower back is judged by a few everyday triggers only (sitting, bending). Think about it with a professional.
 
 Reading what is typed:
+- [ ] When the AI can't be reached, about one in four harmless messages that mention a body word opens the list of danger signs.
+- [ ] A made-up word of 4,000 letters without a space took almost 2 seconds to check.
 - [ ] "He gave me the all clear" is heard as a limit. "Out of breath after two flights of stairs" opens the list of signs.
 - [ ] A plain fact about somebody else, like "my husband has osteoporosis", is still saved in the own record.
 - [ ] Some health facts are noted but change nothing yet: a stent four months ago, a weight-loss medicine together with hardly eating.

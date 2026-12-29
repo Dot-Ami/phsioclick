@@ -430,7 +430,7 @@ wide back,big back,v shape,v taper,lat,lats;back_wider back_thicker pullup_first
 big chest,chest muscle,pec,pecs,chest;chest_bigger upperchest bench_bodyweight pushup_first
 man boob,moob;chest_bigger fat_keep_muscle weight_5
 love handle,muffin top,spare tire,spare tyre,flat stomach,flat belly,flat tummy,belly fat,stomach fat,tummy fat,beer belly,big belly,big stomach,small waist,visceral fat,belly,tummy,stomach,waist;belly_deep waist_half abs_strong side_strong
-tone up,toned,tone,lean,get lean,ripped,shredded;recomp fat_keep_muscle muscle_gain3 start_zero
+look good,look better,look great,look fit,beach body,summer body,wedding,dress size,tone up,toned,tone,lean,get lean,ripped,shredded;recomp fat_keep_muscle muscle_gain3 start_zero
 shape,out shape,fit,fitness,start exercise,start exercising,start training,start working out,work out,workout,beginner,get active,couch potato;start_zero cardio_150 walk_30 vo2_top
 bodybuilding,body building,bodybuilder;muscle_gain3 chest_bigger back_wider quads_bigger
 powerlifting,power lifting,big three;squat_onehalf deadlift_double bench_bodyweight
