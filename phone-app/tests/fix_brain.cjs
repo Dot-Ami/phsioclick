@@ -1,5 +1,5 @@
 // Regression test for the rules, no browser: signs found by hand, one wording, real change against ordinary ups and downs, links that stop holding, facts about other people.
-const w=require('../brain/lib2.cjs')(process.env.SITE||'../site'),K=w.KNOW,W=w.WHY,T=w.THINK,M=w.MEM,P=w.PAT,H=w.HONEST;let bad=0;const ok=(v,t)=>{console.log((v?'ok  ':'BAD ')+t);if(!v)bad++};
+const w=require('../brain/lib2.cjs')(process.env.SITE||__dirname+'/../site'),K=w.KNOW,W=w.WHY,T=w.THINK,M=w.MEM,P=w.PAT,H=w.HONEST;let bad=0;const ok=(v,t)=>{console.log((v?'ok  ':'BAD ')+t);if(!v)bad++};
 const day=n=>M.day(new Date(Date.now()-n*864e5)),A={onset:'load',since:'weeks',worse:['none'],where:['area'],settle:'hours',rest:'no',morning:'fine',age:'mid'};
 const R=(region,o={},hands=[])=>{const c={id:'c1',title:'x',region,side:'right',zones:[],status:'active',feel:['aches'],a:{...A,...(o.a||{})},scores:[{at:day(0),pain:3}],judged:day(0),at:day(60),...o};c.a={...A,...(o.a||{})};return {complaints:[c],tests:[],notes:[],tries:[],hands,prefs:{},nopress:'no',health:'ok',safety:{},sessions:[],days:{}}};
 const hand=(ex,v)=>({id:'h',cid:'c1',ex,v,t:'t',name:'n',at:day(0),who:'self'});

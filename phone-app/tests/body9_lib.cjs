@@ -1,6 +1,6 @@
 // Loads the thinking files of the app without a browser: SITE is the worktree.
 const vm = require('vm'), fs = require('fs'), path = require('path');
-const SITE = process.env.SITE || path.join(__dirname, 'site');
+const SITE = process.env.SITE || path.join(__dirname, '../site');
 function load() {
   const w = { console, setTimeout, clearTimeout, queueMicrotask, structuredClone, navigator: {}, location: { hash: '' }, localStorage: { getItem: () => null, setItem() {} } }; w.window = w; w.globalThis = w; w.document = { addEventListener() {}, createElement: () => ({ style: {} }) }; const c = vm.createContext(w);
   for (const f of ['moveinfo.js', 'knowledge.js', 'proof.js', 'why.js', 'honest.js', 'reader.js', 'memory.js', 'patterns.js', 'exam.js', 'think.js', 'health.js', 'muscles.js', 'goaldata.js', 'goalplan.js', 'kb.js']) { const p = path.join(SITE, f); if (!fs.existsSync(p)) continue; try { vm.runInContext(fs.readFileSync(p, 'utf8'), c, { filename: f }); } catch (e) { if (process.env.DBG) console.log('load', f, e.message); } }

@@ -1,6 +1,6 @@
 // Goes through all 233 goals without a browser: where a home test measures the finish of the goal, the number the goal asks for has to be that finish, for men and women, young and old.
 // The finish numbers here are written by hand from the words of each goal ("You are there when ..."). node goal_finish.cjs [all]   SITE=<app folder>
-const fs=require('fs'),S=(process.env.SITE||'../fx/join').replace(/\/$/,'');global.window={};eval(fs.readFileSync(S+'/goaldata.js','utf8'));const GP=require(require('path').resolve(S,'goalplan.js')),D=window.GOALDATA,G=GP.make(D);
+const fs=require('fs'),S=(process.env.SITE||__dirname+'/../site').replace(/\/$/,'');global.window={};eval(fs.readFileSync(S+'/goaldata.js','utf8'));const GP=require(require('path').resolve(S,'goalplan.js')),D=window.GOALDATA,G=GP.make(D);
 // goal: [test, number for a man, number for a woman, 1 when the test is the finish itself]. Women count push-ups from the knees.
 const FIN={g_pushup_first:['s.push',1,10,'m'],g_pushup_ten:['s.push',10,22,'m'],g_pushup_thirty:['s.push',30,48,'m'],g_press_overhead_half:['s.press',43,43],g_pullup_first:['s.pull',86,86],g_pullup_ten:['s.pull',114,114],g_pullup_weighted:['s.pull',107,107],g_row_bodyweight:['s.row',44,44],
  g_squat_first:['k.squat',3,3],g_hinge_learn:['k.hinge',3,3],g_deadlift_bodyweight:['t.spine',.95,.95],g_deadlift_double:['t.spine',1.7,1.7],g_back_strong:['t.spine',.5,.5],g_neck_strong:['s.neck',30,30],g_neck_control:['s.neck',25,25,1],g_calf_25:['s.calf',25,25,1],g_hipflexor_strong:['s.hipflex',30,30,1],g_shin_strong:['s.shin',25,25,1],
