@@ -3,7 +3,7 @@
 This folder is **Dot Body**, the new phone app. The older web app in `bodymap-app/` is only where the idea came from: do not change it.
 
 **Branch:** the app is on `main` since 29 December 2026. The work was done on `claude/eloquent-heisenberg-e40hr2`.
-**Live app:** the private artifact "Dot Body", https://claude.ai/artifact/CSLRJRdn3YBvFs1cTMrnHs. Since 29 December 2026 it runs exactly what is in `site/` at commit `6003c3b` (live version `1798516574-1e0e`, 74 files, all compared). The version before it was `1798250127-61f3`, commit `97f417b`.
+**Live app:** the private artifact "Dot Body", https://claude.ai/artifact/CSLRJRdn3YBvFs1cTMrnHs. Since 29 December 2026 it runs exactly what is in `site/` at commit `d9ab2af` (live version `1798520071-1c19`, 74 files). The version before it was `1798250127-61f3`, commit `97f417b`.
 
 Read in this order: this page, then `TASKS.md` (what is left), then `README.md` (every file and every number). `LOG.md` tells how it got here and why things are the way they are.
 
