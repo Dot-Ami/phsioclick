@@ -2,6 +2,97 @@
 
 Newest first. Dates are UTC, 2026.
 
+## 29 December: tests on both sides, and the photo check
+
+- Every issue has tests of range, strength and balance, first one side, then the other. The app compares the two and says whether the gap is more than such a test can be off at home. A test opened from a goal has the same page, with "It hurt" and "Skip this side".
+- Two numbers typed in the chat ("arm turn out left 70 right 45") are read by fixed rules and saved after a tap. If it is not clear which test is meant, the app asks.
+- The photo check measures a picture or a short clip on the phone. The person says yes or no to each finding. No picture is kept.
+- A test that hurt now rests for two weeks everywhere: as a test, as a photo view and in every goal. Before, a goal could send people straight back to it.
+- One function, `tryNo()`, decides for tests and for photos. Its limits are in `HANDOFF.md`.
+- A fault that showed only on a busy machine: after a jump in a clip the old picture was sometimes still there, and it was measured at the new time (20 of 3,040 jumps). The clip now waits until the new picture is shown (0 of 5,760).
+
+Not in the live app yet, and not tried on a real phone.
+
+### The review of these two parts: 56 findings
+
+Three fresh AI reviewers tried the tests and the photo check on invented people. All 56 findings were reproduced, all were real, all are repaired. Checks that fail on the version before the repair: in `tests/sides13.cjs` (parts `found`, `told`, `typed`, `undo`, `sync`), `tests/look13.cjs` (parts `mend`, `mend2`, `swap`) and `tests/pose13.cjs`. The numbers in those files are the numbers here.
+
+**Who a test is not for**
+
+1. Turning the head to its end was offered with rheumatoid arthritis, ankylosing spondylitis, weak bones or a past cancer. Held now, in goals too.
+2. A nerve sign held only the tests of its own spot. It now also holds the spots around it, until strength and feeling have been checked.
+3. The inner thigh hold was open three weeks after a groin strain. A sudden start holds the hard tests there for about six weeks, and the goal page shows "Not for everyone".
+4. With a sore back after cancer two tests were held and four offered. All of them wait for a doctor now.
+5. The standing photo views stayed open while a yes from a professional was missing. They wait now.
+10. The bending photo came first in pregnancy. It is left out, with the reason.
+11. Very loose joints: the arm turned out at shoulder height was offered. Four tests that take the shoulder to its very end are left out now.
+
+**Numbers that said too much**
+
+6. The side leg hold called 27 seconds clear. The study of this very test says 55, so 55 it is.
+7. The other timed holds used 30%, the lowest number of the study. It is 55% now, and the page says how small the study was and who was in it.
+8. The head turn cited a study that avoided the phone compass. It counts only above 20 degrees now, says that this is my own line, keeps the phone away from metal, and never answers a question about the plan.
+9. Arms 17 degrees apart were called clearly different, while studies on real people found this way of measuring 6 and 18 degrees off. The limit is 20 now, and the card says why.
+12. "A curve often does no harm" had no study behind it and is gone. The study was about people of 60 to 94, and says so now.
+13. For tests without a study the page said how far they "can be off". It now says what I ask for before I call it clear, and that this is a rule of thumb.
+14. Two study labels were wrong. Corrected after opening the studies.
+15. The limits for turning the hip came from teenage football players and a physiotherapist who moved the leg. The page says that now.
+
+**Left and right**
+
+16. "No, swap them" changed the names but not the picture. The picture is turned now.
+17. Results typed for tests lying on the side, and for the bridge, were saved on the wrong side. The card names the leg on top, the side they turn to or the foot on the floor before anything is saved.
+18. A picture of standing on the right leg could be saved for the left. If the picture shows the other leg, the app says so and saves nothing.
+22. "Left is 20 less than right" was read as a result. A comparison is no result now.
+24. The note about the ribs kept the old side. When a new picture says otherwise, the app says so and offers to change the note.
+
+**What is kept, sent and taken back**
+
+19. "Has not left your phone" was said about a picture that had been sent. It says which now.
+20. "Cover my face" stayed off for the next picture. It starts switched on each time.
+21. A deleted result came back as an answer from a second phone. What was taken back is remembered (`un`) and stays away.
+23. One side today and the other later never met. Within 14 days they become one result.
+25. "1:30" was read as 1 second. It is 90 now.
+26. The test page of a goal took "250 left" and "-20". Both pages use the same reader now.
+27. A deleted result stayed on its card in the chat and in what the AI reads. Both are cleared.
+28. The side of a photo finding could be any text. Only left, right or both get into the record.
+29. An unknown error of the AI service showed program text. It is a plain sentence now.
+30. The card on an issue showed the newest finding of the whole body. It shows what belongs to that issue.
+31. The own answer about the ribs vanished after the look by the AI. It stays, and stands first.
+32. One wrong tap on "It hurt" locked a test for two weeks. "That was a wrong tap" takes everything back.
+
+**Waiting, and why**
+
+33. The list said a test hurt that was never tried. It now names the one that did, and says that this one asks the same of the body.
+34. Standing on one leg was held while the small squat on one leg was offered. The squat never opens before the standing does.
+35. Hanging arms were measured as "arms up". The app asks for a new picture.
+41. "Test it" could lead to a page where nothing is open. It shows only when something is, and one common reason is said once.
+42. The reasons were hard to follow. They now say what the test is close to and when it opens again.
+43. After one side the page spoke of repeating in 4 to 6 weeks. The first button is now "Do the other side".
+44. The same test named two limits. There is one now.
+49. The photo check had no "It hurt". It has, on every view with a movement.
+
+**Easier to use**
+
+36. The big blue button threw the answers away. It is plain until something is answered.
+37. Four strength tests asked people to do percent. They type kilos or pounds and their body weight, and the app does the sum. The body weight is not saved. Who has or had trouble with eating keeps the percent field and is not asked for a weight.
+38. Tests that need a second person say so, and how the angle gets onto the photo.
+39. Where the moving figure bends the other leg, a line says so.
+40. The photo check has its own link next to "Test it".
+45. What is wrong stands under its field, with the range that fits.
+46. Enter goes to the next field, and saves in the last one.
+47. One squat showed three numbers. It is one now, rounded to 10 degrees.
+48. A video was called a photo. It is called a clip, and the line about left and right stands only where it belongs.
+50. "Choose one" is now a question that says what to choose.
+51. Study titles stand behind one closed line, none in capitals.
+52. Without 3D there is no line about a movement that is not shown.
+53. "Saved" shows the numbers it speaks of.
+54. The words in the curve were 11 px on a small phone. At least 13 now.
+55. The progress bar jumped back. It only goes forward.
+56. An issue opened from the list starts on Overview.
+
+Two of the repairs were wrong the first time and were caught by the new checks: the rule for answers that were taken back had no effect (it stood behind a comment sign), and its trace was lost when the other phone was newer.
+
 ## 29 December: many issues told in one go
 
 A long list of issues, typed the way people type, showed four weak places. All repaired, checks in `tests/own13.cjs`:
@@ -10,7 +101,7 @@ A long list of issues, typed the way people type, showed four weak places. All r
 - An issue told in words now lights up its place on the body: front, back and side of the shoulder, between the shoulder blades, lats, traps, low back, abs, obliques, chest.
 - Links: a belly muscle that only feels weak no longer brings up organ and blood vessel warnings. With pain, or with nothing told yet, it still does.
 
-Next, asked for on the same day: movement, strength and flexibility tests with a left and a right result in every issue, and a photo or video check.
+Asked for on the same day: movement, strength and flexibility tests with a left and a right result in every issue, and a photo or video check. They are in the entry above.
 
 ## 27 to 29 December: last repairs, tests, handover
 

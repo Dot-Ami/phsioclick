@@ -37,7 +37,7 @@ Last set (seed 303, nothing was tuned on it), 40 to 90 pictures each. The phone 
 | Upper body to one side | behind | 1.0° | 2.5° | 1.7° | 4° |
 | Upper body to one side | one leg | 1.2° | 3.0° | 8.3° | 4° |
 | Head in front of the shoulder | side | 4.3° | 9.6° | 7.9° | 10° |
-| Arms overhead, each arm | front | 1.9° | 4.2° | 23° | 10° between the sides |
+| Arms overhead, each arm | front | 1.9° | 4.2° | 23° | 20° between the sides (see below) |
 | Arms up the wall | side | 1.5° | 3.2° | 24° | the angle itself |
 | Forearms turned out, each | front | 5.4° | 15.4° | 21° | 25° between the sides |
 | Feet turned out, each | front | 3.7° | 9.1° | 5.7° | 15° between the sides |
@@ -72,7 +72,7 @@ A side of the ribs or the low back that is higher when you bend forward **can't 
 ## How it was tested
 
 - **Pictures.** The 3D body of the app (`site/human.js`) in 640 poses for fitting (seed 7) and three later sets of 694 to 854 pictures (seeds 91, 202, 303). Per picture the joints are known exactly. Changed at random: pose, small differences between left and right (half of the standing figures got small ones, as most people have), camera height 0.6 to 1.5 m, distance 2.1 to 4 m, turned up to 10°, phone crooked up to 3.5°, size in the picture, skin tone, background, brightness.
-- **Fitting.** The fixed numbers in `M` (pose.js) come from seed 7. The curve for squat depth was fitted on seeds 7, 91, 55 and 77. After seed 202 four limits were raised (trunk 3.5 to 4, arms 8 to 10, forearms 20 to 25, hip drop 6 to 7). Seed 303 was drawn after that. The check for a side photo that is not side on was set afterwards with seeds 202 and 303, and checked on 91.
+- **Fitting.** The fixed numbers in `M` (pose.js) come from seed 7. The curve for squat depth was fitted on seeds 7, 91, 55 and 77. After seed 202 four limits were raised (trunk 3.5 to 4, arms 8 to 10, forearms 20 to 25, hip drop 6 to 7). Seed 303 was drawn after that. The check for a side photo that is not side on was set afterwards with seeds 202 and 303, and checked on 91. On December 29, 2026 the arms went from 10 to 20: the drawn body says 4°, but in real people the same kind of model was off by about 18° in one study and about 6° in another (table further down). The two looks at one picture still have to agree within 10°. With arms that hang (under 50° on both sides) nothing is measured, and the person is asked for a new picture.
 - **Twice.** Each picture is measured as it is and as its mirror image. A habit of the model for one side turns round and cancels out. If the two differ by more than the limit, the answer is "not sure".
 - **Names of left and right.** From the front and from behind the names follow the picture (from behind your left is at the left). The model itself had them right too: in 3,056 looks at 1,528 of these pictures it swapped the hips once and the shoulders never. That is why it can also tell when a front photo is given as a back photo, and then nothing is measured. From the side the two shoulders almost cover each other, so there the middle of both is used.
 - **Bad photos.** The same 150 pictures, good and then made dark, blurred, half the size and strongly compressed. In 8 of the bad ones nobody was found, 5 of those from the side (0 of the good ones). Three measures got worse, 19 of 20 within: head in front 12.5° instead of 8.0°, arms overhead 7.1° instead of 4.8°, head tilt 4.8° instead of 3.0°. The others stayed about the same.
@@ -94,7 +94,7 @@ What this test can't show: one body shape and size, only shorts, no loose clothe
 | Knee going in when landing on one leg, against a motion lab. [Asaeda 2024](https://doi.org/10.1016/j.heliyon.2024.e36338) [A] | 15 people | The angle itself was 18.8 to 19.7° too high and did not follow the lab. The **change** from the start of the movement did. |
 | Knee angle seen from the front in a one-leg squat, hop and landing, against marking by hand. [Janisch 2026](https://doi.org/10.1186/s12891-026-09958-9) [A] | 16 healthy adults | On average 0.7° off, 19 of 20 results between 8.8° too low and 7.4° too high. |
 | Knee bend from the side, against a goniometer and marking by hand. [Yue 2026](https://doi.org/10.2196/102399) [A] | 15 healthy adults | Typical error 15.5° for set angles. Poor in one-leg standing (agreement 0.14). In 16% of the pictures the model was not sure enough. The authors don't want it used for decisions over time. |
-| Shoulder, elbow and knee range, app with this model against a motion lab. [Ravichandran 2026](https://doi.org/10.3390/s26237633) [A] | 30 young adults | Typical error 18° at the shoulder, 11° at the knee, 9° at the elbow. |
+| Shoulder, elbow and knee range, app with this model against a motion lab. [Ravichandran 2026](https://doi.org/10.3390/s26237633) [A] | 30 young adults | Typical error 18° at the shoulder, 11° at the knee, 9° at the elbow. Up to 9° of that at the shoulder may come from the lab system itself. |
 | Arm range after a stroke, against marking by hand. [Lazem 2026](https://doi.org/10.2196/87128) [A] | 27 people | Shoulder within about 6° in the lab and at home. |
 | Knees in jump tests, against a depth camera. [Babouras 2024](https://doi.org/10.1007/s11548-024-03156-5) [A] | 254 athletes | Small differences from the front, knees-in read too low. |
 
@@ -163,4 +163,4 @@ About 13 MB are loaded, once, after a tap (24 MB unpacked). Both the package and
 
 **Speed here** (4 shared cores, no graphics): start 0.3 s after loading, about 0.06 s per look, 0.15 to 0.3 s per photo, 2 to 3 s for a 3-second clip with 26 looks. Not tried on a real phone. The model card says 18 looks a second on a 2018 phone with its own app version. In a browser expect slower.
 
-**Clips.** Up to 30 seconds. 6 to 18 looks spread over it, then 6 around the deepest or highest one, then the start and that moment twice each. Tested with a WebM clip. iPhone clips (HEVC, MOV) could not be tested here, because the test browser can't play them.
+**Clips.** Up to 30 seconds. After each jump the app waits until the new picture is shown: a busy machine said "seeked" too early in 20 of 3,040 jumps, and the old picture was measured (`shown` in pose.js). 6 to 18 looks spread over it, then 6 around the deepest or highest one, then the start and that moment twice each. Tested with a WebM clip. iPhone clips (HEVC, MOV) could not be tested here, because the test browser can't play them.

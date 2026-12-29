@@ -1,5 +1,5 @@
 // Stand-in for site/pose.js, for tests only. Same shapes as the real one (measured points, findings, series), but every number is invented and nothing in the picture is looked at.
-// window.__pose steers it: { finds: {view: [...]}, ready: false, bad: 'why it failed', why: 'a remark with a good result', people: 2, face: 'left', noCanvas: 1, slow: ms, throws: 1, steps: n }. window.__posed counts what was asked.
+// window.__pose steers it: { finds: {view: [...]}, ready: false, bad: 'why it failed', refuse: 'the points were found, but it is another picture than asked for', why: 'a remark with a good result', people: 2, face: 'left', noCanvas: 1, slow: ms, throws: 1, steps: n }. window.__posed counts what was asked.
 (root => {
 const say = (t, even) => f => f.sure === 'unclear' ? `I can't tell from this picture about this: ${t.split('{')[0].trim().toLowerCase()}.` : f.even ? even : f.both ? 'Both knees move in, past the middle of your feet.' : t.replace('{s}', f.side || (f.one ? (f.l != null ? 'left' : 'right') : 'NOBODY')).replace('{v}', Math.round(Math.abs(f.v)));
 const FINDS = {
@@ -10,7 +10,7 @@ const FINDS = {
   turn_out: { n: 'Forearms turned out', unit: '°', min: 8, say: say('Your {s} forearm turns out less.', 'Both forearms turn out about the same.'), not: 'This one is rough.' },
   knee_in: { n: 'Knees moving in', unit: 'cm', min: 4, say: say('Your {s} knee moves in, about {v} cm.', 'Your knees stay about over your feet.'), not: 'Many people without knee pain move like this.' },
   hip_drop: { n: 'Hip dropping on one leg', unit: '°', min: 5, say: f => f.up ? `Your ${f.up} hip lifts.` : say('Your {s} hip drops.', 'Your hips stay about level on one leg.')(f), not: 'It does not show which muscle is weak, or whether one is.' },
-  depth: { n: 'Squat depth', unit: '°', min: 15, say: say('Your thighs stop above level, about {v} of 90 degrees down.', ''), not: 'Deeper is not better by itself.' },
+  depth: { n: 'Squat depth', unit: '°', min: 15, tens: 1, say: f => say('Your thighs stop above level, about {v} of 90 degrees down.', '')({ ...f, v: Math.round(f.v / 10) * 10 }), not: 'Deeper is not better by itself.' },
 };
 const V = (n, ...shows) => ({ n, who: 'Use the timer.', how: ['Stand'], shows }), VIEWS = { front: V('From the front', 'shoulder_h', 'lean'), back: V('From behind', 'shoulder_h', 'lean'), side_l: V('Your left side', 'head_fwd'), side_r: V('Your right side', 'head_fwd'), bend: V('Bending forward, from behind'), overhead: V('Both arms up', 'arm_up', 'lean'), turnout: V('Forearms turned out', 'turn_out'), squat: V('Squat', 'knee_in', 'depth'), oneleg_l: V('Slow squat on your left leg', 'knee_in', 'hip_drop'), oneleg_r: V('Slow squat on your right leg', 'knee_in', 'hip_drop'), wall: V('Arms up the wall', 'arm_up') };
 const f = (k, v, o = {}) => ({ k, v, unit: FINDS[k].unit, side: null, sure: 'clear', by: 'measured', ...o });
@@ -18,7 +18,7 @@ const FOUND = { front: [f('shoulder_h', 3.4, { side: 'left' }), f('lean', .8, { 
 // Where the joints of the drawn person in tests/look13.cjs are, as a share of the picture. From the front the left of the person is on the right, from behind on the left. A flipped picture was turned back first.
 const HALF = [[.055, .2], [.09, .33], [.1, .45], [.1, .47], [.1, .47], [.09, .47], [.035, .5], [.04, .7], [.045, .9], [.045, .915], [.06, .93]], S = () => root.__pose || {};
 function points(view, swap) {
-  const p = [], back = view === 'back' || view === 'bend', nose = /^side/.test(view) ? (S().face || (view === 'side_l' ? 'left' : 'right')) === (swap ? 'right' : 'left') ? -.04 : .04 : 0; for (const [x, y] of [[0, .1], [.01, .09], [.014, .09], [.018, .09], [-.01, .09], [-.014, .09], [-.018, .09], [.028, .095], [-.028, .095], [.01, .115], [-.01, .115]]) p.push([x, y]); p[0] = [nose, .1]; for (const [x, y] of HALF) p.push([x, y], [-x, y]);
+  const p = [], back = view === 'back' || view === 'bend', nose = /^side|wall/.test(view) ? (S().face || (view === 'side_r' ? 'right' : 'left')) === (swap ? 'right' : 'left') ? -.04 : .04 : 0; for (const [x, y] of [[0, .1], [.01, .09], [.014, .09], [.018, .09], [-.01, .09], [-.014, .09], [-.018, .09], [.028, .095], [-.028, .095], [.01, .115], [-.01, .115]]) p.push([x, y]); p[0] = [nose, .1]; for (const [x, y] of HALF) p.push([x, y], [-x, y]);
   return p.map(([x, y]) => ({ x: .5 + (back ? -x : x), y, z: 0, vis: .95 }));
 }
 const wait = ms => new Promise(r => setTimeout(r, ms)), count = k => { (root.__posed ||= {})[k] = (root.__posed[k] || 0) + 1; }, other = s => s === 'left' ? 'right' : s === 'right' ? 'left' : s;
@@ -31,7 +31,7 @@ root.POSE = {
   async ready(tell) { count('ready'); if (S().slow) for (let i = 1; i <= 4; i++) { tell?.(i, 4); await wait(S().slow); } return S().ready !== false; },
   async photo(blob, view, { swap } = {}) {
     count('photo'); if (S().slow) await wait(S().slow); if (S().throws) throw new Error('invented failure'); const b = await createImageBitmap(blob).catch(() => null); if (!b) return no('This phone can\'t open that picture. Take a new one, or save it as a JPEG.', view); const canvas = paper(b, swap); b.close();
-    if (view === 'bend') return { ok: true, why: 'The body points sit on the joints, not on the ribs.', view, finds: [], marks: null, canvas }; if (S().bad) return no(S().bad, view, S().noCanvas ? null : canvas); const marks = { pts: points(view, swap), w: canvas.width, h: canvas.height, people: S().people || 1 }, finds = measure(marks, view); return { ok: true, why: S().why || '', view, marks, canvas, finds: swap && !/^side/.test(view) ? flip(finds) : finds };
+    if (view === 'bend') return { ok: true, why: 'The body points sit on the joints, not on the ribs.', view, finds: [], marks: null, canvas }; if (S().bad) return no(S().bad, view, S().noCanvas ? null : canvas); const marks = { pts: points(view, swap), w: canvas.width, h: canvas.height, people: S().people || 1 }, finds = measure(marks, view); if (S().refuse) return { ...no(S().refuse, view, canvas), marks }; return { ok: true, why: S().why || '', view, marks, canvas, finds: swap && !/^side/.test(view) ? flip(finds) : finds };
   },
   async video(blob, view, { swap, onstep } = {}) {
     count('video'); const n = S().steps || 12; for (let i = 1; i <= n; i++) { await wait(S().slow || 20); try { onstep?.(i, n); } catch { /* the real one goes on as well */ } } if (S().bad) return { ...no(S().bad, view), key: null, series: [] };

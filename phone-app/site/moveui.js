@@ -29,7 +29,7 @@ const steps = l => h('ol', { class: 'steps' }, ...l.map(t => h('li', {}, t))), s
 const byDegree = id => on3d(id) && !!window.STAGE.effort?.(id), WARM = q => window.HUMAN.warm(q), scale = () => h('p', { class: 'huekey heat' }, h('span', {}, 'helps'), h('i', { 'aria-hidden': 'true', style: `background:linear-gradient(90deg,${[.25, .45, .65, .82, 1].map(WARM).join()})` }), h('span', {}, 'leads'));
 function keyOf(id) { if (byDegree(id)) return scale(); const e = info(id), t = { work: 'Works hardest', stretch: 'Gets stretched', press: 'Gets pressed', move: 'Moves' }[e?.act]; return t && window.STAGE?.move(id) ? h('p', { class: 'huekey' }, h('i', { style: `background:${hueOf(id)}` }), t) : null; }
 function legend(id, all = 1) { const e = info(id); if (!e) return null; const one = (c, t, l) => l.length > 0 && h('div', { class: 'lg' }, h('i', { style: `background:${c}` }), h('p', {}, h('b', {}, t + ' '), l.join(', ') + '.')); const m = uniq(e.main.map(plain)).map(low), hp = uniq(e.help.map(plain)).map(low).filter(x => !m.includes(x)); const short = !all && m.length > 4 ? [...m.slice(0, 2), `${m[2]} and ${m.length - 3} more`] : m; const q = byDegree(id) && window.STAGE.effort(id), mid = l => WARM(l.reduce((s, x) => s + x, 0) / (l.length || 1)); return h('div', { class: 'legend' }, one(q ? mid(q.main) : hueOf(id), { work: q ? 'Leads:' : 'Works hardest:', stretch: 'Gets stretched:', press: 'Gets pressed:', move: 'Moves:' }[e.act], short), all ? one(q ? mid(q.help) : window.STAGE?.HUE?.help || '#ffcf33', 'Helps:', hp) : null); }
-const SIMPLE = 'This phone shows the simple picture.';
+const SIMPLE = 'A simple picture that doesn’t move. This phone can’t show the moving one.';
 // The moving figure with its buttons. o.x: the item, for its side. o.small: only the two buttons that fit on the picture, for a session.
 // With less motion asked for, it stands still: the buttons then show where it starts and where it ends, and Play is there for whoever wants to see it move.
 function player(id, o = {}) {
@@ -60,7 +60,7 @@ function player(id, o = {}) {
 function look(id, o = {}) {
   const C = window.CHECKS3D?.[id], ar = (C?.props || []).filter(p => p.push).length, arrows = ar > 1 ? 'The arrows show' : 'The arrow shows', one = C?.side && /^(left|right)$/.test(o.side);
   const key = h('p', { class: 'small' }, [C?.key || (ar ? C.act === 'press' ? `${arrows} where to press.` : o.who === 'partner' ? ar > 1 ? 'The arrows are your push.' : 'The arrow is your push.' : `${arrows} which way to push.` : C?.spots ? /^look/.test(id) ? 'The dots show where to look.' : 'The dots show where to touch.' : ''), C?.lit.length ? 'In color: the part this is about.' : ''].filter(Boolean).join(' '));
-  const p = player(id, { small: 1, side: sideOf({ side: o.side }), name: o.name, fig: o.fig, alt: o.alt, onflat: () => { key.hidden = true; p.say(''); } }); p.box.classList.add('look'); if (one) p.say(o.side === 'right' ? 'Right side' : 'Left side');
+  const p = player(id, { small: 1, side: sideOf({ side: o.side }), name: o.name, fig: o.fig, alt: o.alt, onflat: () => { key.hidden = true; p.say(''); o.onflat?.(); } }); p.box.classList.add('look'); if (one) p.say(o.side === 'right' ? 'Right side' : 'Left side');
   return { el: h('div', { class: 'stagebox' }, p.box, p.flat, key), stop: () => p.stop() };
 }
 // A clock for what is held, or counted for a time. It belongs to `key` (a message, a check), so it runs on when the screen around it is drawn again.

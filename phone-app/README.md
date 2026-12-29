@@ -40,6 +40,9 @@ Every one of the 929 problems has a speed: call 911, be seen today, book within 
 | `stage.js`, `gear.js`, `moves3d.js`, `moveinfo.js`, `moveui.js` | The moving body for all 141 exercises, with weights, benches, bars and bands: which muscles work, set-up, steps, breathing, common slips, when to stop. |
 | `effort.js` | How strongly each muscle is lit in an exercise. For 44 exercises it comes from a physics model, for the rest it only tells leaders from helpers. Built by `knowledge/physics/mkeffort.cjs`. An estimate. |
 | `goals.js`, `goalplan.js`, `goaldata.js`, `moves2.js` | Goals: 233 of them, the home tests with typical values, the planner, and the 89 newer exercises. |
+| `sides.js` | Home tests on the left and on the right for every issue: which ones fit, how far the sides are apart, how much a test can be off at home, both sides over time. It also reads "left 70, right 45" from a message. |
+| `look.js`, `look.css` | The photo check: which view, how to take it, which side is right, what the phone or the AI saw, yes or no to each finding. |
+| `pose.js`, `pose/` | Finds the points of the body in a picture on the phone and works out angles and heights. `pose/` holds the model and its licence. Loaded only for a photo check. |
 | `kb.js`, `data/` | The big lists. `data/` is built by `knowledge/app/build.cjs` and fetched when a screen needs it. |
 | `engine.js`, `bridge.js` | The scoring engine: weighs what you said against all 929 problems and picks the question that would tell most. |
 | `wider.js` | "The closest matches" on the page of an issue: the engine and an AI that sees only your words name the problem apart from each other. It says when they agree, asks one question when they don't, and warns when it may be something for a doctor. |
@@ -89,6 +92,15 @@ In 9 of the 50 cases the true cause was not among the 26 patterns, so the app co
 - Home checks help little with naming a cause. They are worth doing for danger signs, for learning, and for seeing change over time.
 - How well untrained people do each check is itself an estimate, made from studies by someone who had not seen the rules.
 - Nobody real has been tested.
+
+### Tests of both sides and the photo check
+
+What was measured on 29 December, all on invented people and drawn pictures:
+
+- 39 tests have a left and a right. For 7 of them the line for a clear difference comes from a study of that very test. For 11 there is a study of it or of a similar test, but the line is this app's own. For 21 it is a rule of thumb (10 degrees, 5 cm, 15%). The page says which it is.
+- An invented person with eight issues that are only sore: 27 of the 37 tests offered are open, the others wait with a reason. One shoulder with pain of 2: 5 of 5 open. The same shoulder with pain of 6: 0 of 5.
+- The photo check on drawn bodies: the numbers for each measure are in `research/pose.md`. On real people studies found the same kind of model off by about 6 to 20 degrees, so arms count only above 20.
+- Not tested: a real person, a real phone, the look by the AI at a real picture, clips from an iPhone.
 
 ### The exam on published patients
 
@@ -150,7 +162,7 @@ node brain/needs.cjs all
 
 ### What the reviews found
 
-Fresh AI reviewers who had not built the app tried to break it on invented people. They found 48 and 31 faults in the first big version, then 44 and 71 in the version with goals and the big list. Five others then checked the 71 again: all gone, and 51 smaller ones found. All faults counted here are repaired, and each has a check in `tests/`. A last look by two fresh readers on 29 December found 14 more: hints of self-harm that got nothing, a goal page that asked for what a health rule leaves out (heavy bags with high blood pressure, swimming alone with seizures), and a cheerful button under a message about trouble when the AI can't be reached. Those are repaired too. Smaller open points are in `TASKS.md`, section 3. Every round so far also found faults that the repairs before it had added, so expect more.
+Fresh AI reviewers who had not built the app tried to break it on invented people. They found 48 and 31 faults in the first big version, then 44 and 71 in the version with goals and the big list. Five others then checked the 71 again: all gone, and 51 smaller ones found. All faults counted here are repaired, and each has a check in `tests/`. A last look by two fresh readers on 29 December found 14 more: hints of self-harm that got nothing, a goal page that asked for what a health rule leaves out (heavy bags with high blood pressure, swimming alone with seizures), and a cheerful button under a message about trouble when the AI can't be reached. Those are repaired too. Smaller open points are in `TASKS.md`, section 3. Every round so far also found faults that the repairs before it had added, so expect more. Three others then read the tests of both sides and the photo check: 56 findings, all real, all repaired, each with a check. The list is in `LOG.md`.
 
 ## Tests
 
@@ -166,6 +178,7 @@ GL=1 bash all.sh gl_b new_a3    # the moving exercises, the finer spots and the 
 bash all.sh rooms new_a new_b new_c new_d fix_safe fix_weeks fix_screens fix_engine words5   # one script per group of repairs
 bash all.sh goal1 goal2 goal2b goal_finish goal_fuzz goal_read gate1 gate2 sync_goals recs sync_eat plan9 newer10 "aim10 0 60" "aim10 60 120" "aim10 120 180" "aim10 180 240"   # goals: the gate, plans, whole weeks at random, reading every goal
 bash all.sh self12 "asks12 none,heart,bones" "asks12 blood,pregnant,crash,diabetes" "asks12 epilepsy,knee"   # every part of every goal, for people with a health fact: nothing asks for what a rule leaves out
+bash all.sh sides13 pose13 join13 "look13 photo" "look13 bend" "look13 video" "look13 claude" "look13 views" "look13 without" "look13 gates" "look13 real" "look13 mend" "look13 mend2" "look13 swap"   # the tests of both sides, the photo check, and both inside the app
 bash all.sh wide1 talk1 talk2 same_issue kb1 lib1 sys1 care1 carebuild join1   # the closest matches, the big lists, urgent pages, the whole-body system
 bash all.sh danger9 words9 urgent9 crisis9 whose9 fresh9 calm10 calm11 mix12 told2 hear hear2 speed11 way12 own13   # typed danger words, tap lists and urgent pages against each other; somebody else's danger; harmless words
 bash all.sh body9 body9_more body9_calm body9_sweep body9_risk body9_days links9 links10   # health facts and what they change; the Links screen

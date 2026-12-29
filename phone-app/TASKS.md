@@ -6,6 +6,9 @@ What is left to build, to test and to decide. Tick things off here. How to work 
 
 - [ ] **On a real phone.** Nobody has done it yet. Is the 3D body smooth? Do the exercises run? Is everything still there after closing the app?
 - [ ] **The live AI inside the app.** It can only be tested by the owner, in the app. Try the chat, the second reader (it should notice a worrying sentence that was not in the fixed words) and the reading voice.
+- [ ] **The photo check on a real phone, with real people.** It was built and tested on drawn figures. Does the model load (13.8 MB)? Are the points on the right places in a normal room? Are left and right ever swapped? Do the limits hold (arms 20 degrees, feet 15)?
+- [ ] **The look by the AI at a photo.** Needs `sample: { images: true }` in the declaration. Never tried live. Does it name the leg they stand on?
+- [ ] **The tests of both sides, done by real people.** Can they follow the steps? How far apart are two tries on two days? That would replace the rules of thumb in `OFF` (`site/sides.js`).
 - [ ] **A real physiotherapist or doctor.** Rules, danger signs, health facts, the 344 care records, the under-18 texts and the numbers that say a goal is reached were all written and re-read by AI only. Idea: a review pack, one page for each body part, with a box to tick or correct.
 - [ ] **Danger words with new sentences.** Three fair rounds on 29 December, fixed words alone: emergencies 43 of 60, 74 of 80 and 41 of 50 at once. Hints of self-harm only 14 of 40 and 16 of 50. The small AI reader caught 99 of 100 of the last set, with no false alarm in 100 harmless ones. More word rules are not the way: **test the reader inside the live app** with the sentences of `tests/unseen/5/`, then with new ones. How: `tests/unseen/README.md`.
 - [ ] **Problems without a written test.** More than 700 of the 929 were never tried on a described patient.
@@ -26,7 +29,7 @@ The owner marked these on 23 December.
 | Time machine | Partly. The story shows every day. You can't yet slide back to a date and see what it believed then |
 | Owns up when it's wrong | Partly. It says when it changed its mind. It doesn't keep score of its own guesses |
 | 40-second joint check | **To build.** Can be done in this app with the capability `motion` |
-| Watches you move | **To build.** Can be done in this app with the capability `camera` and a pose model that runs on the phone |
+| Watches you move | Partly. A photo or a clip of up to a few seconds is measured on the phone (Photo check). It doesn't watch live while you train |
 | Your ghost | **To build**, after "watches you move" |
 | Your double | **To build.** The 3D body shows every exercise, but it isn't you |
 | Talk over it mid-set | **To build.** Can be done in this app with the capability `dictation` or `speech` |

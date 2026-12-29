@@ -284,6 +284,6 @@ input::placeholder,textarea::placeholder{font-size:min(1em,4.6vw)}#app .bl-filte
 
 /* the same test left and right */
 .tests1{display:grid;gap:8px;min-width:0}.tests1>.go{justify-self:stretch}.tests1 h2{scroll-margin-top:120px;outline:none}.tests1 .row h3{margin:0}.tests1 .row .small{margin:2px 0 0}.tests1 .row.one{grid-template-columns:minmax(0,1fr)}.tests1 .got{margin:4px 0 0}
-.side1{gap:12px}.side1 h3,.sidehead{margin:0}.side1 .two{gap:8px}.side1 .two .go{padding-inline:8px}.side1>.link{justify-self:start}
+.side1{gap:12px}.side1 h3,.sidehead{margin:0}.side1 .two{gap:8px}.side1 .two .go{padding-inline:8px}.side1>.link{justify-self:start}.wrong1{color:var(--bad);font-weight:600;margin:0}.num[aria-invalid=true]{border-color:var(--bad)}.row.also{grid-template-columns:minmax(0,1fr);gap:0}.row.also p{margin:0}
 .both1{display:grid;grid-template-columns:1fr 1fr;gap:10px}.both1.one{grid-template-columns:1fr}.both1>div{display:grid;gap:2px;justify-items:center;text-align:center;align-content:start;background:var(--card);border-radius:14px;padding:14px 10px}.both1 b{font-size:1.75rem;line-height:1.15;overflow-wrap:anywhere}
-.sides2 .ln.l{stroke:light-dark(#2453e0,#8ea8ff)}.sides2 .pt.l{fill:light-dark(#2453e0,#8ea8ff)}.sides2 .ln.r{stroke:light-dark(#b4430f,#ffb071);stroke-dasharray:6 5}.sides2 .pt.r{fill:light-dark(#b4430f,#ffb071)}.sides2.mini{width:26px;flex:none}
+.sides2 .ln.l{stroke:light-dark(#2453e0,#8ea8ff)}.sides2 .pt.l{fill:light-dark(#2453e0,#8ea8ff)}.sides2 .ln.r{stroke:light-dark(#b4430f,#ffb071);stroke-dasharray:6 5}.sides2 .pt.r{fill:light-dark(#b4430f,#ffb071)}.sides2.mini{width:26px;flex:none}.sides2 .ax{font-size:clamp(15.5px,.8125rem,18px)}/* The curve is scaled to the page: 15.5 comes out at 13 on a 360 px phone. */
