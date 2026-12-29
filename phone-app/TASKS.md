@@ -7,9 +7,9 @@ What is left to build, to test and to decide. Tick things off here. How to work 
 - [ ] **On a real phone.** Nobody has done it yet. Is the 3D body smooth? Do the exercises run? Is everything still there after closing the app?
 - [ ] **The live AI inside the app.** It can only be tested by the owner, in the app. Try the chat, the second reader (it should notice a worrying sentence that was not in the fixed words) and the reading voice.
 - [ ] **A real physiotherapist or doctor.** Rules, danger signs, health facts, the 344 care records, the under-18 texts and the numbers that say a goal is reached were all written and re-read by AI only. Idea: a review pack, one page for each body part, with a box to tick or correct.
-- [ ] **Danger words with new sentences.** Written by someone who has not read the rules. The last fair run was on 29 December (43 of 60 emergencies at once, 15 by a question, none missed). Its gaps are repaired, so the next number needs new sentences. The used ones are in `tests/unseen/`.
-- [ ] **Problems without a written test.** More than 800 of the 929 were never tried on a described patient.
-- [ ] **Old phones and slow networks.** The first visit to the whole-body view loads about 1.9 MB. Speed was only measured in software drawing.
+- [ ] **Danger words with new sentences.** Written by someone who has not read the rules. The last fair run was on 29 December: 43 of 60 emergencies at once, 15 by a question, 2 with a warning that was too slow. Of 30 that need a doctor the same day, 5 got nothing. Its gaps are repaired, so the next number needs new sentences. The used ones are in `tests/unseen/`.
+- [ ] **Problems without a written test.** More than 700 of the 929 were never tried on a described patient.
+- [ ] **Old phones and slow networks.** The first visit to the whole-body view loads about 2.2 MB (0.5 MB when packed). Speed was only measured in software drawing.
 
 ## 2. To build: the must-have list
 
@@ -48,7 +48,7 @@ Plans and goals:
 - [ ] With many plans at once a day can get long: 84 minutes for one made-up person with six plans.
 - [ ] With five goals that share muscles, a run comes only about every fourth day.
 - [ ] 15 of the 233 goals stop changing after week 12 for people of 65 and older who only have a band. 12 of them wait for a tool and say so.
-- [ ] The goal search finds nothing for some plain wishes, like "chase my dog" or "do the worm".
+- [ ] The goal search finds the wrong goals for "chase my dog" and nothing for "do the worm".
 
 Reading what is typed:
 - [ ] "He gave me the all clear" is heard as a limit. "Out of breath after two flights of stairs" opens the list of signs.
@@ -62,8 +62,8 @@ Pictures:
 - [ ] Muscle glow by effort comes from the physics model for 44 of 141 exercises. The rest only tell leaders from helpers.
 
 Sources:
-- [ ] About 50 of the 929 problems have no source. Nearly all percentages are estimates by an AI.
-- [ ] Treatments that count as strong or moderate but name no study of their own: about a third of each when counted halfway. Count again, then find a study or lower the mark.
+- [ ] 104 of the 929 problems have no source. Nearly all percentages are estimates by an AI.
+- [ ] Treatments that count as strong or moderate but name no study of their own: 45% of the strong ones and 42% of the moderate ones. Find a study or lower the mark.
 
 ## 4. To decide (the owner)
 
@@ -74,6 +74,7 @@ Sources:
 - [ ] Private at first, or for others too. For others it needs legal advice about health apps.
 - [ ] Health chats are answered by an AI in the United States. Is that all right?
 - [ ] Bring this branch into `main`, so new chats find it by themselves.
+- [ ] 23 of the 216 published patients come from reports with a "no changes" licence, and this repository is public. Leave their short retellings in, or take them out? The app itself does not use them, only the exam does.
 
 ## 5. Later: the real phone app
 
@@ -87,4 +88,4 @@ Sources:
 - [x] The detailed 3D body with all views, and 141 exercises shown by it
 - [x] 929 problems, 233 goals, how they are linked, and how strongly
 - [x] The exam with 216 published patients
-- [x] Every fault the independent reviewers have found so far
+- [x] The faults the independent AI reviewers have found so far, except the small ones in section 3

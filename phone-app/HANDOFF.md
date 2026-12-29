@@ -24,7 +24,7 @@ What the owner has asked for, and what stays true:
 
 - `site/` is the app: plain JavaScript files, no build step. `index.html` loads them in order.
 - **Fixed rules decide** danger signs, causes, exercises and doses. **The AI only listens and explains.** Code decides what is saved.
-- The problem list, goals, links and muscle data are made from the files in `knowledge/`. After changing one of those, run `node knowledge/app/build.cjs site` and `node knowledge/app/checkcare.cjs`.
+- The problem list, goals and links are built from the files in `knowledge/`. After changing one of those run, from `phone-app/`: `python3 -I knowledge/arena/merge.py`, `python3 -I knowledge/arena/mklinks.py`, `node knowledge/app/build.cjs site`, `node knowledge/app/checkcare.cjs`. Everything else in `site/` is the source itself. `README.md` has the full table.
 - It runs inside a claude.ai artifact, which gives it storage, the AI and speech. On a plain web server it works too, but saves on that device only and has no AI.
 
 ## Rules that must hold
@@ -32,18 +32,19 @@ What the owner has asked for, and what stays true:
 1. **Doubt goes to the careful side.** No rule for something means no. A warning can never be cleared by the AI.
 2. **One place for each question.** Use these, never a second copy:
    - May this exercise be done? `gate()` in `goals.js` for goals, `why.js` and `proof.js` for both.
+   - What does a goal ask people to do by themselves (sprint, game, hard ride)? `SELF` in `proof.js` and `ASKS` in `goals.js`. A new goal needs its line there; `asks12` tells you when one is missing.
    - What does a health fact mean? `health.js`. Unknown facts lead to a question, not to silence.
    - Does something hurt too much right now? `A.flareOf()` in `app.js`, used by `hot()` in `goals.js`.
    - Which tools does the person have? Write with `setKit()` in `goals.js`, read with `M.hasKit` in `memory.js`.
    - Which danger signs are asked? `SIGNS` in `reader.js`.
    - What is an issue called? `SPACES.yours()`.
-3. Plans for sore spots use only the 52 older, checked exercises. The 89 newer ones are for goals.
+3. Plans for sore spots use only the 52 older exercises. They were re-read most often, but by AI only. The 89 newer ones are for goals.
 4. Old records must keep working. Never rename an id. New fields get a safe default.
 5. An emergency gives its card at once, on every screen, and an open danger question holds every session. Danger to someone else gets its own card and stays out of this person's record.
 6. 811, 911 and 988 stay. The words of a crisis answer stay.
 7. Never write: safe, no cancer, the exact tissue, which nerve or disc, that posture, fascia, knots or imbalance caused it, or that an injury is coming.
 8. Phone first: 360 to 430 px wide, touch targets of 44 px, no text under 13 px, light and dark.
-9. This repository is public. No real person's health data in it, ever. All people in the tests are invented.
+9. This repository is public. No private health data in it, ever. The only real people are the 216 from published case reports in `knowledge/patients/`. All others are invented.
 
 ## How to test
 
@@ -53,7 +54,7 @@ P=4 bash all.sh rooms s1 goal1 body9 danger9        # the names are the files; e
 GL=1 WAIT=15000 bash all.sh gl_b                    # with 3D, one or two at a time
 ```
 
-It needs Node, and Playwright with Chromium (both are there in the cloud sessions). `README.md` lists the suites. Every repair gets a check that fails before and passes after. Known and accepted: `r3` "bad 1", `q1` and `n1` one flag each, `lim` one known miss.
+It needs Node, and Playwright with Chromium (both are there in the cloud sessions). `README.md` lists the suites. Every repair gets a check that fails before and passes after. Known and accepted: `r3` "bad 1", `q1` one flag, `lim` one known miss.
 
 Two traps: a test that uses "two hours later" can break late in the evening, and `healthy.json` holds the plans for healthy people as they should be. After a wanted change to plans, make it again with `NEW=1 node gate1.cjs` and read the difference.
 
@@ -67,4 +68,8 @@ Two traps: a test that uses "two hours later" can break late in the evening, and
 
 All numbers with their limits are in `README.md`. In short: an AI that reads only the patient's words named the right problem first in 81% of 106 published patients, the app's own scoring engine in 48%, the older rules in 13%. No real person has been tested, and no professional has checked the rules.
 
-**Never tune anything on the second half of the exam patients** (`knowledge/arena/`): it was used once and only counts if it stays unseen.
+**The second half of the exam patients is used up.** It was scored once, and 6 of the 21 problems that were added afterwards came from it. Never tune on it. The next fair number needs new patients.
+
+## The other pages
+
+Both are private pages of the owner: "Body coach end goal" (the dream version and the marks for must have, nice, skip), https://claude.ai/artifact/V2Zn4t9mWqjDr9YKo9LB5j, and "Body coach plan" (costs and build order for the real phone app), https://claude.ai/artifact/XE5KkFugGx9zABg7kxeycP.

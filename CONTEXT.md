@@ -70,6 +70,8 @@ Past chats (for continuity): `C:\Users\Alex_\.cursor\projects\c-phsioclick\agent
 
 ## If you were just spun up for a new chat
 
+**For the phone app ("Dot Body") go to [`phone-app/HANDOFF.md`](./phone-app/HANDOFF.md) and [`phone-app/TASKS.md`](./phone-app/TASKS.md). The steps below are only for the old web app.**
+
 1. Read `CLAUDE.md` (you should already have) and this file.
 2. Open `stages/00-orientation/CONTEXT.md` for a 5-minute ramp.
 3. Then open the **active** stage: `stages/02b-tracking-implementation/CONTEXT.md`. Its Inputs table tells you what else to read (the planning spec at `stages/02-tracking-metrics/output/plan.md` and the swap-point notes in `stages/02a5-ux-implementation/output/completion-log.md` are the two big ones). The next-chat kickoff prompt is at `stages/02b-tracking-implementation/output/IMPLEMENTATION_KICKOFF_PROMPT.md`.

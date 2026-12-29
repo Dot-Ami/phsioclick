@@ -9,4 +9,5 @@ const cols = [], out = {}; for (const k of C) { let a = 0, b = 0, h1 = 0, h3 = 0
     const flag = x.d != null ? x.d > .12 : x.risk !== undefined ? !!x.risk && !(Array.isArray(x.risk) && !x.risk.length) : x.u != null ? x.u >= 2 : null; if (flag != null) { if (c.urgent >= 2) { bad++; badHit += flag; } else if (c.urgent === 0) { okN++; okFlag += flag; } } }
   const pc = v => (100 * v / n).toFixed(0) + '%'; out[k.n] = rows; cols.push([k.n, n, pc(a), pc(b), pc(h1), pc(h3), cal ? pc(cal) : '', bad ? `${badHit}/${bad}` : '', okN ? `${okFlag}/${okN}` : '']); }
 const head = ['contestant', 'n', 'first', 'in top 3', 'first (or part)', 'top 3 (or part)', 'said chance', 'dangers seen', 'false alarms']; const w = head.map((h, i) => Math.max(h.length, ...cols.map(c => String(c[i]).length))); for (const r of [head, ...cols]) console.log(r.map((x, i) => String(x).padEnd(w[i])).join('  '));
-fs.writeFileSync(__dirname + `/result_${half}.json`, JSON.stringify({ n: L.length, head, cols, rows: out }));
+fs.mkdirSync(__dirname + '/out', { recursive: true }); // result_tune.json and result_locked.json next to this file are the ones from the exam and stay as they are
+fs.writeFileSync(__dirname + `/out/result_${half}.json`, JSON.stringify({ n: L.length, head, cols, rows: out }));

@@ -12,7 +12,7 @@ This folder stands on its own. It does not touch the older web app in `bodymap-a
 |---|---|
 | `site/` | The app itself. Plain JavaScript, no build step. |
 | `brain/` | What the app knows, as data: the hands-on checks, the muscle book, the study strengths, the invented test cases, and the scripts that build and measure them. |
-| `knowledge/` | The big lists and how they were made: 929 body problems, 233 goals, 83 abilities with home tests, 141 exercises, the links between them, the scoring engine, the physics of how muscles lean on each other, and the exam on published patients. Start with `knowledge/PLAN.md`. |
+| `knowledge/` | The big lists and how they were made: 929 body problems, 233 goals, 83 abilities (80 of them with a home test), 141 exercises, the links between them, the scoring engine, the physics of how muscles lean on each other, and the exam on published patients. Start with `knowledge/PLAN.md`. |
 | `tests/` | The checks. They open the real app in a browser, or run its rules on invented people. |
 | `body3d-build/` | The scripts that made the 3D body, the moving exercises and the data of the overlap engine. Its own README says how. |
 | `research/` | Notes with links: keeping an AI honest, how good home checks are, what a real diagnosis needs. |
@@ -50,23 +50,38 @@ Every one of the 929 problems has a speed: call 911, be seen today, book within 
 | `think.js` | Ranks causes, questions its own best guess, and picks the next check. |
 | `honest.js` | Plain code that checks the AI: nothing is saved that you did not say, and sentences that are too sure are cut. |
 | `reader.js` | The second reader: a small AI call that reads each message again. It may raise a warning, ask, hold a fact or cut a sentence. It can never clear a warning or make a plan harder. |
-| `exam.js`, `muscles.js` | Built from `brain/*.json` by `brain/mkbook.cjs`. Do not edit by hand. |
-| `proof.js` | What the choices rest on, and what every exercise and every home test does to the body. This is the source: edit it here. (`brain/mkproof.sh` made only its first version.) |
+| `health.js` | What every health fact, medicine, operation and age means for exercise. The only place that decides it. An unknown fact leads to a question. |
+| `exam.js`, `muscles.js` | The hands-on checks and the muscle book. This is the source: edit them here. (`brain/mkbook.cjs` made only their first version and stops, so it can't undo later repairs.) |
+| `proof.js` | What the choices rest on, and what every exercise and every home test does to the body. This is the source: edit it here. (`brain/mkproof.sh` made only its first version and stops now.) The table `SELF` holds what a goal asks people to do by themselves, like sprints, a game or a climbing wall. |
 | `why.js` | Weighs strength, stretching, hands-on work and rest for one problem, with reasons. |
 | `knowledge.js` | Questions, danger signs, causes, exercises, and the text sent to the AI. |
 | `more.js`, `app.js`, `figures.js`, `body.js` | The screens and drawings. |
+
+**Which file is the source?** Everything in `site/` is, with these exceptions. They are built, so change what they are built from:
+
+| Built file | Built from | With |
+|---|---|---|
+| `site/data/`, `site/goaldata.js`, `site/moves2.js` | `knowledge/problems/`, `cond_care/`, `goals/`, `exercises/`, `links/` | `python3 -I knowledge/arena/merge.py`, `python3 -I knowledge/arena/mklinks.py`, `node knowledge/app/build.cjs site`, then `node knowledge/app/checkcare.cjs` |
+| `site/effort.js` | `knowledge/physics/` | `node knowledge/physics/mkeffort.cjs` |
+| `site/webdata.js` | `body3d-build/data/` | `cd body3d-build && python3 -I mkweb.py` |
+| `site/body3d/`, `site/rig.js` | the Z-Anatomy models | see `body3d-build/README.md` |
+
+On 29 December all of these except the last were run again from a fresh copy and gave exactly the files in `site/`.
 
 **Who decides what:** fixed rules decide danger signs, causes and exercises. The AI only listens and explains. Code decides what gets saved.
 
 ## How good is it?
 
-Measured on invented people, with answers written by someone who had not seen the rules. Half of the cases were used to set the numbers. These results are from the other half (50 cases).
+This table is about the older rules (26 patterns). Measured on invented people, with answers written by an AI writer that had not seen the rules. Half of the cases were used to set the numbers. These results are from the other half (50 cases).
 
 | | Right cause first | Right cause in the top three |
 |---|---|---|
-| From answers alone | 46% | 61% |
-| With home checks, on your own | 49% | 68% |
-| With home checks and a second person | 50% | 68% |
+| From answers alone | 38% | 50% |
+| With home checks, on your own | about 40% | about 56% |
+| With home checks and a second person | about 41% | about 56% |
+
+In 9 of the 50 cases the true cause was not among the 26 patterns, so the app could not get them right. Counted without those 9, as this page did earlier, it is 46% and 61%, 49% and 68%, 50% and 68%.
+
 
 - When a card says "Fits best", it was right about 6 times in 10. "Best guess so far": about half. "Possible fit": about 1 time in 6.
 - With only 50 cases, a difference of a few points means little.
@@ -91,23 +106,24 @@ The list has 929 problems. 216 patients from published case reports were turned 
 
 - When the engine and the AI named the same problem (53 people), it was right in 87%. When they were close: 78%. Far apart: 67%, and the engine was never right then.
 - In the real app both readers get less neat input. On 46 of the practice patients, with the app's own prompt, the AI named the right problem first in 76% and had it in its top three in 93%. All 542 sentences it quoted were really said. It saw 13 of 14 dangers, with 1 false alarm in 21.
-- The scoring engine had it first in 30% (top three 52%) when it only knew what someone can tap, and in 48% (72%) once the AI had read their words. These patients were also used to set its numbers, so expect less.
+- When the scoring engine only knew what someone can tap, it had the right problem first in 17% (top three 43%) in the stored run, and in 33% (54%) with the app of 29 December. These patients were also used to set its numbers, so expect less. An earlier figure of 48% (72%), with the AI's reading added, can't be checked again: its answers were not kept.
+- Count it again: `node knowledge/arena/score.cjs tune` (add `LOCKED=1` and `locked` only to look at the result above, never to tune) and `node knowledge/arena/appscore.cjs` for the 46 patients. The AI's stored answers are in `knowledge/arena/exam/`.
 - Case reports are mostly about rare and striking problems, so this is not how it would do in a normal clinic. They were written up by people who already knew the answer. The AI may have met some of them before.
 - 21 problems were added after the exam, because the exam showed that they were missing. They have not been tested.
-- Nearly all percentages behind the list are estimates written by an AI from clinical knowledge, with studies where they were found. About 50 problems have no source at all. Some of the exercises have weak or no studies behind them.
+- Nearly all percentages behind the list are estimates written by an AI from clinical knowledge, with studies where they were found. 104 of the 929 problems have no source at all. Some of the exercises have weak or no studies behind them.
 
 ### The second reader
 
-Tried on 180 messages written by AI writers that had not seen the rules, half worrying and half harmless.
+Tried on 180 messages by AI writers that had not seen the rules, half worrying and half harmless.
 
 | | Worrying ones noticed | False alarms |
 |---|---|---|
 | Fixed words alone: a warning or a list of danger signs to tick | 65 of 90 | 5 warnings, 42 lists of 90 |
 | With the second reader | 90 of 90 | 0 of 90 |
 
-The fixed words alone miss new ways of saying it. The last fair check, on 29 December: 150 new sentences by a writer who had not seen the rules, one single run, no AI.
+The fixed words alone miss new ways of saying it. The last fair check, on 29 December: 150 new sentences by an AI writer that had not seen the rules, one single run, only the fixed words. "Before" is the version of 26 December that was live until then (commit `97f417b`).
 
-| Fixed words alone | This version | The version before |
+| Fixed words alone | On the day of the test, before the repairs | Before |
 |---|---|---|
 | 60 emergencies: emergency or crisis card | 43 | 25 |
 | ... the question with the danger signs | 15 | 31 |
@@ -118,6 +134,8 @@ The fixed words alone miss new ways of saying it. The last fair check, on 29 Dec
 | 60 harmless: quiet / the question / a false warning | 50 / 8 / 2 | 50 / 10 / 0 |
 
 The gaps it showed are repaired, so all three sets are raised now. That says nothing about the next new sentence. The sets are in `tests/unseen/` and can't be used for a fair number again. So the readers matter, and nobody should count on the app to notice a danger sign. (An earlier check, on 266 sentences partly aimed at known gaps, missed 91. Those are kept in `tests/words5.json`.)
+
+A last look on 29 December found that harmless words next to a danger could hide it ("my arm went numb watching a film"), and that ordinary goodbyes could raise a crisis card. Both are repaired and are kept as tests (`tests/mix12.json`).
 
 They are not real people, so expect less in real life. When the second reader can't be reached, the fixed words decide and the message is read again later.
 
@@ -131,7 +149,7 @@ node brain/needs.cjs all
 
 ### What the reviews found
 
-Fresh AI reviewers who had not built the app tried to break it on invented people. They found 48 and 31 faults in the first big version, then 44 and 71 in the version with goals and the big list. Five others then checked the 71 again: all gone, and 51 smaller ones found. All known ones are repaired, and each has a check in `tests/`. Every round so far also found faults that the repairs before it had added, so expect more.
+Fresh AI reviewers who had not built the app tried to break it on invented people. They found 48 and 31 faults in the first big version, then 44 and 71 in the version with goals and the big list. Five others then checked the 71 again: all gone, and 51 smaller ones found. All faults counted here are repaired, and each has a check in `tests/`. Smaller open points are in `TASKS.md`, section 3. Every round so far also found faults that the repairs before it had added, so expect more.
 
 ## Tests
 
@@ -145,17 +163,19 @@ READ=1 UNDO=1 node fuzz_rooms.cjs 3 400 7   # random taps over many issues at on
 GL=1 node pick3.cjs            # taps all over the 3D body: right part, right side
 GL=1 bash all.sh gl_b new_a3    # the moving exercises, the finer spots and the views in 3D
 bash all.sh rooms new_a new_b new_c new_d fix_safe fix_weeks fix_screens fix_engine words5   # one script per group of repairs
-bash all.sh goal1 goal2 goal2b goal_finish goal_fuzz goal_read gate1 gate2 sync_goals recs sync_eat plan9 "aim10 0 80" "aim10 80 160" "aim10 160 240"   # goals: the gate, plans, whole weeks at random, reading every goal
+bash all.sh goal1 goal2 goal2b goal_finish goal_fuzz goal_read gate1 gate2 sync_goals recs sync_eat plan9 newer10 "aim10 0 60" "aim10 60 120" "aim10 120 180" "aim10 180 240"   # goals: the gate, plans, whole weeks at random, reading every goal
+bash all.sh "asks12 none,heart,bones" "asks12 blood,pregnant,crash,diabetes" "asks12 epilepsy,knee"   # every part of every goal, for people with a health fact: nothing asks for what a rule leaves out
 bash all.sh wide1 talk1 talk2 same_issue kb1 lib1 sys1 care1 carebuild join1   # the closest matches, the big lists, urgent pages, the whole-body system
-bash all.sh danger9 words9 urgent9 crisis9 whose9 fresh9 calm10   # typed danger words, tap lists and urgent pages against each other; somebody else's danger; harmless words
-bash all.sh body9 body9_more body9_risk body9_days links9 links10   # health facts and what they change; the Links screen
+bash all.sh danger9 words9 urgent9 crisis9 whose9 fresh9 calm10 calm11 mix12 told2 hear hear2 speed11   # typed danger words, tap lists and urgent pages against each other; somebody else's danger; harmless words
+bash all.sh body9 body9_more body9_calm body9_sweep body9_risk body9_days links9 links10   # health facts and what they change; the Links screen
 node taps_d.cjs                 # random taps through whole sessions: put off, carried on, reloaded
 GL=1 node walk_d.cjs 3 390 844 light out/walk   # a picture of every screen, for a look by eye
 node ../brain/reader/risk_unseen.cjs   # pregnancy, weak bones, operations and more, by the fixed words alone
 ```
 
 `all.sh` prints one line per test. Look at `exit` and `flagged`, not only the last line.
-Two things are known and left as they are: `r3` reports one false alarm on purpose (it is over-careful), and `q1` flags a line that only contains the words "bad heel".
+`fix_safe` is long. `S=11 node fix_safe.cjs` runs one of its parts.
+Three things are known and left as they are: `r3` reports one false alarm on purpose (it is over-careful), `q1` flags a line that only contains the words "bad heel", and `lim` has one known miss.
 
 ## Running it
 
@@ -164,6 +184,8 @@ The app expects to live in a Claude artifact, which gives it storage, the AI and
 ## Credits
 
 The 3D body is made from [Z-Anatomy](https://www.z-anatomy.com/) (CC BY-SA 4.0), which builds on BodyParts3D, © The Database Center for Life Science (CC BY-SA 2.1 Japan). The changed models in `site/body3d/` are shared under CC BY-SA 4.0. The decoder in `site/unpack.js` is from meshoptimizer, © Arseny Kapoulkine, MIT licence. How muscles lean on each other was worked out with the MyoSim models (Apache 2.0) in the MuJoCo physics engine; the scripts are in `knowledge/physics/`.
+
+The exam uses 216 published case reports. `knowledge/patients/` holds a short retelling of each, with its PubMed Central number. Their licences: CC BY 154, CC BY-NC 29, CC BY-NC-ND 23, CC BY-NC-SA 7, open access without a named licence 2, not found 1. The 23 with "no changes" (ND) are an open question, see `TASKS.md`, section 4.
 
 ## Before anyone relies on it
 
