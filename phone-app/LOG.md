@@ -11,7 +11,7 @@ Newest first. Dates are UTC, 2026.
 - One function, `tryNo()`, decides for tests and for photos. Its limits are in `HANDOFF.md`.
 - A fault that showed only on a busy machine: after a jump in a clip the old picture was sometimes still there, and it was measured at the new time (20 of 3,040 jumps). The clip now waits until the new picture is shown (0 of 5,760).
 
-Not in the live app yet, and not tried on a real phone.
+In the live app since 29 December (version `1798538577-bb10`). Not tried on a real phone or with real people.
 
 ### The review of these two parts: 56 findings
 
