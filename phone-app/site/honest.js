@@ -114,6 +114,9 @@ const PLAN = /\b(?:booked(?: in)?|appointment|supposed to|due to (?:get|have|see
 const WENT = { test: x => HADWAS.test(x) || /(?<![\w'])i (?:\w+ed|ran|did|went|took|drove|swam|taught|wore|rode|ate|drank|had|kept|lived)\b/.test(x) };
 const BACKTHEN = /\b(?:back (?:in|when|then)|before (?:the|my|we|i|our) \w+|at (?:uni\w*|school|college)|in (?:high )?school|in my (?:teens|twenties|thirties|forties|fifties|youth|early|late)|growing up|grew out of|when i was|used to|until|till|retired|as a (?:kid|child|teen\w*|student))\b/;
 const ANYQ = /^(?:(?:so|and|but|ok|hey|also|oh|well)[, ]+)*(?:do|does|did|can|could|is|are|would|will|might) (?:people|anyone|someone|everyone|they|it|that|this|a|an|the|these|those|most|some)\b/, TOPICSAY = /^(?!(?:can|could|would) you (?:believe|imagine))(?:(?:so|and|but|ok|hey|also|oh|well|or|any chance|wait)[, ]+)*(?:can|could|does|do|did|is|are|was|would|will|when|why|how|what|which|who|should|any chance|isn't|aren't|doesn't|don't|wouldn't)\b/, SELFSAY = /(?<![\w'])(?:i|i'm|i've|i'd|me|my|mine|myself|we|our)(?![\w'])/;
+// "It clicks if I squat" and "if I reach up, it pinches" say what happens. They are not a what-if.
+const IFSO = /\b(?:hurt\w*|ach(?:e|es|ing|y)|pain\w*|sore|stiff\w*|tight\w*|click\w*|crack\w*|pop(?:s|ping)?|pinch\w*|pull\w*|burn\w*|tingl\w*|weak\w*|wobbl\w*|shak\w*|cramp\w*|catch\w*|worse|better|have to|has to|need to|needs to|can'?t|feels?|gets?|goes|gives?)\b/;
+const whenIf = bit => { if (/\bwhat if\b|\b(?:would\w*|might|could|should|will|will not|won'?t|i'll|it'll)\b/.test(bit)) return false; const i = bit.search(/\bif\b/), head = bit.slice(0, i), tail = bit.slice(i).replace(/^if (?:i|it|this|my \w+)\b/, ''), n = tail.search(/(?:,\s*|\s)(?:i|my|it|the|then|that)\b/); return IFSO.test(head) || n >= 0 && IFSO.test(tail.slice(n)); };
 // f: { kind, text, quote, who, when, sure }. said: their last messages, newest first.
 // Gives { do: 'save' | 'hold' | 'drop', f, why }. A held line is shown with one button, and is saved only if they tap it.
 function fact(f0, said) {
@@ -130,7 +133,7 @@ function fact(f0, said) {
   const whom = PROXY.test(s) ? 'me' : whose(sent, qa, Math.max(qa + 1, Math.min(qe, got[2])), String(src));
   if (!PROXY.test(s) && (f.who === 'other' || FAMILY.test(sent) || whom === 'other' && !HANDSON.test(sent))) { if (!(SELFMADE.test(upto) && (/\b(i|i've|i'm)\b/.test(bit) || /\bmy\b/.test(bit) && !OTHERS.test(bit)))) return out('hold', 'That sounds like it is about someone else'); }
   // a question, a what-if, a worry
-  if (/\?/.test(sent.slice(-3)) && ASKS.test(bit) || ASKS.test(sent) && /\?/.test(sent.slice(-3)) && got[1] === 0 || WHATIF.test(bit) && health || ask1 && (health || heavy)) return out('drop', 'You asked about it. You did not say it is so');
+  if (/\?/.test(sent.slice(-3)) && ASKS.test(bit) || ASKS.test(sent) && /\?/.test(sent.slice(-3)) && got[1] === 0 || WHATIF.test(bit) && health && !(!heavy && whenIf(bit)) || ask1 && (health || heavy)) return out('drop', 'You asked about it. You did not say it is so');
   if (health && FEAR.test(upto) && !FEAR.test(t) && /\b(will|'ll|might|could|may|of|about|end up|become|turn into)\b/.test(upto)) { f.kind = 'belief'; f.text = 'Worried about ' + f.text.replace(/^[A-Z](?=[a-z])/, x => x.toLowerCase()); f.weak = 'a worry, not a finding'; delete f.when; delete f.sure; return out('save'); }
   // no said, yes stored
   const flat = /\b(high|low|bad|poor|raised)\b/.test(t) && /\b(normal|fine|ok|okay|good|perfect)\b/.test(bit);

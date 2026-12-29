@@ -167,7 +167,7 @@ bash all.sh rooms new_a new_b new_c new_d fix_safe fix_weeks fix_screens fix_eng
 bash all.sh goal1 goal2 goal2b goal_finish goal_fuzz goal_read gate1 gate2 sync_goals recs sync_eat plan9 newer10 "aim10 0 60" "aim10 60 120" "aim10 120 180" "aim10 180 240"   # goals: the gate, plans, whole weeks at random, reading every goal
 bash all.sh self12 "asks12 none,heart,bones" "asks12 blood,pregnant,crash,diabetes" "asks12 epilepsy,knee"   # every part of every goal, for people with a health fact: nothing asks for what a rule leaves out
 bash all.sh wide1 talk1 talk2 same_issue kb1 lib1 sys1 care1 carebuild join1   # the closest matches, the big lists, urgent pages, the whole-body system
-bash all.sh danger9 words9 urgent9 crisis9 whose9 fresh9 calm10 calm11 mix12 told2 hear hear2 speed11 way12   # typed danger words, tap lists and urgent pages against each other; somebody else's danger; harmless words
+bash all.sh danger9 words9 urgent9 crisis9 whose9 fresh9 calm10 calm11 mix12 told2 hear hear2 speed11 way12 own13   # typed danger words, tap lists and urgent pages against each other; somebody else's danger; harmless words
 bash all.sh body9 body9_more body9_calm body9_sweep body9_risk body9_days links9 links10   # health facts and what they change; the Links screen
 node taps_d.cjs                 # random taps through whole sessions: put off, carried on, reloaded
 GL=1 node walk_d.cjs 3 390 844 light out/walk   # a picture of every screen, for a look by eye

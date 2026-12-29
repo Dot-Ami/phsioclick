@@ -2,6 +2,16 @@
 
 Newest first. Dates are UTC, 2026.
 
+## 29 December: many issues told in one go
+
+A long list of issues, typed the way people type, showed four weak places. All repaired, checks in `tests/own13.cjs`:
+- Training words beside "weak side" (pecs, lats, core, does not activate) no longer raise the stroke alarm. The app asks instead. Anything sudden, or a face, an arm, a leg, numbness or speech next to it, is still an emergency.
+- "It clicks if I squat" is a fact, not a what-if, so it is saved.
+- An issue told in words now lights up its place on the body: front, back and side of the shoulder, between the shoulder blades, lats, traps, low back, abs, obliques, chest.
+- Links: a belly muscle that only feels weak no longer brings up organ and blood vessel warnings. With pain, or with nothing told yet, it still does.
+
+Next, asked for on the same day: movement, strength and flexibility tests with a left and a right result in every issue, and a photo or video check.
+
 ## 27 to 29 December: last repairs, tests, handover
 
 Asked for: finish what was under way, bring the documents and the task list up to date, and go on in a new chat.

@@ -356,10 +356,12 @@ const openNow = x => { if (!x.warn.has('open')) { const s = x.rec.stop, l = x.al
 const soloOf = x => alarms(x).rows.filter(r => r.alone.size).map(r => told1(warns().find(w => w.id === r.id), r.alt)).sort((p, q) => q.v - p.v);
 const CANCER = ['neck', 'upback', 'back', 'chest', 'belly', 'shoulder', 'hip', 'thigh'], hadCancer = x => tryit(() => arr(M().risksOf(x.rec).cancer).length > 0, false);
 const OWNLIST = ['stroke', 'both_legs', 'both_arms', 'hands_feet', 'weak_legs', 'cancer', ...WARN.map(r => r.id)], FIRST = (s, n = 1) => (s.match(/[^.!?]+[.!?]+/g) || [s]).slice(0, n).join('').trim(); // these say in their own first sentence what to do
+// A muscle that only feels weak or tired, with no pain number and no word of pain, is no sign of an organ. These warnings are all about pain. A spot with no feeling told yet still counts.
+const painless = (o, x) => { const f = arr(o.c.feel); return f.length > 0 && f.every(v => /^(weak|tired)$/i.test(v)) && ![...scores(o.c, x).values()].some(n => n > 0) && !/\b(pain\w*|hurt\w*|ach(e|es|ing|y)|sore\w*|cramp\w*|burn\w*|sharp|tender)\b/i.test([o.c.title, ...arr(o.c.more).map(m => m.t)].join(' ')); };
 function organs(A, B, x) {
   const key = [A.c.id, B.c.id].sort().join('|'), had = x.warn.get(key); if (had) return had; const ids = new Set(), X = warns(), by = k => X.find(r => r.id === k); for (const [P, Q] of [[A, B], [B, A]]) {
-    for (const [k, p, q, sd] of AREAS) if (P.c.region === p && q.split(' ').includes(Q.c.region) && (!sd || Q.sides.includes(sd))) ids.add(k); if (P.c.region === 'belly' && Q.c.region === 'neck' && Q.zones.includes('trapezius')) ids.add('diaphragm');
-    for (const k of FRONT[P.c.region] || []) { const r = by(k); if (r.to.some(z => P.zones.includes(z)) && r.to.some(z => Q.zones.includes(z)) && !(k === 'gallbladder' && !Q.sides.includes('r'))) ids.add(k); }
+    const ache = !painless(P, x) && !painless(Q, x); if (ache) for (const [k, p, q, sd] of AREAS) if (P.c.region === p && q.split(' ').includes(Q.c.region) && (!sd || Q.sides.includes(sd))) ids.add(k); if (ache && P.c.region === 'belly' && Q.c.region === 'neck' && Q.zones.includes('trapezius')) ids.add('diaphragm');
+    if (ache) for (const k of FRONT[P.c.region] || []) { const r = by(k); if (r.to.some(z => P.zones.includes(z)) && r.to.some(z => Q.zones.includes(z)) && !(k === 'gallbladder' && !Q.sides.includes('r'))) ids.add(k); }
     if (P.c.region === 'chest' && ['thigh', 'shin'].includes(Q.c.region) && Q.zones.some(z => by('leg_clot').to.includes(z))) ids.add('leg_clot'); const hit = stroke(P, Q, x); if (hit) ids.add(hit); }
   const alt = new Set(); if (A.c.id !== B.c.id) for (const r of alarms(x).rows) if (onCard(r, A, B) && !(r.id === 'arm_leg' && (ids.has('stroke') || ids.has('arm_leg_fast')))) { ids.add(r.id); if (r.alt) alt.add(r.id); }
   const sore = [A, B].filter(o => CANCER.includes(o.c.region)); if (sore.length && hadCancer(x)) ids.add('cancer');

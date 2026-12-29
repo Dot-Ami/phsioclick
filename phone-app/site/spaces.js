@@ -260,7 +260,7 @@ function firstUp() {
 
 // ---------- all issues ----------
 let pics = [];
-const zonesOf = c => (c.zones || []).map(z => ['left', 'right'].includes(c.side) ? z.includes('|') ? z : `${z}|${c.side}` : z.split('|')[0]); // in the middle or on both sides: both halves light up
+const zonesOf = c => (c.zones?.length ? c.zones : (c.parts || []).filter(k => window.KNOW.ZONES[k] || k === 'feet')).map(z => ['left', 'right'].includes(c.side) ? z.includes('|') ? z : `${z}|${c.side}` : z.split('|')[0]); // in the middle or on both sides: both halves light up
 const clearPics = () => { for (const p of pics) p?.stop(); pics = []; };
 // A still picture of the spot, in the colour of the issue.
 function spotPic(c, dist = 1.75) { const b = h('div', { class: 'spic' }), at = AT?.spotsOf(c) || []; if (at.length && AT.start()) queueMicrotask(() => { pics.push(AT.scene(b, { layers: AT.VIEWS.muscles.l, plain: 1, tint: tintOf(c), hide: bared(c), spots: at.map(p => ({ p: p.slice(0, 3), r: p[3] * .9, c: solid(c), a: .9 })), cam: AT.camAt(at, dist), label: `Where it is: ${short(c)}` })); }); else b.append(MORE.mini(zonesOf(c))); return b; }
