@@ -1,7 +1,9 @@
 # the lines from studies, tidied for the system graph: free-text names become list ids, every sign speaks about the better state of a lever
 import json,glob,re
-N='./'; C=[]
-for f in sorted(glob.glob(N+'cond/*.json')): C+=json.load(open(f))
+import os,sys
+N=os.path.dirname(os.path.abspath(__file__))+'/../'; C=[]
+for f in sorted(glob.glob(N+'problems/*.json')): C+=json.load(open(f))
+if not C: sys.exit('no files in knowledge/problems: nothing written')
 ids=[c['id'] for c in C]
 M={
 'concussion':'hd_concussion','depression':'gb_depress','foot blisters':'ft_blister',
@@ -34,7 +36,7 @@ for f in sorted(glob.glob(N+'links/body_*.json')):
         r={'a':A,'b':B,'s':strength(l),'g':-sg if flip else sg,'ev':l['ev'],'deg':l['degree'],'kind':l['kind'],'say':l['say'],'real':l['real'],'both':1 if l.get('both') else 0,'src':l['src'][0] if l.get('src') else None,'d':l.get('delay')}
         if l.get('ev')=='against': r['myth']=1
         r['id']='b%d'%n; n+=1; out.append(r)
-json.dump({'links':out,'names':{k:v for k,v in M.items() if v}},open('links.json','w'),ensure_ascii=False,separators=(',',':'))
+json.dump({'links':out,'names':{k:v for k,v in M.items() if v}},open(N+'arena/links.json','w'),ensure_ascii=False,separators=(',',':'))
 print(len(out),'lines; no list id for:',sorted(lost)); print('names without any id yet:',[k for k,v in M.items() if not v])
 stir=set()
 for f in glob.glob(N+'goals/goals_*.json'):

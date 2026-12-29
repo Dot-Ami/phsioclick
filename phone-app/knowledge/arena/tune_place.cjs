@@ -1,4 +1,5 @@
 // tries other values for "felt somewhere else" on the practice half and writes the clue tables for fit2.py
-const E=require('./engine.js'),X=require('./cases.cjs'),fs=require('fs'),D=JSON.parse(fs.readFileSync(__dirname+'/big_full.json')),T=JSON.parse(fs.readFileSync(__dirname+'/truth.json')),G=E.GROUPS;
+const E=require('../../site/engine.js'),X=require('./cases.cjs'),fs=require('fs'),D=JSON.parse(fs.readFileSync(__dirname+'/big_full.json')),T=JSON.parse(fs.readFileSync(__dirname+'/truth.json')),G=E.GROUPS;
+fs.mkdirSync(__dirname+'/out',{recursive:true});
 for(const [far,near] of [[.02,.06],[.01,.05],[.005,.04],[.002,.03],[.01,.1],[.005,.08]]){const e=E.make(D,{...E.W0,far,near}),out=[];for(const c of X.tune()){const t=T[c.id];if(!t?.full?.length)continue;const o=X.obs(c),rows=e.list.map(q=>{const x=e.parts(q,o);return[x.prior,x.who,x.where,...G.map(g=>x.y[g]||0),...G.map(g=>x.n[g]||0)].map(v=>+v.toFixed(3))});out.push({id:c.id,full:t.full.map(i=>e.list.findIndex(q=>q.id===i)).filter(i=>i>=0),half:(t.half||[]).map(i=>e.list.findIndex(q=>q.id===i)).filter(i=>i>=0),rows})}
-fs.writeFileSync(`../ml/f_${far}_${near}.json`,JSON.stringify({far,near,names:['prior','who','where',...G.map(g=>'y.'+g),...G.map(g=>'n.'+g)],cases:out}))}
+fs.writeFileSync(__dirname + `/out/f_${far}_${near}.json`,JSON.stringify({far,near,names:['prior','who','where',...G.map(g=>'y.'+g),...G.map(g=>'n.'+g)],cases:out}))}

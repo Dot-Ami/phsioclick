@@ -1,5 +1,5 @@
 // Contestant "today's app": the 26 fixed patterns. A published patient is typed into the app's own questions, then the app's own judge runs.
-const B = require('./bridge.js'), lib = require('../../dt_m/lib.cjs')(), K = lib.KNOW, P = JSON.parse(require('fs').readFileSync(__dirname + '/../places.json'));
+const B = require('../../site/bridge.js'), lib = require('../../tests/lib.cjs')(), K = lib.KNOW, P = JSON.parse(require('fs').readFileSync(__dirname + '/../places.json'));
 const zone = p => { while (p && !K.ZONES[p] && !K.SPOTS[p]) p = P[p]?.in; return p; }, info = p => K.ZONES[p] || K.SPOTS[p];
 module.exports = o => { const cnt = {}, zs = []; for (const p of Object.keys(o.where)) { const z = zone(p); if (!z) continue; const r = info(z).r; cnt[r] = (cnt[r] || 0) + 1; zs.push(K.SPOTS[z] ? K.SPOTS[z].as : z); } const region = Object.entries(cnt).sort((a, b) => b[1] - a[1])[0]?.[0]; if (!region) return []; const c = { id: 'x', at: '2026-12-26', region, zones: [...new Set(zs)], side: o.yes.includes('sp.both') ? 'both' : 'left', title: '', a: {}, feel: [] }, Y = new Set(o.yes), any = l => l.some(x => Y.has(x));
   for (const f in B.FEEL) if (any(B.FEEL[f])) c.feel.push(f); if (Y.has('fe.numb') && !c.feel.includes('Tingling or numb')) c.feel.push('Tingling or numb'); if (Y.has('fe.catch') && !c.feel.includes('Clicks or catches')) c.feel.push('Clicks or catches');

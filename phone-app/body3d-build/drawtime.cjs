@@ -1,5 +1,5 @@
 // GL=1 SITE=<dir> node drawtime.cjs: quickest of 12 whole pictures of the Body screen and of an exercise, until the chip has really finished
-process.env.GL='1';const {run,seed,rec}=require('../t/h.cjs');
+process.env.GL='1';const {run,seed,rec}=require('../tests/h.cjs');
 (async()=>{const e=await run(async p=>{p.setDefaultTimeout(20000);await p.addInitScript(()=>{const G=HTMLCanvasElement.prototype.getContext;HTMLCanvasElement.prototype.getContext=function(k,...a){const g=G.call(this,k,...a);if(k==='webgl2'&&g)window.__gl=g;return g}});
  await seed(p,{rec:rec([],{complaints:[],safety:{}})});await p.click('nav [data-go=body]');await p.waitForFunction(()=>document.querySelector('#body.d3'),null,{timeout:30000});await p.waitForTimeout(3000);
  const r=await p.evaluate(()=>{const px=new Uint8Array(4),fin=()=>{__gl.bindFramebuffer(__gl.FRAMEBUFFER,null);__gl.readPixels(0,0,1,1,__gl.RGBA,__gl.UNSIGNED_BYTE,px)},V=__atl().V,o={},go=n=>{const l=[];for(let i=0;i<12;i++){fin();V.cam.yaw+=1;const t=performance.now();V.draw();fin();l.push(performance.now()-t)}l.sort((a,b)=>a-b);o[n]=[Math.round(l[0]),Math.round(l[6])]};go('body');const f=V.floor;V.floor=0;go('no floor');V.floor=f;return o});

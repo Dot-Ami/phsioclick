@@ -1,0 +1,354 @@
+{
+ "p16": {
+  "top": [
+   "ft_calc_stress",
+   "ft_fatpad",
+   "ft_plantar_fasc"
+  ],
+  "soon": 2,
+  "yes": {
+   "fe.ache": "deep ache right over the heel bone",
+   "sp.deep": "deep ache",
+   "si.bony": "right over the heel bone",
+   "wo.stand": "It gets worse the more she stands and walks",
+   "wo.walk": "It gets worse the more she stands and walks",
+   "ti.worsewith": "It gets worse the more she stands and walks",
+   "si.red": "slight redness",
+   "si.swell": "some swelling",
+   "ti.worsening": "a week later it was worse with some swelling",
+   "ge.smoke": "who smokes",
+   "ge.thyroid": "takes thyroid tablets"
+  },
+  "no": {
+   "on.fall": "There was no real fall",
+   "wo.firststeps": "it is not especially bad with the first steps in the morning"
+  }
+ },
+ "p17": {
+  "top": [
+   "kn_burs_infra",
+   "kn_fatpad",
+   "kn_burs_pre"
+  ],
+  "soon": 1,
+  "yes": {
+   "on.fall": "fell off a bike a year ago",
+   "fe.ache": "a dull ache",
+   "ti.long": "For the last ten months",
+   "ti.comesgoes": "has come and gone",
+   "wo.kneel": "Kneeling",
+   "wo.straightknee": "bending or straightening the knee right to the end all hurt",
+   "wo.bendknee": "bending or straightening the knee right to the end all hurt",
+   "si.swell": "a small puffy patch",
+   "si.red": "a little pink and warm",
+   "si.warm": "a little pink and warm",
+   "sp.finger": "one spot there is quite sore when pressed",
+   "wo.press": "one spot there is quite sore when pressed"
+  },
+  "no": {
+   "fe.severe": "about 5 out of 10"
+  }
+ },
+ "p18": {
+  "top": [
+   "kn_fatpad",
+   "kn_pat_ten",
+   "kn_pvns"
+  ],
+  "soon": 1,
+  "yes": {
+   "fe.ache": "a dull ache just below the right kneecap",
+   "ti.weeks": "for two months",
+   "ti.worsening": "it is getting worse",
+   "wo.run": "Running, squats, jumping",
+   "wo.squat": "Running, squats, jumping",
+   "wo.jump": "Running, squats, jumping",
+   "wo.straightknee": "above all straightening the leg bring it on",
+   "si.short": "the last few degrees of straightening are now missing",
+   "wo.press": "It is a little sore when he presses beside the tendon below the kneecap"
+  },
+  "no": {
+   "on.fall": "There was no injury",
+   "fe.catch": "the knee does not lock or give way",
+   "fe.giveway": "the knee does not lock or give way",
+   "si.swell": "The knee is not swollen",
+   "si.fullfree": "the last few degrees of straightening are now missing",
+   "be.antiinf": "Anti-inflammatory tablets, physiotherapy and training less have hardly changed it"
+  }
+ },
+ "p19": {
+  "top": [
+   "hp_avulsion_sitbone",
+   "th_ham_avulsion",
+   "th_ham_strain2"
+  ],
+  "soon": 2,
+  "yes": {
+   "fe.sharp": "a sudden sharp pain",
+   "on.sudden": "felt a sudden sharp pain",
+   "si.swell": "It is swollen",
+   "wo.press": "extremely tender up there",
+   "si.stretchhurt": "stretching the back of the leg hurts a lot"
+  },
+  "no": {
+   "on.gradual": "The day before nothing was wrong"
+  }
+ },
+ "p20": {
+  "top": [
+   "an_tibant_tendon",
+   "an_tibant_rupture",
+   "an_imp_ant"
+  ],
+  "soon": 1,
+  "yes": {
+   "ti.long": "nine months",
+   "on.gradual": "nine months of growing pain and swelling",
+   "ti.worsening": "growing pain and swelling",
+   "si.swell": "swelling at the front and inner side of both ankles",
+   "sp.both": "both ankles",
+   "wo.footup": "Pulling the foot up against his hand brings on the pain",
+   "si.resist": "Pulling the foot up against his hand brings on the pain",
+   "wo.press": "pressing across the front of the ankle is sore on both sides",
+   "si.lump": "he can feel a small knot, about a centimetre",
+   "fe.severe": "it now reaches 8 out of 10"
+  },
+  "no": {
+   "be.support": "Arch supports, stretching, strengthening and later a boot did not help",
+   "be.stretch": "Arch supports, stretching, strengthening and later a boot did not help"
+  }
+ },
+ "p21": {
+  "top": [
+   "an_imp_post",
+   "an_fhl",
+   "an_retrocalc"
+  ],
+  "soon": 1,
+  "yes": {
+   "sp.deep": "pain deep at the back of the right ankle",
+   "ti.long": "for over a year",
+   "on.gradual": "It crept in with no injury",
+   "wo.sprint": "Sprinting, running uphill, jumping",
+   "wo.run": "Sprinting, running uphill, jumping",
+   "wo.jump": "Sprinting, running uphill, jumping",
+   "wo.tiptoe": "anything that points the foot fully down set it off",
+   "be.rest": "Rest helps a bit",
+   "wo.press": "It is sore to press in the hollow just in front of the big heel tendon"
+  },
+  "no": {
+   "on.fall": "no injury",
+   "si.tendon": "not on the tendon",
+   "fe.loose": "The ankle feels firm",
+   "be.antiinf": "Three months of rest, tablets, a brace and physiotherapy made little difference",
+   "be.support": "Three months of rest, tablets, a brace and physiotherapy made little difference"
+  }
+ },
+ "p22": {
+  "top": [
+   "ft_accessory_nav",
+   "ft_coalition",
+   "an_tibpost"
+  ],
+  "soon": 1,
+  "yes": {
+   "ti.long": "for over a year",
+   "si.bony": "The sore place is a hard bony point on the inner edge",
+   "sp.finger": "The sore place is a hard bony point on the inner edge",
+   "wo.press": "Pressing the bony point is just the pain"
+  },
+  "no": {
+   "si.flatfoot": "Her arch is not flat",
+   "be.antiinf": "Insoles, tablets and physiotherapy for more than a year helped only partly"
+  }
+ },
+ "p23": {
+  "top": [
+   "nv_sup_fibular",
+   "nv_deep_fibular",
+   "sn_tumour"
+  ],
+  "soon": 1,
+  "yes": {
+   "fe.electric": "electric shocks over the top of her left foot",
+   "ti.long": "for six months",
+   "ti.worsening": "they have grown stronger",
+   "ti.constant": "they are there all the time",
+   "si.lump": "she found a lump at the front outer side of the ankle",
+   "si.tapnerve": "Tapping on it sends a shock into the foot"
+  },
+  "no": {
+   "fe.numb": "She has not lost any feeling or strength",
+   "si.numbpatch": "She has not lost any feeling or strength",
+   "fe.weak": "She has not lost any feeling or strength",
+   "on.fall": "there was no injury"
+  }
+ },
+ "p24": {
+  "top": [
+   "sn_dvt",
+   "sn_contusion",
+   "sn_calf_tear"
+  ],
+  "soon": 3,
+  "yes": {
+   "on.fall": "was tackled hard on the back of the right lower leg",
+   "wo.walk": "the knee and calf became very painful when he walked",
+   "wo.press": "The calf is now extremely sore to press",
+   "si.swell": "The knee is a little swollen",
+   "si.bruise": "behind it there is a bruise and a lump",
+   "si.lump": "behind it there is a bruise and a lump"
+  },
+  "no": {
+   "on.pop": "There was no pop or tear",
+   "ge.clot": "he has been up and about"
+  }
+ },
+ "p25": {
+  "top": [
+   "kn_oa_med_late",
+   "kn_oa_med",
+   "kn_men_med_wear"
+  ],
+  "soon": 1,
+  "yes": {
+   "sp.both": "pain in both knees",
+   "ti.long": "for five years",
+   "on.gradual": "It has slowly crept up to 8 out of 10",
+   "ti.worsening": "It has slowly crept up to 8 out of 10",
+   "fe.severe": "8 out of 10",
+   "si.jointline": "It is slightly sore along the inner joint line"
+  },
+  "no": {
+   "fe.loose": "The knees feel firm",
+   "si.kneeloose": "The knees feel firm",
+   "fe.numb": "the feeling in her legs is normal",
+   "si.numbpatch": "the feeling in her legs is normal"
+  }
+ },
+ "p26": {
+  "top": [
+   "nv_s1_root",
+   "nv_l5_root",
+   "sn_tumour"
+  ],
+  "soon": 1,
+  "yes": {
+   "ti.long": "since she was fifteen",
+   "ti.worsening": "In the last year it is there every day",
+   "wo.bend": "when she bent forward to clean",
+   "fe.electric": "electric shocks, burning or tingling",
+   "fe.burn": "electric shocks, burning or tingling",
+   "fe.tingle": "electric shocks, burning or tingling",
+   "wo.sit": "after long sitting",
+   "be.standwalk": "it goes away completely when she walks",
+   "be.move": "it goes away completely when she walks",
+   "si.legraise": "Lifting the straight left leg while lying brings the calf pain on"
+  },
+  "no": {
+   "wo.walk": "it goes away completely when she walks",
+   "ti.constant": "it goes away completely when she walks",
+   "sp.buttock": "She has no pain in the back, buttock or hip",
+   "fe.weak": "Strength and feeling in the leg are normal",
+   "fe.numb": "Strength and feeling in the leg are normal",
+   "si.numbpatch": "Strength and feeling in the leg are normal"
+  }
+ },
+ "p27": {
+  "top": [
+   "kn_ham_out",
+   "kn_ptfj",
+   "kn_lcl"
+  ],
+  "soon": 1,
+  "yes": {
+   "fe.sharp": "a sharp pain on the outer side of one knee",
+   "ti.worsening": "gets a little worse each day",
+   "ti.constant": "it is there at rest too",
+   "sp.finger": "She can put a finger on it",
+   "si.bony": "the bony knob on the outer side just below the knee",
+   "si.tendon": "the cord that runs to it from the back of the thigh",
+   "si.resist": "Pulling the heel back against someone's hand hurts right there",
+   "si.fullfree": "The knee bends and straightens fully"
+  },
+  "no": {
+   "si.swell": "is not swollen or red",
+   "si.red": "is not swollen or red",
+   "si.limp": "she walks normally",
+   "ge.fever": "She has no fever",
+   "ti.before": "never had knee trouble"
+  }
+ },
+ "p28": {
+  "top": [
+   "sn_tib_stress_ant",
+   "sn_tib_stress",
+   "sn_mtss"
+  ],
+  "soon": 2,
+  "yes": {
+   "sp.both": "pain at the front of both shins",
+   "ti.long": "for four months",
+   "ti.constant": "Now it is there all the time on the left",
+   "ti.worsening": "Now it is there all the time on the left",
+   "ti.night": "disturbs his sleep",
+   "ge.sleepbad": "disturbs his sleep",
+   "wo.press": "The middle of the left shin is slightly sore when pressed"
+  },
+  "no": {
+   "on.fall": "He was not kicked and did not fall",
+   "be.antiinf": "Tablets and eight sessions of physiotherapy did not solve it",
+   "si.crooked": "His legs look straight",
+   "si.limp": "he walks normally",
+   "fe.weak": "strength and feeling are fine",
+   "fe.numb": "strength and feeling are fine"
+  }
+ },
+ "p29": {
+  "top": [
+   "th_bone_in_muscle",
+   "th_dead_leg_bad",
+   "th_dead_leg"
+  ],
+  "soon": 1,
+  "yes": {
+   "on.fall": "took an opponent's knee straight into the front of his right thigh",
+   "si.swell": "It swelled and hurt badly",
+   "ti.long": "more than three months later",
+   "si.short": "the knee still does not bend all the way",
+   "wo.bendknee": "When he tries to go further, one deep spot in the front of the thigh hurts",
+   "si.stretchhurt": "When he tries to go further, one deep spot in the front of the thigh hurts",
+   "sp.finger": "one deep spot in the front of the thigh hurts",
+   "sp.deep": "one deep spot in the front of the thigh hurts",
+   "fe.severe": "up to 8 out of 10",
+   "be.rest": "At rest it no longer hurts"
+  },
+  "no": {
+   "ti.constant": "At rest it no longer hurts",
+   "si.fullfree": "the knee still does not bend all the way"
+  }
+ },
+ "p30": {
+  "top": [
+   "nv_med_heel",
+   "nv_tarsal",
+   "nv_crps_foot"
+  ],
+  "soon": 2,
+  "yes": {
+   "ti.long": "over the next year it only got worse",
+   "ti.worsening": "over the next year it only got worse",
+   "wo.touch": "Even stroking the heel with cotton hurts badly",
+   "si.tapnerve": "Tapping just behind the inner ankle, near the big cord, sends a tingle to the heel",
+   "si.limp": "he cannot put the right heel down at all and walks on the front of the foot",
+   "ge.bellypain": "He also has belly pain"
+  },
+  "no": {
+   "si.swell": "with no swelling or change of colour",
+   "si.red": "with no swelling or change of colour",
+   "si.skin": "The skin looks normal",
+   "be.antiinf": "got a heel cup, stretches and tablets, without success",
+   "be.stretch": "got a heel cup, stretches and tablets, without success"
+  }
+ }
+}

@@ -1,5 +1,5 @@
 // GL=1 node screens.cjs light|dark prefix screens(comma): pictures of whole screens of the app at 390 x 844. screens: body issues today links space ex:<Exercise name>
-process.env.GL='1';const {run,seed}=require('../t/h.cjs'),{three,chats}=require('../t/three.cjs');const [,,mode='light',pre='s',list='body,issues,today,links']=process.argv,W=+process.env.W||390,Hh=+process.env.H||844;
+process.env.GL='1';const {run,seed}=require('../tests/h.cjs'),{three,chats}=require('../tests/three.cjs');const [,,mode='light',pre='s',list='body,issues,today,links']=process.argv,W=+process.env.W||390,Hh=+process.env.H||844;
 (async()=>{const e=await run(async p=>{p.setDefaultTimeout(20000);await p.emulateMedia({colorScheme:mode});await seed(p,{rec:three(),chat:undefined,chats:chats()});await p.evaluate(v=>{HUMAN.sharp=v},+(process.env.SHARP??1));await p.waitForFunction(()=>document.querySelector('#body.d3'),{timeout:20000});await p.waitForTimeout(2500);
  for(const s of list.split(',')){const f=`${__dirname}/../pics/${pre}_${mode[0]}_${s.replace(/\W+/g,'_')}.png`;try{
   if(s==='body'){await p.click('nav [data-go=body]');await p.waitForTimeout(3500)}

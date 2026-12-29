@@ -1,12 +1,12 @@
-# Turns the link data into dot/site3/webdata.js for the overlap engine (web.js). Run: python3 mkweb.py
+# Turns the link data into site/webdata.js for the overlap engine (web.js). Run from this folder: python3 -I mkweb.py
 import json, os, struct
-B = '../'; D = B + 'm3d/data/'; OUT = B + 'dot/site3/webdata.js'
+B = '../'; D = './data/'; OUT = B + 'site/webdata.js'
 rd = lambda f: json.load(open(D + f)); L = rd('links.json'); F = rd('fascia.json'); MU = {**rd('mus_upper.json'), **rd('mus_lower.json')}; MV = {**rd('moves_a.json'), **rd('moves_b.json')}
 
 # ---- names that really exist in the 3D model (with .l or .r for paired parts)
 REAL = set()
 for lay in ('muscles', 'nerves', 'skeleton'):
-    b = open(B + 'dot/site3/body3d/' + lay + '.bin', 'rb').read(); n = struct.unpack('<I', b[4:8])[0]; REAL |= {p['n'] for p in json.loads(b[8:8 + n])['parts']}
+    b = open(B + 'site/body3d/' + lay + '.bin', 'rb').read(); n = struct.unpack('<I', b[4:8])[0]; REAL |= {p['n'] for p in json.loads(b[8:8 + n])['parts']}
 def real(name): # 'X*' means a left and a right one, 'X|Y' names the left and the right one, 'X' means one in the middle
     ok = {name[:-1] + '.l', name[:-1] + '.r'} <= REAL if name.endswith('*') else set(name.split('|')) <= REAL
     assert ok, 'not in the 3D model: ' + name

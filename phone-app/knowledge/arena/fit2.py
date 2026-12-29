@@ -23,4 +23,4 @@ def run(fn):
             for k in range(6):
                 te=P[k::6]; s=set(te); r+=score(fit([i for i in A if i not in s],lam),te)
         print(D['far'],D['near'],lam,(r/3/len(A)).round(3))
-for f in sorted(glob.glob('../../ml/f_*.json')): run(f)
+for f in sorted(glob.glob(__import__('os').path.dirname(__import__('os').path.abspath(__file__))+'/out/f_*.json')): run(f)

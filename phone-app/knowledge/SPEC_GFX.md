@@ -4,7 +4,7 @@ The app draws its own 3D human in raw WebGL2 (no library, no build step, plain s
 
 Your copy: `./gfx/site` (made from the app; change only there). Your build folder: `./gfx/build` (a copy of the scripts that made the current 3D files; `raw/` and `mid/` are links to the source data, read them, write into your own folder). Tests: `./gfx/t` (run with `SITE=.../next/gfx/site`, or its `site` link).
 Read first: build/README_body3d.md, build/poses.md, `human.js` (engine), `rig.js`, `atlas.js` (Body screen), `stage.js` + `moves3d.js` (exercise player), how `spaces.js` uses HUMAN for thumbnails and Links.
-Source models: `/home/user/arianarsenal/anatomy-explorer/public/models/*.glb` (Z-Anatomy, CC BY-SA 4.0). Use the model data only, never that repository's code or texts.
+Source models: the Z-Anatomy model files (`models/*.glb`, CC BY-SA 4.0; where they come from: `body3d-build/README.md`). Use the model data only, never that repository's code or texts.
 
 What it has now: 172k triangles for muscles from 480k in the source, one straight fibre axis per muscle, simple light. Budget now: up to about 14 MB for all body files together, no file above 5 MB, files stay `.bin`. Skin + muscles + bones must still show something within about 2 seconds on a phone: load a light version first if you make a heavy one, then swap it in without a jump.
 

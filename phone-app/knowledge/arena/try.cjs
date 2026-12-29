@@ -1,2 +1,2 @@
-const E = require('./engine.js'), X = require('./cases.cjs'), e = E.make(JSON.parse(require('fs').readFileSync(__dirname + '/big_full.json'))), T = X.tune(); console.log(T.length, 'patients to tune on');
+const E = require('../../site/engine.js'), X = require('./cases.cjs'), e = E.make(JSON.parse(require('fs').readFileSync(__dirname + '/big_full.json'))), T = X.tune(); console.log(T.length, 'patients to tune on');
 const t0 = Date.now(); for (const c of T.slice(+process.argv[2] || 0, +process.argv[3] || 14)) { const o = X.obs(c), r = e.rank(o); console.log(`\n${c.area} ${c.age}${c.sex} DX: ${c.dx}\n   ` + r.slice(0, 5).map(z => `${z.c.med} ${(z.p * 100).toFixed(0)}%`).join(' | '), 'ask', e.ask(r, o, 3).map(q => q.k).join(' ')); } console.log(Date.now() - t0, 'ms');

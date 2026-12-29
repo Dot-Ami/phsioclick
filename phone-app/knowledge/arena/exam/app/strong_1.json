@@ -1,0 +1,376 @@
+{
+ "p00": {
+  "top": [
+   "el_biceps_tear",
+   "sh_biceps_rupture",
+   "el_ucl_tear"
+  ],
+  "soon": 2,
+  "yes": {
+   "on.pop": "I felt a pop at the elbow",
+   "si.swell": "the inner side of the elbow swelled up",
+   "si.shape": "The front of my upper arm now looks odd compared with the other side",
+   "fe.weak": "Bending the elbow is weak",
+   "si.wkturnout": "turning my palm up or down is weak too"
+  },
+  "no": {}
+ },
+ "p01": {
+  "top": [
+   "hd_neck",
+   "nk_facet",
+   "nv_occipital"
+  ],
+  "soon": 1,
+  "yes": {
+   "sp.head": "then moves forward to above my right eye",
+   "ti.comesgoes": "My head hurts two or three days a week now",
+   "wo.turnneck": "I can bring it on by turning my head, mostly to the left",
+   "wo.lookup": "by looking up",
+   "wo.overhead": "by working with my arms above my head",
+   "ge.sleepbad": "It keeps me from sleeping well"
+  },
+  "no": {
+   "ge.dizzy": "No dizziness",
+   "ge.vision": "no trouble with sight or balance",
+   "ge.unsteady": "no trouble with sight or balance",
+   "fe.numb": "no numbness"
+  }
+ },
+ "p02": {
+  "top": [
+   "el_tennis_new",
+   "nv_radial_tunnel",
+   "el_forearm_over"
+  ],
+  "soon": 0,
+  "yes": {
+   "on.load": "Two months ago I moved to a different type of plane, and on the ground I have to hold a spring-loaded lever back with my right hand for minutes at a time",
+   "ti.weeks": "Two months ago",
+   "sp.finger": "There is a tender spot on the bony bump there",
+   "si.bony": "There is a tender spot on the bony bump there",
+   "wo.press": "There is a tender spot",
+   "si.resist": "Lifting my wrist or middle finger against resistance hurts it",
+   "si.stretchhurt": "so does stretching the wrist down with a straight elbow",
+   "si.fullfree": "the elbow moves fully"
+  },
+  "no": {
+   "si.swell": "It is not swollen, red or warm",
+   "si.red": "It is not swollen, red or warm",
+   "si.warm": "It is not swollen, red or warm",
+   "si.short": "the elbow moves fully",
+   "si.wkgrip": "my grip is as strong as ever",
+   "fe.severe": "mildly sore"
+  }
+ },
+ "p03": {
+  "top": [
+   "el_ucl_tear",
+   "el_dislocation",
+   "el_sprain"
+  ],
+  "soon": 2,
+  "yes": {
+   "on.pop": "felt a crackle on the inside of my right elbow",
+   "fe.loose": "felt unstable",
+   "si.swell": "it is still a bit puffy",
+   "si.bruise": "The inner side swelled up and went black and blue",
+   "be.rest": "It does not hurt when I rest",
+   "si.fullfree": "I can bend and straighten it fully",
+   "fe.weak": "My grip and pushing the arm straight are weaker",
+   "si.wkgrip": "My grip and pushing the arm straight are weaker",
+   "si.wktriceps": "My grip and pushing the arm straight are weaker",
+   "ti.weeks": "Two weeks ago"
+  },
+  "no": {
+   "si.short": "I can bend and straighten it fully",
+   "ti.constant": "It does not hurt when I rest"
+  }
+ },
+ "p04": {
+  "top": [
+   "nv_c6_root",
+   "nv_c5_root",
+   "nv_neuritis"
+  ],
+  "soon": 2,
+  "yes": {
+   "fe.severe": "strong pain, 8 out of 10",
+   "fe.numb": "The outside of the shoulder feels numb and tingly",
+   "fe.tingle": "The outside of the shoulder feels numb and tingly",
+   "sp.shoulder": "The outside of the shoulder feels numb and tingly",
+   "sp.belowelbow": "this runs down the thumb side of the arm to the thumb",
+   "sp.thumbside": "this runs down the thumb side of the arm to the thumb",
+   "fe.weak": "Lifting the left arm out to the side has become weak",
+   "si.wkshoulder": "Lifting the left arm out to the side has become weak",
+   "si.jumpy": "he sees small muscles in the forearm twitch",
+   "wo.turnneck": "turning his head to the left while upright sets the pain off",
+   "wo.lookdown": "Looking down or turning his head to the left while upright sets the pain off",
+   "ge.sleepbad": "He sleeps badly"
+  },
+  "no": {}
+ },
+ "p05": {
+  "top": [
+   "hd_neck",
+   "nk_desk",
+   "nk_ordinary_long"
+  ],
+  "soon": 1,
+  "yes": {
+   "ti.long": "for five years",
+   "sp.head": "goes up to the back of the head",
+   "sp.shoulder": "down to the shoulders",
+   "sp.both": "starts at the sides of the neck",
+   "fe.ache": "The ache is dull",
+   "on.posture": "she spent eight to ten hours a day on a laptop and phone",
+   "wo.type": "It got worse when all her classes moved online and she spent eight to ten hours a day on a laptop and phone",
+   "si.short": "her neck does not bend or turn as far as it should",
+   "fe.tight": "The muscles there are tight and sore",
+   "si.muscle": "The muscles there are tight and sore"
+  },
+  "no": {
+   "fe.numb": "She has no numbness",
+   "fe.weak": "no weakness",
+   "on.fall": "never had an accident",
+   "fe.severe": "5 to 6 out of 10"
+  }
+ },
+ "p06": {
+  "top": [
+   "sh_cuff_tendon",
+   "sh_bursitis",
+   "sh_cuff_partial"
+  ],
+  "soon": 1,
+  "yes": {
+   "ti.weeks": "for a month",
+   "sp.upperarm": "pain in her right shoulder and upper arm",
+   "wo.armout": "Lifting the arm out to the side hurts most in the middle part of the way",
+   "wo.overhead": "Reaching up and turning the lifted arm inward hurts too",
+   "si.short": "she does not get it as high as the other one",
+   "wo.press": "pressing just under the bony roof of the shoulder is sore",
+   "fe.severe": "now up to 8 out of 10"
+  },
+  "no": {
+   "on.fall": "She never hurt it",
+   "on.load": "did nothing unusual with the arm"
+  }
+ },
+ "p07": {
+  "top": [
+   "sh_thrower",
+   "sh_infraspinatus_tendon",
+   "sh_slap"
+  ],
+  "soon": 1,
+  "yes": {
+   "ti.weeks": "two months ago",
+   "on.lift": "felt pain in his right shoulder on a throw in a game",
+   "wo.throw": "comes when he draws the arm back to throw",
+   "wo.armout": "Lifting the arm out to the side hurts from shoulder height on",
+   "fe.severe": "8 out of 10",
+   "si.short": "With the arm lifted he can hardly turn it inward at all",
+   "si.wkturnout": "turning it outward is weaker than on the other side"
+  },
+  "no": {
+   "fe.loose": "The joint does not slip, click or catch",
+   "fe.click": "The joint does not slip, click or catch"
+  }
+ },
+ "p08": {
+  "top": [
+   "el_bursa",
+   "el_gout",
+   "el_inflamed"
+  ],
+  "soon": 1,
+  "yes": {
+   "ti.long": "for several years",
+   "sp.both": "swellings on the tips of both elbows",
+   "si.swell": "swellings on the tips of both elbows",
+   "si.lump": "They are round, firm, about the size of a small orange",
+   "fe.nopain": "do not hurt, not even when pressed",
+   "on.posture": "He leans on his elbows for hours while driving",
+   "on.gradual": "for several years, and they keep growing",
+   "ti.worsening": "they keep growing",
+   "ti.endday": "after a long day they are bigger",
+   "be.nothing": "Rest, ice and painkillers changed nothing"
+  },
+  "no": {
+   "ge.fever": "no fever",
+   "ge.weightloss": "no weight loss",
+   "wo.press": "do not hurt, not even when pressed",
+   "be.rest": "Rest, ice and painkillers changed nothing"
+  }
+ },
+ "p09": {
+  "top": [
+   "wr_dequervain",
+   "wr_phone_thumb",
+   "wr_thumb_oa"
+  ],
+  "soon": 1,
+  "yes": {
+   "on.gradual": "slowly got pain on the thumb side of his right wrist",
+   "si.tendon": "The cords that run to the thumb are sore to press",
+   "wo.press": "The cords that run to the thumb are sore to press",
+   "wo.lift": "He can no longer hold heavy things because of it",
+   "on.repeat": "he holds in the right hand while typing with the thumb of that same hand",
+   "wo.type": "typing makes it worse",
+   "be.rest": "when he keeps the hand still there is no pain at all"
+  },
+  "no": {
+   "si.swell": "It is not swollen or red",
+   "si.red": "It is not swollen or red",
+   "ti.constant": "when he keeps the hand still there is no pain at all"
+  }
+ },
+ "p10": {
+  "top": [
+   "wr_tfcc_tear",
+   "wr_ulnar_wear",
+   "wr_ecu"
+  ],
+  "soon": 1,
+  "yes": {
+   "ti.long": "For two years",
+   "on.gradual": "has hurt, slowly more",
+   "ti.worsening": "has hurt, slowly more",
+   "on.repeat": "she turns her left wrist over and back again for each of more than a hundred pairs an hour",
+   "si.swell": "it is a bit swollen and warm",
+   "si.warm": "it is a bit swollen and warm",
+   "ti.night": "The pain wakes her",
+   "wo.twistlid": "wringing out clothes, opening jars and shaking out laundry are hard",
+   "wo.bendwrist": "Bending the hand towards the little finger or turning the forearm hurts",
+   "sp.finger": "there is a sore dip next to the bone at that side",
+   "wo.press": "there is a sore dip next to the bone at that side"
+  },
+  "no": {
+   "on.fall": "She never fell on it",
+   "fe.tingle": "Nothing tingles",
+   "be.support": "Creams, painkillers and a splint did little"
+  }
+ },
+ "p11": {
+  "top": [
+   "wr_pulley",
+   "wr_flexor_off",
+   "wr_finger_sprain"
+  ],
+  "soon": 1,
+  "yes": {
+   "on.pop": "He felt and heard a pop on the palm side of the finger",
+   "on.fall": "his left middle finger got caught in the other man's sleeve during a throw",
+   "ti.weeks": "Two months ago",
+   "wo.fingerbend": "Since then bending the finger hurts",
+   "si.short": "he cannot make a full fist",
+   "be.press": "when a snug ring is pushed onto the base of the finger, he can bend it all the way"
+  },
+  "no": {
+   "wo.press": "It is not sore to press any more"
+  }
+ },
+ "p12": {
+  "top": [
+   "lb_strain_es",
+   "lb_flex",
+   "lb_disc"
+  ],
+  "soon": 1,
+  "yes": {
+   "on.lift": "since she lifted something heavy",
+   "ti.weeks": "for three months",
+   "ti.worsening": "It has slowly got worse",
+   "sp.none": "Nothing goes down the legs",
+   "wo.sit": "Sitting or standing for long, bending forward and lifting bring it on",
+   "wo.stand": "Sitting or standing for long, bending forward and lifting bring it on",
+   "wo.bend": "Sitting or standing for long, bending forward and lifting bring it on",
+   "wo.lift": "Sitting or standing for long, bending forward and lifting bring it on",
+   "be.rest": "rest eases it",
+   "fe.tight": "The thick cords on both sides of the spine are tight and sore",
+   "si.muscle": "The thick cords on both sides of the spine are tight and sore",
+   "sp.both": "on both sides of the spine",
+   "si.short": "her back bends much less than it used to"
+  },
+  "no": {
+   "sp.backthigh": "Nothing goes down the legs",
+   "sp.belowknee": "Nothing goes down the legs",
+   "si.legraise": "slumping with a leg stretched out does not cause leg pain",
+   "be.antiinf": "A week of tablets did not help"
+  }
+ },
+ "p13": {
+  "top": [
+   "hp_deep_buttock",
+   "nv_deep_gluteal",
+   "hp_from_back"
+  ],
+  "soon": 1,
+  "yes": {
+   "sp.deep": "pain deep in his left buttock",
+   "sp.buttock": "pain deep in his left buttock",
+   "ti.long": "for more than five years",
+   "fe.tingle": "with tingling that runs down the back of the thigh",
+   "sp.backthigh": "with tingling that runs down the back of the thigh",
+   "wo.sit": "After ten minutes of sitting or standing it is so strong that he has to change position",
+   "wo.stand": "After ten minutes of sitting or standing it is so strong that he has to change position",
+   "si.stretchhurt": "Pulling the bent knee across the body towards the other shoulder brings the pain on",
+   "si.resist": "so does pushing the knee outward against resistance"
+  },
+  "no": {
+   "si.legraise": "Lifting the straight leg while lying on his back does not",
+   "fe.weak": "The legs are strong",
+   "ge.bothlegs": "The legs are strong"
+  }
+ },
+ "p14": {
+  "top": [
+   "kn_pfp",
+   "kn_runner",
+   "kn_cartilage"
+  ],
+  "soon": 1,
+  "yes": {
+   "fe.ache": "aching behind both kneecaps",
+   "sp.both": "aching behind both kneecaps",
+   "ti.long": "for six months",
+   "on.gradual": "It came on over about a month",
+   "wo.run": "Running gets it up to 7 out of 10",
+   "wo.stairsup": "Climbing stairs",
+   "wo.risechair": "getting out of a chair",
+   "wo.squat": "deep squats",
+   "wo.bentsit": "sitting with bent knees for longer than half an hour",
+   "wo.sit": "sitting with bent knees for longer than half an hour",
+   "be.rest": "It settles if she rests",
+   "be.standwalk": "keeps getting up to straighten her legs",
+   "fe.weak": "Her legs feel weaker"
+  },
+  "no": {
+   "on.fall": "she cannot remember any knock or twist",
+   "on.twist": "she cannot remember any knock or twist"
+  }
+ },
+ "p15": {
+  "top": [
+   "sn_mtss",
+   "sn_tib_stress",
+   "sn_cecs_post"
+  ],
+  "soon": 1,
+  "yes": {
+   "on.load": "took up running half a year ago, four or five days a week on hard concrete",
+   "sp.both": "along the inner edge of both shin bones",
+   "ti.distance": "Pain began along the inner edge of both shin bones after about a kilometre",
+   "wo.run": "it returns as soon as he runs",
+   "wo.walk": "Now even walking hurts there",
+   "fe.severe": "8 out of 10",
+   "wo.press": "pressing along the inner shin is very sore on both sides",
+   "si.bony": "pressing along the inner shin is very sore on both sides",
+   "fe.tight": "His calves are tight",
+   "si.short": "the ankles do not bend up as far as they should",
+   "be.rest": "Rest calms it"
+  },
+  "no": {}
+ }
+}

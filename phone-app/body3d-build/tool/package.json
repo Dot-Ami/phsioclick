@@ -1,0 +1,10 @@
+{
+  "name": "body3d-tools",
+  "private": true,
+  "dependencies": {
+    "@gltf-transform/core": "^4.5.1",
+    "@gltf-transform/extensions": "^4.5.1",
+    "meshoptimizer": "^0.22.0",
+    "three": "^0.180.0"
+  }
+}

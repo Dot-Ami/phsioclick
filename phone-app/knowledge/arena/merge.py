@@ -1,7 +1,9 @@
 # joins all parts of the big list into one file, puts names for ids where writers used a free name, and says what is left over
 import json,glob,re,collections,sys
-D='./'; V=json.load(open(D+'vocab.json')); C=[];seen={}
-for f in sorted(glob.glob(D+'cond/*.json')):
+D=__import__('os').path.dirname(__import__('os').path.abspath(__file__))+'/../'; V=json.load(open(D+'vocab.json')); C=[];seen={}
+FILES=sorted(glob.glob(D+'problems/*.json'))
+if not FILES: sys.exit('no files in knowledge/problems: nothing written')
+for f in FILES:
     for c in json.load(open(f)):
         if c['id'] in seen: print('double',c['id'],f,seen[c['id']]); continue
         seen[c['id']]=f; C.append(c)

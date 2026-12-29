@@ -1,4 +1,5 @@
 // Turns the checked JSON into the two files the app loads. Refuses anything that breaks the rules of the app.
+if (!process.env.FIRST_VERSION) { console.log('Stopped. This script made only the first version. The file in site/ has been repaired by hand many times since and is the source now: running this would undo those repairs (among them safety warnings). Edit site/exam.js and site/muscles.js.'); process.exit(1); }
 const fs=require('fs'),path=require('path');const D=__dirname,S=path.join(D,'../site');const w=require('./lib2.cjs')(S),K=w.KNOW;const rd=f=>fs.existsSync(path.join(D,f))?JSON.parse(fs.readFileSync(path.join(D,f),'utf8')):[];
 const ex=['exam_upper.json','exam_lower.json','exam_back.json'].flatMap(rd),mu=['muscles_upper.json','muscles_lower.json'].flatMap(rd);const bad=[],ids=new Set(),P=new Set(K.PATTERNS.map(p=>p.id)),Z=new Set(Object.keys(K.ZONES||{}));
 const BAN=/\b(safe to|definitely|proves? (that )?you|you have a |(?<!not )(?<!never )rules? out|cancer|diagnos\w*)\b/i;

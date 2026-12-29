@@ -2,7 +2,7 @@
 import sys; sys.argv=[sys.argv[0],'poses_all.json']
 from ik import *
 import ik, os
-old=set(json.load(open('poses_52.json'))); N={k:v for k,v in D.items() if k not in old and v['says'] and v['says'].get('act')=='work' and not v['flow']}
+old=set(json.load(open('poses_out.json'))); N={k:v for k,v in D.items() if k not in old and v['says'] and v['says'].get('act')=='work' and not v['flow']}
 KGS={'kettlebell':12,'dumbbell':8,'barbell':40}
 FORCE={'dead_hang':['palm_r','palm_l'],'pull_up':['palm_r','palm_l'],'inverted_row':['palm_r','palm_l','heel_r','heel_l']}
 def boxes(mv,k):

@@ -1,5 +1,7 @@
 # Joins the four pose files into dot/site3/moves3d.js, and the instructions into dot/site3/moveinfo.js (which side a one-sided move is on comes from the poses).
 import json, os, re, subprocess
+import os as _o, sys as _s
+if not _o.environ.get('FIRST_VERSION'): _s.exit('Stopped. This script made only the first version. The file in site/ has been repaired by hand many times since and is the source now: running this would undo those repairs (among them safety warnings). Edit site/moves3d.js and site/moveinfo.js.')
 D = './'; S = '../site/'
 KEEP = ('main', 'help', 'both', 'other', 'act', 'side', 'setup', 'do', 'breath', 'tempo', 'feel', 'notfeel', 'mistakes', 'stop', 'how', 'easier', 'harder', 'need')
 body = []

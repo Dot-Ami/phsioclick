@@ -1,0 +1,481 @@
+{
+ "p23": {
+  "top": [
+   "nv_sup_fibular",
+   "sn_tumour",
+   "nv_deep_fibular"
+  ],
+  "soon": 1,
+  "yes": {
+   "fe.electric": "electric shocks over the top of her left foot",
+   "ti.long": "for six months",
+   "ti.constant": "there all the time",
+   "si.lump": "found a lump",
+   "si.tapnerve": "Tapping on it sends a shock into the foot",
+   "ti.worsening": "they have grown stronger"
+  },
+  "no": {
+   "on.fall": "there was no injury",
+   "fe.numb": "She has not lost any feeling",
+   "fe.weak": "She has not lost any feeling or strength"
+  }
+ },
+ "p24": {
+  "top": [
+   "sn_dvt",
+   "sn_calf_tear",
+   "sn_contusion"
+  ],
+  "soon": 3,
+  "yes": {
+   "on.fall": "tackled hard on the back of the right lower leg",
+   "wo.walk": "very painful when he walked",
+   "wo.press": "extremely sore to press",
+   "si.swell": "clearly thicker than the other one",
+   "si.bruise": "behind it there is a bruise",
+   "si.lump": "a bruise and a lump"
+  },
+  "no": {
+   "on.pop": "There was no pop or tear",
+   "ge.clot": "he has been up and about"
+  }
+ },
+ "p25": {
+  "top": [
+   "kn_oa_med_late",
+   "gb_oa_many",
+   "kn_men_med_wear"
+  ],
+  "soon": 1,
+  "yes": {
+   "sp.both": "pain in both knees",
+   "ti.long": "for five years",
+   "on.gradual": "It has slowly crept up",
+   "fe.severe": "8 out of 10",
+   "ti.night": "she takes painkillers at night",
+   "si.jointline": "slightly sore along the inner joint line"
+  },
+  "no": {
+   "fe.numb": "the feeling in her legs is normal"
+  }
+ },
+ "p26": {
+  "top": [
+   "nv_s1_root",
+   "sn_tumour",
+   "sn_calf_tight"
+  ],
+  "soon": 1,
+  "yes": {
+   "ti.long": "since she was fifteen",
+   "wo.bend": "when she bent forward to clean",
+   "fe.electric": "electric shocks",
+   "fe.burn": "burning",
+   "fe.tingle": "tingling",
+   "wo.sit": "after long sitting",
+   "on.posture": "after long sitting",
+   "be.standwalk": "it goes away completely when she walks",
+   "be.move": "it goes away completely when she walks",
+   "si.legraise": "Lifting the straight left leg while lying brings the calf pain on"
+  },
+  "no": {
+   "sp.buttock": "She has no pain in the back, buttock or hip",
+   "fe.weak": "Strength and feeling in the leg are normal",
+   "si.numbpatch": "Strength and feeling in the leg are normal"
+  }
+ },
+ "p27": {
+  "top": [
+   "kn_ham_out",
+   "kn_ptfj",
+   "kn_lcl"
+  ],
+  "soon": 1,
+  "yes": {
+   "fe.sharp": "a sharp pain",
+   "sp.finger": "She can put a finger on it",
+   "si.bony": "the bony knob on the outer side just below the knee",
+   "si.tendon": "the cord that runs to it from the back of the thigh",
+   "si.resist": "Pulling the heel back against someone's hand hurts right there",
+   "ti.worsening": "gets a little worse each day",
+   "si.fullfree": "The knee bends and straightens fully"
+  },
+  "no": {
+   "si.swell": "is not swollen or red",
+   "si.red": "is not swollen or red",
+   "si.limp": "she walks normally",
+   "ge.fever": "She has no fever",
+   "ti.before": "never had knee trouble"
+  }
+ },
+ "p28": {
+  "top": [
+   "sn_tib_stress_ant",
+   "sn_tib_stress",
+   "sn_mtss"
+  ],
+  "soon": 2,
+  "yes": {
+   "sp.both": "pain at the front of both shins",
+   "ti.long": "for four months",
+   "ti.constant": "Now it is there all the time on the left",
+   "ti.night": "disturbs his sleep",
+   "wo.press": "slightly sore when pressed"
+  },
+  "no": {
+   "on.fall": "He was not kicked and did not fall",
+   "si.limp": "he walks normally",
+   "fe.weak": "strength and feeling are fine",
+   "si.numbpatch": "strength and feeling are fine"
+  }
+ },
+ "p29": {
+  "top": [
+   "th_bone_in_muscle",
+   "th_dead_leg_bad",
+   "th_dead_leg"
+  ],
+  "soon": 1,
+  "yes": {
+   "on.fall": "took an opponent's knee straight into the front of his right thigh",
+   "si.swell": "It swelled",
+   "ti.long": "more than three months later",
+   "si.short": "the knee still does not bend all the way",
+   "sp.deep": "one deep spot in the front of the thigh",
+   "fe.severe": "up to 8 out of 10",
+   "wo.bendknee": "When he tries to go further",
+   "be.rest": "At rest it no longer hurts"
+  },
+  "no": {}
+ },
+ "p30": {
+  "top": [
+   "nv_tarsal",
+   "nv_crps_foot",
+   "nv_med_heel"
+  ],
+  "soon": 2,
+  "yes": {
+   "ti.long": "over the next year",
+   "ti.worsening": "it only got worse",
+   "si.noload": "cannot put the right heel down at all",
+   "wo.touch": "Even stroking the heel with cotton hurts badly",
+   "si.tapnerve": "Tapping just behind the inner ankle, near the big cord, sends a tingle to the heel",
+   "ge.bellypain": "He also has belly pain"
+  },
+  "no": {
+   "si.skin": "The skin looks normal",
+   "si.swell": "no swelling"
+  }
+ },
+ "p31": {
+  "top": [
+   "kn_swollen",
+   "kn_gout",
+   "kn_septic"
+  ],
+  "soon": 2,
+  "yes": {
+   "si.swell": "swollen right knee",
+   "fe.tight": "full and tight like a balloon",
+   "si.warm": "a little warm",
+   "si.short": "does not bend as far as it should"
+  },
+  "no": {
+   "on.fall": "He did not bump or twist it",
+   "ge.fever": "he has no temperature, no chills",
+   "ge.tired": "is not tired"
+  }
+ },
+ "p32": {
+  "top": [
+   "nv_l4_root",
+   "nv_l3_root",
+   "nv_amyotrophy"
+  ],
+  "soon": 2,
+  "yes": {
+   "sp.frontthigh": "pain down the front of the left thigh",
+   "ti.weeks": "for three weeks",
+   "on.sudden": "Nothing set it off that she can name",
+   "fe.severe": "ten out of ten",
+   "wo.walk": "can walk only about 100 metres with a cane",
+   "wo.stand": "cannot stay standing for more than five minutes",
+   "fe.weak": "The left leg is a little weak",
+   "si.wkquad": "weak when she straightens the knee",
+   "si.wkhipflex": "lifts the thigh",
+   "si.wkfootup": "pulls the foot up",
+   "si.numbpatch": "feels duller than on the right",
+   "si.short": "the hip does not go back as far as it should"
+  },
+  "no": {}
+ },
+ "p33": {
+  "top": [
+   "up_ribstress",
+   "gb_reds",
+   "up_costo"
+  ],
+  "soon": 2,
+  "yes": {
+   "on.load": "she did much more upper-body work",
+   "ti.weeks": "over the last weeks",
+   "ti.worsening": "It has grown week by week",
+   "sp.wide": "She cannot find one exact sore point with her fingers",
+   "wo.push": "while she kept pressing",
+   "wo.cough": "Sneezing",
+   "wo.bend": "bending the trunk forward hurt",
+   "ge.missedperiods": "Her periods had been absent for three months"
+  },
+  "no": {}
+ },
+ "p34": {
+  "top": [
+   "hp_pubic",
+   "hp_groin_mix",
+   "hp_inguinal"
+  ],
+  "soon": 1,
+  "yes": {
+   "ti.long": "for about two years",
+   "wo.kick": "when he kicked the ball",
+   "sp.both": "it reaches over the middle to the other side",
+   "sp.belly": "the lowest part of the belly muscles"
+  },
+  "no": {
+   "si.lump": "There is no bump, swelling or bruise",
+   "si.swell": "There is no bump, swelling or bruise",
+   "si.bruise": "There is no bump, swelling or bruise"
+  }
+ },
+ "p35": {
+  "top": [
+   "hp_fai",
+   "hp_labrum",
+   "hp_flexor_strain"
+  ],
+  "soon": 1,
+  "yes": {
+   "wo.kick": "when shooting",
+   "wo.pivot": "changing direction",
+   "on.sprint": "when shooting",
+   "fe.severe": "eight to nine out of ten",
+   "fe.ache": "a dull ache",
+   "fe.stiff": "a stiff hip",
+   "si.short": "the hip turns in less than it should"
+  },
+  "no": {
+   "on.fall": "There was no accident",
+   "on.load": "a quiet stretch of the season with little training",
+   "si.bony": "Nothing is sore to press at the groin or the pubic bone",
+   "si.muscle": "the inner thigh muscles are not tender"
+  }
+ },
+ "p36": {
+  "top": [
+   "hp_avulsion_front",
+   "hp_slip_sudden",
+   "hp_flexor_strain"
+  ],
+  "soon": 3,
+  "yes": {
+   "on.twist": "changed direction sharply",
+   "si.noload": "could no longer walk on it",
+   "si.bony": "The very sore point is the bony corner at the front of the pelvis",
+   "si.short": "does not let the hip move far"
+  },
+  "no": {
+   "fe.tingle": "No tingling"
+  }
+ },
+ "p37": {
+  "top": [
+   "hp_slip",
+   "hp_perthes",
+   "hp_septic_child"
+  ],
+  "soon": 3,
+  "yes": {
+   "on.sudden": "suddenly felt a dull pain",
+   "fe.ache": "a dull pain",
+   "wo.run": "while running at school",
+   "ti.weeks": "By six weeks",
+   "ti.worsening": "it grew stronger",
+   "si.noload": "he could not walk on it at all",
+   "si.short": "less than the other one"
+  },
+  "no": {
+   "on.fall": "There was no fall",
+   "be.rest": "rest no longer helped"
+  }
+ },
+ "p38": {
+  "top": [
+   "kn_osgood",
+   "kn_burs_infra",
+   "kn_sinding"
+  ],
+  "soon": 1,
+  "yes": {
+   "sp.finger": "He can point to it",
+   "si.bony": "the bony bump just under the kneecap",
+   "si.swell": "That bump looks swollen",
+   "si.red": "a bit red",
+   "wo.press": "is sore to press",
+   "ti.weeks": "for three months",
+   "ti.worsening": "it has slowly become worse over the months",
+   "on.gradual": "it has slowly become worse",
+   "si.fullfree": "The knee itself bends and straightens all the way"
+  },
+  "no": {
+   "on.fall": "He did not fall or get kicked"
+  }
+ },
+ "p39": {
+  "top": [
+   "kn_men_locked",
+   "kn_men_lat_tear",
+   "kn_ocd"
+  ],
+  "soon": 2,
+  "yes": {
+   "ti.long": "for four months",
+   "fe.catch": "Sometimes it locks",
+   "si.swell": "stays puffy",
+   "si.stuck": "it stops a little short, as if something is in the way, also when a parent gently tries to push it down",
+   "si.short": "Bending is limited as well, to about a right angle",
+   "si.limp": "He walks with a limp"
+  },
+  "no": {
+   "ti.before": "There were no knee problems before",
+   "ge.family": "nobody in the family has the same"
+  }
+ },
+ "p40": {
+  "top": [
+   "el_ocd",
+   "el_loose_body",
+   "el_panner"
+  ],
+  "soon": 1,
+  "yes": {
+   "ti.weeks": "Two months ago",
+   "fe.click": "It clicks and pops painfully",
+   "fe.catch": "sometimes locks",
+   "wo.pull": "Pulling through the water, opening doors",
+   "wo.lift": "lifting her school bag",
+   "ti.worsening": "it even got worse"
+  },
+  "no": {
+   "on.fall": "without any knock",
+   "be.rest": "A month of rest in a splint did not help",
+   "be.support": "A month of rest in a splint did not help"
+  }
+ },
+ "p41": {
+  "top": [
+   "sh_fx_scapula",
+   "sh_replacement",
+   "sh_cuff_massive"
+  ],
+  "soon": 2,
+  "yes": {
+   "on.surgery": "five months after the operation",
+   "on.sudden": "a strong pain came on suddenly",
+   "ti.long": "the pain has stayed for months",
+   "si.wkshoulder": "She can lift the arm only a little way up",
+   "si.wkturnout": "cannot turn it outward at all",
+   "si.short": "She can lift the arm only a little way up"
+  },
+  "no": {
+   "on.fall": "She had not fallen or knocked it"
+  }
+ },
+ "p42": {
+  "top": [
+   "lb_si",
+   "lb_sacral_frail",
+   "lb_acute"
+  ],
+  "soon": 2,
+  "yes": {
+   "on.load": "went for a long walk on a holiday",
+   "wo.press": "sore to press",
+   "sp.finger": "One spot beside the base of the spine",
+   "si.limp": "He limps badly on the right",
+   "si.fullfree": "the hip itself moves freely in every direction",
+   "ge.diabetes": "diabetes"
+  },
+  "no": {
+   "on.fall": "He did not fall",
+   "fe.numb": "No numbness",
+   "fe.weak": "no weakness",
+   "sp.belowknee": "no pain down the leg",
+   "sp.backthigh": "no pain down the leg",
+   "ge.bellypain": "His belly does not hurt"
+  }
+ },
+ "p43": {
+  "top": [
+   "gb_bone_mets",
+   "sh_tumour_bone",
+   "gb_spa_periph"
+  ],
+  "soon": 2,
+  "yes": {
+   "ti.weeks": "for two and a half months",
+   "sp.many": "pain in his right shoulder and his right hip",
+   "ge.tired": "he is also worn out all the time",
+   "si.lump": "a hard bump on his right collarbone",
+   "wo.press": "are sore to press"
+  },
+  "no": {
+   "ge.nightsweat": "He does not sweat at night",
+   "ge.weightloss": "has not lost weight",
+   "ge.smoke": "does not smoke or drink"
+  }
+ },
+ "p44": {
+  "top": [
+   "nv_c7_root",
+   "gb_pancoast",
+   "el_oa"
+  ],
+  "soon": 3,
+  "yes": {
+   "sp.deep": "It is deep",
+   "sp.wide": "hard to pin down",
+   "fe.ache": "deep, dull",
+   "ti.constant": "It stays the same whatever he does",
+   "wo.nothing": "moving, pressing and resting change nothing",
+   "be.nothing": "moving, pressing and resting change nothing",
+   "si.fullfree": "bends and straightens fully"
+  },
+  "no": {
+   "on.fall": "He has not hurt the arm",
+   "si.swell": "is not swollen or red",
+   "si.red": "is not swollen or red",
+   "ge.chestpress": "He has no chest pain",
+   "ge.breathless": "is not short of breath",
+   "ge.smoke": "He does not smoke"
+  }
+ },
+ "p45": {
+  "top": [
+   "nv_l5_root",
+   "lb_preg",
+   "nv_s1_root"
+  ],
+  "soon": 2,
+  "yes": {
+   "ge.pregnant": "about four months pregnant",
+   "sp.belowknee": "runs down her right leg to below the knee",
+   "ti.weeks": "That was two months ago"
+  },
+  "no": {
+   "be.rest": "She was told to rest, even stayed in bed in hospital, but the leg pain does not let up",
+   "be.lie": "even stayed in bed in hospital, but the leg pain does not let up",
+   "on.fall": "She did not fall"
+  }
+ }
+}

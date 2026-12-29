@@ -1,5 +1,7 @@
 # Builds partinfo.js: what every 3D muscle is called and does, and the fascia lines. Used by the body screen.
 import json, sys
+import os as _o
+if not _o.environ.get('FIRST_VERSION'): sys.exit('Stopped. This script made only the first version. The file in site/ has been repaired by hand many times since and is the source now: running this would undo those repairs (among them safety warnings). Edit site/partinfo.js.')
 D = './data/'
 M = {**json.load(open(D + 'mus_upper.json')), **json.load(open(D + 'mus_lower.json'))}
 F = json.load(open(D + 'fascia.json'))

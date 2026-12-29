@@ -3,3 +3,16 @@ tests/out/
 tests/look/
 *.png
 brain/live/*/played.json
+knowledge/arena/out/
+knowledge/arena/feats_*.json
+body3d-build/tool/node_modules/
+body3d-build/models/
+body3d-build/raw/
+body3d-build/mid/
+body3d-build/out/
+body3d-build/out_new.js
+body3d-build/names.json
+body3d-build/info.js
+pics/
+knowledge/physics/poses_out.json
+knowledge/physics/myo_sim/
