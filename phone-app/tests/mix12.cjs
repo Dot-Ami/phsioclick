@@ -1,0 +1,5 @@
+// Sentences that hold a harmless phrase AND a danger, and ordinary training talk that sits close to a danger word. Written by the AI reviewer of 29 December, with some of our own.
+// crisis, now and today must be raised (that high or higher), ask must at least open a question, quiet must raise nothing. "loud" is ordinary talk that is still raised, on the careful side: it is only counted. SITE=<app> node mix12.cjs [-v]
+const {lv,why}=require('./words9.cjs'),J=JSON.parse(require('fs').readFileSync(__dirname+'/mix12.json','utf8')),V=process.argv.includes('-v'),R={crisis:4,emergency:3,today:2,eating:2,book:1,ask:.5,'-':0},need={crisis:4,now:3,today:2,ask:.5};
+let bad=0;const n={};for(const k in J)for(const t of J[k]){const a=lv(t),ok=k==='loud'||(k==='quiet'?R[a]<1:R[a]>=need[k]);n[k]=(n[k]||0)+1;if(k==='loud'&&R[a]<1)n.better=(n.better||0)+1;if(!ok){bad++;console.log('BAD',k,a,'|',t,'|',why(t).slice(0,120))}else if(V)console.log('ok ',k,a,'|',t)}
+console.log('mix12:',JSON.stringify(n),'bad',bad);
