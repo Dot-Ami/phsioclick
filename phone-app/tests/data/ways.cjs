@@ -9,9 +9,9 @@ g_pushup_first | 1 | 0 | 0 @push_up=5,1,1 ~push_up=Only the way down, in 5 secon
 g_pushup_ten | 0 @push_up=8,1,3 | 0 @push_up=4,5,5 | 0 @push_up=3,7,8 | own=push_up,10 up=g_pushup_thirty
 g_pushup_thirty | 0 @push_up=5,8,10 | 0 @push_up=4,8,8 ~push_up=With your feet up, or with a loaded bag on your back | 0 @push_up=3,18,20 | own=push_up,30 up=g_pushup_onearm
 g_pushup_onearm | 0 @push_up=4,6,6 ~push_up=One hand on a book or ball | 0 @push_up_incline=4,5,5 ~push_up_incline=On one arm, hand on a table | 0 @push_up_incline=4,3,4 ~push_up_incline=On one arm, hand on a low step | 0 @push_up=5,1,1 ~push_up=On one arm, a slow way down. At the end, try one full one
-g_dip_first | - do=Hold yourself up between two bars or two sturdy chairs like=chair_dip | 0 | - do=On two parallel bars like=chair_dip
+g_dip_first | - do=Hold yourself up between two bars or two sturdy chairs like=chair_dip | 0 | - do=On two parallel bars like=chair_dip | gap=Many playgrounds and parks have two parallel bars. Two chairs are only for the hold, and they must stand firm.
 g_bench_bodyweight | 0 | 0 | 0 | 0 @bench_press=2,3,5 ~bench_press=An easy week: about a third less weight |
-g_press_overhead_half | 0 | 0 | 0 | 0 @overhead_press=2,4,6 |
+g_press_overhead_half | 0 | 0 do=Overhead press | 0 do=Overhead press ~overhead_press=Heavier now: the last repeat is hard but clean | 0 @overhead_press=2,4,6 do=Overhead press |
 g_deadhang_minute | 0 @dead_hang=5,20,20 ~dead_hang=Keep some of your weight on your feet ez=dead_hang | 0 @dead_hang=6,15,20 | 0 @dead_hang=3,35,45 | own=dead_hang,60 up=g_pullup_first
 g_pullup_first | 0 @dead_hang=3,20,30 ~dead_hang=Pull your shoulder blades down 5 times in each hang | 0 @inverted_row=4,6,8 | 0 @pull_up=5,1,1 ~pull_up=Only the way down: step up to the top, then lower for 5 to 8 seconds ez=pull_up | 0 @pull_up=3,3,5 ~pull_up=With a long band around the bar and under your knees ez=pull_up | own=pull_up,1 up=g_pullup_ten
 g_pullup_ten | 0 @pull_up=8,2,2 | 0 @pull_up=4,4,4 | 0 @pull_up=3,6,8 | own=pull_up,10 up=g_pullup_weighted
@@ -28,7 +28,7 @@ g_farmer_carry_bw | 0 @farmer_carry=4,30,30 | 0 @suitcase_carry=4,30,30 | 0 @far
 g_grip_strong | 01 | 0 @farmer_carry=4,30,30 | 01 |
 g_wrist_strong | 0 | 01 | 0 ~plank=On your hands, arms straight |
 g_neck_strong | 0 @chin_tuck=1,8,10 ~chin_tuck=Hold each nod for 10 seconds | - do=Push your head against your hand like=chin_tuck,neck_tilt | 02 |
-g_cuff_strong | 0 | 0 | 0 ~band_turnout=With the elbow at shoulder height |
+g_cuff_strong | 0 @band_turnout=5,1,1 ~band_turnout=Hold it turned out for 30 seconds each time | 0 | 0 ~band_turnout=With the elbow at shoulder height |
 g_scap_strong | 01 | 01 | 0 |
 g_nordic_full | 01 | 0 @nordic_curl=3,4,5 ~nordic_curl=Catch yourself with your hands | 0 |
 g_calf_25 | 0 @calf_raise=3,15,20 | 0 | 0 ~single_leg_calf_raise=Off a step, with a bag on your back | own=single_leg_calf_raise,25
@@ -37,7 +37,7 @@ g_adductor_strong | 0 | 0 ~copenhagen=With your knee on the bench ez=copenhagen 
 g_hipflexor_strong | 0 | 0 @standing_march=3,10,10 ~standing_march=With a light weight on your thigh, or against your hand | 0 @high_knees=4,15,15 |
 g_shin_strong | 0 @toe_raise=3,20,25 | 0 @toe_raise=3,15,15 ~toe_raise=Slower, 3 seconds down | 0 @toe_raise=3,20,25 | own=toe_raise,25
 g_ankle_strong | 0 @balance=3,30,45 | 0 | 0 |
-g_foot_strong | 0 | 0 ~short_foot=Hold each one for 20 seconds, standing | 0 ~single_leg_calf_raise=With your toes on a rolled towel |
+g_foot_strong | 0 @short_foot=1,8,10 ~short_foot=Hold each one for 5 seconds | 0 @short_foot=3,1,1 ~short_foot=Standing, hold it for 20 seconds each time | 0 ~single_leg_calf_raise=With your toes on a rolled towel |
 g_back_strong | 0 | 0 | 0 | own=back_extension,15
 g_abs_strong | 0 | 0 @curl_up=3,8,12 | 0 | own=hollow_hold,30
 g_side_strong | 0 @side_plank=3,20,20 | 0 @side_plank=3,30,30 | 0 @side_plank=3,30,45 | own=side_plank,60
@@ -59,7 +59,7 @@ g_neck_bigger | - do=Push your head against your hand like=chin_tuck,neck_tilt |
 g_glutes_bigger | all | 01 | 01 |
 g_sidehip_fuller | 01 | 01 |
 g_quads_bigger | 01 | 01 | 01 |
-g_vmo_teardrop | 0 @chair_extension=5,8,10 | 0 | 0 |
+g_vmo_teardrop | 0 @thigh_squeeze=5,10,30 | 0 | 0 |
 g_hams_bigger | 01 | 01 | 01 |
 g_calves_bigger | 01 | 0 | 01 |
 g_adductors_bigger | 1 | 0 | own=copenhagen,8
@@ -102,7 +102,7 @@ g_antitwist | 01 | 0 | 0 | own=pallof_press,10
 g_brace_breathe | 0 ~dead_bug=Breathe out slowly with each one | 0 ~goblet_squat=Breathe out as you stand up | 0 @deadlift=3,5,5 ~deadlift=A short brace before each one |
 g_shoulder_steady | 0 | all | all |
 g_shoulder_overhead_control | 01 | - do=Hold a light weight straight up and walk like=overhead_press | 1 |
-g_neck_control | 0 @chin_tuck=1,8,10 ~chin_tuck=Hold each one for 10 seconds | 0 @chin_tuck=3,3,3 ~chin_tuck=Lying down, lift your head a little and hold for 15 seconds | 0 |
+g_neck_control | 0 @chin_tuck=1,8,10 ~chin_tuck=Hold each one for 10 seconds | 0 @chin_tuck=3,1,1 ~chin_tuck=Lying down, lift your head a little and hold for 15 seconds | 0 |
 g_hypermobile_control | all | all | all |
 g_vertical_jump | 01 @jump_squat=3,5,5 @goblet_squat=3,8,8 | 01 @barbell_squat=4,5,5 @jump_squat=4,5,5 | 01 |
 g_broad_jump | 0 | 01 @deadlift=4,5,5 | 0 |
@@ -133,8 +133,8 @@ g_run_injury_free | 0 wk=3 @run=1,20,45 | 123 @run=1,20,45 | 1 @run=1,20,45 |
 g_vo2_top | 01 @walk=1,30,45 @run=1,20,40 | - do=Run, ride or climb like=run,high_knees @run=1,20,30 wk=2 |
 g_repeat_efforts | - do=Run fast like=run,skater_hop wk=2 @run=1,10,10 ~run=Easy, as a warm-up for the fast part | - do=Run fast like=run,skater_hop wk=2 @run=1,10,10 ~run=Easy, as a warm-up for the fast part | - do=Run fast like=run,skater_hop wk=2 @run=1,10,10 ~run=Easy, as a warm-up for the fast part |
 g_wallsit_2min | 0 @wall_sit=4,20,30 ~wall_sit=At a half bend | 0 @wall_sit=4,30,45 | 0 @wall_sit=4,60,120 | own=wall_sit,120
-g_back_endurance | 0 ~bird_dog=Hold each one for 8 seconds | 0 ~back_extension=Hold at the top, up to 20 seconds | 0 ~back_extension=Hold at the top, up to 60 seconds |
-g_arms_endurance | 01 | 0 ~lateral_raise=Hold your arms out, up to 40 seconds | all |
+g_back_endurance | 0 @bird_dog=3,6,8 ~bird_dog=Hold each one for 8 seconds | 0 @back_extension=5,1,1 ~back_extension=Hold at the top, up to 20 seconds each time | 0 @back_extension=3,1,1 ~back_extension=Hold at the top, up to 60 seconds each time |
+g_arms_endurance | 01 | 0 @lateral_raise=4,1,1 ~lateral_raise=Hold your arms out, up to 40 seconds each time | all |
 g_start_zero | all wk=3 @walk=1,10,10 | all wk=3 @walk=1,20,20 | all wk=3 @walk=1,30,30 |
 g_cardio_150 | 0 @walk=1,15,15 | 0 @walk=1,25,25 | 0 @walk=1,30,30 |
 g_bp_lower | 0 wk=5 @walk=1,20,30 | 0 @wall_sit=4,45,120 @walk=1,20,30 ~wall_sit=Never hold your breath | all @walk=1,30,30 |
@@ -154,7 +154,7 @@ g_weight_keep | - like= wk=7 @walk=1,20,30 | 0 @walk=1,30,50 wk=5 | - like= wk=1
 g_fat_keep_muscle | all | - like= wk=7 | all |
 g_belly_deep | 0 @walk=1,30,30 | - do=On stairs, uphill or running like=step_up,high_knees @run=1,20,30 | all @run=1,20,30 |
 g_recomp | all | all | all |
-g_meno_body | all | all | 0 @pogo_hops=2,10,25 |
+g_meno_body | all | all ~overhead_press=Heavier now: the last repeat is hard but clean ~squat=Hold a full backpack or a weight, so the last repeat is hard | 0 @pogo_hops=2,10,25 |
 g_meds_muscle | all | all | all @walk=1,20,30 |
 g_weight_gain | - like= wk=7 | all | all |
 g_stop_creep | 0 @walk=1,20,30 wk=7 | all wk=2 | - like= wk=1 @walk=1,20,30 |
@@ -186,8 +186,8 @@ g_floor_up | - do=Get down to the floor and up again like=split_squat,rock_back 
 g_chair_low | 0 ~sit_to_stand=Put cushions on the seat, take one away when it gets easy | 0 ~sit_to_stand=Take 3 seconds for the way down | 0 @goblet_squat=3,6,8 |
 g_no_falls | all | - like=balance,step_up wk=3 | - like=walk,balance wk=3 @walk=1,20,30 |
 g_walk_fast_old | all | 012 ~step_up=Up fast, down slow ~calf_raise=Up fast, down slow ~sit_to_stand=Up fast, down slow | 0 @walk=1,20,30 ~walk=In each walk, 6 to 10 times 30 seconds as brisk as you can |
-g_independent_80 | - like=balance,sit_to_stand wk=7 @walk=1,10,20 | all | all |
-g_bones_strong | all | 0123 @deadlift=5,5,5 | 0 @pogo_hops=2,10,25 |
+g_independent_80 | - like=balance,sit_to_stand wk=1 @walk=1,10,20 | all | all |
+g_bones_strong | all | 0123 @deadlift=5,5,5 ~overhead_press=Heavier now: the last repeat is hard but clean ~squat=Hold a full backpack or a weight, so the last repeat is hard | 0 @pogo_hops=2,10,25 |
 g_groceries | 0 @farmer_carry=3,20,20 | 0 @farmer_carry=4,30,30 | - do=With your bags, up the stairs like=farmer_carry,step_up |
 g_lift_child | 0 | all | 0 @deadlift=3,5,5 |
 g_play_floor | - do=On the floor like=butterfly_stretch,rock_back | - do=Get down to the floor and up again like=split_squat,rock_back | - do=With the kids like=run,rock_back |

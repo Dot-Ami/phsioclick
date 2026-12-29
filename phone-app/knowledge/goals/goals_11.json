@@ -202,7 +202,7 @@
 "weeks": 3,
 "ex": [
 "sit_to_stand",
-"chair_extension"
+"thigh_squeeze"
 ],
 "main": [
 "sit_to_stand"
@@ -691,7 +691,7 @@
 "path": [
 {
 "n": "Test and start",
-"aim": "Do the four checks, train your two lowest",
+"aim": "Do the four checks, then train your two lowest",
 "weeks": 4,
 "ex": [
 "sit_to_stand",
@@ -711,7 +711,7 @@
 20
 ]
 },
-"wk": 7
+"wk": 1
 },
 {
 "n": "Get strong",
@@ -879,6 +879,10 @@
 5,
 5
 ]
+},
+"way": {
+"overhead_press": "Heavier now: the last repeat is hard but clean",
+"squat": "Hold a full backpack or a weight, so the last repeat is hard"
 },
 "wk": 2
 },
@@ -1147,7 +1151,7 @@
 "path": [
 {
 "n": "Pattern",
-"aim": "Hinge and half kneel with a cushion, 3 sets of 8",
+"aim": "Hip hinge and half kneel with a cushion, 3 sets of 8",
 "weeks": 2,
 "ex": [
 "hip_hinge",

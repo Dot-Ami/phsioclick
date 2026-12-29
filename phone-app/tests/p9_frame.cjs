@@ -1,0 +1,5 @@
+// node p9_frame.cjs : what a problem picture is about sits in the picture, not at its edge, and is not tiny (3D, software). box = left, top, right, bottom of what is lit, as parts of the picture.
+// It needs V.seen(), which rev3 does not have. The state before this repair is commit ab645ff: there all three are bad (a pair of feet too small, a finger problem too far off, an elbow nerve at the edge).
+const shots=require('./p9_prob.cjs');(async()=>{let bad=0;const r=await shots(null,(process.argv[2]||'wr_trigger,nv_morton,nv_cubital').split(','),330,{each:`(()=>{const s=__sc.V.seen?.();return s&&{box:s.box.map(x=>+x.toFixed(2)),dist:+__sc.V.cam.dist.toFixed(2)}})()`});
+ if(!Object.values(r).filter(Boolean).length)return console.log('not measured: no V.seen() here');
+ for(const [id,x] of Object.entries(r)){const [a,b,c,d]=x.box,mid=(a+c)/2,big=Math.max(c-a,d-b),pair=c-a>(d-b)*1.3,ok=Math.abs(mid-.5)<=.1&&big>=(pair?.55:.36)&&!(id.startsWith("wr_")&&x.dist>1.3);if(!ok)bad++;console.log(ok?'ok ':'BAD',id,JSON.stringify(x))}console.log('p9_frame: bad',bad)})();

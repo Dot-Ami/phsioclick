@@ -267,19 +267,23 @@ function countsAsScore(rec, c, n, was = lastGiven(rec, c, day())?.n) {
 
 // ---------- what they own ----------
 // Do they have the thing a move needs? true, false, or undefined when they never said. The newest line counts.
-const KIT = { band: 'bands?|therabands?', ball: 'balls?', roller: 'rollers?' }, NOTHAVE = "(?:no|not|dont|don't|do not|havent|haven't|without|never|zero|neither|nor|didnt|doesnt|sold my|lost my|gave away my|broke my|sold the|lost the)";
+const KIT = { band: 'bands?|therabands?', ball: 'balls?', roller: 'rollers?', dumbbell: 'dumb[ -]?bells?|(?<!ankle )(?<!wrist )(?<!body ?)weights', kettlebell: 'kettle[ -]?bells?', barbell: 'bar[ -]?bells?', bench: 'bench(?:es)?', bar: '(?:pull|chin)[ -]?ups?[ -]bars?|bar (?:in|on|for|over) (?:my |the |a )?(?:door\\w*|wall)', box: '(?:plyo |jump |step )?box(?:es)?|steps?', rope: '(?:skipping|jump|skip)[ -]?ropes?' };
+// Which of them these words name. "I only have a band": the ones that are not named are not there.
+const namesKit = p => Object.keys(KIT).filter(k => new RegExp(`\\b(?:${KIT[k]})\\b`).test(p)), ONLYKIT = /\b(?:only|all i(?:'ve| have)?(?: got| own)?)\b[^.]*\b(?:have|has|got|own|is)\b|\b(?:have|has|own)(?: got)? (?:only|just)\b|\bjust (?:have|own)\b|\bnothing else\b/, GONEKIT = /^(?: [\w-]+){0,2} (?:snapped|broke|ripped|tore|(?:is|are|was|were|got) (?:broken|gone|stolen|lost|sold))\b/;
+const NOTHAVE = "(?:no|not|dont|don't|do not|havent|haven't|without|never|zero|neither|nor|didnt|doesnt|sold my|lost my|gave away my|broke my|sold the|lost the|sold all my|gave away all my|gave away the)";
 // The one place that says whether they have a thing: true, false, or undefined when nobody ever said. A line in the record, "no equipment" in the chat and the list in the settings all end here, and what was said last counts (kitAt: when the list or "no equipment" was set).
 // A weight is a dumbbell, a kettlebell or a barbell. A step or a stick is in every home, so they are never missing.
 const HEAVY = ['dumbbell', 'kettlebell', 'barbell'];
 function hasKit(rec, need) {
-  if (['step', 'stick'].includes(need)) return undefined; const p = rec.prefs || {}, said = owns(rec, need, p.kitAt || 0); if (said !== undefined && (p.kitAt || Array.isArray(p.kit) && !p.noKit)) return said; if (p.noKit) return said === true && !p.kitAt;
-  if (!Array.isArray(p.kit) || p.noKit === false && !p.kit.length) return said; return need === 'weight' ? HEAVY.some(k => p.kit.includes(k)) : p.kit.includes(need);
+  if (['step', 'stick'].includes(need)) return undefined; if (need === 'weight') { const l = HEAVY.map(k => hasKit(rec, k)); return l.includes(true) ? true : l.every(x => x === false) ? false : undefined; } const p = rec.prefs || {}, said = owns(rec, need, p.kitAt || 0); if (said !== undefined && (p.kitAt || Array.isArray(p.kit) && !p.noKit)) return said; if (p.noKit) return said === true && !p.kitAt;
+  if (!Array.isArray(p.kit) || p.noKit === false && !p.kit.length) return said; return p.kit.includes(need);
 }
 function owns(rec, need, since = 0) {
   let out; if (!KIT[need]) return out;
   for (const n of facts(rec).filter(n => n.kind === 'equipment' && (!since || (n.t || date(n.at).getTime()) >= since)).sort((a, b) => a.at === b.at ? (a.t || 0) - (b.t || 0) : a.at < b.at ? -1 : 1)) for (const p of String(n.text).toLowerCase().replace(/[’‘]/g, "'").split(/[.;!?]|\bbut\b|\bthough\b|\bexcept\b/)) {
-    const pre = `\\b${NOTHAVE}(?: (?:have|got|own|any|a|an|use|need|single|resistance|exercise|foam|massage|tennis|lacrosse|gym|home))*`, m = p.match(new RegExp(`\\b(?:${KIT[need]})\\b`));
-    if (m) out = !new RegExp(`${pre}(?: [\\w-]+(?:,| or| nor)(?: (?:any|a|an|no|resistance|foam|massage|tennis))*| [\\w-]+ and(?: (?:any|no|resistance|foam|massage|tennis))*)* $`).test(p.slice(0, m.index).replace(/\s+/g, ' ').replace(/^(?! )/, ' '));
+    const pre = `\\b${NOTHAVE}(?: (?:have|got|own|any|a|an|use|need|single|resistance|exercise|foam|massage|tennis|lacrosse|gym|home|old|heavy|light|set of|pair of|my|the|elastic|more))*`, m = p.match(new RegExp(`\\b(?:${KIT[need]})\\b`));
+    if (m) out = !new RegExp(`${pre}(?: [\\w-]+(?:,| or| nor)(?: (?:any|a|an|no|resistance|foam|massage|tennis))*| [\\w-]+ and(?: (?:any|no|resistance|foam|massage|tennis))*)* $`).test(p.slice(0, m.index).replace(/\s+/g, ' ').replace(/^(?! )/, ' ')) && !GONEKIT.test(p.slice(m.index + m[0].length).replace(/\s+/g, ' '));
+    else if (HEAVY.includes(need) && new RegExp(`${pre} weights\\b`).test(' ' + p)) out = false; else if (ONLYKIT.test(p) && namesKit(p).length) out = false;
     else if (new RegExp(`${pre} (?:equipment|gear|kit|stuff|tools|weights or bands)\\b`).test(' ' + p) || /\bnothing (?:at home|here|at all)\b|^\s*(?:nothing|none)\s*$/.test(p)) out = false; } return out;
 }
 
@@ -340,7 +344,9 @@ const AGES = [['teen', 'Under 18', 15, 'teen', 'u45'], ['a18', '18 to 34', 26, '
 function setAge(rec, key) { const x = AGES.find(a => a[0] === key); if (!x) return; const p = rec.prefs ||= {}; p.ageKey = key; p.band = x[3]; rec.age = x[4]; }
 const ageKey = rec => rec.prefs?.ageKey || null, ageNum = rec => AGES.find(a => a[0] === rec.prefs?.ageKey)?.[2] ?? { teen: 15, young: 26, mid: 42, fifty: 57, old: 70 }[rec.prefs?.band] ?? { u45: 32, mid: 52, older: 66 }[rec.age] ?? null;
 // Under 18: said on a card, or in their own words about themselves ("I am 14", "14 years old").
-const SAIDAGE = /(?:^|\b(?:i am|i['’]?m|i (?:just )?turned|as an?|is|aged?:?)\s+(?:now |only |almost |nearly )?)(\d{1,2})(?:[ -]years?[ -]old\b|[ -]?y\/?o\b|(?=\s*(?:[.,;!)]|and\b|$)))/i;
-const minor = rec => { const p = rec.prefs || {}; if (p.ageKey || p.band) return (p.ageKey || p.band) === 'teen'; return (rec.notes || []).some(n => { const m = SAIDAGE.exec(n.text || ''); return m && +m[1] >= 6 && +m[1] < 18; }); };
+const SAIDAGE = /(?:^(?:(?:she|he|they|(?:the )?user) )?(?:is )?(?:now |only |almost |nearly )?|\b(?:i am|i['’]?m|i (?:just )?turned|as an?|aged?:?)\s+(?:now |only |almost |nearly )?)(\d{1,2})(?:[ -]years?[ -]old\b|[ -]?y\/?o\b|(?=\s*(?:[.,;!)]|and\b|$)))/i;
+// "Broke her arm at age 7" and "kids aged 9 and 12" are no age of theirs.
+const THENAGE = /\b(?:at|since|from|by|until|before|after|around|the|when)\s+(?:the\s+)?(?:age|aged)\b|\b(?:sons?|daughters?|kids?|child|children|boys?|girls?|brothers?|sisters?|nephews?|nieces?|cousins?|grand\w+|twins|dog|cat|horse|step\w+|students?|team|class)\b/i;
+const minor = rec => { const p = rec.prefs || {}; if (p.ageKey || p.band) return (p.ageKey || p.band) === 'teen'; return (rec.notes || []).some(n => { const m = SAIDAGE.exec(n.text || ''); return m && !THENAGE.test(n.text) && +m[1] >= 6 && +m[1] < 18; }); };
 window.MEM = { hasKit, trained, tapped, AGES, setAge, ageKey, ageNum, minor, joinSession, oneOfEach, risksOf, riskFacts, needsYes, owns, stem, mend, hash, keyOf, cut, isCut, joinCuts, unpick, lastGiven, dropDay, lateDays, flip, LR, KINDS, GROUPS, TOPICS, BY, TAGS, NEAR, LEVEL3, facts, isNow, stale, addFact, factIs, twin, about, alike, fit, HEALTH, overlap, norm, words, diff, Story, today, checkIn, blendDays, countsAsScore, tidy, doubts, asked, coverage, route, lastDays, dayLine, day, ago, plus, date };
 }

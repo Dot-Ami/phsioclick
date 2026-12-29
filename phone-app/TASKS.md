@@ -7,7 +7,7 @@ What is left to build, to test and to decide. Tick things off here. How to work 
 - [ ] **On a real phone.** Nobody has done it yet. Is the 3D body smooth? Do the exercises run? Is everything still there after closing the app?
 - [ ] **The live AI inside the app.** It can only be tested by the owner, in the app. Try the chat, the second reader (it should notice a worrying sentence that was not in the fixed words) and the reading voice.
 - [ ] **A real physiotherapist or doctor.** Rules, danger signs, health facts, the 344 care records, the under-18 texts and the numbers that say a goal is reached were all written and re-read by AI only. Idea: a review pack, one page for each body part, with a box to tick or correct.
-- [ ] **Danger words with new sentences.** Written by someone who has not read the rules. Sets that were used once are in `tests/unseen/` and can't be used for a fair number again.
+- [ ] **Danger words with new sentences.** Written by someone who has not read the rules. The last fair run was on 29 December (43 of 60 emergencies at once, 15 by a question, none missed). Its gaps are repaired, so the next number needs new sentences. The used ones are in `tests/unseen/`.
 - [ ] **Problems without a written test.** More than 800 of the 929 were never tried on a described patient.
 - [ ] **Old phones and slow networks.** The first visit to the whole-body view loads about 1.9 MB. Speed was only measured in software drawing.
 
@@ -41,7 +41,29 @@ Marked as nice to have: notices life changed, load glow (partly there: muscles l
 
 ## 3. To improve
 
-(being filled in: the last check is under way)
+Found by the reviewers, or left open on purpose. None of them makes a plan break a rule.
+
+Plans and goals:
+- [ ] With six issues and skipped sessions, one issue can wait 5 to 6 days for its turn.
+- [ ] With many plans at once a day can get long: 84 minutes for one made-up person with six plans.
+- [ ] With five goals that share muscles, a run comes only about every fourth day.
+- [ ] 15 of the 233 goals stop changing after week 12 for people of 65 and older who only have a band. 12 of them wait for a tool and say so.
+- [ ] The goal search finds nothing for some plain wishes, like "chase my dog" or "do the worm".
+
+Reading what is typed:
+- [ ] "He gave me the all clear" is heard as a limit. "Out of breath after two flights of stairs" opens the list of signs.
+- [ ] A plain fact about somebody else, like "my husband has osteoporosis", is still saved in the own record.
+- [ ] Some health facts are noted but change nothing yet: a stent four months ago, a weight-loss medicine together with hardly eating.
+- [ ] Words for operations stand in two lists (`honest.js` and `health.js`). Make it one.
+
+Pictures:
+- [ ] Exercises that still look weak: ball on the buttock, ball under the foot, triceps with a band, lateral raise, sole stretch, knee to wall, doorway stretch, calf stretch, hip thrust (the plate covers the ribs), side bend, prone T and Y.
+- [ ] Hair in one clump, few points round the mouth, some loose nerve ends, shorts that stand off in some poses.
+- [ ] Muscle glow by effort comes from the physics model for 44 of 141 exercises. The rest only tell leaders from helpers.
+
+Sources:
+- [ ] About 50 of the 929 problems have no source. Nearly all percentages are estimates by an AI.
+- [ ] Treatments that count as strong or moderate but name no study of their own: about a third of each when counted halfway. Count again, then find a study or lower the mark.
 
 ## 4. To decide (the owner)
 

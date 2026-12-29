@@ -2,6 +2,17 @@
 
 Newest first. Dates are UTC, 2026.
 
+## 27 to 29 December: last repairs, tests, handover
+
+Asked for: finish what was under way, bring the documents and the task list up to date, and go on in a new chat.
+
+- Five fresh helpers looked at all 71 faults once more: all gone. They found 51 others and repaired 47. The other four were repaired afterwards.
+- Found while checking those four: the card "The main thing now" also named things a person does by themselves (sprints, tackles, a handstand) when a health fact speaks against them. Now the same rules are asked there too, and all 233 goals are checked for it (`tests/aim10.cjs`).
+- A sign card opens the group that fits the words that were typed. "The osteo did my neck and now it feels odd" gets a question instead of praise.
+- New danger words, after sentences written by a stranger showed gaps. The fair test: 60 emergencies, 30 for the same day and 60 harmless sentences by a writer who had not seen the rules, one single run, fixed words only. 43 of the 60 emergencies got the emergency card, 15 the question with the danger signs, 2 a "today" warning, none went by unnoticed. Before this stage it was 25, 31, 2 and 2. Two harmless ones got a false warning. The gaps were repaired after that run, so those sentences are used up now.
+- An upgrade test on an older record: nothing lost.
+- Long messages are read faster: every message is cleaned once, not once for each of the 576 danger rules.
+
 ## 26 December: one system, goals, and a big list
 
 Asked for: better graphics and more detail; a very big list of issues and goals tied to muscles and nerves; models tested against each other in place of a physiotherapist's review; and a view of how everything affects everything, and how strongly.
@@ -14,7 +25,7 @@ Built:
 - Links has a second tab: what pushes what, how strongly, how sure.
 - New body drawing: fibres, tendons, skin, light, gym equipment, muscles lit by how hard they work.
 
-Reviews: fresh AI reviewers that had not built it found 44 faults, then 71 more after the repairs. The repairs of the 71 are joined and are being checked again.
+Reviews: fresh AI reviewers that had not built it found 44 faults, then 71 more after the repairs. In the last look all of those were gone. That round turned up 51 smaller ones, all repaired since.
 
 ## 24 to 26 December: every issue its own space
 

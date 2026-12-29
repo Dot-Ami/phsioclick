@@ -365,7 +365,7 @@
 },
 {
 "n": "To a chair",
-"aim": "3 sets of 8",
+"aim": "3 sets of 8, down to a chair on one leg",
 "weeks": 3,
 "ex": [
 "step_down",
@@ -1308,8 +1308,8 @@
 "amt": {
 "chin_tuck": [
 3,
-3,
-3
+1,
+1
 ]
 },
 "way": {
@@ -1874,7 +1874,7 @@
 "path": [
 {
 "n": "Low step",
-"aim": "4 sets of 5",
+"aim": "4 sets of 5 onto a low step",
 "weeks": 2,
 "ex": [
 "squat",
@@ -1893,7 +1893,7 @@
 },
 {
 "n": "Half height",
-"aim": "4 sets of 5",
+"aim": "4 sets of 5 at half the height",
 "weeks": 3,
 "ex": [
 "box_jump",
@@ -1912,7 +1912,7 @@
 },
 {
 "n": "Knee height",
-"aim": "5 sets of 3",
+"aim": "5 sets of 3 at knee height",
 "weeks": 3,
 "ex": [
 "box_jump",

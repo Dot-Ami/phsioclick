@@ -262,7 +262,7 @@ hip_thrust: {
   tags: ['floor', 'load_back'],
   loads: { hip: 3, knee: 1, back: 1, hamstring: 1, belly: 1 },
   ev: 'strong', src: [['Hip thrust and back squat training elicit similar gluteus muscle hypertrophy and transfer similarly to the deadlift, 2023', 'https://pubmed.ncbi.nlm.nih.gov/37877099/'], ['Gluteus Maximus Activation during Common Strength and Hypertrophy Exercises: A Systematic Review, 2020', 'https://pubmed.ncbi.nlm.nih.gov/32132843/']],
-  pose: { cam: { yaw: 57, pitch: 6 }, t: [1.4], hold: [.4, 1], back: [2],
+  pose: { cam: { yaw: 45, pitch: 3, zoom: .9 }, t: [1.4], hold: [.4, 1], back: [2],
     k: [{ at: [0, .2, .02], lean: -46, neck: [14, 0, 0], B: { ft: [.16, .63], knee: [.2, 1, .2], toe: [.15, 0, 1], hat: [.31, .42, -.03], elb: [1, -.2, -.6], palm: [0, -1, 0], hand: [-.1, -.35, 1], grip: .9 } },
         { at: [0, .465, .11], lean: -90, chest: [4, 0, 0], neck: [30, 0, 0], B: { ft: [.16, .63], knee: [.2, 1, .2], toe: [.15, 0, 1], hat: [.31, .62, -.03], elb: [1, -.4, -.6], palm: [0, -1, 0], hand: [-.1, -.35, 1], grip: .9 } }],
     props: [{ s: 'bench', p: [0, 0, -.42], k: [.28, .39, 1.1], rot: [0, 90, 0] }, { s: 'barbell', on: 'hips', off: [0, .06, .1], kg: 20 }] },

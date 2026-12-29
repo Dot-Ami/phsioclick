@@ -203,7 +203,6 @@
 "heel_dig",
 "thigh_squeeze",
 "heel_slide",
-"chair_extension",
 "balance"
 ],
 "main": "all"
@@ -797,7 +796,7 @@
 },
 {
 "n": "Speed ladder",
-"aim": "From 60% to 100% over 5 to 8 runs, 2 to 3 days a week",
+"aim": "Run faster step by step: from 60% to 100% of your speed over 5 to 8 runs, 2 to 3 days a week",
 "weeks": 3,
 "ex": [
 "run",
@@ -1618,7 +1617,7 @@
 "weeks": 8,
 "ex": [
 "sit_to_stand",
-"chair_extension",
+"thigh_squeeze",
 "step_up",
 "calf_raise",
 "hamstring_slide"

@@ -376,7 +376,7 @@
 },
 {
 "n": "Load",
-"aim": "3 sets of 10 shrugs and head lifts, slow",
+"aim": "3 sets of 10, slow",
 "weeks": 5,
 "ex": [
 "shrug",
@@ -491,7 +491,17 @@
 ],
 "main": [
 "band_turnout"
+],
+"amt": {
+"band_turnout": [
+5,
+1,
+1
 ]
+},
+"way": {
+"band_turnout": "Hold it turned out for 30 seconds each time"
+}
 },
 {
 "n": "At the side",
@@ -1717,7 +1727,17 @@
 ],
 "main": [
 "short_foot"
+],
+"amt": {
+"short_foot": [
+1,
+8,
+10
 ]
+},
+"way": {
+"short_foot": "Hold each one for 5 seconds"
+}
 },
 {
 "n": "Stand",
@@ -1730,8 +1750,15 @@
 "main": [
 "short_foot"
 ],
+"amt": {
+"short_foot": [
+3,
+1,
+1
+]
+},
 "way": {
-"short_foot": "Hold each one for 20 seconds, standing"
+"short_foot": "Standing, hold it for 20 seconds each time"
 }
 },
 {
@@ -2148,7 +2175,7 @@
 },
 {
 "n": "Loaded",
-"aim": "3 sets of 10",
+"aim": "3 holds of 30 to 45 seconds, plus a carry with one heavy bag",
 "weeks": 4,
 "ex": [
 "side_plank",

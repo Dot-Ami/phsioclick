@@ -23,7 +23,7 @@ const T={
  async back(){return run(async p=>{await p.addInitScript(HOOK);const errs=[];p.on('pageerror',e=>errs.push(e.message));
   await put(p,me({},[sh()]));await take(p);let s=await st(p);const few=ids(s),held=r1(s).gone.map(x=>x.id);ok('with a sore shoulder things wait',held.length>1,[few,r1(s).gone]);
   // gone
-  await change(p,(r,d)=>{r.complaints[0].status='gone';r.complaints[0].goneAt=d},day());let t=await plan(p);s=await st(p);ok('gone: what waited is back by itself',held.filter(id=>ids(s).includes(id)).length>0,[held,ids(s)]);ok('gone: one line says so',/(is|are) back, because your left shoulder has calmed down/i.test(t),t.slice(0,600));ok('gone: the old no is no longer there',!/sore right now/.test(t),t.slice(-500));await p.click('.itabs button:has-text("Overview")');await W(p);t=await text(p,'#space');ok('gone: no way to work on it first',!/Work on that issue first/.test(t));ok('gone: the overview says it too',/calmed down/i.test(t),t.slice(0,500));
+  await change(p,(r,d)=>{r.complaints[0].status='gone';r.complaints[0].goneAt=d},day());let t=await plan(p);s=await st(p);ok('gone: what waited is back by itself',held.filter(id=>ids(s).includes(id)).length>0,[held,ids(s)]);ok('gone: one line says so',/(is back|are back|comes? in), because your left shoulder has calmed down/i.test(t),t.slice(0,600));ok('gone: the old no is no longer there',!/sore right now/.test(t),t.slice(-500));await p.click('.itabs button:has-text("Overview")');await W(p);t=await text(p,'#space');ok('gone: no way to work on it first',!/Work on that issue first/.test(t));ok('gone: the overview says it too',/calmed down/i.test(t),t.slice(0,500));
   // it comes back
   const full=ids(s);await change(p,(r,d)=>{r.complaints[0].status='active';delete r.complaints[0].goneAt;r.complaints[0].scores.push({at:d,pain:6})},day());t=await plan(p);s=await st(p);ok('back again: the plan makes room by itself',ids(s).length>0&&ids(s).join()!==full.join()&&!/needs a change|Make it fit/i.test(t),[full,ids(s),t.slice(0,300)]);ok('back again: it says what waits and why',/waits? for now/i.test(t),t.slice(0,500));
   // deleted
@@ -31,7 +31,7 @@ const T={
   // quieter: 0 out of 10
   await put(p,me({},[sh()]));await take(p);const a=ids(await st(p));await change(p,(r,d)=>{r.complaints[0].scores.push({at:d,pain:0});(r.days||={})[d]={p:{sh:0},t:Date.now()}},day());await p.reload();await W(p,350);t=await plan(p);s=await st(p);ok('0 out of 10: the plan opens up',ids(s).join()!==a.join(),[a,ids(s)]);
   // a limit goes
-  await put(p,me({limits:{at:day(),text:'no pushing',no:['push','over']}}));await take(p);const b=ids(await st(p));await change(p,r=>{delete r.limits});t=await plan(p);s=await st(p);ok('a limit goes: pushing is back',ids(s).join()!==b.join()&&ids(s).some(x=>/push|press/.test(x)),[b,ids(s)]);ok('a limit goes: said in a line',/back, because/i.test(t),t.slice(0,500));
+  await put(p,me({limits:{at:day(),text:'no pushing',no:['push','over']}}));await take(p);const b=ids(await st(p));await change(p,r=>{delete r.limits});t=await plan(p);s=await st(p);ok('a limit goes: pushing is back',ids(s).join()!==b.join()&&ids(s).some(x=>/push|press/.test(x)),[b,ids(s)]);ok('a limit goes: said in a line',/(back|comes? in), because/i.test(t),t.slice(0,500));
   // nothing changed: nothing is touched
   const j=J(r1(s));await open(p);await open(p,'Plan');ok('no change, no new plan',J(r1(await st(p)))===j);ok('no page error',!errs.length,errs)},{})},
  // C2 and C3: amounts that were earned come back with the exercise

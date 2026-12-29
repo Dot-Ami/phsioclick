@@ -206,7 +206,7 @@
 },
 {
 "n": "Add again",
-"aim": "Another 1,000 every 2 weeks",
+"aim": "Another 1,000 steps every 2 weeks",
 "weeks": 5,
 "ex": [
 "walk",
@@ -2094,7 +2094,7 @@
 },
 {
 "n": "Taper",
-"aim": "2 weeks",
+"aim": "2 weeks with about half the distance, then the race",
 "weeks": 2,
 "ex": [
 "run"
@@ -2266,7 +2266,7 @@
 },
 {
 "n": "Rehearse",
-"aim": "Race food, shoes and pack",
+"aim": "Try your race food, shoes and pack on a long run",
 "weeks": 4,
 "ex": [
 "run",
@@ -2291,7 +2291,7 @@
 },
 {
 "n": "Taper",
-"aim": "2 weeks",
+"aim": "2 weeks with about half the distance, then the race",
 "weeks": 2,
 "ex": [
 "run"
@@ -2988,6 +2988,13 @@
 "main": [
 "bird_dog"
 ],
+"amt": {
+"bird_dog": [
+3,
+6,
+8
+]
+},
 "way": {
 "bird_dog": "Hold each one for 8 seconds"
 }
@@ -3003,8 +3010,15 @@
 "main": [
 "back_extension"
 ],
+"amt": {
+"back_extension": [
+5,
+1,
+1
+]
+},
 "way": {
-"back_extension": "Hold at the top, up to 20 seconds"
+"back_extension": "Hold at the top, up to 20 seconds each time"
 }
 },
 {
@@ -3018,8 +3032,15 @@
 "main": [
 "back_extension"
 ],
+"amt": {
+"back_extension": [
+3,
+1,
+1
+]
+},
 "way": {
-"back_extension": "Hold at the top, up to 60 seconds"
+"back_extension": "Hold at the top, up to 60 seconds each time"
 }
 }
 ],
@@ -3138,8 +3159,15 @@
 "main": [
 "lateral_raise"
 ],
+"amt": {
+"lateral_raise": [
+4,
+1,
+1
+]
+},
 "way": {
-"lateral_raise": "Hold your arms out, up to 40 seconds"
+"lateral_raise": "Hold your arms out, up to 40 seconds each time"
 }
 },
 {

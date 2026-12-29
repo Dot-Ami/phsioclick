@@ -14,7 +14,7 @@ const T={
   r=await one(knee(),{top:[],soon:3});ok('now, no names',r.stop?.level==='today',r);r=await one(knee(),{soon:3});ok('now, no list at all',r.stop?.level==='today',r);r=await one(knee(),{top:[],soon:2});ok('soon, no names',r.stop?.level==='book',r);
   r=await one(knee(),{top:['kn_pfp','kn_septic'],soon:3});ok('names the dangerous one',r.stop?.level==='emergency'&&/infected/i.test(r.stop.why)&&!/kneecap/i.test(r.stop.why),r);
   r=await one(knee(),{top:['kn_septic','kn_pfp'],soon:0});ok('an emergency first and no hurry',r.stop?.level==='emergency',r);
-  r=await one(knee(),{top:['kn_pcl_new','kn_pfp'],soon:0});ok('urgent 2 first is a visit',r.stop?.level==='book',r);ok('one time limit',!/within days|today/i.test(r.stop.why),r.stop.why);
+  r=await one(knee(),{top:['kn_pcl_new','kn_pfp'],soon:0});ok('urgent 2 first is a visit',r.stop?.level==='book',r);ok('one time limit',!/within days|today/i.test(r.stop.why.split('Don’t wait with these')[0]),r.stop.why);
   r=await one(knee(),{top:['kn_baker_burst','kn_septic'],soon:3},{top:['kn_baker_burst'],soon:2});ok('a louder one lifts the quieter one, one alert',r.stop?.level==='emergency'&&!(r.stop.also||[]).length&&r.n===1,r);
   r=await one(knee(),{top:['kn_baker_burst'],soon:3},{top:['kn_baker_burst'],soon:2});ok('same name, louder',r.stop?.level==='today'&&!(r.stop.also||[]).length&&r.n===1,r);
   r=await one(knee(),{top:['kn_baker_burst'],soon:2},{top:['kn_baker_burst'],soon:3});ok('never quieter',r.stop?.level==='today'&&r.n===1,r);

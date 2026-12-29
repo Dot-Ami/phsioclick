@@ -1,0 +1,3 @@
+// What the app answers to a typed sentence: node say.cjs "my knee popped" ...
+const run=require('./run.cjs'),{seed,rec,knee,st}=require('./h.cjs');
+run(async p=>{await seed(p,{rec:rec(knee())});for(const t of process.argv.slice(2)){await p.evaluate(()=>__A.go('coach','c1')).catch(()=>{});await p.fill('#box',t);await p.click('#sendb');await p.waitForTimeout(900);const s=await st(p),m=s.chat.at(-1);console.log(t,'=>',m.who,s.rec.stop?.level||'',JSON.stringify(m).slice(0,300));console.log((await p.locator('#log .card').last().innerText()).replace(/\n+/g,' | ').slice(0,1200));console.log('open groups',await p.locator('#log .card').last().locator('details[open]').count())}},{mock:false});

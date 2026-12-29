@@ -105,7 +105,19 @@ Tried on 180 messages written by AI writers that had not seen the rules, half wo
 | Fixed words alone: a warning or a list of danger signs to tick | 65 of 90 | 5 warnings, 42 lists of 90 |
 | With the second reader | 90 of 90 | 0 of 90 |
 
-The fixed words alone miss new ways of saying it. In the last check a fresh tester typed 266 worrying sentences and 91 got no warning (some were aimed at gaps already found). Those are repaired and kept in `tests/words5.json`. Then I typed 39 new ones, and 8 still got none. So the readers matter, and nobody should count on the app to notice a danger sign.
+The fixed words alone miss new ways of saying it. The last fair check, on 29 December: 150 new sentences by a writer who had not seen the rules, one single run, no AI.
+
+| Fixed words alone | This version | The version before |
+|---|---|---|
+| 60 emergencies: emergency or crisis card | 43 | 25 |
+| ... the question with the danger signs | 15 | 31 |
+| ... a slower warning ("today" or "book") | 2 | 2 |
+| ... nothing | 0 | 2 |
+| 30 for the same day: a warning of that speed or faster | 20 | 16 |
+| ... the question / nothing | 5 / 5 | 9 / 5 |
+| 60 harmless: quiet / the question / a false warning | 50 / 8 / 2 | 50 / 10 / 0 |
+
+The gaps it showed are repaired, so all three sets are raised now. That says nothing about the next new sentence. The sets are in `tests/unseen/` and can't be used for a fair number again. So the readers matter, and nobody should count on the app to notice a danger sign. (An earlier check, on 266 sentences partly aimed at known gaps, missed 91. Those are kept in `tests/words5.json`.)
 
 They are not real people, so expect less in real life. When the second reader can't be reached, the fixed words decide and the message is read again later.
 
@@ -119,7 +131,7 @@ node brain/needs.cjs all
 
 ### What the reviews found
 
-Fresh AI reviewers who had not built the app tried to break it on invented people. REVIEWTEXT
+Fresh AI reviewers who had not built the app tried to break it on invented people. They found 48 and 31 faults in the first big version, then 44 and 71 in the version with goals and the big list. Five others then checked the 71 again: all gone, and 51 smaller ones found. All known ones are repaired, and each has a check in `tests/`. Every round so far also found faults that the repairs before it had added, so expect more.
 
 ## Tests
 
@@ -133,9 +145,10 @@ READ=1 UNDO=1 node fuzz_rooms.cjs 3 400 7   # random taps over many issues at on
 GL=1 node pick3.cjs            # taps all over the 3D body: right part, right side
 GL=1 bash all.sh gl_b new_a3    # the moving exercises, the finer spots and the views in 3D
 bash all.sh rooms new_a new_b new_c new_d fix_safe fix_weeks fix_screens fix_engine words5   # one script per group of repairs
-bash all.sh goal1 goal2 goal2b goal_finish goal_fuzz goal_read gate1 gate2 sync_goals recs sync_eat   # goals: the gate, plans, whole weeks at random, reading every goal
+bash all.sh goal1 goal2 goal2b goal_finish goal_fuzz goal_read gate1 gate2 sync_goals recs sync_eat plan9 "aim10 0 80" "aim10 80 160" "aim10 160 240"   # goals: the gate, plans, whole weeks at random, reading every goal
 bash all.sh wide1 talk1 talk2 same_issue kb1 lib1 sys1 care1 carebuild join1   # the closest matches, the big lists, urgent pages, the whole-body system
-node danger9.cjs   # typed danger words, tap lists and urgent pages against each other
+bash all.sh danger9 words9 urgent9 crisis9 whose9 fresh9 calm10   # typed danger words, tap lists and urgent pages against each other; somebody else's danger; harmless words
+bash all.sh body9 body9_more body9_risk body9_days links9 links10   # health facts and what they change; the Links screen
 node taps_d.cjs                 # random taps through whole sessions: put off, carried on, reloaded
 GL=1 node walk_d.cjs 3 390 844 light out/walk   # a picture of every screen, for a look by eye
 node ../brain/reader/risk_unseen.cjs   # pregnancy, weak bones, operations and more, by the fixed words alone

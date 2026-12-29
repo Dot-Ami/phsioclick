@@ -317,7 +317,7 @@
 "path": [
 {
 "n": "Get checked and start low",
-"aim": "Talk through food, medicine and support. Walk 10 to 20 minutes daily",
+"aim": "Talk with your doctor about food, medicine and support. Walk 10 to 20 minutes daily",
 "weeks": 4,
 "ex": [
 "walk",
@@ -1021,7 +1021,11 @@
 "overhead_press",
 "band_pulldown"
 ],
-"main": "all"
+"main": "all",
+"way": {
+"overhead_press": "Heavier now: the last repeat is hard but clean",
+"squat": "Hold a full backpack or a weight, so the last repeat is hard"
+}
 },
 {
 "n": "Add small impacts",
@@ -1366,7 +1370,7 @@
 "path": [
 {
 "n": "Count steps",
-"aim": "Find your normal day, add 2,000 steps",
+"aim": "Walk a bit more: find your normal day, then add 2,000 steps",
 "weeks": 4,
 "ex": [
 "walk"

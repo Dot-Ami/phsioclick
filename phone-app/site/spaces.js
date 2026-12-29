@@ -3,53 +3,67 @@
 // ---------- which routine goes on which day ----------
 // Pure: it knows days as numbers, routines and what was really done, and nothing about screens. The rules:
 // a routine is due after its own rest days, counted from its own last session. Routines that share a loading move go on one day, and the move is done once.
-// Others that load the same muscle take turns: that muscle gets a free day after a day it worked. Nobody is put off more than two days in a row, and no muscle is loaded on more than two.
-// A routine of easy moves for every day (easy) is never put off and puts nobody off. Who was put off longest goes first; with a tie they take turns by date.
+// Others that load the same muscle take turns: that muscle always gets a free day after a day it worked. Who waited once already may join the others that day.
+// Whoever is still kept from it after two days gets the next day: what would load the same muscle today waits for that one (hold).
+// A sore spot comes before a goal: an issue never waits for a goal, only once in a while for one that got no day at all for four days.
+// A routine of easy moves for every day (easy) is never put off and puts nobody off. Then who was put off longest goes first; with a tie they take turns by date.
+// What is offered in the morning stays offered all day, in whatever order it gets done.
 // A day that is full (min: the minutes of each routine) hands on what shares no muscle with the rest of that day, so the two days of the rhythm carry about the same.
-// list: { id, gap, min, from, easy, off, skip (left out today), moves: [{ id, s: ['l', 'r'] }] }. sess: { id, d, moves }. groups(move): the muscles it works hard.
+// list: { id, gap, min, from, easy, goal, off, skip (left out today), moves: [{ id, s: ['l', 'r'] }] }. sess: { id, d, moves }. groups(move): the muscles it works hard.
 window.DAYS = (() => {
   const num = iso => Math.round(Date.parse(iso + 'T00:00:00Z') / 864e5), iso = n => new Date(n * 864e5).toISOString().slice(0, 10);
   const load = (moves, groups) => new Set(moves.flatMap(m => groups(m.id).flatMap(g => m.s.map(s => `${g}|${s}`))));
   const same = (p, q) => p.hard.filter(m => q.hard.some(n => n.id === m.id && n.s.some(s => m.s.includes(s)))).map(m => m.id), share = (p, q) => [...p.load].some(k => q.load.has(k));
   function start(list, sess, groups, today) {
     const L = list.map(r => { const hard = r.moves.filter(m => groups(m.id).length); return { ...r, hard, load: load(hard, groups), from: num(r.from) }; }), easy = new Set(L.filter(r => r.easy).map(r => r.id)), at = new Map();
-    const add = (id, d, moves) => { (at.get(d) || at.set(d, []).get(d)).push({ id, load: easy.has(id) ? new Set() : load(moves, groups) }); }; for (const s of sess) add(s.id, num(s.d), s.moves); return { L, at, add, waits: new Map(), T: num(today) };
+    const add = (id, d, moves) => { (at.get(d) || at.set(d, []).get(d)).push({ id, load: easy.has(id) ? new Set() : load(moves, groups) }); }; for (const s of sess) add(s.id, num(s.d), s.moves); return { L, at, add, waits: new Map(), not: new Map(), T: num(today) };
   }
   const by = (S, d, k) => (S.at.get(d) || []).find(x => x.load.has(k)), last = (S, id, d) => { let m = null; for (const [k, l] of S.at) if (k <= d && (m == null || k > m) && l.some(x => x.id === id)) m = k; return m; };
-  // More than 40 minutes or more than three sessions is a lot for one day. What shares no muscle with the others that day can go tomorrow, when that evens out the two days; those that belong together move together. From then on they take the days in turns by themselves.
-  // Nobody is put off for this who waited already, or whom another one waits for. What was done today still counts, so nothing moves back and forth while the day goes on.
-  const FULL = { min: 40, n: 3 };
+  // More than 40 minutes or more than three sessions is a lot for one day. What shares no muscle with the others can go tomorrow, when that evens out the two days. Those that share muscles, also through a third one, stay together: else that third one would never find a day. From then on they take the days in turns by themselves.
+  // Goals go first: something with a sore spot in it moves only when no goal stays behind on its own. An issue that waited already is not put off for this.
+  // join: a goal that waited comes along on the day of another one that works the same muscles, up to this many minutes.
+  const FULL = { min: 40, n: 3, join: 50, cap: 60 };
   function spread(S, d, out, on, did) {
     if (!S.L.some(r => r.min)) return; const tie = (p, q) => share(p, q) || same(p, q).length > 0, sum = l => l.reduce((s, r) => s + (r.min || 0), 0), goes = S.L.filter(r => did.includes(r) || out.get(r.id)?.k === 'go'); let a = sum(goes); if (a <= FULL.min && goes.length <= FULL.n) return;
-    const next = S.L.filter(r => { if (r.off) return false; if (r.easy) return true; if (goes.includes(r)) return false; const x = out.get(r.id), l = last(S, r.id, d); return x ? x.why === 'rest' && !goes.some(q => share(q, r)) : l != null && l + r.gap === d + 1; }), held = new Set([...out.values()].filter(x => x.why === 'turn').map(x => x.by)), left = goes.filter(r => !r.easy), sets = []; let b = sum(next);
-    while (left.length) { const k = [left.shift()]; for (let i = 0; i < k.length; i++) for (const r of left.filter(r => tie(k[i], r))) { k.push(r); left.splice(left.indexOf(r), 1); } sets.push(k); }
-    const can = sets.filter(k => k.every(r => !did.includes(r) && !(S.waits.get(r.id) > 0) && !held.has(r.id) && !next.some(q => !q.easy && tie(q, r)))).map(k => ({ k, m: sum(k), i: S.L.indexOf(k[0]) }));
-    for (;;) { const x = can.filter(x => b + x.m < a).sort((p, q) => Math.max(a - p.m, b + p.m) - Math.max(a - q.m, b + q.m) || q.i - p.i)[0]; if (!x) return; can.splice(can.indexOf(x), 1); a -= x.m; b += x.m; for (const r of x.k) { out.set(r.id, { k: 'wait', why: 'full', on: [] }); on.splice(on.indexOf(r), 1); } }
+    const next = S.L.filter(r => { if (r.off) return false; if (r.easy) return true; if (goes.includes(r)) return false; const x = out.get(r.id), l = last(S, r.id, d); return x ? x.why === 'pace' || x.why === 'rest' && !goes.some(q => share(q, r)) : l != null && l + r.gap === d + 1; }), left = S.L.filter(r => !r.easy && !r.off), sets = [], many = new Set(); let b = sum(next);
+    while (left.length) { const k = [left.shift()]; for (let i = 0; i < k.length; i++) for (const r of left.filter(r => tie(k[i], r))) { k.push(r); left.splice(left.indexOf(r), 1); } const g = k.filter(r => goes.includes(r)); if (k.length > 1) k.forEach(r => many.add(r)); if (g.length) sets.push({ k: g, m: sum(g), i: S.L.indexOf(g[0]), sore: g.some(r => !r.goal), ok: g.every(r => !did.includes(r) && !(S.waits.get(r.id) > (r.goal ? 2 : 0))) && !k.some(r => next.includes(r)) }); }
+    const put = (r, not) => { out.set(r.id, { k: 'wait', why: 'full', on: [], ...(not ? { not } : {}) }); on.splice(on.indexOf(r), 1); };
+    for (;;) { const x = sets.filter(x => x.ok && b + x.m < a && !(x.sore && sets.some(y => !y.sore))).sort((p, q) => Math.max(a - p.m, b + p.m) - Math.max(a - q.m, b + q.m) || q.i - p.i)[0]; if (!x) break; sets.splice(sets.indexOf(x), 1); a -= x.m; b += x.m; x.k.forEach(r => put(r)); }
+    // Still too much, and nothing of it can go tomorrow: goals take turns, so that one day does not carry them all. One goal always goes, and one that waited four days too. One that shares muscles with others keeps their rhythm: not tomorrow, but the day after.
+    const held = new Set([...out.values()].filter(x => x.why === 'turn' || x.why === 'hold').map(x => x.by)), w = r => S.waits.get(r.id) || 0, gs = on.filter(r => r.goal && !r.easy && !did.includes(r) && !held.has(r.id) && w(r) < 4).sort((p, q) => w(p) - w(q) || q.min - p.min);
+    while (a > FULL.cap && gs.length && on.filter(r => r.goal).length > 1) { const r = gs.shift(); put(r, many.has(r) ? d + 1 : 0); a -= r.min || 0; }
   }
-  // One day: who goes, who waits and why. Whoever really had a session that day comes first.
+  // One day: who goes, who waits and why. What was offered that morning stays as it was while it gets done; only a session nobody offered changes the day.
   function day(S, d) {
+    const had = S.at.get(d); if (!had) return morning(S, d); const Z = { ...S, at: new Map(S.at) }; Z.at.delete(d); const m = morning(Z, d), did = new Set(had.map(x => x.id)); if ([...did].some(id => m.get(id)?.k !== 'go')) return morning(S, d);
+    for (const id of did) m.delete(id); for (const x of m.values()) if (x.by && did.has(x.by)) x.did = true; return m;
+  }
+  function morning(S, d) {
     const out = new Map(), did = S.L.filter(r => (S.at.get(d) || []).some(x => x.id === r.id)), on = did.filter(r => !r.easy), now = new Set((S.at.get(d) || []).flatMap(x => [...x.load])), w = r => S.waits.get(r.id) || 0;
     const due = S.L.filter(r => !r.off && !(r.skip && d === S.T) && !did.includes(r) && r.from <= d).map(r => ({ r, l: last(S, r.id, d) })).filter(x => x.l == null || d - x.l >= x.r.gap).map(x => ({ ...x, i: S.L.indexOf(x.r), over: x.l == null ? d - x.r.from : d - x.l - x.r.gap })), n = S.L.length;
-    due.sort((a, b) => w(b.r) - w(a.r) || b.over - a.over || (a.i + d) % n - (b.i + d) % n);
-    for (let more = 1; more;) { more = 0; for (const { r } of due) { // again when somebody new goes: what loads a muscle today anyway can take another one along
+    for (const x of due.filter(x => S.not.get(x.r.id) === d)) { due.splice(due.indexOf(x), 1); out.set(x.r.id, { k: 'wait', why: 'pace', on: [] }); }
+    const late = r => w(r) >= (r.goal ? 4 : 2); due.sort((a, b) => !!a.r.goal - !!b.r.goal || late(b.r) - late(a.r) || w(b.r) - w(a.r) || b.over - a.over || (a.i + d) % n - (b.i + d) % n);
+    const hold = due.map(x => x.r).filter(r => !r.easy && late(r) && [...r.load].some(k => by(S, d - 1, k) && !now.has(k)));
+    const first = (o, r) => o !== r && share(o, r) && (!late(r) || w(o) > w(r) && !(o.goal && !r.goal)); // of two that got no day for long, the one that waits longest
+    let min = did.reduce((s, r) => s + (r.min || 0), 0), joined = 0; for (let more = 1; more;) { more = 0; for (const { r } of due) { // again when somebody new goes: what loads a muscle today anyway can take another one along
       if (r.easy) { out.set(r.id, { k: 'go' }); continue; } if (out.get(r.id)?.k === 'go') continue;
-      const y = [...r.load].filter(k => by(S, d - 1, k) && !now.has(k)), y2 = y.filter(k => by(S, d - 2, k)), x = on.find(o => share(o, r) && !same(o, r).length), full = w(r) === 1 && [...r.load].some(k => now.has(k) && by(S, d - 1, k)), rest = y2.length ? y2 : w(r) < 2 && !full ? y : []; // full: tomorrow would be a third day for that muscle, so better today
-      if (rest.length) out.set(r.id, { k: 'wait', why: 'rest', by: by(S, d - 1, rest[0]).id, on: rest }); else if (x && w(r) < 1) out.set(r.id, { k: 'wait', why: 'turn', by: x.id, did: did.includes(x), on: [...r.load].filter(k => x.load.has(k)) });
-      else { out.set(r.id, { k: 'go' }); on.push(r); for (const k of r.load) now.add(k); more = 1; }
+      const y = [...r.load].filter(k => by(S, d - 1, k) && !now.has(k)), x = on.find(o => share(o, r) && !same(o, r).length), h = hold.find(o => first(o, r));
+      if (y.length) { out.set(r.id, { k: 'wait', why: 'rest', by: by(S, d - 1, y[0]).id, on: y }); } else if (h) out.set(r.id, { k: 'wait', why: 'hold', by: h.id, on: [...r.load].filter(k => h.load.has(k)) }); else if (x && (w(r) < 1 || r.goal && w(r) < 4 && joined && min + (r.min || 0) > FULL.join)) out.set(r.id, { k: 'wait', why: 'turn', by: x.id, did: did.includes(x), on: [...r.load].filter(k => x.load.has(k)) });
+      else { out.set(r.id, { k: 'go' }); on.push(r); min += r.min || 0; if (x) joined = 1; for (const k of r.load) now.add(k); more = 1; }
     } }
     spread(S, d, out, on, did);
     for (const r of on) if (out.has(r.id)) out.get(r.id).with = on.filter(o => o !== r && same(o, r).length).map(o => ({ id: o.id, moves: same(o, r) }));
     return out;
   }
-  const close = (S, m) => { for (const r of S.L) { const x = m.get(r.id); S.waits.set(r.id, x?.k === 'wait' ? (S.waits.get(r.id) || 0) + 1 : 0); } };
+  const close = (S, m) => { for (const r of S.L) { const x = m.get(r.id); S.waits.set(r.id, x?.k === 'wait' ? (S.waits.get(r.id) || 0) + 1 : 0); if (x?.not) S.not.set(r.id, x.not); else S.not.delete(r.id); } };
   // From today on, when everything that is offered gets done (or all but `skip`): the day this one is offered, and who puts it off tomorrow as well.
   function ahead(S, id, skip) {
-    const Z = { ...S, at: new Map([...S.at].map(([k, l]) => [k, [...l]])), waits: new Map(S.waits) }; let by = null;
+    const Z = { ...S, at: new Map([...S.at].map(([k, l]) => [k, [...l]])), waits: new Map(S.waits), not: new Map(S.not) }; let by = null;
     for (let d = Z.T; d < Z.T + 7; d++) { const m = day(Z, d), x = m.get(id); if (d > Z.T && x?.k === 'go') return { d: iso(d), by }; if (d === Z.T + 1 && x) by = x.by; close(Z, m); for (const r of Z.L) if (m.get(r.id)?.k === 'go' && r.id !== skip) Z.at.set(d, [...(Z.at.get(d) || []), { id: r.id, load: r.easy ? new Set() : r.load }]); } return { d: null, by };
   }
   // How often each one really comes when all that is offered gets done: the days between two sessions, and who it takes turns with. Its own rest days are only the shortest gap.
   function pace(S) {
-    const Z = { ...S, at: new Map([...S.at].map(([k, l]) => [k, [...l]])), waits: new Map(S.waits) }, days = new Map(), by = new Map(), out = new Map();
+    const Z = { ...S, at: new Map([...S.at].map(([k, l]) => [k, [...l]])), waits: new Map(S.waits), not: new Map(S.not) }, days = new Map(), by = new Map(), out = new Map();
     for (let d = Z.T; d < Z.T + 26; d++) { const m = day(Z, d); close(Z, m); for (const r of Z.L) { const x = m.get(r.id); if (x?.k === 'go') Z.at.set(d, [...(Z.at.get(d) || []), { id: r.id, load: r.easy ? new Set() : r.load }]); if (x?.k === 'go' || (Z.at.get(d) || []).some(y => y.id === r.id)) days.set(r.id, [...(days.get(r.id) || []), d]); else if (x?.by) by.set(r.id, x.by); } }
     for (const r of Z.L) { const l = days.get(r.id) || [], n = l.length > 2 ? Math.round((l.at(-1) - l[0]) / (l.length - 1)) : 0; if (n > r.gap) out.set(r.id, { n, by: by.get(r.id) || null }); } return out;
   }
@@ -120,7 +134,7 @@ const count = r => { const all = sessions(r).length, n = A.rec.sessions.filter(s
 // How often it comes, in words. Two that work the same muscles take turns, so each of them comes less often than its own rhythm says.
 const daysSay = r => { const p = turns().pace?.().get(r.cid || 'gen'); return p ? `About every ${p.n} days${p.by ? `, in turns with ${ofIssue(p.by)}` : ''}` : r.days; };
 // The line on Today when the day is full and some of it can wait.
-const fullSay = () => { const n = A.blocked() ? 0 : [...turns()].filter(([id, x]) => { const r = plansOn().find(y => y[0] === id)?.[1]; return x.why === 'full' && r && when(r).k === 'wait'; }).length; return n ? `That is a lot for one day. ${['One', 'Two', 'Three', 'Four', 'Five'][n - 1] || n} of these can wait until tomorrow.` : lotToday() ? 'That is a lot for one day. You can leave one out. It comes again.' : ''; };
+const fullSay = () => { const n = A.blocked() ? 0 : [...turns()].filter(([id, x]) => { const r = plansOn().find(y => y[0] === id)?.[1]; return x.why === 'full' && r && when(r).k === 'wait'; }).length; return n ? `That is a lot for one day. ${['One', 'Two', 'Three', 'Four', 'Five'][n - 1] || n} of these can wait${[...turns()].some(([, x]) => x.why === 'full' && x.next && dayWord(x.next) !== 'tomorrow') ? '' : ' until tomorrow'}.` : lotToday() ? 'That is a lot for one day. You can leave one out. It comes again.' : ''; };
 // Still a lot, but nothing in it can go tomorrow without working the same muscles two days in a row.
 const lotToday = () => { if (A.blocked()) return false; const l = plansOn().map(x => x[1]).filter(r => ['due', 'half', 'done'].includes(when(r).k)); return l.length > 1 && l.some(r => when(r).k === 'due') && l.reduce((s, r) => s + minutes(least(r)), 0) > 60; };
 // The day plan (DAYS, above), once per drawing: it is asked for on every card.
@@ -131,7 +145,7 @@ let grp = null; const hardOf = id => { if (!['strength', 'power'].includes(windo
 function dayPlan() {
   const WD = window.WEBDATA, groups = id => [...new Set(WD?.M?.[id] ? WD.M[id].map(i => WD.P[i][2]) : hardOf(id))], both = ['l', 'r'], sides = (id, c) => groups(id).length ? sideSet(id, c) : both, R = A.rec.routines;
   const l = [...live().filter(c => A.routineOf(c)).map(c => ({ c, r: A.routineOf(c), id: c.id })), ...(R.gen ? [{ c: null, r: R.gen, id: 'gen' }] : []), ...goalsOn().filter(g => R[g.id]).map(g => ({ c: null, r: R[g.id], id: g.id }))], of = x => (Array.isArray(x) ? x : []).filter(y => y && y.id);
-  const list = l.map(({ c, r, id }) => ({ id, gap: gapOf(r), min: minutes(least(r)), easy: gapOf(r) === 1, skip: r.skip === M.day(), from: r.at || M.day(), off: !!A.pauseOf(id) || !!(c && A.swapOf(id)), moves: of(r.items).map(x => ({ id: x.id, s: sides(x.id, c) })) }));
+  const list = l.map(({ c, r, id }) => ({ id, goal: !c, gap: gapOf(r), min: minutes(least(r)), easy: gapOf(r) === 1, skip: r.skip === M.day(), from: r.at || M.day(), off: !!A.pauseOf(id) || !!(c && A.swapOf(id)), moves: of(r.items).map(x => ({ id: x.id, s: sides(x.id, c) })) }));
   const done = (id, d, res) => ({ id, d, moves: of(res).map(x => ({ id: x.id, s: sides(x.id, A.byId(id)) })) }), sess = [...A.rec.sessions.map(s => done(s.cid || 'gen', s.at.slice(0, 10), s.res)), ...l.filter(x => A.partOf(x.r)?.res.length).map(x => done(x.id, M.day(), A.partOf(x.r).res))];
   try { return window.DAYS.plan(list, sess, groups, M.day()); } catch (e) { console.error('day plan', e); return new Map(); }
 }
@@ -147,6 +161,8 @@ function waitSay(x) {
   const m = worked(x.on), day = x.next ? dayWord(x.next) : 'soon', rest = when => `Your ${m.n} worked ${when} in ${forIt(x.by)}, so ${m.one ? 'it gets' : 'they get'} a day off`;
   if (x.why === 'full') return `This one can wait until ${x.next && dayWord(x.next) !== 'tomorrow' ? dayWord(x.next).replace('on ', '') : 'tomorrow'}. Together with the others it is a lot for one day.`;
   if (x.why === 'turn' && !x.did) return `${cap(ofIssue(x.by))} ${plural(A.byId(x.by)) ? 'go' : 'goes'} first today, because both work your ${m.n}. This one comes ${day}${x.alt ? `, or ${dayWord(x.alt)} if you skip that` : ''}.`;
+  if (x.why === 'pace') return `Its turn is ${day}. It works some of the same muscles as your others, so it keeps their days.`;
+  if (x.why === 'hold') return `${cap(ofIssue(x.by))} ${plural(A.byId(x.by)) ? 'have' : 'has'} waited longest and ${plural(A.byId(x.by)) ? 'come' : 'comes'} next. Both work your ${m.n}, so ${m.one ? 'it rests' : 'they rest'} today. This one comes ${day}.`;
   return x.alt ? `${rest(x.did ? 'today' : 'yesterday')}. Its turn is ${day}, or ${dayWord(x.alt)} if you skip ${ofIssue(x.then)} today.` : `${cap(day)}. ${rest(x.did ? 'today' : 'yesterday')}${x.did ? ' first' : ''}.`;
 }
 // The old routine rests: its questions are open again, something changed since it was made, or a new one waits for an answer.
@@ -219,7 +235,7 @@ const redStep = c => ({ k: 'red', say: 'One question comes first. It is about so
 function step(c) {
   const chat = () => A.go('coach', c.id), r = A.routineOf(c);
   if (A.blocked()) return { k: 'stop', say: 'Waits until the warning is checked.', b: 'See the warning', go: warn };
-  if (A.unasked(c)) return { k: 'safe', say: A.oldSafe(c) ? `${A.weeksGone(c)}, so I ask the safety questions again.` : 'The safety questions are not done yet.', b: 'Answer them', go: chat };
+  if (A.unasked(c)) return { k: 'safe', say: A.oldSafe(c) ? `${A.weeksGone(c)}, so I ask the safety questions again.` : A.askedAgain?.(c) || 'The safety questions are not done yet.', b: 'Answer them', go: chat };
   if (c.judged && A.wider.holds(c)) return redStep(c); const m = morning(r); if (m) return { k: 'morn', say: morningQ(c, m), b: 'Answer', go: () => askMorning(c.id) };
   if (!c.judged) return { k: 'ask', say: 'A few more questions, then I can say what it could be.', b: 'Go on with the questions', s: 'Go on', go: chat };
   if (A.asking(c.id)) return { k: 'wait', say: 'There is a question waiting in its chat.', b: 'Answer it', go: chat };
@@ -306,7 +322,7 @@ function drawSpace() {
 const way = e => h('div', { class: 'row' }, h('div', {}, h('h3', {}, W.WAYS[e.id].n), h('p', { class: 'small' }, W.WAYS[e.id].what)), h('span', { class: `tag ${e.role}` }, W.ROLES[e.role]));
 // Where this issue stands, in four steps. What comes next is right under it.
 function whereAt(c, b, r) {
-  const L = r && lookDue(c, r), l = [['Questions', c.judged && (!A.unasked(c) || A.oldSafe(c))], ['Best guess', !!b && !b.lost], ['Routine', !!r], [r ? L.due ? 'Check now' : `Next check ${nice(L.on)}` : 'Next check', false]], i = l.findIndex(x => !x[1]);
+  const L = r && lookDue(c, r), l = [['Questions', c.judged && (!A.unasked(c) || A.oldSafe(c) || !!A.askedAgain?.(c))], ['Best guess', !!b && !b.lost], ['Routine', !!r], [r ? L.due ? 'Check now' : `Next check ${nice(L.on)}` : 'Next check', false]], i = l.findIndex(x => !x[1]);
   return h('ol', { class: 'steps4', style: hue(c), 'aria-label': 'Where this issue stands' }, ...l.map(([t, ok], k) => h('li', { class: ok ? 'on' : k === i ? 'now' : '', 'aria-current': k === i ? 'step' : null }, h('i', { 'aria-hidden': 'true' }, ok ? '✓' : String(k + 1)), h('span', {}, t, ok && h('span', { class: 'sr' }, ', done')))));
 }
 const backCard = c => h('div', { class: 'card next' }, h('p', {}, `You marked this as gone${c.goneAt ? ` on ${nice(c.goneAt)}` : ''}. Its chat, routine and numbers stay here to read.`), h('button', { class: 'go', onclick: A.parts().gone(c) }, 'It is back'));

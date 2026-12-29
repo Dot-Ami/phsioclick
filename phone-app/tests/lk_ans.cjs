@@ -1,0 +1,3 @@
+// Prints the answers for pairs, as the page says them. node lk_ans.cjs a b a b ... ; or PAIRS=file
+const run=require('./run.cjs'),{seed,rec}=require('./h.cjs');const a=process.argv.slice(2),P=[];for(let i=0;i<a.length;i+=2)P.push([a[i],a[i+1]]);
+(async()=>{const e=await run(async p=>{await seed(p,{rec:rec([])});await p.evaluate(()=>window.KB.system());for(const[x,y]of P)console.log(`## ${x} > ${y}\n`+(await p.evaluate(([a,b])=>{try{const d=window.__A.sys.answerFor(a,b);document.body.append(d);const t=d.innerText;d.remove();return t}catch(e){return'ERR '+e.message}},[x,y])).replace(/\n+/g,'\n'))});if(e.length)console.log(e)})();

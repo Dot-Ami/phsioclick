@@ -1,0 +1,3 @@
+// The second set of typed wishes: how many first results are right. SITE=<copy> node lk_wish2.cjs
+const W=require(process.env.SET||'./wishes_b.cjs');process.env.LIST=process.env.LIST||'';const run=require('./run.cjs'),{seed,rec}=require('./h.cjs');
+(async()=>{let o;const e=await run(async p=>{await seed(p,{rec:rec([])});o=await p.evaluate(l=>l.map(w=>window.__A.goals.find(w).slice(0,4).map(g=>g.id.slice(2))),W.map(w=>w[0]))});let r=0;W.forEach(([w,g],i)=>{const ok=g.split(' ').includes(o[i][0]);r+=ok;if(!ok||process.argv[2])console.log((ok?'   ':'BAD')+' '+w.padEnd(48)+o[i].join(' ')+(ok?'':'   | wanted '+g))});console.log(`${r} of ${W.length} right first`,e)})();

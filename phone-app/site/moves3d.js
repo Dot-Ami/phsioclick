@@ -486,7 +486,7 @@ sole_stretch: { side: 'l', cam: { yaw: -104, pitch: 8, at: 'foot.l', zoom: 1.9 }
              elb: [1, -.4, -.4], palm: [0, -1, 0], grip: .4 },
         R: { ft: [-.1, .47], hat: [-.234, .727, .489], elb: [-1, -.3, -.3], palm: [.7, 0, -.71], hand: [0, -1, 0], grip: .2 } }],
   props: [{ s: 'box', p: [0, .215, -.155], k: [.5, .43, .42], c: '#8fa3e6', soft: [0, 1, 0] }] },
-calf_stretch: { side: 'l', cam: { yaw: 98, pitch: 6 }, t: [2], hold: [.6, 4], back: [2],
+calf_stretch: { side: 'l', cam: { yaw: 118, pitch: 8 }, t: [2], hold: [.6, 4], back: [2],
   k: [{ at: [0, .793, -.15], lean: 9,
         B: { hat: [.18, 1.29, .468], elb: [.7, -1, -.2], palm: [0, -.4, 1], hand: [0, 1, .1], grip: .05 },
         L: { ft: [.09, -.36], toe: [0, 0, 1] }, R: { ft: [-.09, .25], toe: [0, 0, 1] } },
@@ -534,7 +534,7 @@ walk: { cam: { yaw: 68, pitch: 6 }, loop: 'round', flow: 1, t: [.19, .19, .19, .
       { at: [-0.011, 0.845, 0], turn: -3.5, lean: 2, chest: [0, 0, 6.4],
         L: { ft: [0.085, 0.07, 0.2], heel: 4, arm: [0.13, -1, -0.22], fore: [0.07, -1, 0.13], palm: [-1, 0, 0], grip: .3 },
         R: { ft: [-0.085, 0, -0.025], heel: 4, arm: [-0.13, -1, 0.28], fore: [-0.07, -1, 0.63], palm: [1, 0, 0], grip: .3 } }] },
-ball_glute: { side: 'l', cam: { yaw: 84, pitch: 6 }, t: [1.6], hold: [.6, 4], back: [1.6],
+ball_glute: { side: 'l', cam: { yaw: 116, pitch: 8, at: [0, .95, -.03], zoom: 1.4 }, t: [1.6], hold: [.6, 4], back: [1.6],
   k: [{ at: [0, .85, -.014], lean: -2, B: { ft: [.1, .22], arm: [.2, -1, .1], fore: [.1, -1, .3], palm: [-1, 0, 0] } },
       { at: [0, .82, -.054], lean: 0, B: { ft: [.1, .22], arm: [.2, -1, .1], fore: [.1, -1, .3], palm: [-1, 0, 0] } }],
   props: [{ s: 'ball', p: [.1, .865, -.17], k: [.08, .08, .08], c: '#ff7a45' },
@@ -690,7 +690,7 @@ window.CHECKS3D = {
 
   // ----- neck
   move_neck_look_up_lean: { side: 'l', act: 'move', lit: ['neck', 'upper_trap'], cam: { yaw: 44, pitch: 6, at: 'nk1', zoom: 2.1 }, t: [2, 1.8], hold: [.4, .3, 3], back: [1.6, 1.6], k: [LAP, P(LAP, { neck: [-34, 0, 0] }), P(LAP, { neck: [-30, 24, 0] })], props: CHAIR },
-  move_hand_on_head: { side: 'l', act: 'move', lit: ['neck', 'upper_trap'], cam: { yaw: 18, pitch: 6, at: [.04, 1.12, 0], zoom: 1.6 }, t: [2.4], hold: [.5, 4], back: [2.4], k: [LAP, P(LAP, { L: { hat: [.1, 1.445, .02], elb: [1, .1, .25], palm: [-.15, -1, 0], hand: [-1, .06, 0], grip: .1 } })], props: CHAIR },
+  move_hand_on_head: { side: 'l', act: 'move', lit: ['neck', 'upper_trap'], cam: { yaw: 18, pitch: 6, at: [.04, 1.12, 0], zoom: 1.6 }, t: [2.4], hold: [.5, 4], back: [2.4], k: [LAP, P(LAP, { L: { hat: [.09, 1.415, -.035], elb: [1, .1, .1], palm: [-.15, -1, 0], hand: [-1, .06, 0], grip: .1 } })], props: CHAIR },
   move_arm_nerve_reach: { side: 'l', act: 'move', lit: ['neck', 'biceps', 'forearm'], cam: { yaw: 10, pitch: 6, at: [.2, 1.36, 0], zoom: 1.28 }, t: [2.4, 2], hold: [.6, .8, 1.6], back: [2, 2.2], k: [P(STAND, { L: { arm: [1, -.14, .05], fore: [.15, .5, 1], palm: [-.2, 1, -.4], grip: .1 } }), P(STAND, { L: { arm: [1, -.14, .05], fore: [1, -.02, .12], palm: [0, 1, .1], wr: 40, grip: .02 } }), P(STAND, { neck: [0, -28, 0], L: { arm: [1, -.14, .05], fore: [1, -.02, .12], palm: [0, 1, .1], wr: 40, grip: .02 } })] },
   look_fist_ten: { side: 'l', act: 'move', lit: ['forearm', 'hand'], cam: HANDCAM, t: [.45], hold: [.08, .08], back: [.45], k: [P(REST, { L: { grip: 0, wr: 2 } }), P(REST, { L: { grip: 1, wr: 6 } })], props: WORK },
   press_neck_side: { side: 'l', act: 'press', lit: ['neck', 'upper_trap'], cam: { yaw: 116, pitch: 24, at: [.02, .92, .5], zoom: 2.2 }, k: [DESK], props: [...DESKS, press('nk1', [.035, 1.49, -.055], [.3, 0, -1], { l: .06 }), press('sp5', [.075, 1.44, -.06], [.2, 1, -.6], { l: .06 })], spots: glow([.035, 1.49, -.055], [.075, 1.44, -.06]) },

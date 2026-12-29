@@ -16,6 +16,7 @@ my podiatrist says i cant run until the boot is off
 the rheumatologist said nothing heavy
 my oncologist said go easy and no impact
 the dermatologist said no sweating until the stitches are out
+the wound clinic doesnt want me sweating
 my optometrist told me not to do inversions
 the anesthetist said no training for 24 hours
 the paramedics told me to rest today

@@ -1,0 +1,2 @@
+// every aim they do themselves (J.out): text, to see which words it uses
+const {HOOK,me,put}=require('./goal2.cjs'),{run}=require('./h.cjs');run(async p=>{await p.addInitScript(HOOK);await put(p,me());console.log(await p.evaluate(()=>{const o=[];for(const g of KB.goals.list){const G1=KB.goals.goals[g.id];(G1.path||[]).forEach((x,i)=>{const J=__G.aimNow({id:'q',goal:g.id,step:i,at:'2026-12-01',did:[]}).J;if(J.out)o.push(`${g.id} ${i} [${J.ids}] ${__G.aimText(G1,i)}`)})}return o.join('\n')}));}).then(e=>e?.length&&console.log(e));

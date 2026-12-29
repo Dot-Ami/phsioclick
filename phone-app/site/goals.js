@@ -14,14 +14,14 @@ const GP = window.GOALPLAN, CARE = GP.CARE;
 
 // ---------- the person ----------
 const teen = () => M.minor(A.rec), who = () => ({ age: M.ageNum(A.rec), sex: A.rec.prefs?.norm || 'm' }), known = () => (!!A.rec.prefs?.norm || teen()) && !!A.rec.age && Array.isArray(A.rec.prefs?.kit);
-const kit = () => Object.keys(KIT).filter(k => M.hasKit(A.rec, k) === true), lacking = r => (r?.items || []).some(x => (T[x.id]?.kit || []).some(k => KIT[k] && M.hasKit(A.rec, k) === false)); // the same reader as for the routines of issues
+const kit = () => Object.keys(KIT).filter(k => M.hasKit(A.rec, k) === true), lacking = r => (r?.items || []).some(x => (T[x.id]?.kit || []).some(k => KIT[k] && M.hasKit(A.rec, k) === false && !G.has(x.id, kit()))); // the same reader as for the routines of issues
 // Clearly worse, or too much: it counts from the sessions, so it is known on every phone, and also from the plan itself.
 const hot = r => !!(r && (r.flare || A.flareOf(r.cid)));
 // Ticked or unticked: written down with its time, so the newest word counts and two phones can join their lists.
 function setKit(p, l, yes = true) { const now = Date.now(); for (const w of l) (p.kitT ||= {})[w] = yes ? now : -now; p.kit = yes ? [...new Set([...(p.kit || []), ...l])] : (p.kit || []).filter(w => !l.includes(w)); p.kitAt = now; if (yes) delete p.noKit; }
 // "I have that now", from the plan: it counts for every goal, and the exercise comes in at once.
 function tick(l) { const p = A.rec.prefs ||= {}; setKit(p, l); for (const x of on()) if (A.rec.routines[x.id]) renew(x, `With ${W.and(l.map(w => TOOL[w][0]))}`); A.save(); A.paint(); toast('Your plan has it now'); }
-const TOOL = { band: ['your elastic band', 'an elastic band'], dumbbell: ['your dumbbells', 'dumbbells or two full bottles'], kettlebell: ['your weight', 'a kettlebell or a heavy bag'], barbell: ['your barbell', 'a barbell'], bench: ['your bench', 'a bench'], bar: ['your pull-up bar', 'a pull-up bar'], box: ['your step', 'a sturdy step or box'], rope: ['your rope', 'a skipping rope'], ball: ['your ball', 'a small ball'], roller: ['your roller', 'a foam roller'] }, tools = l => W.and((l || []).map(w => TOOL[w]?.[1] || w)), alsoBar = (l, id) => ((l || []).includes('bar') ? ' A bar at a playground works too.' : '') + ((l || []).includes('box') && ['step_up', 'step_down', 'single_leg_calf_raise'].includes(id) ? ' The lowest stair works too.' : '');
+const TOOL = { band: ['your elastic band', 'an elastic band'], dumbbell: ['your dumbbells', 'dumbbells or two full bottles'], kettlebell: ['your weight', 'a dumbbell, a kettlebell or a heavy bag'], barbell: ['your barbell', 'a barbell'], bench: ['your bench', 'a bench'], bar: ['your pull-up bar', 'a pull-up bar'], box: ['your step', 'a sturdy step or box'], rope: ['your rope', 'a skipping rope'], ball: ['your ball', 'a small ball'], roller: ['your roller', 'a foam roller'] }, tools = (l, id) => W.and((l || []).map(w => id === 'kettlebell_swing' && w === 'kettlebell' ? 'a kettlebell' : TOOL[w]?.[1] || w)), alsoBar = (l, id) => ((l || []).includes('bar') ? ' A bar at a playground works too.' : '') + ((l || []).includes('box') && ['step_up', 'step_down', 'single_leg_calf_raise'].includes(id) ? ' The lowest stair works too.' : '');
 // The newest result of every ability.
 const base = () => { const b = {}; for (const m of A.rec.marks || []) if (!b[m.cap] || (m.t || 0) >= (b[m.cap].t || 0)) b[m.cap] = m; return b; };
 const marksOf = c => (A.rec.marks || []).filter(m => m.cap === c).sort((a, b) => (a.t || 0) - (b.t || 0)), stand = g => standOn(of(g), g);
@@ -98,7 +98,7 @@ const longer = x => Math.min(x.hi, x.secs + Math.max(60, Math.floor(x.secs * .1 
 function runUp(x, J) { const to = J.amt?.run?.[2] <= 10 ? 0 : J.iv ?? WHOLE; if ((x.iv ?? WHOLE) < to) onRung(x, x.iv + 1, J); else if (!x.walk && x.secs < x.hi) x.secs = longer(x); else return ''; return runSay(x); }
 // What they had, inside what this part asks for now. Another way of doing it starts low again. A plan from before the parts had amounts of their own keeps what it had.
 function keepIn(n, o, J, step) {
-  const was = { ...n, ...earned(o) }; if (n.id === 'run' && o.secs && !o.walk) delete was.walk; if (o.pt == null) { if (n.id === 'run') was.iv = WHOLE; return n.id === 'run' && !o.secs ? n : was; } if (n.id === 'run') return o.pt === step || o.iv == null ? { ...was, ...(was.walk ? {} : { hi: Math.max(n.hi || 0, was.secs) }) } : (o.iv > n.iv || o.iv === WHOLE && n.iv === WHOLE) && !J.back ? o.iv === WHOLE && n.iv === WHOLE ? { ...n, secs: Math.min(o.secs, n.hi) } : onRung({ ...n }, Math.min(o.iv, J.iv ?? WHOLE), J) : n;
+  const was = { ...n, ...earned(o) }; if (n.id === 'run' && o.secs && !o.walk) delete was.walk; if (o.pt == null) { if (n.id === 'run') was.iv = WHOLE; return n.id === 'run' && !o.secs ? n : was; } if (n.id === 'run') return o.pt === step || o.iv == null ? { ...was, ...(was.walk ? {} : { hi: Math.max((J.amt?.run?.[2] || 20) * 60, was.secs) }) } : (o.iv > n.iv || o.iv === WHOLE && n.iv === WHOLE) && !J.back ? o.iv === WHOLE && n.iv === WHOLE ? { ...n, secs: Math.min(o.secs, n.hi) } : onRung({ ...n }, Math.min(o.iv, J.iv ?? WHOLE), J) : n;
   if (!J.amt?.[n.id]) return o.pt === step ? was : { ...was, ...(n.way ? { way: n.way } : {}) }; if (o.pt !== step && (o.way || '') !== (n.way || '')) return n; if (o.pt !== step && o.reps > n.hi) return { ...n, ...(o.w ? { w: o.w } : {}) }; return { ...was, lo: n.lo, hi: Math.max(n.hi, o.pt === step ? o.hi || 0 : 0), ...(n.top ? { top: n.top, sets: Math.min(o.sets, n.top) } : { sets: 1 }), ...(n.secs ? { secs: Math.min(o.secs || n.secs, Math.max(n.hi, o.pt === step ? o.hi || 0 : 0)) } : { reps: Math.min(o.reps || n.reps, Math.max(n.hi, o.pt === step ? o.hi || 0 : 0)) }) };
 }
 // At the top of the last part is not at the top of this one: when there is room to grow again, it grows again.
@@ -107,10 +107,11 @@ const kindSay = { mobility: 'loosens', nerve: 'loosens', cardio: 'builds your en
 // Each ability has its own verb: nobody wants to "build" body fat, a stiff thigh or stress. No line here means it is something to build.
 const VERB = { 'c.fat': 'Helps you lose body fat.', 'c.muscle': 'Builds muscle.', 'a.base': 'Trains your heart and lungs, at an easy pace.', 'a.max': 'Trains your heart and lungs harder.', 'a.anaerobic': 'Trains hard efforts of 1 to 3 minutes.', 'r.sleep': 'Moving in the day helps you sleep at night.', 'r.stress': 'Helps your body calm down.', 'r.fuel': 'Helps your body use the food you eat.', 'p.sprint': 'Makes you faster.', 'p.agility': 'Helps you turn and change direction faster.', 'p.jump': 'Makes your jumps stronger.', 'p.throw': 'Makes your throws and hits faster.', 't.impact': 'Gets your legs used to landing.', 't.bone': 'Loads your bones, so they stay strong.', 't.spine': 'Gets your back used to load.', 'm.lumbar': 'Helps your low back bend further.', 'm.quad': 'Makes the front of your thigh looser.', 'm.kneebend': 'Helps your knee bend further.', 'm.shin': 'Helps your hand reach further up your back.', 'm.hamstring': 'Makes the back of your thigh looser.', 'm.jaw': 'Helps your mouth open wider.', 'b.single': 'Trains your balance on one leg.', 'b.moving': 'Trains your balance while you move.' };
 const verb = c => VERB[c] || (/^m\./.test(c) ? `Loosens you up: ${low(G.caps[c].n)}.` : /^t\./.test(c) ? `Gets the ${low(G.caps[c].n.replace(/ capacity$/, ''))} used to load.` : /^k\./.test(c) ? `Teaches your body the move: ${low(G.caps[c].n)}.` : '');
+const MOST = 'This goal leans on it most.'; // said of one exercise in a plan, the first
 function why(p, st) {
   const x = st.needs.find(n => n.cap === p.cap), c = low(G.caps[p.cap]?.n)?.replace(/^calm /, 'a calm '), out = []; if (!c) return ['Part of the path to this goal.']; const i = st.needs.indexOf(x);
   if (verb(p.cap)) { out.push(verb(p.cap)); return out; }
-  out.push(x?.gap > 0 && i === 0 ? `Builds ${c}. ${x.known ? 'That holds you back most right now.' : 'This goal leans on it most.'}` : `Builds ${c}, which this goal needs.`); const also = p.also.map(a => G.caps[a]?.n?.toLowerCase()).filter(Boolean).slice(0, 2); if (also.length) out.push(`It also helps your ${W.and(also)}.`); return out;
+  out.push(x?.gap > 0 && i === 0 ? `Builds ${c}. ${x.known ? 'That holds you back most right now.' : MOST}` : `Builds ${c}, which this goal needs.`); const also = p.also.map(a => G.caps[a]?.n?.toLowerCase()).filter(Boolean).slice(0, 2); if (also.length) out.push(`It also helps your ${W.and(also)}.`); return out;
 }
 // Something stands in the place of another exercise now: a step up, or an easier one for a while. A row of swaps never runs in a circle.
 const swap = (r, from, to) => { (r.took ||= {})[from] = to; delete r.took[to]; const i = r.ids?.indexOf(from) ?? -1; if (i >= 0) r.ids[i] = to; };
@@ -121,14 +122,14 @@ const EARNED = ['sets', 'top', 'reps', 'secs', 'lo', 'hi', 'up', 'ok', 'half', '
 const EASY = ['walk', 'cat_camel', 'open_book', 'head_turns', 'standing_march', 'heel_slide', 'knee_hug', 'clamshell', 'wall_slide', 'butterfly_stretch', 'calf_raise', 'short_foot', 'wrist_hold'];
 // Why one is left out, in the words of today. n: the name of the issue, for the day it is no longer on the list.
 // Without the equipment, too big a step, or no room: what it needs, and what stands in for it until then.
-const waitsFor = x => { const ins = x.ins ? ` Until then you do ${lowName(x.ins)}.` : '', b = T[x.id]?.before; return x.k === 'kit' ? `It needs ${tools(x.kit)}.${alsoBar(x.kit, x.id)}${ins}` : x.k === 'later' ? `Too big a step for now. ${MOVES[b] ? `It comes when ${lowName(b)} is easy for you, or when a home test shows you are ready.` : 'It comes when a home test shows you are ready.'}` : x.k === 'room' ? 'Your session stays short, so this one waits.' : x.k === 'past' ? 'You are strong enough to skip this one.' : ''; };
+const waitsFor = x => { const ins = x.ins ? ` Until then you do ${lowName(x.ins)}.` : '', b = T[x.id]?.before; return x.k === 'kit' ? `It needs ${tools(x.kit, x.id)}.${alsoBar(x.kit, x.id)}${ins}` : x.k === 'later' ? `Too big a step for now. ${MOVES[b] ? `It comes when ${lowName(b)} is easy for you, or when a home test shows you are ready.` : 'It comes when a home test shows you are ready.'}` : x.k === 'room' ? 'Your session stays short, so this one waits.' : x.k === 'past' ? 'You are strong enough to skip this one.' : ''; };
 const leftSay = (x, l) => { if (['kit', 'later', 'room', 'past'].includes(x.k)) return { by: null, k: x.k, say: waitsFor(x), when: '', ...(x.kit ? { kit: x.kit } : {}), ...(x.main ? { main: 1 } : {}) }; const own = inOwn(x), n = x.by && l.find(o => o.id === x.by)?.name; return { by: x.by || null, say: own || sayNo(x, l), when: own ? '' : x.when || '', ...(n ? { n } : {}) }; };
 // A no because of an issue is no loss when its own routine already has the exercise.
 const inOwn = x => { const o = ['other', 'off', 'heavy', 'hurts', 'sore', 'hot', 'sets', 'fresh'].includes(x.k) && A.live().find(c => A.rec.routines[c.id]?.items.some(i => i.id === x.id)), n = o && SPACES.yours(o); return !o ? '' : `It is already in ${SPACES.plural(o) ? `the routine for ${n}` : `${n} routine`}, so it is not here twice.`; };
 // What this part is about is never replaced by a step up. Only the easier one that stands in for a while may take its place.
 const grown = (x, id) => x.main && id !== x.id && (T[id].level || 1) >= (T[x.id].level || 1) && T[x.id].before !== id ? x.id : id, jobOf = g => ({ ...G.job(of(g), g.step || 0), back: !!CARE[g.goal] && !CARE[g.goal].baby });
-// After a day that was clearly worse nothing that waited comes back before a session went well.
-const calmGate = (g, was) => { const no = gate(g), held = was?.flare ? new Set((was.gone || []).filter(q => !q.k).map(q => q.id)) : null; if (!held?.size) return no; const f = id => no(id) || (held.has(id) ? { k: 'flare', say: 'It comes back after a session that went well.' } : null); f.l = no.l; return f; };
+// After a day that was clearly worse nothing that waited comes back before two sessions went well. The same rule as everywhere (hot, and flareOf in app.js).
+const flared = (g, was) => !!was && !!(was.flare || A.flareOf(g.id)), calmGate = (g, was) => { const no = gate(g), held = flared(g, was) ? new Set((was.gone || []).filter(q => !q.k).map(q => q.id)) : null; if (!held?.size) return no; const f = id => no(id) || (held.has(id) ? { k: 'flare', say: 'It comes back after two sessions that went well.' } : null); f.l = no.l; return f; };
 function build(g, was) {
   const G1 = of(g), top = { title: title(g), cid: g.id, goal: 1, items: [], gone: [], days: 'Every other day', step: g.step || 0, touch: 'medium', keep: '' }; if (waits(g)) return { ...top, off: 1 };
   was = was ? swapped(was) : g.kept ? { items: [], ...g.kept } : null; const took = { ...was?.took }, had = { ...was?.had }, back0 = Object.entries(took).filter(([, to]) => was.items.some(x => x.id === to)).map(([from]) => from);
@@ -136,8 +137,8 @@ function build(g, was) {
   // The step they took stays taken, as long as today's rules and what they have at home allow it.
   const now = id => { const seen = new Set([id]); while (MOVES[took[id]] && !seen.has(took[id]) && !no(took[id]) && G.has(took[id], k)) { id = took[id]; seen.add(id); } return id; };
   // Many short sessions a day are one round each, and a walk is as long as this part of the path says. What was reached stays.
-  const one = (id, h) => { const n = inPart(itemFor(id, h), J, h), o = old.get(id) && keepIn(n, old.get(id), J, g.step || 0); n.pt = g.step || 0; if (o) o.pt = n.pt; if (was?.flare && !o) less(n); if (back && p.per > 2 && n.sets > 1) n.sets = n.top = 1; if (id === 'walk' && p.walk) Object.assign(n, { lo: p.walk[0] * 60, hi: p.walk[1] * 60, secs: p.walk[0] * 60 }); return !o ? n : again1({ ...o, ...(n.top && o.sets ? { top: n.top, sets: Math.min(o.sets, n.top) } : {}), ...(o.secs && n.hi && n.lo && !J.amt?.[id] && id !== 'run' ? id === 'walk' || J.back ? { secs: Math.min(o.secs, n.hi), lo: n.lo, hi: n.hi } : { lo: n.lo, hi: Math.max(n.hi, o.secs) } : {}) }, J); };
-  const items = p.picks.map(x => { const id = grown(x, now(x.id)); return { ...one(id, id === x.id ? have(x.cap) : 2), cap: x.cap, ...(x.main && id === x.id ? { main: 1 } : {}), why: id !== x.id && old.get(id)?.why || why(x, p.stand) }; }).filter((x, i, l) => l.findIndex(y => y.id === x.id) === i), left = p.left.filter(x => !['kit', 'later', 'room', 'past'].includes(x.k)), gone = p.left.filter(x => !items.some(y => y.id === x.id)).slice(0, 8).map(x => ({ id: x.id, ...leftSay(x, l) }));
+  const one = (id, h) => { const n = inPart(itemFor(id, h), J, h), o = old.get(id) && keepIn(n, old.get(id), J, g.step || 0); n.pt = g.step || 0; if (o) o.pt = n.pt; if (!o && flared(g, was)) less(n); if (back && p.per > 2 && n.sets > 1) n.sets = n.top = 1; if (id === 'walk' && p.walk) Object.assign(n, { lo: p.walk[0] * 60, hi: p.walk[1] * 60, secs: p.walk[0] * 60 }); return !o ? n : again1({ ...o, ...(n.top && o.sets ? { top: n.top, sets: Math.min(o.sets, n.top) } : {}), ...(o.secs && n.hi && n.lo && !J.amt?.[id] && id !== 'run' ? id === 'walk' || J.back ? { secs: Math.min(o.secs, n.hi), lo: n.lo, hi: n.hi } : { lo: n.lo, hi: Math.max(n.hi, o.secs) } : {}) }, J); };
+  const items = p.picks.map(x => { const id = grown(x, now(x.id)); return { ...one(id, id === x.id ? have(x.cap) : 2), cap: x.cap, ...(x.main && id === x.id ? { main: 1 } : {}), why: id !== x.id && old.get(id)?.why || why(x, p.stand) }; }).filter((x, i, l) => l.findIndex(y => y.id === x.id) === i).map((x, i, l) => { const k = x.why?.findIndex(t => t.includes(MOST)) ?? -1; return k < 0 || l.findIndex(y => y.why?.some(t => t.includes(MOST))) === i ? x : { ...x, why: x.why.map(t => t.replace(MOST, 'It is for the same thing, in another way.')) }; }), left = p.left.filter(x => !['kit', 'later', 'room', 'past'].includes(x.k)), gone = p.left.filter(x => !items.some(y => y.id === x.id)).slice(0, 8).map(x => ({ id: x.id, ...leftSay(x, l) }));
   // Too little left because of the rules: a walk and easy moves that pass them too, so there is always something to do. In an early part of the way back only a walk.
   let easy = 0; if (left.length && items.length < 2 && !(items.length && named(g))) for (const id of named(g) ? ['walk'] : EASY) if (items.length < 3 && !items.some(x => x.id === id) && !no(id) && G.has(id, k)) { easy++; items.push({ ...one(id, 1), easy: 1, why: ['An easy one for the rest of your body, while the others have to wait.'] }); }
   for (const x of was?.items || []) if (!x.easy) had[x.id] = earned(x); for (const x of items) delete had[x.id];
@@ -159,7 +160,8 @@ function changeSay(was, r, no, why) {
   const old = new Set(was.items.map(x => x.id)), now = new Set(r.items.map(x => x.id)), held = new Map((was.gone || []).map(q => [q.id, q])), came = r.items.filter(x => !old.has(x.id)), went = was.items.filter(x => !now.has(x.id)), out = []; if (!came.length && !went.length) return '';
   const back = came.filter(x => !x.easy && held.has(x.id)), stop = went.map(x => ({ x, q: no(x.id) && { ...no(x.id), id: x.id } })).filter(y => y.q), group = (l, f) => { const m = new Map(); for (const y of l) { const k = f(y); m.set(k, [...(m.get(k) || []), y]); } return [...m]; };
   for (const [say, l] of group(stop, y => leftSay(y.q, no.l).say)) out.push(`${nameAll(l.map(y => y.x))} ${many(l, 'waits', 'wait')}${/for now/.test(say) ? '' : ' for now'}. ${several(l) ? say.replace(/^It (load|work|wait)s /, 'They $1 ').replace(/^It goes into /, 'They go into ').replace(/^It is /, 'They are ').replace('this one out', 'them out') : say}`);
-  for (const [say, l] of group(back, x => { const q = held.get(x.id), c = q.by && A.byId(q.by); return q.k === 'kit' ? 'you have what it needs now' : q.k === 'later' ? 'you are strong enough for it now' : c ? calmSay(c) : q.by && q.n ? `${q.n} is no longer on your list` : 'nothing holds it back any more'; })) out.push(`${nameAll(l)} ${many(l, 'is', 'are')} back, because ${several(l) ? say.replace(' it back', ' them back') : say}.`);
+  const knew = x => !!(was.had?.[x.id] || A.rec.sessions.some(s => s.cid === was.cid && s.res?.some(i => i.id === x.id))); // "back" only what was in this plan before. The rest comes in for the first time
+  for (const again of [true, false]) for (const [say, l] of group(back.filter(x => knew(x) === again), x => { const q = held.get(x.id), c = q.by && A.byId(q.by); return q.k === 'kit' ? 'you have what it needs now' : q.k === 'later' ? 'you are strong enough for it now' : c ? calmSay(c) : q.by && q.n ? `${q.n} is no longer on your list` : 'nothing holds it back any more'; })) out.push(`${nameAll(l)} ${again ? many(l, 'is back', 'are back') : many(l, 'comes in', 'come in')}, because ${several(l) ? say.replace(' it back', ' them back') : say}.`);
   const in2 = came.filter(x => !x.easy && !back.includes(x)), out2 = went.filter(x => !x.easy && !stop.some(y => y.x === x)), easyIn = came.filter(x => x.easy), easyOut = went.filter(x => x.easy);
   if (in2.length || out2.length) { const too = !why && out.length ? ' too' : '', s = [in2.length && `${low(nameAll(in2))} ${many(in2, 'comes', 'come')} in${too}`, out2.length && `${low(nameAll(out2))} ${many(out2, 'goes', 'go')} out`].filter(Boolean).join(', and '); out.push(why ? `${why}, ${s}.` : cap(s) + '.'); }
   if (easyIn.length) out.push(`${nameAll(easyIn)} ${many(easyIn, 'fills', 'fill')} the gap.`); if (easyOut.length && !stop.length) out.push('The easy ones that stood in go out again.'); if (r.items.some(x => old.has(x.id)) && A.rec.sessions.some(s => s.rid === was.id)) out.push('What stays keeps the amounts you reached.'); return out.join(' ');
@@ -169,16 +171,23 @@ function renew(g, why) {
   const was = A.rec.routines[g.id], r = A.lighter(build(g, was), g); if (r.off) return null; // after a session that was too much, what comes in is no heavier than what stayed
   if (!r.items.length) { if (was) { g.kept = { id: was.id, at: was.at, took: r.took || {}, had: r.had || {}, ...(was.flare ? { flare: was.flare, gone: r.gone } : {}) }; delete A.rec.routines[g.id]; } g.none = r.gone[0]?.say || 'Nothing fits today.'; A.save(); return null; } delete g.none;
   if (!was) { const k = g.kept; delete g.kept; A.rec.routines[g.id] = { ...r, id: k?.id || A.nid('r'), at: k?.at || day(), ...(k?.flare ? { flare: k.flare } : {}) }; A.save(); return A.rec.routines[g.id]; }
-  const say = changeSay(was, r, gate(g), why); for (const k of ['took', 'had', 'part', 'note', 'news']) if (say || !['part', 'note', 'news'].includes(k)) delete was[k]; const all = say && was.flare?.say ? `${was.flare.say} ${say}` : say; Object.assign(was, r, say ? { note: all, news: all } : {}); A.save(); return was;
+  const first = was.flare?.say || (/^(Welcome back|Your last session here was)/.test(was.note || '') ? was.note : ''); // a day that was too much, or a break, stays said
+  const say = changeSay(was, r, gate(g), why); for (const k of ['took', 'had', 'part', 'note', 'news']) if (say || !['part', 'note', 'news'].includes(k)) delete was[k]; const all = say && first ? `${first} ${say}` : say; Object.assign(was, r, say ? { note: all, news: all } : {}); A.save(); return was;
 }
 // The plan looks after itself. When an issue ends, is deleted, comes back or hurts much more or less, or when a limit or another reason goes, the plan it held back is worked out again on the next look, with a line about it.
 // Not while something has to be answered or cleared first, and not in the middle of a session. A plan from before this was here only gets things back by itself: when something in it no longer fits, it waits and asks, as it did.
 // Can something that was left out come in now? What needs equipment waits for that, too big a step for a result or an easier one that has become easy, and what had no room stays out.
 const opens = (g, q, no, k) => !MOVES[q.id] || no(q.id) ? false : q.k === 'kit' ? G.has(q.id, k) : q.k === 'later' ? G.has(q.id, k) && G.ready(of(g), g.step || 0, q.id, { base: levels(), who: who(), can: g.can }) : !q.k;
+// A plan that an older version made (its exercises don't know their part yet) is made again once with the rules of today. A step up that would not be offered any more goes back (a hop for somebody of 70 who can't stand on one leg yet, a run in place of a walk), and what is missing for want of equipment is named. The amounts they reached stay.
+function modern(g, r) {
+  const J = jobOf(g), lev = id => T[id]?.level || 1, opt = { no: gate(g), kit: kit(), goal: of(g), step: g.step || 0, base: levels(), who: who(), can: canOf(g, r) };
+  for (const [a, b] of Object.entries(r.took || {})) if (T[a] && T[b] && (lev(b) > lev(a) || b === 'run' || G.jumps(b)) && !J.ids.includes(b) && G.move(a, 1, opt) !== b) delete r.took[a];
+  renew(g, 'With a better way of making plans');
+}
 function fresh(g) {
   const r = A.rec.routines[g.id]; if (g.st === 'gone' || !r && !g.none || r && !r.auto && !r.gone?.length || A.blocked() || A.rec.hold || needYes() || waits(g) || $('#play') || r && A.partOf(r) || A.live().some(c => A.unasked(c))) return;
   if (!r) { if (!build(g).items.length) return; if (g.kept?.id) { const n = renew(g); n.note = n.news = 'Your plan is back, with the amounts you had reached.'; } delete g.none; return A.save(); }
-  if (lacking(r)) return void renew(g, 'With what you have to train with'); const no = gate(g), gone = r.gone || []; if (!hot(r) && gone.some(q => opens(g, q, no, kit())) || r.auto && r.items.some(x => no(x.id))) return void renew(g);
+  if (r.auto && r.items.some(x => x.cap) && !r.items.some(x => x.pt != null)) return void modern(g, r); if (lacking(r)) return void renew(g, 'With what you have to train with'); const no = gate(g), gone = r.gone || []; if (!hot(r) && gone.some(q => opens(g, q, no, kit())) || r.auto && r.items.some(x => no(x.id))) return void renew(g);
   let n = 0; for (const q of gone) { const x = no(q.id), s = x && leftSay({ ...x, id: q.id }, no.l); if (s && s.say !== q.say) { delete q.k; delete q.kit; Object.assign(q, s); n++; } } if (n) A.save(); // the reason can change while it still waits
 }
 // After a session: ease off, hold, or go on a little. The same careful order as for an issue, with the range each exercise has.
@@ -186,7 +195,7 @@ const lowName = id => low(MOVES[id]?.name || 'one exercise'), less = x => { if (
 // A run that was too much: two steps back on the ladder and fewer rounds, or a third shorter.
 function easeRun(x) { x.half = 1; x.ok = 0; if (x.walk) { onRung(x, Math.max(0, x.iv - 2), {}); x.sets = Math.max(3, Math.round(x.sets * .6)); } else x.secs = Math.max(300, Math.round(x.secs * .7 / 60) * 60); }
 // Clearly worse the next day: what waits on the side with an amount from before gets smaller too, so nothing comes back at full size.
-const coolHad = r => { for (const [id, x] of Object.entries(r.had || {})) { const y = { id, ...x }; if (!y.sets && !y.secs && !y.reps) continue; less(y); r.had[id] = earned(y); } }, flareSay = (r, say) => { r.flare = { at: day(), say }; return say; };
+const coolHad = r => { for (const [id, x] of Object.entries(r.had || {})) { const y = { id, ...x }; if (!y.sets && !y.secs && !y.reps) continue; less(y); r.had[id] = earned(y); } }, flareSay = (r, say) => { r.flare = { at: day(), say }; r.from = day(); return say; }; // the weeks to the next lighter one are counted from here: they were not three good ones
 // About every fourth week is a lighter one: fewer rounds of what is hard on muscles, joints and tendons, then on from where they were. That is what strength athletes and their coaches do (every 5 to 6 weeks, for about a week: Rogerson 2024, doi 10.1186/s40798-024-00691-y). It is a habit that works for them, not a proven rule.
 const isHard = x => G.jumps(x.id) || x.sets > 1 && ['strength', 'power', 'skill', 'core'].includes(T[x.id]?.kind);
 function easyWeek(r, ss) {
@@ -197,6 +206,8 @@ function easyWeek(r, ss) {
 }
 // At the top of what this part asks for. That counts as shown, so one step more can open.
 const topped = (g, x) => { x.ok = 1; if (g) (g.can ||= {})[x.id] = day(); };
+// Nothing left to grow: say so, and what would bring more, instead of "same again" for weeks.
+const topSay = (g, r) => { if (!r.items.length || !r.items.every(x => x.ok)) return ''; const J = jobOf(g), more = r.lack?.length ? `What brings you further needs ${tools(r.lack, lackId(r, J))}.${alsoBar(r.lack, lackId(r, J))}` : (g.step || 0) + 1 < (of(g).path || []).length ? 'The next part brings you further.' : J.out ? 'What brings you further is the main thing itself.' : 'Slower on the way down makes it harder.'; return `Good. You are at the top of everything in this part, so the amounts stay and keep what you built. ${more}`; };
 // With several rounds a day, one day counts once. A good session is a whole one, with nothing that was too much, and a fine morning after.
 const good = s => ['fine', 'better'].includes(s.next) && !s.res.some(x => x.felt === 'bad') && !(s.of > s.res.length);
 function adjust(r) {
@@ -206,17 +217,17 @@ function adjust(r) {
   if (last.next === 'sore') { const x = r.items.filter(x => x.sets > 1 && last.res.some(y => y.id === x.id)).sort((a, b) => b.sets - a.sets)[0]; if (x) x.sets--; const say = x ? `A bit sorer the next morning, so I took one round off ${lowName(x.id)}. Some stiffness is normal with new exercises.` : 'A bit sorer the next morning, so nothing gets harder yet.'; return bad.length && r.note ? `${r.note} ${say}` : say; }
   // What was made easier stays easier, and the line about it stays too: a fine morning does not turn that session into a good one.
   if (bad.length) return r.note || 'It stays easier for now.'; if (g?.st === 'done') return 'Good. Once a week like this keeps it.'; if (last.of > last.res.length) return 'It was not the whole session, so nothing gets harder yet. Same again next time.';
-  if (good(last)) delete r.flare; const week = easyWeek(r, ss); if (week) return week; const two = W.sinceBreak(ss).slice(-2); if (two.length < 2 || !two.every(good)) return 'Good. Same again next time.';
+  if (good(last) && !A.flareOf(r.cid)) delete r.flare; const week = easyWeek(r, ss); if (week) return week; if (hot(r)) return 'Good. Same again next time. After one more good one it can grow again.'; const two = W.sinceBreak(ss).slice(-2); if (two.length < 2 || !two.every(good)) return 'Good. Same again next time.';
   // At most two things grow at a time, those that waited longest first.
   const up = r.items.filter(x => two.every(s => s.res.some(y => y.id === x.id && y.felt === 'fine' && !y.low))).sort((a, b) => (a.up || 0) - (b.up || 0)).slice(0, 2), said = []; for (const x of up) { x.up = (x.up || 0) + 1; delete x.half; const mins = MOVES[x.id].mins;
     if (x.id === 'run') { const t = runUp(x, g ? jobOf(g) : {}); if (t) said.push(t); else topped(g, x); } else if (x.sets < (x.top || 1)) { x.sets++; said.push(`one round more of ${lowName(x.id)}`); } else if (x.reps && x.reps < x.hi) { x.reps = Math.min(x.hi, x.reps + (x.reps < 8 ? 1 : 2)); said.push(`${x.reps} repeats of ${lowName(x.id)}`); } else if (x.secs && x.secs < x.hi) { x.secs = Math.min(x.hi, x.secs + (mins ? 120 : 5)); said.push(`${mins ? Math.round(x.secs / 60) + ' minutes' : x.secs + ' seconds'} of ${lowName(x.id)}`); } else topped(g, x); }
   if (!up.length && two.some(s => s.res.some(y => y.low))) return 'Good. Same again next time.'; // done with the smaller amount of another plan, so it says nothing about this one
-  const ready = nextUp(r); return said.length ? `Two good sessions in a row, so next time: ${W.and(said)}.` : ready.length ? `Two good sessions at the top of the range. ${MOVES[ready[0].from].name} has become easy, so there is a next step waiting.` : 'Two good sessions in a row. Same again, a little slower and cleaner each time.';
+  const ready = nextUp(r); return said.length ? `Two good sessions in a row, so next time: ${W.and(said)}.` : ready.length ? `Two good sessions at the top of the range. ${MOVES[ready[0].from].name} has become easy, so there is a next step waiting.` : (g && topSay(g, r)) || 'Two good sessions in a row. Same again, a little slower and cleaner each time.';
 }
 // "It feels easy", said between sessions: one step of the kind that two good sessions bring, never lighter, and nothing after a session that was too much. Returns what to tell them.
 function easy(g, ids = []) {
   const r = A.rec.routines[g.id], last = r && A.rec.sessions.filter(s => s.rid === r.id).at(-1), p = r && pause(g); if (!r) return ''; if (p) return `Good. The plan waits for now, so nothing gets harder yet. ${SPACES.pausedBy(p)}`; const one = u => u.to ? `${MOVES[u.from].name} has become easy, so “${MOVES[u.to].name}” is waiting as the next step. Take it on the page of your plan.` : `${MOVES[u.from].name} has become easy. Take ${u.more} from now on. You can say yes to that on the page of your plan.`;
-  if (last && (last.next === 'worse' || last.res.some(x => x.felt === 'bad'))) return 'Good that it feels easy. The last session was too much, so I wait for two good ones before I add anything.'; if (last?.next === 'sore') return 'Good that it feels easy. The morning after was a bit sorer last time, so it stays as it is for one more session.';
+  if (hot(r) || last?.res.some(x => x.felt === 'bad')) return 'Good that it feels easy. The last hard session was too much, so I wait for two good ones before I add anything.'; if (last?.next === 'sore') return 'Good that it feels easy. The morning after was a bit sorer last time, so it stays as it is for one more session.';
   const first = l => l.sort((a, b) => ids.includes(b.id || b.from) - ids.includes(a.id || a.from) || (a.up || 0) - (b.up || 0))[0], u = first(nextUp(r).filter(u => !ids.length || ids.includes(u.from))); if (u) return `Good. ${one(u)}`;
   if (r.easyAt && !(last && last.at.slice(0, 10) >= r.easyAt)) return `Good. I already added a little on ${nice(r.easyAt)}. Do it once like that, then tell me how it feels.`;
   const x = first(r.items.filter(x => x.sets < (x.top || 1) || (x.reps || x.secs) < x.hi)); if (!x) { for (const x of r.items) if (!ids.length || ids.includes(x.id)) x.ok = 1; const u = first(nextUp(r)); return u ? `Good. ${one(u)}` : 'Good. You are at the top of what I have for these. Same again, a little slower and cleaner each time.'; }
@@ -228,14 +239,18 @@ function easy(g, ids = []) {
 // Not while a flare has to settle, and not in a lighter week. In a part that is an easy week before the try, nothing gets heavier either.
 // What they showed they can do. A plan from before this list has it on its exercises only.
 const canOf = (g, r) => ({ ...Object.fromEntries((r?.items || []).filter(x => x.ok).map(x => [x.id, day()])), ...g.can });
-function nextUp(r) { const g = byId(r.cid), no = gate(g), k = kit(), J = jobOf(g), end = of(g).own?.[0], opt = { no, kit: k, goal: of(g), step: g.step || 0, base: levels(), who: who(), can: canOf(g, r), on: new Set(r.items.map(x => x.id)) }; if (hot(r) || r.light || easyPart(J)) return []; return r.items.filter(x => x.ok).map(x => { const to = G.move(x.id, 1, opt); return to && MOVES[to] && !r.items.some(y => y.id === to) ? { from: x.id, to } : !named(g) && !teen() && !no(x.id) && x.id !== end && (T[x.id].kit || []).some(w => ['dumbbell', 'kettlebell', 'barbell', 'band'].includes(w)) ? { from: x.id, more: (T[x.id].kit || []).includes('band') ? 'a stronger band' : 'a slightly heavier weight' } : null; }).filter(Boolean); }
+function nextUp(r) { const g = byId(r.cid), no = gate(g), k = kit(), J = jobOf(g), end = of(g).own?.[0], opt = { no, kit: k, goal: of(g), step: g.step || 0, base: levels(), who: who(), can: canOf(g, r), on: new Set(r.items.map(x => x.id)) }; if (hot(r) || r.light || easyPart(J)) return []; return r.items.filter(x => x.ok).map(x => { const to = G.move(x.id, 1, opt); return to && MOVES[to] && !r.items.some(y => y.id === to) ? { from: x.id, to } : !named(g) && !teen() && !no(x.id) && x.id !== end && ((T[x.id].kit || []).some(w => ['dumbbell', 'kettlebell', 'barbell', 'band'].includes(w)) || WITHBAG[x.id]) ? { from: x.id, more: (T[x.id].kit || []).includes('band') ? 'a stronger band' : 'a slightly heavier weight' } : null; }).filter(Boolean); }
 const easyPart = J => !!J.taper || Object.values(J.way || {}).some(t => /^An easy week/.test(t));
-function stepUp(g, u) { const r = A.rec.routines[g.id], i = r.items.findIndex(x => x.id === u.from); if (i < 0) return; const x = r.items[i]; if (u.to) { (r.had ||= {})[u.from] = earned(x); swapped(r); swap(r, u.from, u.to); r.items[i] = { ...inPart(itemFor(u.to, 1), jobOf(g)), pt: g.step || 0, cap: x.cap, why: [`The next step after ${lowName(u.from)}, which has become easy.`] }; } else { delete x.ok; x.w = (x.w || 0) + 1; if (x.reps) x.reps = x.lo; x.note = `Take ${u.more} than before.`; }
+// With more weight the amount starts low again, a hold and a carry too. Else a heavier bag was offered every four days.
+const lighter1 = x => { if (x.reps) x.reps = x.lo; else if (x.secs && !MOVES[x.id].mins) x.secs = Math.max(x.lo || 10, Math.round((x.hi || x.secs) * .5 / 5) * 5); };
+function stepUp(g, u) { const r = A.rec.routines[g.id], i = r.items.findIndex(x => x.id === u.from); if (i < 0) return; const x = r.items[i]; if (u.to) { (r.had ||= {})[u.from] = earned(x); swapped(r); swap(r, u.from, u.to); r.items[i] = { ...inPart(itemFor(u.to, 1), jobOf(g)), pt: g.step || 0, cap: x.cap, why: [`The next step after ${lowName(u.from)}, which has become easy.`] }; } else { delete x.ok; x.w = (x.w || 0) + 1; lighter1(x); x.note = `Take ${u.more} than before.`; }
   fresh(g); r.note = `${u.to ? `${MOVES[u.to].name} is in your plan now, in the place of ${lowName(u.from)}.` : `${MOVES[u.from].name}: next time with ${u.more}.`}${nextUp(r).length ? ' There is another next step waiting.' : ''}`; A.save(); A.paint(); toast(u.to ? `${MOVES[u.to].name} is in your plan now` : `Next time with ${u.more}`); }
 const leave = (g, u) => { const x = A.rec.routines[g.id].items.find(x => x.id === u.from); if (x) delete x.ok; if (/next step waiting/.test(A.rec.routines[g.id].note || '')) A.rec.routines[g.id].note = `${MOVES[u.from].name} stays as it is for now.`; A.save(); A.paint(); };
 // ---------- the main thing of a part ----------
 // Every part of a path has an aim: the real thing to do. Often it is an exercise of the plan. Often it is not (the swim, the handstand, the same rising time): then they do it themselves and mark it here. did: [{ at, p: the part, n: how often that day, km }], kept on the goal.
-const aimText = (G1, i = 0) => { const J = G.job(G1, i), t = cap(J.aim || ''), n = J.out ? J.do : J.all || J.ids.length > 2 ? '' : W.and(J.ids.map((id, k) => k ? lowName(id) : MOVES[id].name)); return !t ? '' : !n || t.toLowerCase().includes(n.toLowerCase().split(' ')[0]) ? t : `${n}: ${low(t)}`; };
+// Is the name of the thing in the sentence already? Whole words only: "hold" is not said by "holds of 20 seconds", and "on" not by "seconds". An easy walk or run is said by "walk" and "run".
+const wordsOf = t => ` ${t.toLowerCase().replace(/[^a-z0-9]+/g, ' ')} `, inSay = (t, n) => { const a = wordsOf(t), l = wordsOf(n).trim().split(' ').filter(w => w.length > 2 && !['the', 'and', 'your', 'with', 'for', 'two', 'one'].includes(w)), k = l.length > 1 ? l.filter(w => w !== 'easy') : l; return k.length > 0 && k.filter(w => [w, w + 's', w + 'es'].some(x => a.includes(` ${x} `))).length >= Math.ceil(k.length * .6); };
+const aimText = (G1, i = 0) => { const J = G.job(G1, i), t = cap(J.aim || ''), n = J.do || (J.out || J.all || J.ids.length > 2 ? '' : W.and(J.ids.map((id, k) => k ? lowName(id) : MOVES[id].name))); return !t ? '' : !n || inSay(t, n) ? t : `${n}: ${low(t)}`; };
 const beat = J => J.per > 1 ? `${J.per === 2 ? 'Twice' : J.per + ' times'} a day` : J.wk >= 7 ? 'Every day' : J.wk === 3.5 ? 'Every other day' : J.wk ? `${['', 'Once', 'Twice'][J.wk] || J.wk + ' times'} a week` : '';
 const marksIn = (g, d, p = g.step || 0) => (g.did || []).filter(x => x.at === d && x.p === p).reduce((s, x) => s + (x.n || 1), 0), sesOf = (g, d) => A.rec.sessions.filter(s => s.cid === g.id && s.at.slice(0, 10) === d), really = (s, J) => s.res.some(x => J.ids.includes(x.id) && x.felt !== 'bad');
 // The days since then on which the main thing was really done: marked by hand, or as an exercise of a session. Where the whole list is the aim, a session that was not cut short counts.
@@ -249,15 +264,25 @@ function did(g, km) { const l = g.did ||= [], x = l.find(x => x.at === day() && 
 function undid(g) { const l = g.did || [], i = l.findIndex(x => x.at === day() && x.p === (g.step || 0)); if (i < 0) return; if (l[i].n > 1) l[i].n--; else l.splice(i, 1); A.save(); A.paint(); }
 // In the session: what this exercise of the main thing goes toward, when nothing else is said about how to do it.
 const toward = (r, x) => { const g = r && byId(r.cid), J = g && g.st === 'on' && jobOf(g); return x.way ? `${x.way}.` : J && x.main && !J.all && J.ids.length < 3 && J.aim ? `You work toward: ${low(J.aim)}.` : ''; };
+const warms = (r, J) => J.out && !!r?.items.some(x => x.id === 'run' && /warm-up/.test(x.way || '')), lackId = (r, J) => J.ids.find(id => r.gone?.some(q => q.id === id && q.kit)); // the run that comes before the fast part, and which main exercise misses its tool
+// What a rule leaves out of the main thing today: named as left out, never as the thing to do.
+// What they do themselves (sprints, tackles, a handstand) has no exercise of its own, so the nearest one that the rules know is asked in its place. When one of that kind is in the plan, the rules allow it.
+const LIKE = [[/\b(?:jumps?|jumping|hops?|bounds?)\b/, 'jump_squat', 'jumping', ['jump_squat', 'box_jump', 'pogo_hops', 'skater_hop', 'rope_skip']], [/\b(?:sprint\w*|runs?|running|cuts)\b/, 'run', 'running', ['run']], [/\b(?:tackles?|tackling|contact|sparring|scrums?|rolling rounds)\b/, 'box_jump', 'contact'], [/\b(?:bar fast|clean|snatch|shovel\w*)\b/, 'deadlift', 'lifting fast from the floor'], [/\b(?:handstands?|kick-ups)\b/, 'pike_push_up', 'handstands'], [/\b(?:throws?|throwing|serves?)\b/, 'overhead_press', 'throwing'], [/\bswings\b/, 'kettlebell_swing', 'fast swings'], [/\bone leg, (?:down|all)\b/, 'split_squat', 'one-leg squats']], EITHER = /\b(?:ride|walk|swim|stairs|uphill|row)\b[^.]*\bor\b|\bor (?:ride|walk|swim|row|climb)\b/, HARDLY = /\b(?:hard|fast|faster|sprints?|goal pace|race)\b/;
+function heldBack(g, r, J) {
+  const no = gate(g), name = (id, n) => { const q = no(id); return q && q.k !== 'path' ? { n, say: sayNo(q, no.l) } : null; }, t = aimText(of(g), g.step || 0).toLowerCase();
+  const ids = J.all || J.out ? [] : J.ids.filter(id => MOVES[id] && !r.items.some(x => x.id === id)).map(id => name(id, lowName(id))).filter(Boolean), like = EITHER.test(t) || ids.length ? [] : LIKE.filter(([re, , , kin]) => re.test(t) && !r.items.some(x => kin?.includes(x.id))).map(([, id, n]) => name(id, n)).filter(Boolean);
+  if (!like.length && !ids.length && !EITHER.test(t) && HARDLY.test(t) && W.bodyOf(A.rec).heart) like.push({ n: 'the hard and fast part', say: 'You told me about your heart, so a doctor should say first how hard you may go.' }); return Object.assign([...ids, ...like], { own: like.length > 0 });
+}
 // The card on top of the plan. saved: it is their plan already, so it can be marked.
 function aimCard(g, r, saved) {
-  const G1 = of(g), i = g.step || 0, t = aimText(G1, i); if (!t) return null; const { J, per, n, own, open } = aimNow(g), in1 = J.ids.filter(id => r.items.some(x => x.id === id)), lack = r.lack?.length && !in1.length, when1 = beat(J), helps = r.items.length > 0;
-  const where = lack ? `This needs ${tools(r.lack)}.${alsoBar(r.lack, J.ids.find(id => r.gone?.some(q => q.id === id && q.kit)))} Until you have that, this plan makes you strong for it.` : J.out ? `You do this one yourself.${helps ? ' The exercises below only help.' : ''}` : J.all ? 'That is the list below.' : !in1.length ? 'It has to wait for now. See what is left out below. The others make you ready for it.' : own ? 'It is the first one in your session, and one of the times counts there. Do it on its own on the other times.' : 'It is the first one in your session. The others help.';
+  const G1 = of(g), i = g.step || 0, t = aimText(G1, i); if (!t) return null; const { J, per, n, own, open } = aimNow(g), in1 = J.ids.filter(id => r.items.some(x => x.id === id)), lack = r.lack?.length && !in1.length, held = heldBack(g, r, J), top1 = r.items.find(x => !x.easy) || r.items[0], when1 = beat(J), helps = r.items.length > 0;
+  const where = lack ? `This needs ${tools(r.lack, lackId(r, J))}.${alsoBar(r.lack, lackId(r, J))} Until you have that, this plan makes you strong for it.` : J.out ? `You do this one yourself.${warms(r, J) ? ' Do the easy run below first, as your warm-up. The other exercises only help.' : helps ? ' The exercises below only help.' : ''}` : J.long && in1.length && !longWeek(g, J)?.wait ? 'Do the long run once a week, on its own day. The easy run in your session is for the other days.' : J.all ? 'That is the list below.' : !in1.length ? 'It has to wait for now. See what is left out below. The others make you ready for it.' : own ? 'It is the first one in your session, and one of the times counts there. Do it on its own on the other times.' : 'It is the first one in your session. The others help.';
+  if (held.length) return h('div', { class: 'card aim' }, h('p', { class: 'small' }, 'The main thing now'), h('p', { class: 'lead' }, top1 ? `${MOVES[top1.id].name}, and the rest of this list.` : 'It has to wait for now.'), h('p', { class: 'small' }, `${held.own ? `This part is really about this: ${low(t)}.` : `This part is really about ${W.and(held.map(x => x.n))}.`} Leave ${held.own ? W.and(held.map(x => x.n)) : held.length > 1 ? 'those' : 'that'} out for now. ${held[0].say}`));
   return h('div', { class: 'card aim' }, h('p', { class: 'small' }, 'The main thing now'), h('p', { class: 'lead' }, `${t}.`), when1 && !t.toLowerCase().includes(when1.toLowerCase()) && h('p', {}, `${when1}.`), h('p', { class: 'small' }, where), lack && h('button', { class: 'link', onclick: () => tick(r.lack) }, r.lack.length > 1 ? 'I have these' : 'I have that'),
     saved && own && h('p', {}, per > 1 ? `Done ${n} of ${per} today.` : n ? 'Done today.' : open ? 'Not done yet today.' : 'Nothing to do for it today.'), saved && own && open && h('button', { class: 'go' + (J.out ? '' : ' alt'), onclick: () => did(g) }, per > 1 && n ? 'I did it once more' : 'I did this today'), saved && marksIn(g, day()) > 0 && h('button', { class: 'link', onclick: () => undid(g) }, 'Take that back'), !saved || !J.long ? null : longRun(g, J), G1.gap && h('p', { class: 'small' }, G1.gap));
 }
 // For Today: the main thing while it is still open.
-function aimRow(g) { if (g.st !== 'on' || waits(g) || !A.rec.routines[g.id] || A.blocked()) return null; const { open, n, per } = aimNow(g); return open ? h('div', { class: 'ifoot' }, h('p', { class: 'small' }, `The main thing: ${low(aimText(of(g), g.step || 0))}.${per > 1 ? ` Done ${n} of ${per}.` : ''}`), h('button', { class: 'chip', 'aria-label': `I did this: ${title(g)}`, onclick: () => did(g) }, 'I did this')) : null; }
+function aimRow(g) { if (g.st !== 'on' || waits(g) || !A.rec.routines[g.id] || A.blocked()) return null; const { J, open, n, per } = aimNow(g); if (heldBack(g, A.rec.routines[g.id], J).length) return null; return open ? h('div', { class: 'ifoot' }, h('p', { class: 'small' }, `The main thing: ${low(aimText(of(g), g.step || 0))}.${per > 1 ? ` Done ${n} of ${per}.` : ''}`), h('button', { class: 'chip', 'aria-label': `I did this: ${title(g)}`, onclick: () => did(g) }, 'I did this')) : null; }
 // The one long run of the week. It starts from what they can run now and gets a tenth longer at most each time, every fourth one is shorter, and it never goes over what this part asks for.
 const longest = (g, days = 30) => Math.max(0, ...(g.did || []).filter(x => x.km && ago(x.at) <= days).map(x => x.km)), step1 = k => k < 10 ? Math.floor(k * 10) / 10 : Math.floor(k * 2) / 2;
 function longWeek(g, J) { const l = (g.did || []).filter(x => x.km), best = longest(g), can = Math.max(canRun() ?? 0, (A.rec.routines[g.id]?.items.find(x => x.id === 'run' && !x.walk)?.secs || 0) / 60); if (can < 30 && !best) return { wait: 1 }; const next = best ? step1(Math.min(J.long[1], best * 1.1)) : step1(Math.min(J.long[0], Math.max(3, can / 7))), easy = l.length % 4 === 3; return { km: easy ? step1(best * .7) : next, easy, due: !l.length || ago(l.at(-1).at) >= 6, last: l.at(-1) }; }
@@ -267,14 +292,15 @@ function longRun(g, J) {
 }
 // The next part is offered when the time for this one has gone by and its main thing was really done: about twice a week, or as often as the aim itself says. Sooner when what it is about is at the top already. Not after a bad day, and an easy part before the finish only after the long runs.
 function partDue(g) {
-  const p = of(g).path || [], n = g.step || 0, r = A.rec.routines[g.id]; if (n + 1 >= p.length || waits(g) || r?.flare) return null; const since = g.stepAt || g.at, J = jobOf(g), w = p[n].weeks || 4, s = realDays(g, since, J).length, over = ago(since), need = Math.max(2, Math.ceil(w * Math.min(2, J.wk || 2))), top = s >= 6 && over >= Math.max(14, w * 3.5) && !!r && J.ids.length > 0 && r.items.filter(x => J.ids.includes(x.id)).every(x => x.ok || g.can?.[x.id] >= since) && r.items.some(x => J.ids.includes(x.id));
+  const p = of(g).path || [], n = g.step || 0, r = A.rec.routines[g.id]; if (n + 1 >= p.length || waits(g) || hot(r)) return null; const since = g.stepAt || g.at, J = jobOf(g), w = p[n].weeks || 4, s = realDays(g, since, J).length, over = ago(since), need = Math.max(2, Math.ceil(w * Math.min(2, J.wk || 2))), top = s >= 6 && over >= Math.max(14, w * 3.5) && !!r && J.ids.length > 0 && r.items.filter(x => J.ids.includes(x.id)).every(x => x.ok || g.can?.[x.id] >= since) && r.items.some(x => J.ids.includes(x.id));
   if (!(over >= w * 7 && s >= need || top) || notReady(g, p, n, J, r)) return null; return { from: p[n], to: p[n + 1], s };
 }
 // What still has to happen first, in words, once the time for this part has gone by. go: they may go on all the same.
 function notReady(g, p, n, J, r) { const to = p[n + 1], x = r?.items.find(x => x.id === 'run'), lo = to.amt?.run?.[1]; if (J.long && to.taper && longest(g, 400) < J.long[1] * .85) return `The easy weeks come after a long run of about ${Math.round(J.long[1] * .9)} km. ${longest(g, 400) ? `Your longest so far: ${longest(g, 400)} km.` : 'You have marked none yet.'}`; if (x && lo > 10 && (to.main || []).includes?.('run') && !to.taper && !x.ok && (x.walk || x.secs < lo * 48)) return `The next part starts at runs of ${lo} minutes. Yours get there step by step.`; return ''; }
 function partWaits(g) {
-  const p = of(g).path || [], n = g.step || 0, r = A.rec.routines[g.id]; if (n + 1 >= p.length || waits(g) || !r || hot(r) || partDue(g)) return null; const since = g.stepAt || g.at, J = jobOf(g), w = p[n].weeks || 4; if (ago(since) < w * 7) return null; const no = notReady(g, p, n, J, r), ses = A.rec.sessions.filter(s => s.cid === g.id && s.at.slice(0, 10) >= since).length;
-  if (r.lack?.length && ses >= w) return { say: `The main thing of this part needs ${tools(r.lack)}. When you have that, tick it below. Or go on to “${p[n + 1].n}” without it.` };
+  const p = of(g).path || [], n = g.step || 0, r = A.rec.routines[g.id]; if (n + 1 >= p.length || waits(g) || !r || hot(r) || partDue(g) || heldBack(g, r, jobOf(g)).length) return null; const since = g.stepAt || g.at, J = jobOf(g), w = p[n].weeks || 4; if (ago(since) < w * 7) return null; const no = notReady(g, p, n, J, r), ses = A.rec.sessions.filter(s => s.cid === g.id && s.at.slice(0, 10) >= since).length;
+  if (r.lack?.length && ses >= w) return { say: `The main thing of this part needs ${tools(r.lack, lackId(r, J))}. When you have that, tick it below. Or go on to “${p[n + 1].n}” without it.` };
+  const big = !J.out && !J.ids.some(id => r.items.some(x => x.id === id)) && r.gone?.find(q => J.ids.includes(q.id)); if (big && ses >= w) return { say: `The main thing of this part has to wait: ${lowName(big.id)}. ${big.say} Or go on to “${p[n + 1].n}” without it.` }; // never "when you did it often enough" for what the plan itself leaves out
   return no ? { say: no } : ses >= w ? { say: `The next part, “${p[n + 1].n}”, comes when you have done the main thing here often enough: ${low(aimText(of(g), n))}.` } : null;
 }
 // Everything of the last part was done, or the exercise of the goal is where it has to be: ask. A "Not yet" counts for two weeks, and the plan goes on growing.
@@ -344,14 +370,27 @@ toned arm,tone arm,arm,flabby arm,bingo wing,strong arm;arms_strong triceps_bigg
 deadlift;deadlift_bodyweight hinge_learn deadlift_double grip_strong
 posture,slouch,slouching,hunch,hunchback,hunched,stand straight,stand up straight,sit straight,sit up straight,round back,rounded back,round shoulder,shoulder round,kyphosis,hump;thor_extend desk_day scap_strong chest_open back_strong
 booty,butt,bum,glute,backside,big butt,firm butt,peach;glutes_bigger hipthrust_bw sidehip_fuller
+strong lose weight,muscle lose weight,lose weight muscle,lose fat muscle,lose weight strong,cut;fat_keep_muscle recomp weight_5
+ozempic,wegovy,mounjaro,semaglutide,glp,weight loss medicine,weight loss medication,weight loss drug,weight loss shot,weight loss injection,weight loss pill;meds_muscle weight_10
+stop gain weight,weight creep,weight every year;stop_creep weight_keep
+regain,weight off,keep weight off,yo yo;weight_keep stop_creep
+double chin,jawline,face fat;weight_5 fat_keep_muscle neck_control
+baby weight;back_birth weight_5 fat_keep_muscle
 lose # kg,lose # kilo,lose # pound,lose # lb,lose weight,weight loss,weight lose,drop weight,lose fat,fat loss,burn fat,slim,slimmer,thinner,skinnier;weight_5 fat_keep_muscle weight_10 weight_keep
 run fast,run faster,faster run,fast runner,speed run;run_mile_fast run_5k_30 sprint_30m run_10k_50
+run after injury,run without injury,run without pain,run without knee,run without shin,run without hip,run without back,run without foot,injury free,run again,run injury,shoe run;run_injury_free back_stressbone back_achilles back_hamstring run_first_mile
 run,running,runner,jog,jogging;run_first_mile run_5k_first run_mile_fast run_injury_free run_10k_first
 back pain,back ache,backache,sore back,bad back,back hurt,low back pain,lower back pain,sciatica,sciatic,sciatic nerve;back_backpain back_strong back_loose back_endurance lift_child
 strong back,back strong;back_strong back_thicker back_endurance
+upper back,middle back,mid back,between shoulder blade;thor_extend thor_turn back_thicker scap_strong
+scratch back,wash back,reach back,reach my back;hand_up_back arm_turn_out thor_turn
 stretch,stretching,flexible,flexibility,limber,mobility,supple,yoga,loosen up;whole_mobility toe_touch hip_straight back_loose morning_loose hip_out
-stiff,stiffness,morning stiffness;morning_loose sit_less_stiff whole_mobility back_loose
-touch toe,tight hamstring,hamstring stretch,stretch hamstring,hamstring flexible;toe_touch palms_floor
+morning stiffness,stiff morning,wake up stiff;morning_loose neck_shoulders_loose
+stiff,stiffness;morning_loose sit_less_stiff whole_mobility back_loose
+sock,tie shoe,shoe on,put shoe,shoelace,shoe lace,toenail,cut toe nail,pants on,trousers on;hip_bend toe_touch deep_squat
+touch floor,reach floor,palm floor,hand floor;palms_floor toe_touch hip_bend
+touch toe,reach toe,tight hamstring,hamstring stretch,stretch hamstring,hamstring flexible;toe_touch palms_floor
+5 km fast,faster 5 km,5 km under,5 km time,5 km pb;run_5k_30 run_5k_22 run_mile_fast
 5 km,couch 5 km,first 5 km,park run,parkrun;run_5k_first run_5k_30 run_5k_22
 10 km,first 10 km;run_10k_first run_10k_50
 half marathon;half_first half_2h
@@ -361,55 +400,79 @@ squat;squat_first squat_bodyweight deep_squat squat_onehalf
 squat deep,deep squat,squat low,low squat,ass to grass;deep_squat squat_first ankle_bend hip_bend
 pistol squat,one leg squat,one legged squat,single leg squat;pistol_squat singleleg_squat_control
 bench press,bench;bench_bodyweight chest_bigger pushup_thirty
+walk hand,hand walk;handstand_free handstand_wall
 handstand,cartwheel;handstand_wall handstand_free
 muscle up;muscle_up pullup_ten dip_first
-dunk,jump high,high jump,vertical jump,vertical,jump;vertical_jump box_jump_knee broad_jump landing_soft
+dunk basketball,dunk,jump high,high jump,vertical jump,vertical,jump;vertical_jump box_jump_knee broad_jump landing_soft
 jump rope,skip rope,skipping rope,double under;rope_double reactive_hops
-broad shoulder,wide shoulder,big shoulder,round shoulder muscle,shoulder muscle,boulder shoulder,delt;sidedelt_bigger press_overhead_half reardelt_bigger
+broad shoulder,wide shoulder,big shoulder,shoulder wide,shoulder big,shoulder broad,round shoulder muscle,shoulder muscle,boulder shoulder,delt;sidedelt_bigger press_overhead_half reardelt_bigger
 wide back,big back,v shape,v taper,lat,lats;back_wider back_thicker pullup_first
 big chest,chest muscle,pec,pecs,chest;chest_bigger upperchest bench_bodyweight pushup_first
 man boob,moob;chest_bigger fat_keep_muscle weight_5
 love handle,muffin top,spare tire,spare tyre,flat stomach,flat belly,flat tummy,belly fat,stomach fat,tummy fat,beer belly,big belly,big stomach,small waist,visceral fat,belly,tummy,stomach,waist;belly_deep waist_half abs_strong side_strong
 tone up,toned,tone,lean,get lean,ripped,shredded;recomp fat_keep_muscle muscle_gain3 start_zero
 shape,out shape,fit,fitness,start exercise,start exercising,start training,start working out,work out,workout,beginner,get active,couch potato;start_zero cardio_150 walk_30 vo2_top
+bodybuilding,body building,bodybuilder;muscle_gain3 chest_bigger back_wider quads_bigger
+powerlifting,power lifting,big three;squat_onehalf deadlift_double bench_bodyweight
+calisthenics,bodyweight training,street workout;pullup_first pushup_first dip_first muscle_up
 muscle,build muscle,gain muscle,put muscle,muscle mass,bulk,bulk up;muscle_gain3 recomp muscle_keep60 chest_bigger quads_bigger
+huge,jacked,massive,buff,swole,ripped muscle;muscle_gain3 recomp chest_bigger back_wider
 gain weight,put weight,too thin,skinny,underweight;weight_gain muscle_gain3
 strong,stronger,strength,lift weight,gym;squat_first pushup_first hinge_learn arms_strong back_strong muscle_gain3
 core,strong core;plank_minute abs_strong side_strong antitwist back_strong
 leg,strong leg,big leg,thick thigh,big thigh;quads_bigger squat_first hams_bigger glutes_bigger calves_bigger
-after 60,over 60,after 65,over 65,after 70,over 70,senior,elderly,old age,older;muscle_keep60 power_after60 home_from_zero_70 no_falls independent_80
+weight over 70,train over 70,gym over 70,strong over 70,strength over 70,after 70,over 70,after 75,over 75,after 80,over 80;home_from_zero_70 muscle_keep60 no_falls independent_80
+after 60,over 60,after 65,over 65,senior,elderly,old age,older;muscle_keep60 power_after60 home_from_zero_70 no_falls independent_80
 stair,climb stair,out breath,short breath,winded;stairs_four pulse_recover cardio_150 start_zero
-up floor,off floor;floor_up play_floor chair_low
+up off floor,up floor,off floor;floor_up play_floor chair_low
+bath,bathtub,tub,out bath,out tub;floor_up chair_low no_falls
+out car,out of car;chair_low driver_back hip_bend
 up chair,off chair,up sofa,off couch,toilet,chair;chair_low floor_up
-kid,grandkid,grandchild,grandchildren,child,children,toddler;play_floor lift_child floor_up
+carry child,lift child,pick up child,pick child,hold child,carry baby,lift baby,hold baby,car seat;lift_child back_strong floor_up
+child;play_floor lift_child floor_up
 grocery,groceries,shopping bag,shopping;groceries farmer_carry_bw grip_strong
 balance;balance_moving balance_eyes_closed no_falls
 stand one leg,balance one leg,one leg;balance_eyes_closed singleleg_squat_control balance_moving
 fall,falling,not fall,trip;no_falls balance_moving floor_up power_after60
 sleep,insomnia;sleep_better stress_less
+meditate,meditation;stress_less sleep_better
 stress,anxiety,anxious,calm,relax,burnout,worry;stress_less mood_lift sleep_better neck_shoulders_loose
 stress fracture,stress crack;back_stressbone run_injury_free bones_strong
 mood,depressed,depression,happier,happy;mood_lift stress_less energy_more
 energy,tired,fatigue,exhausted,tiredness;energy_more sleep_better start_zero
 blood pressure,hypertension;bp_lower arteries cardio_150
 cholesterol,ldl;ldl_better arteries cardio_150
-blood sugar,sugar,diabetes,diabetic,prediabetes;sugar_steady diabetes_avoid liver_fat
+avoid diabetes,prediabetes,pre diabetes;diabetes_avoid sugar_steady waist_half
+blood sugar,sugar,diabetes,diabetic;sugar_steady diabetes_avoid liver_fat
 fatty liver,liver;liver_fat diabetes_avoid
 knee,knee pain,bad knee,sore knee,weak knee,strong knee,knee hurt,popliteus;singleleg_squat_control vmo_teardrop quads_bigger back_kneecap_tendon back_acl back_knee_new
+acl surgery,acl reconstruction,acl tear,torn acl,acl operation;back_acl landing_soft
 acl,cruciate,cross ligament;back_acl landing_soft singleleg_squat_control
 knee replacement,replace knee,new knee,artificial knee;back_knee_new
 knee surgery,knee operation;back_knee_new back_acl
 hip replacement,new hip,artificial hip,hip surgery;back_hip_new
 jumper knee,kneecap tendon,patellar tendon;back_kneecap_tendon landing_soft
 achilles,achilles pain;back_achilles calf_25
-neck pain,sore neck,stiff neck,tight neck,neck tension,neck ache,tense neck,neck hurt;neck_shoulders_loose neck_turn neck_strong neck_control desk_day
+turn head,turn neck,look over shoulder,look shoulder,look behind,blind spot,shoulder check;neck_turn thor_turn neck_shoulders_loose
+big trap,trap muscle,bigger trap;traps_bigger neck_strong
+serratus,rib muscle;serratus_show chest_bigger
+straighten elbow,straight elbow,elbow straight,straighten arm,stiff elbow;elbow_straight wrist_bend
+l sit;lsit abs_strong
+backbend,back bend,full bridge,wheel pose;backbend_bridge hip_straight arms_overhead
+nordic,nordic curl;nordic_full hams_bigger
+spine muscle,erector;lowback_fuller back_strong
+thick neck,big neck;neck_bigger neck_strong
+neck pain,sore neck,stiff neck,tight neck,neck tension,neck ache,tense neck,neck hurt,neck;neck_shoulders_loose neck_turn neck_strong neck_control desk_day
 tech neck,text neck,forward head,nerd neck;neck_control thor_extend desk_day neck_strong
 headache,migraine,occipital;neck_shoulders_loose neck_control stress_less desk_day
+tight shoulder,tense shoulder,shoulder tension,trap,knot;neck_shoulders_loose arms_overhead chest_open
+unclench jaw,clench jaw,tight jaw,jaw tension,grind teeth;neck_shoulders_loose jaw_open stress_less
 jaw,tmj,clench,mouth,trigeminal;jaw_open neck_shoulders_loose
-pelvic floor,leak,leaking,bladder,incontinence,pee,kegel,pudendal;pelvicfloor_strong back_birth brace_breathe
+pelvic floor,leak,leaking,bladder,incontinence,pee,peeing,wet myself,sneeze,laugh,kegel,pudendal;pelvicfloor_strong back_birth brace_breathe
 hip,open hip,tight hip,hip flexor,hip mobility,hip flexibility,hip opener,hip stretch;hip_straight hip_out legs_apart hip_bend hip_in
 hip pain,sore hip,bad hip,weak hip,strong hip;sidehip_strong hip_straight hiprot_strong hip_bend
 hip dip,wide hip,wider hips;sidehip_fuller glutes_bigger
+hourglass,curvy,curves;glutes_bigger waist_half sidehip_fuller
 inner thigh,thigh gap,groin;adductor_strong adductors_bigger legs_apart
 ankle mobility,stiff ankle,ankle flexibility,tight calf,tight calves;ankle_bend back_ankle
 sprained ankle,ankle sprain,twisted ankle,rolled ankle,weak ankle,ankle;back_ankle ankle_strong ankle_bend balance_moving
@@ -419,8 +482,13 @@ hockey,skate,skating;adductor_strong agility repeat_efforts
 soccer,football;football_ready agility repeat_efforts
 rugby,american football;rugby_ready repeat_efforts
 swim,swimming,swim mile;swim_1km swim_faster cuff_strong
+bike uphill,uphill bike,cycle uphill,uphill,bike hill,cycle hill;cycle_hills bike_hour
 cycle,cycling,bike,biking,bicycle;bike_hour cycle_hills cycle_100
+walk camino,camino,pilgrim,hut tour,multi day hike;trek_week hike_day
 hike,hiking,trek,backpacking;hike_day trek_week walk_30
+canoe,kayak,paddle;arms_endurance row_bodyweight back_endurance
+wheelchair,crutch;arms_endurance cuff_strong arms_strong
+crossfit,hiit;clean_learn kettlebell_power squat_first
 row,rowing,rowing machine,erg;row_2k row_bodyweight back_thicker
 box,boxing,mma,kickboxing,karate,martial art,taekwondo;martial_rounds grappling_strong
 judo,wrestling,jiu jitsu,bjj;grappling_strong martial_rounds
@@ -428,30 +496,61 @@ pilates;abs_strong antitwist whole_mobility
 climb,climbing,bouldering;climb_first climb_grade grip_strong
 throw,throw hard,throw harder;throw_harder cuff_strong
 high shelf,overhead bin,overhead locker,shelf;shelf_overhead arms_overhead press_overhead_half
-behind back,hand up back,bra strap;hand_up_back arm_turn_out shoulder_steady
+wash hair,brush hair,hair;arms_overhead shelf_overhead arms_endurance
+reach behind;thor_turn hand_up_back neck_turn
+behind back,hand up back,bra strap,bra,zip;hand_up_back arm_turn_out shoulder_steady
 overhead press,shoulder press,military press,press;press_overhead_half sidedelt_bigger
-reach overhead,arm overhead,arm up,lift arm,raise arm,shoulder mobility,stiff shoulder,tight shoulder,shoulder flexibility;arms_overhead shelf_overhead hand_up_back arm_turn_out
+reach overhead,arm overhead,arm up,lift arm,raise arm,shoulder mobility,stiff shoulder,shoulder flexibility;arms_overhead shelf_overhead hand_up_back arm_turn_out
 shoulder pain,sore shoulder,bad shoulder,weak shoulder,shoulder hurt,shoulder;cuff_strong shoulder_steady arms_overhead scap_strong
 rotator cuff;cuff_strong back_cuff_op shoulder_steady
 shoulder surgery,shoulder operation;back_cuff_op
 sprint,sprinting;sprint_30m sprint_100m tri_sprint back_hamstring
 hand,finger,thumb,open jar,jar,arthritis hand;jars_open fingers_open grip_strong
 grip,grip strength;grip_strong deadhang_minute jars_open
+break hip,hip fracture,break bone,fracture risk;bones_strong no_falls
 osteoporosis,osteopenia,bone density,weak bone,strong bone,brittle bone,bone;bones_strong
 pregnant,pregnancy;pregnancy_fit back_birth pelvicfloor_strong
 run after baby,run after birth,run after pregnancy,run postpartum,postpartum run;back_birth_run back_birth pelvicfloor_strong
 c section,csection,caesarean,cesarean,after birth,postpartum,after baby,had baby,mummy tummy,mommy tummy,diastasis;back_birth pelvicfloor_strong back_birth_run back_belly_op
 hernia,belly surgery;back_belly_op abs_strong
 heart attack,heart surgery,stent,heart event;back_heart cardio_150 walk_30
+resting heart rate,heart rate,resting pulse,pulse;rest_pulse cardio_150 pulse_recover
 heart,heart health,healthy heart,strong heart;cardio_150 arteries bp_lower rest_pulse
 breathe,breathing,breath,lung;breath_strong brace_breathe pulse_recover
 walk,walking,walk more;walk_30 steps_7000 walk_fast_old
 walk # step,# step,step,step day;steps_7000 walk_30
 cardio,endurance,stamina,vo 2,vo 2 max,vo2max,aerobic;cardio_150 vo2_top run_first_mile bike_hour
+independent over 70,independent over 60,independent,independence,look after myself,live alone,care home,nursing home;independent_80 walk_fast_old muscle_keep60
+cross road,cross street,crosswalk,cross light,green light;walk_fast_old
+cane,walker,walking stick;walk_30 walk_fast_old balance_moving no_falls
 longevity,live long,live longer,age well;cardio_150 muscle_keep60 walk_fast_old independent_80
 heel pain,plantar,plantar fasciitis,foot pain,flat foot,flat feet,foot arch,sore feet;foot_strong stand_shift calf_25 bigtoe_up
 shin splint,shin pain;shin_strong run_injury_free calf_25
+serve,tennis serve;tennis_serve throw_harder
+tennis;tennis_ready tennis_serve
+pickleball,padel,squash,badminton,racket;padel_ready tennis_ready agility
+basketball;basketball_ready vertical_jump
+volleyball;volleyball_ready vertical_jump
+dance,dancing,ballet,salsa,zumba;dance_strong
+surf,surfing;surf_ready
+garden,gardening,yard work,weeding;garden_day kneel_heels
+kneel,kneeling;kneel_heels heel_to_buttock floor_up
+snow,shovel;snow_shovel
+lift box,heavy box,move house,lift furniture,move furniture,lift heavy;hinge_learn back_strong deadlift_bodyweight builder_fit
+nurse,nursing,caregiver,carer,care shift;nurse_shift
+construction,building site,trade,carpenter,plumber,electrician,warehouse;builder_fit
+long drive,drive long,drive,driving,truck,trucker,car;driver_back
+travel,flight,plane,fly,airplane;suitcase_travel
+stand all day,stand day,stand work,stand shift,stand long,long stand;stand_shift
+desk,office,computer,laptop,desk job;desk_day sit_less_stiff thor_extend
+sit,sitting,sit day,sit long;sit_less_stiff desk_day hip_straight
+wall sit long,wall sit;wallsit_2min quads_bigger
+cross leg,cross legged,sit cross leg;hip_out hip_bend
+front split;split_front
+side split,middle split;split_side legs_apart
+split;split_front split_side hip_straight
 tennis elbow,elbow pain,golfer elbow;wrist_strong grip_strong forearms_bigger
+broken wrist,break wrist,wrist fracture;back_wrist wrist_bend
 wrist pain,weak wrist,wrist;wrist_strong wrist_bend back_wrist
 carpal tunnel,median nerve,ulnar nerve,radial nerve;grip_strong fingers_open wrist_strong
 femoral nerve;quads_bigger stairs_four squat_first hipflexor_strong
@@ -462,20 +561,29 @@ vagus;stress_less sleep_better
 covid,long covid,after illness;back_long_illness start_zero energy_more
 double jointed,hypermobile,ehlers;hypermobile_control shoulder_steady
 uneven,asymmetry,lopsided,scoliosis;symmetry back_strong
-menopause;menopause_feel meno_body bones_strong`;
+cancer,chemo;back_cancer
+menopause,hot flash,hot flush,perimenopause;menopause_feel meno_body bones_strong`;
 // A word as it is compared: without its ending, and "running" as "run". Words that say nothing about the goal are left out, and a number or "up" alone is never a hit.
-const SMALL = new Set([...STOP, ...'dont cant not no when while without all time again some into from out go going start getting keep really just very too after before over every day week people help hurts make makes made feel bit lot less should could how what best way are having had easily ease'.split(' ')]), VAGUE = new Set([...SMALL, 'up', 'down', 'off', 'day', 'one']);
-const stem2 = w => /^\d+$/.test(w) ? w : w.length < 4 ? w : w.replace(/([^s])s$/, '$1').replace(/([bdgmnprt])\1(ing|er|ed)$/, '$1').replace(/(..[^e])(ing|er|ed|e)$/, '$1'), cut = q => String(q ?? '').toLowerCase().normalize('NFKD').replace(/['’]/g, '').replace(/(\d)[.,](\d{3})\b/g, '$1$2').replace(/(\d)([a-z])/g, '$1 $2').replace(/\b(\d+) k\b/g, '$1 km').replace(/\b(push|pull|chin|muscle|sit)[ -]?ups?\b/g, '$1up').split(/[^a-z0-9]+/).filter(Boolean);
+const SMALL = new Set([...STOP, ...'rid own some dont cant not no when while without all time again some into from out go going start getting keep really just very too after before over every day week people help hurts make makes made feel bit lot less should could how what best way are having had easily ease'.split(' ')]), VAGUE = new Set([...SMALL, 'up', 'down', 'off', 'day', 'one', 'put', 'look', 'km', 'normal', 'normally', 'stay']);
+// Words for how something is, not what it is: "stronger neck" is about the neck, so these only decide when nothing else does.
+const HOWISH = new Set('strong strength stronger stiff stiffness muscle muscles tone toned lean fit fitness shape stretch stretching flexible flexibility mobility'.split(' '));
+const COUNT = { two: 2, three: 3, five: 5, ten: 10, fifteen: 15, twenty: 20, thirty: 30, fifty: 50, hundred: 100 }, CHILD = /\b(kids?|grand ?kids?|grand ?child(ren)?|children|toddlers?)\b/g;
+// These would lose their end and become another word: a bladder is no blade, a liver not to live, flights of stairs no flight.
+const stem2 = w => /^(\d+|bladder|liver|planes?|site|flights)$/.test(w) ? w : /^carer?s?$|^caring$/.test(w) ? 'care' : w.length < 4 ? w : w.replace(/([^s])s$/, '$1').replace(/([bdgmnprt])\1(ing|er|ed)$/, '$1').replace(/(..[^e])(ing|er|ed|e)$/, '$1'), cut = q => String(q ?? '').toLowerCase().normalize('NFKD').replace(/['’]/g, '').replace(CHILD, 'child').replace(/\btak(e|ing) (good |better )?care of\b/g, '').replace(/\b(two|three|five|ten|fifteen|twenty|thirty|fifty|hundred)\b/g, w => COUNT[w]).replace(/\bback (?=(to|into|in|at)\b)/g, '').replace(/\b(dont|do not|not|never|stop|avoid|quit|without) (want to |wanna |to )?(keep )?(gain(ing)?|put(ting)?( on)?)( any| more)? weight\b/g, 'stop gain weight').replace(/\b(dont|do not|not|never|avoid|prevent|stop) (want to |wanna )?(get(ting)? |have |having |become |becoming )?(diabetes|diabetic)\b/g, 'avoid diabetes').replace(/\b(at|im|i am|age|aged) (?:(6)|[789])\d\b(?! ?(kg|km|kilos?|lbs?|pounds|percent|minutes|seconds|reps|meters|degrees))/g, (_, a, six) => six ? 'over 60' : 'over 70').replace(/(\d)[.,](\d{3})\b/g, '$1$2').replace(/(\d)([a-z])/g, '$1 $2').replace(/\b(\d+) k\b/g, '$1 km').replace(/\b(push|pull|chin|muscle|sit)[ -]?ups?\b/g, '$1up').split(/[^a-z0-9]+/).filter(Boolean);
 const words1 = (q, no) => cut(q).filter(w => !no.has(w)).map(w => ({ w, t: stem2(w) }));
-let idx = null, said = null; const index = () => idx ||= G.list.map(g => ({ g, n: words1(g.n, STOP).map(x => x.t), o: words1([g.for, ...(g.helps || []), GROUPS[g.group], ...(g.scope || []).map(s => s.split(':')[1].replace(/_/g, ' ')), ...g.needs.map(x => G.caps[x[0]]?.n || '')].join(' '), STOP).map(x => x.t) }));
-const phrases = () => said ||= SAID.split('\n').flatMap(l => { const [p, g] = l.split(';'); return p.split(',').map(x => ({ p: x.split(' ').flatMap(w => w === '#' ? ['#'] : words1(w, STOP).map(y => y.t)), g: g.split(' ').map(i => 'g_' + i) })); }).concat(...[]).map(x => ({ ...x, p: x.p.join(' ').replace(/\b(push|pull|chin|muscl|sit) up\b/g, (_, a) => (a === 'muscl' ? 'muscle' : a) + 'up').split(' ') })).sort((a, b) => b.p.length - a.p.length);
+let idx = null, said = null; const index = () => idx ||= G.list.map(g => ({ g, n: words1(g.n.replace(/\b(ankle|wrist|strength|breath|come|bring|sit|going) back\b/i, '$1'), STOP).map(x => x.t), o: words1([g.for, ...(g.helps || []), GROUPS[g.group], ...(g.scope || []).map(s => s.split(':')[1].replace(/_/g, ' ')), ...g.needs.map(x => G.caps[x[0]]?.n || '')].join(' '), STOP).map(x => x.t) }));
+// Forms that come out the same ("run", "running") stand once, or they would count twice and beat the phrase that says more.
+const phrases = () => said ||= [...new Map(SAID.split('\n').flatMap(l => { const [p, g] = l.split(';'); return p.split(',').map(x => ({ p: x.split(' ').flatMap(w => w === '#' ? ['#'] : words1(w, STOP).map(y => y.t)), soft: x.split(' ').every(w => HOWISH.has(w)), g: g.split(' ').map(i => 'g_' + i) })); }).map(x => ({ ...x, p: x.p.join(' ').replace(/\b(push|pull|chin|muscl|sit) up\b/g, (_, a) => (a === 'muscl' ? 'muscle' : a) + 'up').split(' ') })).map(x => [x.p.join(' ') + x.g, x])).values()].sort((a, b) => b.p.length - a.p.length);
 function find(q) {
-  const all = words1(q, STOP), W2 = all.filter(x => !SMALL.has(x.w) || /^\d+$/.test(x.w) || x.w === 'after' || x.w === 'over' || x.w === 'out' || x.w === 'start'), left = [...W2], sc = new Map(); if (!all.length) return [];
-  // Phrases first, the longest one first. The words of a phrase are used up.
-  for (const { p, g } of phrases()) for (let i = 0; i + p.length <= left.length; i++) if (p.every((t, k) => left[i + k] && (t === '#' ? /^\d+$/.test(left[i + k].w) : left[i + k].t === t))) { g.forEach((id, k) => sc.set(id, (sc.get(id) || 0) + 10 + 4 * p.length - k * .8)); for (let k = 0; k < p.length; k++) left[i + k] = p.length > 1 ? null : left[i + k]; break; }
-  const rest = left.filter(x => x && !VAGUE.has(x.w) && !/^\d+$/.test(x.w)), nums = W2.filter(x => /^\d+$/.test(x.w)).map(x => x.w), w = rest.map(x => [x.t, ...words1(SYN[x.w] || '', STOP).map(y => y.t)]);
-  return index().map(({ g, n, o }) => { let s = 0, hit = 0; w.forEach(alt => { const a = Math.max(...alt.map((t, i) => (n.includes(t) ? 3 : t.length > 2 && n.some(x => x.startsWith(t)) ? 2.2 : o.includes(t) ? 1 : t.length > 3 && o.some(x => x.startsWith(t)) ? .7 : 0) * (i ? .7 : 1))); s += a; if (a) hit++; });
-    const said1 = sc.get(g.id) || 0; if (w.length > 1 && hit === w.length) s *= 1.6; if (!said1 && sc.size && s < 2.2) s = 0; if (s && !said1 && nums.some(x => n.includes(x))) s += .9; return { g, s: said1 ? said1 + Math.min(s, 9) / 12 + (nums.some(x => n.includes(x)) ? .9 : 0) : s }; }).filter(x => x.s >= 1 && offered(x.g)).sort((a, b) => b.s - a.s).map(x => x.g);
+  const all = words1(q, STOP), num = x => /^\d+$/.test(x.w), W2 = all.filter(x => !SMALL.has(x.w) || num(x) || ['after', 'over', 'out', 'start', 'without'].includes(x.w)), left = [...W2], sc = new Map(), used = new Set(), no = W2.findIndex(x => x.w === 'without'); if (!all.length) return [];
+  // Phrases first, the longest one first. The words of a phrase are used up. What stands behind "without" counts for less: "play tennis without elbow pain" is about tennis.
+  for (const { p, g, soft } of phrases()) for (let i = 0; i + p.length <= left.length; i++) if (p.every((t, k) => left[i + k] && (t === '#' ? num(left[i + k]) : left[i + k].t === t))) { g.forEach((id, k) => sc.set(id, [...(sc.get(id) || []), ((soft ? 4 : 10) + (soft ? 1 : 4) * p.length - k * (soft ? .5 : .8)) * (no > 0 && i > no ? .6 : 1)])); if (!soft) p.forEach(t => used.add(t)); for (let k = 0; k < p.length; k++) left[i + k] = p.length > 1 ? null : left[i + k]; break; }
+  const says = W2.filter(x => !VAGUE.has(x.w) || num(x) || x.w === 'one'), w = left.filter(x => x && !VAGUE.has(x.w) && !num(x)).map(x => [x.t, ...words1(SYN[x.w] || '', STOP).map(y => y.t)]);
+  return index().map(({ g, n, o }) => { let s = 0, hit = 0; w.forEach(alt => { const a = Math.max(...alt.map((t, i) => (n.includes(t) ? 3 : t.length > 3 && n.some(x => x.startsWith(t)) ? 2.2 : o.includes(t) ? 1 : t.length > 3 && o.some(x => x.startsWith(t)) ? .7 : 0) * (i ? .7 : 1))); s += a; if (a) hit++; });
+    // The phrase that fits best counts in full, others a little. Each further word that stands in the goal's own name counts on top: "stronger ankles" is Make my ankles strong, not Get my ankle back. own: the whole name was typed.
+    const own = n.every(t => all.some(x => x.t === t)) ? 12 : 0, l = (sc.get(g.id) || []).sort((a, b) => b - a), at = [...new Map(says.map(x => [x.t, x])).values()].filter(x => n.includes(x.t)), named = at.length, more = at.reduce((a, x) => a + (used.has(x.t) ? .5 : no > 0 && W2.indexOf(x) > no ? 1 : 4), 0), plain = says.filter(x => !num(x) && x.w !== 'one').length;
+    if (l.length) return { g, s: l[0] + l.slice(1).reduce((a, b) => a + b, 0) / 4 + more + Math.min(s, 9) / 12 + own + (g.group === 'comeback' && W2.some(x => x.w === 'after') ? .5 : 0) };
+    if (w.length > 1 && hit === w.length) s *= 1.6; if (plain > 1 && named >= plain && at.some(x => !used.has(x.t))) s += 9; if (sc.size && s < 2.2) s = 0; if (s && says.some(x => num(x) && n.includes(x.t))) s += .9; return { g, s: s && s + own }; }).filter(x => x.s >= 1 && offered(x.g)).sort((a, b) => b.s - a.s).map(x => x.g);
 }
 const has = id => on().find(g => g.goal === id);
 // How well a goal fits with what is sore right now: how many exercises of its first part are left.
@@ -518,7 +626,7 @@ const nearAge = () => { const n = M.ageNum(A.rec); return [...M.AGES].sort((a, b
 // What is still open of the three things, in words.
 const thingsSay = () => { const p = A.rec.prefs || {}, n = [M.ageNum(A.rec) == null, !p.norm && !teen(), !Array.isArray(p.kit)].filter(Boolean).length; return `${['One', 'One', 'Two', 'Three'][n]} quick thing${n > 1 ? 's' : ''} about you`; };
 function setup(g, then) {
-  const p = A.rec.prefs ||= {}, k = new Set(p.kit || []), chips = (name, l, on, tap) => h('div', { class: 'chips', role: 'group', 'aria-label': name }, ...l.map(([v, t]) => h('button', { class: 'chip', 'aria-pressed': String(on(v)), onclick: e => { tap(v); for (const [i, b] of [...e.currentTarget.parentNode.children].entries()) b.setAttribute('aria-pressed', String(on(l[i][0]))); go.disabled = !ready(); } }, t))), ready = () => !!age && (!!norm || age === 'teen'); const told1 = !M.ageKey(A.rec) && M.ageNum(A.rec) != null; let age = M.ageKey(A.rec) || (told1 ? nearAge() : null), norm = p.norm || null, none = Array.isArray(p.kit) && !p.kit.length;
+  const p = A.rec.prefs ||= {}, k = new Set(kit()), chips = (name, l, on, tap) => h('div', { class: 'chips', role: 'group', 'aria-label': name }, ...l.map(([v, t]) => h('button', { class: 'chip', 'aria-pressed': String(on(v)), onclick: e => { tap(v); for (const [i, b] of [...e.currentTarget.parentNode.children].entries()) b.setAttribute('aria-pressed', String(on(l[i][0]))); go.disabled = !ready(); } }, t))), ready = () => !!age && (!!norm || age === 'teen'); const told1 = !M.ageKey(A.rec) && M.ageNum(A.rec) != null; let age = M.ageKey(A.rec) || (told1 ? nearAge() : null), norm = p.norm || null, none = Array.isArray(p.kit) && !k.size;
   const go = h('button', { class: 'go', disabled: !ready(), onclick: () => { M.setAge(A.rec, age); if (norm) p.norm = norm; for (const w of new Set([...(p.kit || []), ...k])) if (k.has(w) !== !!p.kit?.includes(w)) (p.kitT ||= {})[w] = k.has(w) ? Date.now() : -Date.now(); p.kit = [...k]; p.kitAt = Date.now(); if (k.size || p.noKit === false) delete p.noKit; for (const x of on()) if (A.rec.routines[x.id]) renew(x, 'With your new answers'); A.save(); pg.close('stay'); A.paint(); then?.(); } }, 'Done');
   const pg = MORE.page('So the numbers fit you', [h('p', {}, 'I ask this once, and it counts for all your goals and routines.'), h('h2', {}, 'How old are you?'), told1 && h('p', { class: 'small' }, `You told me ${toldAge()}. Check that the step below is right.`), chips('Age', M.AGES.map(([k, t]) => [k, t]), v => age === v, v => { age = v; }), h('h2', {}, 'Which numbers should I compare you with?'), h('p', { class: 'small' }, 'The studies have one table for men and one for women. Pick the one that fits your body best. Under 18 I compare you with nobody.'), chips('Table', [['f', 'Women'], ['m', 'Men']], v => norm === v, v => { norm = v; }), h('h2', {}, 'What do you have to train with?'), h('p', { class: 'small' }, 'A chair, a wall and a floor I take for granted.'), chips('Equipment', [...Object.entries(KIT), ['', 'Nothing else']], v => v ? k.has(v) : none, v => { if (!v) { k.clear(); none = true; } else { none = false; k.has(v) ? k.delete(v) : k.add(v); } })], { foot: go });
 }
@@ -587,7 +695,7 @@ function step(g) {
   fresh(g); const r = A.rec.routines[g.id], st = stand(g), begin = () => start(g); if (g.st === 'done') return { k: 'done', say: 'You reached this one.', b: 'Pick a next goal', s: 'Next goal', go: () => pickGoal({}), ...further(g) };
   if (A.blocked()) return { k: 'stop', say: 'Waits until the warning is checked.', b: 'See the warning', go: SPACES.warn }; if (!known()) return { k: 'who', say: `${thingsSay()}, so the numbers fit.`, b: 'Answer them', s: 'Go on', go: () => setup(g) }; if (waits(g)) return { k: 'pause', say: `This goal waits. ${waitSay()}`, p: 'This goal waits.', b: 'Pick another goal', s: 'See why', go: () => A.go('routine', g.id) };
   const mo = r && SPACES.morning(r); if (mo) return { k: 'morn', say: SPACES.morningQ(null, mo), b: 'Answer', go: () => SPACES.askMorning(g.id) }; const at1 = there(g, st); if (at1) return at1; const w = r && SPACES.when(r);
-  if (w?.k === 'half') return { k: 'move', say: `You stopped halfway: ${w.say}`, b: 'Carry on', go: begin }; const n = r && again(r); if (n && !partDue(g)) return { k: 'move', say: `Done ${n} of about ${r.per} for today. ${AGAIN}`, b: 'Start the next round', s: 'Next round', go: begin }; const am = r && aimNow(g), thing = am?.open ? `The main thing today: ${low(aimText(of(g), g.step || 0))}. ` : ''; if (w?.k === 'due') return { k: 'move', say: `${thing}${thing ? 'Then your' : 'Today’s'} session: ${SPACES.size(r, w, 'exercise')}.`, b: 'Start the session', s: 'Start', go: begin };
+  if (w?.k === 'half') return { k: 'move', say: `You stopped halfway: ${w.say}`, b: 'Carry on', go: begin }; const n = r && again(r); if (n && !partDue(g)) return { k: 'move', say: `Done ${n} of about ${r.per} for today. ${AGAIN}`, b: 'Start the next round', s: 'Next round', go: begin }; const am = r && aimNow(g), thing = am?.open ? `The main thing today: ${low(aimText(of(g), g.step || 0))}. ` : ''; if (w?.k === 'due') return { k: 'move', say: `${thing}${!thing ? 'Today’s' : warms(r, am.J) ? 'Warm up first with the easy run of your' : 'Then your'} session: ${SPACES.size(r, w, 'exercise')}.`, b: 'Start the session', s: 'Start', go: begin };
   const tno = testGate(), t = G.test(st, ago, c => !tno(c), doable); if (!r) { const y = A.rec.hold ? 'You were told to wait with exercise, so I make no plan yet.' : needYes()?.say; if (y) return { k: 'pause', say: y, p: 'It waits for a yes first.', b: 'See what to do', s: 'See why', go: () => A.go('routine', g.id) }; if (A.wholeOpen()) return { k: 'pause', say: A.wholeSay() || 'There is a question waiting in your chat.', b: 'Answer it', go: A.whole };
     if (!st.known && t) return { k: 'test', say: `First see where you stand. The test that tells me most: ${low(testOf(t.cap).n)}.`, b: 'Do the test', s: 'Test', cap: t.cap, go: () => test(t.cap), or: ['Skip it, show me a plan', () => A.go('routine', g.id)] }; return { k: 'plan', say: g.none ? `Nothing fits today. ${g.none}` : g.kept ? 'Your plan can go on now.' : 'I can make you a plan now.', b: 'See the plan', s: 'See it', go: () => A.go('routine', g.id) }; }
   if (w?.p?.k === 'red') return SPACES.heldBy(w.p); if (w?.k === 'pause') return { k: 'pause', say: `${w.p?.k === 'change' ? 'The plan needs a change.' : 'It is paused.'} ${SPACES.pausedBy(w.p)}`, p: w.p?.k === 'change' ? 'The plan needs a change.' : `Paused. ${SPACES.pausedBy(w.p)}`, b: 'See what to do', s: 'See why', go: () => A.go('routine', g.id) }; const p = partDue(g); if (p) return { k: 'part', say: `${jobOf(g).out ? `You did the main thing of “${p.from.n}” on ${p.s} days` : `You did ${p.s} sessions of “${p.from.n}”`}. The next part is “${p.to.n}”.`, b: 'Go on to it', s: 'Go on', go: () => nextPart(g) }; const c = canNow(g); if (c) return c;
@@ -660,13 +768,13 @@ function drawPlan(root) {
 // The list in two halves when the part is about some of it: the main thing, then the helpers. An item of a plan from before knows nothing about that, so it is read from the path.
 function parted(g, r, list) { const J = jobOf(g), a = r.items.filter(x => J.ids.includes(x.id)), b = r.items.filter(x => !J.ids.includes(x.id)); return g.st !== 'on' || J.all && !b.length ? list(r.items) : !b.length ? h('div', {}, h('h2', {}, 'The main thing'), list(a)) : [a.length > 0 && h('div', {}, h('h2', {}, 'The main thing'), list(a)), h('div', {}, h('h2', {}, 'Helpers'), h('p', { class: 'small' }, a.length ? 'They make you ready for the main thing.' : 'They make you strong for the main thing above.'), list(b))]; }
 // One line under "Left out for now": what, why, and a button where they can change it.
-function leftLine(q) { const c = q.k === 'later' ? Object.entries(T[q.id]?.caps || {}).sort((a, b) => b[1] - a[1]).map(x => x[0]).find(c => G.caps[c]?.test && G.caps[c].test.home !== false && !testNo(c)) : null; return h('li', {}, h('b', {}, `${MOVES[q.id].name}. `), q.say, q.when ? ` Back ${q.when}.` : '', q.kit && h('button', { class: 'link', 'aria-label': `I have ${tools(q.kit)}`, onclick: () => tick(q.kit) }, q.kit.length > 1 ? 'I have these' : 'I have that'), c && h('button', { class: 'link', 'aria-label': `Test it: ${G.caps[c].n}`, onclick: () => test(c) }, 'Do the test')); }
-const needOf = id => { const l = (T[id]?.kit || []).filter(k => k !== 'none' && !['wall', 'mat', 'towel'].includes(k)); return l.length ? W.and(l.map(k => ({ band: 'an elastic band', dumbbell: 'a pair of dumbbells or full bottles', kettlebell: 'a kettlebell or a heavy bag', barbell: 'a barbell', bench: 'a bench', bar: 'a bar to hang from', box: 'a sturdy step or box', rope: 'a skipping rope', chair: 'a sturdy chair', stick: 'a stick or broom', ball: 'a small firm ball', roller: 'a foam roller' }[k] || k))) : ''; };
+function leftLine(q) { const c = q.k === 'later' ? Object.entries(T[q.id]?.caps || {}).sort((a, b) => b[1] - a[1]).map(x => x[0]).find(c => G.caps[c]?.test && G.caps[c].test.home !== false && !testNo(c)) : null; return h('li', {}, h('b', {}, `${MOVES[q.id].name}. `), q.say, q.when ? ` Back ${q.when}.` : '', q.kit && h('button', { class: 'link', 'aria-label': `I have ${tools(q.kit, q.id)}`, onclick: () => tick(q.kit) }, q.kit.length > 1 ? 'I have these' : 'I have that'), c && h('button', { class: 'link', 'aria-label': `Test it: ${G.caps[c].n}`, onclick: () => test(c) }, 'Do the test')); }
+const WITHBAG = { hip_hinge: 'a full bag or another weight, once the move is clean', farmer_carry: 'two full bags, or a weight for each hand', suitcase_carry: 'one full bag or another weight' }, LIKEBENCH = ['one_arm_row', 'rear_foot_split_squat', 'copenhagen'], needOf = id => { const l = (T[id]?.kit || []).filter(k => k !== 'none' && !['wall', 'mat', 'towel'].includes(k)); if (WITHBAG[id]) return WITHBAG[id]; return l.length ? W.and(l.map(k => ({ band: 'an elastic band', dumbbell: 'a pair of dumbbells or full bottles', kettlebell: tools([k], id), barbell: 'a barbell', bench: 'a bench', bar: 'a bar to hang from', box: 'a sturdy step or box', rope: 'a skipping rope', chair: LIKEBENCH.includes(id) ? 'a bench, a sturdy chair or the sofa' : 'a sturdy chair', stick: 'a stick or broom', ball: 'a small firm ball', roller: 'a foam roller' }[k] || k))) : ''; };
 
 // ---------- the chat ----------
 // What the AI is told in the chat of a goal.
 function told(g) {
-  if (waits(g)) return { you_are_in: 'the chat of a goal that waits', state: 'paused by the app', why: waitSay(), rule: 'Do not talk about losing weight, calories, body fat or food amounts with this person. Do not name a target weight. Be kind, and offer another goal or real help.' }; const G1 = of(g), st = stand(g), r = A.rec.routines[g.id], x = step(g), l = issues(); return { you_are_in: `the chat of one goal: ${G1.n} (${g.id})`, reached_when: G1.sign, for_whom: G1.for, usual_time: weeksSay(G1), how_often: G1.dose, ...(teen() ? { rule: 'Under 18: light work only, no maximum tests, no numbers of adults, and a parent, coach or physio should be in on it.' } : {}), since: g.at, state: g.st === 'done' ? 'reached' : 'working on it', needs: st.needs.map(n => ({ id: n.cap, unit: unit(n.cap), what: G.caps[n.cap].n, ...(n.line ? { needed_number: needSay(n), ...(n.is ? { this_is_the_finish_line: true } : {}) } : { needed: LV[n.need], ...(n.to != null ? { needed_number: needSay(n) } : {}) }), has: n.v == null ? 'not measured' : `${num(n.v, n.cap)}, ${n.at}${n.known ? n.gap ? '' : ', enough' : ''}`, test: G.caps[n.cap].test?.n })), main_thing_now: aimText(G1, g.step || 0), main_thing_how_often: beat(jobOf(g)) || 'with every session', ...(aimNow(g).own ? { main_thing_today: `done ${aimNow(g).n} of ${aimNow(g).per}` } : {}), ...(G1.gap ? { what_this_plan_does_not_cover: G1.gap } : {}), path: (G1.path || []).map((p, i) => `${i === (g.step || 0) ? 'NOW: ' : ''}${p.n}: ${p.aim}`), plan: r ? { how_often: SPACES.daysSay(r), exercises: SPACES.least(r).items.map(i => ({ id: i.id, name: MOVES[i.id].name, amount: A.dose(i) })), left_out: r.gone } : 'no plan yet', next: x.say, can_stir_up: (G1.stirs || []).map(s => stirName(s[0])), slips: G1.mistakes, sore_now: l.map(o => o.name), equipment: kit() };
+  if (waits(g)) return { you_are_in: 'the chat of a goal that waits', state: 'paused by the app', why: waitSay(), rule: 'Do not talk about losing weight, calories, body fat or food amounts with this person. Do not name a target weight. Be kind, and offer another goal or real help.' }; const G1 = of(g), st = stand(g), r = A.rec.routines[g.id], x = step(g), l = issues(); return { you_are_in: `the chat of one goal: ${G1.n} (${g.id})`, reached_when: G1.sign, for_whom: G1.for, usual_time: weeksSay(G1), how_often: G1.dose, ...(teen() ? { rule: 'Under 18: light work only, no maximum tests, no numbers of adults, and a parent, coach or physio should be in on it.' } : {}), since: g.at, state: g.st === 'done' ? 'reached' : 'working on it', needs: st.needs.map(n => ({ id: n.cap, unit: unit(n.cap), what: G.caps[n.cap].n, ...(n.line ? { needed_number: needSay(n), ...(n.is ? { this_is_the_finish_line: true } : {}) } : { needed: LV[n.need], ...(n.to != null ? { needed_number: needSay(n) } : {}) }), has: n.v == null ? 'not measured' : `${num(n.v, n.cap)}, ${n.at}${n.known ? n.gap ? '' : ', enough' : ''}`, test: G.caps[n.cap].test?.n })), main_thing_now: r && heldBack(g, r, jobOf(g)).length ? `waits: ${W.and(heldBack(g, r, jobOf(g)).map(x => x.n))} must stay out for now` : aimText(G1, g.step || 0), main_thing_how_often: beat(jobOf(g)) || 'with every session', ...(aimNow(g).own ? { main_thing_today: `done ${aimNow(g).n} of ${aimNow(g).per}` } : {}), ...(G1.gap ? { what_this_plan_does_not_cover: G1.gap } : {}), path: (G1.path || []).map((p, i) => `${i === (g.step || 0) ? 'NOW: ' : ''}${p.n}: ${p.aim}`), plan: r ? { how_often: SPACES.daysSay(r), exercises: SPACES.least(r).items.map(i => ({ id: i.id, name: MOVES[i.id].name, amount: A.dose(i) })), left_out: r.gone } : 'no plan yet', next: x.say, can_stir_up: (G1.stirs || []).map(s => stirName(s[0])), slips: G1.mistakes, sore_now: l.map(o => o.name), equipment: kit() };
 }
 // Goals that fit words somebody typed, for the AI to choose from. It never makes one up.
 const maybe = t => find(t).slice(0, 8).map(g => ({ id: g.id, n: g.n }));

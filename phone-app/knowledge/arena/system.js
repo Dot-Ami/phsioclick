@@ -2,7 +2,7 @@
 // Every line has a strength from 0 to 1, a direction, how solid the proof is and where it comes from. Pure; runs in the browser (window.SYSTEM) and in node.
 (root => {
 // Proof, best first. model: worked out by the computer body, not seen in people. against: studied, and it does not hold.
-const EV = { strong: 4, moderate: 3, weak: 2, model: 2, expert: 1, against: 0 }, EVN = { strong: 'Shown again and again in people', moderate: 'Shown in good studies', weak: 'Early or thin proof', model: 'Worked out by a computer body, not tested in people', expert: 'What experts expect, not tested well', against: 'Studied, and it does not hold' };
+const EV = { strong: 4, moderate: 3, weak: 2, model: 2, expert: 1, against: 0 }, EVN = { strong: 'Shown again and again in people', moderate: 'Shown in good studies', weak: 'Early or thin proof', model: 'Worked out by a computer body, not tested in people', expert: 'What experts expect, not tested well', against: 'Studied, and it does not hold', known: 'Well known', likely: 'Likely' };
 // a lever with thin proof counts for less
 const SURE = { 4: 1, 3: .85, 2: .5, 1: .4, 0: 0 };
 const LIFE = { 'life:sleep': 'Sleeping well', 'life:stress': 'Less stress', 'life:mood': 'A better mood', 'life:fear': 'Less fear of moving', 'life:sitting': 'Changing position often', 'life:job': 'Breaks on long drives', 'life:load_jump': 'No sudden jumps in training', 'life:energy': 'Eating enough, with enough protein', 'life:alcohol': 'Little or no alcohol', 'life:smoking': 'Not smoking', 'life:warmup': 'A real warm-up', 'life:hydration': 'Drinking when thirsty', 'life:shoes': 'Shoes that suit your feet' };
@@ -43,8 +43,10 @@ const GAIN = { 'c.fat': .25, 'r.sleep': .3, 'r.stress': .35 };
 const NAMED = { 'r.sleep': /sleep|insomnia/i, 'r.stress': /stress|anxiety|relax|breath|mind/i, 'r.fuel': /protein|energy|diet|calori/i };
 function needGrade(g, n) {
   if (n[3]) return { ev: n[3], src: n[4] || null }; const top = Math.max(...g.needs.map(x => x[2])), l = g.needs.filter(x => x[2] === top), own = (g.src || []).find(s => NAMED[n[0]]?.test(s[0]));
-  if (n[2] !== top || NAMED[n[0]] && (!own || l.length > 1 && n[0] !== 'r.fuel')) return { ev: 'expert' }; return { ev: g.ev || 'expert', main: 1, src: own || null };
+  if (n[2] !== top || NAMED[n[0]] && (!own || l.length > 1 && n[0] !== 'r.fuel')) return { ev: 'expert' }; const s = own || (g.src || []).find(x => DOES.test(x[0]) && !COUNTS.test(x[0]) && (n[0][0] !== 'a' || STAMINA.test(x[0]))); return s ? { ev: g.ev || 'expert', main: 1, src: s } : { ev: 'expert' };
 }
+// Among the studies of a goal: those that tried something (DOES), and those that only counted, measured or followed people (COUNTS). "People with a strong grip live longer" does not show how a grip gets stronger.
+const DOES = /training|exercis|rehabilit|therap|stretch|strength|program|prevent|physical activity|position stand|guideline|treat|restriction|surplus|intervention|management|practice/i, COUNTS = /prognos|survival(?! analysis)|as a measure|screening tool|definition|risk factors|cohort study|health outcomes|body position|determinants of marathon|low back pain in (elite|golf)/i, STAMINA = /aerobic|interval|endurance|exercis|physical activity|cardio|running|runner|walk|polari[sz]ed|fitness|rehabilit|repeated sprint|load carriage/i;
 // An ability is graded by how well its test and its usual numbers are known. That does not show that a kind of training builds it: for that, one of the studies has to be about such training.
 // Where the ability has none, a study of that kind of training in general speaks. Without one either, it is what experts expect.
 const MEASURE = /\bnorm(s|al|ative)?\b|reference (values|equations|standards)|reliab|valid|endurance times|predict|recommended|screening|percentiles|definition|associat|walk distance|six-minute/i, TRAINS = /training|exercise|intervention|therapy|stretching|walking|effects? of/i;
@@ -52,6 +54,46 @@ const ABOUT = { strong_slow: /resist|strength|heavy|loading|loaded|eccentric|wei
 const LIFTS = ['Resistance training prescription for muscle strength and hypertrophy in healthy adults: a systematic review and Bayesian network meta-analysis, 2023', 'https://pubmed.ncbi.nlm.nih.gov/37414459/'], REACHES = ['Chronic effects of stretching on range of motion with consideration of potential moderating variables: A systematic review with meta-analysis, 2024', 'https://pubmed.ncbi.nlm.nih.gov/37301370/'], LASTS = ['Effectiveness of High-Intensity Interval Training (HIT) and Continuous Endurance Training for VO2max Improvements: A Systematic Review and Meta-Analysis of Controlled Trials, 2015', 'https://pubmed.ncbi.nlm.nih.gov/26243014/'], HOLDS = ['Isometric training and long-term adaptations: Effects of muscle length, intensity, and intent: A systematic review, 2019', 'https://pubmed.ncbi.nlm.nih.gov/30580468/'], WALKS = ['The effect of walking on fitness, fatness and resting blood pressure: a meta-analysis of randomised, controlled trials, 2007', 'https://pubmed.ncbi.nlm.nih.gov/17275896/'];
 const INGENERAL = (k, w) => k.startsWith('s.') && ['strong_slow', 'strong_light', 'stretch_loaded', 'eccentric'].includes(w) ? LIFTS : k.startsWith('s.') && w === 'hold' ? HOLDS : k === 'a.base' && w === 'walk' ? WALKS : k.startsWith('m.') && w === 'stretch' ? REACHES : ['a.base', 'a.max'].includes(k) && ['aerobic', 'interval'].includes(w) ? LASTS : null;
 function buildGrade(k, c, w) { const s = (c.src || []).find(x => TRAINS.test(x[0]) && !MEASURE.test(x[0]) && ABOUT[w]?.test(x[0])); if (s) return { ev: c.ev || 'moderate', src: s }; const g = INGENERAL(k, w); return { ev: !g ? 'expert' : k[0] === 'm' && c.ev === 'strong' ? 'moderate' : c.ev || 'moderate', src: g }; }
+// The grade of a treatment against a problem was written down with the list, and the studies of a problem are about many things: how common it is, how it is found, what helps. Only one that is about this very treatment, or a guideline on what to do about the problem, is proof for the line.
+// Without one the line keeps its size and its grade in the sums, but the screen says "well known" or "likely" and never "shown in people".
+const ACT = 'exercis|training|rehabilit|physical therap|physiotherap|', ONWAY = {}; for (const l of `
+strong_slow strong_light hold eccentric endur stretch_loaded;resist|strength|isometr|eccentric|nordic|loading;1
+power;plyometr|power|jump;1
+control;balance|propriocep|neuromuscular|coordinat|stabili[sz]ation;1
+range stretch mobil_self;stretch|mobili[sz]|range of motion;1
+walk aerobic interval;walk|aerobic|cardiovascular exerc|physical activity|interval;1
+mobil_hands manip;manual|manip|mobili[sz]ation|chiropract|physical therap|physiotherap
+press massage_hands;massage|manual|roller|trigger point
+needle;needl|acupunct
+nerve_glide;neural|neurodyn|nerve gli|mobili[sz]ation
+direction;mckenzie|directional
+traction;traction
+load_less load_plan rest_short life:load_jump;load|activity modif|return to|graded|pacing|\\brest\\b|progressive
+protect brace night_splint tape insole life:shoes;brac(e|ing)|splint|orthos|orthot|\\bcast|\\bboot|immobil|taping|\\btape|insole|compression|collar|crutch|footwear|shoe
+heat cold;heat|\\bcold\\b|cryo|cooling
+breathing;breath|respirat|inspirat
+relax life:stress life:mood;relax|mindful|stress|cognitive|biofeedback|psycholog|behavio
+setup life:sitting life:job;ergonom|workplace|\\bdesk|postur|sitting|sedentary|technique
+teach life:fear;educat|advice|reassur|asymptomatic|benign|natural history|self-manage|neuroscience|wait and see
+talk;cognitive|behavio|psycholog|psychother|mindful
+pelvicfloor;pelvic floor
+vestibular;vestibul|reposition|maneuver|manoeuvre
+painkill antiinf;nsaid|anti-?inflamm|paracetamol|acetaminophen|ibuprofen|analges|medication|pharmacolog|\\bdrugs?\\b
+injection;inject|corticosteroid|\\bblock|botulin|platelet
+shockwave;shock ?wave
+medicine;medicat|medicine|pharmacol|\\bdrugs?\\b|antibiotic|antiviral|metformin|statin|iron|vitamin|insulin|corticosteroid|prednis|immunosupp|biologic|anticoag|chemother|allopurinol|colchicine|triptan|levodopa|replacement therapy
+surgery;(?<!non-?|non-surgical and )surg|arthroplast|(?<!non)operative|\\brepair|reconstruct|fixation|\\brelease|decompress|discectomy
+watch;natural history|clinical course|prognos|untreated|wait and see|self-limit|benign|recovery
+doctor emergency;red flag|delay|diagnos|screen|emergenc|manage|treat
+c.fat;weight|diet|obes
+life:sleep;sleep|insomn
+life:energy;energy|protein|nutri|\\bdiet|vitamin
+life:smoking life:alcohol;smok|tobacco|nicotin|alcohol`.trim().split('\n')) { const [k, w, act] = l.split(';'); for (const x of k.split(' ')) ONWAY[x] = new RegExp((act ? ACT : '') + w, 'i'); }
+const GUIDE = /guideline|recommendations|consensus|(?<!load |weight )management|best practice|standards? of care|^(?!.*(versus|training|exercise)).*treatments? (of|for)\b/i, FINDS = /^(?!.*(manage|treat|rehab)).*(diagnos|classif|criteria|accuracy|screen|definition)|exercise recommend|physical activity|non-?(surgical|operative|pharmac)|exercise-driven/i, CANT = new Set(['surgery', 'injection', 'medicine', 'antiinf', 'painkill']), PILL = new Set(['medicine', 'antiinf', 'painkill']), MOVES = /physical therap|physiotherap|exercise|rehabilit|^guidelines on the prevention/i, PILLS = /(?<!non-?)pharmacolog|antirheumatic|\bdrugs?\b|vitamin|inject|antibiotic|immunosupp|(?<!non-?)surgical/i;
+// The study of the problem c that is about the treatment w, or null. "An injection added to exercise" tested the injection. A guideline "without surgery" says nothing for the operation.
+const onLine = (c, w) => { const l = (c?.src || []).filter(x => x?.[1]), r = ONWAY[w]; return r && l.find(x => r.test(x[0].replace(/\b(added to|in addition to|on top of) .*/i, '')) && !(CANT.has(w) && /prevalence|incidence/i.test(x[0]))) || l.find(x => GUIDE.test(x[0]) && !(CANT.has(w) ? MOVES : PILLS).test(x[0]) && !(w !== 'surgery' && /surgery/i.test(x[0])) && !(PILL.has(w) && /non-?pharmac/i.test(x[0])) && !(FINDS.test(x[0]) && (CANT.has(w) || !/non-?(surgical|operative|pharmac)/i.test(x[0])))) || null; };
+// How a line is said: its own grade when a study about it stands there, else "known" or "likely". Anything weaker than that says so itself.
+const graded = e => e.src?.[1] || !['strong', 'moderate'].includes(e.ev) ? e.ev : e.ev === 'strong' ? 'known' : 'likely';
 // What a problem does to a part, as a push on that part's strength (m), its load (o) or a system.
 const HOW = { weak: ['m', -1], lessuse: ['m', -.6], numb: ['m', -.3], overload: ['o', 1], sore: ['o', .5], tight: ['o', .5] };
 const SYS = { balance: 'b.single', sleep: 'r.sleep', energy: 'r.fuel', fitness: 'a.base', heart: 'a.base', heart_vessels: 'a.base', heart_lungs: 'a.base', mood: 'mood', recovery: 'recovery', bone: 't.bone', bone_strength: 't.bone', stress: 'r.stress' };
@@ -131,12 +173,21 @@ const HABIT = {
   'life:sitting': { cause: /\b(long|hard|after|from|and) sitting\b(?! up)|\bsitting (on|presses|brings)|\bsits a lot|\byou( stand or)? sit\b|\bone position\b|\bsitting still\b|\bdesk\b/i, not: /^Short sits|opens it/, sign: [['wo.sit', 'Many people with it feel it more when they sit for long. That does not mean that sitting brought it on.']], avoid: /\bsitting\b/i },
   'life:alcohol': { cause: /\balcohol\b|heavy drinking|years of drinking/i, avoid: /\balcohol\b|\bbeer\b|\bwine\b/i }, 'life:smoking': { cause: /\bsmok/i, avoid: /\bsmok|\bnicotine\b/i },
   'life:load_jump': { cause: /\bjump in (training|running|kilometres|load)|\bthan (it|they|you) (was|were|is|are) (ready for|used to)|piled on too fast/i }, 'life:mood': { cause: /\bmood\b/i }, 'life:fear': { cause: /\bfear of moving/i }, 'c.fat': { cause: /\b(extra|belly) weight\b|\bor weight than\b/i },
+  // Treatments and sports: the page of a problem often says to leave them out. "I have not looked at this pair" would be untrue then, and massage on a fresh deep bruise is worth knowing.
+  heat: { avoid: /\bheat packs?\b|, heat\b|\bheat or\b|hot baths|heating pads/i }, cold: { avoid: /^ice (on|baths)|, ice or|cold water/i }, press: { avoid: /massag|\brolling\b/i }, massage_hands: { avoid: /massag/i }, stretch: { avoid: /stretch(?!$)|stretches$/i }, manip: { avoid: /\bthrusts?\b(?! back)|manipulation|cracking your neck/i },
+  walk: { avoid: /\bwalk(s|ing)\b(?! (feels|it off|and hopping|uphill))|\brace walking/i }, injection: { avoid: /\binjections?\b/i }, antiinf: { avoid: /anti-inflammatory/i }, painkill: { avoid: /\bpainkillers?\b/i }, brace: { avoid: /\bcollar\b|\bbrace\b/i }, rest_short: { avoid: /\bbed rest\b|\bin bed\b|^resting (because|for|until|the (arm|leg)|instead)/i }, strong_slow: { avoid: /\bheavy (lift|curl|load|press|bench|pull|row|deadlift|squat|sit-ups|weights|rowing)/i },
+  'wh.lifter': { avoid: /\bheavy (lift|curl|load|press|bench|pull|row|deadlift|squat|weights)/i }, 'wh.runner': { avoid: /\brunning\b/i }, 'wh.jumper': { avoid: /\bjumping\b(?! up)/i }, 'wh.climber': { avoid: /\bclimbing\b/i }, 'wh.thrower': { avoid: /\bthrowing\b/i }, 'wh.swimmer': { avoid: /\bswimming\b/i }, 'wh.kneeler': { avoid: /\bkneeling\b/i },
+  'life:warmup': { avoid: /warm-?up/i, says: /warm-?up/i }, 'life:hydration': { says: /\bdrinking enough|\bthirst\b/i, avoid: /drinking (too little|by the clock)|dehydrat/i }, 'life:menopause': { says: /menopause/i },
+  // Named in the name itself. g: 1 where more of it goes with more of the problem.
+  't.bone': { named: /\bthin bones\b/i }, 'ge.diabetes': { named: /\bdiabet/i, g: 1 }, 'ge.pregnant': { named: /\bpregnan/i, g: 1 },
 };
+// "Stopping all walking" stands under what to leave out, but it is not the walking that is to be left out.
+const STAYS = /^(stopping|skipping|giving up|dropping|leaving|only|relying|treating it only|ignoring|avoiding|missing|holding|fear|waiting|walking as your only)\b|\bwithout\b|\balone\b|\bbecause\b.*\bfine\b|\bfear\b/i;
 // What the page of c says about the habit k: { how, say } or null. The cause is told in the page's own words.
 function pageSays(c, k) {
-  const h = HABIT[k], line = !h || !c ? null : h.cause.test(c.n) ? c.n : String(c.why || '').split(/(?<=[.!?])\s+/).find(x => h.cause.test(x) && !h.not?.test(x)); if (!h || !c) return null;
-  if (line) return { how: 'cause', say: line === c.n ? 'Its name on my list says so.' : `Its page says: “${line}”` }; const s = (h.sign || []).find(([f]) => c.f?.[f] >= .4), a = h.avoid && (c.avoid || []).find(x => h.avoid.test(x));
-  return a ? { how: 'avoid', say: `Its page names this among what to leave out: “${a}”.` } : s ? { how: 'sign', say: s[1] } : null;
+  const h = HABIT[k], why = String(c?.why || '').split(/(?<=[.!?])\s+/), line = !h || !c ? null : (h.cause || h.named)?.test(c.n) ? c.n : h.cause && why.find(x => h.cause.test(x) && !h.not?.test(x)); if (!h || !c) return null;
+  if (line) return { how: 'cause', say: line === c.n ? 'Its name on my list says so.' : `Its page says: “${line}”` }; const s = (h.sign || []).find(([f]) => c.f?.[f] >= .4), l = h.avoid ? (c.avoid || []).filter(x => h.avoid.test(x)) : [], a = l.find(x => !STAYS.test(x)), m = h.says && why.find(x => h.says.test(x));
+  return a ? { how: 'avoid', say: `Its page names this among what to leave out: “${a}”.` } : s ? { how: 'sign', say: s[1] } : m ? { how: 'says', say: `Its page says: “${m}”` } : l.length ? { how: 'says', say: `Its page warns about this: “${l[0]}”.` } : null;
 }
 // What the feeling in the foot is good for, and where each of these nerves feels.
 const FEELS = { sural: ['b.single', 'b.moving'], saphenous: ['b.single', 'b.moving'], plantar: ['b.single', 'b.moving'] }, FEELAT = { sural: 'the outer ankle and the side of the foot', saphenous: 'the inner shin and the inner ankle', plantar: 'the sole of the foot' };
@@ -225,7 +276,7 @@ function make(D) {
     }
     if (c.kind === 'nerve') for (const t of c.st || []) if (t.startsWith('nrv:')) for (const [n, w] of nerves(t)) put(c.id, 'nrv:' + n, .4 * w, -1, 'moderate', 'list');
     if (['tendon', 'muscle', 'fascia', 'bursa'].includes(c.kind)) { const l = [...new Set((c.st || []).map(grp).filter(Boolean))].slice(0, 2); for (const g of l) put('o:' + g, c.id, .3 / l.length, 1, 'expert', 'load', `More load than it is ready for can stir this up.`); }
-    for (const [w, s, ev] of c.helps || []) { const t = s > 0 && ev !== 'against' ? when(c, c, w) : 'now'; if (t === 'now') put(w, c.id, Math.abs(s), s > 0 ? -1 : 1, ev, 'helps'); else if (t) { put(w, c.id, s, -1, ev, 'helps', LATER); const e = out.get(as(w))?.at(-1); if (e?.b === c.id) e.after = 1; } else held.add(as(w) + '>' + c.id); }
+    for (const [w, s, ev] of c.helps || []) { const t = s > 0 && ev !== 'against' ? when(c, c, w) : 'now'; if (t === 'now') put(w, c.id, Math.abs(s), s > 0 ? -1 : 1, ev, 'helps', '', onLine(c, w)); else if (t) { put(w, c.id, s, -1, ev, 'helps', LATER, onLine(c, w)); const e = out.get(as(w))?.at(-1); if (e?.b === c.id) e.after = 1; } else held.add(as(w) + '>' + c.id); }
   }
   // ---- abilities, goals, studies
   // How trainable: the usual gain, measured in the steps between one level and the next. 8 percent is much for fitness and little for grip.
@@ -239,7 +290,7 @@ function make(D) {
   for (const c of D.list) for (const [k, x] of Object.entries(c.risk || {})) { const r = RISK[k], t = times(x); if (!r || !t || !N.has(as(r.to)) || as(r.to) === c.id) continue; const e = { a: as(r.to), b: c.id, s: Math.max(.1, Math.min(.6, .27 * Math.abs(Math.log2(x)))), g: r.g * (x > 1 ? 1 : -1), ev: 'expert', from: 'risk', say: `${cap(t)} in ${whoIs(k, c)}.`, src: null, x }; (RO.get(e.a) || RO.set(e.a, []).get(e.a)).push(e); (RI.get(c.id) || RI.set(c.id, []).get(c.id)).push(e); }
   for (const [a, l, s, g, ev, say, src] of STUDIES) for (const b of l) if (!(out.get(as(a)) || []).some(e => e.b === as(b) && e.ev !== 'against')) put(a, b, s, g, ev, 'study', say, src);
   // What the pages say themselves. Kept with the risk lists: never a step on a longer path and never something to change first, because nobody measured how much it does.
-  for (const c of D.list) for (const k in HABIT) { if (!N.has(k) || pageSays(c, k)?.how !== 'cause' || (out.get(k) || []).some(e => e.b === c.id) || (RO.get(k) || []).some(e => e.b === c.id)) continue; const e = { a: k, b: c.id, s: .15, g: -1, ev: 'expert', from: 'page', open: 1, say: pageSays(c, k).say, src: null }; (RO.get(k) || RO.set(k, []).get(k)).push(e); (RI.get(c.id) || RI.set(c.id, []).get(c.id)).push(e); }
+  for (const c of D.list) for (const k in HABIT) { if (!N.has(k) || pageSays(c, k)?.how !== 'cause' || (out.get(k) || []).some(e => e.b === c.id) || (RO.get(k) || []).some(e => e.b === c.id)) continue; const e = { a: k, b: c.id, s: .15, g: HABIT[k].g || -1, ev: 'expert', from: 'page', open: 1, say: pageSays(c, k).say, src: null }; (RO.get(k) || RO.set(k, []).get(k)).push(e); (RI.get(c.id) || RI.set(c.id, []).get(c.id)).push(e); }
   // The skin nerves of the foot switch on no muscle, but the feeling they carry helps you stand. With the sole numbed, people swayed a little more, most of all on one leg or with closed eyes. Meyer 2004, 10.1007/s00221-003-1804-y
   for (const k in FEELS) for (const q of FEELS[k]) if (N.has('nrv:' + k) && N.has(q)) { const e = { a: 'nrv:' + k, b: q, s: .15, g: 1, ev: 'expert', from: 'page', open: 1, say: `It carries feeling from ${FEELAT[k]}. That feeling helps you keep your balance.`, src: k === 'plantar' ? ['The role of plantar cutaneous sensation in unperturbed stance, 2004', 'https://doi.org/10.1007/s00221-003-1804-y'] : null }; (RO.get(e.a) || RO.set(e.a, []).get(e.a)).push(e); (RI.get(q) || RI.set(q, []).get(q)).push(e); }
   // ---- reading the graph
@@ -284,7 +335,7 @@ function make(D) {
   // ---- two things that belong together although no line says how one pushes the other
   // A muscle or a joint has hardly any line to a problem of its own. What is known stands elsewhere: in the abilities the muscle gives, what a study found about them, how much load it gets, and in the problem's own list of what it sits in.
   const inIt = (c, g) => (c.st || []).some(s => grp(s) === g), gives = g => (O.get('m:' + g) || []).filter(e => kind(e.b) === 'cap' && e.s >= .2), nots = (a, b) => [...out.values()].flat().find(e => e.ev === 'against' && e.a === a && e.b === b) || null;
-  // In what comes back: k 'studied' (e: the line of a study that found nothing, via: the ability it looked at), 'load' (e: the line from too much load), 'sits', 'inside', 'near', 'part', 'about', 'cause', 'sign', 'avoid', 'serves'. No size in any of them.
+  // In what comes back: k 'studied' (e: the line of a study that found nothing, via: the ability it looked at), 'load' (e: the line from too much load), 'sits', 'inside', 'near', 'part', 'about', 'cause', 'sign', 'avoid', 'says', 'serves'. No size in any of them.
   function bond(a0, b0) {
     const a = as(a0), b = as(b0), [p, x] = C[b] ? [a, b] : C[a] ? [b, a] : [null, null], r = [], goal = kind(a) === 'goal' ? a : kind(b) === 'goal' ? b : null, other = goal === a ? b : a;
     if (goal && GOALOF[goal]?.includes(other)) r.push({ k: 'about', goal, id: other }); if (goal && kind(other) === 'nerve' && serves(other.slice(4)).goals.includes(goal)) r.push({ k: 'serves', id: other, goal });
@@ -333,5 +384,5 @@ function make(D) {
 }
 // The name of waiting where it does harm. "It settles by itself" next to a heart attack would calm the wrong person.
 const HARM = { watch: 'Waiting and hoping it passes' };
-const cap = s => s[0].toUpperCase() + s.slice(1), api = { HARM, make, LIFE, LIFENO, OUT, EV, EVN, SAME, MEDICAL, RISK, times, whoIs, speed, when, LATER }; if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.SYSTEM = api;
+const cap = s => s[0].toUpperCase() + s.slice(1), api = { HARM, make, LIFE, LIFENO, OUT, EV, EVN, SAME, MEDICAL, RISK, times, whoIs, speed, when, LATER, onLine, graded }; if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.SYSTEM = api;
 })(typeof window !== 'undefined' ? window : globalThis);

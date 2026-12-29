@@ -1,0 +1,2 @@
+// Every goal must be found by its own name, and every phrase list must point at goals that exist. SITE=<copy>
+const run=require('./run.cjs'),{seed,rec}=require('./h.cjs');(async()=>{const e=await run(async p=>{await seed(p,{rec:rec([])});console.log(await p.evaluate(()=>{const L=GOALDATA.goals,f=window.__A.goals.find,bad=L.filter(g=>f(g.n)[0]?.id!==g.id).map(g=>`${g.n} -> ${f(g.n).slice(0,3).map(x=>x.n).join(' | ')}`);return L.length+' goals, '+bad.length+' not first by their own name\n'+bad.join('\n')}))});if(e.length)console.log(e)})();
