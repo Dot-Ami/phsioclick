@@ -77,7 +77,7 @@ Sources:
 - [ ] iPhone or Android first, for the real phone app.
 - [ ] Private at first, or for others too. For others it needs legal advice about health apps.
 - [ ] Health chats are answered by an AI in the United States. Is that all right?
-- [ ] Bring this branch into `main`, so new chats find it by themselves.
+- [x] Bring the work into `main`, so new chats find it by themselves. Done on 29 December.
 - [ ] 23 of the 216 published patients come from reports with a "no changes" licence, and this repository is public. Leave their short retellings in, or take them out? The app itself does not use them, only the exam does.
 
 ## 5. Later: the real phone app
